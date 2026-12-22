@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EASA-M15-113",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The turbine's function in the engine is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "raise the pressure of the gas before it enters the combustion section of the engine core flow path, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "extract energy from the hot gas stream to drive the compressor (and fan or output shaft), expanding the gas in the process"
+      },
+      {
+        "id": "C",
+        "text": "convert the gas velocity entirely into pressure so the exhaust leaves the engine at zero velocity, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine section: function."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbine stages expand the gas, taking out work for the shafts; what remains produces jet thrust or is taken by a power turbine.",
+      "whyOthersAreWrong": {
+        "A": "Pressure rise is the compressor's job; the turbine expands and loses pressure.",
+        "C": "The exhaust retains velocity — that residual energy is the jet (or is minimised in turboshafts)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-114",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An impulse turbine stage takes its pressure drop:",
+    "options": [
+      {
+        "id": "A",
+        "text": "across the rotor blades only, the nozzle guide vanes acting purely as structural supports for the casing"
+      },
+      {
+        "id": "B",
+        "text": "equally across the turbine disc rim seals, which are designed to throttle the gas flow between stages"
+      },
+      {
+        "id": "C",
+        "text": "across the nozzle guide vanes, the rotor blades converting the resulting kinetic energy into work at roughly constant pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Impulse turbine operation."
+      }
+    ],
+    "explanation": {
+      "correct": "In pure impulse blading the nozzles do the expansion; the rotor passages are constant-area and the blades are turned by the jet's momentum change.",
+      "whyOthersAreWrong": {
+        "A": "Nozzle guide vanes are aerodynamic expansion passages, not mere supports.",
+        "B": "Seals limit leakage; they are not the expansion device of the stage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-115",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A reaction turbine stage differs from an impulse stage in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure drop is shared between the nozzle guide vanes and the rotor blades, the rotor passages also expanding the gas"
+      },
+      {
+        "id": "B",
+        "text": "the rotor turns in the opposite direction to the gas flow through the nozzle guide vane row ahead of it"
+      },
+      {
+        "id": "C",
+        "text": "the rotor blades are not exposed to the gas flow but are driven by gears from the impulse wheel shaft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Reaction turbine operation."
+      }
+    ],
+    "explanation": {
+      "correct": "With (typically 50%) reaction, the rotor blades are themselves nozzle-shaped, so gas accelerates relative to them and pressure falls across the rotor too — the common aircraft practice.",
+      "whyOthersAreWrong": {
+        "B": "Reaction describes pressure-drop sharing, not reversed rotation.",
+        "C": "Reaction rotors are fully exposed to and driven by the gas stream."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-116",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Nozzle guide vanes (NGVs) are located:",
+    "options": [
+      {
+        "id": "A",
+        "text": "immediately behind the last turbine stage, straightening the flow before it enters the exhaust cone assembly"
+      },
+      {
+        "id": "B",
+        "text": "immediately ahead of each turbine rotor stage, directing and accelerating the gas onto the blades at the correct angle"
+      },
+      {
+        "id": "C",
+        "text": "between the compressor stages, where they guide the air onto the following compressor rotor blade row"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "NGV location and function."
+      }
+    ],
+    "explanation": {
+      "correct": "Each turbine stage starts with its NGV ring, which sets the gas angle and velocity for the following rotor — the first-stage NGVs see the hottest gas in the engine.",
+      "whyOthersAreWrong": {
+        "A": "Straighteners behind the last stage are exhaust struts/outlet guide vanes, not NGVs.",
+        "C": "Compressor stator vanes do that job in the compressor; NGV is a turbine term."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-117",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine blades are commonly attached to the disc by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bolts passing through the blade platform into the fuel manifold ring mounted behind the turbine disc"
+      },
+      {
+        "id": "B",
+        "text": "welding the blade root directly to the disc rim all around, with no provision for individual replacement"
+      },
+      {
+        "id": "C",
+        "text": "fir-tree roots, which spread the centrifugal load over several serrations and allow individual blade replacement"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Blade-to-disk attachment."
+      }
+    ],
+    "explanation": {
+      "correct": "The fir-tree root is the standard turbine attachment: multiple serrations share the huge centrifugal load and permit blade-by-blade removal.",
+      "whyOthersAreWrong": {
+        "A": "No bolts into a fuel manifold exist at the turbine; the manifold is in the combustion section.",
+        "B": "Turbine blades are not welded around the rim; they must be replaceable."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-118",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Creep of a turbine blade is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the slow, permanent extension of the blade under centrifugal load at high temperature over time"
+      },
+      {
+        "id": "B",
+        "text": "the rapid vibration of the blade at resonance during acceleration through a critical speed band"
+      },
+      {
+        "id": "C",
+        "text": "the corrosion of the blade surface by sulphur compounds in the exhaust gas stream at altitude"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine blade stress and creep."
+      }
+    ],
+    "explanation": {
+      "correct": "Creep is time-dependent plastic deformation at high temperature and stress; it limits blade life and is why blades grow (and why tip clearances and overhaul checks matter).",
+      "whyOthersAreWrong": {
+        "B": "Resonant vibration is a fatigue concern, not creep.",
+        "C": "Hot corrosion/sulphidation attacks surfaces chemically; it is distinct from creep deformation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-119",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Creep life of a turbine blade is shortened most by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "operating the engine at low power in cold conditions for long periods of time"
+      },
+      {
+        "id": "B",
+        "text": "sustained operation at higher temperature and higher rotational speed (stress)"
+      },
+      {
+        "id": "C",
+        "text": "frequent washing of the compressor with water and detergent during maintenance"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Causes of creep."
+      }
+    ],
+    "explanation": {
+      "correct": "Creep rate rises steeply with metal temperature and with stress (speed squared): hot, fast, long running consumes life fastest.",
+      "whyOthersAreWrong": {
+        "A": "Cold, low-power operation is gentle on creep life.",
+        "C": "Compressor washing does not affect turbine blade creep."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-120",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine blade cooling (internal passages and film holes) uses:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel circulated through the blade before injection, carrying heat back to the fuel tanks"
+      },
+      {
+        "id": "B",
+        "text": "oil sprayed from the bearing chambers onto the roots of the blades in the first stage"
+      },
+      {
+        "id": "C",
+        "text": "compressor delivery air routed through the blade, emerging through film holes to blanket the surface"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine blade cooling."
+      }
+    ],
+    "explanation": {
+      "correct": "Cooling air (a significant fraction of compressor delivery) passes through serpentine passages and film holes, letting gas temperatures exceed the blade alloy's melting range while the metal stays survivable.",
+      "whyOthersAreWrong": {
+        "A": "Fuel does not cool turbine blades.",
+        "B": "Oil is confined to bearings; it is never sprayed on turbine blades."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-121",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Single-crystal and directionally solidified turbine blades are used because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "eliminating or aligning grain boundaries improves creep and thermal-fatigue resistance at high temperature"
+      },
+      {
+        "id": "B",
+        "text": "they are cheaper to cast than conventional equiaxed blades for high-volume engine production runs"
+      },
+      {
+        "id": "C",
+        "text": "they make the blade magnetic so that its speed can be sensed by the engine speed indicating system"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Advanced blade materials."
+      }
+    ],
+    "explanation": {
+      "correct": "Grain boundaries are the weak path for creep; single-crystal blades remove them, enabling higher turbine entry temperatures.",
+      "whyOthersAreWrong": {
+        "B": "Single-crystal casting is more expensive and slower, not cheaper.",
+        "C": "Blade material magnetism is irrelevant to speed sensing, which uses dedicated phonic wheels/probes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-122",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermal barrier coatings on turbine blades and vanes serve to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the blade's centrifugal strength so it can run at higher rotational speeds safely"
+      },
+      {
+        "id": "B",
+        "text": "insulate the metal from the hot gas, reducing metal temperature for a given gas temperature"
+      },
+      {
+        "id": "C",
+        "text": "prevent the blade from being detected by the borescope during internal engine inspections"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Thermal barrier coatings."
+      }
+    ],
+    "explanation": {
+      "correct": "Ceramic TBCs (e.g. yttria-stabilised zirconia over a bond coat) drop the metal temperature by a useful margin, extending life or allowing hotter gas.",
+      "whyOthersAreWrong": {
+        "A": "Coatings add negligible structural strength; they are thermal protection.",
+        "C": "Coatings do not hide blades from borescopes; inspectors look for their spallation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-123",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The first-stage nozzle guide vanes are usually the most temperature-critical components because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "they rotate faster than any other component in the engine and so generate the most friction heat, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "they are made from uncooled sheet metal in all engines, without exception, by certification rule, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "C",
+        "text": "they receive the full, undiluted combustor exit temperature with no preceding work extraction, and they are stationary in the hottest flow"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "NGV criticality."
+      }
+    ],
+    "explanation": {
+      "correct": "NGVs sit in peak gas temperature, fully exposed and (though usually cooled) not helped by rotation; they commonly limit engine temperature capability.",
+      "whyOthersAreWrong": {
+        "A": "NGVs are stationary; they generate no rotational friction heat.",
+        "B": "Modern first-stage NGVs are cooled castings, not universally uncooled sheet metal."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-124",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine disc integrity is protected in service mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "strict life limits (cycles/hours) and inspection, because disc burst is uncontainable and catastrophic"
+      },
+      {
+        "id": "B",
+        "text": "painting the disc with heat-resistant paint that is renewed at every scheduled engine shop visit"
+      },
+      {
+        "id": "C",
+        "text": "limiting the turbine entry temperature alone, since disc temperature never follows gas temperature"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine disc life management."
+      }
+    ],
+    "explanation": {
+      "correct": "Discs are life-limited parts tracked by cycles; cracking or overspeed can burst a disc with energy no casing can contain.",
+      "whyOthersAreWrong": {
+        "B": "Paint does not protect a disc's structural life.",
+        "C": "Disc metal temperature does follow its thermal environment; life control is by cycles and inspection, not TET alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-125",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Shrouds at turbine blade tips are used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "carry the cooling fuel through the blade tips to the following nozzle guide vane row segment"
+      },
+      {
+        "id": "B",
+        "text": "reduce tip leakage, stiffen the blade row against vibration and provide a rubbing/sealing surface"
+      },
+      {
+        "id": "C",
+        "text": "attach the blades to the casing so that the rotor is supported from the outside structure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Blade tip shrouds."
+      }
+    ],
+    "explanation": {
+      "correct": "Interlocking tip shrouds cut tip losses, tie the row together dynamically and carry seal fins/knife edges against the casing segments.",
+      "whyOthersAreWrong": {
+        "A": "No fuel passes through blade tip shrouds.",
+        "C": "Blades are carried by the disc; shrouds do not support the rotor from the casing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-126",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine blade stress comes predominantly from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the weight of the blade acting downward when the engine is stationary on the ground"
+      },
+      {
+        "id": "B",
+        "text": "magnetic forces from the speed probes mounted in the turbine casing around the disc"
+      },
+      {
+        "id": "C",
+        "text": "centrifugal force of rotation, with gas bending and thermal stresses added"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine blade stress sources."
+      }
+    ],
+    "explanation": {
+      "correct": "At tens of thousands of RPM the centrifugal pull is the dominant load; gas pressure bending and thermal gradients add to it and drive creep/fatigue design.",
+      "whyOthersAreWrong": {
+        "A": "Static weight is trivial beside centrifugal load at speed.",
+        "B": "Speed probes exert no significant force on the blades."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-127",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An increase in turbine tip clearance due to wear or case distortion will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "reduce turbine efficiency and raise EGT for a given thrust, because more gas leaks past the tips without doing work"
+      },
+      {
+        "id": "B",
+        "text": "improve turbine efficiency because the blades can expand freely without touching the casing at any time"
+      },
+      {
+        "id": "C",
+        "text": "have no effect on performance, since the turbine works on pressure and not on the gas flow path sealing"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Tip clearance effects (turbine)."
+      }
+    ],
+    "explanation": {
+      "correct": "Leakage over the tips bypasses the blade passages: efficiency drops, so more fuel (higher EGT) is needed for the same output — a monitored deterioration trend.",
+      "whyOthersAreWrong": {
+        "B": "Clearances must be small for efficiency; free expansion is not the design goal.",
+        "C": "Sealing matters greatly in the turbine, just as in the compressor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-128",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Active clearance control in the turbine works by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "moving the whole turbine rotor forward and backward by hydraulic rams during different flight phases"
+      },
+      {
+        "id": "B",
+        "text": "cooling or heating the turbine casing with fan/compressor air to control its expansion and keep tip clearance near optimum"
+      },
+      {
+        "id": "C",
+        "text": "grinding the blade tips against the casing once per flight to re-establish the correct working clearance"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Active clearance control."
+      }
+    ],
+    "explanation": {
+      "correct": "ACC valves schedule casing cooling air with flight phase: shrink the case onto the tips at cruise for efficiency, open up during transients to avoid rubs.",
+      "whyOthersAreWrong": {
+        "A": "Rotors are not translated axially by rams for clearance control.",
+        "C": "Deliberate grinding (abradable wear-in) happens only incidentally, not as a per-flight control action."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-129",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sulphidation (hot corrosion) of turbine blades is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pure water condensation on the blades during descent through moist air at low power settings only, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "the cooling air inside the blade reacting with the casting alloy at normal operating temperatures, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "sodium/sulphur compounds (e.g. from salt ingestion and fuel sulphur) attacking the protective oxide on the blade at high temperature"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Hot corrosion causes."
+      }
+    ],
+    "explanation": {
+      "correct": "Molten sodium sulphate fluxes the protective oxide, rapidly wasting blades and vanes — a known problem in marine/salty environments.",
+      "whyOthersAreWrong": {
+        "A": "Water condensation at low temperature is not sulphidation.",
+        "B": "Cooling air is clean compressor air; it does not corrode the alloy it protects."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-130",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The gas temperature falls across each turbine stage because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gas gives up energy as work to the rotor, expanding as it passes through the stage"
+      },
+      {
+        "id": "B",
+        "text": "the turbine casing absorbs most of the heat and conducts it away to the nacelle structure"
+      },
+      {
+        "id": "C",
+        "text": "cooling air is mixed into the gas in quantities larger than the main gas flow itself"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Temperature drop across the turbine."
+      }
+    ],
+    "explanation": {
+      "correct": "Work extraction is an energy loss for the gas: temperature and pressure both fall stage by stage, which is why the last stages run far cooler than the first.",
+      "whyOthersAreWrong": {
+        "B": "Casing conduction is a minor loss path, not the mechanism of the stage temperature drop.",
+        "C": "Cooling air dilutes somewhat, but the dominant effect is work extraction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-131",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine efficiency is reduced by blade deposits and erosion because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "deposits make the blades heavier so the turbine cannot accelerate at its normal scheduled rate"
+      },
+      {
+        "id": "B",
+        "text": "the blade profiles and cooling holes are degraded, disturbing the flow and the cooling of the hot section"
+      },
+      {
+        "id": "C",
+        "text": "erosion changes the magnetic signature of the blades used by the vibration monitoring system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine deterioration effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Fouled or eroded hot sections pass flow less efficiently and cool less effectively, showing up as EGT margin loss.",
+      "whyOthersAreWrong": {
+        "A": "Deposit mass is negligible for acceleration; the effect is aerodynamic/thermal.",
+        "C": "Vibration monitoring uses accelerometers, not blade magnetic signatures."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-132",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A multi-stage turbine is used instead of a single stage in most aircraft engines because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "each additional stage raises the gas temperature so the exhaust leaves hotter for the jet pipe design"
+      },
+      {
+        "id": "B",
+        "text": "a single-stage turbine is prohibited by the engine certification basis for all turbine aero engines"
+      },
+      {
+        "id": "C",
+        "text": "one stage cannot extract the required work without excessive blade loading, so the work is shared over stages"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Multi-stage turbine rationale."
+      }
+    ],
+    "explanation": {
+      "correct": "Practical blade speed and loading limits mean the large total expansion is split over two to five stages, each doing a manageable share.",
+      "whyOthersAreWrong": {
+        "A": "Stages extract energy; temperature falls across each, never rises.",
+        "B": "Single-stage turbines exist (small engines/APUs); there is no blanket prohibition."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-133",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Interstage turbine temperature (ITT/TET measurement position) is measured:",
+    "options": [
+      {
+        "id": "A",
+        "text": "between turbine stages (e.g. between HP and LP turbines), as a practical, survivable place to sense gas temperature for control/limits"
+      },
+      {
+        "id": "B",
+        "text": "inside the combustion chamber at the flame front, where the temperature is highest in the whole engine, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "at the exhaust cone, after the gas has mixed fully with the bypass air stream of the fan duct, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "ITT measurement."
+      }
+    ],
+    "explanation": {
+      "correct": "Where fitted, ITT probes sit between turbine stages — cooler than turbine entry yet closely related to it — giving a robust control/limit signal.",
+      "whyOthersAreWrong": {
+        "B": "No practical probe survives direct flame-front measurement for control purposes.",
+        "C": "Exhaust-cone temperature after mixing is EGT in a different sense and not ITT."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-134",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Blade untwist under centrifugal load is a design consideration because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the untwisting action is used to drive the variable stator vanes of the compressor through the shaft system, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "blades are cast with a slight pre-twist so that, when centrifugal force untwists them at speed, they assume the correct aerodynamic angles"
+      },
+      {
+        "id": "C",
+        "text": "untwist only occurs when the blade is overheating, so it is used as a visual overtemperature warning sign, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Blade untwist and pre-twist."
+      }
+    ],
+    "explanation": {
+      "correct": "Centrifugal force tends to flatten blade twist toward the plane of rotation; designers build in cold pre-twist so the hot, running shape is correct.",
+      "whyOthersAreWrong": {
+        "A": "Untwist drives nothing; it is a deformation to be compensated.",
+        "C": "Untwist is a normal elastic effect at speed, not an overtemperature indicator."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-135",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If a turbine blade is found bowed or with its tip curled after an overtemperature event, the correct action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "straighten the blade in a press and return it to service after a visual check of the repaired blade profile"
+      },
+      {
+        "id": "B",
+        "text": "run the engine at maximum power to see whether the blade returns to shape under centrifugal force effect"
+      },
+      {
+        "id": "C",
+        "text": "reject the blade (and inspect the set/engine per the manual) — the deformation indicates creep/overtemperature damage beyond limits"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Overtemperature damage disposition."
+      }
+    ],
+    "explanation": {
+      "correct": "Visible creep/overtemperature distortion is rejectable damage; affected blades are scrapped and the engine inspected per the AMM — never straightened for reuse.",
+      "whyOthersAreWrong": {
+        "A": "Pressing a crept blade straight does not restore its metallurgical life; it is prohibited.",
+        "B": "Running at power cannot heal creep and risks blade release."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-136",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.6",
+        "title": "Turbine Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The turbine exhaust (outer) casing and struts must accommodate:",
+    "options": [
+      {
+        "id": "A",
+        "text": "large thermal expansion differences between the hot inner structure and cooler outer parts during transients"
+      },
+      {
+        "id": "B",
+        "text": "the full centrifugal load of the turbine rotor, which is carried through the exhaust struts to the mounts"
+      },
+      {
+        "id": "C",
+        "text": "the fuel manifold pressure, because the exhaust casing forms part of the fuel system boundary wall"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.6 Turbine Section",
+        "locator": "Appendix I, 15.6",
+        "note": "Turbine/exhaust structural design."
+      }
+    ],
+    "explanation": {
+      "correct": "Mounts, cases and supports are arranged (e.g. with radial pins/sliding features) so differential expansion does not distort clearances or overload the structure.",
+      "whyOthersAreWrong": {
+        "B": "Rotor loads are carried by the bearings and shafts, not by exhaust struts.",
+        "C": "The exhaust casing is not part of the fuel system boundary."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

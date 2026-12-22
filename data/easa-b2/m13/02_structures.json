@@ -1,0 +1,1374 @@
+[
+ {
+  "id": "EASA-M13-033",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fail-safe structure is one in which",
+  "options": [
+   {
+    "id": "A",
+    "text": "no element is ever allowed to fail in service, because each part is replaced long before any crack can possibly start to form"
+   },
+   {
+    "id": "B",
+    "text": "failure of one element is survived because the load is redistributed to remaining elements until the failure is detected at an inspection"
+   },
+   {
+    "id": "C",
+    "text": "the structure is designed to be inspected only after a failure has caused an obvious loss of function of the whole assembly"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Fail-safe structural concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-safe design accepts that an element may fail, but provides alternate load paths so the structure keeps the required strength until inspection finds the damage.",
+   "whyOthersAreWrong": {
+    "A": "Never allowing failure by early replacement describes the safe-life philosophy, not fail-safe design.",
+    "C": "Fail-safe structure retains strength after a partial failure; inspection is planned to detect it, not triggered by total loss of function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-034",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Under the safe-life philosophy, a component is",
+  "options": [
+   {
+    "id": "A",
+    "text": "given a finite service life and must be retired at or before that life, regardless of its apparent condition"
+   },
+   {
+    "id": "B",
+    "text": "allowed to remain in service indefinitely provided it passes a visual inspection at every scheduled maintenance check"
+   },
+   {
+    "id": "C",
+    "text": "designed with multiple load paths so that cracking of one member never requires the part to be retired from service"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Safe-life structural concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Safe-life parts are life-limited: analysis and testing set a life at which the part is withdrawn, because cracking beyond that point cannot be relied upon to be detected in time.",
+   "whyOthersAreWrong": {
+    "B": "Indefinite service on visual inspection alone contradicts the safe-life concept of a fixed retirement life.",
+    "C": "Multiple load paths describe fail-safe design; a safe-life part may be a single load path component."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-035",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Damage tolerance philosophy requires that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the structure is so strong that cracks cannot start during the whole economic life of the aeroplane in service"
+   },
+   {
+    "id": "B",
+    "text": "any cracked part found on inspection is blended out and returned to service without further monitoring of the area"
+   },
+   {
+    "id": "C",
+    "text": "cracks are assumed to exist, grow predictably, and are detected by inspection before they reach a critical size"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Damage tolerance concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Damage-tolerant design assumes initial flaws, uses fracture mechanics to predict growth, and sets inspection intervals that find cracks before residual strength falls below the required level.",
+   "whyOthersAreWrong": {
+    "A": "Damage tolerance does not claim cracks cannot start; it manages the cracks that do.",
+    "B": "A crack in damage-tolerant structure is repaired or monitored to a defined programme, not simply blended and forgotten."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-036",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A primary structure failure would",
+  "options": [
+   {
+    "id": "A",
+    "text": "endanger the aeroplane, because primary structure carries the main flight and ground loads"
+   },
+   {
+    "id": "B",
+    "text": "have no effect on airworthiness, because primary structure is purely decorative panelling, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "affect only cabin comfort items such as trim panels, galleys and passenger seats"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Primary structure significance."
+   }
+  ],
+  "explanation": {
+   "correct": "Primary structure (spars, frames, skins carrying main loads) is flight-critical; its failure can be catastrophic.",
+   "whyOthersAreWrong": {
+    "B": "Primary structure is the main load-carrying structure, not decorative panelling.",
+    "C": "Cabin trim and seats are secondary or furnishings items, not primary structure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-037",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Secondary structure is best described as structure that",
+  "options": [
+   {
+    "id": "A",
+    "text": "carries the main wing bending loads and forms the torsion box of the wing structure"
+   },
+   {
+    "id": "B",
+    "text": "is not attached to the aeroplane in service and is used only as ground handling equipment"
+   },
+   {
+    "id": "C",
+    "text": "carries some load but whose failure would not by itself cause loss of the aeroplane"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Secondary structure definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Fairings, access panels and similar items carry local loads, but their loss does not directly endanger the aircraft, unlike primary structure.",
+   "whyOthersAreWrong": {
+    "A": "The wing torsion box is primary structure carrying the main bending and torsional loads.",
+    "B": "Secondary structure is installed on the aircraft; it is not ground equipment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-038",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The four basic types of stress acting in aircraft structure are",
+  "options": [
+   {
+    "id": "A",
+    "text": "tension, pressure, friction and wear"
+   },
+   {
+    "id": "B",
+    "text": "tension, compression, torsion and shear"
+   },
+   {
+    "id": "C",
+    "text": "bending only, because all airframe loads resolve into bending moments"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Basic stress types."
+   }
+  ],
+  "explanation": {
+   "correct": "All structural loading can be described by tensile, compressive, torsional and shear stresses (with bending being a combination of tension and compression).",
+   "whyOthersAreWrong": {
+    "A": "Pressure, friction and wear are not the four fundamental stress types.",
+    "C": "Bending is one loading case made of tension and compression; torsion and shear are separate basic stresses."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-039",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A member loaded so that it is pulled apart at its ends is in",
+  "options": [
+   {
+    "id": "A",
+    "text": "compression"
+   },
+   {
+    "id": "B",
+    "text": "shear"
+   },
+   {
+    "id": "C",
+    "text": "tension"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Tensile loading."
+   }
+  ],
+  "explanation": {
+   "correct": "A pulling load that tends to elongate the member produces tensile stress.",
+   "whyOthersAreWrong": {
+    "A": "Compression is a pushing load that tends to shorten the member.",
+    "B": "Shear acts parallel to the cross-section, tending to slide one part over another."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-040",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Stress is defined as",
+  "options": [
+   {
+    "id": "A",
+    "text": "load multiplied by the distance from the neutral axis, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "load divided by the cross-sectional area over which it acts"
+   },
+   {
+    "id": "C",
+    "text": "the total elongation of a member divided by its mass"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Stress definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Stress is force per unit area; the same load produces higher stress in a smaller cross-section.",
+   "whyOthersAreWrong": {
+    "A": "Load times distance is a moment, not a stress.",
+    "C": "Elongation divided by original length is strain, and mass plays no part in the definition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-041",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Strain is best defined as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the change in length divided by the original length of the member"
+   },
+   {
+    "id": "B",
+    "text": "the applied load divided by the cross-sectional area of the member"
+   },
+   {
+    "id": "C",
+    "text": "the maximum load a member can carry before it fractures in a test"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Strain definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Strain is the proportional deformation: extension (or shortening) per unit original length, a dimensionless ratio.",
+   "whyOthersAreWrong": {
+    "B": "Load divided by area is the definition of stress, not strain.",
+    "C": "Fracture load is a strength property, not the definition of strain."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-042",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Within the elastic limit, if the load on a member is doubled, its deformation will",
+  "options": [
+   {
+    "id": "A",
+    "text": "remain the same, because elastic deformation does not depend on the applied load"
+   },
+   {
+    "id": "B",
+    "text": "double, because stress and strain are proportional in the elastic region"
+   },
+   {
+    "id": "C",
+    "text": "increase by four times, because deformation varies with the square of the load"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Elastic behaviour — Hooke's law."
+   }
+  ],
+  "explanation": {
+   "correct": "Hooke's law applies in the elastic region: strain is proportional to stress, so doubling the load doubles the elastic deformation.",
+   "whyOthersAreWrong": {
+    "A": "Elastic deformation is directly caused by the load; it cannot be independent of it.",
+    "C": "The relationship is linear, not squared, within the elastic limit."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-043",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A lightning strike on an aeroplane is most hazardous to the structure and systems when",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aeroplane is made of aluminium, because aluminium cannot conduct lightning current along the airframe at all"
+   },
+   {
+    "id": "B",
+    "text": "the strike occurs in daylight, because sunlight increases the electrical conductivity of the surrounding air greatly"
+   },
+   {
+    "id": "C",
+    "text": "the strike current cannot flow freely through the structure because bonding is poor, causing arcing and local damage"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Lightning and bonding concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Good bonding gives the strike current a continuous low-resistance path; gaps or poor bonding force arcing, which can burn structure, ignite vapour or upset systems.",
+   "whyOthersAreWrong": {
+    "A": "Aluminium structure conducts lightning current well; conducting it safely is a normal design case.",
+    "B": "Daylight has no significant effect on lightning attachment or conduction through the airframe."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-044",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Composite structure conducts lightning current poorly compared with metal, so composite aeroplanes typically",
+  "options": [
+   {
+    "id": "A",
+    "text": "incorporate a conductive mesh or foil in the outer skin to carry strike currents"
+   },
+   {
+    "id": "B",
+    "text": "are prohibited from flying in any weather where thunderstorms are forecast en route"
+   },
+   {
+    "id": "C",
+    "text": "rely on the paint finish alone to conduct the full lightning strike current safely"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Lightning protection of composites."
+   }
+  ],
+  "explanation": {
+   "correct": "Metallic mesh or expanded foil is embedded in composite skins to provide the conductive path that carbon laminate alone cannot guarantee at joints and edges.",
+   "whyOthersAreWrong": {
+    "B": "Composite airliners operate in all normal weather; protection is provided by design, not by avoiding thunderstorms.",
+    "C": "Paint alone cannot carry lightning currents; a designed conductive layer is required."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-045",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The design concept in which structure is sized so that a single element carries the whole load with an adequate margin, and the element is inspected frequently, is closest to",
+  "options": [
+   {
+    "id": "A",
+    "text": "safe-life with a single load path, relying on the element's demonstrated fatigue life"
+   },
+   {
+    "id": "B",
+    "text": "fail-safe design, which always requires at least two independent load paths per joint"
+   },
+   {
+    "id": "C",
+    "text": "the area rule, which distributes loads according to the cross-sectional area distribution"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Single load path design."
+   }
+  ],
+  "explanation": {
+   "correct": "A single load path sized for the full load and life-limited is the safe-life approach; it has no alternate path to fall back on.",
+   "whyOthersAreWrong": {
+    "B": "Fail-safe design by definition provides redundancy; a single load path is the opposite case.",
+    "C": "The area rule is an aerodynamic design principle, not a structural redundancy concept."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-046",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In structural classification, an item whose failure could directly affect structural integrity and flight safety, and which is therefore subject to specific inspection in the maintenance programme, is a",
+  "options": [
+   {
+    "id": "A",
+    "text": "cabin significant item monitored only by the cabin crew in service"
+   },
+   {
+    "id": "B",
+    "text": "structural significant item (SSI)"
+   },
+   {
+    "id": "C",
+    "text": "standard part that may be replaced by any similar part without records"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Structural significant items."
+   }
+  ],
+  "explanation": {
+   "correct": "SSIs are selected in the structural programme (e.g. under MSG-3 logic) precisely because their failure matters to safety, and they receive scheduled inspections.",
+   "whyOthersAreWrong": {
+    "A": "Cabin crew monitoring does not define a structural significant item.",
+    "C": "SSIs are controlled items with defined inspections, not freely substitutable standard parts."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-047",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Residual strength in damage-tolerance terms is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the extra strength built into a new structure above the ultimate load requirement, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "the strength of a repair after it has been painted and returned to service"
+   },
+   {
+    "id": "C",
+    "text": "the strength remaining in a structure that already contains damage such as a crack"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Residual strength definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Damage tolerance is judged on the strength the damaged structure still has; it must stay above the required level until the damage is found and repaired.",
+   "whyOthersAreWrong": {
+    "A": "Strength above ultimate in an undamaged structure is a design margin, not residual strength.",
+    "B": "Residual strength refers to the damaged structure's remaining capability, not to a finished repair."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-048",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(a)",
+    "title": "Structures — general concepts — General concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Limit load is best described as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the load at which the structure is expected to fail during a static test"
+   },
+   {
+    "id": "B",
+    "text": "the load applied only during manufacture to proof-test each individual component"
+   },
+   {
+    "id": "C",
+    "text": "the maximum load the aeroplane is expected to experience in service"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(a) Structures — general concepts — General concept",
+    "locator": "Appendix I, 13.2(a)",
+    "note": "Limit load definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Limit load is the highest service load expected; ultimate load is limit load multiplied by the safety factor (typically 1.5).",
+   "whyOthersAreWrong": {
+    "A": "Failure is expected at or above ultimate load, not at limit load.",
+    "B": "Limit load is an operational design load, not a manufacturing proof load."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-049",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Zonal identification on a large aeroplane divides the airframe into zones so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "maintenance tasks, inspections and access can be located and referenced unambiguously"
+   },
+   {
+    "id": "B",
+    "text": "each zone can be painted a different colour to help passengers identify their seats"
+   },
+   {
+    "id": "C",
+    "text": "the aeroplane can be broken into separate sections for transport by road at any time"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Zonal identification purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "The zonal system (ATA 06 style numbering) gives every area a standard reference used in manuals, job cards and inspection programmes.",
+   "whyOthersAreWrong": {
+    "B": "Zone numbers are a maintenance referencing system, not a passenger information feature.",
+    "C": "Zonal division is a paper referencing system; it does not mean the airframe separates for road transport."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-050",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Station numbers (frame stations) on an aeroplane reference",
+  "options": [
+   {
+    "id": "A",
+    "text": "the electrical rating of each circuit breaker fitted in the cockpit overhead panel, during both ground and flight operation"
+   },
+   {
+    "id": "B",
+    "text": "distances measured along the longitudinal axis from a fixed datum, usually near the nose"
+   },
+   {
+    "id": "C",
+    "text": "the order in which passengers board the aeroplane through the various cabin doors"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Station identification."
+   }
+  ],
+  "explanation": {
+   "correct": "Stations are measured distances from a datum plane, used to locate structure, equipment and the centre of gravity precisely.",
+   "whyOthersAreWrong": {
+    "A": "Circuit breaker ratings have no connection with station numbering.",
+    "C": "Boarding order is an operational matter unrelated to structural station references."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-051",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Electrical bonding of airframe parts is required in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "mechanically strengthen the joints between structural members so rivets can be omitted from the main load paths"
+   },
+   {
+    "id": "B",
+    "text": "provide a low-resistance path for electrical currents, including lightning and static, and prevent dangerous potential differences"
+   },
+   {
+    "id": "C",
+    "text": "insulate the structure from the electrical system so that no current can ever flow through the airframe metalwork, under every condition for which the system is certified"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Purpose of electrical bonding."
+   }
+  ],
+  "explanation": {
+   "correct": "Bonding keeps all metallic parts at essentially the same potential and gives fault, static and lightning currents a controlled path, preventing arcing and interference.",
+   "whyOthersAreWrong": {
+    "A": "Bonding straps do not replace structural fasteners; they are not a mechanical strengthening method.",
+    "C": "Bonding does the opposite of insulating: it deliberately connects parts electrically."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-052",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bonding check on structure is normally carried out by measuring",
+  "options": [
+   {
+    "id": "A",
+    "text": "the torque of the bonding strap bolts with a calibrated torque wrench set to the rivet value for the joint, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "B",
+    "text": "the paint thickness over the joint with a coating thickness gauge calibrated for non-metallic finishes"
+   },
+   {
+    "id": "C",
+    "text": "the electrical resistance between the bonded parts with a suitable low-resistance ohmmeter (milliohm meter)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Bonding resistance check."
+   }
+  ],
+  "explanation": {
+   "correct": "Bonding integrity is a resistance measurement: values must be below the limit in the manual, measured with a milliohm/bonding meter.",
+   "whyOthersAreWrong": {
+    "A": "Bolt torque alone does not prove electrical continuity of the bond path.",
+    "B": "Paint thickness says nothing about the electrical resistance of the joint beneath it."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-053",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Static dischargers (static wicks) fitted to trailing edges serve to",
+  "options": [
+   {
+    "id": "A",
+    "text": "discharge static electricity gradually into the air, reducing radio interference and the risk of sudden discharge"
+   },
+   {
+    "id": "B",
+    "text": "conduct the full current of a direct lightning strike from the wingtip to the fuselage without any damage occurring"
+   },
+   {
+    "id": "C",
+    "text": "prevent ice from forming on the trailing edges by heating the surface whenever static builds up in flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Static discharger function."
+   }
+  ],
+  "explanation": {
+   "correct": "Precipitation static is bled off quietly through the wicks; without them, charge build-up discharges noisily and interferes with radio reception.",
+   "whyOthersAreWrong": {
+    "B": "Static wicks are not lightning conductors; strike current flows through the structure itself.",
+    "C": "Wicks are passive discharge points with no heating function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-054",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Lightning protection for a fuel tank area includes measures to ensure that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the tank is electrically isolated from the rest of the airframe so no current can reach the fuel under any conditions"
+   },
+   {
+    "id": "B",
+    "text": "the fuel is kept below its freezing point at all times so that vapour cannot form above the liquid surface"
+   },
+   {
+    "id": "C",
+    "text": "strike current cannot produce arcing or sparking inside the tank, and vent outlets are protected against ignition of vented vapour"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Lightning protection of fuel tanks."
+   }
+  ],
+  "explanation": {
+   "correct": "Design bonding, fastener treatment and protected vents prevent sparks where fuel vapour may be present — a critical safety case for lightning strikes.",
+   "whyOthersAreWrong": {
+    "A": "Tanks are bonded to the airframe, not isolated from it; isolation would encourage arcing.",
+    "B": "Fuel temperature management is about gelling and pumpability, not lightning ignition protection."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-055",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The main purpose of a lightning strike inspection after a reported strike is to look for",
+  "options": [
+   {
+    "id": "A",
+    "text": "entry and exit damage such as burn marks, pitting and melted areas, and to check systems that may have been affected"
+   },
+   {
+    "id": "B",
+    "text": "only for damage to the radome, because lightning can only attach to the nose of the aeroplane in normal service"
+   },
+   {
+    "id": "C",
+    "text": "for passengers' personal electronic devices, which are the most common path for strike current through the cabin, in accordance with its normal design function"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Lightning strike inspection."
+   }
+  ],
+  "explanation": {
+   "correct": "Strikes attach and exit at extremities and can damage structure, bonding and avionics along the path; the AMM inspection covers the whole aircraft and its systems.",
+   "whyOthersAreWrong": {
+    "B": "Attachment points include wings, tail, engines and fuselage, not only the radome.",
+    "C": "Strike current flows through the airframe structure, not through passengers' devices."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-056",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the ATA zoning system, zone numbers in the 100 series typically refer to the",
+  "options": [
+   {
+    "id": "A",
+    "text": "upper half of the fuselage"
+   },
+   {
+    "id": "B",
+    "text": "lower half of the fuselage"
+   },
+   {
+    "id": "C",
+    "text": "left-hand wing, including its control surfaces"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "ATA zone numbering."
+   }
+  ],
+  "explanation": {
+   "correct": "Under the standard ATA 06 arrangement, the 100 series covers the lower fuselage, 200 the upper fuselage, and the wings are in the 500 (left) and 600 (right) series.",
+   "whyOthersAreWrong": {
+    "A": "The upper fuselage is the 200 series in the standard system.",
+    "C": "The left wing is in the 500 series, not the 100 series."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-057",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A structure that is classified as damage tolerant must have an inspection programme based on",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pilot's subjective feel of the controls, reported after each flight in the technical log"
+   },
+   {
+    "id": "B",
+    "text": "crack growth data, so that inspections occur before a growing crack becomes critical"
+   },
+   {
+    "id": "C",
+    "text": "the age of the paint scheme, with inspections scheduled when repainting becomes necessary"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Damage tolerance inspection basis."
+   }
+  ],
+  "explanation": {
+   "correct": "Inspection thresholds and intervals come from predicted crack growth from an assumed initial size to the critical size, with the required probability of detection.",
+   "whyOthersAreWrong": {
+    "A": "Pilot feel is not a structural inspection method and cannot size internal cracks.",
+    "C": "Repainting schedules are cosmetic/protective events, not the basis of damage-tolerance intervals."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-058",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bonding jumpers across a hinged access panel are fitted so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the panel remains at the same electrical potential as the surrounding structure and cannot arc or interfere"
+   },
+   {
+    "id": "B",
+    "text": "the panel can be removed without tools by simply pulling the jumper off its mounting studs by hand"
+   },
+   {
+    "id": "C",
+    "text": "the hinges are relieved of all mechanical load so that the panel is supported only by the bonding jumper"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Bonding jumpers on panels."
+   }
+  ],
+  "explanation": {
+   "correct": "A hinged panel is otherwise a poor electrical path; the jumper guarantees continuity for static, fault and lightning currents.",
+   "whyOthersAreWrong": {
+    "B": "Removal procedure is set by the fasteners and hinges; the jumper is not a quick-release device.",
+    "C": "The jumper carries current, not the mechanical load of the panel."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-059",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Which of the following is a typical effect of a lightning strike on avionics?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The strike improves the sensitivity of radio receivers by cleaning the antenna connections of all corrosion"
+   },
+   {
+    "id": "B",
+    "text": "Avionics are never affected because lightning current stays entirely on the outside skin of the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "Transient voltages induced in wiring can upset or damage electronic equipment even without a direct burn at the unit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Lightning indirect effects on avionics."
+   }
+  ],
+  "explanation": {
+   "correct": "The fast-changing strike current induces transients in internal wiring (indirect effects), which is why avionics are protected and post-strike functional checks are required.",
+   "whyOthersAreWrong": {
+    "A": "Lightning does not improve receivers; it is a damage and upset hazard.",
+    "B": "Indirect effects reach internal equipment through wiring, so avionics can be affected without skin damage at the unit."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-060",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.2(b)",
+    "title": "Structures — general concepts — Fundamentals of structural systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Corrosion prevention in structural joints relies partly on",
+  "options": [
+   {
+    "id": "A",
+    "text": "sealing and protective finishes that keep moisture out of faying surfaces and crevices"
+   },
+   {
+    "id": "B",
+    "text": "leaving joints deliberately loose so that water can drain freely through the structure"
+   },
+   {
+    "id": "C",
+    "text": "painting over active corrosion without treatment so that it is sealed away from view"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.2(b) Structures — general concepts — Fundamentals of structural systems",
+    "locator": "Appendix I, 13.2(b)",
+    "note": "Corrosion prevention in joints."
+   }
+  ],
+  "explanation": {
+   "correct": "Wet assembly, sealant and finishes exclude the electrolyte that corrosion needs, especially between dissimilar metals in faying surfaces.",
+   "whyOthersAreWrong": {
+    "B": "Loose joints would fret and admit more moisture, accelerating corrosion and fatigue.",
+    "C": "Active corrosion must be removed and treated; painting over it hides continuing damage."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

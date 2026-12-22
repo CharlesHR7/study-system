@@ -1,0 +1,394 @@
+[
+  {
+    "id": "EASA-M15-281",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A geared turbofan (GTF) fits a reduction gearbox between the LP turbine drive and the fan so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fan can be declutched in flight so the engine becomes a pure turbojet at cruise altitude"
+      },
+      {
+        "id": "B",
+        "text": "the fan can rotate more slowly than the LP turbine, letting each run near its optimum speed"
+      },
+      {
+        "id": "C",
+        "text": "the core can be started by turning the fan backwards with the aircraft's ground power unit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Geared turbofan (GTF) concept."
+      }
+    ],
+    "explanation": {
+      "correct": "The gearbox (about 3:1) decouples fan and LP turbine speeds: a slower, larger, quieter fan and a faster, more efficient LP turbine.",
+      "whyOthersAreWrong": {
+        "A": "The fan is never declutched in flight; the gearbox is a fixed-ratio drive.",
+        "C": "Starting is by the normal starter on the core gearbox, not by back-driving the fan."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-282",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Variable fan blades (variable-pitch fan) on advanced concepts would allow:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fan diameter to be changed in flight by extending the blade tips telescopically, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the fan to be feathered like a propeller so the engine can be shut down without drag, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "the fan blade angle to be optimised for different flight phases, and potentially to produce reverse thrust by pitch change"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Variable fan blades."
+      }
+    ],
+    "explanation": {
+      "correct": "Pitch variation adapts the fan to take-off/cruise and can replace separate reverser hardware — a studied alternate-construction feature.",
+      "whyOthersAreWrong": {
+        "A": "Blade diameter is fixed by the fan disc and casing; tips do not extend.",
+        "B": "Fans are not feathered; a shut-down fan windmills or is braked by drag, not pitch feathering in service concepts."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-283",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An open rotor (propfan) engine is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "large, highly swept propeller-like blades operating without a surrounding duct, aiming for propulsive efficiency above turbofan levels"
+      },
+      {
+        "id": "B",
+        "text": "an exposed turbine that runs without a casing so that the exhaust can expand freely to the air, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "a fan mounted openly in front of the intake without any blades, driven by the exhaust jet alone, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Open rotor/propfan."
+      }
+    ],
+    "explanation": {
+      "correct": "Open rotors (single or counter-rotating) trade the duct for very high bypass effect — with noise and certification (blade release) as the classic challenges.",
+      "whyOthersAreWrong": {
+        "B": "'Open' refers to the unducted fan/propulsor, not to an uncased turbine.",
+        "C": "The propulsor has blades and is shaft-driven; it is not jet-driven."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-284",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Hybrid turbine-electric concepts combine a gas turbine with electric machines so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gas turbine is only used on the ground, all flight propulsion being purely electric from batteries, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "electric motors can assist or drive shafts/propulsors and generators can take power off, optimising the turbine's operating point and enabling new architectures"
+      },
+      {
+        "id": "C",
+        "text": "the combustor is replaced by electric heating elements that warm the air to turbine temperature, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Hybrid turbine-electric concepts (15.15)."
+      }
+    ],
+    "explanation": {
+      "correct": "Hybridisation ranges from power assistance (motor boosting a spool) to distributed electric propulsors fed by a turbine generator — the turbine remains the primary energy converter in these concepts.",
+      "whyOthersAreWrong": {
+        "A": "Current hybrid concepts keep the turbine working in flight; batteries alone cannot sustain transport flight.",
+        "C": "The combustor remains; electric heating does not replace combustion in these architectures."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-285",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electric power augmentation in a hybrid engine can be used during take-off and transients to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "replace the fuel flow entirely for the first minute of flight after every take-off roll, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "charge the aircraft's main batteries from the exhaust heat of the turbine at high power, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "add electric shaft power to a spool, so the turbine can be smaller or run cooler for the same response/output"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Electric power augmentation."
+      }
+    ],
+    "explanation": {
+      "correct": "Motor assistance lets designers downsize the core or protect temperature margins during peaks — augmentation adds to, not replaces, fuel power.",
+      "whyOthersAreWrong": {
+        "A": "Fuel remains the energy source for take-off; electric power assists the shaft.",
+        "B": "Battery charging from exhaust heat is not the augmentation concept."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-286",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A key challenge that has kept open rotors from widespread service is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "noise and the certification of blade containment/release for an unducted rotating propulsor"
+      },
+      {
+        "id": "B",
+        "text": "the impossibility of driving an unducted propeller with a gas turbine engine of any size, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "the lack of any efficiency advantage over a conventional ducted fan of the same diameter, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Open rotor challenges."
+      }
+    ],
+    "explanation": {
+      "correct": "Without a duct there is no containment ring and no acoustic treatment, so noise and blade-off certification dominate the development problem.",
+      "whyOthersAreWrong": {
+        "B": "Turboprops prove turbines drive unducted propulsors perfectly well.",
+        "C": "The efficiency advantage is precisely why open rotors are studied."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-287",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Future turbine developments in the current syllabus point toward:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a return to pure turbojets for all transport aircraft because they are the simplest engines, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "higher bypass and pressure ratios, geared and hybrid architectures, and compatibility with sustainable/drop-in fuels"
+      },
+      {
+        "id": "C",
+        "text": "abandoning the gas turbine entirely in favour of piston engines for large transport aircraft, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "Future trends and developments (15.15)."
+      }
+    ],
+    "explanation": {
+      "correct": "The development vector is efficiency and emissions: ultra-high bypass, geared fans, hybrid assistance, advanced materials and SAF-ready combustors.",
+      "whyOthersAreWrong": {
+        "A": "Pure turbojets are obsolete for transport efficiency reasons.",
+        "C": "Piston engines cannot serve large transport power/speed needs."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-288",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.15",
+        "title": "Alternate Turbine Constructions"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a conventional turbofan, a geared turbofan typically achieves its benefit with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a smaller, faster fan that produces more jet noise but much greater take-off thrust density, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "the same fan and LP turbine speeds as before, the gearbox being fitted only as a spare drive path, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "a larger, slower fan and a faster LP turbine with more stages doing less work each, improving overall efficiency and noise"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.15 Alternate Turbine Constructions",
+        "locator": "Appendix I, 15.15",
+        "note": "GTF design consequences."
+      }
+    ],
+    "explanation": {
+      "correct": "Decoupled speeds let both ends of the LP system be optimised — the source of the GTF's fuel-burn and noise gains.",
+      "whyOthersAreWrong": {
+        "A": "The GTF fan is larger and slower, not smaller and faster.",
+        "B": "The gearbox is the primary drive path, not a spare."
+      }
+    },
+    "difficulty": 1,
+    "tags": [
+      "B1:1"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

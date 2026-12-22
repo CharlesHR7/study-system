@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "EASA-M16-077",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A float-type carburettor meters fuel mainly in response to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure drop in the venturi, which draws fuel from the float chamber through the main jet in proportion to airflow"
+      },
+      {
+        "id": "B",
+        "text": "manifold vacuum acting directly on a sealed fuel diaphragm, which pushes the fuel out of the float chamber to the nozzle"
+      },
+      {
+        "id": "C",
+        "text": "the position of the throttle butterfly alone, metering the same fuel flow whenever the butterfly is at a given angle"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Float carburettor metering principle."
+      }
+    ],
+    "explanation": {
+      "correct": "Air flowing through the venturi creates a low-pressure area at the discharge nozzle; the pressure difference pushes fuel from the float chamber (at atmospheric pressure) into the airstream.",
+      "whyOthersAreWrong": {
+        "B": "A diaphragm responding to manifold vacuum describes a pressure-type carburettor, not a float carburettor.",
+        "C": "Throttle position influences airflow but metering follows the venturi depression produced by that airflow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-078",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The float chamber of a carburettor is vented to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the intake manifold downstream of the throttle butterfly, where the pressure is at its lowest"
+      },
+      {
+        "id": "B",
+        "text": "the exhaust manifold, so that exhaust pressure can be used to push fuel through the main jet"
+      },
+      {
+        "id": "C",
+        "text": "the air intake (atmospheric) pressure, so that venturi suction can draw fuel through the jet"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Float chamber venting."
+      }
+    ],
+    "explanation": {
+      "correct": "The float chamber sits at intake pressure while the nozzle sits at venturi low pressure; that differential is what delivers fuel.",
+      "whyOthersAreWrong": {
+        "A": "Venting to manifold vacuum would collapse the differential and stop correct metering.",
+        "B": "Exhaust pressure plays no part in float-chamber operation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-079",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the float level in the chamber is set too high, the mixture will tend to be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "unchanged in strength, because the level of fuel in the float chamber has no effect on the metering"
+      },
+      {
+        "id": "B",
+        "text": "richer, and fuel may flood or drip from the discharge nozzle at idle or when the engine is stopped"
+      },
+      {
+        "id": "C",
+        "text": "weaker, because the fuel in the chamber has further to rise before it can reach the discharge nozzle"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "High float level effect."
+      }
+    ],
+    "explanation": {
+      "correct": "A high float level raises fuel closer to the discharge nozzle lip, so fuel flows more easily: rich mixture, flooding and dripping result.",
+      "whyOthersAreWrong": {
+        "A": "Float level is a primary metering adjustment and strongly affects mixture strength.",
+        "C": "A higher level shortens the lift to the nozzle; it enriches rather than weakens the mixture."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-080",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine runs roughly at idle but smoothly at cruise power. The most likely carburettor cause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a worn main metering jet that has become oversize, passing more fuel than it should at cruising power"
+      },
+      {
+        "id": "B",
+        "text": "a leaking accelerator pump discharge valve that drips fuel into the venturi whenever the engine is running"
+      },
+      {
+        "id": "C",
+        "text": "a fault in the idle (slow-running) system, such as a blocked idle jet or an incorrectly set idle mixture"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Diagnosis: rough idle only."
+      }
+    ],
+    "explanation": {
+      "correct": "At idle the main system barely flows; the engine depends on the idle circuit, so roughness confined to idle points there first.",
+      "whyOthersAreWrong": {
+        "A": "An oversize main jet would enrich the mixture at cruise and high power, where this engine runs smoothly.",
+        "B": "A leaking accelerator pump affects transient response on throttle opening, not steady idling."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-081",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On rapid opening of the throttle, a float carburettor would deliver a momentarily weak mixture without the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "idle cut-off, which stops the flow of fuel through the idle system whenever the throttle is fully closed"
+      },
+      {
+        "id": "B",
+        "text": "accelerator pump, which injects extra fuel to cover the lag in main-jet delivery as the throttle opens"
+      },
+      {
+        "id": "C",
+        "text": "economiser valve, which remains closed until the throttle reaches the fully open position at take-off"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Accelerator pump purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Airflow responds instantly but fuel flow lags due to inertia; the accelerator pump squirts extra fuel during the transition to prevent a weak cut or hesitation.",
+      "whyOthersAreWrong": {
+        "A": "Idle cut-off shuts the engine down; it supplies no fuel on acceleration.",
+        "C": "The economiser enriches at sustained high power; it does not handle the transient on throttle opening."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-082",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An aircraft hesitates and momentarily loses power whenever the throttle is opened quickly, but runs well at steady settings. The most likely defect is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a partially blocked main air bleed in the carburettor, enriching the mixture progressively with airflow"
+      },
+      {
+        "id": "B",
+        "text": "an incorrectly rigged mixture control cable, leaving the mixture weaker than selected at all settings"
+      },
+      {
+        "id": "C",
+        "text": "a failed or worn accelerator pump in the carburettor, giving no enrichment shot on throttle opening"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Diagnosis: hesitation on acceleration."
+      }
+    ],
+    "explanation": {
+      "correct": "Steady running is normal but the transition stumbles: the classic signature of a missing accelerator-pump shot.",
+      "whyOthersAreWrong": {
+        "A": "A blocked air bleed enriches the mixture progressively with airflow at steady settings too.",
+        "B": "Mixture rigging faults affect all running at the affected settings, not only throttle transients."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-083",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The mixture control on a float carburettor works by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "opening an extra air intake downstream of the carburettor to dilute the mixture with additional air flow"
+      },
+      {
+        "id": "B",
+        "text": "varying the effective pressure or orifice acting on the fuel, reducing the fuel flow as it is leaned"
+      },
+      {
+        "id": "C",
+        "text": "closing the throttle butterfly progressively, using the same linkage that the pilot's throttle lever moves"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Mixture control operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Leaning restricts fuel delivery (back-suction or needle/orifice types) while airflow stays governed by the throttle; at idle cut-off it stops fuel completely.",
+      "whyOthersAreWrong": {
+        "A": "Diluting the mixture with extra downstream air is not how aircraft carburettor mixture controls work.",
+        "C": "The throttle butterfly is worked by the throttle lever, not the mixture control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-084",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Moving the mixture control fully aft to idle cut-off stops the engine by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "grounding both of the magnetos electrically through a switch built into the mixture control linkage"
+      },
+      {
+        "id": "B",
+        "text": "cutting off the fuel supply at the carburettor, so that the engine stops from fuel starvation"
+      },
+      {
+        "id": "C",
+        "text": "closing the induction air intake completely, so that no air can reach the cylinders of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Idle cut-off function."
+      }
+    ],
+    "explanation": {
+      "correct": "Idle cut-off shuts off fuel flow; the engine stops from fuel starvation, which also leaves no unburned fuel in the cylinders.",
+      "whyOthersAreWrong": {
+        "A": "Magneto grounding is done by the ignition switch, not by the mixture control.",
+        "C": "The air intake remains open; it is fuel, not air, that is cut off."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-085",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Carburettor icing can occur in ambient temperatures as high as about 25-30 degrees C when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine is running at full take-off power, which is the only power setting at which the temperature drop in the carburettor is large enough"
+      },
+      {
+        "id": "B",
+        "text": "the humidity is high, because vaporisation of the fuel and the pressure drop at the venturi and throttle cool the mixture well below freezing"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft is flying in visible rain at altitude and the rain strikes the air intake and freezes on contact with the cold metal of the duct"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Carburettor icing conditions."
+      }
+    ],
+    "explanation": {
+      "correct": "The combined cooling from fuel evaporation and expansion at the venturi/throttle can drop the mixture temperature by 20 degrees or more, freezing moisture out of warm humid air.",
+      "whyOthersAreWrong": {
+        "A": "Icing is actually most likely at part-throttle cruise and descent settings, not only at full power.",
+        "C": "Rain is not required; invisible water vapour in humid air is sufficient to form carburettor ice."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-086",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The first indication of carburettor icing in an aircraft with a fixed-pitch propeller is usually:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a gradual drop in rpm, possibly with roughness, at a constant throttle setting"
+      },
+      {
+        "id": "B",
+        "text": "a sudden rise in manifold pressure while the rpm remains at its original value"
+      },
+      {
+        "id": "C",
+        "text": "a rise in oil temperature followed after some minutes by a fall in the oil pressure"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "First symptom of carburettor icing."
+      }
+    ],
+    "explanation": {
+      "correct": "Ice restricts the induction passage, reducing airflow and power: with a fixed-pitch propeller this shows as falling rpm at an unchanged throttle position.",
+      "whyOthersAreWrong": {
+        "B": "Manifold pressure falls, not rises, as ice chokes the intake; with a constant-speed propeller rpm is held and MAP is the first indication.",
+        "C": "Oil indications are not an early sign of induction icing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-087",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In an aircraft with a constant-speed propeller, the first indication of carburettor icing is usually:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an immediate and complete stoppage of the engine, without any preceding change in indications"
+      },
+      {
+        "id": "B",
+        "text": "a gradual fall in rpm, while the manifold pressure remains at its original selected value"
+      },
+      {
+        "id": "C",
+        "text": "a gradual fall in manifold pressure, while the rpm is maintained by the propeller governor"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Carburettor icing with constant-speed propeller."
+      }
+    ],
+    "explanation": {
+      "correct": "The governor holds rpm by fining the pitch, masking the power loss; the falling manifold pressure reveals the icing first.",
+      "whyOthersAreWrong": {
+        "A": "Icing develops progressively; a sudden stoppage without prior indications is not the usual pattern.",
+        "B": "With a constant-speed unit rpm does not fall until icing is far advanced; the governor prevents it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-088",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When carburettor heat is selected, the air entering the carburettor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "cooled air taken from a refrigerated intake duct fitted in the cowling for the purpose of preventing icing"
+      },
+      {
+        "id": "B",
+        "text": "air taken from the cabin heating system after it has been used, returned to the engine through a separate duct"
+      },
+      {
+        "id": "C",
+        "text": "heated air taken from around the exhaust system, which is less dense and has not passed through the filter"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Carburettor heat source and effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Carburettor heat draws induction air through a shroud around the exhaust; it melts ice but its lower density enriches the mixture and reduces power, and it bypasses the filter.",
+      "whyOthersAreWrong": {
+        "A": "The system heats, never refrigerates, the induction air.",
+        "B": "Carb heat air comes from the exhaust heat exchanger, not from the cabin system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-089",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the pre-take-off carburettor heat check, a serviceable system on a fixed-pitch installation shows:",
+    "options": [
+      {
+        "id": "A",
+        "text": "no change in rpm at all between the hot and cold selections, provided the engine is fully warmed up"
+      },
+      {
+        "id": "B",
+        "text": "a drop in rpm when heat is applied, returning to the original rpm when cold air is reselected"
+      },
+      {
+        "id": "C",
+        "text": "a rise in rpm when heat is applied, caused by the extra volume of the heated air entering the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Carburettor heat check."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot, less-dense air reduces power, so rpm falls with heat on and recovers when cold air is selected; no drop suggests the control or valve is not working.",
+      "whyOthersAreWrong": {
+        "A": "A complete absence of change indicates the heat valve is probably not moving.",
+        "C": "Heated air is less dense and reduces power; rpm cannot rise from applying it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-090",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If carburettor ice is present and heat is applied, the rpm behaviour on a fixed-pitch installation is typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a further initial drop in rpm, followed by a rise above the iced rpm as the ice melts and the passage clears"
+      },
+      {
+        "id": "B",
+        "text": "an immediate rise in rpm straight back to the normal value, with no intermediate change in the engine's running"
+      },
+      {
+        "id": "C",
+        "text": "a continuous fall in rpm that goes on until the engine stops completely, even though the heat remains selected on"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Confirming carburettor ice with heat."
+      }
+    ],
+    "explanation": {
+      "correct": "Melting ice and water passing through the engine first worsen running (further drop), then power recovers beyond the iced value as the passage clears — the pattern that confirms ice was present.",
+      "whyOthersAreWrong": {
+        "B": "The initial further drop from meltwater is the classic confirmation sign; recovery is not immediate.",
+        "C": "With heat applied the ice melts and the engine recovers; it does not continue to a stoppage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-091",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Prolonged use of carburettor heat at high power should be avoided because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust heat exchanger will melt through if the heated air is used for more than a few seconds at a time"
+      },
+      {
+        "id": "B",
+        "text": "the heated air makes the mixture too weak for high-power running, so that the engine overheats and the valves burn"
+      },
+      {
+        "id": "C",
+        "text": "the hot, less dense air reduces power and enriches the mixture, and the unfiltered air increases wear and detonation risk"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Carburettor heat limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Carb heat costs power, enriches the mixture, bypasses the air filter and raises charge temperature — all undesirable at high power, where detonation margins matter.",
+      "whyOthersAreWrong": {
+        "A": "Heat exchangers are designed for continuous carb-heat use at moderate power; melting is not the stated limitation.",
+        "B": "Heated air enriches the mixture; it does not weaken it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-092",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A float carburettor is unsuitable for sustained inverted flight or negative-g manoeuvres because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the float and the fuel in the chamber are displaced by the abnormal accelerations, upsetting or stopping the fuel delivery"
+      },
+      {
+        "id": "B",
+        "text": "the venturi reverses the direction of its pressure drop whenever the aircraft is inverted, pushing the fuel back into the chamber"
+      },
+      {
+        "id": "C",
+        "text": "the throttle butterfly is blown fully open by the slipstream as soon as the aircraft passes beyond the vertical in a manoeuvre"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Float carburettor attitude limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Fuel metering depends on a stable float-controlled fuel level; negative g lifts the float and fuel away from their normal positions and the engine cuts.",
+      "whyOthersAreWrong": {
+        "B": "Venturi depression depends on airflow, which continues; it does not reverse with attitude.",
+        "C": "The butterfly is mechanically linked to the throttle lever and is not blown open."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-093",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pressure-injection carburettor differs from a float carburettor mainly in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it meters the fuel by engine oil pressure rather than by airflow, using the oil pump to drive the fuel through the jets"
+      },
+      {
+        "id": "B",
+        "text": "fuel is supplied under pump pressure and metered by diaphragms sensing airflow forces, with no float chamber at all"
+      },
+      {
+        "id": "C",
+        "text": "it uses two venturis and two floats in the same body, giving twice the metering accuracy of a float-type carburettor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Pressure carburettor principle."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure carburettors dispense with the float chamber: fuel under pressure is metered by air and fuel diaphragms responding to impact and venturi pressures.",
+      "whyOthersAreWrong": {
+        "A": "Metering forces come from the airflow (impact and venturi pressures), not from oil pressure.",
+        "C": "Doubling floats and venturis is not the principle of the pressure carburettor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-094",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The economiser (power enrichment) system in a carburettor operates to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "weaken the mixture at high power settings, in order to save fuel during the take-off and the initial climb of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "shut off the fuel supply automatically if the power developed by the engine exceeds its rated maximum limit at any time"
+      },
+      {
+        "id": "C",
+        "text": "enrich the mixture at high power settings, the extra fuel serving partly to cool the engine and prevent detonation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Economiser function."
+      }
+    ],
+    "explanation": {
+      "correct": "At high power an extra-rich mixture is deliberately provided: maximum power plus internal cooling and detonation protection.",
+      "whyOthersAreWrong": {
+        "A": "High power demands enrichment, not weakening; weakening at take-off would risk detonation and overheating.",
+        "B": "The economiser adds fuel; it never shuts fuel off."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-095",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At idling speed, fuel is delivered to a float carburettor engine mainly through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the idle (slow-running) system, discharging at the edge of the nearly closed throttle butterfly where the local suction is high"
+      },
+      {
+        "id": "B",
+        "text": "the accelerator pump, which runs continuously at a low rate whenever the engine is idling and stops when the throttle is opened"
+      },
+      {
+        "id": "C",
+        "text": "the main discharge nozzle in the centre of the venturi, which draws fuel from the float chamber whenever the engine is turning"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Idle system operation."
+      }
+    ],
+    "explanation": {
+      "correct": "At idle, venturi airflow is too weak to draw fuel from the main nozzle; the idle port at the butterfly edge sees strong manifold suction and feeds the engine.",
+      "whyOthersAreWrong": {
+        "B": "The accelerator pump discharges only during throttle movement, not continuously.",
+        "C": "The main nozzle needs substantial airflow through the venturi, which idle does not provide."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-096",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel is found dripping from the carburettor air intake after shutdown. The most likely cause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a blocked idle air bleed, which restricts the idle mixture whenever the engine is running at low speed"
+      },
+      {
+        "id": "B",
+        "text": "a leaking float needle valve, or an incorrect (high) float level, allowing the float chamber to flood"
+      },
+      {
+        "id": "C",
+        "text": "an economiser valve that has stuck in the open position after the last flight at high power settings"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Diagnosis: fuel dripping from carburettor."
+      }
+    ],
+    "explanation": {
+      "correct": "Fuel can only reach the intake by overflowing the float chamber: a needle valve held off its seat by debris or wear, or a high float level, lets fuel flood in.",
+      "whyOthersAreWrong": {
+        "A": "A blocked idle air bleed affects running mixture, not static flooding after shutdown.",
+        "C": "The economiser enriches under airflow at high power; it cannot flood a stopped engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-097",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main air bleed (compensating jet) in a float carburettor is fitted to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bleed air out of the fuel supply line continuously, in order to prevent vapour lock in hot weather on the ground"
+      },
+      {
+        "id": "B",
+        "text": "supply the engine with the extra air that it needs when the throttle is opened fully for take-off and climb power"
+      },
+      {
+        "id": "C",
+        "text": "admit air into the fuel discharge system so the mixture does not grow progressively richer as airflow increases"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Main air bleed purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Without compensation, fuel flow rises faster than airflow and the mixture enriches with speed; the air bleed emulsifies the fuel and flattens the mixture curve.",
+      "whyOthersAreWrong": {
+        "A": "Vapour-lock prevention is a fuel-system layout matter, not the function of the carburettor air bleed.",
+        "B": "Engine air comes through the venturi itself; the bleed is a small calibrated air admission into the fuel well."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-098",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During starting, an engine fitted with a float carburettor backfires through the induction system and fails to start. A probable cause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an excessively rich starting mixture that has flooded the cylinders with fuel, so that combustion takes place in the induction manifold"
+      },
+      {
+        "id": "B",
+        "text": "both magnetos delivering their sparks too late, so that the charge is ignited after the piston has passed bottom dead centre on the stroke"
+      },
+      {
+        "id": "C",
+        "text": "an excessively weak starting mixture (insufficient priming or choke), which burns slowly and is still alight when the inlet valve opens"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Diagnosis: backfiring during starting."
+      }
+    ],
+    "explanation": {
+      "correct": "A weak mixture burns so slowly that combustion is still in progress when the inlet valve opens, igniting the incoming charge back through the induction.",
+      "whyOthersAreWrong": {
+        "A": "A flooded, over-rich engine typically refuses to fire at all and wets the plugs; it does not characteristically backfire through the intake.",
+        "B": "Late sparks retard combustion into the exhaust, giving exhaust bangs rather than induction backfiring, and are not the usual cause."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-099",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Throttle (butterfly) icing differs from venturi/fuel icing in that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "forms on the throttle butterfly and its shaft from moisture in the air at part-throttle settings, without needing fuel evaporation"
+      },
+      {
+        "id": "B",
+        "text": "can only occur when the outside air temperature is already below minus 10 degrees C and the aircraft is flying in cloud at altitude"
+      },
+      {
+        "id": "C",
+        "text": "can only form when fuel evaporates inside the venturi and cools the throttle plate below the freezing point of the moisture in the air"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Throttle icing."
+      }
+    ],
+    "explanation": {
+      "correct": "Ice building on the butterfly at small throttle openings comes from the pressure drop and cooling at the butterfly itself, freezing atmospheric moisture; it does not need fuel evaporation.",
+      "whyOthersAreWrong": {
+        "B": "Like other induction icing it can occur well above freezing in humid air, not only below -10 C.",
+        "C": "Throttle icing is caused by air expansion at the butterfly, independent of fuel evaporation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-100",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.1",
+        "title": "Engine Fuel Systems — Carburettors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before take-off on a humid day at +18 degrees C, the correct use of carburettor heat is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "check its operation during the run-up, then take off with cold air selected unless icing symptoms require otherwise, since heat reduces take-off power"
+      },
+      {
+        "id": "B",
+        "text": "select full carburettor heat for the take-off itself, in order to guarantee that no ice can possibly form in the carburettor during the climb-out"
+      },
+      {
+        "id": "C",
+        "text": "leave the heat selected on continuously from engine start until the top of the climb, in all conditions and regardless of the symptoms shown"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.1 Engine Fuel Systems — Carburettors",
+        "locator": "Appendix I, 16.4.1",
+        "note": "Carburettor heat usage policy."
+      }
+    ],
+    "explanation": {
+      "correct": "Carb heat is checked for function at run-up but normally deselected for take-off because hot air costs power; it is applied when icing is suspected or conditions demand per the flight manual.",
+      "whyOthersAreWrong": {
+        "B": "Full heat on take-off sacrifices power precisely when it is most needed and is not standard practice unless the manual directs it.",
+        "C": "Continuous heat from start to climb is not standard; it is used as required and checked at run-up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

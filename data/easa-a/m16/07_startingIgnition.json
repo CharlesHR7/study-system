@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "EASA-M16-137",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A magneto generates its ignition energy:",
+    "options": [
+      {
+        "id": "A",
+        "text": "independently of the aircraft electrical system, from a rotating magnet inducing current in its primary winding"
+      },
+      {
+        "id": "B",
+        "text": "from the alternator, and only when the engine is running above its normal idling speed on the ground or in flight"
+      },
+      {
+        "id": "C",
+        "text": "from the aircraft battery, stepped up by a coil in the distributor to the voltage needed to jump the plug gaps"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Magneto energy source."
+      }
+    ],
+    "explanation": {
+      "correct": "The magneto is a self-contained generator: the rotating magnet induces primary current whose collapse induces the high-tension spark — no battery is needed.",
+      "whyOthersAreWrong": {
+        "B": "A magneto produces sparks at cranking speed and with the alternator failed; it owes nothing to the alternator.",
+        "C": "Battery-and-coil is automobile-type ignition; aircraft magnetos generate their own energy."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-138",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The high-tension voltage in a magneto is produced when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the contact breaker points close, building up the current in the secondary winding to the value needed for the spark"
+      },
+      {
+        "id": "B",
+        "text": "the distributor rotor comes into line with a segment exactly at top dead centre of the power stroke of that cylinder"
+      },
+      {
+        "id": "C",
+        "text": "the contact breaker points open, collapsing the primary field and inducing a high voltage in the secondary winding"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Magneto spark generation."
+      }
+    ],
+    "explanation": {
+      "correct": "Interrupting the primary current collapses the magnetic field rapidly; that collapse induces the high voltage in the many-turn secondary winding.",
+      "whyOthersAreWrong": {
+        "A": "Closing the points builds primary current; the spark comes at the opening, not the closing.",
+        "B": "The distributor only routes the spark; it does not generate the voltage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-139",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The condenser (capacitor) fitted across the magneto contact points serves to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "prevent arcing at the points as they open and speed the collapse of the primary field, giving a stronger spark"
+      },
+      {
+        "id": "B",
+        "text": "suppress the radio interference that would otherwise be radiated from the ignition harness to the aircraft radios"
+      },
+      {
+        "id": "C",
+        "text": "store the high-tension energy for the next spark in the same way that a battery stores electrical energy for use"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Magneto condenser function."
+      }
+    ],
+    "explanation": {
+      "correct": "By absorbing the primary surge as the points open, the condenser stops point burning and makes the field collapse faster, raising secondary voltage.",
+      "whyOthersAreWrong": {
+        "B": "Radio suppression is done by screening of the harness and magneto, not by the points condenser.",
+        "C": "The condenser works in the low-tension primary circuit; it does not store the spark energy."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-140",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The E-gap (efficiency gap) setting of a magneto refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gap between the electrodes of the spark plug, which is set when the piston of that cylinder is at top dead centre of its compression stroke"
+      },
+      {
+        "id": "B",
+        "text": "the clearance between the distributor rotor and the segments in the distributor block, which must be set whenever the magneto is overhauled"
+      },
+      {
+        "id": "C",
+        "text": "the position of the rotating magnet, a few degrees past its neutral position, at which the points should begin to open for maximum spark energy"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "E-gap definition."
+      }
+    ],
+    "explanation": {
+      "correct": "At the E-gap angle the rate of flux change is greatest, so timing the points to open there gives the strongest spark; internal timing is set to it.",
+      "whyOthersAreWrong": {
+        "A": "Plug gap is a separate setting made on the plug, not the magneto E-gap.",
+        "B": "Rotor-to-segment clearance is an air gap in distribution, not the E-gap definition."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-141",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An impulse coupling fitted to a magneto helps starting by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "snapping the magneto round rapidly at cranking speed to give a strong spark, and retarding that spark to about top dead centre"
+      },
+      {
+        "id": "B",
+        "text": "spinning the starter motor faster at low battery voltage, so that the engine is cranked at a speed high enough for the magnetos"
+      },
+      {
+        "id": "C",
+        "text": "advancing the starting spark well before top dead centre, so that combustion is complete by the time the piston reaches the top"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Impulse coupling function."
+      }
+    ],
+    "explanation": {
+      "correct": "At cranking speed the coupling winds up and releases, whipping the magnet round for a fat spark, delivered retarded so the slow-turning engine is not kicked back.",
+      "whyOthersAreWrong": {
+        "B": "The impulse coupling acts on the magneto drive, not on the starter motor.",
+        "C": "Starting sparks are retarded, not advanced; advance during cranking would cause kick-back."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-142",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A starting vibrator (induction vibrator) system, used with retard-breaker magnetos, provides during starting:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a shower of sparks delivered at the retarded timing position for as long as the engine is being cranked"
+      },
+      {
+        "id": "B",
+        "text": "a single spark delivered at the normal advanced timing position at the moment the starter is first engaged"
+      },
+      {
+        "id": "C",
+        "text": "high-tension current supplied directly from the aircraft battery to the spark plugs, bypassing the magneto"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Starting vibrator / shower of sparks."
+      }
+    ],
+    "explanation": {
+      "correct": "The vibrator interrupts battery current to the retard points, producing a stream of sparks at the retarded setting throughout cranking for reliable starts.",
+      "whyOthersAreWrong": {
+        "B": "It produces many sparks, not one, and at the retarded position.",
+        "C": "The vibrator feeds the magneto primary (low tension side); the magneto still generates the high tension."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-143",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Dual ignition (two magnetos, two plugs per cylinder) is fitted primarily for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "allowing the engine to be run on exactly half of its normal fuel flow, since each system burns half of the charge"
+      },
+      {
+        "id": "B",
+        "text": "doubling the power output of the engine compared with the output it would give with a single ignition system fitted"
+      },
+      {
+        "id": "C",
+        "text": "safety in the event of one system failing, with the secondary benefit of better combustion from two flame fronts"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Dual ignition purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Two independent systems give redundancy, and two flame fronts shorten combustion time, slightly improving power and smoothness.",
+      "whyOthersAreWrong": {
+        "A": "Fuel flow is set by the metering system; dual ignition does not halve it.",
+        "B": "Power gain from the second plug is small; it is nothing like double."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-144",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the magneto check at run-up, an excessive rpm drop on one magneto most likely indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "completely normal operation of the engine, provided that it continues to run when both of the magnetos are selected on together"
+      },
+      {
+        "id": "B",
+        "text": "a fault in that ignition system — for example a fouled plug, defective points or incorrect timing — to be investigated before flight"
+      },
+      {
+        "id": "C",
+        "text": "that the other magneto of the pair is timed too far advanced, and that its timing must be retarded before the aircraft flies again"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Magneto check: excessive drop."
+      }
+    ],
+    "explanation": {
+      "correct": "Each magneto alone must run the engine within the specified drop; an excessive drop means one system is not delivering proper sparks to all cylinders.",
+      "whyOthersAreWrong": {
+        "A": "An out-of-limits drop is a defect, not acceptable normal operation.",
+        "C": "The drop tests the selected magneto's own health; it is not caused by the other magneto's timing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-145",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a magneto check there is NO rpm drop at all when one magneto is selected. This is dangerous because it suggests:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the tachometer has failed completely and must be replaced before the aircraft can be flown again on any further flights at all"
+      },
+      {
+        "id": "B",
+        "text": "the other magneto's switch/P-lead circuit is open, so that magneto is live and cannot be switched off by the ignition switch"
+      },
+      {
+        "id": "C",
+        "text": "the magneto that has been selected is producing an extra-strong spark, which holds the rpm up at exactly its previous value"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Magneto check: no drop — live magneto."
+      }
+    ],
+    "explanation": {
+      "correct": "If switching a magneto 'off' produces no drop, its earthing (P-lead) path is broken: the magneto stays live — a hazard for anyone moving the propeller.",
+      "whyOthersAreWrong": {
+        "A": "The tachometer is reading (it showed the other checks); the defect is in the magneto earthing circuit.",
+        "C": "Spark strength does not abolish the drop; a healthy single-magneto run always drops rpm somewhat."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-146",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The P-lead of a magneto is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the high-tension lead that runs from the distributor of the magneto to the spark plug of the number-one cylinder of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the wire that earths the primary circuit to switch the magneto off; if it becomes disconnected, the magneto is permanently live"
+      },
+      {
+        "id": "C",
+        "text": "the lead that supplies battery power to the magneto so that it can begin to generate its spark when the engine is being started"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "P-lead function and hazard."
+      }
+    ],
+    "explanation": {
+      "correct": "Grounding the primary through the P-lead and ignition switch stops spark production; a broken P-lead leaves the magneto able to fire whenever the propeller moves.",
+      "whyOthersAreWrong": {
+        "A": "High-tension leads run from the distributor to the plugs; the P-lead is a low-tension wire.",
+        "C": "A magneto needs no battery supply; the P-lead switches it off by earthing, not by powering it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-147",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Magneto ignition timing is normally set so the spark occurs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "after top dead centre on the power stroke, so that the piston is pushed down the bore more gently and the engine runs more smoothly"
+      },
+      {
+        "id": "B",
+        "text": "before top dead centre on the compression stroke (about 20-25 degrees BTDC as specified), so that peak pressure arrives just after TDC"
+      },
+      {
+        "id": "C",
+        "text": "exactly at top dead centre at every engine speed and load, so that the pressure peak always coincides with the top of the stroke"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Ignition timing advance."
+      }
+    ],
+    "explanation": {
+      "correct": "Combustion takes time; firing before TDC times the pressure peak to just after TDC for maximum useful work.",
+      "whyOthersAreWrong": {
+        "A": "Firing after TDC wastes much of the expansion and overheats the exhaust.",
+        "C": "TDC timing would put the pressure peak too late and lose power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-148",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If magneto timing drifts so the spark occurs too early (over-advanced), the likely effects are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rough running, overheating and detonation, together with a risk of violent kick-back during starting"
+      },
+      {
+        "id": "B",
+        "text": "a cooler-running engine with slightly reduced power and an increased tendency to foul its spark plugs"
+      },
+      {
+        "id": "C",
+        "text": "fouling of the spark plugs with soft lead deposits whenever the engine is run at cruising power settings"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Over-advanced timing effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Excess advance raises peak pressures and temperatures before TDC, promoting detonation and, at cranking, violent kick-back.",
+      "whyOthersAreWrong": {
+        "B": "Over-advance heats and stresses the engine; it does not cool it.",
+        "C": "Plug fouling is a deposit problem of rich running/low temperatures, not of advanced timing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-149",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Spark plug 'heat range' describes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the range of outside air temperatures, from winter to summer, within which the plug is approved to be used in a particular engine"
+      },
+      {
+        "id": "B",
+        "text": "the temperature of the spark that is produced between the electrodes of the plug when the magneto delivers its high-tension pulse"
+      },
+      {
+        "id": "C",
+        "text": "how effectively the plug conducts heat away from its firing end: 'hot' plugs retain heat at the nose, 'cold' plugs dissipate it faster"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Spark plug heat range."
+      }
+    ],
+    "explanation": {
+      "correct": "Heat range is about the plug's own thermal path: cold plugs suit hot, high-power engines; hot plugs suit cooler engines to burn off deposits.",
+      "whyOthersAreWrong": {
+        "A": "Ambient temperature range is not the meaning of plug heat range.",
+        "B": "Spark temperature is not what heat range measures."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-150",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fitting a plug of too 'cold' a heat range in an engine typically results in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pre-ignition started by the overheated electrodes of the plug, causing the charge to fire before the spark"
+      },
+      {
+        "id": "B",
+        "text": "melting of the centre electrode of the plug when the engine is run for long periods at cruising power"
+      },
+      {
+        "id": "C",
+        "text": "fouling of the plug by oil and carbon, because its nose never becomes hot enough to burn the deposits off"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Wrong plug heat range: too cold."
+      }
+    ],
+    "explanation": {
+      "correct": "A too-cold plug runs below its self-cleaning temperature and fouls; a too-hot plug is the one that risks pre-ignition and electrode damage.",
+      "whyOthersAreWrong": {
+        "A": "Pre-ignition comes from an overheated (too hot range) plug, the opposite error.",
+        "B": "Electrode melting is associated with too hot a plug or detonation, not a cold plug."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-151",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Lead fouling of spark plugs is most associated with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the use of unleaded fuel in a high-compression engine, which deposits the lead that the fuel contains onto the plugs in a short time"
+      },
+      {
+        "id": "B",
+        "text": "high-power operation of the engine with a weak mixture, at temperatures high enough to melt the lead compounds onto the plug electrodes"
+      },
+      {
+        "id": "C",
+        "text": "prolonged low-power, rich running on leaded fuel, at temperatures where lead compounds deposit on the plug instead of being scavenged"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Lead fouling."
+      }
+    ],
+    "explanation": {
+      "correct": "At low temperatures lead compounds from the fuel's anti-knock additive are not scavenged and coat the plug, causing misfiring.",
+      "whyOthersAreWrong": {
+        "A": "Unleaded fuel contains no lead to deposit; fouling described here is a leaded-fuel phenomenon.",
+        "B": "High power and weak mixture run plugs hot and clean, the opposite of fouling conditions."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-152",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The spark plug gap tends to increase in service because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the electrodes expand permanently by a small amount with every heat cycle of the engine"
+      },
+      {
+        "id": "B",
+        "text": "carbon builds up between the electrodes and gradually pushes them apart as it hardens"
+      },
+      {
+        "id": "C",
+        "text": "each spark erodes a minute amount of material from the electrodes of the plug"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Plug gap growth in service."
+      }
+    ],
+    "explanation": {
+      "correct": "Spark erosion slowly wears the electrodes away, widening the gap and raising the voltage needed to fire the plug.",
+      "whyOthersAreWrong": {
+        "A": "Electrodes do not grow permanently longer with heat cycles.",
+        "B": "Carbon bridges or fouls a gap; it does not mechanically force the electrodes apart."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-153",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ignition harnesses on aircraft engines are screened (shielded) primarily to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "protect the insulation of the leads from contamination by the oil used in the engine"
+      },
+      {
+        "id": "B",
+        "text": "keep the high-tension leads cool as they run through the hot environment of the engine bay"
+      },
+      {
+        "id": "C",
+        "text": "prevent the ignition pulses from causing interference to the aircraft's radio equipment"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Harness screening."
+      }
+    ],
+    "explanation": {
+      "correct": "Metal braiding around the leads and magneto screening contain the electromagnetic interference that ignition pulses would otherwise radiate into radio equipment.",
+      "whyOthersAreWrong": {
+        "A": "Oil protection is incidental; the braid's purpose is interference suppression.",
+        "B": "Screening is electrical, not thermal protection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-154",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A low-tension ignition system differs from a high-tension system in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the energy of its spark is much lower, so that it can only be used on the smallest engines fitted to light training aircraft"
+      },
+      {
+        "id": "B",
+        "text": "it uses no distributor and no timing unit of any kind, the sparks being produced at random by the coils at the spark plugs"
+      },
+      {
+        "id": "C",
+        "text": "low voltage is distributed to individual coils at or near the plugs, where the high tension is generated locally for each plug"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Low- versus high-tension ignition."
+      }
+    ],
+    "explanation": {
+      "correct": "Low-tension systems carry low voltage around the engine and step it up in a coil at each plug, shortening high-tension runs; high-tension systems distribute the full spark voltage from one coil/magneto.",
+      "whyOthersAreWrong": {
+        "A": "'Low tension' refers to the distributed voltage, not to weak sparks or small engines.",
+        "B": "Timing and distribution are still required in a low-tension system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-155",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Diesel (compression-ignition) aircraft engines use glow plugs (a pre-heat system) to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pre-heat the engine oil in the sump before a cold start, so that the oil can circulate freely as soon as the engine begins to turn over"
+      },
+      {
+        "id": "B",
+        "text": "heat the air in the combustion chamber before and during starting, assisting ignition of the injected fuel when the engine is cold"
+      },
+      {
+        "id": "C",
+        "text": "ignite the fuel during normal running of the engine, in the same way that spark plugs ignite the charge in a petrol engine installation"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Glow plug / pre-heat function."
+      }
+    ],
+    "explanation": {
+      "correct": "Glow plugs raise chamber temperature for cold starting; once running, compression heat alone sustains ignition.",
+      "whyOthersAreWrong": {
+        "A": "Glow plugs are in the combustion chamber and heat its air, not the oil.",
+        "C": "In running, ignition is by compression heat; glow plugs are a starting aid only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-156",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An electric starter motor that only 'clicks' without cranking the engine most likely suffers from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "magnetos that have been timed too far advanced, preventing the engine from being turned by the starter"
+      },
+      {
+        "id": "B",
+        "text": "an impulse coupling on the magneto that has failed to engage, locking the drive of the starter motor solid"
+      },
+      {
+        "id": "C",
+        "text": "a discharged battery, poor electrical connections, or a faulty starter solenoid/contactor in the circuit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Diagnosis: starter clicks, no crank."
+      }
+    ],
+    "explanation": {
+      "correct": "A click with no crank points at the electrical supply path — battery charge, terminals or the contactor — before the motor itself.",
+      "whyOthersAreWrong": {
+        "A": "Ignition timing cannot prevent the starter from turning the engine.",
+        "B": "The impulse coupling is on the magneto; it does not stop the starter cranking."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-157",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Starter motors have duty limits (crank periods with cooling intervals) because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "prolonged cranking overheats the starter windings and can damage both the motor and the aircraft battery"
+      },
+      {
+        "id": "B",
+        "text": "the magnetos of the engine require regular rest periods between starts in order to remagnetise their rotating magnets"
+      },
+      {
+        "id": "C",
+        "text": "the starter gear would otherwise remain meshed permanently with the flywheel ring gear after the engine starts"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Starter duty limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Starters are intermittent-duty machines: long cranks overheat them, so manufacturers limit crank time and require cooling pauses.",
+      "whyOthersAreWrong": {
+        "B": "Magnetos have no rest requirement; the limit protects the starter and battery.",
+        "C": "The starter drive disengages automatically when the engine starts; it does not stay meshed from long cranking."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-158",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The starter drive engages the crankshaft through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a friction belt between the starter and the crankshaft pulley, which slips harmlessly as soon as the engine begins to fire on its own power"
+      },
+      {
+        "id": "B",
+        "text": "a pinion engaging the starter ring gear, with an overrunning arrangement that disengages the drive once the engine runs faster than the starter"
+      },
+      {
+        "id": "C",
+        "text": "the input shaft of the propeller reduction gearbox, through which all of the starter's torque is transmitted to the crankshaft of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Starter engagement and disengagement."
+      }
+    ],
+    "explanation": {
+      "correct": "The starter pinion drives the ring gear; when the engine fires and outruns the starter, the overrunning device frees the drive to protect the starter.",
+      "whyOthersAreWrong": {
+        "A": "Aircraft starters do not use slipping friction belts for engagement.",
+        "C": "The starter drives the crankshaft ring gear directly, not through the reduction gearbox input."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-159",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An inertia starter stores its cranking energy in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a powerful wound spring that is released electrically by the starter switch when the engine is started"
+      },
+      {
+        "id": "B",
+        "text": "a flywheel that is spun up by hand or by an electric motor, and is then engaged to the crankshaft"
+      },
+      {
+        "id": "C",
+        "text": "a bottle of compressed air that is charged before starting and discharged through the starter motor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Inertia starter."
+      }
+    ],
+    "explanation": {
+      "correct": "Inertia starters accelerate a flywheel to high speed; engaging it transfers that stored kinetic energy to crank the engine.",
+      "whyOthersAreWrong": {
+        "A": "A spring starter exists on some small engines but is not the inertia type.",
+        "C": "Compressed air describes an air starter, a different system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-160",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before hand-swinging a propeller to start an engine, the essential safety precautions include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "treating the propeller as live at all times, confirming brakes on, wheels chocked and throttle set, with a competent person at the controls and clear communication of switch positions"
+      },
+      {
+        "id": "B",
+        "text": "removing all of the spark plugs from the engine so that the propeller can be turned easily by hand without compression resistance during the start, refitting them only after the engine has been swung"
+      },
+      {
+        "id": "C",
+        "text": "selecting both magnetos to off and keeping them off throughout the whole start, so that there is no possibility of the engine firing while it is swung"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Hand-swinging safety."
+      }
+    ],
+    "explanation": {
+      "correct": "Hand-swinging demands full live-propeller discipline: aircraft secured, switches called and confirmed, and the swinger positioned to swing clear.",
+      "whyOthersAreWrong": {
+        "B": "Removing plugs is a maintenance task (e.g. for timing), not a starting preparation.",
+        "C": "The magnetos must be ON for the engine to start; the danger is managed by procedure and communication, not by keeping them off."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-161",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A magneto removed from an engine and turned by hand on the bench produces no spark. Before condemning it, a basic check is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft battery is fully charged, since a magneto requires battery voltage before it can generate any spark at all on the bench"
+      },
+      {
+        "id": "B",
+        "text": "the spark plugs fitted in the engine are brand new, since a magneto on the bench cannot produce a spark unless new plugs are connected"
+      },
+      {
+        "id": "C",
+        "text": "the contact points are clean, correctly gapped and actually opening, and that the internal timing (E-gap) of the magneto is correct"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Magneto bench fault-finding."
+      }
+    ],
+    "explanation": {
+      "correct": "Most no-spark faults trace to points condition/gap or internal timing; these are checked first on the bench.",
+      "whyOthersAreWrong": {
+        "A": "A magneto generates its own energy; battery charge is irrelevant to its bench performance.",
+        "B": "Engine plugs are not part of a bench test with a test gap/load."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-162",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of the retard (late) spark provided during starting is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the power developed by the engine during the take-off roll, by giving a second spark at a later point in the power stroke"
+      },
+      {
+        "id": "B",
+        "text": "ensure that combustion pressure peaks after top dead centre while the engine turns slowly, preventing kick-back against the starter"
+      },
+      {
+        "id": "C",
+        "text": "keep the engine running in flight if the main contact breaker points of the magneto fail while the aircraft is airborne"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Retard spark purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "At cranking speed combustion is slow relative to piston motion, so the spark is retarded to about TDC; an advanced spark would fire against the rising piston and kick back.",
+      "whyOthersAreWrong": {
+        "A": "The retard spark exists only during starting; take-off uses normal advanced timing.",
+        "C": "The retard breaker is a starting device, not an in-flight back-up for the main points."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-163",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Spark plugs are rotated (moved to different cylinders) at servicing intervals because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rotating the plugs changes the firing order of the engine to a new sequence, which distributes the work of the cylinders more evenly over time"
+      },
+      {
+        "id": "B",
+        "text": "every cylinder must periodically receive a plug that has never fired before, in order to keep the combustion in that cylinder burning correctly"
+      },
+      {
+        "id": "C",
+        "text": "plugs wear at different rates in different positions (magneto polarity and lead effects), so rotation evens out the wear and fouling of the set"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Spark plug rotation."
+      }
+    ],
+    "explanation": {
+      "correct": "Systematic rotation between positions balances the uneven erosion and fouling patterns, extending plug set life.",
+      "whyOthersAreWrong": {
+        "A": "Moving plugs does not alter the firing order, which is fixed by the harness and distributor.",
+        "B": "Used plugs are cleaned, tested and regapped for reuse; newness is not required."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-164",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.5",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine that 'kicks back' violently against the starter during cranking most likely has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a starting spark occurring too far before top dead centre — for example a failed impulse coupling or magneto timing that is over-advanced"
+      },
+      {
+        "id": "B",
+        "text": "a starter motor that is turning the engine over too fast, so that the pistons cannot keep up with the sparks delivered by the magnetos"
+      },
+      {
+        "id": "C",
+        "text": "spark plugs whose electrode gaps have worn slightly wide in service, causing the sparks to occur earlier than the timing marks indicate"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.5 Starting and Ignition Systems",
+        "locator": "Appendix I, 16.5",
+        "note": "Diagnosis: kick-back on starting."
+      }
+    ],
+    "explanation": {
+      "correct": "Kick-back means combustion pressure rises while the piston is still rising during cranking: the start spark is too early, classically from a failed impulse coupling or wrong timing.",
+      "whyOthersAreWrong": {
+        "B": "Excess cranking speed does not cause kick-back; the starter cannot out-turn combustion.",
+        "C": "Worn plug gaps weaken sparks; they do not advance the timing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

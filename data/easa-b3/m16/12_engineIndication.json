@@ -1,0 +1,614 @@
+[
+  {
+    "id": "EASA-M16-241",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The manifold pressure gauge indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure of the fuel delivered by the pumps to the carburettor or to the fuel injectors"
+      },
+      {
+        "id": "B",
+        "text": "the absolute pressure of the charge in the induction manifold, usually in inches of mercury"
+      },
+      {
+        "id": "C",
+        "text": "the difference in pressure between the induction manifold and the outside air surrounding it"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Manifold pressure indication."
+      }
+    ],
+    "explanation": {
+      "correct": "MAP is an absolute pressure: at rest with the engine stopped it reads ambient pressure, and power is set by MAP together with rpm.",
+      "whyOthersAreWrong": {
+        "A": "Fuel pressure has its own gauge and system.",
+        "C": "It is not a differential gauge; its reading is absolute, referenced to a vacuum."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-242",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With the engine stopped, a serviceable manifold pressure gauge should read:",
+    "options": [
+      {
+        "id": "A",
+        "text": "zero inches of mercury, in all conditions and at all aerodrome elevations"
+      },
+      {
+        "id": "B",
+        "text": "the value that has been set on the subscale window of the aircraft altimeter"
+      },
+      {
+        "id": "C",
+        "text": "the local atmospheric pressure at the aerodrome (the station pressure)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "MAP gauge at rest."
+      }
+    ],
+    "explanation": {
+      "correct": "An absolute gauge at rest shows ambient pressure — a useful pre-flight check against the known field pressure.",
+      "whyOthersAreWrong": {
+        "A": "Zero would indicate a perfect vacuum; the manifold contains air at ambient pressure.",
+        "B": "The altimeter subscale is a sea-level reference, not the station pressure the gauge senses."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-243",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cylinder head temperature is measured by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a thermocouple (bayonet or gasket type) fitted to the cylinder head, usually on the hottest cylinder as determined by the manufacturer"
+      },
+      {
+        "id": "B",
+        "text": "an exhaust gas probe clamped to the outside of the head casting, which infers the head temperature from the temperature of the exhaust"
+      },
+      {
+        "id": "C",
+        "text": "a resistance bulb immersed in the flow of cooling air as it passes through the fins of the cylinder, close to the head of that cylinder"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "CHT measurement."
+      }
+    ],
+    "explanation": {
+      "correct": "CHT uses a thermocouple junction at the head; installations sense the cylinder expected to run hottest.",
+      "whyOthersAreWrong": {
+        "B": "An exhaust probe measures EGT in the exhaust pipe, not head temperature.",
+        "C": "Cooling-air temperature is not CHT; the sensor must be on the head itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-244",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Exhaust gas temperature indication is used in operation mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "set the rpm of the propeller during the cruise, the pilot adjusting the propeller control until the EGT is correct"
+      },
+      {
+        "id": "B",
+        "text": "measure the temperature of the cylinder head directly, the EGT probe being fitted in the head of the hottest cylinder"
+      },
+      {
+        "id": "C",
+        "text": "provide a reference for leaning the mixture (peak EGT), and to warn of abnormal combustion or of exhaust problems"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "EGT indication use."
+      }
+    ],
+    "explanation": {
+      "correct": "EGT responds almost instantly to mixture changes, making it the standard leaning reference; sudden anomalies warn of valve or ignition trouble.",
+      "whyOthersAreWrong": {
+        "A": "Rpm is set and read on the tachometer, not from EGT.",
+        "B": "EGT is measured in the exhaust stream and is far hotter than, and different from, CHT."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-245",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A sudden drop of one cylinder's EGT in flight, with roughness, most likely indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a failure of the electrical power supply to the EGT gauge, which has caused the indication of that cylinder to fall to zero"
+      },
+      {
+        "id": "B",
+        "text": "that cylinder has stopped firing or has lost its fuel supply — for example an ignition or injector fault on that cylinder"
+      },
+      {
+        "id": "C",
+        "text": "the whole engine has been over-leaned evenly by the pilot, so that every cylinder has been affected in exactly the same way"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Single-cylinder EGT drop."
+      }
+    ],
+    "explanation": {
+      "correct": "One cylinder going cold singles out that cylinder's spark or fuel; the rest keep working.",
+      "whyOthersAreWrong": {
+        "A": "A power supply failure would kill the whole indication, not one channel.",
+        "C": "Even over-leaning moves all cylinders' EGT together, not one alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-246",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil pressure indication on most piston engines comes from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a float in the oil tank that measures the head of oil above the pump and converts it into a pressure reading on the gauge"
+      },
+      {
+        "id": "B",
+        "text": "a pressure sender (Bourdon tube or electrical transmitter) sensing the gallery pressure downstream of the oil pump"
+      },
+      {
+        "id": "C",
+        "text": "the oil temperature bulb, the pressure being computed from the viscosity of the oil at the temperature shown on the gauge"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Oil pressure sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "The gauge reads the pressure the pump delivers to the gallery — the vital sign of the lubrication system.",
+      "whyOthersAreWrong": {
+        "A": "A tank float measures quantity, not pressure.",
+        "C": "Temperature and pressure are sensed separately; one is not computed from the other."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-247",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine tachometer on a piston engine may be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a manifold vacuum instrument whose dial is calibrated in rpm, driven by the depression in the induction manifold of the running engine"
+      },
+      {
+        "id": "B",
+        "text": "driven only from the propeller shaft downstream of the reduction gearbox, reading propeller rpm on all types of engine without any exception"
+      },
+      {
+        "id": "C",
+        "text": "mechanical (flexible drive), electric (tachogenerator) or electronic (counting ignition or sensor pulses), in each case indicating crankshaft rpm"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Tachometer types."
+      }
+    ],
+    "explanation": {
+      "correct": "All three drive methods exist; what they indicate is engine (crankshaft) rpm unless a specific installation is placarded otherwise.",
+      "whyOthersAreWrong": {
+        "A": "Vacuum gauges measure pressure; they are not tachometers.",
+        "B": "Direct-drive engines have no separate propeller shaft speed; the tachometer standard is crankshaft rpm."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-248",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel pressure indication is most critical on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "all engines equally and in the same way, since every piston engine uses an identical fuel system with the same pressures throughout"
+      },
+      {
+        "id": "B",
+        "text": "fuel-injected engines, where the pressure drives the metering; carburetted engines with gravity feed may have no fuel pressure gauge at all"
+      },
+      {
+        "id": "C",
+        "text": "carburetted engines only, because fuel-injected engines operate without any fuel pressure in their systems at any time"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Fuel pressure indication importance."
+      }
+    ],
+    "explanation": {
+      "correct": "Injection metering depends on maintained fuel pressure, so it is gauged and limited; gravity-fed carburettor systems often manage without a gauge.",
+      "whyOthersAreWrong": {
+        "A": "Systems differ fundamentally; pressure indication needs differ with them.",
+        "C": "Injected engines run at substantial fuel pressure — the opposite of this claim."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-249",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Coolant temperature indication on a liquid-cooled engine is taken:",
+    "options": [
+      {
+        "id": "A",
+        "text": "from the sender of the oil temperature gauge, since the temperatures of the oil and of the coolant are always equal in these engines"
+      },
+      {
+        "id": "B",
+        "text": "in the bottom tank of the radiator, after the coolant has been cooled, so that the reading shows the temperature entering the engine"
+      },
+      {
+        "id": "C",
+        "text": "at the coolant outlet from the engine — the hottest point before the radiator — showing the temperature of coolant leaving the cylinders"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Coolant temperature sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "Sensing at the engine outlet shows the highest coolant temperature — the figure the limits apply to.",
+      "whyOthersAreWrong": {
+        "A": "Coolant and oil temperatures differ and are sensed separately.",
+        "B": "Radiator outlet coolant is already cooled and would understate engine temperature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-250",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'fuel flow' reading on an injected engine that suddenly falls to zero while the engine keeps running normally suggests:",
+    "options": [
+      {
+        "id": "A",
+        "text": "that the engine has changed over automatically to carburettor metering, which does not require the flow gauge to show a reading"
+      },
+      {
+        "id": "B",
+        "text": "that the fuel tanks of the aircraft have just become completely empty, the engine continuing to run on the fuel in its exhaust system"
+      },
+      {
+        "id": "C",
+        "text": "a failure of the indication itself (sender or gauge), since a true zero fuel flow would stop the engine from running at once"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Fuel flow indication failure reasoning."
+      }
+    ],
+    "explanation": {
+      "correct": "The engine cannot run without fuel flow; continued normal running proves the indication, not the supply, has failed.",
+      "whyOthersAreWrong": {
+        "A": "Injected engines have no carburettor to switch to.",
+        "B": "Empty tanks would stop the engine, which contradicts its normal running."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-251",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Green, amber and red markings on engine instruments indicate:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the normal operating range, the caution or time-limited ranges, and the never-exceed limits, respectively, as given in the manuals"
+      },
+      {
+        "id": "B",
+        "text": "ranges that the pilot is permitted to adjust in flight to suit the conditions of the day, using the knobs provided on each instrument"
+      },
+      {
+        "id": "C",
+        "text": "merely a decoration that is chosen by the manufacturer of the instrument to make the dial of the gauge easier to read in flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Instrument markings."
+      }
+    ],
+    "explanation": {
+      "correct": "Instrument markings encode the certified limits: green normal, amber caution, red line maximum/minimum never to be exceeded.",
+      "whyOthersAreWrong": {
+        "B": "Limits are fixed by the manuals; pilots observe, not adjust, them.",
+        "C": "Markings are certification data, not decoration."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-252",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.10",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Comparing rpm and manifold pressure together tells the pilot:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the power being developed by the engine, since power is a function of both the engine speed and the charge pressure"
+      },
+      {
+        "id": "B",
+        "text": "the state of the fuel remaining in the tanks of the aircraft, which is computed from the two readings by the pilot"
+      },
+      {
+        "id": "C",
+        "text": "the temperature of the outside air at the altitude at which the aircraft is flying at the time the readings are taken"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.10 Engine Indication Systems",
+        "locator": "Appendix I, 16.10",
+        "note": "Power from rpm and MAP."
+      }
+    ],
+    "explanation": {
+      "correct": "Power setting tables are built on rpm/MAP combinations; neither alone defines power for a variable-pitch installation.",
+      "whyOthersAreWrong": {
+        "B": "Fuel state comes from quantity gauges and flow/totaliser data.",
+        "C": "OAT has its own gauge and probe."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

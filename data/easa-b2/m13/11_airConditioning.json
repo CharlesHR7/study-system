@@ -1,0 +1,1766 @@
+[
+ {
+  "id": "EASA-M13-377",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin pressurisation is controlled in flight principally by",
+  "options": [
+   {
+    "id": "A",
+    "text": "varying the speed of the cabin compressors that pump air into the cabin from the outside atmosphere, independently of any selection made by the crew"
+   },
+   {
+    "id": "B",
+    "text": "modulating the outflow valve(s) to control the rate at which air leaves the cabin, while conditioned air flows in at a roughly constant rate"
+   },
+   {
+    "id": "C",
+    "text": "opening and closing the passenger doors' seals in flight to leak air at the required rate"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Pressurisation control principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Inflow from the packs is broadly constant; the pressurisation controller schedules cabin altitude by positioning the outflow valve — the controlled leak.",
+   "whyOthersAreWrong": {
+    "A": "Modern jets have no mechanical cabin compressors pumping in outside air; supply is bleed air through the packs.",
+    "C": "Door seals are not a control element of the pressurisation system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-378",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin altitude is scheduled by the pressurisation controller as a function of",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aeroplane's altitude (and the landing field elevation), so that differential pressure stays within limits while cabin altitude is kept as low as possible"
+   },
+   {
+    "id": "B",
+    "text": "the number of passengers on board, because more passengers use more oxygen from the cabin air, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "C",
+    "text": "the outside air temperature only, because pressure has no effect on the cabin schedule"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Cabin altitude schedule."
+   }
+  ],
+  "explanation": {
+   "correct": "The controller's schedule trades cabin altitude against the maximum differential pressure of the fuselage, using cruise altitude and destination elevation.",
+   "whyOthersAreWrong": {
+    "B": "Passenger count does not enter the pressurisation schedule.",
+    "C": "Temperature is not the scheduling variable; altitude and field elevation are."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-379",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Maximum differential pressure of the fuselage is the limit on",
+  "options": [
+   {
+    "id": "A",
+    "text": "the difference between the two outflow valves' positions during normal operation in flight, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "the pressure difference between the forward and aft ends of the cabin in a climb"
+   },
+   {
+    "id": "C",
+    "text": "the difference between cabin pressure and ambient pressure, protected by the positive pressure relief (safety) valves"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Differential pressure limit."
+   }
+  ],
+  "explanation": {
+   "correct": "ΔP is a structural limit of the pressure hull; safety valves open if the controller fails and ΔP approaches the maximum.",
+   "whyOthersAreWrong": {
+    "A": "Outflow valve position difference is not a structural pressure limit.",
+    "B": "The cabin is one pressure vessel; a fore-aft pressure difference is not the ΔP limit."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-380",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If both outflow valve channels fail in the closed direction in flight, the protection against over-pressurisation is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the positive pressure relief valves, which open mechanically at the set differential pressure"
+   },
+   {
+    "id": "B",
+    "text": "the passenger oxygen masks, which drop to give the passengers extra oxygen automatically"
+   },
+   {
+    "id": "C",
+    "text": "the packs, which shut down automatically because their flow sensors detect the closed valves, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Over-pressurisation protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Independent pneumatic/mechanical safety valves protect the hull against excessive ΔP regardless of the electronic controller's state.",
+   "whyOthersAreWrong": {
+    "B": "Oxygen masks protect against low cabin pressure, not over-pressurisation.",
+    "C": "Pack flow does not sense outflow valve position as a protection against ΔP."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-381",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Negative differential pressure (outside pressure greater than cabin pressure) is prevented by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the outflow valves, which are designed to be blown open by any excess cabin pressure"
+   },
+   {
+    "id": "B",
+    "text": "the fuselage skin, which is strong enough inwards to need no relief protection at all, throughout all phases of flight, regardless of the configuration selected"
+   },
+   {
+    "id": "C",
+    "text": "negative relief valves (vacuum relief) that open to admit air if ambient pressure exceeds cabin pressure, e.g. in a rapid descent"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Negative pressure relief."
+   }
+  ],
+  "explanation": {
+   "correct": "In a fast descent with a low cabin altitude, ambient pressure can exceed cabin pressure; negative relief valves protect the hull from inward crushing loads.",
+   "whyOthersAreWrong": {
+    "A": "Outflow valves control outflow; they are not the negative relief device.",
+    "B": "Pressure hulls are much weaker against inward (negative) ΔP, which is why relief is fitted."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-382",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During the take-off roll, the pressurisation system typically",
+  "options": [
+   {
+    "id": "A",
+    "text": "depressurises the cabin completely so that the wheels can leave the ground without pressure loads, whenever the system is powered and operating"
+   },
+   {
+    "id": "B",
+    "text": "pre-pressurises the cabin slightly (a small positive ΔP) so that the transition at lift-off is smooth"
+   },
+   {
+    "id": "C",
+    "text": "holds the cabin at the destination elevation from the moment the doors are closed"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Pre-pressurisation at take-off."
+   }
+  ],
+  "explanation": {
+   "correct": "A small pre-pressurisation (e.g. about 0.1 psi) avoids a pressure bump at rotation/lift-off and proves the system is working.",
+   "whyOthersAreWrong": {
+    "A": "The cabin is not depressurised for take-off; pressurisation begins at lift-off from the pre-pressurised state.",
+    "C": "Destination elevation is the end-of-flight target, reached progressively, not from door closure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-383",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin rate of climb (rate of change of cabin altitude) is limited in normal operation mainly for",
+  "options": [
+   {
+    "id": "A",
+    "text": "structural reasons, because the fuselage cannot withstand any rate of pressure change at all"
+   },
+   {
+    "id": "B",
+    "text": "fuel economy, because a fast cabin rate uses more bleed air from the engines in cruise"
+   },
+   {
+    "id": "C",
+    "text": "passenger and crew comfort (ear pressure equalisation), typically to a few hundred feet per minute equivalent"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Cabin rate limit purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin rate limits (often about 300–500 fpm climb, less in descent) are comfort limits; the structure tolerates far faster changes (as in an emergency descent case).",
+   "whyOthersAreWrong": {
+    "A": "The hull withstands rapid changes (decompression case); the normal rate limit is physiological comfort.",
+    "B": "Cabin rate has no meaningful bleed/fuel effect of this kind."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-384",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A cabin altitude warning is given when cabin altitude exceeds approximately",
+  "options": [
+   {
+    "id": "A",
+    "text": "25,000 ft, because passengers are unaffected by cabin altitude below that height"
+   },
+   {
+    "id": "B",
+    "text": "10,000 ft, alerting the crew to don oxygen and descend (masks deploy automatically at about 14,000 ft cabin altitude)"
+   },
+   {
+    "id": "C",
+    "text": "the aeroplane's cruising level, whatever cabin altitude corresponds to it on the day, without any action being required from the crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Cabin altitude warning."
+   }
+  ],
+  "explanation": {
+   "correct": "The 10,000 ft cabin altitude warning (horn/light/ECAM) is the trigger for the memory items; automatic mask presentation follows at about 14,000 ft cabin altitude.",
+   "whyOthersAreWrong": {
+    "A": "Physiological effects begin far below 25,000 ft cabin altitude; the warning is at about 10,000 ft.",
+    "C": "The warning is on cabin altitude itself, not on the aeroplane's flight level."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-385",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In manual pressurisation mode, the crew controls",
+  "options": [
+   {
+    "id": "A",
+    "text": "the outflow valve position directly with a manual selector, monitoring cabin altitude and differential pressure themselves"
+   },
+   {
+    "id": "B",
+    "text": "the pack flow rate, leaving the outflow valve fully closed for the whole flight"
+   },
+   {
+    "id": "C",
+    "text": "the landing gear position, which is linked to the outflow valve on most aeroplanes, at any altitude within the aeroplane's operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Manual pressurisation control."
+   }
+  ],
+  "explanation": {
+   "correct": "Manual mode removes the automatic schedule; the crew drives the valve and must monitor the cabin VSI, cabin altimeter and ΔP gauge.",
+   "whyOthersAreWrong": {
+    "B": "The valve is the control in manual mode; leaving it closed would over-pressurise the cabin.",
+    "C": "No link between gear selection and pressurisation control exists."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-386",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(a)",
+    "title": "Air conditioning and cabin pressurisation — Pressurisation"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pressurisation controller receives landing elevation information from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel quantity system, which knows the destination from the fuel planning entries, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "the FMS (flight plan destination) or a manual landing elevation selector, so the cabin can be at field pressure at touchdown"
+   },
+   {
+    "id": "C",
+    "text": "the transponder code set by ATC for the arrival airport in the descent clearance"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(a) Air conditioning and cabin pressurisation — Pressurisation",
+    "locator": "Appendix I, 13.11(a)",
+    "note": "Landing elevation input."
+   }
+  ],
+  "explanation": {
+   "correct": "Automatic controllers use the FMS destination elevation (with manual override) to schedule the cabin to land depressurised at the correct field pressure.",
+   "whyOthersAreWrong": {
+    "A": "Fuel planning entries do not feed the pressurisation controller.",
+    "C": "The squawk code carries no elevation data to the pressurisation system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-387",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(b)",
+    "title": "Air conditioning and cabin pressurisation — Air supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin air is supplied on most jet transports from",
+  "options": [
+   {
+    "id": "A",
+    "text": "ram air taken directly from the nose intake and ducted unheated into the cabin, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "oxygen generators that release air as a by-product of oxygen production"
+   },
+   {
+    "id": "C",
+    "text": "engine bleed air (and APU bleed on the ground or in flight), conditioned by the air conditioning packs"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(b) Air conditioning and cabin pressurisation — Air supply",
+    "locator": "Appendix I, 13.11(b)",
+    "note": "Cabin air supply source."
+   }
+  ],
+  "explanation": {
+   "correct": "Pneumatic bleed from the engines/APU is the source; packs cool and condition it before distribution.",
+   "whyOthersAreWrong": {
+    "A": "Ram air is an emergency/cooling source (pack heat exchanger and emergency ram air inlet), not the normal cabin supply.",
+    "B": "Oxygen generators supply oxygen to masks, not cabin ventilation air."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-388",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(b)",
+    "title": "Air conditioning and cabin pressurisation — Air supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On the ground with no engine running, cabin air supply is normally provided by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the APU bleed through the packs, or by a ground air conditioning (low pressure) cart connected to the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "the ram air turbine, which is extended whenever the aeroplane is parked at the gate"
+   },
+   {
+    "id": "C",
+    "text": "the batteries, which drive large electric fans as the only source of ground ventilation, during both ground and flight operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(b) Air conditioning and cabin pressurisation — Air supply",
+    "locator": "Appendix I, 13.11(b)",
+    "note": "Ground air supply."
+   }
+  ],
+  "explanation": {
+   "correct": "Ground operation uses APU bleed or a ground conditioned-air unit; the packs then distribute the air.",
+   "whyOthersAreWrong": {
+    "B": "The RAT is an in-flight emergency device, not a ground ventilation source.",
+    "C": "No battery-driven main ventilation fans supply the cabin on the ground."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-389",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(b)",
+    "title": "Air conditioning and cabin pressurisation — Air supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A ground pneumatic (high pressure) air cart connected to the pneumatic manifold can be used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "supply bleed air for air conditioning packs and for engine starting"
+   },
+   {
+    "id": "B",
+    "text": "charge the cabin with oxygen before a high-altitude flight departure"
+   },
+   {
+    "id": "C",
+    "text": "inflate the tyres of the landing gear to their correct service pressure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(b) Air conditioning and cabin pressurisation — Air supply",
+    "locator": "Appendix I, 13.11(b)",
+    "note": "Ground pneumatic cart use."
+   }
+  ],
+  "explanation": {
+   "correct": "HP ground air feeds the bleed manifold: it can run a pack and provide start air — the standard ground pneumatic interface.",
+   "whyOthersAreWrong": {
+    "B": "Ground air carts supply air, not oxygen charging.",
+    "C": "Tyre inflation uses nitrogen/air bottles with regulators, not the pneumatic manifold cart."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-390",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(b)",
+    "title": "Air conditioning and cabin pressurisation — Air supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If bleed air is unavailable from any source in flight, ventilation can be maintained in an emergency on some types by",
+  "options": [
+   {
+    "id": "A",
+    "text": "opening a passenger door slightly in flight to let fresh air enter the cabin"
+   },
+   {
+    "id": "B",
+    "text": "the ram air inlet, which admits outside air directly to the distribution system at lower altitudes/speeds"
+   },
+   {
+    "id": "C",
+    "text": "the smoke evacuation valve, which is opened fully for the remainder of the flight, under every condition for which the system is certified"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(b) Air conditioning and cabin pressurisation — Air supply",
+    "locator": "Appendix I, 13.11(b)",
+    "note": "Emergency ram air ventilation."
+   }
+  ],
+  "explanation": {
+   "correct": "Emergency ram air provides a basic fresh-air supply when packs/bleeds are lost (with altitude and speed limitations).",
+   "whyOthersAreWrong": {
+    "A": "Doors cannot be opened in flight and are not a ventilation means.",
+    "C": "The smoke valve is for smoke removal procedures, not the normal emergency ventilation source."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-391",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(b)",
+    "title": "Air conditioning and cabin pressurisation — Air supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "APU bleed is typically not available (or is shed) during",
+  "options": [
+   {
+    "id": "A",
+    "text": "any flight above 100 ft, because the APU cannot run at altitude on any aeroplane type, whether the aeroplane is on the ground or in flight, in accordance with its normal design function, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "ground operations, because the APU is only ever used in flight as an air source"
+   },
+   {
+    "id": "C",
+    "text": "take-off with APU supplying packs, if engine bleed is needed for performance — in practice APU bleed is load-shed when electrical load is high or by selection, and it is unavailable above its certified altitude limit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(b) Air conditioning and cabin pressurisation — Air supply",
+    "locator": "Appendix I, 13.11(b)",
+    "note": "APU bleed availability."
+   }
+  ],
+  "explanation": {
+   "correct": "APU bleed has altitude and load limits and is managed (shed) against electrical demand; most APUs supply bleed on the ground and up to a defined altitude in flight.",
+   "whyOthersAreWrong": {
+    "A": "APUs do run in flight on most types within their envelope.",
+    "B": "Ground use is the APU's primary role; the statement is reversed."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-392",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(b)",
+    "title": "Air conditioning and cabin pressurisation — Air supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Air supply to the packs is shut off automatically in some failure cases, for example",
+  "options": [
+   {
+    "id": "A",
+    "text": "a passenger switching on a reading light, which signals the pack to shut down"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane reaching its cruising level, after which no air supply is needed, independently of any selection made by the crew"
+   },
+   {
+    "id": "C",
+    "text": "an engine fire or bleed leak (overheat) detection, where the bleed valve closes to isolate the affected side"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(b) Air conditioning and cabin pressurisation — Air supply",
+    "locator": "Appendix I, 13.11(b)",
+    "note": "Bleed isolation."
+   }
+  ],
+  "explanation": {
+   "correct": "Bleed isolation on fire/leak protects the aeroplane; pack and bleed valves close on the affected side automatically or by crew action.",
+   "whyOthersAreWrong": {
+    "A": "Reading lights have no connection to the pneumatic system.",
+    "B": "Air supply is needed continuously in cruise for pressurisation and ventilation."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-393",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An air cycle machine (ACM) cools the air by",
+  "options": [
+   {
+    "id": "A",
+    "text": "expanding it through a turbine after compression and heat exchange, extracting energy so the air leaves cold"
+   },
+   {
+    "id": "B",
+    "text": "passing it through a chemical refrigerant that evaporates inside the pack valves"
+   },
+   {
+    "id": "C",
+    "text": "spraying water into the air so that evaporation cools it to the required temperature, for as long as the aeroplane remains in that condition"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Air cycle machine principle."
+   }
+  ],
+  "explanation": {
+   "correct": "The bootstrap ACM compresses, cools in heat exchangers, then expands the air through the turbine — the expansion does the refrigeration (vapour cycle machines are the other, separate technology).",
+   "whyOthersAreWrong": {
+    "B": "Chemical refrigerant evaporation describes the vapour cycle system, not the air cycle machine.",
+    "C": "Water spray (in some types a water separator/spray for ground cooling augmentation exists) is not the ACM cooling principle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-394",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical pack, the primary and secondary heat exchangers are cooled by",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel taken from the wing tanks and returned hotter to the tanks after cooling the pack air, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "ram air flowing through them, modulated by a ram air inlet door/flap and, on the ground, assisted by a fan or ejector flow"
+   },
+   {
+    "id": "C",
+    "text": "the cabin air after it has passed through the passengers' compartment and been collected"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Pack heat exchanger cooling."
+   }
+  ],
+  "explanation": {
+   "correct": "Pack heat exchangers reject heat to ram air; ground operation needs a fan/ejector because there is no natural ram flow.",
+   "whyOthersAreWrong": {
+    "A": "Fuel is not the coolant of the air cycle pack heat exchangers.",
+    "C": "Cabin exhaust air does not cool the pack heat exchangers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-395",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The water separator in the pack removes moisture by",
+  "options": [
+   {
+    "id": "A",
+    "text": "heating the air until all the water evaporates and leaves as steam through the overboard valve, in all normal operating conditions, throughout all phases of flight"
+   },
+   {
+    "id": "B",
+    "text": "swirling the air so droplets are thrown out and collected (with a bag/sock that also traps them), preventing ice and water carry-over into the cabin ducts"
+   },
+   {
+    "id": "C",
+    "text": "absorbing the water in a chemical gel that is replaced at every transit check by the engineers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Water separator function."
+   }
+  ],
+  "explanation": {
+   "correct": "Centrifugal separation (and the coalescer bag) strips condensed water after the ACM turbine/condenser so the cabin is not sprayed and ducts do not ice.",
+   "whyOthersAreWrong": {
+    "A": "Water is removed as liquid, not evaporated as steam through a valve.",
+    "C": "No replaceable gel is used in pack water separators."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-396",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A vapour cycle air conditioning system (as on some smaller aeroplanes) works like",
+  "options": [
+   {
+    "id": "A",
+    "text": "the air cycle machine, but with the turbine replaced by a second compressor stage for cooling, regardless of the configuration selected"
+   },
+   {
+    "id": "B",
+    "text": "an open system that vents refrigerant overboard after each cooling cycle of operation"
+   },
+   {
+    "id": "C",
+    "text": "a refrigerator: a compressor circulates refrigerant through condenser, expansion valve and evaporator to cool the air or a cold plate"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Vapour cycle principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Vapour cycle is a closed refrigerant loop (like a domestic fridge) driven mechanically or electrically — used where bleed air is unavailable or insufficient.",
+   "whyOthersAreWrong": {
+    "A": "It is a different principle from the air cycle machine, not a modified ACM.",
+    "B": "The refrigerant circulates in a closed loop; it is not vented each cycle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-397",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Temperature control of the cabin zones is achieved by",
+  "options": [
+   {
+    "id": "A",
+    "text": "mixing hot trim air (from upstream of the packs) with the cold pack output air in the mixing manifold/zone ducts, under the control of zone temperature controllers and sensors"
+   },
+   {
+    "id": "B",
+    "text": "varying the speed of the engines, because hotter bleed air is obtained at higher engine power settings, whenever the system is powered and operating, without any action being required from the crew"
+   },
+   {
+    "id": "C",
+    "text": "opening the outflow valve wider, which cools the cabin by letting the warm air escape faster"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Zone temperature control."
+   }
+  ],
+  "explanation": {
+   "correct": "Zone control adds metered hot air to the (coldest) pack air: the pack runs to the lowest demand and trim air valves warm each zone to its selected temperature.",
+   "whyOthersAreWrong": {
+    "B": "Engine speed is not a cabin temperature control.",
+    "C": "The outflow valve controls pressure, not temperature."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-398",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If a zone temperature controller fails, protection against duct overheat is provided by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the passengers, who are expected to report excessive heat to the cabin crew by the call system"
+   },
+   {
+    "id": "B",
+    "text": "the pressurisation safety valves, which open if the cabin air becomes too hot in flight"
+   },
+   {
+    "id": "C",
+    "text": "duct temperature sensors and overheat switches that limit or shut down the trim air/pack for the affected duct"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Duct overheat protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Duct temperature limiting (sensors plus independent overheat protection) prevents hot air damage to ducts and structure.",
+   "whyOthersAreWrong": {
+    "A": "Passenger reports are not a designed protection system.",
+    "B": "Safety valves respond to pressure, not to duct temperature."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-399",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Recirculation fans in the cabin air system serve to",
+  "options": [
+   {
+    "id": "A",
+    "text": "recirculate a proportion of cabin air through filters back into the mixing manifold, reducing the bleed air demand for the same ventilation rate"
+   },
+   {
+    "id": "B",
+    "text": "blow air out of the cabin through the outflow valve to assist the pressurisation controller, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "cool the avionics bay by blowing cabin air over the equipment racks in flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Recirculation fans."
+   }
+  ],
+  "explanation": {
+   "correct": "Recirculating about half the cabin air (filtered, including HEPA on many types) maintains ventilation rates with less bleed extraction, saving fuel.",
+   "whyOthersAreWrong": {
+    "B": "Recirculation fans move air within the cabin system, not out through the outflow valve.",
+    "C": "Avionics cooling has its own fans/extract system, not the cabin recirculation fans."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-400",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The mixing manifold (mixer unit) receives",
+  "options": [
+   {
+    "id": "A",
+    "text": "only exhaust air from the cabin, which it sends overboard through the outflow valves"
+   },
+   {
+    "id": "B",
+    "text": "cold air from the packs, recirculated cabin air and hot trim air distribution, delivering conditioned air to the cabin zones"
+   },
+   {
+    "id": "C",
+    "text": "fuel vapour from the tank vent system, which it burns to heat the cabin in cold weather, as part of its normal operation in service"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Mixing manifold."
+   }
+  ],
+  "explanation": {
+   "correct": "The mixer combines pack air and recirculation flow; zone ducts then add trim air for individual zone temperatures.",
+   "whyOthersAreWrong": {
+    "A": "Exhaust air leaves via the outflow valve directly, not through the mixer.",
+    "C": "No fuel vapour is used in the air conditioning system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-401",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pack flow control regulates the amount of air delivered according to",
+  "options": [
+   {
+    "id": "A",
+    "text": "the position of the landing gear, delivering air only when the gear is down and locked, irrespective of the position of the flight controls, during both ground and flight operation"
+   },
+   {
+    "id": "B",
+    "text": "the selected flow (auto schedule by altitude/passenger demand on some types) while maintaining the scheduled pack outlet temperature control"
+   },
+   {
+    "id": "C",
+    "text": "the fuel temperature, delivering more air when the fuel in the tanks is cold"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Pack flow control."
+   }
+  ],
+  "explanation": {
+   "correct": "Pack flow valves schedule mass flow (normal/high/low selections and automatic schedules) to meet ventilation and pressurisation needs efficiently.",
+   "whyOthersAreWrong": {
+    "A": "Gear position does not schedule pack flow.",
+    "C": "Fuel temperature does not control pack flow."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-402",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pack that trips off due to overheat will typically",
+  "options": [
+   {
+    "id": "A",
+    "text": "close its flow control valve and require a reset (after the overheat clears), with the other pack able to supply the aeroplane at reduced capacity"
+   },
+   {
+    "id": "B",
+    "text": "continue to run hotter and hotter until the duct melts and the fire warning sounds, under every condition for which the system is certified, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "automatically take over the other pack's controls and shut that pack down instead"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Pack overheat trip."
+   }
+  ],
+  "explanation": {
+   "correct": "Pack overheat protection shuts the pack down (turbine/duct overheat); reset logic and single-pack operation procedures apply.",
+   "whyOthersAreWrong": {
+    "B": "Protection exists precisely to stop a runaway overheat before duct damage.",
+    "C": "A tripped pack does not shut down the healthy pack."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-403",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Air distribution to the cockpit may be separately controlled because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cockpit is not pressurised, so its air must be supplied at a higher pressure than the cabin air, in accordance with its normal design function"
+   },
+   {
+    "id": "B",
+    "text": "regulations require cockpit air to come only from the right-hand pack at all times in flight"
+   },
+   {
+    "id": "C",
+    "text": "the flight deck has its own temperature zone and, on many types, priority of supply and separate ducts for demisting and equipment cooling interfaces"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Cockpit air distribution."
+   }
+  ],
+  "explanation": {
+   "correct": "The cockpit is a separate zone with its own demand (demisting, crew comfort) fed from the distribution system; it shares the same pressure vessel as the cabin.",
+   "whyOthersAreWrong": {
+    "A": "The cockpit is inside the pressure hull and at cabin pressure.",
+    "B": "Either pack can supply the system through the manifold; there is no right-pack-only rule."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-404",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(c)",
+    "title": "Air conditioning and cabin pressurisation — Air conditioning"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Gasper (individual air) outlets at passenger seats are supplied from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin distribution system, giving each passenger an adjustable fresh-air outlet"
+   },
+   {
+    "id": "B",
+    "text": "small individual fans at each seat that draw air in through the fuselage skin"
+   },
+   {
+    "id": "C",
+    "text": "the oxygen system, which is why they stop working when the oxygen is used up"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(c) Air conditioning and cabin pressurisation — Air conditioning",
+    "locator": "Appendix I, 13.11(c)",
+    "note": "Gasper outlets."
+   }
+  ],
+  "explanation": {
+   "correct": "Gaspers are adjustable nozzles fed from the conditioned air distribution ducts.",
+   "whyOthersAreWrong": {
+    "B": "No per-seat skin intakes exist; the air comes from the packs via the ducts.",
+    "C": "Gaspers carry conditioned air, not oxygen-system gas."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-405",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin altitude warning horn/light is triggered by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the captain pressing the warning test button before every departure from the gate, at all times while the system remains serviceable, independently of any selection made by the crew"
+   },
+   {
+    "id": "B",
+    "text": "the radio altimeter passing 10,000 ft during the climb after take-off"
+   },
+   {
+    "id": "C",
+    "text": "a cabin pressure (altitude) switch or the pressurisation controller when cabin altitude exceeds the warning threshold (about 10,000 ft)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Cabin altitude warning trigger."
+   }
+  ],
+  "explanation": {
+   "correct": "A dedicated warning (which on some types can be confused with the take-off configuration horn — a known human-factors point) alerts the crew to don oxygen.",
+   "whyOthersAreWrong": {
+    "A": "The test button only tests the warning; it is not its trigger in operation.",
+    "B": "The warning senses cabin altitude, not radio altitude."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-406",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pressure safety valves are set to open at",
+  "options": [
+   {
+    "id": "A",
+    "text": "the normal cruise differential pressure, so that they regulate the cabin pressure in normal operation, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "a differential pressure slightly below the maximum structural differential, and are purely mechanical/pneumatic devices independent of the controller"
+   },
+   {
+    "id": "C",
+    "text": "a cabin altitude of 10,000 ft, doubling as the cabin altitude warning device"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Safety valve setting."
+   }
+  ],
+  "explanation": {
+   "correct": "Safety valves are the last-resort ΔP protection, set above normal operating ΔP but below the structural limit; they do not regulate in normal operation.",
+   "whyOthersAreWrong": {
+    "A": "Normal regulation is by the outflow valve; safety valves opening in cruise would indicate a failure.",
+    "C": "Safety valves respond to differential pressure, not to cabin altitude warning thresholds."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-407",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A rapid decompression in flight requires the crew to",
+  "options": [
+   {
+    "id": "A",
+    "text": "climb to a higher level where the air is thinner, so the differential pressure is reduced, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "open the outflow valve fully to equalise the pressure as quickly as possible manually"
+   },
+   {
+    "id": "C",
+    "text": "don oxygen masks immediately, then descend to a safe altitude (10,000 ft or the minimum safe altitude if higher)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Rapid decompression actions."
+   }
+  ],
+  "explanation": {
+   "correct": "Memory items: masks on, communicate, emergency descent to a breathable altitude; the outflow valve state is irrelevant once the hull has failed/opened.",
+   "whyOthersAreWrong": {
+    "A": "Climbing increases the exposure to hypoxia and the differential problem; descent is required.",
+    "B": "Equalising pressure is not the priority — oxygen and descent are."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-408",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The 'cabin altitude' indication and the 'differential pressure' indication together allow the crew to verify that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel is being transferred correctly between the centre and wing tanks in the cruise, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the pressurisation is following its schedule and that the fuselage is not being over- or under-stressed by pressure"
+   },
+   {
+    "id": "C",
+    "text": "the air conditioning packs are producing the correct temperature in each cabin zone"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Pressurisation monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin altimeter, cabin VSI and ΔP gauge are the monitoring set for the pressurisation system state and hull stress.",
+   "whyOthersAreWrong": {
+    "A": "Fuel transfer is monitored on the fuel panel/indications, not by pressurisation gauges.",
+    "C": "Zone temperature is shown on the air conditioning page/panel, not by ΔP."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-409",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the cabin is still pressurised on the ground (residual ΔP) and a door is opened, the danger is",
+  "options": [
+   {
+    "id": "A",
+    "text": "the door can blow open violently as the pressure releases, injuring personnel — hence residual pressure warnings and checks before opening doors"
+   },
+   {
+    "id": "B",
+    "text": "none, because a pressurised cabin on the ground is impossible with the engines shut down, throughout all phases of flight"
+   },
+   {
+    "id": "C",
+    "text": "the oxygen masks will drop into the cabin and have to be repacked by the cabin crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Residual pressure danger."
+   }
+  ],
+  "explanation": {
+   "correct": "Ground residual pressurisation (e.g. after a pressurisation ground test or a controller fault) has caused door accidents; warnings/checks (and on some types a warning light/placard system) protect ground staff.",
+   "whyOthersAreWrong": {
+    "B": "Residual pressure can exist on the ground (tests, faults, APU packs running), so the danger is real.",
+    "C": "Mask drop is triggered by cabin altitude, not by door opening."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-410",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Avionics/electronic equipment cooling on the ground and in flight is protected by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the passenger cabin air conditioning only, with no monitoring of the equipment bay temperatures, regardless of the configuration selected"
+   },
+   {
+    "id": "B",
+    "text": "cooling air supply with flow monitoring and warnings because loss of cooling can overheat the flight computers and displays"
+   },
+   {
+    "id": "C",
+    "text": "the fire extinguishing system, which cools the racks if they become too hot in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Avionics cooling protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Equipment ventilation systems (blower/extract fans, skin heat exchanger on some types) have their own failure warnings because avionics overheat leads to display/computer failures.",
+   "whyOthersAreWrong": {
+    "A": "Bay cooling is a dedicated system with monitoring, not an unmonitored share of cabin air.",
+    "C": "Fire extinguishing does not cool equipment in normal overheat cases."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-411",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A cargo compartment pressurisation fact the engineer must know is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "cargo holds are unpressurised on all aeroplanes, so live animals cannot be carried in any hold, whenever the system is powered and operating, without any action being required from the crew"
+   },
+   {
+    "id": "B",
+    "text": "the holds are pressurised to a higher pressure than the cabin to keep the doors sealed"
+   },
+   {
+    "id": "C",
+    "text": "cargo holds are inside the pressure hull and are pressurised to cabin pressure, with their own temperature/ventilation provisions varying by class of hold"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Cargo hold pressurisation."
+   }
+  ],
+  "explanation": {
+   "correct": "Holds share the pressure vessel (the floor is a pressure/venting structure for decompression equalisation); hold classes differ in ventilation, heating and fire protection, not in being unpressurised.",
+   "whyOthersAreWrong": {
+    "A": "Animals are carried in pressurised, ventilated holds — proof that holds are pressurised.",
+    "B": "Holds are at cabin pressure, not above it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-412",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.11(d)",
+    "title": "Air conditioning and cabin pressurisation — Safety and warning devices"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Decompression panels / blow-out panels between cabin and cargo hold are fitted so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "in a sudden decompression of one compartment, the pressure equalises quickly without the floor/hold structure failing"
+   },
+   {
+    "id": "B",
+    "text": "passengers can pass between the cabin and the hold in an emergency evacuation on the ground, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "the cabin air can be shut off from the hold to save bleed air during the cruise portion"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.11(d) Air conditioning and cabin pressurisation — Safety and warning devices",
+    "locator": "Appendix I, 13.11(d)",
+    "note": "Decompression equalisation panels."
+   }
+  ],
+  "explanation": {
+   "correct": "The floor structure cannot withstand a large pressure difference during a rapid decompression of the hold (or cabin); equalisation panels/vents protect it.",
+   "whyOthersAreWrong": {
+    "B": "The panels are pressure devices, not passageways.",
+    "C": "They are not shut-off valves for bleed saving."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

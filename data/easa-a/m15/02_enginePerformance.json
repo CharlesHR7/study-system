@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "EASA-M15-025",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Gross thrust of a jet engine is best defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the thrust produced by the exhaust momentum alone, measured as if the engine were stationary in still air"
+      },
+      {
+        "id": "B",
+        "text": "the total thrust remaining after intake momentum drag has been subtracted from the exhaust thrust value"
+      },
+      {
+        "id": "C",
+        "text": "the thrust measured on the test bed after correcting for the weight of the fuel burned during the run"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Gross thrust definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Gross thrust is the momentum thrust of the jet, m × Vj, before deducting the momentum of the incoming air (ram drag).",
+      "whyOthersAreWrong": {
+        "B": "That remainder is net thrust, not gross thrust.",
+        "C": "Gross thrust is an aerodynamic quantity; fuel weight bookkeeping does not define it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-026",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Net thrust equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "gross thrust plus the pressure thrust of the choked nozzle at the exit plane"
+      },
+      {
+        "id": "B",
+        "text": "gross thrust minus ram drag, the momentum drag of the air entering the engine"
+      },
+      {
+        "id": "C",
+        "text": "gross thrust minus the weight of the engine divided by the flight time elapsed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Net thrust definition."
+      }
+    ],
+    "explanation": {
+      "correct": "The engine must pay for the momentum of the air it swallows: net thrust = m × Vj − m × V0.",
+      "whyOthersAreWrong": {
+        "A": "Pressure thrust is a component added within the gross figure when the nozzle is choked, not added to net thrust in this way.",
+        "C": "Engine weight does not enter the thrust bookkeeping formula."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-027",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A convergent exhaust nozzle is said to be choked when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gas velocity at the exit falls below the local speed of sound at all power settings"
+      },
+      {
+        "id": "B",
+        "text": "the nozzle exit area becomes smaller than the turbine exit annulus area behind it"
+      },
+      {
+        "id": "C",
+        "text": "the pressure at the exit plane is above ambient and the exit Mach number has reached 1.0"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Choked nozzle conditions."
+      }
+    ],
+    "explanation": {
+      "correct": "In a choked convergent nozzle the throat/exit is sonic; further falls in ambient pressure cannot increase the exit velocity, and the exit pressure stays above ambient, giving pressure thrust.",
+      "whyOthersAreWrong": {
+        "A": "Choking means the exit flow has reached Mach 1, not that it stays below it.",
+        "B": "Choking is a pressure-ratio condition, not a comparison of geometric areas."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-028",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When a convergent nozzle is choked, the additional thrust term that appears is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pressure thrust, equal to exit area multiplied by the excess of exit pressure over ambient pressure"
+      },
+      {
+        "id": "B",
+        "text": "ram thrust, equal to the intake area multiplied by the rise in total pressure at the fan face plane"
+      },
+      {
+        "id": "C",
+        "text": "friction thrust, equal to the duct wall shear stress multiplied by the internal duct surface area"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Choked nozzle thrust: pressure thrust term."
+      }
+    ],
+    "explanation": {
+      "correct": "With p_exit > p_ambient, the unbalanced pressure on the exit area adds pressure thrust (pe − pa) × Ae to the momentum thrust.",
+      "whyOthersAreWrong": {
+        "B": "Ram effects belong to the intake momentum (drag) side of the account, not to the choked-nozzle addition.",
+        "C": "Wall friction is a loss inside the duct, not an additional thrust term."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-029",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Specific fuel consumption (SFC) is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "total fuel burned on a flight divided by the distance flown over the ground during that flight sector"
+      },
+      {
+        "id": "B",
+        "text": "fuel flow divided by the thrust (or shaft power) produced, e.g. fuel mass per hour per unit of thrust"
+      },
+      {
+        "id": "C",
+        "text": "fuel flow divided by the mass airflow through the engine at the current operating condition point, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Specific fuel consumption definition."
+      }
+    ],
+    "explanation": {
+      "correct": "SFC measures how much fuel flow is needed for each unit of output; lower SFC means a more economical engine at that condition.",
+      "whyOthersAreWrong": {
+        "A": "Fuel per distance is a mission/airframe figure (specific range reciprocal), not engine SFC.",
+        "C": "Fuel/air ratio is a combustor parameter, not SFC."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-030",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thrust horsepower (THP) for a jet aircraft in flight is calculated as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "gross thrust multiplied by the exhaust jet velocity of the gas"
+      },
+      {
+        "id": "B",
+        "text": "net thrust divided by the true airspeed of the aircraft, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "net thrust multiplied by the true airspeed of the aircraft"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Thrust horsepower calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Power = force × velocity of the body on which the force acts, so THP = net thrust × TAS.",
+      "whyOthersAreWrong": {
+        "A": "Jet velocity is not the velocity of the aircraft; using it gives jet power, not thrust horsepower.",
+        "B": "Division reverses the power relationship; power is a product, not a quotient."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-031",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Equivalent shaft horsepower (ESHP) is used for turboprop engines because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it combines the shaft horsepower delivered to the propeller with the equivalent power of the residual jet thrust"
+      },
+      {
+        "id": "B",
+        "text": "the shaft horsepower of a turboprop cannot be measured directly on any available test equipment rig"
+      },
+      {
+        "id": "C",
+        "text": "it converts the propeller's thrust into an electrical power figure for comparison with generator output"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Equivalent shaft horsepower: turboprop accounting."
+      }
+    ],
+    "explanation": {
+      "correct": "A turboprop's output is mostly shaft power plus a small jet contribution; ESHP adds both into a single comparable figure.",
+      "whyOthersAreWrong": {
+        "B": "Shaft power is readily measured with a torquemeter; measurement difficulty is not the reason.",
+        "C": "ESHP is a mechanical power total; it is not an electrical conversion."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-032",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine pressure ratio (EPR) is the ratio of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "compressor delivery pressure to turbine entry pressure across the combustor"
+      },
+      {
+        "id": "B",
+        "text": "turbine discharge total pressure to intake total pressure at the fan face"
+      },
+      {
+        "id": "C",
+        "text": "jet pipe static pressure to ambient static pressure at the exhaust exit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Engine pressure ratio definition."
+      }
+    ],
+    "explanation": {
+      "correct": "EPR = Pt7 (turbine discharge) / Pt2 (intake) and is used as a thrust-setting parameter on many turbojets and low-bypass engines.",
+      "whyOthersAreWrong": {
+        "A": "That is an internal core pressure ratio across the burner, not EPR as an indicating parameter.",
+        "C": "EPR uses total pressures sensed by rakes/probes, not static-to-ambient at the jet pipe."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-033",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A flat-rated engine is one whose control system:",
+    "options": [
+      {
+        "id": "A",
+        "text": "holds the same fuel flow at all ambient temperatures so that the thrust never varies with the weather"
+      },
+      {
+        "id": "B",
+        "text": "increases the rating automatically on hot days so take-off thrust is higher than on cold days"
+      },
+      {
+        "id": "C",
+        "text": "limits output to the rated value over a range of ambient temperatures, until a corner (kink) temperature is reached"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Flat rating and temperature limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Flat rating: the FADEC/fuel control trims fuel so rated thrust is available up to the corner-point temperature; beyond it, thrust falls as temperature (EGT limit) governs.",
+      "whyOthersAreWrong": {
+        "A": "Fuel flow must vary with temperature to hold thrust constant; fixed fuel flow would not give flat rating.",
+        "B": "Hot days reduce available thrust beyond the corner point; the rating is not increased."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-034",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "As altitude increases at constant Mach number and constant corrected speed, the net thrust of a turbojet will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decrease, mainly because the falling air density reduces the mass flow through the engine"
+      },
+      {
+        "id": "B",
+        "text": "increase, because the colder air improves the thermal efficiency of the cycle sufficiently"
+      },
+      {
+        "id": "C",
+        "text": "stay constant, because the control schedules the same corrected parameters at all altitudes"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Influence of altitude on thrust."
+      }
+    ],
+    "explanation": {
+      "correct": "Thrust follows mass flow, which follows density; at altitude the engine swallows less mass per second and thrust lapses, partly offset by colder temperature.",
+      "whyOthersAreWrong": {
+        "B": "Cold air helps efficiency slightly but cannot overcome the large fall in mass flow.",
+        "C": "Corrected parameters may be held, but actual (uncorrected) thrust still falls with density."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-035",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a very hot day at sea level, a gas turbine's take-off thrust is limited mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the compressor delivery pressure limit of the casing being reached at unusually low rotor speeds"
+      },
+      {
+        "id": "B",
+        "text": "the turbine entry (exhaust gas) temperature limit being reached before the rated thrust is achieved"
+      },
+      {
+        "id": "C",
+        "text": "the fuel pump delivery pressure falling because the hot fuel is less dense than standard fuel"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Hot climate influence and EGT limitation."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot ambient air raises the whole temperature level of the cycle, so the EGT/TET limit caps fuel flow — and therefore thrust — earlier than on a standard day.",
+      "whyOthersAreWrong": {
+        "A": "Casing pressure limits are not the operative hot-day limit; temperature is.",
+        "C": "Fuel density changes are minor and compensated; they do not set the hot-day thrust limit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-036",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermal efficiency of the gas turbine cycle is improved principally by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lowering the compressor pressure ratio so the compressor absorbs less turbine work"
+      },
+      {
+        "id": "B",
+        "text": "increasing the bypass ratio while keeping the core cycle pressures and temperatures fixed"
+      },
+      {
+        "id": "C",
+        "text": "raising the overall pressure ratio and the turbine entry temperature of the cycle"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Engine efficiencies: thermal efficiency drivers."
+      }
+    ],
+    "explanation": {
+      "correct": "Thermal efficiency rises with pressure ratio and with the peak cycle temperature; both are the long-standing directions of core development.",
+      "whyOthersAreWrong": {
+        "A": "A lower pressure ratio reduces cycle efficiency, even though compressor work falls.",
+        "B": "Bypass ratio improves propulsive efficiency, not the thermal efficiency of the core cycle itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-037",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propulsive (Froude) efficiency is highest when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust velocity is only slightly greater than the flight velocity, with a large mass flow"
+      },
+      {
+        "id": "B",
+        "text": "the exhaust velocity is as high as possible, regardless of the flight velocity of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "the flight velocity equals the exhaust velocity, so that the jet leaves with zero relative speed"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Propulsive efficiency conditions."
+      }
+    ],
+    "explanation": {
+      "correct": "Propulsive efficiency = 2V0/(Vj+V0); it approaches its best when Vj is just above V0 — the turbofan/propeller philosophy.",
+      "whyOthersAreWrong": {
+        "B": "A very high jet velocity wastes kinetic energy in the wake and lowers propulsive efficiency.",
+        "C": "If Vj equalled V0 there would be no velocity change and no thrust at all."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-038",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bypass ratio is defined as the ratio of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fan diameter to core diameter measured at the fan exit plane, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "cold bypass mass flow to hot core mass flow through the engine"
+      },
+      {
+        "id": "C",
+        "text": "bypass duct pressure to core delivery pressure at take-off rating"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Bypass ratio definition (performance)."
+      }
+    ],
+    "explanation": {
+      "correct": "BPR = mass flow through the bypass duct divided by mass flow through the core (gas generator).",
+      "whyOthersAreWrong": {
+        "A": "It is a mass-flow ratio, not a geometric diameter ratio.",
+        "C": "It is not a pressure ratio; pressures do not define the bypass ratio."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-039",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The resultant (total) thrust of a split-flow turbofan is found by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "multiplying the fan stream thrust by the bypass ratio and adding the intake drag"
+      },
+      {
+        "id": "B",
+        "text": "subtracting the fan stream thrust from the core stream thrust at the exit plane"
+      },
+      {
+        "id": "C",
+        "text": "adding the thrust of the fan (bypass) stream to the thrust of the core stream"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Thrust distribution in a turbofan."
+      }
+    ],
+    "explanation": {
+      "correct": "Each stream produces its own momentum thrust; the engine's resultant thrust is their sum.",
+      "whyOthersAreWrong": {
+        "A": "Bypass ratio is a mass-flow ratio used in analysis, not a multiplier applied to fan thrust.",
+        "B": "The streams reinforce each other; fan thrust is not deducted from core thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-040",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static thrust is the thrust measured when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine is at rest in still air, so intake velocity is zero and net thrust equals gross thrust"
+      },
+      {
+        "id": "B",
+        "text": "the aircraft is in level cruise, so that thrust exactly equals the drag of the airframe in flight"
+      },
+      {
+        "id": "C",
+        "text": "the engine is shut down and windmilling, producing the thrust of the rotating fan blades only, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Static thrust definition."
+      }
+    ],
+    "explanation": {
+      "correct": "On the test bed or at brake release, V0 = 0, so there is no ram drag and net = gross thrust; ratings are quoted this way.",
+      "whyOthersAreWrong": {
+        "B": "Cruise thrust-equals-drag is a flight condition, not the definition of static thrust.",
+        "C": "A windmilling engine produces drag rather than useful static thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-041",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ram drag is the term given to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aerodynamic drag of the engine nacelle on the aircraft at high cruising speeds"
+      },
+      {
+        "id": "B",
+        "text": "the momentum drag of the incoming air, equal to mass flow multiplied by flight velocity"
+      },
+      {
+        "id": "C",
+        "text": "the pressure drag inside the intake caused by shock waves at supersonic speeds"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Ram drag (intake momentum drag)."
+      }
+    ],
+    "explanation": {
+      "correct": "Ram drag = m × V0: the force needed to accelerate the captured air up to flight speed, deducted from gross thrust.",
+      "whyOthersAreWrong": {
+        "A": "Nacelle drag is an airframe drag item, not ram drag.",
+        "C": "Intake shock losses are intake efficiency matters; ram drag is purely the momentum term."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-042",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If an engine produces 40 000 N of net thrust at a TAS of 250 m/s, its thrust horsepower (in kW of power) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "160 kW, from thrust divided by speed: 40 000 / 250 = 160 units of power"
+      },
+      {
+        "id": "B",
+        "text": "6 250 kW, from thrust multiplied by the square root of the speed in metres/second"
+      },
+      {
+        "id": "C",
+        "text": "10 000 kW, from thrust multiplied by speed: 40 000 × 250 = 10 000 000 W"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Thrust power calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "P = F × V = 40 000 N × 250 m/s = 10 000 000 W = 10 000 kW.",
+      "whyOthersAreWrong": {
+        "A": "Dividing force by velocity does not give power; the units alone show the error.",
+        "B": "Power is the simple product of force and velocity; no square root is involved."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-043",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine ratings such as take-off, maximum continuous and climb are established primarily to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "protect the engine's life and integrity by limiting time at the most damaging temperature and speed conditions"
+      },
+      {
+        "id": "B",
+        "text": "allow the pilot to choose any thrust level without reference to the engine operating limitations manual"
+      },
+      {
+        "id": "C",
+        "text": "standardise the fuel flow settings so all engines of a type burn identical fuel at every rating point"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Engine ratings and limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Ratings tie thrust levels to time and temperature limits — e.g. take-off rating is time-limited because it uses the highest TET the engine may see.",
+      "whyOthersAreWrong": {
+        "B": "Ratings are limitations to be observed, not a freedom to ignore the manual.",
+        "C": "Fuel flow at a rating varies with conditions; ratings limit output and time, not identical fuel burn."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-044",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thrust distribution along a turbojet shows that a significant forward force is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the turbine blades alone, which produce all of the forward force of the complete engine unit"
+      },
+      {
+        "id": "B",
+        "text": "the compressor and diffuser faces, where the rising gas pressure acts on forward-facing areas"
+      },
+      {
+        "id": "C",
+        "text": "the exhaust cone only, which reacts against the pressure of the gas leaving the jet pipe area"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Thrust distribution within the engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Internal pressure forces act on many components: the compressor/diffuser contribute large forward forces, partly offset by rearward forces on the turbine and nozzle — the net is the thrust.",
+      "whyOthersAreWrong": {
+        "A": "The turbine actually experiences a rearward component; it does not produce all the forward force.",
+        "C": "The exhaust cone sees a rearward force component; it is not the sole source of thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-045",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A rising ambient temperature at constant pressure altitude and Mach will, for a given engine, tend to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the density of the intake air so that the mass flow and thrust both rise appreciably"
+      },
+      {
+        "id": "B",
+        "text": "have no effect at all, because the control holds the corrected speed exactly at the datum value"
+      },
+      {
+        "id": "C",
+        "text": "reduce mass flow corrected parameters so the engine reaches its temperature limit at lower thrust"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Influence of hot climate on performance."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot air is less dense and raises cycle temperatures; the engine becomes EGT-limited sooner and delivers less thrust.",
+      "whyOthersAreWrong": {
+        "A": "Hot air is less dense, not more; mass flow falls.",
+        "B": "Corrected speed control cannot repeal the temperature limit; thrust still lapses on a hot day."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-046",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The overall (combined) efficiency of a jet engine in flight is the product of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "thermal efficiency and propulsive efficiency"
+      },
+      {
+        "id": "B",
+        "text": "compressor efficiency and turbine efficiency only"
+      },
+      {
+        "id": "C",
+        "text": "mechanical efficiency and volumetric efficiency"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Overall efficiency composition."
+      }
+    ],
+    "explanation": {
+      "correct": "Overall efficiency = thermal (how well fuel energy becomes kinetic energy) × propulsive (how well that kinetic energy becomes useful thrust power).",
+      "whyOthersAreWrong": {
+        "B": "Component efficiencies feed into thermal efficiency but do not by themselves give overall efficiency.",
+        "C": "Volumetric efficiency is a piston-engine concept not used in this product."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-047",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At the design cruise point, increasing bypass ratio (with core size fixed) generally gives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "higher SFC and higher specific thrust, so a smaller fan is needed for the same total thrust"
+      },
+      {
+        "id": "B",
+        "text": "lower SFC and lower specific thrust, so a larger fan is needed for the same total thrust"
+      },
+      {
+        "id": "C",
+        "text": "no change in SFC, because fuel burn depends only on the core cycle temperatures used, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Bypass ratio effects on SFC and specific thrust."
+      }
+    ],
+    "explanation": {
+      "correct": "More bypass air lowers the mean jet velocity: specific thrust falls (bigger fan for same thrust) but propulsive efficiency and SFC improve.",
+      "whyOthersAreWrong": {
+        "A": "The trends are the reverse: SFC improves and specific thrust falls with more bypass.",
+        "C": "SFC is strongly affected by propulsive efficiency, which bypass ratio changes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-048",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.2",
+        "title": "Engine Performance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a ground run at fixed N1 on a day colder than ISA, the measured EGT for that N1 will generally be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "higher than the ISA value, giving reduced EGT margin"
+      },
+      {
+        "id": "B",
+        "text": "identical to the ISA value, because EGT depends only on N1"
+      },
+      {
+        "id": "C",
+        "text": "lower than the ISA value, giving greater EGT margin"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.2 Engine Performance",
+        "locator": "Appendix I, 15.2",
+        "note": "Temperature effects on indicated parameters and EGT margin."
+      }
+    ],
+    "explanation": {
+      "correct": "Cold air lowers the whole cycle temperature level, so the same N1 is reached at lower EGT — more margin to the limit.",
+      "whyOthersAreWrong": {
+        "A": "Cold conditions improve, not reduce, temperature margin.",
+        "B": "EGT depends on ambient conditions as well as speed; it is not fixed by N1 alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

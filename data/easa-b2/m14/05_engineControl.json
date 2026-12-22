@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "EASA-M14-081",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "FADEC stands for",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fuel And Delivery Electronic Computer, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "Flight Augmentation and Data Entry Computer"
+   },
+   {
+    "id": "C",
+    "text": "Full Authority Digital Engine Control"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "FADEC meaning."
+   }
+  ],
+  "explanation": {
+   "correct": "FADEC is the full-authority digital system that controls the engine with no direct mechanical link from the thrust lever.",
+   "whyOthersAreWrong": {
+    "A": "That expansion is invented; FADEC is Full Authority Digital Engine Control.",
+    "B": "FADEC controls the engine, not flight data entry."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-082",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "'Full authority' in FADEC means that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the control system has complete authority over engine operation within its programmed limits, and the pilot cannot override its scheduling directly"
+   },
+   {
+    "id": "B",
+    "text": "the pilot can override the computer at any time with the manual throttle linkage, in normal service use, on most types in service today"
+   },
+   {
+    "id": "C",
+    "text": "the system controls only the fuel pump, with all other functions manual, at all normal power settings, throughout the flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Full authority concept."
+   }
+  ],
+  "explanation": {
+   "correct": "The EEC commands fuel metering and engine geometry across the whole envelope; the thrust lever is an electrical input, not a mechanical link.",
+   "whyOthersAreWrong": {
+    "B": "There is no mechanical override linkage in a FADEC system.",
+    "C": "FADEC controls fuel, variable geometry, bleeds and more — not just the pump."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-083",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electronic engine controller (EEC) of a FADEC system is normally",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single-channel computer with no backup of any kind, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "a dual-channel computer in which one channel controls and the other stands by, taking over if the active channel fails"
+   },
+   {
+    "id": "C",
+    "text": "a purely mechanical governor backed up by a warning light, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "EEC redundancy."
+   }
+  ],
+  "explanation": {
+   "correct": "Redundancy is fundamental: two channels cross-monitor, and control passes to the healthy channel on a detected failure.",
+   "whyOthersAreWrong": {
+    "A": "A single channel with no backup would not meet FADEC safety requirements.",
+    "C": "The EEC is an electronic computer, not a mechanical governor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-084",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Typical input signals to a FADEC/EEC include",
+  "options": [
+   {
+    "id": "A",
+    "text": "cabin temperature and passenger seat occupancy, by design and in all cases, as the normal fitted arrangement, under all approved conditions"
+   },
+   {
+    "id": "B",
+    "text": "fuel quantity in the aircraft tanks as the primary control input, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "C",
+    "text": "thrust lever angle, total air temperature and pressure, fan and core speeds, EGT and aircraft data such as Mach and altitude"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "FADEC inputs."
+   }
+  ],
+  "explanation": {
+   "correct": "The EEC schedules the engine from lever demand, air data and engine sensors (speeds, temperatures, pressures).",
+   "whyOthersAreWrong": {
+    "A": "Cabin comfort data plays no part in engine control.",
+    "B": "Tank quantity is not a control input; metered fuel flow is set from demand and engine parameters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-085",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Typical outputs controlled by a FADEC system include",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel metering valve, variable stator vanes, bleed valves, turbine cooling/clearance control and ignition/starting functions"
+   },
+   {
+    "id": "B",
+    "text": "landing gear extension and flap selection, on most types in service today, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "cabin pressurisation outflow valve only, as a matter of standard design, on the majority of installations"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "FADEC outputs."
+   }
+  ],
+  "explanation": {
+   "correct": "The EEC drives the hydromechanical unit's metering valve plus the engine's variable geometry, bleeds and ancillary control functions.",
+   "whyOthersAreWrong": {
+    "B": "Gear and flaps are airframe systems outside FADEC authority.",
+    "C": "Pressurisation is controlled by its own controller, not the EEC."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-086",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a FADEC system, the hydromechanical fuel control unit (HMU)",
+  "options": [
+   {
+    "id": "A",
+    "text": "computes the engine schedule itself and ignores the EEC commands, in every phase of operation, regardless of altitude effects"
+   },
+   {
+    "id": "B",
+    "text": "converts the EEC's electrical commands into metered fuel flow, using servos and a metering valve, and provides fuel pressure for actuation"
+   },
+   {
+    "id": "C",
+    "text": "is a simple on/off fuel tap operated by the flight crew, by design and in all cases, as the normal fitted arrangement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "HMU function."
+   }
+  ],
+  "explanation": {
+   "correct": "The EEC computes; the HMU executes — its metering valve, driven by an electro-hydraulic servo, delivers the scheduled flow.",
+   "whyOthersAreWrong": {
+    "A": "Scheduling is computed in the EEC; the HMU follows its commands.",
+    "C": "The HMU is a precision metering unit, not a simple tap."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-087",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel scheduling (metering) in a modern engine control is based principally on",
+  "options": [
+   {
+    "id": "A",
+    "text": "a fixed fuel flow for each thrust lever position, regardless of conditions, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "the time of day and the stage length of the flight, in normal service use, on most types in service today"
+   },
+   {
+    "id": "C",
+    "text": "the thrust demanded and the sensed engine/air data, so that the selected rating or speed is held without exceeding limits"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Fuel scheduling."
+   }
+  ],
+  "explanation": {
+   "correct": "The control continuously computes the flow needed for the demanded thrust while protecting speed, temperature and pressure limits.",
+   "whyOthersAreWrong": {
+    "A": "A fixed flow per lever position would not hold thrust or protect limits as conditions change.",
+    "B": "Time and stage length do not enter the fuel schedule."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-088",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Automatic engine limit protection in FADEC means that if a parameter such as EGT or shaft speed approaches its limit, the control will",
+  "options": [
+   {
+    "id": "A",
+    "text": "reduce fuel flow (or otherwise act) to keep the parameter within limits, even if the thrust lever demands more"
+   },
+   {
+    "id": "B",
+    "text": "shut the engine down immediately in every case, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "disconnect itself and hand full manual control to the pilot, as a matter of standard design"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Limit protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Limit protection trims the demand to protect the engine; shutdown occurs only for defined severe faults, not for a simple limit approach.",
+   "whyOthersAreWrong": {
+    "B": "Approaching a limit triggers trimming, not automatic shutdown.",
+    "C": "FADEC does not hand over a manual mechanical control; none exists."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-089",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An engine supervisory controller (ESC) differs from a full FADEC in that the ESC",
+  "options": [
+   {
+    "id": "A",
+    "text": "has more authority than FADEC and can overrule the pilot completely, in every phase of operation"
+   },
+   {
+    "id": "B",
+    "text": "supervises and trims a hydromechanical control that retains the basic fuel scheduling function"
+   },
+   {
+    "id": "C",
+    "text": "is fitted only to piston engines with carburettors, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "ESC vs FADEC."
+   }
+  ],
+  "explanation": {
+   "correct": "Supervisory systems add electronic trimming and protection on top of a hydromechanical control that can still schedule fuel on its own.",
+   "whyOthersAreWrong": {
+    "A": "FADEC, not the ESC, holds full authority.",
+    "C": "Supervisory control is a turbine engine control concept."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-090",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If both EEC channels fail or FADEC control is lost on a typical installation, the engine will",
+  "options": [
+   {
+    "id": "A",
+    "text": "always continue at full take-off power until fuel exhaustion, by design and in all cases, as the normal fitted arrangement, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "immediately explode because fuel flow becomes infinite, in normal service use, on most types in service today, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "follow the defined failure response for that type — for example reverting to a fixed or hydromechanical backup schedule, or shutting down if no safe schedule exists"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "FADEC failure response."
+   }
+  ],
+  "explanation": {
+   "correct": "Failure responses are type-specific and certified: a degraded backup mode where one exists, otherwise a controlled shutdown.",
+   "whyOthersAreWrong": {
+    "A": "No certified failure mode commands permanent full take-off power.",
+    "B": "Fuel flow remains bounded by the metering unit's mechanical design."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-091",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The interface between the thrust lever and a FADEC engine is",
+  "options": [
+   {
+    "id": "A",
+    "text": "electrical: lever position is sensed (e.g. by resolvers/LVDTs) and sent to the EEC as a demand signal"
+   },
+   {
+    "id": "B",
+    "text": "a steel cable and pushrod connected directly to the fuel metering valve, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "a hydraulic line whose pressure directly meters the fuel, as a matter of standard design"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Thrust lever interface."
+   }
+  ],
+  "explanation": {
+   "correct": "Lever angle transducers convert the pilot's demand into electrical signals; there is no mechanical path to the HMU.",
+   "whyOthersAreWrong": {
+    "B": "Cables to the metering valve belong to older hydromechanical controls.",
+    "C": "Hydraulic pressure does not carry the lever demand in a FADEC system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-092",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine trend monitoring uses recorded engine data to",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase the engine's certified thrust rating over time, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "detect gradual deterioration (e.g. EGT margin loss) so maintenance can be planned before a limit or failure occurs"
+   },
+   {
+    "id": "C",
+    "text": "replace the need for any borescope inspections, regardless of altitude effects, by design and in all cases"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Trend monitoring purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Trending parameters such as EGT margin, fuel flow and vibration against a baseline reveals deterioration early.",
+   "whyOthersAreWrong": {
+    "A": "Trending does not change the certified rating.",
+    "C": "It complements, but does not replace, physical inspections."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-093",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During an automatic (FADEC-controlled) engine start, the control system typically sequences",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel introduction first, then ignition once the engine is at idle, as the normal fitted arrangement, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "ignition only after the starter has been switched off, in normal service use, on most types in service today, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "starter engagement, ignition at the correct speed, fuel introduction, and monitoring of EGT and acceleration, aborting the start if limits are exceeded"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Automatic start sequence."
+   }
+  ],
+  "explanation": {
+   "correct": "FADEC starts are sequenced and monitored: ignition before fuel-on, with automatic abort for hot, hung or wet starts.",
+   "whyOthersAreWrong": {
+    "A": "Fuel is introduced only after rotation and ignition are established.",
+    "B": "Ignition is energised before fuel is introduced, while the starter is still driving."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-094",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'hung start' that a FADEC system would detect and abort is one in which",
+  "options": [
+   {
+    "id": "A",
+    "text": "the engine lights up but fails to accelerate to idle, stagnating at a sub-idle speed with rising or high EGT"
+   },
+   {
+    "id": "B",
+    "text": "the engine accelerates to idle faster than normal, throughout the flight envelope, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "the starter fails to engage at all, on the majority of installations, in every phase of operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Hung start detection."
+   }
+  ],
+  "explanation": {
+   "correct": "In a hung (false) start the rotor stagnates below idle; continued fuel flow would overheat the turbine, so the start is aborted.",
+   "whyOthersAreWrong": {
+    "B": "Fast acceleration to idle is a normal start, not a hung start.",
+    "C": "Failure of the starter to engage is a no-start, not a hung start."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-095",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "FADEC fault detection is aided by the EEC's built-in test equipment (BITE), which",
+  "options": [
+   {
+    "id": "A",
+    "text": "physically repairs faulty wiring while the engine is running, regardless of altitude effects, by design and in all cases"
+   },
+   {
+    "id": "B",
+    "text": "monitors the system in operation and records faults, allowing maintenance to interrogate fault history and isolate faulty LRUs"
+   },
+   {
+    "id": "C",
+    "text": "removes the need for any engine sensors, as the normal fitted arrangement, under all approved conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "BITE function."
+   }
+  ],
+  "explanation": {
+   "correct": "BITE continuously monitors inputs and internal health, stores fault messages and guides line maintenance to the faulty unit.",
+   "whyOthersAreWrong": {
+    "A": "BITE detects and reports; it does not repair hardware.",
+    "C": "FADEC depends on its sensors; BITE monitors their validity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-096",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Channel cross-talk (cross-channel data exchange) in a dual-channel EEC allows",
+  "options": [
+   {
+    "id": "A",
+    "text": "the two channels to add their fuel flows together for double thrust, in normal service use, on most types in service today"
+   },
+   {
+    "id": "B",
+    "text": "passengers to select which channel controls the engine, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "each channel to compare the other's computed outputs and sensor data, so disagreements and failures can be detected"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Cross-channel monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Cross-monitoring between channels is how the EEC validates its own operation and decides when to swap the active channel.",
+   "whyOthersAreWrong": {
+    "A": "Only one channel meters fuel at a time; flows are not added.",
+    "B": "Channel selection is automatic, not a passenger or crew choice."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-097",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The EEC receives electrical power from",
+  "options": [
+   {
+    "id": "A",
+    "text": "a dedicated engine-driven alternator (with aircraft power as an additional/backup source on many types), so control continues if aircraft power is lost"
+   },
+   {
+    "id": "B",
+    "text": "the cabin reading-light bus only, as a matter of standard design, on the majority of installations, in every phase of operation"
+   },
+   {
+    "id": "C",
+    "text": "a wind-up spring mechanism in the HMU, by design and in all cases, as the normal fitted arrangement, under all approved conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "EEC power supply."
+   }
+  ],
+  "explanation": {
+   "correct": "A dedicated control alternator makes engine control independent of the aircraft electrical system once the engine is running.",
+   "whyOthersAreWrong": {
+    "B": "Engine control is not powered from a cabin services bus.",
+    "C": "No spring mechanism powers the EEC electronics."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-098",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thrust rating modes (e.g. take-off, climb, cruise) in a FADEC system are selected",
+  "options": [
+   {
+    "id": "A",
+    "text": "by changing the fuel nozzles before each flight phase, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "B",
+    "text": "through the flight management/thrust management system or mode panel, with the EEC applying the corresponding rating limits"
+   },
+   {
+    "id": "C",
+    "text": "by the ground crew adjusting the HMU with a screwdriver, on most types in service today, at all normal power settings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Thrust rating selection."
+   }
+  ],
+  "explanation": {
+   "correct": "Rating selection is an electronic data input; the EEC then limits the engine to the selected rating's parameters.",
+   "whyOthersAreWrong": {
+    "A": "No hardware change is made between flight phases.",
+    "C": "HMU adjustment is a rigging task, not a flight-phase selection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-099",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In manual (non-FADEC) hydromechanical control, an acceleration control unit schedules fuel during throttle movements in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "keep fuel flow constant whatever the lever does, throughout the flight envelope, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "shut off fuel completely whenever the lever is moved forward, in every phase of operation, regardless of altitude effects"
+   },
+   {
+    "id": "C",
+    "text": "give the maximum safe acceleration without causing compressor surge or an over-rich mixture that would flame out or overheat"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Acceleration scheduling."
+   }
+  ],
+  "explanation": {
+   "correct": "Acceleration scheduling meters the extra fuel progressively against sensed pressures so the engine accelerates without surge or excessive EGT.",
+   "whyOthersAreWrong": {
+    "A": "Fuel flow must rise for acceleration; constant flow would stall the acceleration.",
+    "B": "Fuel is increased, not shut off, on forward lever movement."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-100",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Variable stator vane (VSV) actuation controlled by the EEC serves to",
+  "options": [
+   {
+    "id": "A",
+    "text": "match compressor stage airflow angles to the operating speed, preventing stall at part speed"
+   },
+   {
+    "id": "B",
+    "text": "change the turbine blade angle during flight, by design and in all cases, as the normal fitted arrangement"
+   },
+   {
+    "id": "C",
+    "text": "open the passenger service panels in an emergency, under all approved conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "VSV purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "VSVs are scheduled against corrected speed to keep the front stages unstalled during starting and low-speed running.",
+   "whyOthersAreWrong": {
+    "B": "Turbine blades are fixed; the variable geometry is in the compressor.",
+    "C": "VSVs are engine airflow devices, unrelated to cabin panels."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-101",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If an EEC input sensor fails, a typical FADEC design will",
+  "options": [
+   {
+    "id": "A",
+    "text": "shut down both channels immediately for any single sensor fault, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "B",
+    "text": "use the other channel's value, a model-based substitute or a voted value, and record the fault while continuing controlled operation"
+   },
+   {
+    "id": "C",
+    "text": "ignore all remaining sensors and run open-loop at maximum fuel, on most types in service today, at all normal power settings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Sensor fault accommodation."
+   }
+  ],
+  "explanation": {
+   "correct": "Fault accommodation — cross-channel values, voting and synthesis — keeps the engine controlled with a recorded degradation.",
+   "whyOthersAreWrong": {
+    "A": "Single sensor faults are accommodated, not a cause for total shutdown.",
+    "C": "Open-loop maximum fuel is never a designed response."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-102",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine control rigging on a FADEC installation mainly concerns",
+  "options": [
+   {
+    "id": "A",
+    "text": "adjusting cable tension between the lever and the metering valve, throughout the flight envelope, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "setting the magneto timing with a timing light, in every phase of operation, regardless of altitude effects, by design and in all cases"
+   },
+   {
+    "id": "C",
+    "text": "the correct installation and adjustment of the lever/throttle transducers and actuators so that sensed positions match actual positions"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "FADEC rigging."
+   }
+  ],
+  "explanation": {
+   "correct": "With no mechanical linkage, rigging verifies transducer zeros and actuator travels against the EEC's sensed values.",
+   "whyOthersAreWrong": {
+    "A": "There are no control cables to the metering valve in FADEC.",
+    "B": "Magneto timing belongs to piston-engine ignition."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-103",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A FADEC system can provide automatic thrust control functions such as autothrottle interface by",
+  "options": [
+   {
+    "id": "A",
+    "text": "accepting thrust/N1/EPR demands from the autoflight system and scheduling the engine to hold them"
+   },
+   {
+    "id": "B",
+    "text": "moving the thrust levers mechanically with cables from the autopilot, as the normal fitted arrangement"
+   },
+   {
+    "id": "C",
+    "text": "switching the engines off and on to average the required thrust, under all approved conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "Autothrottle interface."
+   }
+  ],
+  "explanation": {
+   "correct": "The autoflight system sends a demand; the EEC holds the commanded parameter precisely, with the levers driven by the autothrottle servos where fitted.",
+   "whyOthersAreWrong": {
+    "B": "Demand is an electronic signal to the EEC, not a cable drive to the engine.",
+    "C": "Engines are never cycled on/off to average thrust."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-104",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(e)",
+    "title": "Engines — Engine Control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Data recorded by the EEC for maintenance includes",
+  "options": [
+   {
+    "id": "A",
+    "text": "audio recordings of the flight deck conversations, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "fault snapshots, exceedances and trend data that can be downloaded for analysis on the ground"
+   },
+   {
+    "id": "C",
+    "text": "the personal data of the passengers on board, in normal service use, on most types in service today"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(e) Engines — Engine Control",
+    "locator": "Appendix I, 14.1(e)",
+    "note": "EEC recorded data."
+   }
+  ],
+  "explanation": {
+   "correct": "EEC memory stores engineering data — faults, exceedance snapshots and trend points — for maintenance download.",
+   "whyOthersAreWrong": {
+    "A": "Flight deck audio is recorded by the CVR, not the EEC.",
+    "C": "The EEC records engine data only."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

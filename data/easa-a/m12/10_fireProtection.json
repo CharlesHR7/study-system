@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "EASA-M12-317",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine fire detection systems commonly use:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single smoke detector mounted in the cabin ceiling, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "continuous-loop sensing elements (pneumatic/resistance or thermocouple types) around the engine compartment"
+   },
+   {
+    "id": "C",
+    "text": "the pilot's view of the engine through a fireproof window, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Fire detection methods (ATA 26)."
+   }
+  ],
+  "explanation": {
+   "correct": "Fire loops give rapid, zoned warning of overheat/fire conditions in the bay; dual-loop logic on larger types reduces false warnings.",
+   "whyOthersAreWrong": {
+    "A": "Cabin smoke detection does not protect the engine bay.",
+    "C": "There is no fire-viewing window provision."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-318",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A pneumatic (gas-filled) continuous fire detector loop works by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "gas expansion in the tube with temperature rise closing an alarm switch; an averaging/integrity function monitors the loop's health"
+   },
+   {
+    "id": "B",
+    "text": "melting of a fusible link that drops a warning flag, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "ionisation of the air inside the tube by flame radiation, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Pneumatic loop principle."
+   }
+  ],
+  "explanation": {
+   "correct": "The Systron-Donner type combines an average-temperature alarm with a discrete (local hot spot) response and integrity monitoring.",
+   "whyOthersAreWrong": {
+    "B": "Fusible links are single-point devices, not continuous loops.",
+    "C": "Ionisation describes some smoke detectors, not the pneumatic loop."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-319",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A resistance-type (thermistor) fire detection loop changes:",
+  "options": [
+   {
+    "id": "A",
+    "text": "its electrical resistance as temperature changes along the element, triggering the alarm at the threshold"
+   },
+   {
+    "id": "B",
+    "text": "its length as it expands, pulling a warning lever mechanically, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "colour permanently when it has been exposed to a fire, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Resistance loop principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Semiconductor core material in the loop lowers resistance with heat; the control unit reads this as the fire/overheat signal and also monitors for faults.",
+   "whyOthersAreWrong": {
+    "B": "Mechanical expansion levers are not the loop's output.",
+    "C": "Colour change is not the sensing mechanism."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-320",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dual-loop fire detection with 'AND' logic (both loops must agree) is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "double the speed at which a real fire is detected, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "allow the crew to ignore the first warning safely, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "reduce false fire warnings while keeping a single-loop failure from disabling protection entirely"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Dual-loop logic."
+   }
+  ],
+  "explanation": {
+   "correct": "AND logic with fault monitoring means a single short cannot cry 'fire', yet a failed loop degrades the system in a controlled, annunciated way.",
+   "whyOthersAreWrong": {
+    "A": "Agreement logic slightly delays, not speeds, detection.",
+    "B": "Warnings are never to be ignored by design intent."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-321",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fire detection loop fault (open circuit/short) is annunciated differently from a fire so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fault can be ignored for the rest of the type's life, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "the crew and engineers can distinguish a system fault from a real fire warning"
+   },
+   {
+    "id": "C",
+    "text": "the loop can be repaired in flight by the crew, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Fault versus fire annunciation."
+   }
+  ],
+  "explanation": {
+   "correct": "Control units discriminate fire signals from loop faults (e.g. detector fault caption), because the responses differ completely.",
+   "whyOthersAreWrong": {
+    "A": "Faults must be rectified per the MEL/manual, not ignored for life.",
+    "C": "Loop repair is a ground maintenance task."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-322",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Smoke detectors in baggage/cargo compartments or lavatories are typically of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the continuous fire-loop type wrapped around the compartment, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "a heat-only type that responds above 200 degrees C, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "optical (photoelectric) or ionisation type, sensing smoke particles in the air"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Smoke detection types."
+   }
+  ],
+  "explanation": {
+   "correct": "Smoke sensing detects a smouldering fire long before flame/heat thresholds are reached — essential in enclosed unoccupied spaces.",
+   "whyOthersAreWrong": {
+    "A": "Fire loops detect heat in engine bays, not smoke in cabins.",
+    "B": "By 200 °C a cabin fire is fully developed; smoke detection acts far earlier."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-323",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine fire extinguishing systems use bottles of agent (commonly a halogenated agent or modern replacement) that are discharged:",
+  "options": [
+   {
+    "id": "A",
+    "text": "automatically into the cabin whenever smoke is detected, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "into the engine compartment through distribution pipes/nozzles when the crew operates the fire handle/switch"
+   },
+   {
+    "id": "C",
+    "text": "onto the outside of the fuselage to cool the skin, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Fire extinguishing system operation."
+   }
+  ],
+  "explanation": {
+   "correct": "One or two shots per engine are provided; the fire handle typically also shuts off fuel, hydraulics and electrics to the engine (fire shut-off functions).",
+   "whyOthersAreWrong": {
+    "A": "Agents are never discharged into the occupied cabin.",
+    "C": "The agent must flood the engine bay internally."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-324",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fire extinguisher bottle is discharged by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "an electrically fired explosive cartridge (squib) that ruptures the outlet disc/frangible seal"
+   },
+   {
+    "id": "B",
+    "text": "the pilot pulling a cable that unscrews the bottle valve, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "melting of a solder plug when the bottle gets hot, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Bottle discharge mechanism."
+   }
+  ],
+  "explanation": {
+   "correct": "Squib firing gives instant, reliable discharge on selection; bottle pressure and squib continuity are monitored/checked on servicing.",
+   "whyOthersAreWrong": {
+    "B": "No manual unscrewing mechanism is fitted.",
+    "C": "Bottles must not discharge merely from heat; they are crew-commanded."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-325",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bottle pressure checks on fire extinguishers are made by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "reading the fitted pressure gauge (temperature-corrected) and/or weighing, per the maintenance schedule"
+   },
+   {
+    "id": "B",
+    "text": "discharging a small amount of agent to test the pressure, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "tapping the bottle and judging the sound it makes, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Extinguisher bottle checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Pressure varies with temperature, so gauge readings are compared against the temperature-compensated chart; low pressure means leakage and bottle replacement.",
+   "whyOthersAreWrong": {
+    "B": "Discharging agent for a check wastes the shot and is prohibited.",
+    "C": "Sound tells nothing quantitative about pressure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-326",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a fire extinguisher discharge (real or inadvertent) on the ground, the necessary actions include:",
+  "options": [
+   {
+    "id": "A",
+    "text": "simply resetting the fire warning and returning the aircraft to service, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "topping up the bottle with compressed air to restore its pressure, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "replacing/recharging the bottle, inspecting the bay and system, and investigating the cause before further flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Post-discharge actions."
+   }
+  ],
+  "explanation": {
+   "correct": "A discharged bottle leaves the aircraft unprotected; the bay may hold fire damage or the cause of a false discharge — both must be resolved.",
+   "whyOthersAreWrong": {
+    "A": "A reset does not restore extinguishing capability.",
+    "B": "Bottles are charged with the specified agent/nitrogen by approved agencies, not topped with air."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-327",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The fire handle/switch functions on many types include, besides extinguisher arming:",
+  "options": [
+   {
+    "id": "A",
+    "text": "opening the cabin doors for evacuation automatically, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "shutting off fuel (and on some types hydraulics and generator) to the affected engine"
+   },
+   {
+    "id": "C",
+    "text": "switching off the fire detection system to silence it, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Fire handle associated functions."
+   }
+  ],
+  "explanation": {
+   "correct": "Isolating fuel and services starves the fire and prevents the extinguisher being defeated by continued fuel feed.",
+   "whyOthersAreWrong": {
+    "A": "Door operation is not a fire-handle function.",
+    "C": "Detection stays live; silencing is by the warning reset, not switch-off."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-328",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A system test of the fire detection/extinguishing circuits verifies:",
+  "options": [
+   {
+    "id": "A",
+    "text": "that agent actually discharges into the engine bay, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "that the detection loop melts at the correct temperature, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "loop integrity, warning lights/captions, squib circuit continuity (with safety precautions) and bottle pressure indications"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Fire system tests."
+   }
+  ],
+  "explanation": {
+   "correct": "Built-in test and maintenance tests prove the electrical paths and warnings without firing the bottles; squib testing uses current-limited test equipment.",
+   "whyOthersAreWrong": {
+    "A": "Tests never discharge agent as a routine check.",
+    "B": "Loops are not destructively melt-tested."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-329",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thermal (heat) fuses/plugs and overheat switches in bays differ from fire loops in that they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "are the primary fire warning for the whole engine bay, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "give local overheat protection/indication for specific equipment rather than area fire warning"
+   },
+   {
+    "id": "C",
+    "text": "replace the need for any fire extinguishing system, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "Overheat versus fire detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Discrete sensors protect defined hot spots (e.g. bleed ducts, gearboxes); the fire loop provides the area fire warning and extinguishing release logic.",
+   "whyOthersAreWrong": {
+    "A": "Area fire warning is the loop's role.",
+    "C": "Extinguishing is still required with detection fitted."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-330",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(a)",
+    "title": "Fire Protection — Detection, Extinguishing and Tests"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A false fire warning is most dangerous operationally because it may:",
+  "options": [
+   {
+    "id": "A",
+    "text": "lead the crew to shut down a healthy engine or discharge extinguishers unnecessarily, and erode trust in real warnings"
+   },
+   {
+    "id": "B",
+    "text": "damage the fire detection loop permanently by itself, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "cause the extinguisher bottles to explode from pressure, whenever the system is in operation, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(a) Fire Protection — Detection, Extinguishing and Tests",
+    "locator": "Appendix I, 12.10(a)",
+    "note": "False warning consequences."
+   }
+  ],
+  "explanation": {
+   "correct": "False warnings have caused unnecessary shutdowns and accidents; hence dual-loop logic, fault discrimination and rigorous loop maintenance.",
+   "whyOthersAreWrong": {
+    "B": "A warning does not itself damage the loop.",
+    "C": "Bottles do not explode from a warning signal."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-331",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Portable extinguishers suitable for use inside the cabin must be of a type that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "is effective on the expected fire classes without producing toxic concentrations in the occupied space (e.g. approved halon-replacement or water types as specified)"
+   },
+   {
+    "id": "B",
+    "text": "uses carbon dioxide only, in unlimited quantity in the cabin, in accordance with the general design practice for helicopters certificated in this category, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "contains dry powder, which is preferred for cabin use, in accordance with the general design practice for helicopters certificated in this category, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Portable extinguisher selection."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin extinguishers are chosen for the fire classes present and crew/passenger safety; the aircraft's equipment list specifies type and location.",
+   "whyOthersAreWrong": {
+    "B": "CO₂ in quantity in a small cabin is itself an asphyxiation hazard and is restricted.",
+    "C": "Dry powder is generally unsuitable for cabins/avionics (obscuration, corrosion, cleanup)."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-332",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A water-type portable extinguisher is suitable for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "electrical fires in the avionics bay, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "fuel fires around the refuelling point, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "Class A fires (wood, fabric, paper) but must never be used on electrical or fuel fires"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Water extinguisher application."
+   }
+  ],
+  "explanation": {
+   "correct": "Water cools Class A material but spreads fuel fires and conducts electricity — it is placarded accordingly.",
+   "whyOthersAreWrong": {
+    "A": "Water on electrical fires risks electrocution and damage.",
+    "B": "Water on fuel spreads the burning liquid."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-333",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Halon (BCF) portable extinguishers are effective because they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "cool the fire by absorbing heat as the gas expands, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "interrupt the chemical chain reaction of combustion, working on Class A, B and electrical fires with little residue"
+   },
+   {
+    "id": "C",
+    "text": "smother the fire by forming a thick foam blanket, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Halon extinguisher action."
+   }
+  ],
+  "explanation": {
+   "correct": "Halon agents are clean, effective and electrically safe, which made them the cabin standard; environmental rules now drive approved replacements.",
+   "whyOthersAreWrong": {
+    "A": "Cooling is a minor secondary effect, not the mechanism.",
+    "C": "Foam blanketing describes foam extinguishers, not halon."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-334",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Portable extinguisher serviceability checks include:",
+  "options": [
+   {
+    "id": "A",
+    "text": "discharging a short burst before each flight to prove it works, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "checking that the extinguisher is empty so it cannot leak, in every phase of flight and ground operation, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "pressure gauge in the green (where fitted), seal/pin intact, weight within limits, access unobstructed and inspection date valid"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Portable extinguisher checks."
+   }
+  ],
+  "explanation": {
+   "correct": "The daily/scheduled check confirms the extinguisher is charged, sealed, in date and reachable; any doubt means replacement.",
+   "whyOthersAreWrong": {
+    "A": "Test discharges waste agent and break the seal.",
+    "B": "An empty extinguisher is unserviceable by definition."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-335",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The correct technique for using a portable extinguisher on a cabin fire is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "aim at the top of the flames to push them downward, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "aim at the base of the flames and sweep across, from a position with an escape route behind you"
+   },
+   {
+    "id": "C",
+    "text": "empty the whole extinguisher from the maximum possible distance, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Extinguisher technique."
+   }
+  ],
+  "explanation": {
+   "correct": "Attacking the base cuts the fire at its fuel source; keeping an exit behind you and approaching as close as safely possible makes the agent effective.",
+   "whyOthersAreWrong": {
+    "A": "Flame tops are not the target; the base is.",
+    "C": "Too far away, the agent disperses before reaching the fire."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-336",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After using a portable extinguisher in the cabin, the crew must consider:",
+  "options": [
+   {
+    "id": "A",
+    "text": "ventilation of fumes, monitoring for re-ignition, and the health effects of agent and smoke on occupants"
+   },
+   {
+    "id": "B",
+    "text": "that the fire is certainly out and no further watch is needed, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "refilling the extinguisher from the engine fire bottles, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Post-fire actions in cabin."
+   }
+  ],
+  "explanation": {
+   "correct": "Smouldering can re-ignite and extinguishing agents/smoke are respiratory hazards; the area is monitored and ventilated and a landing made as appropriate.",
+   "whyOthersAreWrong": {
+    "B": "Re-ignition is a real risk; monitoring is mandatory.",
+    "C": "Portable extinguishers are replaced, not refilled from fixed bottles."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-337",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dry-powder extinguishers are generally avoided in aircraft cabins because the powder:",
+  "options": [
+   {
+    "id": "A",
+    "text": "obscures vision, is harmful to breathe, and is corrosive/contaminating to avionics and structure"
+   },
+   {
+    "id": "B",
+    "text": "is too heavy for the crew to lift in an emergency, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "does not work on any class of fire at all, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Dry powder disadvantages in aircraft."
+   }
+  ],
+  "explanation": {
+   "correct": "Powder's collateral damage and obscuration in a confined cabin outweigh its fire performance; clean agents are specified instead.",
+   "whyOthersAreWrong": {
+    "B": "Weight is not the deciding factor.",
+    "C": "Powder is effective on several classes — the problem is its side effects."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-338",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A CO₂ extinguisher used in a confined cabin space carries the additional hazard of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "producing a conductive residue over the avionics, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "exploding if the cabin temperature is above 30 degrees, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "displacing oxygen and chilling burns from the discharge horn; use is restricted and ventilated afterwards"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "CO₂ extinguisher hazards."
+   }
+  ],
+  "explanation": {
+   "correct": "CO₂ is an asphyxiant in quantity and the horn reaches frostbite temperatures; aircraft cabin use follows strict type-specific provision.",
+   "whyOthersAreWrong": {
+    "A": "CO₂ leaves no residue — that is one of its advantages.",
+    "B": "Cylinders are designed for far higher temperatures than 30 °C."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-339",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The location of portable extinguishers in the aircraft is determined so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "all extinguishers are kept together in the baggage hold, in every phase of flight and ground operation, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "at least one is readily accessible in the flight deck and others are distributed by the cabin/baggage layout per the approved equipment list"
+   },
+   {
+    "id": "C",
+    "text": "they are stowed under passenger seats where space allows, under all approved operating conditions, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Extinguisher location."
+   }
+  ],
+  "explanation": {
+   "correct": "Accessibility in the areas of risk (flight deck first) is the rule; stowage in an inaccessible hold defeats the purpose.",
+   "whyOthersAreWrong": {
+    "A": "Hold stowage makes them unreachable in flight.",
+    "C": "Under-seat stowage is not the approved accessible location."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-340",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.10(b)",
+    "title": "Fire Protection — Portable Fire Extinguishers"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An extinguisher found with a broken seal but full pressure should be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "resealed with tape and returned to its bracket, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "ignored, because the pressure gauge shows full, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "treated as suspect: removed and sent for check/replacement, since the seal shows it may have been used or tampered with"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.10(b) Fire Protection — Portable Fire Extinguishers",
+    "locator": "Appendix I, 12.10(b)",
+    "note": "Broken seal action."
+   }
+  ],
+  "explanation": {
+   "correct": "The anti-tamper seal is part of the serviceability evidence; a broken seal breaks the chain of assurance for a safety item.",
+   "whyOthersAreWrong": {
+    "A": "Tape is not an approved seal.",
+    "B": "Pressure alone does not restore the assurance the seal provides."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

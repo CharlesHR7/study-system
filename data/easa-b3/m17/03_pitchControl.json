@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "EASA-M17-045",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical constant-speed governor, the flyweights respond to engine speed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "moving inward as speed rises, because the speeder spring becomes stronger with speed"
+      },
+      {
+        "id": "B",
+        "text": "moving outward with centrifugal force as speed rises, lifting the pilot valve against the speeder spring"
+      },
+      {
+        "id": "C",
+        "text": "Governor flyweights are spun by the engine; rising speed throws them outward and moves the pilot valve, while the speeder spring opposes them with the force set by the pilot's RPM lever."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor flyweights and speeder spring."
+      }
+    ],
+    "explanation": {
+      "correct": "The flyweights act through the pilot valve; they do not drive the spring as their output.",
+      "whyOthersAreWrong": {
+        "A": "driving the speeder spring directly, without any connection to the pilot valve",
+        "C": "Flyweights move outward, not inward, as speed rises; the spring force is set by the lever, not by speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-046",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The speeder spring in a constant-speed governor is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "return the propeller blades to fine pitch whenever the engine is shut down"
+      },
+      {
+        "id": "B",
+        "text": "set the speed at which the flyweights balance, as selected by the propeller (RPM) lever"
+      },
+      {
+        "id": "C",
+        "text": "The pilot compresses or relaxes the speeder spring with the RPM lever; the governor then holds the speed at which flyweight force balances that spring force."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Speeder spring function."
+      }
+    ],
+    "explanation": {
+      "correct": "The governor pump is gear-driven by the engine; the spring does not drive it.",
+      "whyOthersAreWrong": {
+        "A": "drive the governor oil pump so that pressure rises with engine torque",
+        "C": "Blade return forces come from oil pressure, CTM, counterweights or springs in the hub, not from the governor's speeder spring."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-047",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When the propeller is in an overspeed condition, the governor pilot valve moves so that oil is directed to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "drive the blades toward coarse pitch, increasing load and reducing RPM"
+      },
+      {
+        "id": "B",
+        "text": "drive the blades toward fine pitch, reducing load and raising RPM further"
+      },
+      {
+        "id": "C",
+        "text": "Overspeed means the flyweights lift the pilot valve so oil drives the pitch toward coarse; the greater load brings RPM back down to the set value."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor action in overspeed."
+      }
+    ],
+    "explanation": {
+      "correct": "Ordinary governing corrections do not involve the feathering pump; feathering is a separate selection.",
+      "whyOthersAreWrong": {
+        "B": "the feathering pump, which immediately feathers the propeller for safety",
+        "C": "Fine pitch would unload the engine and make the overspeed worse."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-048",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When the propeller is in an underspeed condition (RPM below the set value), the governor acts to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "move the blades toward coarse pitch, increasing load to hold RPM down"
+      },
+      {
+        "id": "B",
+        "text": "In underspeed the speeder spring pushes the pilot valve to route oil for a pitch decrease; with less load the engine accelerates back to the set RPM."
+      },
+      {
+        "id": "C",
+        "text": "move the blades toward fine pitch, reducing load so RPM can rise"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor action in underspeed."
+      }
+    ],
+    "explanation": {
+      "correct": "Underspeed correction is a normal pilot-valve metering action, not a relief-valve dump.",
+      "whyOthersAreWrong": {
+        "A": "open the overspeed relief valve so that engine oil pressure is dumped",
+        "B": "Coarse pitch is the response to overspeed, not to underspeed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-049",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the on-speed condition, the governor pilot valve is positioned so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "full governor pressure is applied continuously to the fine-pitch side of the piston"
+      },
+      {
+        "id": "B",
+        "text": "On speed, flyweight and spring forces balance and the pilot valve lands cover the ports, holding the piston — and therefore the pitch — steady."
+      },
+      {
+        "id": "C",
+        "text": "oil flow to and from the propeller pitch-change piston is effectively blocked or balanced"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "On-speed governor condition."
+      }
+    ],
+    "explanation": {
+      "correct": "Venting the circuit would lose pitch control; it does not occur in the on-speed state.",
+      "whyOthersAreWrong": {
+        "A": "the propeller oil circuit is vented to the engine sump at maximum flow rate",
+        "B": "Continuous full pressure to one side would drive the pitch to a stop; on-speed means no net movement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-050",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a single-acting propeller system, pitch change in one direction is produced by governor oil pressure and in the other direction by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a second oil pump that supplies pressure only for the return movement"
+      },
+      {
+        "id": "B",
+        "text": "aerodynamic/centrifugal twisting moments, counterweights or a spring in the hub"
+      },
+      {
+        "id": "C",
+        "text": "Single-acting units use oil pressure one way and natural forces (CTM, counterweights, feathering spring) the other way — the classic arrangement uses oil to fine pitch and counterweights/CTM to coarsen."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Single-acting pitch change."
+      }
+    ],
+    "explanation": {
+      "correct": "Direct mechanical drive by the pilot describes old mechanical controllable props, not hydraulic single-acting units.",
+      "whyOthersAreWrong": {
+        "A": "the pilot moving the blades directly with a mechanical screwjack linkage",
+        "C": "A second pump is not part of the single-acting principle; only one pressure action exists."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-051",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a double-acting propeller system, pitch is changed in both directions by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "governor oil pressure applied to either side of the pitch-change piston"
+      },
+      {
+        "id": "B",
+        "text": "centrifugal twisting moment in one direction and a coil spring in the other"
+      },
+      {
+        "id": "C",
+        "text": "Double-acting systems meter pressurised oil to both faces of the piston, giving powered movement toward fine and toward coarse pitch."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Double-acting pitch change."
+      }
+    ],
+    "explanation": {
+      "correct": "Engine torque and ATM are not the powered actuators of a double-acting hydraulic unit.",
+      "whyOthersAreWrong": {
+        "B": "engine torque in one direction and aerodynamic twisting moment in the other",
+        "C": "Natural-force return describes single-acting systems, not double-acting ones."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-052",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a typical single-acting tractor installation where oil pressure moves the blades toward fine pitch, a total loss of governor oil pressure will cause the blades to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "move toward coarse pitch, and possibly to feather, under CTM and counterweight force"
+      },
+      {
+        "id": "B",
+        "text": "move toward fine pitch and cause a dangerous engine overspeed on the ground"
+      },
+      {
+        "id": "C",
+        "text": "With oil pressure gone, the unopposed counterweight and centrifugal twisting forces drive the blades coarse — a fail-safe direction that prevents overspeed."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Failure behaviour: loss of oil pressure."
+      }
+    ],
+    "explanation": {
+      "correct": "The piston is not hydraulically locked in this failure; the natural forces move it.",
+      "whyOthersAreWrong": {
+        "B": "stay exactly at their last position because the piston locks hydraulically",
+        "C": "Loss of the fine-pitch force cannot drive the blades finer; the remaining forces act toward coarse."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-053",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Feathering a propeller means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "turning the blades to the finest possible angle so the engine idles with least load"
+      },
+      {
+        "id": "B",
+        "text": "Feathered blades align their chords with the flight direction, stopping windmilling and giving minimum drag from a dead engine."
+      },
+      {
+        "id": "C",
+        "text": "turning the blades to a very coarse angle, roughly parallel to the airflow, to stop rotation and minimise drag"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Feathering."
+      }
+    ],
+    "explanation": {
+      "correct": "Feathering is an aerodynamic pitch position, not a mechanical shaft brake.",
+      "whyOthersAreWrong": {
+        "A": "locking the propeller brake so the shaft cannot rotate with the engine running",
+        "B": "The finest angle is the opposite extreme and would maximise windmilling drag."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-054",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A feathering check on the ground should be carried out in accordance with the manual because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "feathering on the ground is impossible and can only ever be done in flight"
+      },
+      {
+        "id": "B",
+        "text": "prolonged or repeated feathering at low RPM can overload the starter, battery and feathering pump, and may be limited by the manufacturer"
+      },
+      {
+        "id": "C",
+        "text": "Feather/unfeather cycles draw heavily on the feathering pump or accumulator and starter; manufacturers limit ground checks and prescribe the procedure and RPM."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Feathering checks and limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Selecting feather drives pitch coarse and RPM falls; it does not cause a violent overspeed.",
+      "whyOthersAreWrong": {
+        "A": "the propeller will always overspeed violently the moment feather is selected",
+        "C": "Ground feathering checks are a normal, prescribed maintenance action when done per the manual."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-055",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "To unfeather a propeller in flight, the system typically uses:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an auxiliary (feathering) pump or accumulator pressure to drive the blades back toward fine pitch"
+      },
+      {
+        "id": "B",
+        "text": "the starter motor alone, which mechanically forces the blades out of feather"
+      },
+      {
+        "id": "C",
+        "text": "Unfeathering needs oil pressure when the engine-driven governor pump is not turning; an electric feathering pump or stored accumulator pressure supplies it."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Unfeathering."
+      }
+    ],
+    "explanation": {
+      "correct": "Airflow alone cannot drive the blades out of feather against the pitch-change mechanism.",
+      "whyOthersAreWrong": {
+        "B": "reverse airflow at high speed, which blows the blades back to the flight range",
+        "C": "The starter may crank the engine once pitch is coming off feather, but it does not move the blades itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-056",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Reverse pitch (beta) on a turboprop is used primarily:",
+    "options": [
+      {
+        "id": "A",
+        "text": "in the cruise, to allow the propeller to absorb power at negative torque settings"
+      },
+      {
+        "id": "B",
+        "text": "after touchdown, to produce reverse thrust for braking and to shorten the landing roll"
+      },
+      {
+        "id": "C",
+        "text": "Reverse pitch gives negative blade angle and backward thrust for ground deceleration, and the beta range also covers ground handling at low power."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Reverse pitch operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Starting uses fuel/ignition scheduling and the low pitch stop, not reverse pitch selection.",
+      "whyOthersAreWrong": {
+        "A": "during engine start, to prevent the propeller from rotating until oil pressure rises",
+        "C": "Cruise uses the alpha (governing) range with positive pitch; reverse is a ground/landing function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-057",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the beta range of a turboprop propeller, blade angle is controlled:",
+    "options": [
+      {
+        "id": "A",
+        "text": "by the constant-speed governor in exactly the same way as in the alpha range"
+      },
+      {
+        "id": "B",
+        "text": "Below flight idle the propeller leaves constant-speed governing: the power lever schedules blade angle directly (beta control) for ground operation and reverse."
+      },
+      {
+        "id": "C",
+        "text": "directly by the power lever through a mechanical/hydraulic follow-up, rather than by the governor holding RPM"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Beta range control."
+      }
+    ],
+    "explanation": {
+      "correct": "The overspeed governor is a protective backup, not the beta-range controller.",
+      "whyOthersAreWrong": {
+        "A": "by the overspeed governor, which takes over all pitch control below flight idle",
+        "B": "The governor governs RPM only in the alpha (flight) range; beta is direct blade-angle control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-058",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The low pitch stop (ground fine pitch stop) is fitted to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "prevent the blades from reaching feather when the engine is shut down in flight"
+      },
+      {
+        "id": "B",
+        "text": "prevent the blade angle from going too fine on the ground, which would overload or overspeed the engine at low forward speed"
+      },
+      {
+        "id": "C",
+        "text": "A mechanical stop limits how fine the blades can go in ground operation so the engine cannot be unloaded into overspeed or excessive RPM at static conditions."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Low pitch stop."
+      }
+    ],
+    "explanation": {
+      "correct": "The stop is a fixed mechanical limit, not a device that holds a cruise angle after governor failure.",
+      "whyOthersAreWrong": {
+        "A": "hold the blades at the exact cruise angle whenever the governor fails",
+        "C": "Feather is at the coarse extreme; the low pitch stop works at the fine extreme."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-059",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A flight fine pitch stop (alpha stop) differs from the ground stop in that it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "allows the blades to go finer in flight than on the ground for better climb thrust"
+      },
+      {
+        "id": "B",
+        "text": "In flight the blades must not reach ground-fine angles, which at flight speeds would cause serious overspeed; the flight stop is withdrawn or reset for ground operation."
+      },
+      {
+        "id": "C",
+        "text": "prevents the blades going as fine in flight as they may on the ground, protecting against overspeed in a dive or descent"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Flight fine pitch stop."
+      }
+    ],
+    "explanation": {
+      "correct": "The flight stop is a pitch-limiting device, not a gear warning device.",
+      "whyOthersAreWrong": {
+        "A": "only operates when the landing gear is down and locked, as a warning device",
+        "B": "Finer pitch in flight is the hazard the stop prevents, not a benefit it provides."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-060",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An overspeed governor on a turboprop installation provides protection by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "sensing RPM independently and driving the pitch toward coarse if the main governor fails to control speed"
+      },
+      {
+        "id": "B",
+        "text": "shutting off fuel to the engine whenever RPM exceeds the cruise value"
+      },
+      {
+        "id": "C",
+        "text": "The overspeed governor is a backup flyweight unit that takes over oil metering to coarsen pitch if the primary governor lets RPM rise too far."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Overspeed protection."
+      }
+    ],
+    "explanation": {
+      "correct": "It does not disconnect the drive; the propeller stays coupled to the gearbox.",
+      "whyOthersAreWrong": {
+        "B": "disconnecting the propeller from the reduction gearbox at excessive speed",
+        "C": "Fuel shutoff is not the overspeed governor's function; it controls pitch."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-061",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Negative torque sensing (NTS) on a turboprop protects against:",
+    "options": [
+      {
+        "id": "A",
+        "text": "excessive positive torque on take-off, by limiting fuel flow to the engine"
+      },
+      {
+        "id": "B",
+        "text": "If an engine fails, the windmilling propeller can back-drive it with high drag; NTS detects the negative torque signal and autofeathers/coarsens the pitch to cut the drag."
+      },
+      {
+        "id": "C",
+        "text": "a failed engine driving the propeller into high drag, by sensing negative torque and driving the blades toward feather"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Negative torque sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "NTS responds to negative torque from a failed engine, not to dive overspeed or braking.",
+      "whyOthersAreWrong": {
+        "A": "propeller overspeed in a steep dive, by applying the propeller brake automatically",
+        "B": "Torque limiting on take-off is a different system (torque limiter/fuel scheduling), not NTS."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-062",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An auto-feather system arms and operates so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "if an engine fails during take-off, its propeller feathers automatically and the live engine may get increased power (on some types)"
+      },
+      {
+        "id": "B",
+        "text": "both propellers feather together whenever either engine loses any power at all"
+      },
+      {
+        "id": "C",
+        "text": "Auto-feather is armed for take-off; a torque/power loss on one engine triggers feathering of that propeller only, reducing drag at the critical moment."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Auto-feather."
+      }
+    ],
+    "explanation": {
+      "correct": "Auto-feather is triggered by power loss with the system armed, not by altitude.",
+      "whyOthersAreWrong": {
+        "B": "the propeller feathers whenever the aircraft climbs through a preset altitude",
+        "C": "Only the failed engine's propeller feathers; feathering both would remove all thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-063",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electrical pitch change propellers move the blades by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "electrically operated valves that meter engine oil to a hydraulic piston"
+      },
+      {
+        "id": "B",
+        "text": "an electric motor in the hub driving a gear or screw mechanism, supplied through slip rings and brushes"
+      },
+      {
+        "id": "C",
+        "text": "In electric pitch-change units a motor mounted in the rotating hub drives the blades through gearing; power reaches it via brush gear and slip rings on the shaft."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Electrical/electronic pitch change."
+      }
+    ],
+    "explanation": {
+      "correct": "Blades are moved by a geared motor drive, not by coils twisting the roots directly.",
+      "whyOthersAreWrong": {
+        "A": "electromagnetic coils that twist each blade root directly without gearing",
+        "C": "Electro-hydraulic valve control describes hydraulic propellers with electric governing signals, not electric pitch-change mechanisms."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-064",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On an electrically governed (electronic control) propeller system, a failure of the electronic control unit typically results in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "immediate feathering of the propeller in all flight conditions without warning"
+      },
+      {
+        "id": "B",
+        "text": "reversion to a backup mode, such as a mechanical governor or a fixed pitch lock, as designed for that installation"
+      },
+      {
+        "id": "C",
+        "text": "Electronic propeller controls are designed with defined failure modes — backup governing or pitch lock — specified in the type design and the manual."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Electronic control failure modes."
+      }
+    ],
+    "explanation": {
+      "correct": "Blades never float freely; the mechanism retains them in a defined state.",
+      "whyOthersAreWrong": {
+        "A": "loss of all pitch control with the blades free to float to any angle",
+        "C": "Feathering in all conditions is not the designed generic failure response."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-065",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A mechanical (counterweight) controllable propeller without hydraulics changes pitch by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the balance between counterweight centrifugal force (toward coarse) and an internal mechanism or aerodynamic forces (toward fine)"
+      },
+      {
+        "id": "B",
+        "text": "oil pressure from the engine gallery acting on a cam inside the hub barrel"
+      },
+      {
+        "id": "C",
+        "text": "Early counterweight propellers rely on the contest between counterweight centrifugal force toward coarse and forces toward fine, controlled by the pilot's setting of the mechanism."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Mechanical pitch control."
+      }
+    ],
+    "explanation": {
+      "correct": "Cables to the blade roots are not used; the hub mechanism moves the blades.",
+      "whyOthersAreWrong": {
+        "B": "the pilot pulling the blades around directly with cables attached to the roots",
+        "C": "There is no oil piston in a purely mechanical counterweight propeller."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-066",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Surging or hunting of a constant-speed propeller (RPM oscillating around the set value) is most likely caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "excessive static balance weights fitted inside the spinner during balancing"
+      },
+      {
+        "id": "B",
+        "text": "Hunting is a control-loop instability: trapped air, a sticky pilot valve or friction in the mechanism makes the governor overcorrect repeatedly."
+      },
+      {
+        "id": "C",
+        "text": "air in the governor oil system, a sticking pilot valve, or worn/sluggish pitch-change mechanism"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governing faults: hunting/surging."
+      }
+    ],
+    "explanation": {
+      "correct": "Indication delay does not make the actual RPM hunt; the fault is in the control system itself.",
+      "whyOthersAreWrong": {
+        "A": "the tachometer cable being too long, which delays the RPM indication only",
+        "B": "Balance weights affect vibration, not the governing control loop stability."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-067",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a steep descent at constant throttle with a constant-speed propeller, as airspeed rises the governor will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fine the pitch to keep the angle of attack of the blades constant"
+      },
+      {
+        "id": "B",
+        "text": "Rising airspeed tends to drive RPM up (windmilling effect); the governor senses the incipient overspeed and coarsens pitch to hold the set RPM."
+      },
+      {
+        "id": "C",
+        "text": "coarsen the pitch to prevent the RPM from rising above the set value"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor response to rising airspeed."
+      }
+    ],
+    "explanation": {
+      "correct": "Governing in a descent is normal alpha-range control; auto-feather/NTS action is not triggered by an ordinary descent.",
+      "whyOthersAreWrong": {
+        "A": "feather the propeller automatically because the torque becomes negative",
+        "B": "Fining the pitch would raise RPM further — the opposite of the required correction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-068",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During take-off with a constant-speed propeller, if the pilot pushes the RPM lever fully forward, the governor will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "drive the blades to the feather position to protect the engine from overspeed"
+      },
+      {
+        "id": "B",
+        "text": "hold the maximum permitted RPM by fining the pitch as much as the stops allow"
+      },
+      {
+        "id": "C",
+        "text": "Full forward RPM lever sets maximum governing speed; the governor uses fine pitch to let the engine reach and hold that RPM for take-off power."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Take-off governing."
+      }
+    ],
+    "explanation": {
+      "correct": "The governor remains in control throughout take-off; it does not disconnect.",
+      "whyOthersAreWrong": {
+        "A": "disconnect itself so the propeller behaves as a fixed-pitch unit for take-off",
+        "C": "Feather is selected with the separate feathering control, not by the RPM lever at full forward."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-069",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A pitch lock device on a turboprop propeller is fitted so that, if oil pressure is lost in flight:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blades are mechanically locked at approximately their existing angle instead of travelling to an extreme"
+      },
+      {
+        "id": "B",
+        "text": "the blades are driven rapidly to feather by stored spring energy in the hub"
+      },
+      {
+        "id": "C",
+        "text": "Pitch lock engages (often if pitch tries to move below a flight range value) to hold a safe blade angle after hydraulic failure, avoiding a runaway to fine pitch and overspeed."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Pitch lock."
+      }
+    ],
+    "explanation": {
+      "correct": "Pitch lock does not disconnect the propeller from the gearbox.",
+      "whyOthersAreWrong": {
+        "B": "the propeller is disconnected from the gearbox and allowed to freewheel",
+        "C": "A drive to feather is the feathering spring/accumulator function on some types, not the pitch lock."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-070",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The propeller governor is normally driven:",
+    "options": [
+      {
+        "id": "A",
+        "text": "by the engine (or reduction gearbox) through a drive gear, so its flyweights sense true propeller RPM"
+      },
+      {
+        "id": "B",
+        "text": "by an electric motor whose speed is set by the pilot from the cockpit panel"
+      },
+      {
+        "id": "C",
+        "text": "The governor is mechanically driven from the engine/gearbox so that flyweight speed is always proportional to propeller RPM."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor drive."
+      }
+    ],
+    "explanation": {
+      "correct": "No windmill vane drives a governor; sensing must be a positive mechanical drive.",
+      "whyOthersAreWrong": {
+        "B": "by airflow over a small windmill vane mounted on the spinner backplate",
+        "C": "Governors are not driven by cockpit-set electric motors."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-071",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Governor oil pressure is usually higher than normal engine oil pressure because the governor contains:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a large reservoir that stores pressure from the previous flight's running"
+      },
+      {
+        "id": "B",
+        "text": "Governors incorporate a pump that takes engine oil and boosts it to the higher pressure needed to move the pitch-change piston against blade forces."
+      },
+      {
+        "id": "C",
+        "text": "its own gear-type pump that boosts pressure for the pitch-change servo"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor oil pump."
+      }
+    ],
+    "explanation": {
+      "correct": "A restriction cannot raise servo pressure above pump capability; the governor has its own pump.",
+      "whyOthersAreWrong": {
+        "A": "a restriction that raises pressure by slowing the engine oil pump down",
+        "B": "Pressure is generated while running, not stored from previous flights (accumulators serve feathering, not normal governing)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-072",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.3",
+        "title": "Propeller Pitch Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the propeller governor drive shaft shears in flight on a single-acting counterweight propeller, the expected result is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blades move to the finest pitch and the engine overspeeds without limit"
+      },
+      {
+        "id": "B",
+        "text": "the blades move toward coarse pitch/feather as governor control is lost, and engine RPM falls"
+      },
+      {
+        "id": "C",
+        "text": "Loss of governor drive stops the pilot valve controlling oil; on counterweight single-acting types the natural forces take the blades coarse and RPM decays."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.3 Propeller Pitch Control",
+        "locator": "Appendix I, 17.3",
+        "note": "Governor drive failure."
+      }
+    ],
+    "explanation": {
+      "correct": "Oil pressure does not drive the governor; the sheared shaft ends speed sensing and control.",
+      "whyOthersAreWrong": {
+        "A": "no change at all, because the governor continues to be driven by oil pressure",
+        "C": "The fail direction of this design is coarse, not fine; unlimited overspeed is what the design guards against."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

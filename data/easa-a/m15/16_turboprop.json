@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "EASA-M15-289",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a free-turbine turboprop, the propeller is driven by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a power turbine that is mechanically independent of the gas-generator spool, through the reduction gearbox"
+      },
+      {
+        "id": "B",
+        "text": "the same turbine that drives the compressor, the propeller being bolted directly to that turbine's shaft"
+      },
+      {
+        "id": "C",
+        "text": "an electric motor fed by the gas generator's starter-generator at all engine power settings, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Free turbine turboprop arrangement."
+      }
+    ],
+    "explanation": {
+      "correct": "Free-turbine designs (e.g. PT6 style) separate the power turbine from the gas generator — only a gas coupling links them — simplifying starting and propeller governing.",
+      "whyOthersAreWrong": {
+        "B": "A shared turbine/shaft describes the single-shaft (fixed-shaft) arrangement, not the free turbine.",
+        "C": "The propeller is turbine-driven mechanically, not by an electric motor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-290",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a gear-coupled (single-shaft) turboprop, the propeller speed is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "completely independent of the gas generator, varying only with the propeller governor setting, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "a fixed proportion of the gas-generator speed, because compressor, turbine and propeller are on one shaft line"
+      },
+      {
+        "id": "C",
+        "text": "always equal to the gas generator speed, no reduction gearing being fitted in this arrangement, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Gear-coupled turboprop arrangement."
+      }
+    ],
+    "explanation": {
+      "correct": "Single-shaft engines tie the propeller to the core through the gearbox: propeller RPM follows core RPM in fixed ratio (constant-speed operation is then a core-speed matter).",
+      "whyOthersAreWrong": {
+        "A": "Independence is the free turbine's property, not the single-shaft's.",
+        "C": "A reduction gearbox is always fitted between turbine and propeller in a turboprop."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-291",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The reduction gearbox of a turboprop is necessary because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the propeller produces more power when it is geared up to a speed higher than the turbine speed, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "gearboxes are needed to reverse the direction of rotation between the turbine and the propeller, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "the turbine runs at tens of thousands of RPM while the propeller must turn at roughly one to two thousand RPM to keep tip speeds efficient and subsonic"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Reduction gear purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Propeller efficiency and noise demand low RPM and subsonic tips; the gearbox bridges the huge speed difference and multiplies torque.",
+      "whyOthersAreWrong": {
+        "A": "The gearing reduces speed toward the propeller, never increases it above turbine speed.",
+        "B": "Direction reversal is not the gearbox's purpose (some types do arrange rotation by gear design, incidentally)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-292",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Beta range in turboprop operation is the range in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "propeller blade angle is controlled directly by the power lever, including ground fine pitch and reverse, below the flight (governing) range"
+      },
+      {
+        "id": "B",
+        "text": "the propeller governor controls speed by varying blade angle automatically at constant RPM in flight, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "the fuel control alone sets both engine power and propeller pitch without any governor action, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Beta range definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Beta is the ground/low-power regime: lever → blade angle directly (through the beta valve/follow-up), giving taxi thrust control and reverse; alpha (flight) range is governor-controlled constant speed.",
+      "whyOthersAreWrong": {
+        "B": "Governor constant-speed control describes the alpha/flight range.",
+        "C": "In beta the lever schedules blade angle (with fuel coordinated), not fuel alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-293",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propeller overspeed protection on a turboprop may include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a brake that clamps the propeller shaft whenever the engine is running above ground idle power, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "an overspeed governor and/or an automatic pitch-increasing (or fuel-limiting) device independent of the primary governor"
+      },
+      {
+        "id": "C",
+        "text": "the feathering pump, which removes oil pressure so the blades are forced to the coarse stops, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Overspeed safety devices (15.16)."
+      }
+    ],
+    "explanation": {
+      "correct": "Layered protection: primary governor, overspeed governor (pitch or fuel action) and, on some types, an Np overspeed trip — because a propeller overspeed can burst the propeller.",
+      "whyOthersAreWrong": {
+        "A": "A shaft brake is not an in-flight overspeed device.",
+        "C": "Feathering uses oil pressure (from the feathering pump) to drive blades toward feather; removing pressure does not force coarse/feather as described."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-294",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The integrated engine/propeller control coordinates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the two propellers of a twin-engine aircraft so that they always rotate at identical speeds, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "the propeller pitch with the landing gear position so pitch cannot change when the gear is up, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "fuel flow and blade angle so that power changes are met without overspeed, overshoot or excessive temperature"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Integrated control function."
+      }
+    ],
+    "explanation": {
+      "correct": "Single-lever or coordinated dual-lever systems marry the fuel schedule to the propeller governor/beta system so the engine/propeller respond as one unit.",
+      "whyOthersAreWrong": {
+        "A": "Propeller synchronising between engines is a separate comfort system, not the integrated engine control.",
+        "B": "Pitch is not interlocked to gear position in that way."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-295",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Negative torque sensing (NTS) on a turboprop acts when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the propeller begins to drive the engine (negative torque, e.g. after failure) — the system increases blade angle toward feather to reduce drag"
+      },
+      {
+        "id": "B",
+        "text": "the torque gauge reads below zero on the ground before the engine has been started for flight, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "the propeller is in reverse on the ground and the torque indication reverses as designed, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Negative torque sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "NTS protects against a failed engine's propeller windmilling with huge drag: sensing torque reversal, it feathers the propeller automatically (a classic turboprop safety device).",
+      "whyOthersAreWrong": {
+        "B": "NTS is a flight failure-protection, not a pre-start gauge check.",
+        "C": "Ground reverse negative readings are normal commanded operation, not the NTS failure case."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-296",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propeller feathering is needed after an engine failure because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a stopped propeller always catches fire if it is not feathered within a few seconds of the failure, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "a windmilling fine-pitch propeller creates enormous drag that can make the aircraft uncontrollable and destroy climb performance"
+      },
+      {
+        "id": "C",
+        "text": "the propeller would otherwise drive the failed engine so fast that the reduction gearbox overheats instantly, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Feathering rationale."
+      }
+    ],
+    "explanation": {
+      "correct": "Feathering aligns the blades with the airflow, minimising drag — the difference between a manageable and an unmanageable engine-out case on a turboprop.",
+      "whyOthersAreWrong": {
+        "A": "Fire is not the reason for feathering.",
+        "C": "Windmilling drag, not gearbox overheating, is the hazard."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-297",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turboprop's torque gauge reads high while Np (propeller speed) is low during a ground check; a likely cause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the torque indicating system always reads high on the ground and the combination can be ignored, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the fuel control is delivering too little fuel, which always raises torque while lowering speed, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "the propeller is at too fine a pitch (or the governor/beta system is maladjusted), loading the engine at low RPM"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Turboprop ground-check diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque = power/speed; a fine-pitch propeller absorbs power at low RPM, driving torque up — check pitch/governor rigging before suspecting the engine core.",
+      "whyOthersAreWrong": {
+        "A": "High torque with low Np is a real loading state, not a gauge quirk to ignore.",
+        "B": "Too little fuel lowers both torque and speed; it does not raise torque."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-298",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a free-turbine turboprop during starting, only the gas generator is cranked because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the power turbine and propeller are not mechanically connected to the gas generator, so the starter turns only the gas-generator spool"
+      },
+      {
+        "id": "B",
+        "text": "the propeller is locked by a brake that cannot be released until the engine reaches ground idle, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "the starter is not powerful enough to turn a propeller, even through the reduction gearbox gearing, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Free-turbine starting advantage."
+      }
+    ],
+    "explanation": {
+      "correct": "Starter load is just the gas generator — a major free-turbine advantage; the propeller begins to turn only as gas energy reaches the power turbine.",
+      "whyOthersAreWrong": {
+        "B": "No propeller brake is needed for starting a free-turbine engine.",
+        "C": "On single-shaft engines starters do crank the propeller through the gearbox; power is sized accordingly."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-299",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propeller governing in the flight (alpha) range holds speed constant by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "varying fuel flow to the engine so the turbine power exactly matches the propeller load at all times, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "varying blade angle: coarsening pitch to absorb more power when speed tends to rise, fining when it tends to fall"
+      },
+      {
+        "id": "C",
+        "text": "opening and closing the compressor bleed valves to unload the gas generator as required by the load, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Constant-speed governing."
+      }
+    ],
+    "explanation": {
+      "correct": "The governor senses Np and meters oil to the pitch-change piston to hold the set speed as power and airspeed vary.",
+      "whyOthersAreWrong": {
+        "A": "Fuel flow sets power; the governor's speed-holding tool is blade angle.",
+        "C": "Bleeds are compressor stability devices, not propeller governing tools."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-300",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Reverse pitch on a turboprop is used:",
+    "options": [
+      {
+        "id": "A",
+        "text": "in flight at cruise to descend rapidly without increasing the aircraft's forward speed at all, during every phase of flight and ground operation of the aircraft, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "only in the hangar, for maintenance runs to check the propeller control system operation, irrespective of altitude, temperature or power setting selected, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "on the ground (and on some types just before touchdown per manual) to produce rearward thrust for stopping and backing, selected through the beta range past the ground-idle detent"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Reverse pitch usage."
+      }
+    ],
+    "explanation": {
+      "correct": "Reverse is a ground regime (with type-specific exceptions); in-flight reverse is prohibited on most types because of the violent drag/structural loads.",
+      "whyOthersAreWrong": {
+        "A": "In-flight reverse for descent is not a normal turboprop function.",
+        "B": "Reverse is an operational ground function, not only a maintenance check."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-301",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The propeller interface with the engine on a turboprop includes an oil transfer through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the propeller shaft/governor system, engine oil being used as the hydraulic medium for pitch change on many types"
+      },
+      {
+        "id": "B",
+        "text": "the fuel system, fuel pressure being used to move the pitch-change piston in the propeller hub, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "a separate hydraulic reservoir that is not connected to any engine system at any time, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Pitch-change medium."
+      }
+    ],
+    "explanation": {
+      "correct": "Classic turboprops use engine oil, boosted by the governor pump, as the pitch-change hydraulic fluid, transferred across the rotating interface.",
+      "whyOthersAreWrong": {
+        "B": "Fuel is not the pitch-change medium.",
+        "C": "Pitch oil comes from the engine oil system (via the governor), not an isolated reservoir."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-302",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If propeller governor oil pressure is lost in flight (single-acting system with feathering spring/counterweights), the blades move toward:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the finest possible pitch, so that the propeller overspeeds and provides maximum drag, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "feather (or the designed fail-safe position), driven by springs, counterweights or air loads as the type design dictates"
+      },
+      {
+        "id": "C",
+        "text": "reverse pitch, so that the aircraft is slowed automatically without any crew action needed, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Fail-safe pitch behaviour."
+      }
+    ],
+    "explanation": {
+      "correct": "Propeller systems are designed so loss of governor oil drives blades toward feather — the safe, low-drag state.",
+      "whyOthersAreWrong": {
+        "A": "Fail-safe toward fine pitch would cause overspeed and huge drag — the unsafe direction.",
+        "C": "Reverse is never the fail-safe position."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-303",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turboprop EGT/ITT limits during starting are especially critical because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the propeller reflects exhaust heat back into the turbine during ground operation in still air, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "starting is the only phase in which temperature limits apply to a turboprop engine at all, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "with the propeller load and low airflow at cranking, an over-fuelled start can overtemp the turbine before the propeller absorbs significant power"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Turboprop start temperature care."
+      }
+    ],
+    "explanation": {
+      "correct": "As with jets, start overtemperature is the classic turboprop start failure — compounded by the need to watch torque as the propeller comes under load.",
+      "whyOthersAreWrong": {
+        "A": "The propeller does not reflect heat into the turbine.",
+        "B": "Temperature limits apply in all phases; starting is simply the most vulnerable."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-304",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'propeller gearbox chip detector' warning suggests:",
+    "options": [
+      {
+        "id": "A",
+        "text": "wear debris from the reduction gearbox gears/bearings — inspect the detector and filter and follow the manual's limits before further flight"
+      },
+      {
+        "id": "B",
+        "text": "that the propeller blades need balancing at the next scheduled maintenance input only, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "normal operation, because gearboxes always shed large quantities of metal into the oil, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "RGB condition monitoring."
+      }
+    ],
+    "explanation": {
+      "correct": "Gearboxes are heavily loaded; chips are an early failure warning handled by defined inspection criteria, not ignored.",
+      "whyOthersAreWrong": {
+        "B": "Chips indicate gear/bearing wear, not blade balance state.",
+        "C": "Healthy gearboxes shed negligible metal; significant chips are abnormal."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-305",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Synchronising (synchrophasing) systems on multi-engine turboprops serve to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ensure both engines deliver exactly equal torque at all times regardless of lever position"
+      },
+      {
+        "id": "B",
+        "text": "match propeller speeds (and blade phase) to reduce cabin noise and vibration"
+      },
+      {
+        "id": "C",
+        "text": "lock the propellers mechanically together so one engine can drive both propellers"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Synchrophasing purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Matching RPM/phase cuts the beat-frequency noise and vibration passengers feel — a comfort system, with the engines still independently controlled.",
+      "whyOthersAreWrong": {
+        "A": "Torque equality is set by the crew/levers; synchronisers trim speed only within a small authority.",
+        "C": "There is no mechanical cross-shafting between propellers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-306",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a turboprop engine change, propeller-related rigging that must be verified includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only the fuel control, because the propeller system never needs rigging after installation, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the blade track only, pitch settings being fixed for life at the propeller factory build, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "governor, beta and reverse ranges and the feathering function, per the integrated control rigging procedure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Post-installation rigging (turboprop)."
+      }
+    ],
+    "explanation": {
+      "correct": "Lever travels, governor datum, beta follow-up and feather checks are all part of returning a turboprop powerplant to service.",
+      "whyOthersAreWrong": {
+        "A": "Propeller control rigging is very much part of an engine change.",
+        "B": "Pitch stops/settings are rigged and checked in service, not factory-fixed for life."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-307",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The power lever and condition (propeller) lever on a typical turboprop control respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "power lever: fuel/power and (in beta) blade angle; condition lever: propeller speed setting, fuel cut-off and feather (type-dependent)"
+      },
+      {
+        "id": "B",
+        "text": "power lever: propeller speed only; condition lever: fuel flow only, with no other functions combined, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "both levers do exactly the same thing, the duplication being purely for crew convenience, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Turboprop lever functions."
+      }
+    ],
+    "explanation": {
+      "correct": "The classic two-lever turboprop quadrant splits power/beta (power lever) from propeller governing, cut-off and feathering (condition lever) — arrangements vary by type.",
+      "whyOthersAreWrong": {
+        "B": "The functions are broader and split differently than stated.",
+        "C": "The levers have distinct, complementary functions."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-308",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.16",
+        "title": "Turboprop Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Auto-feather systems differ from NTS in that auto-feather:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only works on the ground during maintenance checks of the propeller feathering pump circuit, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "actively feathers the propeller when an engine failure is detected at take-off (torque/speed loss), often armed only for take-off"
+      },
+      {
+        "id": "C",
+        "text": "prevents the propeller from ever being feathered manually by the flight crew in an emergency, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.16 Turboprop Engines",
+        "locator": "Appendix I, 15.16",
+        "note": "Auto-feather versus NTS."
+      }
+    ],
+    "explanation": {
+      "correct": "Auto-feather is an armed take-off protection that drives the failed engine's propeller to feather promptly; NTS is a passive torque-sensing drag-reduction system — some types have both philosophies in their history.",
+      "whyOthersAreWrong": {
+        "A": "Auto-feather is a flight system for take-off failures, not a ground check.",
+        "C": "Manual feathering remains available; auto-feather assists, never blocks."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "EASA-M17-001",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Blade element theory analyses propeller thrust by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "dividing the blade into sections and summing the aerodynamic forces on each section"
+      },
+      {
+        "id": "B",
+        "text": "treating the whole propeller as a single disc that only changes air pressure"
+      },
+      {
+        "id": "C",
+        "text": "Each blade section works as a small aerofoil at its own radius and speed; the theory integrates the lift and drag of all sections to give total thrust and torque."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Blade element theory: method of analysis."
+      }
+    ],
+    "explanation": {
+      "correct": "The tip contributes, but inner sections also produce force; the theory sums all of them, not the tip alone.",
+      "whyOthersAreWrong": {
+        "B": "measuring only the force produced at the blade tip, where speed is greatest",
+        "C": "The actuator-disc idea describes overall momentum change, not the section-by-section forces of blade element theory."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-002",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The blade angle at a blade station is the angle between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blade chord line at that station and the longitudinal axis of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the blade chord line at that station and the plane of propeller rotation"
+      },
+      {
+        "id": "C",
+        "text": "Blade angle (pitch angle) is measured between the section chord line and the plane of rotation at the reference station."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Blade angle definition at a blade station."
+      }
+    ],
+    "explanation": {
+      "correct": "That angle is the helix (inflow) angle of the relative airflow, not the blade angle.",
+      "whyOthersAreWrong": {
+        "A": "the direction of the relative airflow and the plane of propeller rotation",
+        "C": "The aircraft axis is not the reference; blade angle is referenced to the plane of rotation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-003",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The angle of attack of a propeller blade section is the angle between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the section chord line and the plane of propeller rotation"
+      },
+      {
+        "id": "B",
+        "text": "Angle of attack is measured between the chord line and the relative airflow, which is the resultant of rotational and forward motion."
+      },
+      {
+        "id": "C",
+        "text": "the section chord line and the relative airflow meeting that section"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Blade angle of attack and relative airflow."
+      }
+    ],
+    "explanation": {
+      "correct": "That describes a geometric reference of the flight path, not the section angle of attack.",
+      "whyOthersAreWrong": {
+        "A": "the direction of flight and the plane of propeller rotation",
+        "B": "Chord line to plane of rotation is the blade angle, from which the inflow angle must be subtracted."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-004",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The relative airflow at a blade section is the resultant of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rotational velocity of the section and the slipstream velocity behind the disc"
+      },
+      {
+        "id": "B",
+        "text": "the rotational velocity of the section and the forward velocity of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Each section sees air arriving from the combination of its own tangential (rotational) speed and the aircraft's forward speed."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Relative airflow on blade angle of attack."
+      }
+    ],
+    "explanation": {
+      "correct": "Induced velocity at the spinner is not one of the two components that define the section's relative airflow.",
+      "whyOthersAreWrong": {
+        "A": "the forward velocity of the aircraft and the velocity induced at the spinner only",
+        "C": "The section's inflow is defined ahead of the disc by rotation plus forward speed, not by slipstream values behind it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-005",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propeller slip is best defined as the difference between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blade angle at the root and the blade angle at the tip of the same blade"
+      },
+      {
+        "id": "B",
+        "text": "A propeller would advance its geometric pitch in one revolution in a solid medium; in air it advances less, and that shortfall is the slip."
+      },
+      {
+        "id": "C",
+        "text": "the geometric (theoretical) advance per revolution and the actual advance per revolution"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Propeller slip."
+      }
+    ],
+    "explanation": {
+      "correct": "A difference between indicated and governed speed is an instrument or governing matter, not slip.",
+      "whyOthersAreWrong": {
+        "A": "the rotational speed set on the tachometer and the speed shown by the governor",
+        "B": "Root-to-tip angle difference is blade twist, not slip."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-006",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A propeller has a geometric pitch of 2.0 m. In flight the aircraft actually advances 1.6 m per propeller revolution. The slip is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "20%, being (2.0 − 1.6) / 2.0 expressed as a percentage of geometric pitch"
+      },
+      {
+        "id": "B",
+        "text": "40%, being the actual advance divided by the rotational speed in revolutions"
+      },
+      {
+        "id": "C",
+        "text": "Slip = (geometric advance − actual advance) / geometric advance = (2.0 − 1.6)/2.0 = 0.20, i.e. 20%."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Propeller slip (calculation)."
+      }
+    ],
+    "explanation": {
+      "correct": "Slip is a ratio (often a percentage), not a speed in metres per second.",
+      "whyOthersAreWrong": {
+        "B": "0.4 m per second, found by multiplying the advance by the flight time taken",
+        "C": "Dividing advance by rotational speed does not give the slip ratio and does not produce 40% from these figures."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-007",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The thrust force acting on a propeller blade tends to bend the blade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "backward, away from the direction of flight, about its root attachment"
+      },
+      {
+        "id": "B",
+        "text": "Thrust acts perpendicular to the plane of rotation in the direction of flight, so it bends the blade forward at the root."
+      },
+      {
+        "id": "C",
+        "text": "forward, in the direction of flight, about its root attachment"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Thrust forces on the blade."
+      }
+    ],
+    "explanation": {
+      "correct": "Sideways bending in the plane of rotation is produced by torque (drag) forces, not by thrust.",
+      "whyOthersAreWrong": {
+        "A": "sideways, in the plane of rotation and ahead of the direction of rotation",
+        "B": "Thrust pulls the blade toward the direction of flight, not away from it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-008",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The greatest single force acting on a rotating propeller blade is normally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "centrifugal force, acting radially outward along the blade from the hub"
+      },
+      {
+        "id": "B",
+        "text": "thrust force, acting forward perpendicular to the plane of rotation"
+      },
+      {
+        "id": "C",
+        "text": "Centrifugal force on a blade is many times its weight and far exceeds the aerodynamic forces; the hub and blade root are designed around it."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Centrifugal forces on the blade."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque loads matter for bending in the plane of rotation, but they are well below the centrifugal force.",
+      "whyOthersAreWrong": {
+        "B": "torsional force from the engine torque, acting in the plane of rotation",
+        "C": "Thrust is significant for bending but is much smaller than the centrifugal load."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-009",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Torque bending forces on a propeller blade act to bend the blade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "out of the plane of rotation, forward in the direction of flight"
+      },
+      {
+        "id": "B",
+        "text": "in the plane of rotation, opposite to the direction of rotation"
+      },
+      {
+        "id": "C",
+        "text": "The aerodynamic drag of the sections resists rotation, so torque reaction bends the blade backward within its plane of rotation."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Torque forces on the blade."
+      }
+    ],
+    "explanation": {
+      "correct": "Radial stretching is the effect of centrifugal force, not of torque bending.",
+      "whyOthersAreWrong": {
+        "A": "radially outward, tending to stretch the blade along its own length",
+        "C": "Forward bending out of the plane of rotation is caused by thrust, not by torque."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-010",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Centrifugal twisting moment (CTM) on a propeller blade acts to twist the blade:",
+    "options": [
+      {
+        "id": "A",
+        "text": "toward coarse (high) pitch, because the blade mass tries to leave the plane of rotation"
+      },
+      {
+        "id": "B",
+        "text": "toward fine (low) pitch, because the blade mass tries to align with the plane of rotation"
+      },
+      {
+        "id": "C",
+        "text": "CTM arises because the blade's mass distribution tries to flatten into the plane of rotation, which reduces blade angle — toward fine pitch."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Centrifugal twisting moment."
+      }
+    ],
+    "explanation": {
+      "correct": "CTM acts across the whole pitch range, not only in reverse.",
+      "whyOthersAreWrong": {
+        "A": "toward reverse pitch only, and it has no effect within the normal pitch range",
+        "C": "CTM reduces blade angle; the tendency toward coarse pitch comes from the aerodynamic twisting moment."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-011",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The aerodynamic twisting moment (ATM) on a propeller blade generally acts to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase blade angle, because the centre of pressure lies ahead of the pitch-change axis"
+      },
+      {
+        "id": "B",
+        "text": "decrease blade angle, because the centre of pressure lies behind the pitch-change axis"
+      },
+      {
+        "id": "C",
+        "text": "The centre of pressure of the blade sections is usually forward of the pitch-change axis, so aerodynamic force twists the blade toward coarse pitch; this opposes CTM."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Aerodynamic twisting moment."
+      }
+    ],
+    "explanation": {
+      "correct": "The forces do not pass through the axis; a real twisting moment exists and must be balanced by the pitch-change mechanism.",
+      "whyOthersAreWrong": {
+        "B": "hold the blade angle fixed, because the aerodynamic forces pass through the axis",
+        "C": "A centre of pressure behind the axis would reduce pitch, but on typical blades it lies ahead of the axis."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-012",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A propeller blade is built with twist (blade angle decreasing from root to tip) mainly so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the tip produces no thrust at all, which protects the tip from compressibility effects"
+      },
+      {
+        "id": "B",
+        "text": "Rotational speed grows with radius; reducing blade angle toward the tip keeps the local angle of attack, and therefore the loading, reasonably uniform along the blade."
+      },
+      {
+        "id": "C",
+        "text": "each section works at a similar angle of attack despite rotational speed increasing with radius"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Blade twist and angle of attack distribution."
+      }
+    ],
+    "explanation": {
+      "correct": "The root carries high centrifugal and bending loads and is the strongest part of the blade, not a weakened one.",
+      "whyOthersAreWrong": {
+        "A": "the root can be made weaker, since the root section then carries none of the air load",
+        "B": "The tip still produces thrust; twist equalises loading rather than unloading the tip completely."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-013",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "As the radius of a blade section increases toward the tip, the section's rotational velocity:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreases, because the outer blade is slowed by the air it displaces"
+      },
+      {
+        "id": "B",
+        "text": "Tangential speed equals angular velocity times radius, so it grows steadily toward the tip; tip speed limits are set by compressibility and noise."
+      },
+      {
+        "id": "C",
+        "text": "increases, so tip sections reach the highest resultant airspeed on the blade"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Rotational speed along the blade."
+      }
+    ],
+    "explanation": {
+      "correct": "Equal rotational period does not mean equal speed: outer sections travel a longer path in the same time.",
+      "whyOthersAreWrong": {
+        "A": "stays the same, because every section completes each revolution together",
+        "B": "All sections share angular velocity, but linear (tangential) speed rises with radius, not falls."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-014",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In propeller terminology, a high blade angle means the propeller is in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fine pitch, taking a small bite of air per revolution"
+      },
+      {
+        "id": "B",
+        "text": "coarse pitch, taking a large bite of air per revolution"
+      },
+      {
+        "id": "C",
+        "text": "High blade angle and coarse pitch are the same condition: the blade is set at a large angle to the plane of rotation."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "High and low blade angle."
+      }
+    ],
+    "explanation": {
+      "correct": "Feather is a specific extreme coarse position aligned with the flight direction, not the general meaning of high blade angle.",
+      "whyOthersAreWrong": {
+        "A": "feathered pitch, with the chord line parallel to the airflow",
+        "C": "A small bite per revolution describes fine pitch, which is a low blade angle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-015",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A reverse blade angle is one in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blade angle is negative, so the propeller produces thrust toward the rear of the aircraft in reverse"
+      },
+      {
+        "id": "B",
+        "text": "the blade angle is zero, so the propeller produces neither thrust nor drag in flight"
+      },
+      {
+        "id": "C",
+        "text": "Reverse pitch sets a negative blade angle so that the propeller's thrust acts backward, giving braking after touchdown."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Reverse angle."
+      }
+    ],
+    "explanation": {
+      "correct": "Reverse pitch does not turn the engine backward; rotation continues in the normal direction.",
+      "whyOthersAreWrong": {
+        "B": "the blade is turned past feather, so the engine is driven backward by the airflow",
+        "C": "Zero blade angle gives roughly zero thrust in the windmilling sense, but reverse requires a distinctly negative angle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-016",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "With the aircraft stationary on the ground at full throttle (static condition), the blade sections work at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a high angle of attack, because there is no forward speed to reduce the inflow angle"
+      },
+      {
+        "id": "B",
+        "text": "a very low angle of attack, because forward speed is at its maximum value"
+      },
+      {
+        "id": "C",
+        "text": "With no forward velocity, the inflow angle is zero and the section angle of attack equals the blade angle, its highest value; this is why static thrust and engine load are high."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Angle of attack in the static condition."
+      }
+    ],
+    "explanation": {
+      "correct": "The relative airflow when static is purely rotational (tangential), not axial.",
+      "whyOthersAreWrong": {
+        "B": "zero angle of attack, because the relative airflow is purely axial in this case",
+        "C": "Forward speed is zero when static, not maximum; the statement reverses the condition."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-017",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At a constant RPM, as forward speed increases in a climb-to-cruise transition with a fixed-pitch propeller, the blade angle of attack will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase, because the inflow angle grows as forward speed rises"
+      },
+      {
+        "id": "B",
+        "text": "Angle of attack equals blade angle minus inflow angle; more forward speed steepens the inflow angle, so the angle of attack falls and the fixed-pitch propeller unloads."
+      },
+      {
+        "id": "C",
+        "text": "decrease, because the inflow angle grows as forward speed rises"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Relative airflow effect on angle of attack."
+      }
+    ],
+    "explanation": {
+      "correct": "Fixed blade angle does not fix angle of attack, which varies with the speed ratio.",
+      "whyOthersAreWrong": {
+        "A": "remain unchanged, because a fixed blade angle fixes the angle of attack",
+        "B": "The inflow angle grows, but it subtracts from blade angle, so the angle of attack decreases, not increases."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-018",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If propeller RPM is increased while forward speed and blade angle stay the same, the blade section angle of attack will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decrease, because the inflow angle becomes larger as rotational speed rises"
+      },
+      {
+        "id": "B",
+        "text": "increase, because the inflow angle becomes smaller as rotational speed rises"
+      },
+      {
+        "id": "C",
+        "text": "Raising rotational speed flattens the helix (smaller inflow angle), so more of the blade angle remains as angle of attack."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Rotational speed and angle of attack."
+      }
+    ],
+    "explanation": {
+      "correct": "RPM directly sets the rotational component of the relative airflow and therefore the inflow angle.",
+      "whyOthersAreWrong": {
+        "A": "stay the same, because RPM does not appear in the angle of attack geometry",
+        "C": "The inflow angle falls with higher RPM; it does not grow."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-019",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propeller efficiency is defined as the ratio of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "thrust (useful) power developed to the shaft power delivered to the propeller"
+      },
+      {
+        "id": "B",
+        "text": "shaft power delivered to the propeller to the fuel power consumed by the engine"
+      },
+      {
+        "id": "C",
+        "text": "Efficiency compares the useful output, thrust times forward speed, with the shaft power input at the propeller hub."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Propeller efficiency."
+      }
+    ],
+    "explanation": {
+      "correct": "A ratio of two thrusts is not a power efficiency and ignores the shaft input entirely.",
+      "whyOthersAreWrong": {
+        "B": "thrust produced in flight to the static thrust measured on the ground stand",
+        "C": "Shaft power over fuel power describes overall engine/propulsion efficiency, not propeller efficiency."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-020",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The torque reaction of a rotating propeller tends to roll the aircraft:",
+    "options": [
+      {
+        "id": "A",
+        "text": "in the same direction as propeller rotation, by Newton's third law"
+      },
+      {
+        "id": "B",
+        "text": "in the opposite direction to propeller rotation, by Newton's third law"
+      },
+      {
+        "id": "C",
+        "text": "The engine turns the propeller one way; the reaction torque on the airframe acts the opposite way and is most noticeable at high power and low speed."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Torque reaction."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque reaction exists whenever torque is applied, most strongly under power — not when feathered.",
+      "whyOthersAreWrong": {
+        "A": "only when the propeller is feathered and producing no thrust at all",
+        "C": "Reaction torque is opposite to the applied torque, not in the same sense."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-021",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A restricted (prohibited) RPM band on a propeller installation exists mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine produces no power in that band, so the aircraft cannot maintain altitude"
+      },
+      {
+        "id": "B",
+        "text": "Certain RPM ranges coincide with natural frequencies of the blade/engine combination; placarded bands must be passed through quickly to avoid fatigue damage from resonance."
+      },
+      {
+        "id": "C",
+        "text": "continuous running there can excite blade vibration or resonance that damages the propeller"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Vibration and resonance."
+      }
+    ],
+    "explanation": {
+      "correct": "The governor senses speed normally; the limit is structural/aerodynamic resonance, not sensing.",
+      "whyOthersAreWrong": {
+        "A": "the governor cannot sense RPM in that band, so pitch control is lost completely",
+        "B": "The engine still produces power in the band; the restriction is a vibration limitation, not a power loss."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-022",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a climb at high aircraft attitude, the descending blade of a tractor propeller produces more thrust than the ascending blade because it works at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a lower local angle of attack, causing a rolling moment about the hub axis"
+      },
+      {
+        "id": "B",
+        "text": "a higher local angle of attack, causing a yawing moment (asymmetric blade effect)"
+      },
+      {
+        "id": "C",
+        "text": "With the disc tilted to the flight path, the down-going blade meets the airflow at a greater angle of attack than the up-going blade; the thrust asymmetry yaws the aircraft."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Asymmetric blade effect."
+      }
+    ],
+    "explanation": {
+      "correct": "The effect is aerodynamic, from the tilted disc, not a weight effect of the blade.",
+      "whyOthersAreWrong": {
+        "A": "the same angle of attack, but its greater weight causes a pitching moment",
+        "C": "The descending blade's angle of attack is higher, not lower, and the resulting moment is a yaw."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-023",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The effective pitch of a propeller in flight is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the distance the aircraft would advance per revolution with no slip, equal to the geometric pitch"
+      },
+      {
+        "id": "B",
+        "text": "Effective pitch is the real advance per revolution; the difference from geometric pitch is the slip."
+      },
+      {
+        "id": "C",
+        "text": "the distance the aircraft actually advances per revolution, less than the geometric pitch by the slip"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Effective and geometric pitch."
+      }
+    ],
+    "explanation": {
+      "correct": "Blade angle is an angle, not an advance distance; effective pitch is measured from actual motion.",
+      "whyOthersAreWrong": {
+        "A": "the blade angle at the reference station converted directly into a distance value",
+        "B": "Advance with no slip is the geometric (theoretical) pitch, not the effective pitch."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-024",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Blade sections near the tip are most at risk of compressibility loss and noise because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the resultant tip speed combines rotational and forward speed and can approach the speed of sound"
+      },
+      {
+        "id": "B",
+        "text": "the tip is the thickest part of the blade and so displaces the most air per revolution"
+      },
+      {
+        "id": "C",
+        "text": "Tip resultant velocity is the vector sum of the highest rotational speed on the blade plus forward speed; approaching Mach 1 there raises drag and noise sharply."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.1 Fundamentals",
+        "locator": "Appendix I, 17.1",
+        "note": "Tip speed and compressibility."
+      }
+    ],
+    "explanation": {
+      "correct": "Air is not centrifuged along the blade in this way; the issue is the tip's own resultant airspeed.",
+      "whyOthersAreWrong": {
+        "B": "centrifugal force throws air outward along the blade until it escapes at the tip section",
+        "C": "Blade sections get thinner toward the tip, not thicker."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

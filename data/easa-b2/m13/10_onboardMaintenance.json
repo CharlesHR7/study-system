@@ -1,0 +1,1374 @@
+[
+ {
+  "id": "EASA-M13-349",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The central maintenance computer system (CMCS/OMS) primarily serves to",
+  "options": [
+   {
+    "id": "A",
+    "text": "fly the aeroplane automatically when both pilots are incapacitated, using the maintenance pages as its display, whenever the system is powered and operating"
+   },
+   {
+    "id": "B",
+    "text": "collect fault messages from the aeroplane's systems, correlate them, and present them to maintenance through the control/display unit with test functions"
+   },
+   {
+    "id": "C",
+    "text": "replace the flight data recorder by storing all flight parameters for accident investigation purposes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Central maintenance system purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "The on-board maintenance system centralises BITE results from the LRUs, presents post-flight and leg reports, and lets engineers run tests from the cockpit interface.",
+   "whyOthersAreWrong": {
+    "A": "It has no flight control function.",
+    "C": "Parameter recording remains the FDR's role; the CMS stores fault and status messages, not the mandatory parameter set."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-350",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "BITE (built-in test equipment) in an LRU performs",
+  "options": [
+   {
+    "id": "A",
+    "text": "self-monitoring and fault detection within the unit, reporting fault codes/messages to the central maintenance system and storing them in non-volatile memory"
+   },
+   {
+    "id": "B",
+    "text": "a physical inspection of the unit's wiring by passing a robot arm along the connectors in the avionics bay, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "the scheduled overhaul of the unit automatically whenever a fault is detected in flight by the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "BITE function."
+   }
+  ],
+  "explanation": {
+   "correct": "BITE continuously (and on demand, PBIT/CBIT/interactive) tests the LRU's functions and reports identified faults with fault isolation information.",
+   "whyOthersAreWrong": {
+    "B": "BITE is electronic self-test, not a mechanical inspection device.",
+    "C": "BITE detects and reports; overhaul remains a shop activity."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-351",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "PBIT, CBIT and initiated (interactive) BIT differ in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "PBIT is performed by the pilot, CBIT by the cabin crew and initiated BIT by the passengers through their seat screens, as part of its normal operation in service, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "all three are the same test, the different names being used by different manufacturers for identical functions"
+   },
+   {
+    "id": "C",
+    "text": "PBIT runs automatically at power-up, CBIT runs continuously in operation, and initiated BIT is started by the crew or engineer on demand (often interactive with the CMS)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "BIT types."
+   }
+  ],
+  "explanation": {
+   "correct": "The three BIT classes are defined by when/how they run: power-up, continuous background, and on-demand (ground) tests that may exercise the system.",
+   "whyOthersAreWrong": {
+    "A": "BIT classes are not divided by which crew member runs them.",
+    "B": "The classes differ in timing and intrusiveness, not just in name."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-352",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'post flight report' (PFR) / leg report from the maintenance system lists",
+  "options": [
+   {
+    "id": "A",
+    "text": "the ECAM/EICAS warnings and the fault messages recorded during the last flight leg, with times and flight phases"
+   },
+   {
+    "id": "B",
+    "text": "the names of the passengers who travelled on the last flight and their seat numbers in the cabin, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "the fuel uplift and oil quantities added at each station during the day's flying programme"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Post flight report content."
+   }
+  ],
+  "explanation": {
+   "correct": "The PFR ties cockpit effects to system fault messages for the completed leg — the starting point for line troubleshooting on arrival.",
+   "whyOthersAreWrong": {
+    "B": "Passenger data is not part of the maintenance report.",
+    "C": "Fuel/oil uplifts are recorded in the technical log, not generated as the CMS post-flight report."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-353",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fault messages in the central maintenance system are typically classified so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "all fault messages ground the aeroplane until the manufacturer has been consulted by telephone, under every condition for which the system is certified"
+   },
+   {
+    "id": "B",
+    "text": "the class number indicates the seat row in the cabin nearest to the faulty equipment item"
+   },
+   {
+    "id": "C",
+    "text": "Class 1 faults are those with a cockpit effect requiring action, while lower classes are maintenance-only messages with different dispatch implications"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Fault classification."
+   }
+  ],
+  "explanation": {
+   "correct": "Fault classification (e.g. Class 1/2/3) separates crew-visible, dispatch-relevant faults from purely maintenance information, and drives MEL and reporting action.",
+   "whyOthersAreWrong": {
+    "A": "Most messages are routine line maintenance items handled with the AMM/MEL, not manufacturer consultations.",
+    "B": "Fault class has nothing to do with cabin seat rows."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-354",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The data loading system (e.g. via a portable data loader or the aircraft's data network) is used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "transfer fuel from the aeroplane's tanks to a bowser when the aeroplane has been over-fuelled for its next sector, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "B",
+    "text": "load operational software and databases (FMS navigation data, software parts of LRUs) into the aeroplane's systems under configuration control"
+   },
+   {
+    "id": "C",
+    "text": "load passengers' baggage data into the weight and balance computer of the airline's departure system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Data loading system."
+   }
+  ],
+  "explanation": {
+   "correct": "Dataloading installs loadable software parts and databases (ARINC 615/615A/665 processes) with part-number verification — a controlled B2/avionics task.",
+   "whyOthersAreWrong": {
+    "A": "Defuelling is a fuel system operation, not data loading.",
+    "C": "Baggage data handling is an airline DCS function, not the aircraft data loading system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-355",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Loadable software parts are controlled because",
+  "options": [
+   {
+    "id": "A",
+    "text": "software is heavier than hardware, so the aeroplane's weight must be recalculated after every load"
+   },
+   {
+    "id": "B",
+    "text": "the software licences expire every 28 days like the navigation database and cannot be used after that date, in accordance with its normal design function"
+   },
+   {
+    "id": "C",
+    "text": "an incorrect software part can change system behaviour; loading must follow the AMM with part number, compatibility and post-load test verification"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Software configuration control."
+   }
+  ],
+  "explanation": {
+   "correct": "Software configuration control (right part, right LRU, verified by the system part number reports) is a certification and safety requirement for loadable systems.",
+   "whyOthersAreWrong": {
+    "A": "Software has no weight effect requiring recalculation.",
+    "B": "Software parts do not expire on a 28-day cycle; navigation databases have AIRAC cycles, software does not."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-356",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electronic library system (ELS) / electronic flight bag (EFB) library on board provides",
+  "options": [
+   {
+    "id": "A",
+    "text": "a lending library of novels and magazines for passengers on long-haul flights in the cabin, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "electronic access to manuals and documentation (FCOM, AMM extracts, MEL, charts) for crew and maintenance use"
+   },
+   {
+    "id": "C",
+    "text": "the storage for the in-flight entertainment films and music channels in the cabin system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Electronic library system."
+   }
+  ],
+  "explanation": {
+   "correct": "On-board electronic libraries hold the operator's controlled documentation for flight crew (EFB) and, in maintenance systems, technical documentation access.",
+   "whyOthersAreWrong": {
+    "A": "Passenger reading material is IFE content, not the electronic library system of ATA 45/46.",
+    "C": "IFE media storage is a cabin system function, separate from the technical electronic library."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-357",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The on-board printer in the cockpit is used by the maintenance and flight systems to print",
+  "options": [
+   {
+    "id": "A",
+    "text": "post flight reports, ACARS messages, load sheets and system reports on demand"
+   },
+   {
+    "id": "B",
+    "text": "passenger boarding passes for the next flight when the airport system has failed"
+   },
+   {
+    "id": "C",
+    "text": "the aeroplane's external markings and placards when they need replacement on the line"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Cockpit printer use."
+   }
+  ],
+  "explanation": {
+   "correct": "The cockpit printer outputs ACARS/CMS/FMS reports and messages as hard copy for the crew and engineers.",
+   "whyOthersAreWrong": {
+    "B": "Boarding passes are an airport system product, not printed on the flight deck printer.",
+    "C": "Placards are manufactured parts, not printer output."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-358",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Structure monitoring (damage tolerance monitoring) in the maintenance system context includes",
+  "options": [
+   {
+    "id": "A",
+    "text": "automatic repair of cracks by the on-board system when they are detected in flight"
+   },
+   {
+    "id": "B",
+    "text": "recording of loads/exceedance data and supporting the structural inspection programme"
+   },
+   {
+    "id": "C",
+    "text": "painting of the structure with a special coating that changes colour when a crack appears"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Structure monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "On-board monitoring supports damage tolerance by capturing usage and exceedance data that feed the structural programme; some types record hard landing and overweight events for inspection decisions.",
+   "whyOthersAreWrong": {
+    "A": "No on-board system repairs cracks automatically.",
+    "C": "Crack-indicating paint is not an aircraft structure monitoring system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-359",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When a fault message is displayed on the maintenance system, the engineer should",
+  "options": [
+   {
+    "id": "A",
+    "text": "replace the LRU named in the message immediately, because the message always identifies the failed unit with certainty"
+   },
+   {
+    "id": "B",
+    "text": "erase the message and return the aeroplane to service, because all messages are nuisance messages"
+   },
+   {
+    "id": "C",
+    "text": "use the fault isolation manual (FIM/TSM) procedure referenced by the message to isolate the cause before replacing parts"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Fault message troubleshooting."
+   }
+  ],
+  "explanation": {
+   "correct": "Fault messages identify a symptom or a suspect set; the FIM/TSM logic (with tests and wiring checks) isolates the actual cause — 'shotgun' LRU replacement is poor and discouraged practice.",
+   "whyOthersAreWrong": {
+    "A": "Messages often name a system or a suspect LRU, not a certainty; connectors and wiring are frequent causes.",
+    "B": "Erasing without action defeats the maintenance system and may breach the MEL/AMP."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-360",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'no fault found' (NFF) result on a removed LRU is commonly caused by",
+  "options": [
+   {
+    "id": "A",
+    "text": "intermittent faults, wiring/connector problems or environmental conditions that the shop test does not reproduce"
+   },
+   {
+    "id": "B",
+    "text": "the LRU having repaired itself during the flight home in the cargo hold of the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "the maintenance computer inventing messages to keep the engineers occupied between flights, independently of any selection made by the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "No fault found."
+   }
+  ],
+  "explanation": {
+   "correct": "Many removals test serviceable in the shop because the fault is in the installation (connectors, wiring, cooling) or is intermittent — hence the value of FIM discipline and BITE history.",
+   "whyOthersAreWrong": {
+    "B": "LRUs do not self-repair in transit.",
+    "C": "Fault messages are real recorded events, even when the root cause is outside the LRU."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-361",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The maintenance system's 'ground scanning' or system report function allows the engineer to",
+  "options": [
+   {
+    "id": "A",
+    "text": "interrogate the serviceable state of the connected systems and obtain a consolidated status/fault report on the ground"
+   },
+   {
+    "id": "B",
+    "text": "scan the ground around the aeroplane for foreign object debris before the engines are started, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "C",
+    "text": "read the barcodes on the passengers' baggage so the load can be reconciled before departure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Ground system scanning."
+   }
+  ],
+  "explanation": {
+   "correct": "Ground test/report functions poll the member systems and present their status, supporting transit and check maintenance.",
+   "whyOthersAreWrong": {
+    "B": "FOD scanning is a physical/visual task, not a CMS function.",
+    "C": "Baggage reconciliation is an airline ground system, not the on-board maintenance system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-362",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Time-stamping of fault messages with flight phase and time is important because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the maintenance computer's clock is used as the aeroplane's master clock for all navigation computations, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "correlation with the flight conditions and with cockpit effects at that moment is essential for correct fault isolation"
+   },
+   {
+    "id": "C",
+    "text": "passengers are charged for in-flight entertainment according to the fault message times recorded"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Fault time correlation."
+   }
+  ],
+  "explanation": {
+   "correct": "A fault that occurs only in climb, or together with a specific warning, is isolated by its context — phase/time correlation is built into CMS design.",
+   "whyOthersAreWrong": {
+    "A": "Navigation systems use their own time references (GPS etc.), not the CMS clock.",
+    "C": "Entertainment billing has no connection with fault message time stamps."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-363",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The aircraft condition monitoring system (ACMS) differs from the central maintenance system in that ACMS",
+  "options": [
+   {
+    "id": "A",
+    "text": "is the older name for exactly the same computer, with identical functions and the same reports"
+   },
+   {
+    "id": "B",
+    "text": "controls the cabin air conditioning, the name being an abbreviation of air conditioning management system, in all normal operating conditions, throughout all phases of flight"
+   },
+   {
+    "id": "C",
+    "text": "records and reports parameter data for engine/system condition monitoring and operational analysis (often transmitted by ACARS), while the CMS manages fault messages and tests"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "ACMS versus CMS."
+   }
+  ],
+  "explanation": {
+   "correct": "ACMS (with its DAR/QAR data) supports trend monitoring (e.g. engine exceedance and snapshot reports); the CMS/OMS is the fault management and test interface.",
+   "whyOthersAreWrong": {
+    "A": "They are related but distinct functions with different outputs.",
+    "B": "ACMS is not the air conditioning controller."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-364",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Quick access recorder (QAR) data is used by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the accident investigators as the primary legal record, replacing the crash-protected FDR after an accident"
+   },
+   {
+    "id": "B",
+    "text": "the passengers, who may buy a copy of their flight data from the cabin shop after landing"
+   },
+   {
+    "id": "C",
+    "text": "the operator's flight data monitoring (FDM/FOQA) and engine condition programmes, downloaded on the line or transmitted"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "QAR use."
+   }
+  ],
+  "explanation": {
+   "correct": "QARs duplicate FDR-type data on an easily removable medium for routine analysis programmes; the crash-protected FDR remains the investigation record.",
+   "whyOthersAreWrong": {
+    "A": "The FDR, not the QAR, is the protected legal record for investigations.",
+    "B": "Flight data is not a passenger retail product."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-365",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Configuration reports from the maintenance system are used to verify",
+  "options": [
+   {
+    "id": "A",
+    "text": "the hardware and software part numbers actually installed in the aeroplane's LRUs against the required configuration"
+   },
+   {
+    "id": "B",
+    "text": "the seating configuration of the cabin (LOPA) for the next operator of the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "the paint colours applied to the aeroplane at its last repaint in the maintenance hangar, regardless of the configuration selected"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Configuration reports."
+   }
+  ],
+  "explanation": {
+   "correct": "Configuration (pin/programming and part number) reports let engineering prove the aeroplane matches its approved configuration after loads and LRU changes.",
+   "whyOthersAreWrong": {
+    "B": "Cabin LOPA is a cabin configuration document, not an avionics configuration report.",
+    "C": "Paint records are cosmetic/configuration documents of a different kind."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-366",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A system BITE test that moves flight control surfaces (initiated test) is inhibited in flight because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the maintenance computer is switched off in flight to save electrical power for the passengers' systems, whenever the system is powered and operating"
+   },
+   {
+    "id": "B",
+    "text": "the test would command surfaces/actuators in a way that is only safe on the ground; the CMS applies ground/flight logic to test availability"
+   },
+   {
+    "id": "C",
+    "text": "the crew is not allowed to see any maintenance page at any time during the flight for security reasons"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Test inhibition in flight."
+   }
+  ],
+  "explanation": {
+   "correct": "Initiated tests are ground functions: weight-on-wheels and system logic prevent tests that would disturb flight; the CMS itself remains active in flight recording faults.",
+   "whyOthersAreWrong": {
+    "A": "The CMS records faults in flight; it is not switched off to save power.",
+    "C": "Crews can view status pages in flight on many types; the inhibition is about test safety, not secrecy."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-367",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fault history (stored legs) in the maintenance computer is valuable because",
+  "options": [
+   {
+    "id": "A",
+    "text": "it allows the engineer to delete the current fault without reading it, using the history as proof of serviceability, without any action being required from the crew"
+   },
+   {
+    "id": "B",
+    "text": "intermittent and recurring faults can be recognised from their pattern over previous legs before they cause a delay or a no-go"
+   },
+   {
+    "id": "C",
+    "text": "it is used to compute the crew's flight time limitations for the following month of operations"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Fault history value."
+   }
+  ],
+  "explanation": {
+   "correct": "Stored history (often many legs) reveals repeat snags — a key tool for chronic defect management and reliability programmes.",
+   "whyOthersAreWrong": {
+    "A": "History does not authorise deleting an unread current fault.",
+    "C": "Flight time limitations are computed from rosters, not from CMS fault history."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-368",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the central maintenance computer itself fails, the typical design ensures",
+  "options": [
+   {
+    "id": "A",
+    "text": "all aeroplane systems stop working, because every system is controlled through the maintenance computer, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane automatically returns to the departure airfield under the control of the standby systems"
+   },
+   {
+    "id": "C",
+    "text": "the individual systems continue to operate (the CMS is a maintenance aid, not a flight-critical control), with faults still recorded locally by the LRUs' BITE"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "CMS failure effect."
+   }
+  ],
+  "explanation": {
+   "correct": "The OMS/CMS is not in the control path of any flight system; its loss removes the central interface, not the systems' functions or their local BITE memory.",
+   "whyOthersAreWrong": {
+    "A": "Systems are autonomous; the CMS only collects and presents their data.",
+    "B": "No automatic return function exists or is linked to CMS failure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-369",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wireless data transfer (e.g. wireless ground link / gatelink-type systems) is used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "automatically offload recorded data and upload databases/software when the aeroplane is at the gate, reducing manual data handling"
+   },
+   {
+    "id": "B",
+    "text": "transmit live control commands to the aeroplane's flight controls from the airline operations centre, as part of its normal operation in service"
+   },
+   {
+    "id": "C",
+    "text": "replace the ATC radio while the aeroplane is taxiing at its home base airport"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Wireless ground data transfer."
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft data networks at the gate move QAR data, loads and reports automatically under security control — a logistics function, never a flight control path.",
+   "whyOthersAreWrong": {
+    "B": "No airline system commands the flight controls from the ground.",
+    "C": "ATC communication remains by voice/datalink (CPDLC), not by the maintenance ground link."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-370",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The maintenance control/display unit (MCDU) pages for the CMS are accessed",
+  "options": [
+   {
+    "id": "A",
+    "text": "by entering the aeroplane's registration as a password on the FMS route page before departure, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "only from a laptop plugged into the nose gear leg by the ground crew before pushback"
+   },
+   {
+    "id": "C",
+    "text": "through a dedicated MENU selection, with the system presenting system lists, fault messages, tests and reports in a structured menu"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "CMS access."
+   }
+  ],
+  "explanation": {
+   "correct": "The CMS is an MCDU application (or a dedicated OMT/PMAT on newer types) reached from the system menu, designed for engineer interaction on the ground.",
+   "whyOthersAreWrong": {
+    "A": "No registration password on the route page is involved.",
+    "B": "Access is from the flight deck interface (or its modern equivalents), not from the nose gear."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-371",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An exceedance report (e.g. hard landing or engine overtemperature) generated by the monitoring systems must be actioned because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the AMM requires specific inspections after such events before further flight, and the report is the recorded evidence of the event"
+   },
+   {
+    "id": "B",
+    "text": "the report is only for the airline's marketing department statistics on passenger comfort during the flight, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "exceedances are normal events that require no action provided the aeroplane landed safely afterwards"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Exceedance reports."
+   }
+  ],
+  "explanation": {
+   "correct": "Recorded exceedances trigger defined AMM inspections (hard/overweight landing, EGT exceedance, overspeed) — the monitoring systems exist to make sure these events are not missed.",
+   "whyOthersAreWrong": {
+    "B": "Exceedance reports are airworthiness documents, not marketing statistics.",
+    "C": "Safe arrival does not cancel the required post-exceedance inspections."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-372",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Software loading with a portable data loader requires the engineer to confirm after loading",
+  "options": [
+   {
+    "id": "A",
+    "text": "only that the loader's battery is charged, because the aeroplane checks nothing about the load itself"
+   },
+   {
+    "id": "B",
+    "text": "the loaded part number and version displayed by the system (and any required test), recording the load in the aeroplane's technical records"
+   },
+   {
+    "id": "C",
+    "text": "that the passengers have been informed, because software loads are announced in the cabin before departure, under every condition for which the system is certified"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Post-load verification."
+   }
+  ],
+  "explanation": {
+   "correct": "Post-load verification (part number readback, system test per AMM, tech log entry) is what makes a load a controlled configuration change.",
+   "whyOthersAreWrong": {
+    "A": "Loader battery state is irrelevant to the validity of the load.",
+    "C": "No cabin announcement is part of software loading procedure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-373",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The term 'member system' in a central maintenance system means",
+  "options": [
+   {
+    "id": "A",
+    "text": "a mechanic who belongs to the airline's maintenance union and is authorised to use the system"
+   },
+   {
+    "id": "B",
+    "text": "a system/LRU connected to the CMS that reports its faults and responds to CMS test requests"
+   },
+   {
+    "id": "C",
+    "text": "a passenger who has joined the airline's frequent flyer programme and uses the cabin system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Member system definition."
+   }
+  ],
+  "explanation": {
+   "correct": "'Member systems' are the technical systems integrated into the CMS network (avionics, hydraulics, APU...), each with its own BITE reporting to the centre.",
+   "whyOthersAreWrong": {
+    "A": "The term is a system architecture term, not a personnel term.",
+    "C": "It has nothing to do with passenger programmes."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-374",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fault message that appears only on the ground after engine shutdown is most likely found in",
+  "options": [
+   {
+    "id": "A",
+    "text": "the post flight report / last leg report of the maintenance system when the engineer interrogates it on arrival"
+   },
+   {
+    "id": "B",
+    "text": "the passenger entertainment guide stored in the seat-back system memory, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "the catering uplift document prepared by the ground handling agent"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "Arrival fault finding."
+   }
+  ],
+  "explanation": {
+   "correct": "Arrival troubleshooting starts from the CMS reports for the completed leg, where in-flight and shutdown faults are stored with their times and phases.",
+   "whyOthersAreWrong": {
+    "B": "Seat-back entertainment guides contain no maintenance data.",
+    "C": "Catering documents are unrelated to system faults."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-375",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Line replaceable unit (LRU) BITE that isolates a fault to a 'shop-replaceable' internal module is useful mainly in",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin, where passengers can change the modules during flight if a fault message appears, in accordance with its normal design function"
+   },
+   {
+    "id": "B",
+    "text": "the flight deck, where the crew carries spare internal modules for all avionics units"
+   },
+   {
+    "id": "C",
+    "text": "the repair shop, whereas on the aeroplane the BITE isolates to the LRU and its installation (wiring, connectors, inputs)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "BITE isolation levels."
+   }
+  ],
+  "explanation": {
+   "correct": "On-aircraft isolation is to the LRU/installation level; deeper isolation to internal modules supports shop repair — matching the two-level maintenance concept.",
+   "whyOthersAreWrong": {
+    "A": "Passengers never change avionics modules.",
+    "B": "Crews do not carry or change internal LRU modules in flight."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-376",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.10",
+    "title": "On-board maintenance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Data from the maintenance system may be downlinked in flight by ACARS so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the operator's maintenance control can prepare parts, manpower and a plan before the aeroplane arrives"
+   },
+   {
+    "id": "B",
+    "text": "the passengers can follow the fault on their seat screens and assist with the troubleshooting, at all times while the system remains serviceable"
+   },
+   {
+    "id": "C",
+    "text": "ATC can clear the aeroplane to land without the fault being repaired at any time"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.10 On-board maintenance systems",
+    "locator": "Appendix I, 13.10",
+    "note": "In-flight fault downlink."
+   }
+  ],
+  "explanation": {
+   "correct": "In-flight fault downlink (ACARS/AHM — aircraft health management) lets line stations prepare, reducing turnaround delays for defects found en route.",
+   "whyOthersAreWrong": {
+    "B": "Fault data is an engineering tool, not passenger information.",
+    "C": "ATC clearances are unrelated to maintenance downlinks."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

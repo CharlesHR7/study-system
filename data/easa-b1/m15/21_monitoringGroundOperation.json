@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EASA-M15-369",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before a ground run, the essential safety preparations include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "removing the intake blanks only after the engine has been started, to keep the intake protected during the first rotation, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "disconnecting the aircraft brakes so that the engine thrust can be tested against rolling resistance on the ramp, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "briefing the team, chocks and fire guard/extinguisher as required, checking intake/exhaust areas are clear, and confirming communication and abort signals"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Ground operation safety preparation."
+      }
+    ],
+    "explanation": {
+      "correct": "Ground runs are controlled operations: people, FOD, fire cover, restraints and communication are set before any start — most run accidents are preparation failures.",
+      "whyOthersAreWrong": {
+        "A": "Blanks must be removed before start; a blank ingested or blocking the intake at start is a serious event.",
+        "B": "Brakes and chocks restrain the aircraft; they are never disconnected for a run."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-370",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During an engine start for a ground run, the person at the controls monitors primarily:",
+    "options": [
+      {
+        "id": "A",
+        "text": "cranking speed, ignition/fuel sequence, EGT against the start limit, and oil pressure rising — ready to abort instantly"
+      },
+      {
+        "id": "B",
+        "text": "the fuel quantity gauges, because a start consumes most of the aircraft's usable fuel in a few seconds, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "the cabin pressurisation, because the outflow valve reacts violently to the first engine start, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Start monitoring duties."
+      }
+    ],
+    "explanation": {
+      "correct": "Start parameters (RPM, EGT, oil pressure) are the abort criteria; the runner's hand is on the fuel control throughout light-up.",
+      "whyOthersAreWrong": {
+        "B": "A start uses little fuel; quantity is not the monitored risk.",
+        "C": "Pressurisation is not a start-monitoring item."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-371",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Interpreting a power assurance (performance) run: if the engine reaches the target torque/N1 at a higher-than-datum EGT and Ng/N1 demand, the conclusion is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine is healthier than new, because a healthy engine always uses more temperature for the same power output, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the engine is deteriorated (lost margin) — record the check, trend it, and plan rectification (wash, borescope, module work) per the manual's limits"
+      },
+      {
+        "id": "C",
+        "text": "the instruments must be wrong, because engine performance never changes during the life of an engine, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Interpretation of engine power output and parameters (15.21)."
+      }
+    ],
+    "explanation": {
+      "correct": "Power checks quantify margin: more temperature/speed for the same output = deterioration; the manual gives accept/reject and monitoring actions.",
+      "whyOthersAreWrong": {
+        "A": "Higher temperature for the same output is deterioration, not health.",
+        "C": "Engines deteriorate measurably in service; that is why trending exists."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-372",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Trend monitoring of EGT margin shows a sudden step change (not gradual). The most likely explanations are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "normal ageing, because EGT margin always falls in large sudden steps during an engine's life, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "the change of season, because step changes are the standard signature of colder weather arriving, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "an event (FOD, bird strike, stall) or an instrumentation fault — investigate both, starting with a borescope and an indication check"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Trend interpretation: step changes."
+      }
+    ],
+    "explanation": {
+      "correct": "Gradual drift = fouling/wear; a step = something happened (damage or sensor shift). The diagnostic split is the core of trend work.",
+      "whyOthersAreWrong": {
+        "A": "Ageing produces gradual trends, not steps.",
+        "B": "Seasonal effects are corrected out by the trend programme's normalisation."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-373",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil analysis trending complements spectrometric results with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "filter and chip-detector debris inspection and, where used, particle counting — together localising the wearing component"
+      },
+      {
+        "id": "B",
+        "text": "fuel analysis, because oil wear metals actually come from the fuel system components upstream, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "tyre pressure records, which correlate with the vibration of the engine during ground runs, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Oil analysis within trend monitoring."
+      }
+    ],
+    "explanation": {
+      "correct": "SOAP + debris analysis (what the metal looks like: spalls, curls, chunks) tells the engineer which bearing/gear is failing and how fast.",
+      "whyOthersAreWrong": {
+        "B": "Wear metals in oil come from oil-wetted components, not from fuel parts.",
+        "C": "Tyre records have no relation to oil debris analysis."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-374",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vibration trend monitoring is most powerful when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a single high reading is ignored because vibration can never indicate a real mechanical problem, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "B",
+        "text": "readings are compared at the same engine condition and sensor location over time, with exceedances and rate-of-change both triggering action"
+      },
+      {
+        "id": "C",
+        "text": "readings are taken at random speeds so that an average over all conditions can be compared with the limit, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Vibration monitoring practice."
+      }
+    ],
+    "explanation": {
+      "correct": "Vibration is condition-dependent: like-for-like comparison and trend slope are what expose imbalance growth, bearing distress or a shifted fan.",
+      "whyOthersAreWrong": {
+        "A": "High readings are precisely what the system exists to catch.",
+        "C": "Random-condition averaging destroys the comparability trending needs."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-375",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A borescope inspection of the compressor finds a nick on a blade leading edge. The disposition is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "always reject the engine for complete overhaul regardless of the size or position of the damage found, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "always continue in service without action, because borescope findings never affect airworthiness, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "compare the damage with the AMM borescope/blend limits: within limits — blend or monitor per manual; beyond limits — module/engine removal for repair"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Borescope inspection criteria (15.21)."
+      }
+    ],
+    "explanation": {
+      "correct": "Borescope work is limits-driven: the manual's charts (by stage, zone and size) decide blend, monitor-with-interval, or repair — neither blanket rejection nor blanket acceptance.",
+      "whyOthersAreWrong": {
+        "A": "Small in-limit damage does not condemn an engine.",
+        "B": "Findings are airworthiness decisions; ignoring them is not an option."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-376",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Borescope inspection of the turbine and combustor concentrates on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "cracks, coating loss, burning/erosion, blocked cooling holes and distortion of NGVs and blades, against manual limits"
+      },
+      {
+        "id": "B",
+        "text": "the colour of the gas path only, colour being the sole criterion for hot-section acceptance, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "measuring the exact length of every blade with the borescope's built-in micrometer scale, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Hot-section borescope focus."
+      }
+    ],
+    "explanation": {
+      "correct": "The hot section fails by thermal distress patterns that borescopes are aimed at; limits are given per component and defect type.",
+      "whyOthersAreWrong": {
+        "B": "Colour is a clue, never the sole criterion.",
+        "C": "Borescopes assess and compare against limits; precision length measurement of every blade is not their role."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-377",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor washing is scheduled from trend data because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "washing must be done at fixed calendar intervals regardless of the engine's condition or trend state, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "a falling performance trend that recovers after washing confirms fouling; wash intervals are optimised against the recovery achieved"
+      },
+      {
+        "id": "C",
+        "text": "trend data is not used for washing decisions, which are based only on the appearance of the intake, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Compressor washing/cleaning decisions."
+      }
+    ],
+    "explanation": {
+      "correct": "On-condition washing (guided by EGT margin/flow trend) recovers fouling losses at the best interval; over-washing wastes money, under-washing wastes fuel and margin.",
+      "whyOthersAreWrong": {
+        "A": "Fixed intervals ignore the engine's actual state; trending exists to time the wash.",
+        "C": "Intake appearance is not a performance measurement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-378",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An offline (crank) compressor wash differs from an online wash in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it is done at full take-off power with the aircraft brakes released on a runway, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "it uses fuel instead of water/detergent to dissolve the deposits from the compressor blades, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "it is done motoring the engine with detergent soak cycles for deeper cleaning of a heavily fouled compressor"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Offline versus online washing."
+      }
+    ],
+    "explanation": {
+      "correct": "Offline washing (crank soak/rinse) cleans deeper than online (running) washing and is the recovery action for significant fouling.",
+      "whyOthersAreWrong": {
+        "A": "Washing is never done at take-off power with brakes released.",
+        "B": "Wash fluids are approved water/detergent mixtures, never fuel."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-379",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "FOD prevention on the ramp includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "FOD walks/checks of the manoeuvring area, securing loose items and tools, and keeping intake danger areas clear during runs"
+      },
+      {
+        "id": "B",
+        "text": "painting all loose objects bright colours so that they can be seen after they have been ingested, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "C",
+        "text": "running the engine at high power before each flight to blow any debris out of the intake area, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "FOD prevention (15.21)."
+      }
+    ],
+    "explanation": {
+      "correct": "FOD is prevented by housekeeping and discipline around the aircraft — the cheapest engine-damage control there is.",
+      "whyOthersAreWrong": {
+        "B": "Seeing debris after ingestion is failure, not prevention.",
+        "C": "High-power runs ingest loose debris rather than clearing it safely."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-380",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The intake danger area during a ground run at high power extends:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only to the plane of the intake lip itself, a person one metre ahead being completely safe, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "well ahead of and around the intake (many metres, type-specific), where the inflow can pull a person or object into the engine"
+      },
+      {
+        "id": "C",
+        "text": "behind the aircraft only, because the exhaust is the sole danger of a running engine, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Intake danger areas."
+      }
+    ],
+    "explanation": {
+      "correct": "Suction danger extends metres ahead of large intakes at power — the published danger-area diagrams govern where people may stand during runs.",
+      "whyOthersAreWrong": {
+        "A": "The inflow field reaches far beyond the lip plane; one metre ahead is inside the danger zone.",
+        "C": "Both intake suction and exhaust blast are lethal hazards; neither is 'the sole danger'."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-381",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Exhaust danger during ground running includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only a gentle warm breeze, because the exhaust slows to ambient speed within one metre of the nozzle, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "no hazard at all once the engine is at idle, idle exhaust being cool and slow in all engines, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "high-velocity, high-temperature blast extending far behind the engine, plus noise requiring hearing protection in the whole run area"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Exhaust danger areas."
+      }
+    ],
+    "explanation": {
+      "correct": "Jet blast can injure people and damage property tens of metres behind; even idle blast and noise are hazardous close in.",
+      "whyOthersAreWrong": {
+        "A": "Blast remains dangerous far beyond one metre.",
+        "B": "Idle exhaust is still hot, fast and noisy enough to harm."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-382",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compressor stall during a ground-run acceleration should be met by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "retarding the lever to idle (or shutting down per manual), letting the engine stabilise, then investigating the cause before further high-power running"
+      },
+      {
+        "id": "B",
+        "text": "advancing the lever further to push the engine through the stall to a stable high-power condition, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "continuing the run at the same power to see whether the stall clears itself with time, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Stall during ground run: response."
+      }
+    ],
+    "explanation": {
+      "correct": "Stalled operation overheats and can damage the engine; the run is stopped/reduced and the cause (bleeds, VSV, control, deterioration) found before trying again.",
+      "whyOthersAreWrong": {
+        "B": "Adding fuel/power deepens a stall and risks surge damage.",
+        "C": "Holding power in a stall risks blade failure and overtemperature."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-383",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After an engine has exceeded an EGT limit during a ground run, the required action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "continue running to see if the temperature returns to normal, no record being necessary if it does, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "record the exceedance (value and time) and carry out the manual's overtemperature inspection before further operation"
+      },
+      {
+        "id": "C",
+        "text": "change the EGT indicator, because an exceedance always means the gauge was faulty, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Overtemperature follow-up."
+      }
+    ],
+    "explanation": {
+      "correct": "Exceedances are life events for the hot section: the manual's inspection (often borescope and possibly module removal) is mandatory and the event is recorded.",
+      "whyOthersAreWrong": {
+        "A": "A returned-to-normal reading does not erase the damage exposure or the recording duty.",
+        "C": "Exceedance is assumed real until investigation proves an indication fault."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-384",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ground running an engine in a crosswind or with a strong tailwind requires care because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the wind turns the fan so fast before start that the starter cannot engage the engine at all, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "B",
+        "text": "crosswinds reverse the exhaust flow back into the turbine and stop the engine from running, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "intake distortion and reduced cooling airflow can provoke stall, hot starts and higher-than-expected temperatures"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Wind effects on ground running."
+      }
+    ],
+    "explanation": {
+      "correct": "Run procedures set wind limits/directions for starts and high-power runs precisely because distortion and cooling margins degrade in adverse wind.",
+      "whyOthersAreWrong": {
+        "A": "Windmilling does not prevent starter engagement.",
+        "B": "Wind does not reverse exhaust flow into the turbine of a running engine."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-385",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine preservation for ground-run readiness after a period parked requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "checking intake/exhaust blanks removed, oil quantity, and the depreservation state before any start attempt"
+      },
+      {
+        "id": "B",
+        "text": "starting the engine immediately on arrival at the aircraft to save time during the turnround, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "turning the engine by hand backwards to distribute the oil before the starter is engaged, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Pre-run checks after parking."
+      }
+    ],
+    "explanation": {
+      "correct": "Blanks left in, low oil or an engine still in preservation are classic ground-run traps; the pre-run inspection exists to catch them.",
+      "whyOthersAreWrong": {
+        "B": "Skipping checks to save time is how blanks get ingested and dry engines get started.",
+        "C": "Engines are turned in their normal direction, by starter or by hand per manual."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-386",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When trending oil consumption, a sudden increase after an engine change of a component (e.g. a seal) suggests:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the new component needs several hundred hours to bed in, during which any consumption is acceptable, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "investigate the disturbed area first — a mis-fitted or damaged seal from the recent work is a prime suspect"
+      },
+      {
+        "id": "C",
+        "text": "the oil brand must be changed, brand being the usual cause of step changes in consumption, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Trend + maintenance history correlation."
+      }
+    ],
+    "explanation": {
+      "correct": "Trend interpretation always reads the maintenance history: step changes after work point at the work — a basic diagnostic discipline.",
+      "whyOthersAreWrong": {
+        "A": "Bedding-in does not excuse unlimited consumption; limits still apply.",
+        "C": "Brand changes are controlled events, not the default explanation for a step change."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-387",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A power run to check a reported 'low power' complaint should be performed:",
+    "options": [
+      {
+        "id": "A",
+        "text": "by ear, an experienced engineer being able to judge power accurately without instruments, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "at maximum power regardless of limits, because only maximum power reveals the true engine state, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "C",
+        "text": "against the manual's power-check chart with corrected conditions (temperature, pressure, bleed state), comparing achieved parameters with the datum"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Power check methodology."
+      }
+    ],
+    "explanation": {
+      "correct": "Corrected, chart-based checks make the result comparable with the datum — bleed configuration and conditions must match the chart's assumptions.",
+      "whyOthersAreWrong": {
+        "A": "Power is judged by instruments against charts, never by ear.",
+        "B": "Checks are run to the chart's settings within limits, not indiscriminately at maximum."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-388",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Borescope access to the gas path is through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "dedicated borescope ports (plugs) positioned at the compressor, combustor and turbine stages, removed and refitted per the manual"
+      },
+      {
+        "id": "B",
+        "text": "the fuel nozzle apertures only, the nozzles being removed for every internal inspection task, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "holes drilled by the engineer at the most convenient casing position for the inspection, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Borescope access."
+      }
+    ],
+    "explanation": {
+      "correct": "Engines are designed with port locations for each inspection task; using them (and reinstating plugs correctly) is part of the procedure.",
+      "whyOthersAreWrong": {
+        "B": "Nozzle removal is a different, heavier task; ports exist to avoid it.",
+        "C": "Casings are never drilled for inspection access."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-389",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine condition monitoring data (snapshots) are typically captured:",
+    "options": [
+      {
+        "id": "A",
+        "text": "by the crew copying every gauge reading into the tech log at random times during each flight, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "automatically at a stable cruise condition by the aircraft/engine monitoring system, then transmitted for ground trend analysis"
+      },
+      {
+        "id": "C",
+        "text": "only during ground runs, flight data being unusable for trend purposes, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "ECM data capture."
+      }
+    ],
+    "explanation": {
+      "correct": "Cruise snapshots at stabilised conditions, corrected to datum, give the clean trend series the ground programme analyses.",
+      "whyOthersAreWrong": {
+        "A": "Random manual readings are not the basis of modern trending.",
+        "C": "Flight cruise data is the primary trend source."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-390",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A rising vibration trend localised to the fan (1×N1) most likely indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a failing turbine bearing, whose vibration always appears at fan frequency on the indicator, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "an accelerometer fault, because real fan imbalance can never change in service, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "C",
+        "text": "fan imbalance growth — FOD damage, blade loss of material, or a balance-weight shift — requiring inspection and possibly trim balancing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Vibration source diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Frequency content localises the source: 1×N1 = fan spool imbalance; the response is inspection (FOD?) then trim balance or repair.",
+      "whyOthersAreWrong": {
+        "A": "Bearing distress shows differently (broadband/other frequencies and debris evidence).",
+        "B": "Fan balance does change in service — that is why it is trended."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-391",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor water wash fluid must be controlled because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only approved water quality/detergent and procedures may be used — wrong fluids or temperatures can damage coatings or shock-cool components"
+      },
+      {
+        "id": "B",
+        "text": "any water from any source is equally suitable, including seawater if the aircraft is at a coastal base, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "C",
+        "text": "wash fluid is injected into the fuel system, so it must meet fuel specification requirements, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Wash fluid control."
+      }
+    ],
+    "explanation": {
+      "correct": "Demineralised water and approved detergents, correct temperatures and post-wash runs are specified; contaminants attack blade coatings and materials.",
+      "whyOthersAreWrong": {
+        "B": "Seawater's salt would deposit and corrode — the opposite of cleaning.",
+        "C": "Wash fluid enters the intake/gas path, not the fuel system."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-392",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.21",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The decision to remove an engine for overhaul is driven by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the calendar alone, all engines being overhauled at fixed ages regardless of their condition state, under all normal operating conditions encountered in service, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "a combination of hard limits (life-limited parts, exceedances) and condition evidence (trend, borescope, oil debris) showing it can no longer meet limits economically in service"
+      },
+      {
+        "id": "C",
+        "text": "the appearance of the cowling paint, which indicates the internal condition of the engine core, throughout the whole operating range of the engine in service, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.21 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 15.21",
+        "note": "Engine removal decisions."
+      }
+    ],
+    "explanation": {
+      "correct": "Modern engines are on-condition with life-limited parts: removal is an evidence-based decision — exactly what 15.21 monitoring feeds.",
+      "whyOthersAreWrong": {
+        "A": "Fixed-age overhaul is the old hard-time philosophy, not current practice for these engines.",
+        "C": "Cowling paint says nothing about core condition."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "EASA-M13-205",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electronic emergency equipment required in the cabin includes items whose electrical function the B2 engineer must be able to test, such as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the ovens and chillers of the galley, which must work during an emergency evacuation of the cabin, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "emergency lighting, ELT, underwater locating devices and the emergency power supplies for exit signs"
+   },
+   {
+    "id": "C",
+    "text": "the passenger reading lights, which double as the emergency lighting system in the cabin at night"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Emergency equipment scope (ATA 25)."
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 25 emergency equipment with electrical/avionic content — emergency lighting system, ELT, ULDs on recorders — falls in the B2 test and fault-isolation scope.",
+   "whyOthersAreWrong": {
+    "A": "Galley equipment is not emergency equipment.",
+    "C": "Reading lights are a convenience system; emergency lighting is a separate, battery-backed system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-206",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An underwater locating device (ULD) fitted to a flight recorder operates by",
+  "options": [
+   {
+    "id": "A",
+    "text": "transmitting an acoustic pulse (ping) at about 37.5 kHz when immersed in water, for a minimum certified duration"
+   },
+   {
+    "id": "B",
+    "text": "transmitting a 406 MHz radio signal that satellites can detect through the water surface after a ditching, in all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "releasing a dye marker that colours the water above the wreckage so aircraft can see it from altitude"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "ULD operation."
+   }
+  ],
+  "explanation": {
+   "correct": "ULDs (pingers) are water-activated acoustic beacons on the CVR/FDR (and airframe ULDs on some types) to guide divers/ROVs to the wreckage.",
+   "whyOthersAreWrong": {
+    "B": "Radio signals do not propagate usefully from submerged wreckage; the beacon is acoustic.",
+    "C": "Dye markers are a survival equipment item, not the recorder locating device."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-207",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The flight data recorder's underwater locator beacon battery and beacon must be checked because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the beacon consumes aircraft battery power in flight and must be isolated before every departure from an outstation, throughout all phases of flight"
+   },
+   {
+    "id": "B",
+    "text": "the beacon is used in flight to transmit the recorder's position to the airline operations centre by satellite"
+   },
+   {
+    "id": "C",
+    "text": "an expired beacon or battery means the recorder may not be locatable after a water accident, and the item is a scheduled maintenance task"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "ULD maintenance."
+   }
+  ],
+  "explanation": {
+   "correct": "ULD serviceability (beacon test, battery expiry) is a controlled maintenance item precisely because it must work unattended after an accident.",
+   "whyOthersAreWrong": {
+    "A": "The ULD is self-powered and draws no aircraft power in flight.",
+    "B": "The ULD transmits only acoustically and only in water; it sends nothing in flight."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-208",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin emergency lighting is designed to operate",
+  "options": [
+   {
+    "id": "A",
+    "text": "automatically when normal cabin power fails or when selected ON from the flight deck, powered by dedicated battery packs"
+   },
+   {
+    "id": "B",
+    "text": "only when a cabin crew member switches on each individual light unit by hand during the evacuation, regardless of the configuration selected"
+   },
+   {
+    "id": "C",
+    "text": "from the passenger oxygen generators, which also produce electrical power when they are activated"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Emergency lighting operation."
+   }
+  ],
+  "explanation": {
+   "correct": "The emergency lights system is armed in flight and comes on with power loss or crew selection, fed by its own charged battery packs for the required duration.",
+   "whyOthersAreWrong": {
+    "B": "The system is automatic; individual manual switching is not the design.",
+    "C": "Oxygen generators produce oxygen chemically and generate no electrical power."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-209",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The floor proximity escape path marking system guides passengers to the exits by",
+  "options": [
+   {
+    "id": "A",
+    "text": "loudspeaker announcements from the cabin system that name the nearest exit for each seat row"
+   },
+   {
+    "id": "B",
+    "text": "arrows projected onto the cabin ceiling by the overhead projector of the entertainment system, whenever the system is powered and operating"
+   },
+   {
+    "id": "C",
+    "text": "photoluminescent strips or electrically powered lights along the aisle at floor level, visible in smoke or darkness"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Escape path marking."
+   }
+  ],
+  "explanation": {
+   "correct": "Escape path marking at floor level (photoluminescent or electric) stays below smoke and leads occupants to the exits when overhead signs may be obscured.",
+   "whyOthersAreWrong": {
+    "A": "Announcements support evacuation but are not the floor proximity marking system.",
+    "B": "No ceiling projector forms part of the escape path marking system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-210",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A slide/raft or escape slide that has an electrical/avionic interface typically has",
+  "options": [
+   {
+    "id": "A",
+    "text": "a built-in radio transmitter that reports the slide position to ATC once it has been deployed at an exit, without any action being required from the crew"
+   },
+   {
+    "id": "B",
+    "text": "an inflation cylinder pressure/status provision and, on some types, lighting and a means of checking bottle pressure at checks"
+   },
+   {
+    "id": "C",
+    "text": "an electric motor that drives the slide pack out of the door sill when the door is opened in armed mode"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Escape slide interfaces."
+   }
+  ],
+  "explanation": {
+   "correct": "Slide systems are gas-inflated; the technical interfaces are bottle pressure checks, girt bar/arming indication and associated sensors/indications checked on maintenance.",
+   "whyOthersAreWrong": {
+    "A": "Slides carry no ATC reporting transmitter.",
+    "C": "Deployment is by stored gas on door opening in armed mode, not by an electric motor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-211",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Passenger oxygen masks in the cabin drop automatically when",
+  "options": [
+   {
+    "id": "A",
+    "text": "any passenger presses the call button twice in quick succession during a decompression event in the cabin, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the cabin crew opens the cockpit door, which is the signal that an emergency descent has been completed"
+   },
+   {
+    "id": "C",
+    "text": "cabin altitude exceeds a set value (typically about 14,000 ft), or when selected by the crew, releasing the masks from the passenger service units"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Passenger oxygen mask deployment."
+   }
+  ],
+  "explanation": {
+   "correct": "PSU mask presentation is automatic on excessive cabin altitude (pressure switch) with a flight-deck override, so oxygen is available without crew action in the cabin.",
+   "whyOthersAreWrong": {
+    "A": "Call buttons have no connection to the oxygen system.",
+    "B": "Cockpit door opening has no role in mask deployment."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-212",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The chemical oxygen generator in a passenger service unit, once activated,",
+  "options": [
+   {
+    "id": "A",
+    "text": "can be switched off by the cabin crew if the emergency descent is completed quickly"
+   },
+   {
+    "id": "B",
+    "text": "produces oxygen for a fixed duration and cannot be shut off; it becomes hot during operation"
+   },
+   {
+    "id": "C",
+    "text": "produces oxygen only while electrical power is applied to its igniter circuit from the cabin bus"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Chemical oxygen generator behaviour."
+   }
+  ],
+  "explanation": {
+   "correct": "Chlorate candle generators burn to completion once fired by the lanyard; the heat they produce is normal and the unit must be handled accordingly after use.",
+   "whyOthersAreWrong": {
+    "A": "A fired generator cannot be stopped; this is a key safety point for crew and engineers.",
+    "C": "Electrical power only fires the igniter; generation is chemical and self-sustaining."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-213",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A megaphone is required cabin emergency equipment because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "allows crew commands to be heard during evacuation when the PA system is unavailable (it is battery powered and independent)"
+   },
+   {
+    "id": "B",
+    "text": "is the primary means of making routine boarding announcements at the gate before the aeroplane powers up"
+   },
+   {
+    "id": "C",
+    "text": "receives ATC instructions for relay to the passengers when the flight deck PA amplifier has failed in flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Megaphone purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Megaphones are independent, battery-powered voice amplifiers for emergency communication when aircraft systems are unavailable.",
+   "whyOthersAreWrong": {
+    "B": "Routine announcements use the PA system; the megaphone is emergency equipment.",
+    "C": "Megaphones do not receive ATC transmissions; they are simple voice amplifiers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-214",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Portable oxygen bottles in the cabin are provided primarily for",
+  "options": [
+   {
+    "id": "A",
+    "text": "passenger use at every seat, replacing the fixed oxygen system during a decompression at high altitude, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "crew use (first aid and protective breathing/mobility) — therapeutic oxygen and for moving through a smoke-filled cabin with a smoke hood where applicable"
+   },
+   {
+    "id": "C",
+    "text": "inflating the escape slides if the main inflation cylinder fails during an emergency evacuation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Portable oxygen purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Portable bottles serve crew first-aid and protective purposes; the fixed PSU system serves the passengers in decompression.",
+   "whyOthersAreWrong": {
+    "A": "Seat oxygen is supplied by the fixed system, not by portable bottles.",
+    "C": "Slide inflation uses its own dedicated gas cylinders, not cabin oxygen bottles."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-215",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The emergency locator transmitter may be activated",
+  "options": [
+   {
+    "id": "A",
+    "text": "only by the airline operations centre sending a data link command to the aeroplane after an accident, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "only when the aeroplane is in water, because its switch is operated by immersion in the sea"
+   },
+   {
+    "id": "C",
+    "text": "automatically by its G-switch on impact, manually from its own switch, or from a cockpit remote switch where fitted"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "ELT activation methods."
+   }
+  ],
+  "explanation": {
+   "correct": "ELTs have crash (inertia) activation plus manual/remote manual selection; the B2 checks include the remote switch function and the self-test.",
+   "whyOthersAreWrong": {
+    "A": "No data link command activates an ELT.",
+    "B": "Fixed ELTs activate on impact forces on land or water; immersion is the ULD's trigger, not the ELT's."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-216",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After an ELT self-test or inadvertent activation, the correct action includes",
+  "options": [
+   {
+    "id": "A",
+    "text": "ensuring the transmitter is reset/off and, for a test, transmitting only within the permitted test window/procedure so distress frequencies are not blocked"
+   },
+   {
+    "id": "B",
+    "text": "leaving the ELT transmitting for one hour so that the satellites can confirm the aeroplane's position accurately, during both ground and flight operation, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "removing the ELT battery immediately, which is the only permitted way to silence any ELT transmission"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "ELT test discipline."
+   }
+  ],
+  "explanation": {
+   "correct": "ELT tests are brief and controlled (first minutes of the hour practice, self-test function) and a false alert must be silenced and reported per procedure, because 406/121.5 are distress channels.",
+   "whyOthersAreWrong": {
+    "B": "An hour of false transmission would trigger a false search and block distress channels.",
+    "C": "Resetting via the switch is the normal silencing method; battery removal is not the first action."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-217",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Life rafts and slide-rafts carry which item that has an electrical function?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A survivor locator light (and on some equipment a raft ELT/survival beacon) powered by a water-activated or lithium battery"
+   },
+   {
+    "id": "B",
+    "text": "A small electric motor for propelling the raft towards the nearest rescue vessel after ditching at sea, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "A radar transponder identical to the aeroplane's ATC transponder for identification by ATC radar"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Raft electrical equipment."
+   }
+  ],
+  "explanation": {
+   "correct": "Raft packs include locator lights (often water-activated) and survival beacons so survivors can be found at night and by SAR.",
+   "whyOthersAreWrong": {
+    "B": "Rafts have no propulsion motor.",
+    "C": "Survival radio beacons (not ATC transponders) are the radio equipment in raft/survival kits."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-218",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A survival-type emergency locator transmitter (ELT(S)) differs from the fixed ELT in that it",
+  "options": [
+   {
+    "id": "A",
+    "text": "is permanently installed in the tail and connected to the aeroplane's electrical system for its power supply"
+   },
+   {
+    "id": "B",
+    "text": "is portable, carried in the raft/survival kit, and is manually deployed with its own antenna after the accident"
+   },
+   {
+    "id": "C",
+    "text": "transmits only on the company ACARS frequency so the airline can track the survivors after a ditching"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Survival ELT."
+   }
+  ],
+  "explanation": {
+   "correct": "ELT(S) units are removable survival beacons with integral batteries/antennas, stowed for use by survivors away from the wreckage.",
+   "whyOthersAreWrong": {
+    "A": "A permanently installed, aircraft-powered unit is the fixed (automatic) ELT description.",
+    "C": "ELT(S) transmits on the distress frequencies (406/121.5), not on ACARS."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-219",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin entertainment equipment (IFE) is classified, for electrical load and safety purposes, as",
+  "options": [
+   {
+    "id": "A",
+    "text": "essential load, because passengers must be able to finish their films during an emergency power condition"
+   },
+   {
+    "id": "B",
+    "text": "part of the standby power system, supplying the flight instruments if the main buses fail in flight"
+   },
+   {
+    "id": "C",
+    "text": "non-essential load, shed automatically when electrical generation is limited, and isolated from flight-critical buses"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "IFE load classification."
+   }
+  ],
+  "explanation": {
+   "correct": "IFE is a high-load convenience system placed on non-essential buses with load-shed and seat power control (and strict EWIS/seat-box installation rules).",
+   "whyOthersAreWrong": {
+    "A": "IFE is among the first loads shed in an electrical emergency.",
+    "B": "IFE consumes power; it never supplies the flight instruments."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-220",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Seat electronic boxes (SEBs) of the IFE system require care during maintenance because",
+  "options": [
+   {
+    "id": "A",
+    "text": "they contain the aeroplane's flight data, which is erased if a seat box is removed without a data loader connected, in accordance with its normal design function, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "they are pressurised vessels that must be depressurised before the covers can be opened by maintenance staff"
+   },
+   {
+    "id": "C",
+    "text": "they are installed under seats in the cabin environment, with cooling, liquid-spillage and wiring (EWIS) considerations, and seat power must be isolated before work"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "IFE seat box maintenance."
+   }
+  ],
+  "explanation": {
+   "correct": "Under-seat IFE boxes combine power electronics, cooling by cabin air and dense wiring in a spill-prone area; isolation and EWIS care are standard precautions.",
+   "whyOthersAreWrong": {
+    "A": "Seat boxes hold no flight data; removal does not erase recorder data.",
+    "B": "SEBs are electronic units, not pressure vessels."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-221",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin intercommunication data system (CIDS) controls, among other things",
+  "options": [
+   {
+    "id": "A",
+    "text": "passenger address, interphone, cabin lighting and passenger signs, through directors and decoder/encoder units at the panels"
+   },
+   {
+    "id": "B",
+    "text": "the flight controls' feel system, giving the pilots artificial feel as a function of cabin pressure, independently of any selection made by the crew"
+   },
+   {
+    "id": "C",
+    "text": "the fuel pumps and tank valves used for the cabin water system replenishment before departure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "CIDS functions."
+   }
+  ],
+  "explanation": {
+   "correct": "CIDS is the cabin management core: it drives PA, signs, reading/emergency light control logic and cabin crew communications via its directors and DEUs.",
+   "whyOthersAreWrong": {
+    "B": "Artificial feel is a flight control function unrelated to CIDS.",
+    "C": "Fuel and water systems are not controlled by CIDS."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-222",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "No-smoking and fasten-seat-belt signs are controlled",
+  "options": [
+   {
+    "id": "A",
+    "text": "by each passenger individually at the passenger service unit above their own seat row only"
+   },
+   {
+    "id": "B",
+    "text": "from the flight deck via the cabin system"
+   },
+   {
+    "id": "C",
+    "text": "by the ground handling agent through the service interphone panel before pushback from the gate"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Passenger signs control."
+   }
+  ],
+  "explanation": {
+   "correct": "Sign control is a flight-deck/cabin-system function (through CIDS on Airbus types), with defined automatic triggers on some types.",
+   "whyOthersAreWrong": {
+    "A": "Passengers cannot control the signs at their PSU.",
+    "C": "Ground agents have no control over the cabin signs."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-223",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A first-aid/medical oxygen outlet in the cabin differs from the decompression oxygen system in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "it is supplied by the same chemical generators as the passenger masks and lasts the same fixed time, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "it provides a controlled therapeutic flow from the crew oxygen or a dedicated system, independent of the drop-down mask system"
+   },
+   {
+    "id": "C",
+    "text": "it only works when the cabin altitude is above 14,000 ft and the masks have already dropped"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Therapeutic oxygen."
+   }
+  ],
+  "explanation": {
+   "correct": "Therapeutic oxygen is an on-demand, controlled supply for medical use at any cabin altitude, separate from the emergency drop-down system.",
+   "whyOthersAreWrong": {
+    "A": "Medical outlets are not fed by the PSU chemical generators.",
+    "C": "Therapeutic oxygen is used at normal cabin altitudes for unwell passengers; it is not linked to mask drop."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-224",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Emergency equipment locations in the cabin are marked and must be checked because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the items are decorative and are only checked when the aeroplane changes operator or registration, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "passengers are required to inspect the equipment themselves and report defects to the cabin crew"
+   },
+   {
+    "id": "C",
+    "text": "the pre-flight and maintenance checks verify that each required item (extinguishers, torches, megaphones, kits) is present, serviceable and in date at its placarded location"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Emergency equipment checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Emergency equipment is part of the required scale checked by crew pre-flight and by maintenance at checks; missing or expired items are MEL/rectification items.",
+   "whyOthersAreWrong": {
+    "A": "The equipment is functional safety equipment, checked routinely — not decorative.",
+    "B": "The checks are crew/maintenance responsibilities, not passengers'."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-225",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Torches (flashlights) at crew stations are checked for",
+  "options": [
+   {
+    "id": "A",
+    "text": "operation and for the security/charge indication as part of emergency equipment checks"
+   },
+   {
+    "id": "B",
+    "text": "their ability to receive the emergency frequency, because each torch contains a small radio receiver"
+   },
+   {
+    "id": "C",
+    "text": "the colour of their beam, which must match the colour of the exit signs in the cabin of that aeroplane"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Crew torch checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Crew torches are self-contained emergency lights; checks confirm they work and that the anti-discharge/charge state is as designed.",
+   "whyOthersAreWrong": {
+    "B": "Torches contain no radio receiver.",
+    "C": "Beam colour is not a serviceability criterion for crew torches."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-226",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The passenger address (PA) amplifier failure in the cabin system would most directly affect",
+  "options": [
+   {
+    "id": "A",
+    "text": "the operation of the flight interphone between the two pilots on the flight deck, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the deployment of the passenger oxygen masks during a decompression event"
+   },
+   {
+    "id": "C",
+    "text": "announcements to the passengers, with the crew falling back on megaphones if the PA is lost completely"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "PA failure effect."
+   }
+  ],
+  "explanation": {
+   "correct": "PA is the cabin announcement path; its loss is worked around with megaphones, and PA failures are cabin-system (CIDS/amplifier) defects.",
+   "whyOthersAreWrong": {
+    "A": "Flight interphone is a separate audio system path for the pilots.",
+    "B": "Oxygen mask deployment is pneumatic/electrical via the oxygen system, not via the PA amplifier."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-227",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Smoke hoods / protective breathing equipment (PBE) are provided for crew so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "they can fight a fire or move in smoke with a self-contained oxygen supply for a limited duration"
+   },
+   {
+    "id": "B",
+    "text": "passengers can be given them instead of oxygen masks during a decompression at cruising altitude, throughout all phases of flight"
+   },
+   {
+    "id": "C",
+    "text": "the flight crew can leave the aeroplane in flight to inspect the outside of the fuselage"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "PBE purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "PBE gives crew eye and respiratory protection with its own oxygen generator/supply for firefighting and smoke procedures; its serviceability (seal, indicator) is a checked item.",
+   "whyOthersAreWrong": {
+    "B": "PBE is crew fire equipment, not the passenger decompression system.",
+    "C": "PBE has no external-inspection-in-flight role."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-228",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.6",
+    "title": "Equipment and furnishings"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Where a cabin video surveillance or door viewing system is fitted, its cameras and monitors are part of",
+  "options": [
+   {
+    "id": "A",
+    "text": "the weather radar system, which shares its display with the camera pictures in the cockpit, regardless of the configuration selected"
+   },
+   {
+    "id": "B",
+    "text": "the cabin/security systems (ATA 44/25 interface), powered as non-essential load and checked for image function at maintenance"
+   },
+   {
+    "id": "C",
+    "text": "the flight data recording system, whose parameters include the cabin camera video channels"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.6 Equipment and furnishings",
+    "locator": "Appendix I, 13.6",
+    "note": "Door surveillance system."
+   }
+  ],
+  "explanation": {
+   "correct": "Cockpit door surveillance systems are cabin systems with cameras at the doors and a flight-deck display, maintained as avionics/cabin equipment.",
+   "whyOthersAreWrong": {
+    "A": "The weather radar display is not shared with door cameras.",
+    "C": "FDR parameters are data channels; cabin video is not an FDR parameter set."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

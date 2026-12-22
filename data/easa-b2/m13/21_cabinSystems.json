@@ -1,0 +1,982 @@
+[
+ {
+  "id": "EASA-M13-625",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin intercommunication data system (CIDS) architecture consists of",
+  "options": [
+   {
+    "id": "A",
+    "text": "one amplifier in the cockpit that is wired directly to every passenger speaker, independently of any selection made by the crew, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "director(s) as the central control, decoder/encoder units (DEU) distributed in the cabin, and the attendant panels/taps they serve"
+   },
+   {
+    "id": "C",
+    "text": "the pilots' audio control panels extended into the cabin by longer cables"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "CIDS architecture."
+   }
+  ],
+  "explanation": {
+   "correct": "CIDS is a data-bus cabin network: directors manage the system, DEUs interface the local cabin equipment (speakers, signs, lights, panels).",
+   "whyOthersAreWrong": {
+    "A": "Cabin audio is distributed through the CIDS/PA architecture, not by one direct-wired amplifier.",
+    "C": "CIDS is a cabin system of its own, not an extension of the cockpit audio panels."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-626",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin network server (CNS) / cabin server provides",
+  "options": [
+   {
+    "id": "A",
+    "text": "storage and distribution services for cabin applications as part of the cabin/cockpit data network"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane's primary flight navigation computation for the flight crew, with no restriction on its use in normal service"
+   },
+   {
+    "id": "C",
+    "text": "hydraulic power for the cabin door operation in an emergency"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin server function."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin servers host the cabin domain's data services (content, connectivity, cabin applications), segregated from the flight-critical avionics domain.",
+   "whyOthersAreWrong": {
+    "B": "Flight navigation computation is an FMS function in the avionics domain.",
+    "C": "Door operation power is pneumatic/hydraulic/electric by type, not from a server."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-627",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In-flight entertainment (IFE) systems distribute video/audio to the seats from",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single VHS-style tape player connected by coaxial cable to every seat screen, in all normal operating conditions, throughout all phases of flight"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane's weather radar, which doubles as the entertainment transmitter"
+   },
+   {
+    "id": "C",
+    "text": "head-end servers/streamers through a cabin data network (Ethernet) to seat electronic boxes and passenger control/display units"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "IFE distribution."
+   }
+  ],
+  "explanation": {
+   "correct": "Modern IFE is a networked system: media servers, area distribution and seat boxes with per-seat displays — maintained as a cabin system with its own CMS interface.",
+   "whyOthersAreWrong": {
+    "A": "Tape-based distribution is obsolete; current systems are server/network based.",
+    "B": "The weather radar has no entertainment function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-628",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin video monitoring (cockpit door surveillance and cabin cameras) displays",
+  "options": [
+   {
+    "id": "A",
+    "text": "camera views of the door areas (and cabin on some types) on a flight deck display, so the crew can identify persons requesting entry before unlocking the door"
+   },
+   {
+    "id": "B",
+    "text": "the view ahead of the aeroplane to help the pilots taxi at night"
+   },
+   {
+    "id": "C",
+    "text": "films to the passengers showing the view from the tail camera as entertainment only, regardless of the configuration selected, whenever the system is powered and operating"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin video monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Door surveillance is a security system (CDSS) with cameras at the cockpit door (and sometimes cabin/galley areas) and a dedicated cockpit display/control.",
+   "whyOthersAreWrong": {
+    "B": "Taxi cameras (where fitted) are a separate external aircraft monitoring system.",
+    "C": "Tail camera views may feed IFE as a feature, but the surveillance system is the security function described."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-629",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin mass memory / content loading for IFE is updated",
+  "options": [
+   {
+    "id": "A",
+    "text": "by the passengers, who upload their own films to the server during the flight"
+   },
+   {
+    "id": "B",
+    "text": "automatically from any television broadcast received by the aeroplane's antennas, without any action being required from the crew"
+   },
+   {
+    "id": "C",
+    "text": "by data loading (physical media, wireless or wired at the gate) under content control, typically on a monthly cycle for media and as required for data"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "IFE content loading."
+   }
+  ],
+  "explanation": {
+   "correct": "IFE content is a controlled load (airline content set, DRM and configuration), part of the cabin system maintenance at stations.",
+   "whyOthersAreWrong": {
+    "A": "Passengers consume content; they do not load the server's catalogue.",
+    "B": "No broadcast reception loads the IFE library."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-630",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The departure information system / cabin information displays show",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pilots' primary flight display data exactly as the captain sees it"
+   },
+   {
+    "id": "B",
+    "text": "flight-related information to passengers (moving map data, connection and flight progress information) generated from the aeroplane's data (FMS/air data feeds into the cabin system)"
+   },
+   {
+    "id": "C",
+    "text": "advertising only, with no connection to the aeroplane's actual flight data, at any altitude within the aeroplane's operating envelope, as part of its normal operation in service, irrespective of the position of the flight controls"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Departure/flight information system."
+   }
+  ],
+  "explanation": {
+   "correct": "Passenger information systems take real flight data (position, time, altitude) from the avionics via a controlled interface to drive maps and information pages.",
+   "whyOthersAreWrong": {
+    "A": "Passengers do not receive the PFD itself.",
+    "C": "The system's core is real flight information, not only advertising."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-631",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "External communication from the cabin (connectivity) is provided via",
+  "options": [
+   {
+    "id": "A",
+    "text": "the VHF voice radios, which passengers use in turn to make telephone calls"
+   },
+   {
+    "id": "B",
+    "text": "the HF radio, whose frequency is shared between the crew and the cabin telephone system, during both ground and flight operation, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "satellite communication (and air-to-ground links) giving passengers internet/messaging and the crew operational data services, through antennas and cabin access points"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin connectivity."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin connectivity is a satcom-based service with its own antennas, modems and cabin wireless network — segregated from, but interfaced with, the aeroplane systems.",
+   "whyOthersAreWrong": {
+    "A": "VHF voice is an ATC/operational crew system, not a passenger service.",
+    "B": "HF is a crew long-range communication system, not the cabin telephone bearer."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-632",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The fuel camera system (where fitted) allows",
+  "options": [
+   {
+    "id": "A",
+    "text": "passengers to watch the fuel being loaded as part of the entertainment programme, whether the aeroplane is on the ground or in flight, in accordance with its normal design function"
+   },
+   {
+    "id": "B",
+    "text": "the crew to view the refuelling area/panel (and on some installations the tanks area) for safety monitoring during refuelling, as part of the external/cabin camera systems"
+   },
+   {
+    "id": "C",
+    "text": "the fuel quantity to be measured by counting pixels in the camera image"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Fuel camera system."
+   }
+  ],
+  "explanation": {
+   "correct": "Camera monitoring of refuelling supports the safety case for refuelling with passengers on board on equipped types.",
+   "whyOthersAreWrong": {
+    "A": "The system is an operational safety aid, not entertainment.",
+    "C": "Quantity is measured by the FQIS, not by image analysis."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-633",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The door and slide management system (DSMS) monitors",
+  "options": [
+   {
+    "id": "A",
+    "text": "the status of passenger/crew doors and slide arming, presenting door indications to the crew and recording faults (sensors on doors, locking and slide pressure where applicable)"
+   },
+   {
+    "id": "B",
+    "text": "the passengers' boarding passes as they pass through the doors at the gate"
+   },
+   {
+    "id": "C",
+    "text": "the catering doors only, because the passenger doors have no sensors fitted, at all times while the system remains serviceable, independently of any selection made by the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Door and slide management."
+   }
+  ],
+  "explanation": {
+   "correct": "Door management centralises door/slide status (a safety-critical indication set) in the cabin/flight deck systems with monitored sensors.",
+   "whyOthersAreWrong": {
+    "B": "Boarding pass scanning is an airport process, not the door management system.",
+    "C": "All cabin doors in the system are monitored, not only catering doors."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-634",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A waste tank camera / tank level visualisation (where fitted) is part of the trend to",
+  "options": [
+   {
+    "id": "A",
+    "text": "allow passengers to check whether the toilets are free from their seats"
+   },
+   {
+    "id": "B",
+    "text": "give maintenance and crew better visibility of service system states (like water/waste quantities) through the cabin/maintenance systems rather than by local gauges only"
+   },
+   {
+    "id": "C",
+    "text": "replace the waste tank level sensors with a camera that the engineer watches continuously, for as long as the aeroplane remains in that condition"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Waste tank monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Service-system data (quantities, states) is increasingly integrated into cabin/maintenance displays; cameras supplement sensors in specific installations.",
+   "whyOthersAreWrong": {
+    "A": "Toilet occupancy is shown by the lavatory occupied signs, not by a tank camera.",
+    "C": "Cameras supplement, and do not replace, the level sensing system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-635",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin environment control through the cabin system includes",
+  "options": [
+   {
+    "id": "A",
+    "text": "direct control of the engines' thrust by the cabin crew from the attendant panel, with no restriction on its use in normal service, in all normal operating conditions, throughout all phases of flight"
+   },
+   {
+    "id": "B",
+    "text": "control of the landing gear for the ground crew during maintenance"
+   },
+   {
+    "id": "C",
+    "text": "cabin lighting scenes, temperature zone requests (within the air conditioning system's authority) and cabin system status pages for the cabin crew (FAP — flight attendant panel)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin environment control."
+   }
+  ],
+  "explanation": {
+   "correct": "The FAP/cabin system is the cabin crew's control point for lighting, temperature requests, water/waste quantities and cabin equipment status.",
+   "whyOthersAreWrong": {
+    "A": "Thrust control is a flight deck function only.",
+    "B": "Gear control is a flight deck/maintenance function, not a cabin panel function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-636",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wireless access points in the cabin must be controlled (on/off) because",
+  "options": [
+   {
+    "id": "A",
+    "text": "transmitting devices in the cabin are managed for flight phases and regulatory/operator policy, with the system able to disable transmission on the ground or in defined phases"
+   },
+   {
+    "id": "B",
+    "text": "the access points would otherwise overheat the cabin ceiling panels in cruise"
+   },
+   {
+    "id": "C",
+    "text": "passengers are not allowed to know that wireless equipment exists on the aeroplane, regardless of the configuration selected, whenever the system is powered and operating, without any action being required from the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin wireless control."
+   }
+  ],
+  "explanation": {
+   "correct": "Connectivity systems have flight-phase and regulatory control (including automatic shutoff provisions and crew control), part of the cabin system certification.",
+   "whyOthersAreWrong": {
+    "B": "Access point heat is a design matter, not the reason for operational control.",
+    "C": "The service is sold to passengers; its existence is not secret — its transmission state is what is controlled."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-637",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin system interfaces with the avionics (flight) domain through",
+  "options": [
+   {
+    "id": "A",
+    "text": "controlled gateways/data buses with defined data flows, maintaining domain segregation for security and safety"
+   },
+   {
+    "id": "B",
+    "text": "a completely open connection, so any passenger device can send data to the flight controls, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "no interface at all, so the cabin system cannot show any flight information"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin-avionics interface."
+   }
+  ],
+  "explanation": {
+   "correct": "Domain segregation (avionics vs cabin vs passenger devices) with controlled interfaces is a certification and security requirement of modern cabin systems.",
+   "whyOthersAreWrong": {
+    "B": "Passenger devices have no path to flight controls; the gateway is the control point.",
+    "C": "Defined interfaces do exist (flight info to cabin, faults to CMS)."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-638",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cabin system faults are reported to maintenance through",
+  "options": [
+   {
+    "id": "A",
+    "text": "the passengers, who fill in a comment card when the entertainment fails, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "the central maintenance system, to which the cabin directors/servers report their BITE results like other member systems"
+   },
+   {
+    "id": "C",
+    "text": "a separate paper log kept in the galley by the cabin crew only"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin fault reporting."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin systems are CMS member systems: their faults, including IFE and CIDS defects, appear in the maintenance reports for line action.",
+   "whyOthersAreWrong": {
+    "A": "Passenger comment cards are not a maintenance reporting channel.",
+    "C": "Cabin defects enter the technical record via the CMS/log, not a galley-only paper log."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-639",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Seat power (in-seat power supply, e.g. USB/110 V) is managed so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "it is supplied directly from the emergency battery so it works even in a total power failure, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "it has priority over the flight instruments in an electrical emergency"
+   },
+   {
+    "id": "C",
+    "text": "it can be shed with the non-essential loads and is protected per seat group, with the cabin system controlling its availability"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "In-seat power management."
+   }
+  ],
+  "explanation": {
+   "correct": "In-seat power is a convenience load on the non-essential system with load-shed and protection logic — never an emergency or priority load.",
+   "whyOthersAreWrong": {
+    "A": "Emergency battery power is reserved for essential services.",
+    "B": "Flight instruments have absolute priority over seat power."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-640",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin surveillance system (where fitted beyond the door cameras) may include",
+  "options": [
+   {
+    "id": "A",
+    "text": "cameras that replace the cabin crew's safety checks before take-off"
+   },
+   {
+    "id": "B",
+    "text": "a system that locks the cabin doors automatically whenever a passenger stands up, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "cabin area cameras whose images are available to the crew (and recorded on some installations) for security awareness"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin surveillance."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin surveillance supports crew security awareness; it supplements, and never replaces, the cabin crew's physical checks and duties.",
+   "whyOthersAreWrong": {
+    "A": "Cameras do not perform the crew's safety checks.",
+    "B": "No automatic door locking on passenger movement exists."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-641",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Passenger address and cabin chime signals are generated through the cabin system in response to",
+  "options": [
+   {
+    "id": "A",
+    "text": "flight deck selections and automatic events via the directors and the PA amplifiers"
+   },
+   {
+    "id": "B",
+    "text": "the engines' noise, which the system amplifies into the cabin for announcements, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "the passengers pressing their call buttons twice in quick succession"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "PA and chime generation."
+   }
+  ],
+  "explanation": {
+   "correct": "PA/chime logic is part of CIDS: signs, chimes (e.g. sign on/off, calls) and announcements are system functions with priority management (e.g. emergency announcements override entertainment audio).",
+   "whyOthersAreWrong": {
+    "B": "Engine noise is not an announcement source.",
+    "C": "Call buttons generate their own call chime/indication, not the PA announcement logic."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-642",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Emergency announcement priority in the cabin audio system ensures that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the entertainment audio is always louder than any announcement for passenger comfort, whether the aeroplane is on the ground or in flight, in accordance with its normal design function"
+   },
+   {
+    "id": "B",
+    "text": "safety announcements (flight deck PA, pre-recorded emergency messages where fitted) override entertainment audio and lower-priority sources"
+   },
+   {
+    "id": "C",
+    "text": "advertising announcements have the highest priority in the cabin system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin audio priority."
+   }
+  ],
+  "explanation": {
+   "correct": "Audio priority management (flight deck PA > cabin crew PA > pre-recorded messages > boarding music/IFE) is a designed safety feature of the cabin system.",
+   "whyOthersAreWrong": {
+    "A": "Entertainment is ducked/muted for announcements, never the reverse.",
+    "C": "Advertising has the lowest priority in the audio hierarchy."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-643",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cabin system records/logs data such as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the conversations of passengers in the cabin for quality purposes"
+   },
+   {
+    "id": "B",
+    "text": "system status, fault messages and (for connectivity) usage/session data, supporting both maintenance and the operator's service management"
+   },
+   {
+    "id": "C",
+    "text": "the pilots' conversations, which are stored in the cabin server as a backup CVR, at all times while the system remains serviceable"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin system logging."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin servers log technical and service data; passenger conversations are not recorded, and the CVR function stays in the crash-protected recorder.",
+   "whyOthersAreWrong": {
+    "A": "Passenger conversation recording is not a cabin system function.",
+    "C": "The cabin server is not a backup CVR."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-644",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.21",
+    "title": "Cabin systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before dispatch with an inoperative cabin system function (e.g. part of the IFE), the engineer/crew consult",
+  "options": [
+   {
+    "id": "A",
+    "text": "the passengers, whose vote decides whether the flight departs on time"
+   },
+   {
+    "id": "B",
+    "text": "no documents, because cabin systems are never part of the dispatch requirements, independently of any selection made by the crew, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "C",
+    "text": "the MEL/CDL and the cabin defects procedures: many cabin items are deferrable with conditions, while safety-related cabin functions (PA, signs, emergency lighting interfaces) have stricter relief"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.21 Cabin systems",
+    "locator": "Appendix I, 13.21",
+    "note": "Cabin defect dispatch."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabin defects are MEL items like any other: convenience items defer easily, safety-related cabin functions (PA, signs, door indications) carry operational conditions.",
+   "whyOthersAreWrong": {
+    "A": "Dispatch is a documented airworthiness decision, not a passenger vote.",
+    "B": "Cabin systems are fully inside the MEL system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

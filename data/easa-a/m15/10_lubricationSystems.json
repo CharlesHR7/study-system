@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "EASA-M15-181",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical turbine-engine lubrication system, the pressure pump delivers oil:",
+    "options": [
+      {
+        "id": "A",
+        "text": "from the tank, through a filter, to jets in the bearing chambers and gears, at a regulated pressure"
+      },
+      {
+        "id": "B",
+        "text": "directly from the scavenge pumps, which both recover and pressurise the oil for the bearings"
+      },
+      {
+        "id": "C",
+        "text": "only to the accessory gearbox, the main bearings being lubricated by splash from the gears"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Lubrication system layout."
+      }
+    ],
+    "explanation": {
+      "correct": "The pressure (feed) side: tank → pressure pump → filter → cooler/FCOC path → jets. Scavenge pumps only return oil to the tank.",
+      "whyOthersAreWrong": {
+        "B": "Scavenge pumps are low-pressure return pumps; they do not feed the bearings.",
+        "C": "Main bearings are positively jet-fed, not splash-lubricated."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-182",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Scavenge pumps are usually made with greater capacity than the pressure pump because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the oil becomes much denser after passing through the bearings and needs a stronger pump to move it, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "they must handle oil mixed with air (aerated, expanded volume) and keep the bearing chambers from flooding"
+      },
+      {
+        "id": "C",
+        "text": "regulations require the total scavenge capacity to be exactly twice the pressure pump capacity value, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Scavenge pump sizing."
+      }
+    ],
+    "explanation": {
+      "correct": "Oil leaves the chambers foamy and hot — a much bigger volume than the liquid feed — so scavenge elements are oversized to keep chambers dry.",
+      "whyOthersAreWrong": {
+        "A": "Oil density barely changes; it is aeration/volume that grows.",
+        "C": "The margin is a design choice for aerated flow, not a fixed regulatory ratio."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-183",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A dry-sump system is one in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine runs with no oil in the crankcase area because the bearings are grease-packed for life at build, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "oil is allowed to dry out in the chambers between flights and is replaced at every turnaround check, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "oil is stored in a separate tank and scavenged from the chambers, rather than being held in a sump at the bottom of the engine"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Dry sump definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbine engines are dry-sump: tank storage, pressure feed, positive scavenge — suiting any attitude and compact installation.",
+      "whyOthersAreWrong": {
+        "A": "Bearings are continuously oil-fed in service; nothing is grease-packed for life on a turbine main shaft.",
+        "B": "Oil never 'dries out' in the chambers by design."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-184",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fuel-cooled oil cooler (FCOC) transfers heat:",
+    "options": [
+      {
+        "id": "A",
+        "text": "from the oil to the fuel, warming the fuel (helping prevent fuel icing) while cooling the oil — a double benefit"
+      },
+      {
+        "id": "B",
+        "text": "from the fuel to the oil, so that the oil reaches operating temperature faster after a cold start, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "from the oil to the outside air through fins, using the fuel only as a backup coolant medium, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Fuel-cooled oil cooler operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot oil warms cold fuel on its way to the nozzles (anti-icing benefit) while the fuel stream carries the oil's heat away to be burned.",
+      "whyOthersAreWrong": {
+        "B": "The heat flow is oil → fuel in operation; the oil is the fluid needing cooling.",
+        "C": "The FCOC is a fuel/oil heat exchanger, not an air/oil finned radiator."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-185",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the main oil filter becomes blocked, oil still reaches the bearings because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the scavenge pumps reverse and push oil backwards through the filter to clear the blockage automatically, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "a bypass valve opens and feeds unfiltered oil — dirty oil being preferable to no oil — usually with a cockpit indication or impending-bypass warning"
+      },
+      {
+        "id": "C",
+        "text": "the bearings switch to an emergency grease supply that is released by the filter differential pressure switch, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Filter bypass philosophy."
+      }
+    ],
+    "explanation": {
+      "correct": "Bypass protects against starvation: the engine runs on unfiltered oil with a warning, and the filter is changed at the first opportunity.",
+      "whyOthersAreWrong": {
+        "A": "Scavenge pumps never reverse to back-flush filters.",
+        "C": "There is no emergency grease supply in a turbine oil system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-186",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil pressure indication in the cockpit normally senses:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure inside the front bearing chamber, sensed by a probe in the scavenge line return path, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "B",
+        "text": "the tank pressure, which is held constant by the breather system at all engine power settings, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "the feed pressure after the pressure pump/filter, compared against limits that vary with engine speed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil pressure sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "The gauge/transmitter reads the pressure-feed line; low-pressure warnings are often inhibited or re-scheduled at low RPM where pressure is naturally lower.",
+      "whyOthersAreWrong": {
+        "A": "Chamber pressure is not the displayed oil pressure.",
+        "B": "Tank pressure is near-ambient (vented) and is not the feed pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-187",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A low oil pressure warning at high power with normal oil quantity most likely indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a failing pressure pump, a stuck-open pressure-relief valve, or a major internal leak — a serious defect requiring shutdown per the manual"
+      },
+      {
+        "id": "B",
+        "text": "a normal condition that always occurs at high power and needs no action by the crew or maintenance staff, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "that the oil is too hot, because hot oil always gives zero pressure at high engine rotational speeds, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Low oil pressure diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "At high RPM the pump should deliver full pressure; a low reading with quantity available points to pump/valve/leak failure — an engine-threatening fault.",
+      "whyOthersAreWrong": {
+        "B": "Low pressure at high power is never normal.",
+        "C": "Hot oil lowers pressure somewhat but not to warning level at high power in a healthy system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-188",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil temperature is limited because excessive temperature:",
+    "options": [
+      {
+        "id": "A",
+        "text": "makes the oil expand until the tank overflows through the breather onto the outside of the nacelle, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "thins the oil, degrades its film strength and accelerates oxidation and coking in hot bearing chambers"
+      },
+      {
+        "id": "C",
+        "text": "causes the oil to ignite spontaneously inside the tank at temperatures just above the normal range, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil temperature limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Temperature governs viscosity and oil life; overtemperature oil cokes in the rear chambers and loses its lubricating quality.",
+      "whyOthersAreWrong": {
+        "A": "Expansion is accommodated by tank ullage; overflow is not the limit driver.",
+        "C": "Oil does not auto-ignite at system temperatures; degradation, not ignition, sets the limit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-189",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The oil tank is pressurised slightly (or fitted with a pressurised filler/anti-siphon arrangement) mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "force oil through the filter at a higher rate so that the filter element lasts longer in service"
+      },
+      {
+        "id": "B",
+        "text": "keep the oil warm by compressing the air above it during flight at high cruising altitudes, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "ensure a positive head of oil at the pressure pump inlet at altitude, preventing pump cavitation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Tank pressurisation purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "At altitude, low ambient pressure can starve the pump inlet; a small tank pressure (or submerged pump/pressurising valve) guarantees feed.",
+      "whyOthersAreWrong": {
+        "A": "Filter life is set by contamination, not by tank pressure.",
+        "B": "Pressurisation is about feed head, not heating the oil."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-190",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Centrifugal oil separators (de-oilers) and breather systems together control:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the air/oil mist leaving the bearing chambers, returning oil to the tank and venting air overboard"
+      },
+      {
+        "id": "B",
+        "text": "the fuel vapour in the oil tank, which is separated and returned to the fuel system for burning, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "the combustion gases that leak into the oil, which are separated and sent back to the combustor, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Breather/de-oiler system function."
+      }
+    ],
+    "explanation": {
+      "correct": "Sealing air enters the chambers continuously; the breather path separates its oil load and vents the air, keeping consumption and chamber pressures correct.",
+      "whyOthersAreWrong": {
+        "B": "Fuel vapour management is not part of the oil breather system.",
+        "C": "Combustion gas does not leak into the oil system in normal operation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-191",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Spectrometric oil analysis (SOAP) monitors an engine by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "burning a sample of oil in the combustor and timing how long it takes to be consumed completely, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "B",
+        "text": "measuring the type and concentration of wear metals in oil samples to trend the condition of bearings and gears"
+      },
+      {
+        "id": "C",
+        "text": "checking the oil's colour against a standard chart to decide when the next oil change is due, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil analysis trending."
+      }
+    ],
+    "explanation": {
+      "correct": "Elemental analysis (Fe, Cr, Al, Cu, Ag, etc.) in ppm, trended over samples, localises which component is wearing before it fails.",
+      "whyOthersAreWrong": {
+        "A": "SOAP is laboratory spectroscopy, not a burn test.",
+        "C": "Colour charts are not the basis of spectrometric analysis."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-192",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An oil jet blocked in one bearing chamber would most likely result in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an immediate drop of the whole system oil pressure to zero because all jets share one common passage, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "B",
+        "text": "the oil being diverted automatically to the turbine blades to cool them instead of the bearing, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "local bearing overheating and eventual failure of that bearing, possibly with little immediate change in cockpit oil pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Blocked jet effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Each chamber has its own jets; one blockage starves one bearing while system pressure can look normal — detection is by chip detectors, vibration and temperature trend.",
+      "whyOthersAreWrong": {
+        "A": "Jets are parallel feeds; one blockage does not zero the system pressure.",
+        "B": "Oil is never diverted to cool turbine blades."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-193",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The pressure-relief (regulating) valve in the oil system:",
+    "options": [
+      {
+        "id": "A",
+        "text": "maintains feed pressure within limits by returning excess pump delivery to the tank or pump inlet"
+      },
+      {
+        "id": "B",
+        "text": "opens only when the filter is blocked, acting as the filter bypass valve during contamination events"
+      },
+      {
+        "id": "C",
+        "text": "vents the oil tank to atmosphere whenever the aircraft climbs above its cruising altitude level"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Pressure regulating valve function."
+      }
+    ],
+    "explanation": {
+      "correct": "The regulating valve spills surplus flow so feed pressure stays in band across the speed range; the filter bypass is a separate valve.",
+      "whyOthersAreWrong": {
+        "B": "That describes the filter bypass valve, a different component.",
+        "C": "Tank venting is the breather's job, not the relief valve's."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-194",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air-cooled oil coolers are less common on modern large engines mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "air cannot cool oil below the fuel temperature, which makes air cooling physically impossible to use, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the fuel-cooled cooler avoids extra nacelle drag and doubles as fuel heating, while air cooling needs fan air and shutters"
+      },
+      {
+        "id": "C",
+        "text": "air-cooled coolers are prohibited on engines above a certain thrust class by the certification rules, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil cooler selection."
+      }
+    ],
+    "explanation": {
+      "correct": "FCOCs are compact, drag-free and solve fuel icing at the same time; air/oil coolers survive on smaller engines and some installations.",
+      "whyOthersAreWrong": {
+        "A": "Air cooling works physically; it is a design trade, not an impossibility.",
+        "C": "No such prohibition exists; the choice is engineering, not regulatory."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-195",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil quantity indication must be checked with regard to engine state because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the quantity gauge only works when the engine is shut down and the aircraft is completely level on the ground, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "oil is consumed so rapidly that the quantity changes significantly during the few minutes of a ground run check, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "oil level in the tank changes with engine running (oil held in the system) and with temperature/attitude, so the manual specifies when to check"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil quantity checking."
+      }
+    ],
+    "explanation": {
+      "correct": "Running engines hold oil out in the system (quantity reads low); checks are made within a stated time after shutdown, per the manual, to get a true tank level.",
+      "whyOthersAreWrong": {
+        "A": "Gauges work in flight too; the point is the reading's interpretation, not a total shutdown-only limitation.",
+        "B": "Normal consumption is slow; the reading change is distribution, not burn-off in minutes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-196",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Foaming/aeration of the oil is harmful because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "air bubbles in the feed reduce the oil film's load capacity and the pumps' effective delivery, and increase oxidation"
+      },
+      {
+        "id": "B",
+        "text": "foam makes the oil lighter so the quantity gauge over-reads and the tank appears fuller than it really is, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "aerated oil changes into a solid gel that blocks the oil cooler permanently after one flight cycle, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Aeration effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Compressible, bubble-filled oil cannot maintain bearing films or steady pressure — hence de-aeration in the tank (residence/swirl) and healthy scavenge design.",
+      "whyOthersAreWrong": {
+        "B": "Gauge error is a minor side issue; film failure is the real harm.",
+        "C": "Aeration does not gel the oil solid."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-197",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After an engine change, the oil system must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "run dry for the first minute so that the new bearings can bed in without oil drag slowing the rotor, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "filled with the specified oil, checked for leaks and correct indications during the ground run, with the preservative oil flushed as the manual requires"
+      },
+      {
+        "id": "C",
+        "text": "filled with any available turbine oil, since all turbine oils are fully interchangeable in all engines, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil system: engine change practice."
+      }
+    ],
+    "explanation": {
+      "correct": "New/overhauled engines carry preservation oil that must be dealt with per manual, then the system is proven by a leak/indication ground run.",
+      "whyOthersAreWrong": {
+        "A": "Running dry destroys bearings in seconds; bedding-in without oil is never done.",
+        "C": "Only the specified/approved oil for the type may be used."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-198",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The scavenge filter (where fitted separately) protects:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel nozzles from oil that might leak into the fuel system during engine operation"
+      },
+      {
+        "id": "B",
+        "text": "the breather outlet from oil mist by filtering the air leaving the engine nacelle, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "the tank and pressure pump from debris generated in the bearing chambers and gearbox"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Scavenge filtration purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Debris from chambers is caught before the oil is re-pressurised, protecting pump and jets from recirculated particles.",
+      "whyOthersAreWrong": {
+        "A": "Scavenge filters do not guard fuel nozzles; the systems are separate.",
+        "B": "Breather oil separation is done by the de-oiler, not the scavenge filter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-199",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A rising oil temperature with falling oil pressure in flight suggests:",
+    "options": [
+      {
+        "id": "A",
+        "text": "loss of oil quantity (leak) or cooler failure — the remaining oil is overworked and overheating"
+      },
+      {
+        "id": "B",
+        "text": "a faulty fuel pump, because the fuel system controls both oil temperature and oil pressure, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "normal behaviour during climb that will correct itself at the top of climb without any action"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Combined oil indication diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Less oil circulating means each litre absorbs more heat and the pump draws air/leaks show as falling pressure — a classic leak signature demanding action.",
+      "whyOthersAreWrong": {
+        "B": "The fuel pump does not control oil temperature or pressure.",
+        "C": "The combination is an abnormal, worsening trend, not a climb transient."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-200",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.10",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil jets are calibrated orifices because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the jets are used to measure the oil flow for the cockpit oil consumption indicating system, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "each bearing/gear must receive a designed flow — too little starves it, too much floods the chamber and overloads the scavenge system"
+      },
+      {
+        "id": "C",
+        "text": "calibration is needed so that the jets can be interchanged with fuel nozzles during maintenance, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.10 Lubrication Systems",
+        "locator": "Appendix I, 15.10",
+        "note": "Oil jet calibration."
+      }
+    ],
+    "explanation": {
+      "correct": "Metered jets balance lubrication/cooling against churning heat and scavenge capacity — they are type-specific parts, cleaned and checked, never drilled out.",
+      "whyOthersAreWrong": {
+        "A": "Jets are not flow-measuring instruments for the cockpit.",
+        "C": "Oil jets and fuel nozzles are entirely different components."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

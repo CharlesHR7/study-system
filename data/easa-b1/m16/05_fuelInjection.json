@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "EASA-M16-101",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical continuous-flow fuel injection system, fuel is discharged:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only during the induction stroke of the cylinder it serves, by an injector driven from the engine camshaft"
+      },
+      {
+        "id": "B",
+        "text": "in timed pulses, one pulse per power stroke, through a single nozzle mounted in the centre of the venturi"
+      },
+      {
+        "id": "C",
+        "text": "continuously through nozzles at each cylinder's intake port, metered centrally by the fuel/air control unit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Continuous-flow injection principle."
+      }
+    ],
+    "explanation": {
+      "correct": "Continuous-flow systems spray fuel constantly at the intake ports; the amount is metered centrally and divided between cylinders, not timed to each stroke.",
+      "whyOthersAreWrong": {
+        "A": "There is no cam-driven per-cylinder injector in a continuous-flow system.",
+        "B": "Timed individual injection describes timed (e.g. diesel or direct) systems, not the continuous-flow petrol system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-102",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The flow divider (fuel manifold valve) in a continuous-flow system has the main task of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "dividing the fuel supply between the two fuel tanks of the aircraft whenever it is being refuelled on the ground"
+      },
+      {
+        "id": "B",
+        "text": "distributing the metered fuel equally among all the cylinders, especially at the low flows met at idling speed"
+      },
+      {
+        "id": "C",
+        "text": "separating any water from the fuel before the fuel is allowed to reach the discharge nozzles of the cylinders"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Flow divider function."
+      }
+    ],
+    "explanation": {
+      "correct": "At low flow the divider's spring-loaded valve keeps pressure up and shares fuel evenly between nozzles; without it idle distribution would be very uneven.",
+      "whyOthersAreWrong": {
+        "A": "Tank selection is done by the cockpit fuel selector, not by the flow divider.",
+        "C": "Water separation is the job of filters and the gascolator, not the flow divider."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-103",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A major advantage of fuel injection over a float carburettor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the elimination of any need for a fuel pump on the engine, since the fuel reaches the nozzles by gravity from the aircraft tanks"
+      },
+      {
+        "id": "B",
+        "text": "complete immunity from every form of icing, including impact ice forming on the air intake and blocking the filter completely"
+      },
+      {
+        "id": "C",
+        "text": "more even fuel distribution between cylinders, and relative freedom from induction icing since fuel is not evaporated in a venturi"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Fuel injection advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Injecting at the ports equalises cylinder mixtures and removes the venturi evaporation cooling that causes most carburettor ice.",
+      "whyOthersAreWrong": {
+        "A": "Injected engines still need engine-driven (and usually electric boost) pumps to supply injection pressure.",
+        "B": "Impact ice can still block the air intake and filter of an injected engine; immunity is not total."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-104",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Discharge nozzles of a continuous-flow system incorporate an air bleed so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at idle, manifold suction draws air through the nozzle to atomise the very small fuel flow finely"
+      },
+      {
+        "id": "B",
+        "text": "fuel remaining in the system can be drained overboard automatically as soon as the engine is shut down"
+      },
+      {
+        "id": "C",
+        "text": "air is added to the fuel in the aircraft tanks to prevent a vacuum forming in them as fuel is used"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Injector nozzle air bleed."
+      }
+    ],
+    "explanation": {
+      "correct": "At idle the fuel flow is tiny; air bled in under manifold suction emulsifies and atomises it for smooth idling.",
+      "whyOthersAreWrong": {
+        "B": "The nozzle air bleed is an atomising feature, not a drain device.",
+        "C": "Tank venting is provided by the tank vents, unrelated to injector nozzles."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-105",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On an injected engine, the fuel flow gauge is commonly:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a float-operated gauge fitted in a dedicated injection header tank mounted above the engine"
+      },
+      {
+        "id": "B",
+        "text": "a pressure gauge sensing the pressure at the flow divider, calibrated to read in units of flow"
+      },
+      {
+        "id": "C",
+        "text": "a turbine meter fitted in the tank outlet line, measuring the volume of fuel in litres directly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Fuel flow indication on injected engines."
+      }
+    ],
+    "explanation": {
+      "correct": "In many installations the 'flow' indication is really divider pressure, which is proportional to flow through fixed nozzles — hence it is calibrated in flow units.",
+      "whyOthersAreWrong": {
+        "A": "There is no injection header tank with a float gauge in these systems.",
+        "C": "Direct volumetric turbine metering is not the common light-aircraft arrangement described here."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-106",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vapour lock is most likely to trouble a fuel-injected engine:",
+    "options": [
+      {
+        "id": "A",
+        "text": "during cruise at high altitude in very cold air, when the fuel in the lines becomes thick and sluggish"
+      },
+      {
+        "id": "B",
+        "text": "during a hot start, or prolonged ground running in hot weather, when fuel in the lines vaporises"
+      },
+      {
+        "id": "C",
+        "text": "immediately after refuelling at night with cold fuel, when the tanks have just been filled to capacity"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Vapour lock conditions."
+      }
+    ],
+    "explanation": {
+      "correct": "Heat-soaked engine-driven pumps and lines can boil fuel into vapour that the pump cannot move, causing rough running or starting failure after a hot shutdown.",
+      "whyOthersAreWrong": {
+        "A": "Cold conditions suppress vapour formation; vapour lock is a heat problem.",
+        "C": "Cold fuel from refuelling lowers, not raises, the tendency to vapour lock."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-107",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The standard remedy technique for a flooded injected engine during starting is generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "both magnetos selected off and the propeller turned backwards by hand several times to pump the excess fuel out of the cylinders"
+      },
+      {
+        "id": "B",
+        "text": "mixture fully rich, throttle closed, and continuous priming with the boost pump while the engine is cranked by the starter motor"
+      },
+      {
+        "id": "C",
+        "text": "mixture to idle cut-off, throttle fully open, crank until the engine fires, then advance the mixture and close the throttle promptly"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Clearing a flooded injected engine."
+      }
+    ],
+    "explanation": {
+      "correct": "With fuel cut off and the throttle wide open, cranking pumps excess fuel out; when it fires, mixture and throttle are reset promptly.",
+      "whyOthersAreWrong": {
+        "A": "Turning a propeller backwards by hand is unsafe and is not an approved clearing procedure.",
+        "B": "More priming and full rich would worsen the flooding that caused the problem."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-108",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A partially blocked injector nozzle on one cylinder will most likely show as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "roughness, with that cylinder's EGT/CHT behaving abnormally compared with the others because its mixture is weakened"
+      },
+      {
+        "id": "B",
+        "text": "a uniform rise in the fuel pressure of the whole system, with all of the cylinders of the engine affected equally"
+      },
+      {
+        "id": "C",
+        "text": "a complete stoppage of the engine at all power settings, because the injection system can no longer meter any fuel"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Diagnosis: blocked injector nozzle."
+      }
+    ],
+    "explanation": {
+      "correct": "One restricted nozzle starves only its cylinder: it runs lean and rough while the others stay normal, visible on per-cylinder EGT/CHT monitoring.",
+      "whyOthersAreWrong": {
+        "B": "A single nozzle blockage does not raise system pressure uniformly or affect all cylinders equally.",
+        "C": "The remaining cylinders keep the engine running; total stoppage does not result from one blocked nozzle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-109",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Priming for start on a typical injected engine is accomplished by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "gravity feed from a small priming tank mounted above the engine, opened by a valve on the instrument panel before starting"
+      },
+      {
+        "id": "B",
+        "text": "using the electric boost pump with the mixture and throttle set, so fuel flows through the injection system to the cylinders"
+      },
+      {
+        "id": "C",
+        "text": "a hand-operated primer that sprays fuel into the venturi of the carburettor fitted below the injection control unit for starting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Priming an injected engine."
+      }
+    ],
+    "explanation": {
+      "correct": "On injected engines the boost pump, mixture and throttle are used together to meter prime fuel through the normal injection path.",
+      "whyOthersAreWrong": {
+        "A": "Priming uses the aircraft's own pumps and system, not a gravity priming tank.",
+        "C": "There is no carburettor venturi on an injected engine to prime into."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-110",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fuel/air control unit of an injection system meters fuel in response to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the crankcase oil pressure and the cylinder head temperature, which together open and close the fuel metering valves"
+      },
+      {
+        "id": "B",
+        "text": "the throttle position (airflow) and the mixture control setting, using servo pressure acting on the metering valves"
+      },
+      {
+        "id": "C",
+        "text": "the position of the propeller governor control lever in the cockpit, which is linked mechanically to the metering unit"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Fuel/air control unit metering."
+      }
+    ],
+    "explanation": {
+      "correct": "The control unit links the air throttle and mixture control to fuel metering valves so fuel flow follows airflow demand and pilot leaning.",
+      "whyOthersAreWrong": {
+        "A": "Oil pressure and CHT do not meter fuel in this system.",
+        "C": "The propeller control sets rpm through the governor; it does not meter injection fuel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-111",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the engine-driven fuel pump of an injected engine fails in flight, the correct immediate action is generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "switch off both magnetos immediately and prepare for a forced landing, since the engine cannot continue to run without the pump"
+      },
+      {
+        "id": "B",
+        "text": "select the electric boost (auxiliary) pump on, which can supply the injection system, re-leaning the mixture if necessary"
+      },
+      {
+        "id": "C",
+        "text": "select the mixture control to idle cut-off at once, in order to protect the engine from running with an incorrect fuel pressure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Engine-driven pump failure action."
+      }
+    ],
+    "explanation": {
+      "correct": "The auxiliary electric pump is provided precisely to take over fuel supply after engine-driven pump failure on injected engines.",
+      "whyOthersAreWrong": {
+        "A": "The magnetos are independent of the fuel pumps; switching them off would stop a recoverable engine.",
+        "C": "Idle cut-off would starve the engine of fuel and guarantee a stoppage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-112",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a carburettor, a fuel injection system responds to rapid throttle opening:",
+    "options": [
+      {
+        "id": "A",
+        "text": "without the momentary weakening a carburettor shows, because metered fuel delivery follows the throttle through the control unit and no float lag exists"
+      },
+      {
+        "id": "B",
+        "text": "more slowly than a carburettor, because the long fuel lines to the cylinders must first fill with fuel before any fuel can reach the discharge nozzles"
+      },
+      {
+        "id": "C",
+        "text": "in exactly the same way as a carburettor, since both systems rely on a venturi to draw the fuel from a float chamber into the passing air stream"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Injection throttle response."
+      }
+    ],
+    "explanation": {
+      "correct": "Injection metering is driven by the control unit linkage and pump pressure, so there is no float-chamber lag or need for an accelerator pump function.",
+      "whyOthersAreWrong": {
+        "B": "Fuel lines are already full and pressurised; delivery is not delayed by line filling.",
+        "C": "An injection system has no venturi drawing fuel from a float chamber."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-113",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An injected engine runs roughly at idle with all cylinders affected, but runs well at higher power. A likely cause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a failed engine-driven fuel pump with the boost pump selected off, starving the system at all power settings"
+      },
+      {
+        "id": "B",
+        "text": "an incorrect idle mixture or idle speed adjustment at the fuel/air control unit of the injection system"
+      },
+      {
+        "id": "C",
+        "text": "one discharge nozzle that is completely blocked, starving its cylinder of fuel at every power setting used"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Diagnosis: all-cylinder idle roughness, injected engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Idle-only roughness across all cylinders points to the idle metering adjustment, which dominates at low airflow.",
+      "whyOthersAreWrong": {
+        "A": "A failed engine-driven pump would affect high power most of all, where fuel demand is greatest.",
+        "C": "One blocked nozzle affects one cylinder at all settings, not all cylinders at idle only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-114",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel injector nozzles must be kept scrupulously clean and handled carefully because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "they are made of a soft wax compound that melts at low temperature if they are touched by the mechanic's bare hands"
+      },
+      {
+        "id": "B",
+        "text": "they contain the reserve supply of fuel for the engine, which is lost if a nozzle is removed carelessly during servicing"
+      },
+      {
+        "id": "C",
+        "text": "their calibrated orifices are very small, and dirt or damage changes the flow and upsets the distribution between cylinders"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Injector nozzle care."
+      }
+    ],
+    "explanation": {
+      "correct": "Nozzle orifices are precision-calibrated; contamination or careless cleaning with wire alters flow and ruins distribution.",
+      "whyOthersAreWrong": {
+        "A": "Nozzles are metal precision parts; they do not melt at hand temperature.",
+        "B": "Nozzles hold no reserve fuel; they are discharge fittings."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-115",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a timed direct-injection petrol system (as distinct from continuous flow), fuel is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "delivered to the cylinders only when the aircraft is above a set altitude, where the continuous-flow system can no longer meter"
+      },
+      {
+        "id": "B",
+        "text": "injected in a timed event related to each cylinder's induction stroke, allowing precise per-cylinder metering of the fuel"
+      },
+      {
+        "id": "C",
+        "text": "sprayed continuously into the common intake manifold of the engine, in the same way as in a continuous-flow injection system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Timed injection principle."
+      }
+    ],
+    "explanation": {
+      "correct": "Timed systems schedule each injection event to the cylinder's cycle, unlike continuous-flow systems that spray constantly.",
+      "whyOthersAreWrong": {
+        "A": "Injection timing relates to the engine cycle, not to altitude.",
+        "C": "Continuous spraying into a manifold describes the continuous-flow (or throttle-body) arrangement, not timed injection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-116",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The idle cut-off function on an injection system is provided by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the mixture control, which shuts off the metered fuel completely at the control unit"
+      },
+      {
+        "id": "B",
+        "text": "a separate electric solenoid fitted in each injector nozzle, operated from the cockpit"
+      },
+      {
+        "id": "C",
+        "text": "closing the air throttle fully with the throttle lever whenever the engine is to be stopped"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Injection idle cut-off."
+      }
+    ],
+    "explanation": {
+      "correct": "Fully retarding the mixture control closes the metering valve and stops fuel flow — the injection system's idle cut-off.",
+      "whyOthersAreWrong": {
+        "B": "No per-nozzle solenoids are used for shut-down in these mechanical systems.",
+        "C": "Closing the air throttle stops airflow but the engine is shut down positively by cutting fuel with the mixture control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-117",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A symptom of an induction air leak downstream of the fuel/air control unit on an injected engine is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a rise in the indicated fuel flow accompanied by smoother running of the engine at idling and at cruising power"
+      },
+      {
+        "id": "B",
+        "text": "over-rich running with black smoke from the exhaust at all power settings, because extra fuel is drawn in by the leak"
+      },
+      {
+        "id": "C",
+        "text": "weak-mixture rough running and poor idling, because unmetered air enters the manifold without any matching fuel"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Diagnosis: induction leak, injected engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Air leaking in after the metering point adds air without fuel, weakening the mixture, worst at idle where flows are small.",
+      "whyOthersAreWrong": {
+        "A": "Indicated flow would not rise from an air leak, and running would worsen, not improve.",
+        "B": "A leak weakens rather than enriches the mixture; black smoke indicates richness."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-118",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a hot start of an injected engine, the difficulty most often arises because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the spark plugs have become too hot during the previous flight to produce a spark when the engine is cranked for the hot start attempt"
+      },
+      {
+        "id": "B",
+        "text": "fuel in the lines and the control unit has vaporised, so the system must be purged with cool fuel using the boost pump as the manual directs"
+      },
+      {
+        "id": "C",
+        "text": "the engine oil has become so thin in the hot engine that it can no longer seal the piston rings and the compression is lost for starting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Hot start difficulty, injected engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Heat soak boils fuel in the metering system; approved hot-start procedures purge the vapour with boost-pump fuel flow before or during cranking.",
+      "whyOthersAreWrong": {
+        "A": "Spark plugs spark regardless of engine heat; ignition is not the hot-start problem.",
+        "C": "Oil viscosity is not the reason hot injected engines are hard to start."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-119",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel injection reduces carburettor-type icing risk mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the injection pump heats the induction air as the air passes through the control unit on its way to the cylinders of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the fuel used by injected engines contains anti-icing additives as standard, which prevent ice forming in the induction system"
+      },
+      {
+        "id": "C",
+        "text": "fuel is introduced at the intake ports, so there is no evaporation of fuel in a venturi to cool the induction air stream"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Injection and icing."
+      }
+    ],
+    "explanation": {
+      "correct": "Removing evaporation from the venturi removes the main refrigerating effect; only impact ice on the intake remains a concern.",
+      "whyOthersAreWrong": {
+        "A": "The pump handles fuel, not induction air, and does not heat the intake charge.",
+        "B": "Standard aviation petrol for injected engines carries no special anti-icing additive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-120",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.2",
+        "title": "Engine Fuel Systems — Fuel Injection Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When checking an injection system after maintenance, fuel pressure and flow are verified against:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine manufacturer's specified values at set rpm and conditions, using calibrated test equipment for the checks"
+      },
+      {
+        "id": "B",
+        "text": "the values remembered from a different engine type of similar size that the mechanic worked on at some earlier time"
+      },
+      {
+        "id": "C",
+        "text": "whatever pressure the electric boost pump alone can produce when the engine is stationary on the ground during checks"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.2 Engine Fuel Systems — Fuel Injection Systems",
+        "locator": "Appendix I, 16.4.2",
+        "note": "Injection system testing standards."
+      }
+    ],
+    "explanation": {
+      "correct": "Post-maintenance checks must use the manufacturer's data and proper test gear for that exact engine and system.",
+      "whyOthersAreWrong": {
+        "B": "Another engine type's figures are not valid limits for this engine.",
+        "C": "Boost pump pressure alone does not verify engine-driven pump and metering performance across the range."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

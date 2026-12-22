@@ -1,0 +1,602 @@
+[
+ {
+  "id": "EASA-M15-357",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fire detection around a gas turbine engine installation is normally provided by",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single thermostat in the cockpit that senses the temperature of the air leaving the cabin, as a normal condition of operation throughout the engine's life"
+   },
+   {
+    "id": "B",
+    "text": "the EGT thermocouples of the engine, whose signal doubles as the fire warning trigger, under both ground and flight conditions, at all ambient temperatures"
+   },
+   {
+    "id": "C",
+    "text": "continuous-loop sensing elements (pneumatic or electrical resistance/capacitance loops) routed around the fire zone, giving fire and fault warnings"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Fire detection: continuous loops."
+   }
+  ],
+  "explanation": {
+   "correct": "Loops sense overheat/fire anywhere along their routed path in the nacelle/APU bay and are monitored for faults (short/open) — dual loops give redundancy and fault discrimination.",
+   "whyOthersAreWrong": {
+    "A": "Cabin thermostats play no part in engine fire detection.",
+    "B": "EGT senses gas temperature inside the engine, not a nacelle fire."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-358",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A dual-loop fire detection installation improves integrity by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "requiring agreement logic (both loops, or one loop with the other faulted per design) that rejects false alarms from a single damaged loop"
+   },
+   {
+    "id": "B",
+    "text": "doubling the amount of extinguishing agent that is discharged when any loop senses a fire, under all normal operating conditions encountered in service"
+   },
+   {
+    "id": "C",
+    "text": "allowing the loops to be used as the engine's ignition leads when no fire is present, throughout the whole operating range of the engine in service"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Dual-loop logic."
+   }
+  ],
+  "explanation": {
+   "correct": "AND/OR voting logic per the design ensures a chafed/shorted single loop does not trigger a false fire warning and shutdown.",
+   "whyOthersAreWrong": {
+    "B": "Loops affect detection logic, not extinguisher quantity.",
+    "C": "Detection loops are dedicated sensing elements, never ignition leads."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-359",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When a fire warning occurs, the first crew actions (per checklist) are typically to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase power on the affected engine to blow the fire out of the nacelle by airflow, under both ground and flight conditions, at all ambient temperatures"
+   },
+   {
+    "id": "B",
+    "text": "shut down the engine, close its fuel/hydraulic/air shutoff (fire handle/switch), then discharge extinguishing agent into the nacelle"
+   },
+   {
+    "id": "C",
+    "text": "open the cowling doors in flight so that the fire can be seen and assessed by the crew, at all power settings used in normal operation of the engine"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Fire response sequence."
+   }
+  ],
+  "explanation": {
+   "correct": "Isolate (fuel, hydraulics, electrics, air) then extinguish: the fire handle sequence starves the fire before/with the bottle discharge.",
+   "whyOthersAreWrong": {
+    "A": "More power feeds more fuel and air to a fire — the opposite of the required action.",
+    "C": "Cowlings are never opened in flight for fire assessment."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-360",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fire extinguishing agent for engine nacelles is stored in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel tanks, the agent being mixed into the fuel when a fire is detected by the system, whenever the engine is running at any permitted power setting"
+   },
+   {
+    "id": "B",
+    "text": "open trays of powder in the nacelle that melt and release the agent when heated by a fire, at every stage of the starting and running sequence of the engine"
+   },
+   {
+    "id": "C",
+    "text": "pressurised bottles (containers) with explosive/squib or valve discharge heads, fired from the cockpit, one or two shots per engine as designed"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Extinguisher storage and discharge."
+   }
+  ],
+  "explanation": {
+   "correct": "Bottles (historically halon, now transitioning agents) discharge through distribution pipes into the nacelle zone when the crew fires them.",
+   "whyOthersAreWrong": {
+    "A": "Agent is never mixed into the fuel.",
+    "B": "Agent is held in sealed pressurised bottles, not open trays."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-361",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The fire extinguishing system must be able to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "reduce the agent concentration in the zone fast enough and hold it long enough to extinguish and prevent re-ignition, considering nacelle ventilation airflow"
+   },
+   {
+    "id": "B",
+    "text": "cool the engine turbine to below its operating temperature within a few seconds of discharge, during every phase of flight and ground operation of the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "work with the cowling removed, because fires only occur during maintenance ground runs, in normal service, on every flight and at every maintenance check"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Extinguishing effectiveness."
+   }
+  ],
+  "explanation": {
+   "correct": "Concentration × time in a ventilated zone is the design problem: discharge rate, distribution and airflow shutoff (cowling/vent closure effects) are all certified.",
+   "whyOthersAreWrong": {
+    "B": "Cooling the turbine is not the extinguisher's task.",
+    "C": "The system is certified for the closed, in-flight nacelle case."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-362",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fire shutoff valves operated by the fire handle close off:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the oil supply only, fuel and hydraulics being left connected so the engine can be restarted, at all times, in both ground running and flight operation alike"
+   },
+   {
+    "id": "B",
+    "text": "fuel (LP shutoff), hydraulic supply and often bleed air and generator feed — isolating the engine's flammable services"
+   },
+   {
+    "id": "C",
+    "text": "the aircraft's main landing gear hydraulics, to protect them from the heat of the engine fire, under all normal operating conditions encountered in service"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Fire handle isolation scope."
+   }
+  ],
+  "explanation": {
+   "correct": "Pulling the fire handle isolates the engine: fuel and hydraulic fluid (the fire's fuel sources) are cut at the firewall/sparge point, electrics tripped, bleed closed.",
+   "whyOthersAreWrong": {
+    "A": "Fuel is the first thing cut, not left connected.",
+    "C": "Gear hydraulics are an airframe system not isolated by an engine fire handle."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-363",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Overheat detection differs from fire detection in that overheat warnings respond to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the same threshold as fire, the two warnings being identical in every respect and indication, under all normal operating conditions encountered in service"
+   },
+   {
+    "id": "B",
+    "text": "smoke in the cabin, detected by sensors in the air conditioning ducts of the aircraft, at all times, in both ground running and flight operation alike"
+   },
+   {
+    "id": "C",
+    "text": "lower temperature thresholds (e.g. bleed leaks in a duct zone) giving an earlier, less severe warning than a fire"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Overheat versus fire detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Bleed-leak/overheat loops warn at lower temperatures so a hot-air leak is caught before it becomes a fire — separate alert level, separate response.",
+   "whyOthersAreWrong": {
+    "A": "The thresholds and meanings differ by design.",
+    "B": "Cabin smoke detection is a different system (lavatory/cargo/airframe)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-364",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fire detection loop test from the cockpit verifies:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the integrity of the loops and the warning circuits (lights, bell/voice, indications), usually by an electrical test signal"
+   },
+   {
+    "id": "B",
+    "text": "that the extinguishing bottles are full, by discharging a small amount of agent into the nacelle, as a normal condition of operation throughout the engine's life"
+   },
+   {
+    "id": "C",
+    "text": "that a real fire in the nacelle would be detected, by lighting a test fire in the fire zone, irrespective of altitude, temperature or power setting selected"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Detection system test."
+   }
+  ],
+  "explanation": {
+   "correct": "Built-in test stimulates the sensing/warning path without agent discharge; bottle quantity is checked by pressure gauge/weight, not by firing.",
+   "whyOthersAreWrong": {
+    "B": "Tests never discharge agent into the nacelle.",
+    "C": "No test fires are lit in nacelles."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-365",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Extinguisher bottle pressure is checked because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pressure is used to compute the remaining fuel quantity in the aircraft wing tanks, as a normal condition of operation throughout the engine's life"
+   },
+   {
+    "id": "B",
+    "text": "low pressure (temperature-compensated) means agent has leaked and the bottle may not discharge effectively — it must be replaced/recharged"
+   },
+   {
+    "id": "C",
+    "text": "high pressure in the bottle is the normal indication that a fire has been detected somewhere, in all engines of the type, throughout their entire service life"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Bottle pressure checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Bottle pressure/weight is a serviceability item with a temperature-corrected minimum; a low bottle is unserviceable.",
+   "whyOthersAreWrong": {
+    "A": "Bottle pressure has nothing to do with fuel gauging.",
+    "C": "Bottle pressure does not signal fire detection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-366",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thermal discharge (overboard relief) of a fire bottle is indicated by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fire warning light flashing in a special pattern reserved for thermal discharge events, whenever the engine is running at any permitted power setting"
+   },
+   {
+    "id": "B",
+    "text": "the bottle pressure gauge in the cockpit rising to its maximum reading after the event, at every stage of the starting and running sequence of the engine"
+   },
+   {
+    "id": "C",
+    "text": "a coloured disc/indicator on the overboard discharge line showing the bottle vented thermally rather than by cockpit selection"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "Thermal discharge indication."
+   }
+  ],
+  "explanation": {
+   "correct": "If a bottle over-pressurises (e.g. in a fire), its safety discharge vents overboard and blows out the indicator disc — distinguishing a thermal loss from a fired bottle (different disc/line).",
+   "whyOthersAreWrong": {
+    "A": "The warning light does not encode thermal discharge.",
+    "B": "A vented bottle loses pressure; the gauge would fall, and there is no cockpit bottle gauge on most types anyway."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-367",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fire detection loops can give false warnings if:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the loop is chafed, kinked or contaminated (shorting/damaging the sensing element) — hence careful routing, clamping and inspection"
+   },
+   {
+    "id": "B",
+    "text": "the aircraft flies through rain, which always triggers the fire loops along their whole length, in all engines of the type, throughout their entire service life"
+   },
+   {
+    "id": "C",
+    "text": "the engine runs at high power, the normal nacelle temperature being above the loop threshold, at all power settings used in normal operation of the engine"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "False fire warnings."
+   }
+  ],
+  "explanation": {
+   "correct": "Loop damage is the classic false-alarm source; installation standards (separation, sleeving, bend radii) exist to prevent it.",
+   "whyOthersAreWrong": {
+    "B": "Rain does not trigger properly installed loops.",
+    "C": "Thresholds sit above normal zone temperatures with margin."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M15-368",
+  "examCode": "EASA-M15",
+  "topicPath": [
+   {
+    "code": "15.20",
+    "title": "Fire Protection Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the APU compartment, fire protection typically adds:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a requirement for a ground crew member to stand by the tail with a hand extinguisher at all times, whenever the engine is running at any permitted power setting, during every phase of flight and ground operation of the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "automatic shutdown of the APU on fire warning (and on the ground, automatic extinguisher discharge on many types), because the crew may not react as fast for an unmanned bay"
+   },
+   {
+    "id": "C",
+    "text": "nothing, APUs being exempt from fire protection requirements in their compartments, throughout the whole operating range of the engine in service, at every stage of the starting and running sequence of the engine"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 15: Gas Turbine Engine",
+    "topic": "15.20 Fire Protection Systems",
+    "locator": "Appendix I, 15.20",
+    "note": "APU fire protection specifics."
+   }
+  ],
+  "explanation": {
+   "correct": "Unattended ground operation drives automation: APU fire = auto shutdown always, auto discharge on ground on many types.",
+   "whyOthersAreWrong": {
+    "A": "No standing fireguard with a hand extinguisher is required by the design.",
+    "C": "APU bays have full detection/extinguishing provisions."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "EASA-M16-001",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a four-stroke piston engine, one complete working cycle in a cylinder requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "four crankshaft revolutions, with two power strokes in each cycle"
+      },
+      {
+        "id": "B",
+        "text": "two crankshaft revolutions, with one power stroke in each cycle"
+      },
+      {
+        "id": "C",
+        "text": "one crankshaft revolution, with one power stroke in each cycle"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Four-stroke cycle and crankshaft rotation."
+      }
+    ],
+    "explanation": {
+      "correct": "The four strokes (induction, compression, power, exhaust) occupy 720 degrees of crankshaft rotation, so each cylinder fires once every two revolutions.",
+      "whyOthersAreWrong": {
+        "A": "Four revolutions would be 1440 degrees, twice the angle a four-stroke cycle actually occupies.",
+        "C": "One revolution covers only two strokes; a power stroke every revolution describes a two-stroke engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-002",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the ideal Otto cycle, on which most spark-ignition piston engines are based, heat is added to the gas:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at constant pressure, throughout the whole power stroke"
+      },
+      {
+        "id": "B",
+        "text": "at constant volume, at the end of the compression stroke"
+      },
+      {
+        "id": "C",
+        "text": "at constant temperature, throughout the induction stroke"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Otto cycle: constant-volume heat addition."
+      }
+    ],
+    "explanation": {
+      "correct": "In the Otto cycle the charge is burned rapidly at top dead centre, so heat addition is modelled at constant volume.",
+      "whyOthersAreWrong": {
+        "A": "Constant-pressure heat addition is the model used for the Diesel cycle, not the Otto cycle.",
+        "C": "Heat is not added during induction; the charge is only drawn in during that stroke."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-003",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A Diesel-cycle aircraft engine differs from a spark-ignition engine mainly in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel and air are premixed in a carburettor and the mixture is then compressed and ignited by a spark"
+      },
+      {
+        "id": "B",
+        "text": "a spark plug ignites a premixed fuel/air charge that has been compressed to a low ratio in the cylinder"
+      },
+      {
+        "id": "C",
+        "text": "air alone is compressed to a high ratio and fuel injected near top dead centre ignites from the heat of compression"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Diesel principle: compression ignition."
+      }
+    ],
+    "explanation": {
+      "correct": "A diesel compresses only air, to a ratio high enough that injected fuel self-ignites; there is no spark ignition system.",
+      "whyOthersAreWrong": {
+        "A": "Diesel fuel is injected directly into the cylinder, never premixed in a carburettor.",
+        "B": "Spark ignition of a premixed charge at low ratio describes a petrol engine, the opposite arrangement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-004",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Volumetric efficiency of a piston engine is the ratio between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the volume of charge actually induced and the swept volume of the cylinder, compared under the same conditions"
+      },
+      {
+        "id": "B",
+        "text": "the brake power delivered at the shaft and the indicated power developed in the cylinders of the engine"
+      },
+      {
+        "id": "C",
+        "text": "the heat energy converted into useful work and the total heat energy supplied in the fuel that is burned"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Volumetric efficiency definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Volumetric efficiency compares the charge actually drawn in with the piston displacement (swept volume) under identical pressure and temperature conditions.",
+      "whyOthersAreWrong": {
+        "B": "Brake divided by indicated power is the mechanical efficiency, not the volumetric efficiency.",
+        "C": "Heat converted to work over heat supplied is the thermal efficiency, not the volumetric efficiency."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-005",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Mechanical efficiency of an engine is the ratio between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel power consumed by the engine and brake power delivered at the output shaft in flight"
+      },
+      {
+        "id": "B",
+        "text": "brake power delivered at the output shaft and indicated power developed in the cylinders"
+      },
+      {
+        "id": "C",
+        "text": "indicated power developed in the cylinders and brake power delivered at the output shaft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Mechanical efficiency: brake over indicated power."
+      }
+    ],
+    "explanation": {
+      "correct": "Part of the indicated power is consumed by friction and auxiliaries, so mechanical efficiency is brake power divided by indicated power.",
+      "whyOthersAreWrong": {
+        "A": "Fuel power over brake power is the inverse of the overall (thermal) efficiency based on shaft output.",
+        "C": "That ratio is inverted; it would exceed 100 percent, which is impossible for an efficiency."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-006",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine has a swept volume of 900 cm3 per cylinder and a clearance volume of 100 cm3. Its compression ratio is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "9:1, from 900 divided by 100 alone"
+      },
+      {
+        "id": "B",
+        "text": "8:1, from (900 - 100) divided by 100"
+      },
+      {
+        "id": "C",
+        "text": "10:1, from (900 + 100) divided by 100"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Compression ratio calculation."
+      }
+    ],
+    "explanation": {
+      "correct": "Compression ratio is total volume at bottom dead centre (swept plus clearance) divided by clearance volume: 1000/100 = 10:1.",
+      "whyOthersAreWrong": {
+        "A": "900/100 omits the clearance volume from the total volume at bottom dead centre.",
+        "B": "Subtracting the clearance volume has no place in the definition of compression ratio."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-007",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Piston displacement (total swept volume) of an engine increases if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the compression ratio is raised by reducing the clearance volume of each cylinder"
+      },
+      {
+        "id": "B",
+        "text": "the clearance volume is increased while the bore and the stroke are left unchanged"
+      },
+      {
+        "id": "C",
+        "text": "the bore or the stroke is increased, or further cylinders are added to the engine"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Piston displacement: bore, stroke, cylinders."
+      }
+    ],
+    "explanation": {
+      "correct": "Displacement is bore area times stroke times number of cylinders; only bore, stroke or cylinder count change it.",
+      "whyOthersAreWrong": {
+        "A": "Raising compression ratio by reducing clearance volume leaves the swept volume unchanged.",
+        "B": "Clearance volume is not part of the swept volume, so changing it does not change displacement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-008",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A six-cylinder engine has a bore of 5.0 in and a stroke of 4.0 in. Its total displacement is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "314 in3, from 0.7854 x 25 x 4.0 x 4"
+      },
+      {
+        "id": "B",
+        "text": "118 in3, from 0.7854 x 25 x 4.0 x 1.5"
+      },
+      {
+        "id": "C",
+        "text": "471 in3, from 0.7854 x 25 x 4.0 x 6"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Displacement calculation for a six-cylinder engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Displacement per cylinder is pi/4 x bore squared x stroke = 0.7854 x 25 x 4.0 = 78.5 in3; times six cylinders gives about 471 in3.",
+      "whyOthersAreWrong": {
+        "A": "That result multiplies by four cylinders instead of the six the engine actually has.",
+        "B": "That result corresponds to no valid cylinder count for this engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-009",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a two-stroke engine, the incoming charge helps to clear the exhaust gases from the cylinder. This process is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "overlap purging, in which both poppet valves stand open together at top dead centre briefly"
+      },
+      {
+        "id": "B",
+        "text": "supercharging, in which a compressor forces the burnt gases out of the cylinder at pressure"
+      },
+      {
+        "id": "C",
+        "text": "scavenging, in which the fresh charge drives the burnt gases out through the exhaust port"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Two-stroke scavenging."
+      }
+    ],
+    "explanation": {
+      "correct": "In a two-stroke, the fresh charge entering through the transfer ports drives the burnt gases out of the exhaust port; this is scavenging.",
+      "whyOthersAreWrong": {
+        "A": "Valve overlap exists only in four-stroke engines with poppet valves; a simple two-stroke has ports, not valves.",
+        "B": "Supercharging is forced induction by a compressor; it is not the name of the exhaust-clearing process."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-010",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A disadvantage of the simple two-stroke engine compared with a four-stroke is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it produces a power stroke only once every two revolutions in each cylinder, halving its power output"
+      },
+      {
+        "id": "B",
+        "text": "it needs a separate camshaft-driven valve train to open and close its transfer and exhaust ports in turn"
+      },
+      {
+        "id": "C",
+        "text": "some fresh charge escapes with the exhaust during scavenging, worsening fuel consumption and emissions"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Two-stroke limitations: charge loss in scavenging."
+      }
+    ],
+    "explanation": {
+      "correct": "Because inlet and exhaust ports are open together, part of the fresh charge short-circuits straight out of the exhaust, wasting fuel.",
+      "whyOthersAreWrong": {
+        "A": "A power stroke every revolution is an advantage of the two-stroke, not a disadvantage; every two revolutions describes the four-stroke.",
+        "B": "The simple two-stroke uses piston-controlled ports and needs no valve train at all."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-011",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The firing order of a multi-cylinder engine is chosen mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "allow all the exhaust pulses from every cylinder to leave together through one single shared exhaust port"
+      },
+      {
+        "id": "B",
+        "text": "ensure that the number-one cylinder always fires first at the start of every flight the aircraft makes"
+      },
+      {
+        "id": "C",
+        "text": "space the power impulses evenly along the cycle, minimising vibration and crankshaft torsional loading"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Firing order purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Even spacing of firing impulses along the cycle smooths torque delivery and reduces vibration and torsional stress.",
+      "whyOthersAreWrong": {
+        "A": "Each cylinder has its own exhaust port or pipe run; exhaust pulses are not merged into one port by the firing order.",
+        "B": "The firing order is a fixed mechanical sequence; it has nothing to do with the start of a flight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-012",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A four-stroke radial engine must have an odd number of cylinders in each row because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "with an even number, the crankshaft would be forced to rotate in the wrong direction against the propeller"
+      },
+      {
+        "id": "B",
+        "text": "an odd number of cylinders is needed to balance the static weight of the propeller on the front bearing"
+      },
+      {
+        "id": "C",
+        "text": "with an odd number, alternate cylinders can fire in sequence to give evenly spaced impulses over two revolutions"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Radial engines: odd cylinder count per row."
+      }
+    ],
+    "explanation": {
+      "correct": "Firing every other cylinder around an odd-numbered row steps evenly through all cylinders before repeating, giving uniform intervals over 720 degrees.",
+      "whyOthersAreWrong": {
+        "A": "Rotation direction is set by the crankshaft and propeller arrangement, not by cylinder count parity.",
+        "B": "Propeller balance is independent of the number of cylinders in the row."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-013",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The stroke of a piston is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the distance between the dead centre positions of the pistons in two adjacent cylinders of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the diameter of the cylinder bore, measured across the piston crown from one side to the other side"
+      },
+      {
+        "id": "C",
+        "text": "the distance the piston travels between top and bottom dead centre, equal to twice the crank throw"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Stroke and crank throw."
+      }
+    ],
+    "explanation": {
+      "correct": "Stroke is the TDC-to-BDC travel, fixed by the crankshaft geometry as twice the crankpin offset (throw).",
+      "whyOthersAreWrong": {
+        "A": "Stroke is a property of one cylinder's crank geometry, not a distance between cylinders.",
+        "B": "The cylinder diameter is the bore, not the stroke."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-014",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Indicated power is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the power measured at the propeller shaft by a dynamometer brake during a ground test of the complete engine"
+      },
+      {
+        "id": "B",
+        "text": "the power remaining at the propeller after the efficiency losses of the reduction gearbox have been deducted"
+      },
+      {
+        "id": "C",
+        "text": "the power developed inside the cylinders, calculated from the mean effective pressure acting on the pistons"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Indicated power definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Indicated power is derived from cylinder pressure (the indicator diagram / imep) and represents power before friction losses.",
+      "whyOthersAreWrong": {
+        "A": "Power measured at the shaft is brake power, which is indicated power minus friction power.",
+        "B": "Deducting propeller losses gives effective (thrust) power, not indicated power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-015",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a petrol engine of similar size, an aircraft Diesel engine is generally heavier because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "its cylinders must be made entirely of cast iron so that they can resist detonation at full take-off power"
+      },
+      {
+        "id": "B",
+        "text": "it carries a large battery and a coil ignition system to power the spark plugs fitted in each cylinder"
+      },
+      {
+        "id": "C",
+        "text": "its much higher compression pressures demand a stronger and more robust structure throughout the engine"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Diesel engine weight: structural loads."
+      }
+    ],
+    "explanation": {
+      "correct": "Compression ratios around twice those of a petrol engine produce far higher cylinder pressures, requiring stronger crankcase, crankshaft and cylinder assemblies.",
+      "whyOthersAreWrong": {
+        "A": "Modern aircraft diesels use aluminium alloy extensively; the weight comes from structural strength, not from all-iron cylinders.",
+        "B": "A diesel has no spark ignition system at all; ignition is by compression heat."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-016",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermal efficiency of a piston engine is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the proportion of the induced charge that is burned during the power stroke alone"
+      },
+      {
+        "id": "B",
+        "text": "the ratio of the exhaust gas temperature to the cylinder head temperature in service"
+      },
+      {
+        "id": "C",
+        "text": "the proportion of the fuel's heat energy that the engine converts into useful work"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Thermal efficiency definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Thermal efficiency compares work output with the heat energy supplied in the fuel; the remainder is lost to exhaust and cooling.",
+      "whyOthersAreWrong": {
+        "A": "How much charge burns is combustion efficiency, a different quantity from thermal efficiency.",
+        "B": "A temperature ratio of two gauge readings is not an efficiency definition."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-017",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Valve overlap in a four-stroke engine is the period near top dead centre where:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the inlet valve alone remains open during the whole of the induction stroke of that cylinder"
+      },
+      {
+        "id": "B",
+        "text": "both the inlet and the exhaust valves are open together at the end of the exhaust stroke"
+      },
+      {
+        "id": "C",
+        "text": "both of the valves are held fully closed against their seats during the compression stroke"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Valve overlap."
+      }
+    ],
+    "explanation": {
+      "correct": "At the end of exhaust / start of induction both valves are briefly open together; the outgoing exhaust helps draw in the fresh charge.",
+      "whyOthersAreWrong": {
+        "A": "Overlap specifically involves both valves open together, not one valve alone.",
+        "C": "Both valves closed describes most of the compression and power strokes, not overlap."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-018",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Raising the compression ratio of a spark-ignition engine (within detonation limits) will generally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase both the thermal efficiency of the cycle and the power output of the engine"
+      },
+      {
+        "id": "B",
+        "text": "decrease the thermal efficiency of the cycle while increasing the power output slightly"
+      },
+      {
+        "id": "C",
+        "text": "have no effect on efficiency at all, changing only the weight of the pistons and cylinders"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Compression ratio and thermal efficiency."
+      }
+    ],
+    "explanation": {
+      "correct": "A higher ratio extracts more work from each charge, raising thermal efficiency and power, until detonation sets the practical limit.",
+      "whyOthersAreWrong": {
+        "B": "Efficiency rises together with power; it does not fall.",
+        "C": "Compression ratio directly affects the thermodynamics of the cycle, so efficiency does change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-019",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A horizontally opposed (flat) engine layout is popular on light aircraft mainly because it offers:",
+    "options": [
+      {
+        "id": "A",
+        "text": "complete freedom from crankshaft torsional vibration in all operating conditions and speeds"
+      },
+      {
+        "id": "B",
+        "text": "a short, compact engine with good cooling airflow to all cylinders and low inherent vibration"
+      },
+      {
+        "id": "C",
+        "text": "the highest possible number of cylinders that can be arranged in a single straight row or bank"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Horizontally opposed configuration."
+      }
+    ],
+    "explanation": {
+      "correct": "Opposed cylinders give a short crankshaft, balanced layout and cylinders exposed to the slipstream on both sides of the cowling.",
+      "whyOthersAreWrong": {
+        "A": "No layout is completely free of torsional vibration; dampers may still be fitted.",
+        "C": "Cylinder count in one row is a feature of radial or in-line layouts, not of the opposed layout."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-020",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Diesel cycle, heat addition is modelled as taking place:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at constant volume, instantaneously at the moment the piston reaches top dead centre"
+      },
+      {
+        "id": "B",
+        "text": "at constant temperature, spread evenly throughout the whole of the compression stroke"
+      },
+      {
+        "id": "C",
+        "text": "at approximately constant pressure, while the piston is beginning to move down the cylinder"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Diesel cycle: constant-pressure heat addition."
+      }
+    ],
+    "explanation": {
+      "correct": "In a diesel, fuel burns progressively as it is injected while the piston descends, so pressure stays roughly constant during heat addition.",
+      "whyOthersAreWrong": {
+        "A": "Constant-volume heat addition models the Otto (petrol) cycle, not the Diesel cycle.",
+        "B": "No heat is added during compression; the temperature rise then comes from compression work alone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-021",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The clearance volume of a cylinder is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the volume remaining above the piston when it is at top dead centre"
+      },
+      {
+        "id": "B",
+        "text": "the volume of the induction manifold that serves that particular cylinder"
+      },
+      {
+        "id": "C",
+        "text": "the volume swept by the piston as it travels between the two dead centres"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Clearance volume definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Clearance volume is the combustion-chamber volume at TDC; together with swept volume it defines the compression ratio.",
+      "whyOthersAreWrong": {
+        "B": "Manifold volume is outside the cylinder and plays no part in the compression ratio.",
+        "C": "The volume between dead centres is the swept volume, not the clearance volume."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-022",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Brake mean effective pressure (bmep) is a useful figure because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "allows engines of different sizes to be compared directly, since it represents the mean pressure producing the measured shaft power"
+      },
+      {
+        "id": "B",
+        "text": "gives the actual peak pressure reached inside the cylinder at the moment of ignition at full power, in bar or psi units"
+      },
+      {
+        "id": "C",
+        "text": "measures the pressure drop that occurs across the carburettor venturi when the throttle is fully open at take-off power"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Brake mean effective pressure."
+      }
+    ],
+    "explanation": {
+      "correct": "Bmep is a calculated mean pressure normalised for engine size and speed, so it compares the specific performance of different engines directly.",
+      "whyOthersAreWrong": {
+        "B": "Peak firing pressure is far higher than bmep and is not what the figure represents.",
+        "C": "Bmep is derived from power output, not from an induction pressure drop measurement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-023",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the power stroke of a four-stroke engine, both valves are closed and:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fresh charge is drawn into the cylinder through the open inlet valve"
+      },
+      {
+        "id": "B",
+        "text": "the expanding gases force the piston down the bore from top dead centre"
+      },
+      {
+        "id": "C",
+        "text": "the piston rises up the bore, compressing the charge for the next cycle"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Power stroke events."
+      }
+    ],
+    "explanation": {
+      "correct": "Combustion pressure drives the piston down on the power stroke with both valves closed; this is the only stroke producing work.",
+      "whyOthersAreWrong": {
+        "A": "Charge induction requires an open inlet valve and a descending piston on the induction stroke.",
+        "C": "A rising piston with closed valves describes the compression stroke, which absorbs work."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-024",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine described as 'square' has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a bore diameter equal in size to its stroke length"
+      },
+      {
+        "id": "B",
+        "text": "four cylinders arranged in a square pattern in plan view"
+      },
+      {
+        "id": "C",
+        "text": "a compression ratio equal to its displacement in litres"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.1 Fundamentals",
+        "locator": "Appendix I, 16.1",
+        "note": "Square engine: bore equals stroke."
+      }
+    ],
+    "explanation": {
+      "correct": "A square engine is one whose bore and stroke dimensions are equal; oversquare and undersquare describe the other cases.",
+      "whyOthersAreWrong": {
+        "B": "The term refers to cylinder dimensions, not to the arrangement of cylinders.",
+        "C": "Compression ratio and displacement are unrelated quantities and are not equated by this term."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

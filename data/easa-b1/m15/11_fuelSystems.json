@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EASA-M15-201",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The engine fuel system must deliver fuel to the combustor:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at tank pressure only, relying on gravity to push the fuel through the nozzles at all engine speeds, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "B",
+        "text": "in fixed quantity per minute, the engine speed being controlled by varying the airflow instead, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "metered accurately over the whole range, at a pressure high enough for the nozzles to atomise it properly"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Engine fuel system requirements."
+      }
+    ],
+    "explanation": {
+      "correct": "Metering (by the control unit) plus adequate pressure for atomisation across idle-to-take-off flows is the system's core duty.",
+      "whyOthersAreWrong": {
+        "A": "Boost/engine pumps raise pressure far above tank/gravity head; atomisation demands it.",
+        "B": "Fuel flow is the variable that controls the engine; it is not fixed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-202",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The low-pressure (LP) fuel pump's main task is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "supply fuel at moderate pressure to the high-pressure pump inlet, preventing cavitation of the HP pump at altitude"
+      },
+      {
+        "id": "B",
+        "text": "meter the fuel precisely for combustion at all engine operating conditions and flight phases, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "return excess fuel from the fuel control back to the aircraft fuel tanks for cooling purposes, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "LP pump function."
+      }
+    ],
+    "explanation": {
+      "correct": "The LP (often airframe or engine-driven centrifugal) pump guarantees a positive, vapour-free supply to the HP pump, which then does the high-pressure metering work.",
+      "whyOthersAreWrong": {
+        "B": "Metering is done by the fuel control/FADEC metering valve using HP pump delivery.",
+        "C": "Spill/return functions belong to the control unit, not the LP pump's main task."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-203",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The high-pressure fuel pump on most engines is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an electrically driven pump in the fuel tank, controlled directly by the thrust lever position switches, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "a gear or plunger pump driven from the accessory gearbox, whose delivery rises with engine speed and is throttled by the metering system"
+      },
+      {
+        "id": "C",
+        "text": "a ram-air driven pump that works only when the aircraft is moving at high speed through the air, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "HP pump drive and type."
+      }
+    ],
+    "explanation": {
+      "correct": "Engine-driven HP pumps (gear/plunger) deliver more than enough flow; the control meters what the engine needs and spills or recirculates the rest.",
+      "whyOthersAreWrong": {
+        "A": "Tank pumps are airframe boost pumps feeding the engine LP side, not the metering HP pump.",
+        "C": "Ram air does not drive engine fuel pumps."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-204",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A hydromechanical fuel control unit (FCU) schedules acceleration fuel flow limits primarily to prevent:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel tank over-pressurisation during rapid throttle reductions in flight"
+      },
+      {
+        "id": "B",
+        "text": "excessive propeller overspeed during take-off in piston-engine aircraft"
+      },
+      {
+        "id": "C",
+        "text": "compressor surge and overtemperature during rapid throttle advances"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Acceleration control purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Acceleration schedules limit fuel against compressor delivery pressure/speed so the working line stays below the surge line and within EGT limits while spooling up.",
+      "whyOthersAreWrong": {
+        "A": "Tank pressure is an airframe venting matter, unaffected by FCU acceleration limits.",
+        "B": "The context is turbine fuel control; propeller overspeed is governed separately on turboprops."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-205",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "FADEC differs from a hydromechanical control in that FADEC:",
+    "options": [
+      {
+        "id": "A",
+        "text": "has full authority over fuel metering and engine functions (variable geometry, bleeds, clearance control) with no mechanical reversion path for the pilot"
+      },
+      {
+        "id": "B",
+        "text": "only advises the pilot, who still moves the fuel metering valve directly by cable from the cockpit, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "controls only the starting sequence, handing control back to a mechanical governor at idle speed, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "FADEC concept."
+      }
+    ],
+    "explanation": {
+      "correct": "Full Authority Digital Engine Control computes metering from many sensed parameters and commands engine systems, with dual-channel redundancy — the lever is an electrical input.",
+      "whyOthersAreWrong": {
+        "B": "In FADEC there is no direct mechanical link from lever to metering valve.",
+        "C": "FADEC controls the engine across its whole life of operation, not only starting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-206",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Dual-channel FADEC design provides:",
+    "options": [
+      {
+        "id": "A",
+        "text": "two independent engines' worth of thrust from one engine when both channels are operating together, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "automatic transfer to the healthy channel on a fault, with cross-channel monitoring, so a single failure does not cause loss of control"
+      },
+      {
+        "id": "C",
+        "text": "a mechanical backup cable that the pilot can pull if both electronic channels fail simultaneously, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "FADEC redundancy."
+      }
+    ],
+    "explanation": {
+      "correct": "Channels monitor each other and control swaps seamlessly; dispatch with one channel inoperative may be allowed per MEL with conditions.",
+      "whyOthersAreWrong": {
+        "A": "Channels do not add thrust; they are control redundancy.",
+        "C": "FADEC engines have no mechanical backup cable for metering."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-207",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fuel metering valve position in a FADEC system is set by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pilot's lever connected by a rigid rod directly to the valve spool inside the fuel control unit, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "fuel pressure alone acting on a spring, with no electrical connection to any engine computer system, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "a torque motor/servo driven by the FADEC's computed output, with position feedback (LVDT/resolver) closing the loop"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Metering valve actuation (EEC systems)."
+      }
+    ],
+    "explanation": {
+      "correct": "The EEC drives the FMV via an electro-hydraulic servo and verifies actual position by feedback — the essence of electronic metering.",
+      "whyOthersAreWrong": {
+        "A": "Lever-to-valve rods belong to older mechanical systems, not FADEC.",
+        "B": "Fuel-pressure/spring arrangements cannot execute computed schedules or feedback control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-208",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electronic power augmentation (as added to 15.11) refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "using an electric machine (motor/generator) integrated with the engine to add or absorb shaft power, assisting the gas turbine's response and efficiency"
+      },
+      {
+        "id": "B",
+        "text": "increasing fuel flow electronically beyond the certified limit to obtain extra take-off thrust on demand, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "powering the fuel pumps electrically so that the accessory gearbox can be removed from the engine, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Electronic power augmentation (15.11, 2023/989)."
+      }
+    ],
+    "explanation": {
+      "correct": "Hybrid assistance: an electric motor can add torque to a spool (e.g. during transients or low-power operation) and generate at other times — part of the hybrid-electric direction in the current syllabus.",
+      "whyOthersAreWrong": {
+        "B": "Augmentation never means exceeding certified fuel/temperature limits by software.",
+        "C": "It is about shaft power assistance of the engine, not about pump drives or gearbox removal."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-209",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fuel pressurising (and spill) valve in the nozzle manifold ensures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel tanks are pressurised by fuel returning from the engine at the end of each flight sector, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "nozzles receive fuel only above a set pressure (so atomisation is adequate and the manifold drains correctly on shutdown)"
+      },
+      {
+        "id": "C",
+        "text": "fuel pressure in the manifold can rise without limit as engine speed increases toward take-off, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Pressurising valve function."
+      }
+    ],
+    "explanation": {
+      "correct": "The valve keeps the manifold sealed until pressure is high enough for a proper spray, and opens a drain path at shutdown to prevent dribbling/coking.",
+      "whyOthersAreWrong": {
+        "A": "Tank pressurisation is not a function of the engine nozzle valve.",
+        "C": "Pressures are regulated by the control system; unlimited rise would burst components."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-210",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel flow indication is usually measured:",
+    "options": [
+      {
+        "id": "A",
+        "text": "by timing how long the fuel pump takes to empty a calibrated chamber inside the fuel control unit, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "by the change in tank quantity only, the engine indication being derived entirely from the airframe gauges"
+      },
+      {
+        "id": "C",
+        "text": "by a flowmeter (transmitter) in the feed line, giving flow rate and (via the computer) totalised fuel used"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Fuel flow measurement."
+      }
+    ],
+    "explanation": {
+      "correct": "A mass-flow or volumetric transmitter in the engine feed provides cockpit flow and fuel-used figures; tank gauges are the airframe's separate system.",
+      "whyOthersAreWrong": {
+        "A": "No calibrated-chamber timing is used for flow indication.",
+        "B": "Engine flow indication is direct, not inferred from tank quantity change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-211",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fuel heater (fuel/oil heat exchanger) protects against:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ice crystals (from dissolved water coming out of solution) blocking the fuel filter at low fuel temperatures"
+      },
+      {
+        "id": "B",
+        "text": "the fuel boiling in the lines during ground operation in hot climates at desert airfields, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "carbon deposits forming in the fuel nozzles during high-power operation at take-off rating, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Fuel heating purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Heat from the oil warms the fuel ahead of the filter so ice crystals melt/pass safely; some systems add air/oil or dedicated heaters and filter bypass protection.",
+      "whyOthersAreWrong": {
+        "B": "Boiling (vapour) is handled by pump pressure/boost, not by the heater — heating would worsen it.",
+        "C": "Nozzle coking is a shutdown heat-soak issue, not what the fuel heater prevents."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-212",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the fuel filter clogs with ice or debris, the system protects the engine by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "shutting the fuel off completely so that no contaminated fuel can ever reach the fuel nozzles, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "a bypass that lets fuel continue (unfiltered) to the pump/control, with an impending-bypass or clogging indication to the crew"
+      },
+      {
+        "id": "C",
+        "text": "automatically increasing oil pressure to push the blockage through the filter element by force, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Fuel filter bypass."
+      }
+    ],
+    "explanation": {
+      "correct": "As with oil, starvation is worse than unfiltered fuel: the bypass maintains supply and the warning drives maintenance action.",
+      "whyOthersAreWrong": {
+        "A": "Total shutoff would flame the engine out — the opposite of the design intent.",
+        "C": "Oil pressure plays no part in clearing fuel filters."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-213",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Overspeed governing in the fuel control protects the engine by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increasing fuel flow to the combustor so the turbine can drive the compressor through the overspeed, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "opening the bleed valves fully so the compressor unloads and the engine decelerates on the ground, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "C",
+        "text": "cutting or limiting fuel if rotor speed exceeds a set maximum, independent of the normal metering schedule"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Overspeed protection."
+      }
+    ],
+    "explanation": {
+      "correct": "A separate governor (mechanical or electronic) trims fuel at the overspeed threshold to protect the rotors from burst.",
+      "whyOthersAreWrong": {
+        "A": "More fuel would worsen an overspeed.",
+        "B": "Bleeds unload the compressor aerodynamically; overspeed protection acts on fuel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-214",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During starting, the fuel control schedules a low, carefully limited flow because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at cranking speeds the compressor delivers little air, so only a small fuel quantity can burn without overtemperature (hot start)"
+      },
+      {
+        "id": "B",
+        "text": "the fuel pump cannot deliver more fuel until the engine reaches its maximum take-off speed setting, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "the igniters can only ignite a small quantity of fuel, the rest being added by the pilot manually later, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Start fuel scheduling."
+      }
+    ],
+    "explanation": {
+      "correct": "Start schedules match fuel to the weak cranking airflow; excess fuel at low airflow gives a hot start — the classic start malfunction.",
+      "whyOthersAreWrong": {
+        "B": "The pump can deliver plenty; the limit is aerodynamic/thermal, not pump capacity.",
+        "C": "The control adds fuel automatically as speed rises; the pilot does not hand-meter after light-up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-215",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel specific gravity (density) variation affects a volumetric metering system because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "density has no effect at all on any fuel system because the nozzles pass mass and not volume flow, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the control meters volume, so the mass (energy) delivered varies with density unless compensated (as FADEC does with sensed/calculated density)"
+      },
+      {
+        "id": "C",
+        "text": "heavier fuel cannot pass through the metering valve, which blocks completely at high density values, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Density compensation."
+      }
+    ],
+    "explanation": {
+      "correct": "Hydromechanical units have density trim/adjustment; FADEC computes mass flow using density inputs — energy delivered is mass-based.",
+      "whyOthersAreWrong": {
+        "A": "Most metering elements are volumetric in nature; density does matter.",
+        "C": "Density variations are modest and compensated; they do not block the valve."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-216",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fuel pump's pressure rise capability matters at altitude because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at altitude the fuel becomes so viscous that only very high pressures can push it through the lines, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the nozzles need lower pressure at altitude, so the pump must be protected from over-delivery damage, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "low ambient pressure encourages fuel vaporisation/cavitation, so the pumping system must keep fuel above its vapour pressure through the feed path"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Altitude fuel feed problems."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot fuel + low pressure = vapour and cavitation; boost pumps, LP pump and pressurised feed exist largely to defeat this (the classic high-altitude fuel problem).",
+      "whyOthersAreWrong": {
+        "A": "Cold fuel is more viscous, but vaporisation/cavitation is the altitude design driver.",
+        "B": "Nozzle pressure needs do not fall in a way that endangers the pump."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-217",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The accessory gearbox drives, among other items:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the HP fuel pump, oil pumps, hydraulic pump, generator and starter (varies by type)"
+      },
+      {
+        "id": "B",
+        "text": "the propelling nozzle actuator and the thrust reverser pumps on all engine types fitted"
+      },
+      {
+        "id": "C",
+        "text": "the cabin air compressors and the air-conditioning packs mounted on the engine casing"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Accessory gearbox drives."
+      }
+    ],
+    "explanation": {
+      "correct": "The gearbox (driven from a spool, usually HP) powers the engine's own accessories — fuel/oil pumps, electrical and hydraulic generation, and the starter input.",
+      "whyOthersAreWrong": {
+        "B": "Reverser/nozzle actuators are not standard gearbox-driven accessories.",
+        "C": "Air-conditioning packs are airframe equipment, not engine gearbox drives."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-218",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A FADEC-controlled engine's thrust is set by the pilot through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a cable that stretches a spring in the fuel control in proportion to the thrust demanded by the pilot, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "a lever whose position is sensed electrically (resolver) and interpreted by the FADEC against its rating and limit schedules"
+      },
+      {
+        "id": "C",
+        "text": "a pneumatic signal line whose pressure is proportional to lever angle, sensed at the fuel control unit, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Thrust setting with FADEC."
+      }
+    ],
+    "explanation": {
+      "correct": "The lever is an input device only; the EEC computes the fan speed/EPR target for the selected rating (TOGA, FLEX, CLB…) and protects all limits.",
+      "whyOthersAreWrong": {
+        "A": "No cable/spring meters fuel on a FADEC engine.",
+        "C": "Pneumatic lever signalling is not used on FADEC installations."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-219",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel vent/drain systems on the engine collect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel deliberately dumped from the tanks in flight to reduce the aircraft landing weight quickly, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "water drained from the fuel tanks during the pre-flight inspection of the aircraft fuel system, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "leakage from pump and control seals and drains from manifolds, routed to a drain tank/mast for safe disposal overboard"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Engine fuel drains."
+      }
+    ],
+    "explanation": {
+      "correct": "Seal drains and manifold drains are collected and discharged safely (and are a fire/environmental protection feature); excessive drain flow indicates seal failure.",
+      "whyOthersAreWrong": {
+        "A": "Weight-reduction fuel jettison is an airframe system, separate from engine drains.",
+        "B": "Tank water drains are airframe items at the tank low points."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-220",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine that 'hangs' during acceleration (speed stops rising) with high EGT most likely suffers from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the acceleration schedule reaching the surge/temperature limit — e.g. due to compressor fouling, bleed/VSV faults or control maladjustment"
+      },
+      {
+        "id": "B",
+        "text": "too much fuel pressure at the nozzles, which cools the flame and stops the engine accelerating further, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "the starter remaining engaged and holding the rotor back against the turbine's driving torque, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Hung acceleration diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "A hung start/acceleration is the control protecting a deteriorated or mis-scheduled engine at its limit — investigate compressor condition, bleeds, VSV and control rigging.",
+      "whyOthersAreWrong": {
+        "B": "Excess fuel pressure does not cool the flame into a hang; over-fuelling causes surge/overtemp first.",
+        "C": "The starter cuts out at its scheduled speed and cannot hold the engine at high RPM."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-221",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel control rigging/adjustment after component change is critical because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rigging only affects the cockpit lever feel and has no influence on any engine operating parameter, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "incorrect rigging shifts schedules (idle, max speed, acceleration) and can cause overspeed, surge or failure to reach rated thrust"
+      },
+      {
+        "id": "C",
+        "text": "the fuel control is self-rigging in all designs, so no post-installation checks are ever required, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Fuel control rigging importance."
+      }
+    ],
+    "explanation": {
+      "correct": "Stops, linkages and (on electronic systems) configuration/trim plugs set the engine's datum points; wrong rigging moves every schedule built on them.",
+      "whyOthersAreWrong": {
+        "A": "Rigging directly sets operating parameters, not just lever feel.",
+        "C": "Even FADEC systems require correct installation, pin-programming/trim and test after change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-222",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Water injection (historical power augmentation) increased take-off thrust by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lubricating the compressor blades so they could rotate at speeds above the normal design limit, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "B",
+        "text": "dissolving carbon deposits in the combustor so the engine returned to its original new condition, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "cooling the compressor air (raising its density/mass flow) and allowing more fuel to be burned within temperature limits"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "Historical note: water injection (pre-2023 syllabus context for fuel systems)."
+      }
+    ],
+    "explanation": {
+      "correct": "Water/methanol injection cooled the charge and restored hot-day thrust on early jets — removed from the current 15.15 syllabus but still met on legacy types and in fuel-system history.",
+      "whyOthersAreWrong": {
+        "A": "Water does not lubricate blades or authorise overspeed.",
+        "B": "Deposit removal is compressor washing's job, not water injection's purpose."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-223",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If FADEC detects a failure of its primary control sensors (e.g. both channels' TET probes disagree beyond limits), the system typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "reverts to a defined degraded mode (e.g. using modelled/alternate parameters or the other channel) and flags a maintenance message, possibly limiting dispatch"
+      },
+      {
+        "id": "B",
+        "text": "increases fuel flow to maximum to guarantee the aircraft always has full thrust available, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "shuts the engine down immediately in all cases regardless of flight phase or failure severity, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "FADEC failure management."
+      }
+    ],
+    "explanation": {
+      "correct": "FADEC fault accommodation uses redundancy, voting and modelled values to keep control with announced degradation — not blanket shutdown or max fuel.",
+      "whyOthersAreWrong": {
+        "B": "Max fuel on sensor failure would risk overspeed/overtemperature.",
+        "C": "Only specific severe faults lead to automatic shutdown, and only per the design's rules."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-224",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.11",
+        "title": "Fuel Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The fuel-oil heat exchanger creates one failure concern that maintenance must watch:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exchanger radiates so much heat that nearby wiring looms always melt after a few hundred hours, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "internal leakage can let fuel enter the oil or oil enter the fuel (pressure-dependent), contaminating one system with the other"
+      },
+      {
+        "id": "C",
+        "text": "fuel and oil intentionally mix inside the exchanger to form the lubricant used by the fuel pump, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.11 Fuel Systems",
+        "locator": "Appendix I, 15.11",
+        "note": "FCOC failure mode."
+      }
+    ],
+    "explanation": {
+      "correct": "Oil pressure usually exceeds fuel pressure, so a leak puts oil into the fuel (smoke, nozzle issues) — or fuel dilutes oil on other designs; either way it is a defect to find and fix.",
+      "whyOthersAreWrong": {
+        "A": "The exchanger is insulated/routed safely; melting looms are not a normal consequence.",
+        "C": "The fluids exchange heat through walls; they never intentionally mix."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

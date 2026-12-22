@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "EASA-M13-601",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The essential difference between an integrated modular avionics (IMA) installation and a federated avionics installation is that in IMA",
+  "options": [
+   {
+    "id": "A",
+    "text": "all avionics functions are performed by a single computer with no redundancy of any kind, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "multiple applications share common computing modules and resources (partitioned), instead of each function having its own dedicated LRU"
+   },
+   {
+    "id": "C",
+    "text": "each LRU is connected directly to every other LRU by its own dedicated wiring loom"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA concept."
+   }
+  ],
+  "explanation": {
+   "correct": "IMA concentrates functions onto shared, standardised computing platforms (cabinets/modules) with strict partitioning — reducing LRU count, weight and spares while functions remain segregated in software.",
+   "whyOthersAreWrong": {
+    "A": "IMA uses redundant cabinets/modules; it is never a single non-redundant computer.",
+    "C": "Dedicated point-to-point wiring for everything is the old federated pattern IMA replaces."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-602",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Robust partitioning in an IMA platform guarantees that",
+  "options": [
+   {
+    "id": "A",
+    "text": "a fault in one hosted application cannot consume the shared resources (time, memory, I/O) of the other applications"
+   },
+   {
+    "id": "B",
+    "text": "all applications run at the same criticality level and share one common memory area, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "the applications can be loaded in any order without configuration control"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA partitioning."
+   }
+  ],
+  "explanation": {
+   "correct": "Partitioning (as in ARINC 653) isolates applications in time and space so mixed-criticality functions can share a module safely.",
+   "whyOthersAreWrong": {
+    "B": "Applications keep separate memory partitions; sharing one area would defeat partitioning.",
+    "C": "Loading is fully configuration-controlled; order and parts are defined by the configuration."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-603",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The operating system concept used in IMA for hosting several applications on one module is based on",
+  "options": [
+   {
+    "id": "A",
+    "text": "a desktop operating system that runs the applications in overlapping windows on the cockpit displays, under every condition for which the system is certified"
+   },
+   {
+    "id": "B",
+    "text": "each application bringing its own operating system that competes for the processor"
+   },
+   {
+    "id": "C",
+    "text": "a real-time OS providing application partitions with scheduled time windows and controlled communication ports (ARINC 653 APEX-type services)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA operating system."
+   }
+  ],
+  "explanation": {
+   "correct": "ARINC 653 defines the partitioned environment: one platform OS schedules partitions and provides the standardised application interface.",
+   "whyOthersAreWrong": {
+    "A": "Desktop window systems have no place in certified avionics computing.",
+    "B": "Applications share the platform OS; they do not bring competing OSs."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-604",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A common data network in IMA (e.g. AFDX/ARINC 664) provides",
+  "options": [
+   {
+    "id": "A",
+    "text": "deterministic, switched Ethernet communication between the cabinets and the federated systems, with virtual links and redundancy (dual networks)"
+   },
+   {
+    "id": "B",
+    "text": "a single shared cable on which all units transmit whenever they wish, with collisions resolved by retransmission, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "wireless communication between the avionics modules inside the cabinet"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA data network."
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX gives the bandwidth and determinism IMA needs: configured virtual links, bandwidth allocation and A/B network redundancy.",
+   "whyOthersAreWrong": {
+    "B": "Collision-based shared access is non-deterministic and is not used for the avionics core network.",
+    "C": "Modules communicate over the wired backplane/network, not wirelessly."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-605",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The benefit of IMA for the operator includes",
+  "options": [
+   {
+    "id": "A",
+    "text": "the complete elimination of software from the aeroplane's avionics systems"
+   },
+   {
+    "id": "B",
+    "text": "that any module can be replaced by any other module without regard to its part number or position, in accordance with its normal design function"
+   },
+   {
+    "id": "C",
+    "text": "fewer, standardised LRUs (modules), reduced weight and power, common spares and the ability to add functions largely by software/configuration"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA benefits."
+   }
+  ],
+  "explanation": {
+   "correct": "Standard modules and hosted software cut the spares inventory and wiring; growth is by loading new applications within the certified platform rules.",
+   "whyOthersAreWrong": {
+    "A": "IMA increases, not eliminates, the role of software (under strict control).",
+    "B": "Modules are position/part-number controlled like any LRU; interchangeability follows the approved configuration."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-606",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Configuration of an IMA installation is defined by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the personal preferences of the engineer who loads the system on the day"
+   },
+   {
+    "id": "B",
+    "text": "the loadable configuration data/tables that assign applications, resources and network virtual links to the platform, controlled as part of the type design"
+   },
+   {
+    "id": "C",
+    "text": "the order in which the modules happen to be installed in the cabinet slots, at all times while the system remains serviceable, independently of any selection made by the crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA configuration control."
+   }
+  ],
+  "explanation": {
+   "correct": "IMA behaviour is set by controlled configuration loads (and hardware part numbers); the configuration report proves what is actually loaded.",
+   "whyOthersAreWrong": {
+    "A": "Individual preference plays no part in certified configuration.",
+    "C": "Slot position alone does not define the configuration; the loads and database do."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-607",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A general processing module (GPM) / core processing module in an IMA cabinet",
+  "options": [
+   {
+    "id": "A",
+    "text": "is a passive connector panel with no computing capability of its own, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "contains the hydraulic power supply for the avionics cooling system"
+   },
+   {
+    "id": "C",
+    "text": "provides shared processing, memory and I/O resources on which the hosted applications run in their partitions"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "Processing module function."
+   }
+  ],
+  "explanation": {
+   "correct": "The modules are the computing resource pool of the cabinet: processors, memory and interfaces shared by the hosted functions.",
+   "whyOthersAreWrong": {
+    "A": "Processing modules are active computers, not passive panels.",
+    "B": "No hydraulic supply is inside an avionics processing module."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-608",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Failure containment in IMA design ensures that",
+  "options": [
+   {
+    "id": "A",
+    "text": "if one module fails, the whole cabinet shuts down so that no incorrect data can be produced, with no restriction on its use in normal service, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "a module failure affects only the applications hosted on it, and those applications are re-hosted or their functions are provided by redundant lanes, according to the design"
+   },
+   {
+    "id": "C",
+    "text": "failures cannot occur because the modules are solid state and have no moving parts"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA failure containment."
+   }
+  ],
+  "explanation": {
+   "correct": "Redundancy management (duplicate cabinets, reconfiguration) keeps function availability after module failures — the platform is designed for failure containment, not total shutdown.",
+   "whyOthersAreWrong": {
+    "A": "Shutting the whole cabinet down for one module failure would defeat the redundancy design.",
+    "C": "Solid-state modules do fail; the architecture assumes they will."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-609",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Health monitoring in an IMA platform performs",
+  "options": [
+   {
+    "id": "A",
+    "text": "continuous monitoring of modules, network and hosted applications, reporting faults to the central maintenance system with fault isolation to the module/configuration level"
+   },
+   {
+    "id": "B",
+    "text": "the medical monitoring of the crew's health during long-haul flights"
+   },
+   {
+    "id": "C",
+    "text": "a check of the aeroplane's structural health using strain gauges in the wings, throughout all phases of flight, regardless of the configuration selected"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA health monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Platform health management (watchdogs, BIT, network monitoring) is integral to IMA and feeds the OMS — the engineer's main window into the platform.",
+   "whyOthersAreWrong": {
+    "B": "Crew health monitoring is not an IMA function.",
+    "C": "Structural strain monitoring is a different (SHM) topic, not IMA platform health monitoring."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-610",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Time determinism in IMA is needed because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the modules would otherwise be unable to display the correct time of day to the crew, whenever the system is powered and operating, without any action being required from the crew"
+   },
+   {
+    "id": "B",
+    "text": "hosted flight functions have real-time deadlines; the platform scheduling guarantees each partition its processing windows regardless of the load of other partitions"
+   },
+   {
+    "id": "C",
+    "text": "passengers' entertainment applications must be synchronised with the cabin lighting"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA determinism."
+   }
+  ],
+  "explanation": {
+   "correct": "Real-time guarantees are a certification cornerstone of shared computing: a misbehaving or busy application must not delay a critical one.",
+   "whyOthersAreWrong": {
+    "A": "Clock display accuracy is not the reason for deterministic scheduling.",
+    "C": "Cabin synchronisation is not a flight-critical determinism driver."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-611",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Data concentration in an IMA architecture (remote data concentrators, RDC) serves to",
+  "options": [
+   {
+    "id": "A",
+    "text": "store the passengers' personal data collected by the cabin system during flight, at any altitude within the aeroplane's operating envelope, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "concentrate the hydraulic pressure from several pumps into one manifold"
+   },
+   {
+    "id": "C",
+    "text": "collect analogue/discrete/ARINC signals from sensors and systems near their source and put them on the network, reducing wiring to the cabinets"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "Data concentrators."
+   }
+  ],
+  "explanation": {
+   "correct": "RDCs are the I/O front end of IMA: they digitise local signals and serve them over the deterministic network, saving long analogue wiring runs.",
+   "whyOthersAreWrong": {
+    "A": "Passenger data handling is not an RDC function.",
+    "B": "Hydraulic concentration is a manifold function, unrelated to avionics data concentrators."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-612",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(a)",
+    "title": "Integrated modular avionics — Overall system description and theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Software loading in an IMA environment differs from classic LRU loading in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "loads include platform software, hosted applications and configuration data, loaded to the cabinets/modules with the data load system and verified by configuration reports"
+   },
+   {
+    "id": "B",
+    "text": "no loading is ever needed, because IMA software is fixed in ROM at manufacture for life, irrespective of the position of the flight controls, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "any laptop software can be loaded, because the platform checks nothing about the loads"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(a) Integrated modular avionics — Overall system description and theory",
+    "locator": "Appendix I, 13.20(a)",
+    "note": "IMA software loading."
+   }
+  ],
+  "explanation": {
+   "correct": "IMA multiplies the loadable items (OS, applications, config, databases) — all under the same configuration control discipline, with readback verification.",
+   "whyOthersAreWrong": {
+    "B": "IMA software is loadable and updated in service like other avionics software.",
+    "C": "Only approved, compatible parts are accepted; the platform verifies loads."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-613",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A typical IMA layout (e.g. on a modern widebody) organises the core avionics as",
+  "options": [
+   {
+    "id": "A",
+    "text": "redundant cabinets (left/right or multiple) containing processing and I/O modules, connected by dual deterministic networks to displays, concentrators and federated systems"
+   },
+   {
+    "id": "B",
+    "text": "one cabinet in the nose that contains every avionics function of the aeroplane, under every condition for which the system is certified, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "a set of modules distributed in the passenger seats, cooled by the cabin air"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "Typical IMA layout."
+   }
+  ],
+  "explanation": {
+   "correct": "Dual (or more) cabinets with cross-connections give the redundancy; the architecture is recognisable across A380/A350/B787-style implementations (CPIOM/CRDC, CCS, GPM-based cabinets).",
+   "whyOthersAreWrong": {
+    "B": "No single-cabinet, single-point architecture is used for the core avionics.",
+    "C": "Avionics modules live in the E&E bays, not in passenger seats."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-614",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the Airbus IMA implementation, CPIOM-type modules host functions such as",
+  "options": [
+   {
+    "id": "A",
+    "text": "the primary flight control laws, which are the only applications allowed on the platform, in accordance with its normal design function"
+   },
+   {
+    "id": "B",
+    "text": "pneumatic/bleed, air conditioning, pressurisation, fuel, hydraulic and other systems applications that were previously separate control computers"
+   },
+   {
+    "id": "C",
+    "text": "the in-flight entertainment films and the cabin lighting scenes for passengers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "CPIOM hosted functions."
+   }
+  ],
+  "explanation": {
+   "correct": "CPIOMs host many ATA system applications (bleed, aircon, fuel, APU, hydraulics, electrics...) — the classic IMA consolidation of utility system controllers.",
+   "whyOthersAreWrong": {
+    "A": "Primary flight controls remain in their dedicated flight control computers, not hosted as CPIOM applications.",
+    "C": "IFE content is a cabin system, not a CPIOM application."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-615",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In the Boeing 787 common core system (CCS) concept, the common computing resource cabinets host applications while",
+  "options": [
+   {
+    "id": "A",
+    "text": "the flight deck displays are driven directly by analogue signals from each sensor"
+   },
+   {
+    "id": "B",
+    "text": "each application still has its own separate computer, the cabinets being only storage racks, at all times while the system remains serviceable, independently of any selection made by the crew"
+   },
+   {
+    "id": "C",
+    "text": "remote data concentrators gather the aeroplane's signals and the AFDX network connects cabinets, concentrators and the (federated) flight deck systems"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "787 CCS layout."
+   }
+  ],
+  "explanation": {
+   "correct": "The 787 CCS is the reference GPM/RDC/AFDX architecture: shared computing, concentrated I/O, deterministic networking.",
+   "whyOthersAreWrong": {
+    "A": "Displays are network/bus driven digital units, not analogue-wired per sensor.",
+    "B": "If every application kept its own computer there would be no IMA; the cabinets host the applications."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-616",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The A350/A380-style avionics also integrate the flight deck functions so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pilots' displays are independent mechanical instruments with no connection to the avionics network, for as long as the aeroplane remains in that condition, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "the cabin system is the master of the flight deck displays during normal operation"
+   },
+   {
+    "id": "C",
+    "text": "display units and the flight warning/flight management functions communicate with the IMA cabinets over the network, with some functions hosted in or closely coupled to the platform"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "IMA flight deck integration."
+   }
+  ],
+  "explanation": {
+   "correct": "Modern cockpits are network citizens: CDS, FWS and FMS exchange data with the IMA core over AFDX, and some of their computing is hosted in the platform (type-dependent).",
+   "whyOthersAreWrong": {
+    "A": "The displays are fully electronic and networked.",
+    "B": "The cabin system never masters the flight deck displays."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-617",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dual networks (A and B) in the IMA data network are used so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "frames are sent on both networks (or the healthy network is used) and the receiver takes the first valid copy, giving seamless network redundancy"
+   },
+   {
+    "id": "B",
+    "text": "one network is for the pilots and the other is reserved for the passengers' systems"
+   },
+   {
+    "id": "C",
+    "text": "the aeroplane can fly with both networks failed, because the network is not needed in flight, in all normal operating conditions, throughout all phases of flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "Dual network redundancy."
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX redundancy management duplicates traffic over independent A/B networks and discards duplicates at the receiver — no switchover delay after a network fault.",
+   "whyOthersAreWrong": {
+    "B": "Both networks serve the same avionics users; there is no pilot/passenger split.",
+    "C": "Loss of both networks is a major failure; the network is essential in flight."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-618",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A remote electronic unit / RDC installed near a user system (e.g. in a gear bay area or a pylon) must be",
+  "options": [
+   {
+    "id": "A",
+    "text": "a standard office computer, because its location makes no difference to its design, regardless of the configuration selected"
+   },
+   {
+    "id": "B",
+    "text": "environmentally qualified for its location (vibration, temperature, fluids) and is maintained as an LRU with its own BITE and configuration"
+   },
+   {
+    "id": "C",
+    "text": "cooled by the passenger cabin air conditioning outlets above the seats"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "RDC installation."
+   }
+  ],
+  "explanation": {
+   "correct": "Concentrators live where the signals are — including harsh zones — so they are ruggedised LRUs with the same maintenance discipline as cabinet modules.",
+   "whyOthersAreWrong": {
+    "A": "Office equipment is not qualified for aircraft zones.",
+    "C": "RDC cooling is by its installation design, not by cabin outlets."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-619",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When a processing module in an IMA cabinet is replaced, the engineer must",
+  "options": [
+   {
+    "id": "A",
+    "text": "simply swap the module, because all modules configure themselves from the passengers' cabin network"
+   },
+   {
+    "id": "B",
+    "text": "ensure the correct module part number and then load/verify the software and configuration for that position, followed by the system tests in the AMM"
+   },
+   {
+    "id": "C",
+    "text": "replace all the modules in the cabinet at the same time, because they are only supplied as a matched set, whenever the system is powered and operating"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "IMA module replacement."
+   }
+  ],
+  "explanation": {
+   "correct": "Module replacement is a load-and-verify task: the hardware may be common, but its hosted content and configuration are position/function specific.",
+   "whyOthersAreWrong": {
+    "A": "Self-configuration from the cabin network does not exist.",
+    "C": "Modules are individually replaceable LRUs, not matched sets."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-620",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The IMA cabinets receive cooling from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the passenger oxygen system, which vents cooling gas through the cabinets"
+   },
+   {
+    "id": "B",
+    "text": "the fuel, which is pumped through the cabinet structure to cool the modules, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "the avionics ventilation system (forced air), with cabinet/module temperature and fan monitoring reported to the maintenance system"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "IMA cooling."
+   }
+  ],
+  "explanation": {
+   "correct": "Avionics bay ventilation serves the IMA racks; overheat of a cabinet is a monitored fault because computing density is high.",
+   "whyOthersAreWrong": {
+    "A": "Oxygen is never used as a coolant.",
+    "B": "Fuel cooling is used for some hydraulic/engine systems, not for avionics cabinets."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-621",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Virtual links in the AFDX network of an IMA installation are configured so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "each data flow has a guaranteed bandwidth and maximum latency, and flows are isolated from each other (a babbling source cannot flood the network)"
+   },
+   {
+    "id": "B",
+    "text": "any unit can use the whole network bandwidth whenever it has a film to send to the cabin"
+   },
+   {
+    "id": "C",
+    "text": "the network behaves exactly like an office Ethernet, with best-effort delivery for all traffic, as part of its normal operation in service, irrespective of the position of the flight controls"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "AFDX virtual links."
+   }
+  ],
+  "explanation": {
+   "correct": "VL configuration (BAG, frame size, redundancy) is the determinism contract of AFDX — set by the configuration data, policed by the switches.",
+   "whyOthersAreWrong": {
+    "B": "Cabin media traffic does not share the avionics AFDX core in this uncontrolled way.",
+    "C": "Best-effort office Ethernet behaviour is what AFDX specifically eliminates."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-622",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An IMA platform's 'reconfiguration' after a failure means",
+  "options": [
+   {
+    "id": "A",
+    "text": "the engineer must fly with the aeroplane to reload the software during the flight"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane must land immediately at the nearest airfield for any IMA module failure, during both ground and flight operation, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "the system automatically redistributes or continues the affected functions on the surviving resources as designed, with the event reported to the crew/CMS as applicable"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "IMA reconfiguration."
+   }
+  ],
+  "explanation": {
+   "correct": "Automatic reconfiguration is a designed IMA behaviour for single failures; dispatch and crew awareness follow the failure's classification, not an automatic immediate landing.",
+   "whyOthersAreWrong": {
+    "A": "In-flight engineer reloading is not a procedure.",
+    "B": "Single module failures are normally dispatchable/continuable events, not immediate-landing emergencies."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-623",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with federated systems, fault isolation in IMA is more dependent on",
+  "options": [
+   {
+    "id": "A",
+    "text": "the platform's health monitoring and the CMS, because a symptom may be caused by a shared module, the network or the application — the FIM guides the engineer through these layers"
+   },
+   {
+    "id": "B",
+    "text": "the engineer's sense of smell, because failed modules always smell of burning"
+   },
+   {
+    "id": "C",
+    "text": "replacing LRUs one by one until the fault disappears, since no monitoring information exists, whether the aeroplane is on the ground or in flight, in accordance with its normal design function"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "IMA fault isolation."
+   }
+  ],
+  "explanation": {
+   "correct": "Layered architecture needs layered diagnostics: module BIT, network monitoring and application messages combine in the CMS/FIM to isolate the failing element.",
+   "whyOthersAreWrong": {
+    "B": "Smell is not a diagnostic method for IMA faults.",
+    "C": "IMA provides extensive monitoring; blind parts swapping is neither needed nor acceptable."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-624",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.20(b)",
+    "title": "Integrated modular avionics — Typical system layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The network switches in an AFDX/IMA network are themselves",
+  "options": [
+   {
+    "id": "A",
+    "text": "simple unmanaged hubs that pass all traffic to all ports without any configuration, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "configured LRUs with their own configuration tables, monitoring and BITE, loaded and verified like other platform elements"
+   },
+   {
+    "id": "C",
+    "text": "part of the airport ground equipment, installed when the aeroplane is at the gate"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.20(b) Integrated modular avionics — Typical system layouts",
+    "locator": "Appendix I, 13.20(b)",
+    "note": "AFDX switches."
+   }
+  ],
+  "explanation": {
+   "correct": "AFDX switches police the virtual links and are configured/monitored platform components — their configuration is part of the aircraft configuration.",
+   "whyOthersAreWrong": {
+    "A": "AFDX switches are managed, configured devices, not hubs.",
+    "C": "The switches are airborne equipment in the E&E bay."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

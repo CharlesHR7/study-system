@@ -1,0 +1,802 @@
+[
+  {
+    "id": "EASA-M15-225",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Internal engine air used for cooling and sealing is taken mainly from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust duct, where the air has already been heated to the required temperature level, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "the aircraft cabin, returned to the engine through the bleed manifold after conditioning, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "compressor stages at pressures matched to each use, routed through internal passages and valves"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Internal air system sources."
+      }
+    ],
+    "explanation": {
+      "correct": "Cooling/sealing air is compressor air tapped at suitable stages — pressure must exceed the local gas-path pressure it seals against.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust gas is hot, dirty combustion product; it is never used as cooling/sealing air.",
+        "B": "Cabin air flows the other way (engine → cabin) and is never returned to the engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-226",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbine cooling air is supplied at a pressure higher than the local gas pressure in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "ensure cooling air flows out of the blade/vane passages into the gas stream, not hot gas into the component"
+      },
+      {
+        "id": "B",
+        "text": "inflate the hollow blades so they keep their aerodynamic shape under centrifugal load, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "drive the turbine by pneumatic pressure in addition to the main gas flow through the stages, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Cooling air pressure margin."
+      }
+    ],
+    "explanation": {
+      "correct": "Positive margin keeps the flow direction outward; if gas pressure won, hot gas ingestion would destroy the part from inside.",
+      "whyOthersAreWrong": {
+        "B": "Blades hold shape by structure, not by internal air pressure.",
+        "C": "Cooling air is a small parasitic flow, not a drive medium."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-227",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air for bearing-chamber sealing is normally taken from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fan bypass duct at flight idle pressure, regardless of engine operating condition, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "an intermediate or high compressor stage, regulated to a pressure slightly above the chamber's surroundings"
+      },
+      {
+        "id": "C",
+        "text": "the combustion chamber, where the pressure is highest in the whole engine gas path, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Sealing air source."
+      }
+    ],
+    "explanation": {
+      "correct": "Sealing air must stay above chamber pressure across the envelope, so it is sourced and regulated from the compressor — often the same system that feeds other internal services.",
+      "whyOthersAreWrong": {
+        "A": "Fan duct pressure at idle would not guarantee sealing margin.",
+        "C": "Combustor gas is combustion product, not clean sealing air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-228",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "External air services supplied by the engine (customer bleed) include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "oxygen for the passenger masks, generated by compressing bleed air in the engine bleed manifold, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "B",
+        "text": "fuel tank inerting gas produced by burning bleed air in a special chamber on the engine casing, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "cabin pressurisation/air conditioning, wing and intake anti-icing, cross-feed starting and hydraulic reservoir pressurisation (type-dependent)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "External air services."
+      }
+    ],
+    "explanation": {
+      "correct": "Pneumatic bleed feeds the airframe's air users; the engine is the aircraft's pneumatic power station in flight (APU on ground).",
+      "whyOthersAreWrong": {
+        "A": "Passenger oxygen comes from chemical generators or a separate oxygen system, not from bleed air.",
+        "B": "Inerting uses an air-separation module in the airframe system, not an engine combustion chamber."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-229",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bleed air taken from a high compressor stage rather than a lower stage is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "hotter and higher-pressure — suitable for anti-icing — but costs more engine performance to extract"
+      },
+      {
+        "id": "B",
+        "text": "cooler and cheaper to extract, so it is preferred for all pneumatic services at all times, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "identical in properties, the stage choice being made only for piping convenience on the engine, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Bleed stage selection trade-off."
+      }
+    ],
+    "explanation": {
+      "correct": "Systems often switch between HP and LP bleed ports with flight phase: HP for low-power/high-demand, LP at cruise to save fuel — the classic bleed scheduling problem.",
+      "whyOthersAreWrong": {
+        "B": "HP bleed is the expensive, high-grade supply, not the cheap one.",
+        "C": "Stage choice strongly affects temperature, pressure and penalty."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-230",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine anti-icing air protects which parts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The turbine blades, which are kept warm so that ice cannot form on them during descent, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "The intake cowl/lip and, where fitted, inlet guide vanes and spinner — parts where ice forms ahead of the compressor"
+      },
+      {
+        "id": "C",
+        "text": "The fuel nozzles, which are heated by bleed air to stop wax forming in the fuel passages, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Engine anti-ice protected parts."
+      }
+    ],
+    "explanation": {
+      "correct": "Anti-ice guards the entry: ice shed from cowl/IGVs would wreck the fan/compressor; hot sections need no ice protection.",
+      "whyOthersAreWrong": {
+        "A": "Turbines run far too hot for ice to form on them.",
+        "C": "Fuel nozzle waxing is a fuel-temperature (fuel heating) matter, not bleed anti-icing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-231",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A bleed valve (customer bleed) stuck open at take-off would cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an increase in take-off thrust because the compressor is unloaded by the open bleed valve, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "no effect on the engine, because bleed air is taken after the turbine has extracted its energy, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "C",
+        "text": "loss of thrust and higher EGT for the demanded thrust, because compressed air is being thrown away"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Bleed leak effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed is paid for with turbine work; an unwanted bleed at take-off is a direct performance and temperature-margin penalty.",
+      "whyOthersAreWrong": {
+        "A": "Unloading the compressor aerodynamically does not add thrust; the lost air reduces output.",
+        "B": "Bleed is taken from the compressor, before the turbine — it is very much an engine penalty."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-232",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cooling air for the turbine casing (active clearance control) is scheduled to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "be reduced at cruise so the case contracts toward the blade tips, and increased during transients to avoid rubs"
+      },
+      {
+        "id": "B",
+        "text": "be at maximum at all times so the casing stays as cold as possible throughout the flight envelope, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "flow only on the ground, because in flight the ram air cools the turbine casing sufficiently, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "ACC scheduling (air systems)."
+      }
+    ],
+    "explanation": {
+      "correct": "ACC trades clearance with phase: tight at steady cruise for efficiency, open during accel/decel when rotor and case grow at different rates.",
+      "whyOthersAreWrong": {
+        "B": "Maximum cooling always would open clearances at cruise and waste efficiency.",
+        "C": "ACC air is internal fan/compressor air scheduled in flight, not ground-only ram cooling."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-233",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air used to cool the combustor liner and dilute the gas comes from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a separate electric fan mounted on the accessory gearbox that blows air into the combustor casing, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "the compressor delivery air surrounding the liner in the combustor casing (the air that did not pass through the burner head)"
+      },
+      {
+        "id": "C",
+        "text": "the bypass duct, ducted back into the core through the turbine casing at the rear of the engine, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Combustor air supply path."
+      }
+    ],
+    "explanation": {
+      "correct": "All combustor air is compressor delivery air: part through the head/swirlers for burning, the rest through liner holes for cooling and dilution.",
+      "whyOthersAreWrong": {
+        "A": "No separate fan feeds the combustor.",
+        "C": "Bypass air does not re-enter the core at the combustor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-234",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sealing air failure to a bearing chamber would most likely result in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the bearing seizing instantly because sealing air is also the bearing's only source of lubrication, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the compressor stalling because chamber air is needed to keep the compressor working line stable, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "oil leaking from the chamber into the gas path or overboard, with rising oil consumption and possible fumes/smoke"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Sealing air failure effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Without the inward pressure gradient, oil migrates past the seals — consumption, smoke and oil smell are the classic symptoms.",
+      "whyOthersAreWrong": {
+        "A": "Bearings are lubricated by oil jets, not by sealing air.",
+        "B": "Stability bleeds are separate from bearing sealing air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-235",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Pneumatic starter air, cross-bleed air and ground air all connect to the engine through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the bleed/pneumatic manifold and the starter air valve, supplied by APU, ground cart or another engine"
+      },
+      {
+        "id": "B",
+        "text": "the fuel manifold, the air being mixed with fuel before entering the starter turbine housing, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "the oil breather pipe, which doubles as the pneumatic supply line when the engine is shut down, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Pneumatic supply connections."
+      }
+    ],
+    "explanation": {
+      "correct": "One pneumatic system serves starting and airframe users, with check valves and the start valve controlling admission to the starter.",
+      "whyOthersAreWrong": {
+        "B": "Air and fuel manifolds are entirely separate systems.",
+        "C": "The breather is an oil-system vent, not a pneumatic supply line."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-236",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Internal cooling air that has passed through turbine components is finally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "collected and returned to the compressor inlet to be compressed again for another cooling cycle"
+      },
+      {
+        "id": "B",
+        "text": "discharged into the gas stream through film holes and blade/vane exits, joining the exhaust flow"
+      },
+      {
+        "id": "C",
+        "text": "stored in an accumulator so that cooling is available when the engine is shut down in flight, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Cooling air disposal."
+      }
+    ],
+    "explanation": {
+      "correct": "Cooling air is used once and spilled into the gas path — its cost is part of the cycle's internal losses.",
+      "whyOthersAreWrong": {
+        "A": "There is no return loop to the compressor inlet for used cooling air.",
+        "C": "No accumulator stores cooling air for shutdown conditions."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-237",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A malfunction that lets HP bleed air into a low-pressure duct or structure can cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "improved anti-icing performance with no other effect on the aircraft or engine systems, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "the fuel in the adjacent tanks to freeze because the hot air raises the tank vent pressure, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "overheating and over-pressurisation damage of components not designed for HP air temperature/pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Bleed system failure hazards."
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed ducts are zoned by temperature/pressure capability; a failed check/shutoff valve exposing LP structure to HP air is a known serious defect (and leak-detection loops guard it).",
+      "whyOthersAreWrong": {
+        "A": "Uncontrolled HP air is a hazard, not a performance bonus.",
+        "B": "Hot bleed air does not freeze fuel."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-238",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Air distribution for internal cooling is controlled in modern engines by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "valves scheduled by the FADEC (e.g. turbine cooling air, ACC and stage-cooling valves) according to flight phase and temperatures"
+      },
+      {
+        "id": "B",
+        "text": "the pilot manually opening cooling valves with cockpit switches for each phase of the flight, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "fixed orifices only, because cooling needs never vary with engine operating condition at all, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Cooling air control."
+      }
+    ],
+    "explanation": {
+      "correct": "EEC-scheduled cooling valves match cooling flow to need — saving the performance penalty of over-cooling while protecting parts at high power.",
+      "whyOthersAreWrong": {
+        "B": "Cooling scheduling is automatic, not a pilot manual task.",
+        "C": "Cooling demand varies strongly with power and phase; fixed orifices alone cannot optimise it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-239",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The air that seals the turbine gas path at blade tips and interstage positions (rim seals) prevents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "air leaking from the compressor into the exhaust duct along the outside of the engine core"
+      },
+      {
+        "id": "B",
+        "text": "hot gas ingestion into the disc cavities, which would overheat discs and reduce their life"
+      },
+      {
+        "id": "C",
+        "text": "the turbine blades from vibrating by damping them with a cushion of pressurised sealing air"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Rim seal purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Rim seals purge the wheelspaces with cooler air so hot mainstream gas cannot enter and cook the discs — a life-critical internal air function.",
+      "whyOthersAreWrong": {
+        "A": "The leak path in question is into disc cavities, not along the core exterior.",
+        "C": "Sealing air is not a blade vibration damper."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-240",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.12",
+        "title": "Air Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Overboard venting of some cooling/sealing air (e.g. via vent stacks) is accepted because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the vented air is contaminated with fuel and must be thrown away for fire safety reasons, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "venting is a defect that indicates the air system has failed whenever any air leaves the engine, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "a small controlled leakage is the price of positive sealing margins; the air has done its job before discharge"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.12 Air Systems",
+        "locator": "Appendix I, 15.12",
+        "note": "Controlled air discharge."
+      }
+    ],
+    "explanation": {
+      "correct": "Sealing works by maintaining outward flow; some air is therefore discharged by design — only excessive or misplaced discharge is a defect.",
+      "whyOthersAreWrong": {
+        "A": "Vented sealing air is clean compressor air, not fuel-contaminated.",
+        "B": "Designed venting is normal operation, not failure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

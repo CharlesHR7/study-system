@@ -1,0 +1,818 @@
+[
+  {
+    "id": "EASA-M16-121",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "FADEC on a piston engine means the system has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "control of the propeller pitch only, through the constant-speed unit, while the metering of the fuel remains entirely mechanical as on a conventional carburetted engine installation"
+      },
+      {
+        "id": "B",
+        "text": "authority limited to trimming the mixture a small amount around the settings that the pilot makes with the conventional mechanical throttle and mixture controls of the engine"
+      },
+      {
+        "id": "C",
+        "text": "full authority over engine control — fuel metering, ignition timing and idle speed — through its electronic control unit, with no direct mechanical link from the pilot's lever"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC definition."
+      }
+    ],
+    "explanation": {
+      "correct": "A FADEC commands the engine completely: the pilot's single lever is an electrical input and the ECU decides fuel, timing and other functions.",
+      "whyOthersAreWrong": {
+        "A": "Propeller control alone is not FADEC; FADEC governs the engine itself.",
+        "B": "A system that only trims around mechanical control is not full authority."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-122",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a FADEC-equipped piston engine, the pilot typically controls power with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a single power lever, with the mixture and the ignition timing managed automatically by the ECU"
+      },
+      {
+        "id": "B",
+        "text": "separate throttle, mixture and propeller levers, used exactly as on a conventionally controlled engine"
+      },
+      {
+        "id": "C",
+        "text": "a throttle lever together with a manual magneto timing advance lever on the instrument panel"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC single-lever control."
+      }
+    ],
+    "explanation": {
+      "correct": "Single-lever operation is a hallmark of FADEC installations: leaning and timing are optimised automatically for every condition.",
+      "whyOthersAreWrong": {
+        "B": "FADEC removes the separate mixture (and often propeller) management from the pilot.",
+        "C": "Ignition timing is varied electronically by the ECU; no manual timing lever exists."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-123",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The ECU of an electronic engine control system determines fuel delivery from inputs that typically include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the cabin altitude and the outside air temperature only, with no sensors fitted on the engine itself"
+      },
+      {
+        "id": "B",
+        "text": "manifold pressure, rpm, throttle position, inlet air and engine temperatures, and the fuel pressure"
+      },
+      {
+        "id": "C",
+        "text": "the colour of the oil, the density of the exhaust smoke and the blade angle of the propeller in flight"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "ECU sensor inputs."
+      }
+    ],
+    "explanation": {
+      "correct": "The ECU computes charge mass and conditions from MAP, rpm, throttle and temperature/pressure sensors to schedule fuel and timing.",
+      "whyOthersAreWrong": {
+        "A": "Cabin altitude alone cannot determine engine fuel scheduling.",
+        "C": "Smoke density and blade angle are not ECU metering inputs."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-124",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Redundancy in a FADEC system is typically provided by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "dual electronic channels with cross-monitoring, plus an independent electrical power source such as a dedicated alternator or a back-up battery"
+      },
+      {
+        "id": "B",
+        "text": "a second complete engine installed in the same cowling, which takes over automatically if the FADEC of the first engine fails in flight"
+      },
+      {
+        "id": "C",
+        "text": "a mechanical carburettor installation that the pilot can select from the cockpit if the electronic control system fails while flying"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC redundancy."
+      }
+    ],
+    "explanation": {
+      "correct": "Because the engine depends entirely on electronics, FADEC designs duplicate the control channels and guarantee electrical supply independent of the aircraft bus.",
+      "whyOthersAreWrong": {
+        "B": "No second engine is fitted; redundancy is inside the control system.",
+        "C": "FADEC engines do not carry a standby carburettor; back-up is electronic and electrical."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-125",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the aircraft's main electrical supply fails on a FADEC engine, the engine:",
+    "options": [
+      {
+        "id": "A",
+        "text": "reverts automatically to magneto ignition and float carburettor metering, which are retained in the installation for this emergency"
+      },
+      {
+        "id": "B",
+        "text": "stops immediately, because certification rules do not permit any back-up electrical supply to be fitted to a FADEC engine installation"
+      },
+      {
+        "id": "C",
+        "text": "continues to run, powered by its dedicated back-up supply (separate alternator and/or battery) as the system is designed to do"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC electrical failure behaviour."
+      }
+    ],
+    "explanation": {
+      "correct": "FADEC installations must keep the engine running after a bus failure, so they carry their own alternator and/or battery sized for continued operation.",
+      "whyOthersAreWrong": {
+        "A": "There is no magneto/carburettor reversion in a full FADEC installation.",
+        "B": "A back-up supply is a certification necessity for FADEC, not something prohibited."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-126",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electronic ignition control by a FADEC varies spark timing with operating conditions in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "keep the spark exactly at top dead centre at every engine speed and load, so that the timing never varies in service at all"
+      },
+      {
+        "id": "B",
+        "text": "optimise power, economy and the detonation margin continuously, rather than using one fixed timing angle for all conditions"
+      },
+      {
+        "id": "C",
+        "text": "advance the spark progressively until a state of continuous detonation is reached, and then hold the timing at that point"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "Electronic ignition timing control."
+      }
+    ],
+    "explanation": {
+      "correct": "The ECU schedules timing from speed, load and temperature maps, gaining efficiency while respecting detonation limits.",
+      "whyOthersAreWrong": {
+        "A": "Fixed TDC timing would waste power; timing is deliberately varied, usually well before TDC.",
+        "C": "Continuous detonation is destructive and is avoided, never targeted."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-127",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A FADEC system detects and responds to a failed sensor typically by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "using the redundant channel or a modelled substitute value, recording a fault for maintenance, and protecting the engine meanwhile"
+      },
+      {
+        "id": "B",
+        "text": "ignoring the failure completely and continuing to operate with no record of the fault being made anywhere in the system"
+      },
+      {
+        "id": "C",
+        "text": "shutting the engine down immediately in every case, whatever the sensor and whatever the phase of flight in which it fails"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC fault handling."
+      }
+    ],
+    "explanation": {
+      "correct": "Fault tolerance is built in: cross-checks, substitution and fault logging let the engine keep running safely and tell maintenance what happened.",
+      "whyOthersAreWrong": {
+        "B": "Failures are annunciated and logged; they are never silently ignored.",
+        "C": "Immediate shutdown for any sensor fault would make the system unacceptably unreliable."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-128",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Data recorded by an electronic engine control system is valuable to maintenance because it:",
+    "options": [
+      {
+        "id": "A",
+        "text": "replaces the need for any scheduled inspections of the engine, which no longer have to be carried out once FADEC is fitted"
+      },
+      {
+        "id": "B",
+        "text": "provides a history of parameters, exceedances and fault codes that supports troubleshooting and trend monitoring of the engine"
+      },
+      {
+        "id": "C",
+        "text": "allows the time between overhauls of the engine to be extended indefinitely without any approval from the authority or maker"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC data logging value."
+      }
+    ],
+    "explanation": {
+      "correct": "Logged data and fault codes direct the mechanic to intermittent faults and abuse (e.g. over-temperature) that a single ground run would miss.",
+      "whyOthersAreWrong": {
+        "A": "Recorded data supplements, but does not abolish, the approved inspection programme.",
+        "C": "TBO extensions require an approved programme; raw FADEC logs alone do not grant them."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-129",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a mechanically controlled engine, a FADEC diesel piston engine meters fuel by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "high-pressure common-rail injection events whose timing and quantity are controlled electronically by the ECU"
+      },
+      {
+        "id": "B",
+        "text": "a purely mechanical governor driven from the camshaft, with no electronic input of any kind into the metering process"
+      },
+      {
+        "id": "C",
+        "text": "a float chamber and venturi responding to the airflow through the induction system, as in a carburetted petrol engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC diesel fuel metering."
+      }
+    ],
+    "explanation": {
+      "correct": "Aero diesel FADEC engines use automotive-derived common-rail systems: the ECU controls injection pressure, timing and quantity precisely.",
+      "whyOthersAreWrong": {
+        "B": "A mechanical governor alone is not FADEC; electronic control is the defining feature.",
+        "C": "Float and venturi metering belongs to carburetted petrol engines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-130",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The systems layout of a typical FADEC installation includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a mixture cable, a magneto switch and a carburettor heat box, arranged in the same way as on a conventional engine of the same power and type"
+      },
+      {
+        "id": "B",
+        "text": "the ECU, the engine sensor set, the wiring harness, fuel metering actuators or injectors, electronic ignition and the power lever with its position sensor"
+      },
+      {
+        "id": "C",
+        "text": "a vacuum pump driving control gyroscopes mounted in the engine bay, which provide the attitude references for the engine control unit's computations"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC system layout."
+      }
+    ],
+    "explanation": {
+      "correct": "FADEC replaces cables and carburettor hardware with sensors, an ECU, actuators and an electrical power lever input.",
+      "whyOthersAreWrong": {
+        "A": "Mixture cables and carburettor heat belong to conventional installations that FADEC supersedes.",
+        "C": "Vacuum-driven gyros are flight instruments, unrelated to engine control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-131",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Automatic mixture control by FADEC benefits operation mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "holding the optimum fuel/air ratio at all altitudes and temperatures without pilot action, improving economy and reducing fouling and detonation risk"
+      },
+      {
+        "id": "B",
+        "text": "removing the need for fuel of the correct grade to be used in the engine, since the control unit compensates for any fuel that is uplifted"
+      },
+      {
+        "id": "C",
+        "text": "making the fuel in the tanks last longer by recirculating the unused fuel from the engine back to the tanks through a return line in the system"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "Automatic mixture control benefits."
+      }
+    ],
+    "explanation": {
+      "correct": "Continuous automatic leaning removes pilot workload and the classic errors of over-rich climb and over-lean cruise.",
+      "whyOthersAreWrong": {
+        "B": "Correct fuel grade remains essential; electronics cannot correct wrong fuel.",
+        "C": "Fuel is not recirculated to the tanks as a mixture-control function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-132",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'limp-home' or degraded mode in an electronic engine control system is designed to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the maximum power of the engine temporarily, so that an obstacle can be cleared during a take-off in an emergency"
+      },
+      {
+        "id": "B",
+        "text": "allow maintenance personnel to run the engine on the ground with none of its sensors connected, for fault-finding purposes"
+      },
+      {
+        "id": "C",
+        "text": "keep the engine running at a reduced capability on back-up data after a fault, so that the aircraft can be landed safely"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "Degraded/limp mode purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Degraded modes trade performance for continued safe operation after failures — the engine keeps producing usable power.",
+      "whyOthersAreWrong": {
+        "A": "Limp modes reduce, not increase, available capability.",
+        "B": "Running with sensors disconnected is not a designed maintenance mode."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-133",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before working on a FADEC engine's electronic system, the mechanic must be particularly careful to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bridge the sensor connectors with wire links to simulate signals, so that the system's responses can be observed while the aircraft is being flown"
+      },
+      {
+        "id": "B",
+        "text": "follow the manufacturer's procedures for powering down, connector handling and electrostatic protection, and record or clear fault codes only as directed"
+      },
+      {
+        "id": "C",
+        "text": "disconnect the ECU while the engine is running at cruise power, in order to prove that the back-up channel takes over the control of the engine correctly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC maintenance precautions."
+      }
+    ],
+    "explanation": {
+      "correct": "Electronic units are damaged by mishandling and unauthorised tests; fault data must be preserved and handled per the manual.",
+      "whyOthersAreWrong": {
+        "A": "Bridging sensors in flight would feed false data to a live engine control — never acceptable.",
+        "C": "Disconnecting the ECU on a running engine is dangerous and not an approved test."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-134",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Electronic engine control improves starting of a piston engine because the ECU can:",
+    "options": [
+      {
+        "id": "A",
+        "text": "crank the engine over without any starter motor being fitted, using the alternator to turn the crankshaft until the engine begins to fire"
+      },
+      {
+        "id": "B",
+        "text": "schedule the fuel and the ignition precisely for the measured temperature and cranking speed, including priming and enrichment automatically"
+      },
+      {
+        "id": "C",
+        "text": "heat the cylinders of the engine with an electric element before cranking, so that the fuel vaporises as soon as it enters the combustion chambers"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC starting benefits."
+      }
+    ],
+    "explanation": {
+      "correct": "Cold and hot start schedules are programmed into the ECU, giving the right prime and timing for the measured conditions.",
+      "whyOthersAreWrong": {
+        "A": "A starter motor is still required; the ECU controls fuel and spark, not the cranking itself.",
+        "C": "No cylinder pre-heating elements are part of a petrol FADEC start system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-135",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a FADEC system, the throttle (air) valve on many installations is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "either mechanically linked to the power lever or driven by an electric actuator under ECU command, depending on the design of the installation"
+      },
+      {
+        "id": "B",
+        "text": "operated by the propeller governor through a hydraulic servo, so that the air supply follows the blade angle selected by the pilot in the cockpit"
+      },
+      {
+        "id": "C",
+        "text": "always removed completely, because FADEC petrol engines and diesel engines never throttle the air supply to the cylinders in any circumstances"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC air throttle arrangements."
+      }
+    ],
+    "explanation": {
+      "correct": "Designs vary: some keep a mechanical air throttle with electronic fuel/ignition, others use a full drive-by-wire air throttle — both are FADEC if the ECU holds full authority overall.",
+      "whyOthersAreWrong": {
+        "B": "The propeller governor controls blade angle, not the engine air throttle.",
+        "C": "Many FADEC petrol engines do throttle air; the blanket statement is false."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-136",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.4.3",
+        "title": "Engine Fuel Systems — Electronic Engine Control"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A key difference between a simple electronic ignition unit and a full FADEC is that FADEC additionally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "uses two spark plugs in every cylinder instead of the single plug that a simple electronic ignition system requires"
+      },
+      {
+        "id": "B",
+        "text": "operates entirely without any electrical power supply, generating all of its energy from the rotation of the crankshaft"
+      },
+      {
+        "id": "C",
+        "text": "controls the fuel metering of the engine (and usually other functions as well), not the ignition timing alone"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.4.3 Engine Fuel Systems — Electronic Engine Control",
+        "locator": "Appendix I, 16.4.3",
+        "note": "FADEC versus electronic ignition only."
+      }
+    ],
+    "explanation": {
+      "correct": "Electronic ignition alone only schedules sparks; FADEC extends electronic authority to fuel metering and the whole engine control task.",
+      "whyOthersAreWrong": {
+        "A": "Plug count is an engine design feature, not what distinguishes FADEC.",
+        "B": "FADEC depends on assured electrical power; it cannot work with none."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

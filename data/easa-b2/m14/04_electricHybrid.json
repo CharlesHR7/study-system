@@ -1,0 +1,982 @@
+[
+ {
+  "id": "EASA-M14-061",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an all-electric propulsion architecture, thrust is produced by",
+  "options": [
+   {
+    "id": "A",
+    "text": "an electric motor driving a propeller or fan, powered from an energy storage system through a controller/inverter"
+   },
+   {
+    "id": "B",
+    "text": "a small turbine burning fuel to drive the propeller mechanically, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "batteries connected directly to the propeller shaft without a motor, as a matter of standard design"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "All-electric architecture."
+   }
+  ],
+  "explanation": {
+   "correct": "The chain is: stored electrical energy, power electronics (inverter/controller), electric motor, then the propulsor.",
+   "whyOthersAreWrong": {
+    "B": "That is conventional turbine propulsion, not all-electric.",
+    "C": "Batteries supply electrical energy; a motor must convert it to shaft power."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-062",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a parallel hybrid propulsion system,",
+  "options": [
+   {
+    "id": "A",
+    "text": "the combustion engine only ever generates electricity and never drives the propulsor, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "both the combustion engine and the electric motor can drive the propulsor, mechanically coupled to the same shaft or gearbox"
+   },
+   {
+    "id": "C",
+    "text": "the electric motor is used only on the ground for taxiing, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Parallel hybrid definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Parallel hybrids combine both power sources on the same mechanical drive path, so either or both can provide shaft power.",
+   "whyOthersAreWrong": {
+    "A": "An engine that only generates electricity describes a series hybrid.",
+    "C": "In a parallel hybrid the motor also assists in flight, e.g. at take-off."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-063",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a series hybrid propulsion system,",
+  "options": [
+   {
+    "id": "A",
+    "text": "the combustion engine and the motor both drive the propeller shaft directly, by design and in all cases"
+   },
+   {
+    "id": "B",
+    "text": "there is no combustion engine; all energy comes from batteries, as the normal fitted arrangement"
+   },
+   {
+    "id": "C",
+    "text": "the combustion engine drives a generator only, and an electric motor alone drives the propulsor"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Series hybrid definition."
+   }
+  ],
+  "explanation": {
+   "correct": "In the series layout the engine-generator set supplies electrical power and the motor is the only mechanical drive to the propulsor.",
+   "whyOthersAreWrong": {
+    "A": "Both machines driving the shaft directly is the parallel layout.",
+    "B": "A series hybrid still has a combustion engine driving a generator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-064",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The function of the inverter in an electric propulsion system is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert the DC supply from the battery into controlled AC (variable voltage and frequency) to drive the motor"
+   },
+   {
+    "id": "B",
+    "text": "convert AC from the motor into DC to charge the propeller, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "C",
+    "text": "step the battery voltage down to 28 V for the instrument panel, in normal service use"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Inverter function."
+   }
+  ],
+  "explanation": {
+   "correct": "Most propulsion motors are AC machines; the inverter produces the variable-frequency AC that controls their speed and torque.",
+   "whyOthersAreWrong": {
+    "B": "The inverter feeds the motor; it does not charge a propeller.",
+    "C": "Propulsion inverters handle high power for the motor, not 28 V instrument supply."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-065",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Motor speed and torque in an electric propulsion unit are controlled by the power electronics by varying",
+  "options": [
+   {
+    "id": "A",
+    "text": "the number of battery cells physically disconnected from the pack"
+   },
+   {
+    "id": "B",
+    "text": "the frequency and magnitude of the AC supplied to the motor"
+   },
+   {
+    "id": "C",
+    "text": "the pitch of the propeller only, with a fixed electrical supply"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Electric motor control."
+   }
+  ],
+  "explanation": {
+   "correct": "Varying inverter output frequency sets motor speed and current/voltage magnitude sets torque, under the controller's commands.",
+   "whyOthersAreWrong": {
+    "A": "Cells are not switched in and out to control the motor in normal operation.",
+    "C": "Propeller pitch may also vary, but electrical control of the motor is by frequency and magnitude."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-066",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Energy storage options for electric and hybrid propulsion include",
+  "options": [
+   {
+    "id": "A",
+    "text": "compressed nitrogen bottles and flywheel springs only, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "lead-acid starter batteries of the conventional 24 V type only, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "batteries, fuel cells and capacitors (supercapacitors), each with different energy and power characteristics"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Energy storage devices."
+   }
+  ],
+  "explanation": {
+   "correct": "The syllabus lists batteries, fuel cells and capacitors as storage devices; capacitors give high power briefly, batteries store more energy.",
+   "whyOthersAreWrong": {
+    "A": "Nitrogen bottles and springs are not the listed propulsion storage devices.",
+    "B": "Propulsion storage uses high-capacity traction packs, not just a small starter battery."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-067",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fuel cell produces electrical energy by",
+  "options": [
+   {
+    "id": "A",
+    "text": "electrochemically combining hydrogen and oxygen, producing water as the main by-product"
+   },
+   {
+    "id": "B",
+    "text": "burning hydrogen in a small combustion chamber driving a piston, on the majority of installations"
+   },
+   {
+    "id": "C",
+    "text": "storing charge on plates like a conventional battery, in every phase of operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Fuel cell principle."
+   }
+  ],
+  "explanation": {
+   "correct": "A fuel cell converts the chemical energy of hydrogen and oxygen directly into electricity, with water as the exhaust product.",
+   "whyOthersAreWrong": {
+    "B": "A fuel cell has no combustion or pistons; the reaction is electrochemical.",
+    "C": "Charge storage on plates describes a capacitor/battery, not a fuel cell."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-068",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The role of the power management system in a hybrid propulsion installation is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "control the cabin lighting and passenger entertainment power only, regardless of altitude effects"
+   },
+   {
+    "id": "B",
+    "text": "decide how power is shared between the engine, generator, battery and motor in each phase of operation"
+   },
+   {
+    "id": "C",
+    "text": "replace the pilot's thrust lever with a fully automatic system with no override"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Power management function."
+   }
+  ],
+  "explanation": {
+   "correct": "Power management balances the sources and loads — e.g. battery boost at take-off, engine generation in cruise, regeneration where applicable.",
+   "whyOthersAreWrong": {
+    "A": "It manages propulsion power flows, not cabin services.",
+    "C": "The pilot still commands thrust; power management distributes the sources behind that command."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-069",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Electric propulsion motors and their controllers require dedicated cooling because",
+  "options": [
+   {
+    "id": "A",
+    "text": "electric motors produce exhaust gases that must be cooled before release, as the normal fitted arrangement, under all approved conditions"
+   },
+   {
+    "id": "B",
+    "text": "the battery charges the motor with heat during every start, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "C",
+    "text": "electrical losses appear as heat in the motor windings, magnets and power electronics, which must be kept within temperature limits"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Electric propulsion cooling."
+   }
+  ],
+  "explanation": {
+   "correct": "I²R losses and switching losses heat the motor and inverter; liquid or air cooling keeps insulation, magnets and semiconductors within limits.",
+   "whyOthersAreWrong": {
+    "A": "Electric motors have no exhaust gases.",
+    "B": "Heating is caused by operating losses, not by the battery 'charging the motor with heat'."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-070",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A key safety consideration specific to high-voltage electric propulsion systems is",
+  "options": [
+   {
+    "id": "A",
+    "text": "protection against electric shock and arc flash during maintenance, including isolation, discharge of capacitors and proving the system dead before work"
+   },
+   {
+    "id": "B",
+    "text": "the risk of carburettor icing during descent, on most types in service today, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "the need to earth the fuel bowser before refuelling, on the majority of installations, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "High-voltage safety."
+   }
+  ],
+  "explanation": {
+   "correct": "Traction voltages are lethal; maintenance requires isolation, waiting for DC-link discharge, and verifying absence of voltage.",
+   "whyOthersAreWrong": {
+    "B": "Carburettor icing belongs to piston-engine induction systems.",
+    "C": "Bowser earthing is a fuel-handling precaution, not the HV propulsion hazard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-071",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Distributed electric propulsion (integrated propulsors) uses",
+  "options": [
+   {
+    "id": "A",
+    "text": "one large piston engine driving all propellers by belts, by design and in all cases"
+   },
+   {
+    "id": "B",
+    "text": "multiple electric fans or propellers distributed along the wing or fuselage, each driven by its own motor"
+   },
+   {
+    "id": "C",
+    "text": "a single motor in the tail driving propellers through long shafts, under all approved conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Distributed propulsion."
+   }
+  ],
+  "explanation": {
+   "correct": "Electric motors are compact and scalable, so many small propulsors can be integrated with the airframe for aerodynamic and redundancy benefits.",
+   "whyOthersAreWrong": {
+    "A": "Belt drive from one piston engine is not distributed electric propulsion.",
+    "C": "Distributed systems use individual motors at each propulsor, not long shafts."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-072",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with a battery of the same mass, a capacitor (supercapacitor) storage unit generally offers",
+  "options": [
+   {
+    "id": "A",
+    "text": "higher energy density but almost no power capability, with no exceptions in practice, in normal service use, on most types in service today"
+   },
+   {
+    "id": "B",
+    "text": "identical energy and power characteristics in all respects, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "higher power density but lower energy density — it can deliver or absorb large power for short periods"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Capacitor vs battery."
+   }
+  ],
+  "explanation": {
+   "correct": "Supercapacitors excel at short, high-power bursts (e.g. take-off boost or absorbing transients) but store little total energy.",
+   "whyOthersAreWrong": {
+    "A": "It is the energy density that is low; power delivery is its strength.",
+    "B": "The two devices differ fundamentally in energy versus power capability."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-073",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thermal runaway in a propulsion battery is dangerous because",
+  "options": [
+   {
+    "id": "A",
+    "text": "a failing cell can heat neighbouring cells in a self-sustaining chain reaction, releasing flammable gas and fire that is difficult to extinguish"
+   },
+   {
+    "id": "B",
+    "text": "it makes the battery produce more voltage than the instruments can display, throughout the flight envelope, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "it only discharges the battery harmlessly to zero in a few seconds, on the majority of installations, in every phase of operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Battery thermal runaway."
+   }
+  ],
+  "explanation": {
+   "correct": "Thermal runaway propagates cell-to-cell, venting hot flammable gases; designs include detection, venting and containment measures.",
+   "whyOthersAreWrong": {
+    "B": "The hazard is fire and gas release, not a display problem.",
+    "C": "Runaway is a violent, self-sustaining event — not a harmless discharge."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-074",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electrical wiring interconnection system (EWIS) considerations for electric propulsion include",
+  "options": [
+   {
+    "id": "A",
+    "text": "using the thinnest possible wires to save weight regardless of current, regardless of altitude effects"
+   },
+   {
+    "id": "B",
+    "text": "correct cable sizing for high currents, separation and shielding of power cables, and protection against chafing and overheating"
+   },
+   {
+    "id": "C",
+    "text": "routing high-power cables together with sensitive signal wires in one bundle, as the normal fitted arrangement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "EWIS for electric propulsion."
+   }
+  ],
+  "explanation": {
+   "correct": "High-current feeders need adequate cross-section, thermal and mechanical protection, and segregation from signal wiring to avoid interference and damage.",
+   "whyOthersAreWrong": {
+    "A": "Undersized cables would overheat under propulsion currents.",
+    "C": "Power and signal wiring are segregated to prevent interference and damage."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-075",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Regenerative capability in an electric/hybrid propulsor means that, in suitable conditions,",
+  "options": [
+   {
+    "id": "A",
+    "text": "the battery can be refuelled with hydrogen in flight, under all approved conditions, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "B",
+    "text": "the propeller can reverse the aircraft on the ground without brakes, on most types in service today"
+   },
+   {
+    "id": "C",
+    "text": "the motor can act as a generator (e.g. windmilling propeller in descent) and return electrical energy to the storage system"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Regeneration."
+   }
+  ],
+  "explanation": {
+   "correct": "Driving the motor mechanically makes it generate; the inverter can feed that energy back to the battery.",
+   "whyOthersAreWrong": {
+    "A": "Hydrogen refuelling in flight is not regeneration.",
+    "B": "Regeneration is about recovering energy electrically, not ground reversing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-076",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A generator in a hybrid propulsion system may be driven by the combustion engine in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "supply electrical power to the propulsion motor and/or recharge the battery in flight"
+   },
+   {
+    "id": "B",
+    "text": "start the combustion engine only, with no other function, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "power the cabin galley ovens exclusively, as a matter of standard design"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Hybrid generator role."
+   }
+  ],
+  "explanation": {
+   "correct": "The engine-generator set is the energy source of a series hybrid and the sustaining source in parallel hybrids.",
+   "whyOthersAreWrong": {
+    "B": "Starting is a minor secondary use; the generator's role is power supply and charging.",
+    "C": "Its output is for the propulsion power system, not dedicated to galleys."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-077",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Battery state of charge (SoC) and state of health (SoH) monitoring is important in electric propulsion because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the regulations require the battery colour to be displayed to the crew, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "available energy and power determine the thrust that can be delivered and the safe operating envelope of the pack"
+   },
+   {
+    "id": "C",
+    "text": "SoC directly changes the propeller blade angle setting, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Battery monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "The power management system limits demand according to SoC/SoH; an aged or depleted pack cannot deliver full propulsion power.",
+   "whyOthersAreWrong": {
+    "A": "No regulation concerns battery colour displays.",
+    "C": "SoC does not set blade angle; it limits available electrical power."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-078",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An advantage of an electric motor as a propulsor drive, compared with a piston engine, is that it",
+  "options": [
+   {
+    "id": "A",
+    "text": "needs no energy storage of any kind, by design and in all cases, as the normal fitted arrangement, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "produces thrust without any propeller, fan or other propulsor, in normal service use, on most types in service today"
+   },
+   {
+    "id": "C",
+    "text": "delivers high torque from zero speed and its power does not fall off with altitude in the same way as an air-breathing engine"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Electric motor advantages."
+   }
+  ],
+  "explanation": {
+   "correct": "Electric motors give full torque from rest and are not dependent on air density for their power, though battery energy remains the limit.",
+   "whyOthersAreWrong": {
+    "A": "Energy must still be stored in batteries, fuel cells or generated on board.",
+    "B": "A motor still needs a propeller or fan to produce thrust."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-079",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a hybrid system, using the electric motor to boost take-off power allows",
+  "options": [
+   {
+    "id": "A",
+    "text": "the combustion engine to be sized closer to cruise requirements, with the motor supplying the extra take-off demand"
+   },
+   {
+    "id": "B",
+    "text": "the combustion engine to be removed completely for take-off, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "the battery to be charged by the motor during take-off, as a matter of standard design, on the majority of installations"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "Hybrid take-off boost."
+   }
+  ],
+  "explanation": {
+   "correct": "Short-duration electric boost covers the take-off peak, so the engine need not be oversized for that brief phase.",
+   "whyOthersAreWrong": {
+    "B": "The engine still provides most take-off energy; it is downsized, not removed.",
+    "C": "During boost the battery discharges; it is not being charged."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-080",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.1(d)",
+    "title": "Engines — Electric and Hybrid Power Plants and Auxiliary Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Protection devices in a high-voltage propulsion distribution system typically include",
+  "options": [
+   {
+    "id": "A",
+    "text": "a carburettor heat control and an alternate air door, in every phase of operation, regardless of altitude effects"
+   },
+   {
+    "id": "B",
+    "text": "contactors, fuses or solid-state protection that isolate a faulty section and disconnect the battery in a fault or crash condition"
+   },
+   {
+    "id": "C",
+    "text": "a pressure-relief valve in the fuel feed line, by design and in all cases, as the normal fitted arrangement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.1(d) Engines — Electric and Hybrid Power Plants and Auxiliary Systems",
+    "locator": "Appendix I, 14.1(d)",
+    "note": "HV protection devices."
+   }
+  ],
+  "explanation": {
+   "correct": "HV systems use monitored contactors and protective devices to isolate faults and make the system safe after an incident.",
+   "whyOthersAreWrong": {
+    "A": "Carburettor heat belongs to piston induction systems.",
+    "C": "A fuel relief valve is not electrical protection for the HV bus."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "EASA-M16-189",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of supercharging a piston engine is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "raise the density (pressure) of the induction charge, so that the engine can maintain or exceed sea-level power at altitude"
+      },
+      {
+        "id": "B",
+        "text": "reduce the fuel consumption of the engine at sea level in all operating conditions, by making the combustion more complete"
+      },
+      {
+        "id": "C",
+        "text": "cool the induction charge before it enters the cylinders, so that the cylinders are protected from overheating at altitude"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Supercharging purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "A compressor restores the charge density that altitude removes, holding power where a normally aspirated engine would lose it.",
+      "whyOthersAreWrong": {
+        "B": "Supercharging usually increases fuel consumption for the extra power produced; economy is not its purpose.",
+        "C": "Compressing air heats it; charge cooling, where fitted, is done by a separate intercooler."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-190",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The critical altitude of a supercharged engine is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the altitude at which the cabin of the aircraft must begin to be pressurised to protect the occupants from hypoxia"
+      },
+      {
+        "id": "B",
+        "text": "the altitude above which the system can no longer maintain the rated (maximum) manifold pressure of the engine"
+      },
+      {
+        "id": "C",
+        "text": "the highest altitude at which the engine of the aircraft will continue to idle satisfactorily when it is on the ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Critical altitude."
+      }
+    ],
+    "explanation": {
+      "correct": "Up to critical altitude the compressor compensates for falling ambient pressure; above it, manifold pressure and power fall like a normally aspirated engine.",
+      "whyOthersAreWrong": {
+        "A": "Critical altitude is an engine performance term, unrelated to cabin pressurisation.",
+        "C": "Ground idle capability has nothing to do with critical altitude."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-191",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turbocharger differs from a mechanically driven supercharger in that its compressor is driven by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an electric motor fed from the aircraft generator, controlled by the boost switch"
+      },
+      {
+        "id": "B",
+        "text": "gears driven from the crankshaft of the engine, through a two-speed drive unit"
+      },
+      {
+        "id": "C",
+        "text": "a turbine mounted in the exhaust system, powered by the energy of the exhaust gases"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Turbocharger drive."
+      }
+    ],
+    "explanation": {
+      "correct": "The turbocharger recovers exhaust energy through its turbine; a supercharger takes mechanical power from the crankshaft.",
+      "whyOthersAreWrong": {
+        "A": "Mainstream aircraft turbochargers are exhaust-driven, not electrically driven.",
+        "B": "Crankshaft gear drive defines the mechanical supercharger, not the turbocharger."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-192",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The waste gate of a turbocharger installation controls boost by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bypassing a variable portion of the exhaust gas around the turbine, regulating turbine speed and thus the output of the compressor"
+      },
+      {
+        "id": "B",
+        "text": "venting the excess induction air overboard after it has passed through the compressor, whenever the boost exceeds the selected value"
+      },
+      {
+        "id": "C",
+        "text": "closing the throttle of the engine automatically whenever the manifold pressure rises above the limit set for the power being used"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Waste gate function."
+      }
+    ],
+    "explanation": {
+      "correct": "Opening the waste gate spills exhaust past the turbine (less boost); closing it drives more gas through the turbine (more boost).",
+      "whyOthersAreWrong": {
+        "B": "Boost is controlled on the exhaust side at the turbine, not by dumping compressed air.",
+        "C": "The waste gate does not operate the air throttle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-193",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bootstrapping in a turbocharged engine is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an unstable tendency for manifold pressure to keep rising (or falling) after a small change, because exhaust energy and boost feed each other"
+      },
+      {
+        "id": "B",
+        "text": "the automatic leaning of the fuel mixture by the boost controller, which takes place whenever the manifold pressure rises in the climb"
+      },
+      {
+        "id": "C",
+        "text": "the approved procedure for starting a turbocharged engine on a cold morning, in which the throttle is opened in a series of small steps"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Bootstrapping."
+      }
+    ],
+    "explanation": {
+      "correct": "More boost makes more exhaust energy, which makes more boost: this positive feedback, if uncontrolled, is bootstrapping, and controllers are designed to damp it.",
+      "whyOthersAreWrong": {
+        "B": "Mixture leaning is a separate function; bootstrapping concerns boost stability.",
+        "C": "Bootstrapping is an in-flight control phenomenon, not a starting procedure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-194",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An intercooler fitted between the turbocharger compressor and the engine serves to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "heat the compressed charge before it reaches the engine, in order to prevent carburettor icing forming at altitude in cold air"
+      },
+      {
+        "id": "B",
+        "text": "cool the exhaust gases before they reach the turbine of the turbocharger, protecting the turbine wheel from excessive temperatures"
+      },
+      {
+        "id": "C",
+        "text": "cool the compressed charge, increasing its density and restoring the detonation margin lost through the heating of compression"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Intercooler purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Compression heats the air; the intercooler removes much of that heat, so the engine gets denser air and a safer margin from detonation.",
+      "whyOthersAreWrong": {
+        "A": "The intercooler cools the charge; heating for icing protection is not its role.",
+        "B": "The intercooler is on the induction (compressor outlet) side, not in the exhaust before the turbine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-195",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Overboosting an engine on take-off (exceeding the limiting manifold pressure) can cause:",
+    "options": [
+      {
+        "id": "A",
+        "text": "automatic reduction of the rpm by the propeller governor, which senses the boost and limits the power"
+      },
+      {
+        "id": "B",
+        "text": "detonation, overheating and structural overloading of the engine beyond its design limits"
+      },
+      {
+        "id": "C",
+        "text": "a welcome increase in the life of the engine, because the combustion is more complete at high boost"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Overboost consequences."
+      }
+    ],
+    "explanation": {
+      "correct": "Excess boost raises cylinder pressures and temperatures beyond design limits, risking detonation and mechanical damage.",
+      "whyOthersAreWrong": {
+        "A": "The governor controls rpm, not manifold pressure; it cannot correct overboost.",
+        "C": "Overboost shortens engine life and can destroy the engine; it is never beneficial."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-196",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A two-speed supercharger drive allows the pilot (or automatic system) to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "run the impeller at engine speed while the aircraft is on the ground and stop it completely when the cruising altitude is reached"
+      },
+      {
+        "id": "B",
+        "text": "reverse the direction of rotation of the impeller in flight, in order to clear any induction icing that has formed in the system"
+      },
+      {
+        "id": "C",
+        "text": "select a higher impeller speed ratio at altitude to maintain boost, and a lower ratio at low altitude to save drive power"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Two-speed supercharger."
+      }
+    ],
+    "explanation": {
+      "correct": "Low blower at low altitude avoids wasting power and over-compressing; high blower at altitude restores the pressure ratio the thin air demands.",
+      "whyOthersAreWrong": {
+        "A": "The impeller is never stopped in normal operation; boost would be lost completely.",
+        "B": "Impellers cannot be reversed to clear ice."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-197",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In supercharging terminology, 'deck pressure' is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure of the exhaust gas at the inlet of the turbine, measured at the point where the gases enter the turbocharger"
+      },
+      {
+        "id": "B",
+        "text": "the atmospheric pressure acting on the flight deck (cockpit) instruments of the aircraft at the altitude being flown"
+      },
+      {
+        "id": "C",
+        "text": "the pressure of the air in the induction system at the point just upstream of the throttle (the compressor outlet deck)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Deck pressure definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Deck pressure is the compressor-delivered pressure available at the throttle; controllers may regulate deck pressure or manifold pressure depending on design.",
+      "whyOthersAreWrong": {
+        "A": "Turbine inlet pressure is an exhaust-side quantity with its own limits (and TIT for temperature).",
+        "B": "It is an induction-system pressure, not a cockpit pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-198",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Manifold pressure in a supercharged engine at take-off can be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "higher than the ambient atmospheric pressure, which a normally aspirated engine can never achieve"
+      },
+      {
+        "id": "B",
+        "text": "never higher than the ambient atmospheric pressure, under any circumstances or at any throttle setting"
+      },
+      {
+        "id": "C",
+        "text": "equal to the ambient atmospheric pressure whenever the throttle is opened, whatever the supercharger does"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Boost above ambient pressure."
+      }
+    ],
+    "explanation": {
+      "correct": "The compressor raises charge pressure above ambient — that is the essence of boost; a normally aspirated engine can never exceed ambient.",
+      "whyOthersAreWrong": {
+        "B": "Boost above ambient is precisely what supercharging achieves.",
+        "C": "With the throttle open and the compressor working, manifold pressure exceeds ambient by the boost amount."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-199",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The automatic boost controller of a turbocharger system regulates the waste gate using references that typically include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "compressor discharge (deck) pressure and/or manifold pressure, sometimes with differential or rate control to prevent overboost and bootstrapping"
+      },
+      {
+        "id": "B",
+        "text": "the position of the landing gear selector in the cockpit, so that boost is limited automatically whenever the gear is selected down for landing"
+      },
+      {
+        "id": "C",
+        "text": "the cylinder head temperature of the hottest cylinder alone, which the controller uses as its only reference for positioning the waste gate"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Boost controller references."
+      }
+    ],
+    "explanation": {
+      "correct": "Controllers sense the pressures they regulate and drive the waste gate actuator (often via engine oil pressure) to hold the selected boost.",
+      "whyOthersAreWrong": {
+        "B": "Gear position has no part in boost control.",
+        "C": "CHT is a limiting indication for the pilot, not the waste gate controller's reference."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-200",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turbocharger turbine inlet temperature (TIT) is limited mainly to protect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the turbine wheel and its housing from damage by excessive heat in the exhaust gas stream"
+      },
+      {
+        "id": "B",
+        "text": "the blades of the compressor from erosion by the dust contained in the induction air supply"
+      },
+      {
+        "id": "C",
+        "text": "the linkage of the waste gate from seizing up with the carbon deposits formed in the exhaust"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "TIT limit purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "The turbine lives in the full exhaust stream; its material temperature limit (shown as TIT or EGT) is a hard operating limit.",
+      "whyOthersAreWrong": {
+        "B": "Compressor erosion is a foreign-matter issue, not a TIT limit concern.",
+        "C": "The TIT limit exists for the turbine's metallurgy, not the waste gate linkage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-201",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A ground-boosted (sea-level) supercharged engine is one whose supercharger is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "provide pressurisation air for the cabin of the aircraft while it is being operated on the ground before take-off"
+      },
+      {
+        "id": "B",
+        "text": "maintain sea-level power only up to its critical altitude, without giving any extra power at sea level itself"
+      },
+      {
+        "id": "C",
+        "text": "increase the take-off and sea-level power above the normally aspirated value, with the boost limited at low altitude"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Ground boosting."
+      }
+    ],
+    "explanation": {
+      "correct": "Ground boosting raises low-altitude power (with throttling or limits to protect the engine); altitude boosting instead restores power with height.",
+      "whyOthersAreWrong": {
+        "A": "Cabin pressurisation is not a function of an engine supercharger on piston types.",
+        "B": "Maintaining rated power to altitude without extra sea-level power describes the altitude-boosted type."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-202",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the waste gate of a turbocharger sticks fully closed at low altitude, the danger is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "severe overboost of the engine, as all of the exhaust gas is driven through the turbine of the turbocharger"
+      },
+      {
+        "id": "B",
+        "text": "a complete loss of boost from the turbocharger at all altitudes, leaving the engine without any supercharging"
+      },
+      {
+        "id": "C",
+        "text": "cooling of the exhaust system to below its normal operating temperature, causing the turbine to seize in its housing"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Waste gate stuck closed."
+      }
+    ],
+    "explanation": {
+      "correct": "A closed waste gate forces maximum turbine work: at low altitude, where exhaust energy is plentiful, boost can run away beyond limits.",
+      "whyOthersAreWrong": {
+        "B": "A stuck-closed gate gives too much boost, not too little.",
+        "C": "Exhaust temperatures rise with overboost; cooling is not the issue."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-203",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the waste gate sticks fully open, the symptom will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an immediate failure of the engine from overspeed of the turbine, which is unloaded when the waste gate is fully open"
+      },
+      {
+        "id": "B",
+        "text": "a failure to develop rated boost — the engine behaving increasingly like a normally aspirated one as altitude increases"
+      },
+      {
+        "id": "C",
+        "text": "overboost of the engine during the take-off at sea level, because the exhaust gases escape too freely from the system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Waste gate stuck open."
+      }
+    ],
+    "explanation": {
+      "correct": "With exhaust bypassing the turbine, the compressor cannot build boost; power falls off with altitude like an unsupercharged engine.",
+      "whyOthersAreWrong": {
+        "A": "An open gate unloads the turbine; overspeed is not the result.",
+        "C": "An open waste gate reduces boost; overboost comes from a closed gate."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-204",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Supercharger impellers are driven at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "exactly crankshaft speed in all designs of supercharger, the impeller being mounted directly on the nose of the crankshaft"
+      },
+      {
+        "id": "B",
+        "text": "half of crankshaft speed, through the same reduction gearing that drives the camshaft at the rear of the engine crankcase"
+      },
+      {
+        "id": "C",
+        "text": "many times crankshaft speed (for example 6 to 10 times), through step-up gearing, to achieve the required pressure ratio"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Impeller drive speed."
+      }
+    ],
+    "explanation": {
+      "correct": "Centrifugal impellers need very high tip speeds to compress air, so the drive steps the speed up several times.",
+      "whyOthersAreWrong": {
+        "A": "Crankshaft speed alone gives negligible pressure rise in a centrifugal compressor.",
+        "B": "Half speed is the camshaft ratio; the impeller drive is a large step-up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-205",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Detonation risk in a supercharged engine is increased by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "reducing the boost at high altitude so that the manifold pressure falls toward the ambient pressure"
+      },
+      {
+        "id": "B",
+        "text": "fitting an intercooler to the system and using the correct grade of fuel in the engine at all times"
+      },
+      {
+        "id": "C",
+        "text": "high boost combined with a high charge temperature, a weak mixture and fuel of too low a grade"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Supercharging and detonation."
+      }
+    ],
+    "explanation": {
+      "correct": "Boost raises charge pressure and temperature; add a weak mixture or low octane and the end gas detonates — hence intercoolers, enrichment and fuel grade discipline.",
+      "whyOthersAreWrong": {
+        "A": "Reducing boost lowers cylinder pressure and detonation risk.",
+        "B": "An intercooler and correct fuel both increase the detonation margin."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-206",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a turbocharged engine, the throttle should be advanced slowly and smoothly on take-off mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the float of the carburettor needs time to settle after each movement of the throttle before the metering becomes accurate"
+      },
+      {
+        "id": "B",
+        "text": "the turbocharger takes time to spool up, and a rapid throttle movement can make the controller overshoot into overboost"
+      },
+      {
+        "id": "C",
+        "text": "the propeller governor cannot follow rapid changes of rpm, and would allow the engine to overspeed if the throttle is moved fast"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Smooth throttle use, turbocharged engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbo lag plus controller response means an abrupt full-throttle demand can overshoot the boost limit before the waste gate reacts.",
+      "whyOthersAreWrong": {
+        "A": "Turbocharged engines in this context are fuel-injected or pressure-carburetted; float settling is not the reason.",
+        "C": "The governor follows rpm readily; boost control is the limiting dynamic."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-207",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "System protection devices in a supercharging system may include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a fusible plug fitted in the crankcase of the engine, which melts and vents the boost pressure if the boost becomes excessive"
+      },
+      {
+        "id": "B",
+        "text": "a second throttle butterfly in the induction system that opens only in an emergency to relieve the pressure of the boost"
+      },
+      {
+        "id": "C",
+        "text": "a manifold pressure relief (pop-off) valve, and overboost protection in the controller, to guard against excessive boost"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Supercharger system protection."
+      }
+    ],
+    "explanation": {
+      "correct": "Relief valves and controller limits exist to cap boost if control fails — last-line protection for the engine.",
+      "whyOthersAreWrong": {
+        "A": "Crankcase fusible plugs are not part of supercharger protection.",
+        "B": "No emergency second throttle is fitted for boost protection."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-208",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.7",
+        "title": "Supercharging/Turbocharging"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a gear-driven supercharger, a turbocharger has the advantage that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it needs no control system of any kind, the boost regulating itself perfectly at all altitudes without a waste gate or controller"
+      },
+      {
+        "id": "B",
+        "text": "it uses exhaust energy that would otherwise be wasted, and its boost can be regulated to hold power to a higher critical altitude"
+      },
+      {
+        "id": "C",
+        "text": "it delivers its full boost instantly, with no lag at any engine speed, whenever the pilot opens the throttle of the engine suddenly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.7 Supercharging/Turbocharging",
+        "locator": "Appendix I, 16.7",
+        "note": "Turbocharger advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbocharging recovers waste energy and, with waste-gate control, holds rated boost higher than most gear-driven installations.",
+      "whyOthersAreWrong": {
+        "A": "Turbochargers need sophisticated waste-gate control — they are not control-free.",
+        "C": "Turbo lag is a well-known turbocharger trait; response is not instant."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

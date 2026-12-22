@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "EASA-M12-161",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Primary structure is defined as structure that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "carries only its own weight and aerodynamic loads in normal operation, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "contributes significantly to carrying flight, ground and pressure loads, whose failure could be catastrophic"
+   },
+   {
+    "id": "C",
+    "text": "can fail without any effect on the safety of the helicopter at all, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Structural classification: primary structure (ATA 51)."
+   }
+  ],
+  "explanation": {
+   "correct": "Primary structure is flight-critical; its integrity is protected by the damage-tolerance/fail-safe design and inspection programme.",
+   "whyOthersAreWrong": {
+    "A": "That describes secondary structure.",
+    "C": "Structure whose failure has no safety effect is tertiary structure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-162",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Secondary structure is structure that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "carries air and inertial loads but whose failure does not make flight unsafe by itself"
+   },
+   {
+    "id": "B",
+    "text": "forms the main load path between the rotor head and the landing gear, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "is not inspected at any point during the helicopter's service life, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Structural classification: secondary structure."
+   }
+  ],
+  "explanation": {
+   "correct": "Fairings and non-critical panels are secondary: they matter aerodynamically but a single failure is not catastrophic.",
+   "whyOthersAreWrong": {
+    "B": "The main load path is primary structure.",
+    "C": "Secondary structure is still inspected, at longer/less critical intervals."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-163",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fail-safe structure is designed so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "after failure of one element, the remaining structure carries the loads until the damage is found at an inspection"
+   },
+   {
+    "id": "B",
+    "text": "it can never fail during the declared service life of the aircraft, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "it relies on a single load path with a very large safety factor, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Fail-safe design concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-safe design uses multiple load paths and crack stoppers so a failure is survivable and detectable before it becomes critical.",
+   "whyOthersAreWrong": {
+    "B": "No concept guarantees zero failures; that claim describes none of them.",
+    "C": "A single load path is the safe-life approach, not fail-safe."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-164",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The safe-life concept requires that a component be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "inspected at intervals based on crack-growth calculations, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "repaired whenever a crack is found and returned to service indefinitely, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "retired at a declared life limit before fatigue failure is expected, without relying on inspections to find cracks"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Safe-life concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Safe-life parts (e.g. rotating components) are lifed conservatively and scrapped at the limit; in-service crack detection is not the basis of their safety.",
+   "whyOthersAreWrong": {
+    "A": "Interval-based crack management is damage tolerance.",
+    "B": "Cracked safe-life parts are not repaired for unlimited further use."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-165",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Damage-tolerance design assumes that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the structure is manufactured completely free of defects and stays that way, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "cracks or damage may exist or develop, and inspections are scheduled so they are found before residual strength falls below the required level"
+   },
+   {
+    "id": "C",
+    "text": "any crack found in service is acceptable provided the aircraft still flies, at all approved weights and altitudes, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Damage-tolerance concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Damage tolerance quantifies crack growth and sets inspection thresholds/intervals so damage is caught while the structure still carries limit load.",
+   "whyOthersAreWrong": {
+    "A": "Assuming a defect-free life is the (rejected) premise of pure safe-life thinking for airframes.",
+    "C": "Cracks have limits; beyond them repair is mandatory before flight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-166",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Zonal identification of a helicopter divides the airframe into:",
+  "options": [
+   {
+    "id": "A",
+    "text": "areas painted in different colours according to their structural class"
+   },
+   {
+    "id": "B",
+    "text": "sections owned by different maintenance departments in the hangar"
+   },
+   {
+    "id": "C",
+    "text": "numbered zones and sub-zones so that inspections and tasks can be located precisely"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Zonal identification system."
+   }
+  ],
+  "explanation": {
+   "correct": "The zone system (per ATA 100 style numbering) gives every inspection and access a standard location reference.",
+   "whyOthersAreWrong": {
+    "A": "Zones are identified by numbers/codes, not by paint colour.",
+    "B": "Zoning is a documentation system, not a departmental division."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-167",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Station identification (datum referencing) allows a point on the airframe to be located by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the name of the nearest access panel written on the skin, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "measured distances (stations) from a fixed datum along the fuselage, waterlines and buttock lines"
+   },
+   {
+    "id": "C",
+    "text": "counting frames forward from the tail cone joint, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Station/datum referencing."
+   }
+  ],
+  "explanation": {
+   "correct": "Fuselage stations, waterlines and buttock lines form the coordinate system used in drawings, repairs and weight-and-balance.",
+   "whyOthersAreWrong": {
+    "A": "Panel names do not give a measured location.",
+    "C": "Counting frames is not the standard reference system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-168",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hoop stress in a cylindrical pressure vessel (or boom section) acts:",
+  "options": [
+   {
+    "id": "A",
+    "text": "circumferentially around the section, and is twice the longitudinal stress for internal pressure"
+   },
+   {
+    "id": "B",
+    "text": "along the axis of the cylinder, equal to the circumferential stress, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "radially through the wall thickness as the dominant stress, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Hoop stress in cylinders."
+   }
+  ],
+  "explanation": {
+   "correct": "For a thin cylinder, hoop (circumferential) stress = pr/t, double the longitudinal pr/2t — which is why pressure vessels split lengthwise.",
+   "whyOthersAreWrong": {
+    "B": "Longitudinal stress is half the hoop stress, not equal.",
+    "C": "Through-thickness stress is small in thin-wall theory and not dominant."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-169",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The difference between stress and strain is that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "stress is load per unit area; strain is the resulting deformation per unit length"
+   },
+   {
+    "id": "B",
+    "text": "stress is measured in millimetres; strain is measured in newtons"
+   },
+   {
+    "id": "C",
+    "text": "stress applies only to tension and strain only to compression loads, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Stress and strain definitions."
+   }
+  ],
+  "explanation": {
+   "correct": "Stress (force/area) causes strain (proportional deformation); within the elastic limit they are related by Young's modulus.",
+   "whyOthersAreWrong": {
+    "B": "Stress is in pressure units (e.g. MPa), strain is dimensionless.",
+    "C": "Both apply to tension, compression, shear and torsion."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-170",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A member loaded in torsion experiences primarily:",
+  "options": [
+   {
+    "id": "A",
+    "text": "pure tensile stress along its longitudinal axis"
+   },
+   {
+    "id": "B",
+    "text": "uniform compressive stress over the whole section"
+   },
+   {
+    "id": "C",
+    "text": "shear stress distributed across its cross-section"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Torsion loading."
+   }
+  ],
+  "explanation": {
+   "correct": "Twisting a member generates shear stresses, greatest at the outer surface — the reason closed box sections are used for torsion.",
+   "whyOthersAreWrong": {
+    "A": "Axial tension comes from tensile loading, not twist.",
+    "B": "Compression is an axial load case, not torsion."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-171",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fatigue failure of a structural part is characterised by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "sudden overload fracture the first time the limit load is applied, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "crack initiation and growth under repeated (cyclic) loading at stresses below the static ultimate strength"
+   },
+   {
+    "id": "C",
+    "text": "gradual uniform thinning of the part by corrosion in service, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Fatigue mechanism."
+   }
+  ],
+  "explanation": {
+   "correct": "Cyclic stress at stress concentrations grows a crack cycle by cycle until the remaining section fails suddenly — often at ordinary service loads.",
+   "whyOthersAreWrong": {
+    "A": "First-application overload fracture is a static strength failure.",
+    "C": "Uniform thinning is corrosion wastage, a different mechanism."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-172",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Drains and ventilation provisions in airframe structure are necessary to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "allow fuel vapour to escape from the cabin in normal flight"
+   },
+   {
+    "id": "B",
+    "text": "cool the structure by passing ram air through the frames"
+   },
+   {
+    "id": "C",
+    "text": "prevent trapped moisture accumulating, which would cause hidden corrosion"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Drains and ventilation in structure."
+   }
+  ],
+  "explanation": {
+   "correct": "Low-point drains and vent paths stop water pooling inside closed structure; blocked drains are a classic corrosion precursor.",
+   "whyOthersAreWrong": {
+    "A": "Fuel vapour is managed by the fuel system venting, not structure drains.",
+    "B": "Ram-air cooling of frames is not a design function of drains."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-173",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Lightning strike protection of a composite-skinned helicopter requires:",
+  "options": [
+   {
+    "id": "A",
+    "text": "insulating the skin completely so lightning cannot attach to it, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "a conductive path (metallic mesh/foil in the skin and bonding) to carry strike current safely to an exit point"
+   },
+   {
+    "id": "C",
+    "text": "painting the airframe with a thicker coat of polyurethane paint, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Lightning protection of composite structure."
+   }
+  ],
+  "explanation": {
+   "correct": "Non-conductive composites need an embedded conductive layer and bonding so the strike current spreads and exits without exploding the laminate.",
+   "whyOthersAreWrong": {
+    "A": "Lightning attaches regardless; the design must conduct it safely.",
+    "C": "Paint thickness provides no lightning protection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-174",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Electrical bonding of structure and components is required to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "keep all parts at the same electrical potential, preventing sparks, static discharge damage and lightning concentration"
+   },
+   {
+    "id": "B",
+    "text": "increase the structural strength of riveted joints in the airframe, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "provide the return path for all flight-deck lighting circuits only, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Bonding purposes."
+   }
+  ],
+  "explanation": {
+   "correct": "Bonding jumpers and conductive paths equalise potentials for lightning, static and fault currents, and protect against fuel-vapour ignition by sparks.",
+   "whyOthersAreWrong": {
+    "B": "Bonding straps are not structural reinforcements.",
+    "C": "Bonding serves the whole aircraft, not one circuit group."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-175",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Provisions for system installation in the structure (e.g. separated cable looms, pipe runs) are designed to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "protect systems from chafing and heat and prevent one failure (fire, burst pipe) damaging a redundant system"
+   },
+   {
+    "id": "B",
+    "text": "make the structure lighter by removing all brackets and clamps, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "allow systems to be installed without any clamping or support, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "System installation provisions."
+   }
+  ],
+  "explanation": {
+   "correct": "Segregation, clamping and shielding in the design keep redundant systems independent and protect runs from the environment.",
+   "whyOthersAreWrong": {
+    "B": "Brackets and clamps are essential parts of the installation design.",
+    "C": "Unsupported runs would chafe and fail; clamping is mandatory."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-176",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A structural repair must restore the original:",
+  "options": [
+   {
+    "id": "A",
+    "text": "appearance only, provided the surface is smooth to the touch"
+   },
+   {
+    "id": "B",
+    "text": "weight exactly, even if that requires weaker substitute material"
+   },
+   {
+    "id": "C",
+    "text": "strength, stiffness and aerodynamic contour, using approved repair data"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Structural repair requirements."
+   }
+  ],
+  "explanation": {
+   "correct": "Repairs are engineered to return the load path to full capability; unapproved 'cosmetic' repairs over primary structure are prohibited.",
+   "whyOthersAreWrong": {
+    "A": "Appearance without strength restoration is not a repair.",
+    "B": "Weaker material is never an acceptable substitute to save weight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-177",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Stress concentration is most severe at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the middle of a long uniform beam under pure bending load, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "sharp internal corners, abrupt section changes and fastener holes"
+   },
+   {
+    "id": "C",
+    "text": "large flat panels with generous radii at all their edges"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Stress concentration."
+   }
+  ],
+  "explanation": {
+   "correct": "Geometric discontinuities multiply local stress — the reason for generous radii, smooth transitions and careful hole drilling in fatigue-critical parts.",
+   "whyOthersAreWrong": {
+    "A": "A uniform beam has a smooth, predictable stress distribution.",
+    "C": "Generous radii reduce, not raise, stress concentration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-178",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bending of a beam places its outer fibres in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "uniform tension across the whole cross-section of the beam, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "pure shear at every point of the cross-section equally, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "tension on one side and compression on the other, with a neutral axis between"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Bending stress distribution."
+   }
+  ],
+  "explanation": {
+   "correct": "Bending stress varies linearly through the depth: maximum tension and compression at the surfaces, zero at the neutral axis.",
+   "whyOthersAreWrong": {
+    "A": "Uniform tension describes an axial tensile load, not bending.",
+    "B": "Shear in bending peaks at the neutral axis and is not the outer-fibre stress."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-179",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Shear stress in a thin skin panel is usually carried together with stiffeners because the skin alone would:",
+  "options": [
+   {
+    "id": "A",
+    "text": "melt under the frictional heat generated by the shear flow, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "buckle at low load; the stiffened panel carries shear far more effectively"
+   },
+   {
+    "id": "C",
+    "text": "stretch permanently as soon as any shear is applied to it, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Shear in stiffened panels."
+   }
+  ],
+  "explanation": {
+   "correct": "Thin skins buckle early in shear/compression; stringers and frames stabilise them so the panel works to its material capability (tension-field or stiffened-panel action).",
+   "whyOthersAreWrong": {
+    "A": "Frictional melting is not a structural design consideration.",
+    "C": "Elastic shear deformation is normal and recoverable, not permanent stretch."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-180",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(a)",
+    "title": "Airframe Structures — General Concept"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The airworthiness requirement behind structural strength standards is that the structure must withstand:",
+  "options": [
+   {
+    "id": "A",
+    "text": "limit loads without detrimental permanent deformation and ultimate loads without failure for the specified time"
+   },
+   {
+    "id": "B",
+    "text": "any load the pilot can apply, without any deformation at all, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "ultimate load indefinitely, repeated for the life of the aircraft, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(a) Airframe Structures — General Concept",
+    "locator": "Appendix I, 12.5(a)",
+    "note": "Structural strength requirements (limit/ultimate)."
+   }
+  ],
+  "explanation": {
+   "correct": "Certification requires limit load (maximum expected in service) with no harmful permanent set, and ultimate (limit × 1.5) held without collapse.",
+   "whyOthersAreWrong": {
+    "B": "Some elastic deformation is inherent and allowed.",
+    "C": "Ultimate is a short-duration proof case, not a life-long repeated load."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:2",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-181",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a stressed-skin (semi-monocoque) fuselage, the skin:",
+  "options": [
+   {
+    "id": "A",
+    "text": "carries a significant share of the bending, shear and torsion loads together with the frames and stringers"
+   },
+   {
+    "id": "B",
+    "text": "is only a weather cover; all loads are carried by an internal truss, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "carries only pressurisation loads and no flight loads at all, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Stressed-skin construction."
+   }
+  ],
+  "explanation": {
+   "correct": "Semi-monocoque structure shares loads between skin and stiffeners, giving an efficient, damage-tolerant shell.",
+   "whyOthersAreWrong": {
+    "B": "An internal truss carrying everything describes a truss (Pratt/Warren) structure with fabric covering.",
+    "C": "The skin also carries flight loads in a stressed-skin design."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-182",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Formers and frames in a fuselage primarily:",
+  "options": [
+   {
+    "id": "A",
+    "text": "provide the main longitudinal bending strength of the fuselage, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "carry the engine and gearbox loads into the tail boom, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "maintain the cross-sectional shape and support the skin and stringers against buckling"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Frames/formers function."
+   }
+  ],
+  "explanation": {
+   "correct": "Frames hold the shape, redistribute concentrated loads and stabilise the skin/stringer shell transversely.",
+   "whyOthersAreWrong": {
+    "A": "Longitudinal bending is carried mainly by longerons/stringers and skin.",
+    "B": "Drive loads enter through dedicated deck/fitting structure, not ordinary formers."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-183",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Longerons differ from stringers in that longerons are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "transverse members fitted at each fuselage station, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "heavier longitudinal members at main load points, where stringers are lighter and more numerous"
+   },
+   {
+    "id": "C",
+    "text": "diagonal members forming the truss sides of the fuselage, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Longerons versus stringers."
+   }
+  ],
+  "explanation": {
+   "correct": "Longerons are the principal longitudinal beams (e.g. at floor and roof lines); stringers are the lighter, closely spaced skin stiffeners.",
+   "whyOthersAreWrong": {
+    "A": "Transverse members are frames/formers.",
+    "C": "Diagonal truss members belong to truss-type construction."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-184",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A bulkhead differs from an ordinary frame in that it:",
+  "options": [
+   {
+    "id": "A",
+    "text": "is made of fabric stretched over a wire frame former, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "runs longitudinally along the floor of the fuselage, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "is a major transverse member that closes a section or carries concentrated loads (and may seal a compartment)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Bulkhead function."
+   }
+  ],
+  "explanation": {
+   "correct": "Bulkheads react major loads — engine deck, pressure or crash bulkheads — and close off structural bays.",
+   "whyOthersAreWrong": {
+    "A": "Fabric formers are not bulkheads.",
+    "B": "A longitudinal floor member is a longeron/beam, not a bulkhead."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-185",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Doublers are fitted to structure in order to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "join two skins together along a production break line, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "reinforce a local area, e.g. around cut-outs, repairs or concentrated load introductions"
+   },
+   {
+    "id": "C",
+    "text": "seal the edges of access panels against water ingress, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Doubler purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "A doubler adds local thickness/strength where loads concentrate or material was removed, restoring the load path.",
+   "whyOthersAreWrong": {
+    "A": "Production joints use splices/straps designed for the joint.",
+    "C": "Sealing is done with sealant/fillets, not by the doubler itself."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-186",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Floor structure in a helicopter cabin must be designed for:",
+  "options": [
+   {
+    "id": "A",
+    "text": "occupant/cargo loads including crash (emergency landing) inertia loads and seat attachment strength"
+   },
+   {
+    "id": "B",
+    "text": "only the static weight of passengers standing in the cabin, in all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": " aerodynamic suction loads from the rotor downwash in the hover, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Floor structure design loads."
+   }
+  ],
+  "explanation": {
+   "correct": "Floors and seat rails are part of the crashworthiness case: they must keep seats and cargo restrained under emergency-landing accelerations.",
+   "whyOthersAreWrong": {
+    "B": "Static standing weight is a small part of the design case.",
+    "C": "Downwash suction is not a floor design load."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-187",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine mounts for a helicopter powerplant must:",
+  "options": [
+   {
+    "id": "A",
+    "text": "carry engine weight, torque and gyroscopic/inertia loads while allowing for thermal expansion and vibration isolation"
+   },
+   {
+    "id": "B",
+    "text": "rigidly weld the engine to the deck so no movement is possible, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "support the engine only against its own weight at rest, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Engine mount requirements."
+   }
+  ],
+  "explanation": {
+   "correct": "Mounts react the full flight load spectrum, incorporate isolation, and keep alignment within limits as the installation heats and flexes.",
+   "whyOthersAreWrong": {
+    "B": "A rigid weld would transmit vibration and thermal stress destructively.",
+    "C": "Flight and torque loads far exceed static weight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-188",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A firewall between the engine compartment and the rest of the airframe must be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "made of the same light alloy as the surrounding skin panels, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "fitted with large ventilation holes to cool the engine bay, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "fireproof (able to withstand a standard flame for the specified time) and sealed against flame/fluid passage"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Firewall requirements."
+   }
+  ],
+  "explanation": {
+   "correct": "Firewalls (stainless steel/titanium typically) contain an engine fire for the certificated period so it cannot spread to fuel or occupants.",
+   "whyOthersAreWrong": {
+    "A": "Light alloy melts too quickly to serve as a firewall.",
+    "B": "Ventilation openings would defeat the firewall's purpose."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-189",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Riveting as a structural assembly method is checked after installation by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "torque-testing each rivet with a calibrated torque wrench, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "inspecting head formation and dimensions (shop head diameter/height) and freedom from defects such as cracks or tilted heads"
+   },
+   {
+    "id": "C",
+    "text": "measuring the electrical resistance across each riveted joint, throughout the normal flight envelope, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Riveting quality checks."
+   }
+  ],
+  "explanation": {
+   "correct": "A correctly driven rivet has a formed head of specified size (about 1.5d diameter, 0.5d height) with no cracks, gaps or damage to the parent material.",
+   "whyOthersAreWrong": {
+    "A": "Rivets are not torqued; that applies to threaded fasteners.",
+    "C": "Resistance measurement is not a rivet acceptance check."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-190",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bonding (adhesive) as a structural joining method requires strict control of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the torque applied to the clamps holding the joint together, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the colour of the adhesive to match the surrounding paint, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "surface preparation, adhesive mixing/cure conditions and environmental limits during the cure"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Adhesive bonding controls."
+   }
+  ],
+  "explanation": {
+   "correct": "Bond strength depends entirely on prepared surfaces and a correct cure cycle; contamination or wrong temperature/humidity ruins the joint invisibly.",
+   "whyOthersAreWrong": {
+    "A": "Clamps only hold position; clamp torque does not make the bond.",
+    "B": "Adhesive colour is not a strength parameter."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-191",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Chromating (conversion coating) of aluminium structure provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a hard wear-resistant surface for moving parts in contact, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "a corrosion-resistant surface layer that also forms a good paint key"
+   },
+   {
+    "id": "C",
+    "text": "an electrical insulation layer several millimetres thick"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Chromate conversion coating."
+   }
+  ],
+  "explanation": {
+   "correct": "Chemical conversion coatings protect aluminium from corrosion and promote paint adhesion; they are thin films, not wear surfaces.",
+   "whyOthersAreWrong": {
+    "A": "Hard wear resistance is the role of anodising (hard) or plating on wear parts.",
+    "C": "The film is microns thick and slightly conductive, not thick insulation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-192",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Anodising aluminium produces:",
+  "options": [
+   {
+    "id": "A",
+    "text": "an artificially thickened aluminium-oxide layer that resists corrosion and can be dyed/sealed"
+   },
+   {
+    "id": "B",
+    "text": "a coating of pure metallic aluminium sprayed onto the surface, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "a rubber-like coating that makes the part flexible in service, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Anodising process."
+   }
+  ],
+  "explanation": {
+   "correct": "Anodising grows a controlled oxide film electrochemically; sealing it gives durable corrosion protection for airframe parts.",
+   "whyOthersAreWrong": {
+    "B": "Sprayed metal is metal spraying, a different process.",
+    "C": "The oxide is hard and brittle, not rubber-like."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-193",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Surface cleaning of structure before inspection or painting must avoid:",
+  "options": [
+   {
+    "id": "A",
+    "text": "methods or chemicals that damage the protective coating or the material itself (e.g. steel wool on aluminium, caustic cleaners on composites)"
+   },
+   {
+    "id": "B",
+    "text": "using clean water to rinse detergent from the surface, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "removing loose paint and corrosion products from the area, whenever the system is in operation, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Surface cleaning precautions."
+   }
+  ],
+  "explanation": {
+   "correct": "Wrong cleaning media embed dissimilar metal or attack coatings and composites, creating the corrosion the cleaning was meant to prevent.",
+   "whyOthersAreWrong": {
+    "B": "Clean-water rinsing is correct practice.",
+    "C": "Removing loose paint/corrosion is the purpose of the task."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-194",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Airframe symmetry checks are carried out to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "confirm that the paint scheme is identical on both sides of the fuselage, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "check that both main wheels carry equal weight on the scales, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "verify that the airframe has not been distorted (e.g. after a heavy landing or repair) by comparing measurements against datum references"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Symmetry/alignment checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Tram/symmetry measurements against rigging references reveal twist or displacement of the structure that would affect flight characteristics.",
+   "whyOthersAreWrong": {
+    "A": "Paint symmetry is cosmetic.",
+    "B": "Equal wheel loads relate to weighing/CG, not structural symmetry."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-195",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pylon and transmission deck attachments are critical because they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "carry only the weight of the cowling panels attached to them, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "introduce the concentrated rotor lift and drive loads into the fuselage structure"
+   },
+   {
+    "id": "C",
+    "text": "are designed to fail first in a crash to protect the cabin, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Pylon attachment loads."
+   }
+  ],
+  "explanation": {
+   "correct": "The deck fittings are primary structure reacting the entire rotor thrust and torque into the airframe.",
+   "whyOthersAreWrong": {
+    "A": "Cowling weight is trivial beside rotor loads.",
+    "C": "They are designed to full strength, not as sacrificial fuses."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-196",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Seat installation in a helicopter must ensure that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "seats can slide freely on their rails without any locking device, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "seat legs rest on the cabin floor skin without reinforcement below, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "seats are attached to structure capable of the crash loads and, where required, are energy-absorbing (stroking) to protect occupants"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Seat installation requirements."
+   }
+  ],
+  "explanation": {
+   "correct": "Crashworthy seats lock positively to reinforced rails and may stroke downward absorbing energy in a vertical impact.",
+   "whyOthersAreWrong": {
+    "A": "Unlatched sliding seats would be lethal in a crash.",
+    "B": "Seat loads must go into reinforced structure, not bare skin."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-197",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Helicopter doors require safety devices such that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "doors are permanently sealed shut once the aircraft is in service, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "doors cannot open inadvertently in flight, emergency jettison (where fitted) works as designed, and warnings show unlatched doors"
+   },
+   {
+    "id": "C",
+    "text": "door hinges are lubricated with engine oil at each daily check, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Door mechanisms and safety."
+   }
+  ],
+  "explanation": {
+   "correct": "Latching integrity, placarded jettison systems and door-warning switches are part of the type design; rigging of latches is a scheduled check.",
+   "whyOthersAreWrong": {
+    "A": "Doors must open normally on the ground and jettison in emergency where fitted.",
+    "C": "Hinge lubrication uses the specified lubricant, not engine oil by default."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-198",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Windscreen and window construction on helicopters commonly uses:",
+  "options": [
+   {
+    "id": "A",
+    "text": "stretched acrylic or laminated/polycarbonate transparencies, with bird-strike and visibility requirements for the flight deck panels"
+   },
+   {
+    "id": "B",
+    "text": "ordinary annealed plate glass as used in buildings, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "opaque composite panels with small glass vision slits, whenever the system is in operation, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Transparency materials."
+   }
+  ],
+  "explanation": {
+   "correct": "Aircraft transparencies use plastics (acrylic/polycarbonate, sometimes laminated) for low weight and impact behaviour; building glass is brittle and heavy.",
+   "whyOthersAreWrong": {
+    "B": "Annealed building glass is unsafe and not used.",
+    "C": "Flight-deck panels must give full external visibility."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-199",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel storage in the airframe structure (integral or bladder tanks in the fuselage) requires:",
+  "options": [
+   {
+    "id": "A",
+    "text": "structure sealed/protected against fuel, with venting, drainage and crash-resistant design provisions"
+   },
+   {
+    "id": "B",
+    "text": "the fuel to be carried in unlined bare aluminium bays of the fuselage, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "all electrical wiring to be routed through the tank bays for protection, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Structural fuel storage provisions."
+   }
+  ],
+  "explanation": {
+   "correct": "Tanks (often crash-resistant bladders in the fuselage floor structure) need sealing, venting and protection; the surrounding structure is designed for the fuel loads and crash case.",
+   "whyOthersAreWrong": {
+    "B": "Bare unlined bays would leak and corrode; tanks are lined/sealed systems.",
+    "C": "Wiring is kept out of tank bays or specially protected, never routed through for convenience."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-200",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.5(b)",
+    "title": "Airframe Structures — Construction Methods"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Anti-corrosive protection of structure includes, besides coatings:",
+  "options": [
+   {
+    "id": "A",
+    "text": "painting over active corrosion to seal it away from the air, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "washing the airframe with salt water to neutralise acids, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "drainage, ventilation, sealing of faying surfaces and dissimilar-metal insulation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.5(b) Airframe Structures — Construction Methods",
+    "locator": "Appendix I, 12.5(b)",
+    "note": "Corrosion protection measures."
+   }
+  ],
+  "explanation": {
+   "correct": "Design and maintenance prevent the electrolyte path: sealed joints, insulated dissimilar metals, clear drains and intact coatings.",
+   "whyOthersAreWrong": {
+    "A": "Painting over active corrosion traps it and lets it continue.",
+    "B": "Salt water is itself a powerful corrosion agent."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

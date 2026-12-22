@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "EASA-M16-265",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before starting an engine after maintenance that disturbed the fuel or ignition systems, the mechanic must first:",
+    "options": [
+      {
+        "id": "A",
+        "text": "confirm the work is complete and documented, all tools and blanks accounted for, and carry out the manufacturer's pre-start checks, including leak and functional checks as applicable"
+      },
+      {
+        "id": "B",
+        "text": "sign the release to service for the aircraft without any ground run being made, provided that the components changed were new parts supplied by the manufacturer of the engine"
+      },
+      {
+        "id": "C",
+        "text": "start the engine immediately at full throttle to prove that it works, before any of the paperwork or the panel refitting for the job is completed by the maintenance team"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Post-maintenance start discipline."
+      }
+    ],
+    "explanation": {
+      "correct": "Post-maintenance starts follow a disciplined sequence: completion, FOD/tool control, and checks before and during a controlled ground run.",
+      "whyOthersAreWrong": {
+        "B": "Release follows satisfactory ground runs and checks, never precedes them.",
+        "C": "A full-throttle first start after intrusive work risks damage and injury and proves nothing safely."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-266",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a ground run-up, the magneto check shows a drop within limits on the left magneto but the engine runs very roughly with a large drop on the right magneto. The correct conclusion is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the right magneto system has a defect (such as a fouled or failed plug, a points fault or a timing fault) that must be diagnosed and rectified before flight, regardless of the performance on both magnetos"
+      },
+      {
+        "id": "B",
+        "text": "the roughness on one magneto is acceptable and normal, provided the engine runs smoothly when both magnetos are selected on together, and the aircraft may be released for flight as it stands"
+      },
+      {
+        "id": "C",
+        "text": "the propeller must be removed and changed before any further diagnosis of the ignition system is attempted, since rough running on one magneto always indicates a defect of the propeller"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Combined diagnosis: magneto check fault."
+      }
+    ],
+    "explanation": {
+      "correct": "Single-magneto roughness beyond limits means one ignition system cannot sustain proper combustion on all cylinders — a no-go defect even though both-magneto running masks it.",
+      "whyOthersAreWrong": {
+        "B": "Smooth running on both magnetos does not excuse an out-of-limits single-magneto check.",
+        "C": "Nothing in these symptoms implicates the propeller; diagnosis starts with plugs, leads, points and timing of the right system."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-267",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A differential compression test is performed with the piston at top dead centre of the compression stroke, 80 psi applied, because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the test can only be made to work if the piston is at bottom dead centre with both of its valves held open, so that the air can enter the cylinder freely from the test equipment supply"
+      },
+      {
+        "id": "B",
+        "text": "80 psi is exactly the pressure that the cylinder of the engine sees at full take-off power, so the test reproduces the loads of flight on the piston, the rings and the valves of the cylinder"
+      },
+      {
+        "id": "C",
+        "text": "at TDC both valves are closed and the piston is in the test position; the gauge reading (for example 62/80) quantifies the leakage past the rings and valves against the manufacturer's limits"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Differential compression test method."
+      }
+    ],
+    "explanation": {
+      "correct": "The test measures leakage from a sealed cylinder at TDC; listening at exhaust, intake and breather localises the leak path, and the reading is judged against the manufacturer's data.",
+      "whyOthersAreWrong": {
+        "A": "At BDC with valves open the air would escape freely and no meaningful reading could be taken.",
+        "B": "80 psi is a test reference pressure, far below firing pressures at power."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-268",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a differential compression test, air is heard clearly at the exhaust pipe. This localises the leakage to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust valve of that cylinder, which is burnt, warped or not seating correctly on its seat"
+      },
+      {
+        "id": "B",
+        "text": "the piston rings of that cylinder, which are worn and allowing the air to pass into the crankcase"
+      },
+      {
+        "id": "C",
+        "text": "the intake valve of that cylinder, which is leaking and allowing air back into the induction system"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Compression test: leak localisation at exhaust."
+      }
+    ],
+    "explanation": {
+      "correct": "Air escaping through the exhaust can only pass the exhaust valve; ring leakage is heard at the breather/oil filler and intake valve leakage at the intake.",
+      "whyOthersAreWrong": {
+        "B": "Ring leakage vents into the crankcase and is heard at the breather, not the exhaust.",
+        "C": "Intake valve leakage is heard at the induction intake, not the exhaust pipe."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-269",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the same test, air hissing at the crankcase breather/oil filler indicates leakage past:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the piston rings of the cylinder under test (or a cracked piston), the air passing into the crankcase"
+      },
+      {
+        "id": "B",
+        "text": "the head gasket of the cylinder, the air escaping into the passages between the cooling fins of the head"
+      },
+      {
+        "id": "C",
+        "text": "the guide seals of the exhaust valve, the air travelling down the guide and into the rocker compartment"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Compression test: leak localisation at breather."
+      }
+    ],
+    "explanation": {
+      "correct": "The crankcase communicates with the cylinder only past the rings/piston, so breather hiss means ring sealing is the leak path.",
+      "whyOthersAreWrong": {
+        "B": "A head gasket leak on an air-cooled cylinder shows externally at the head/barrel joint, not via the breather.",
+        "C": "Valve guide leakage would appear at the ports, not pressurise the crankcase audibly at the breather."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-270",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static (full-throttle) rpm on a fixed-pitch installation is significantly below the manufacturer's expected range, with a normal magneto check and correct mixture. The combination of checks most likely to find the cause is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "verify that the throttle rigging reaches the full-open stop, check for induction restriction and exhaust blockage, then assess engine health by compression test — eliminating causes systematically from rigging to engine condition"
+      },
+      {
+        "id": "B",
+        "text": "replace both of the magnetos first, before any other checks are made, since defective magnetos are statistically the most common cause of low static rpm in engines of this type and age"
+      },
+      {
+        "id": "C",
+        "text": "increase the idle rpm adjustment of the carburettor steadily until the static rpm at full throttle matches the figure in the manual, and then lock the adjustment in that position"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Diagnosis: low static rpm."
+      }
+    ],
+    "explanation": {
+      "correct": "Low static rpm is a power shortfall: confirm the engine is actually being given full throttle and free breathing before condemning internal condition via compression testing.",
+      "whyOthersAreWrong": {
+        "B": "Magnetos already checked normal in the magneto check; replacing them ignores the evidence.",
+        "C": "Idle adjustment does not change full-throttle power and would falsify the idle setting."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-271",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After start on a cold morning, oil pressure has not risen within the time specified by the manufacturer. The correct action is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "shut the engine down and investigate the cause; continued running without oil pressure will destroy the bearings of the engine in a short time"
+      },
+      {
+        "id": "B",
+        "text": "continue to run the engine at idle for at least ten minutes, to allow the oil in the sump to warm up until the pressure rises by itself"
+      },
+      {
+        "id": "C",
+        "text": "increase the rpm of the engine to its maximum value, in order to force the oil pump to prime itself and deliver pressure to the bearings"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "No oil pressure after start."
+      }
+    ],
+    "explanation": {
+      "correct": "No indicated oil pressure within the specified time (typically about 30 seconds, longer in extreme cold per the manual) means stop: bearings survive only seconds-to-minutes without pressure.",
+      "whyOthersAreWrong": {
+        "B": "Idling on without pressure does the same damage more slowly; warming up is not the issue.",
+        "C": "Raising rpm without oil pressure accelerates the destruction."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-272",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A flooded engine (over-primed) is recognised during starting by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fuel dripping from the induction or cowling drains and a smell of fuel, the engine failing to fire or firing only weakly and irregularly"
+      },
+      {
+        "id": "B",
+        "text": "an immediate rise of the oil pressure indication above its red line as soon as the starter motor begins to turn the engine over for starting"
+      },
+      {
+        "id": "C",
+        "text": "the starter motor turning the engine over at an unusually high speed with no resistance, because the cylinders are full of fuel vapour"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Recognising a flooded engine."
+      }
+    ],
+    "explanation": {
+      "correct": "Excess prime fuel pools and drains out — the classic flooded sign; the clearing procedure (mixture ICO, throttle open, crank) follows from this diagnosis.",
+      "whyOthersAreWrong": {
+        "B": "Oil pressure behaviour is unrelated to flooding.",
+        "C": "Cranking speed does not characteristically change with flooding."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-273",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When hand-turning a propeller for a compression test or for timing, the safety rule is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "treat the engine as live at all times — switches confirmed off, mixture at idle cut-off, throttle closed — and still handle the propeller as if it could fire, standing clear of its arc"
+      },
+      {
+        "id": "B",
+        "text": "only the person who is turning the propeller needs to know the positions of the switches and controls; other personnel in the area do not need to be informed of the work being done"
+      },
+      {
+        "id": "C",
+        "text": "once the switches have been selected off the propeller is completely safe, and may be leaned on and pushed against with the full weight of the body without any further precaution"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Propeller handling safety."
+      }
+    ],
+    "explanation": {
+      "correct": "A broken P-lead can make a 'switched-off' magneto live; disciplined handling assumes a blade could kick whenever it is moved.",
+      "whyOthersAreWrong": {
+        "B": "Everyone in the area must know the engine state; communication is part of the procedure.",
+        "C": "Switches OFF is not a guarantee — that is exactly why the propeller is always treated as live."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-274",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a ground run, cylinder head temperature rises rapidly toward the limit while oil temperature stays normal. The most probable group of causes is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a failed oil pump in the engine, since the cylinder head temperature is controlled directly and solely by the flow of oil through the cylinder heads of the engine"
+      },
+      {
+        "id": "B",
+        "text": "cooling airflow problems — cowl flap misconfiguration, baffle defects, or prolonged running at high power with low airflow — rather than a failure of the lubrication system"
+      },
+      {
+        "id": "C",
+        "text": "an over-lean mixture set for idling only, which is overheating the cylinders even though the power being produced by the engine on the ground is very small indeed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Diagnosis: rapid CHT rise on ground run."
+      }
+    ],
+    "explanation": {
+      "correct": "CHT is governed by cooling air and power; normal oil temperature argues against a lubrication cause and points to the cooling path and run conditions.",
+      "whyOthersAreWrong": {
+        "A": "Oil flow contributes to cooling but a failed pump would show in oil pressure/temperature first and seize the engine, not selectively overheat heads.",
+        "C": "Idle mixture cannot drive CHT to the limit rapidly under ground-run power."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-275",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of cycling the propeller control several times during run-up (constant-speed propeller) is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "check the drop of rpm on each magneto at different angles of the propeller blades, as required by the run-up procedure of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "confirm that the governor and the pitch-change mechanism work correctly, and circulate warm oil into the hub so that the pitch response is correct"
+      },
+      {
+        "id": "C",
+        "text": "wear in the blades of a new propeller before its first flight, so that the surfaces of the blades reach their final finish in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Propeller cycling check."
+      }
+    ],
+    "explanation": {
+      "correct": "Cycling exercises the governor/hub and replaces cold, sluggish hub oil with warm engine oil — verified by the rpm response to each cycle.",
+      "whyOthersAreWrong": {
+        "A": "Magneto checks are made at a set rpm in fine pitch, not during cycling.",
+        "C": "Blades are not 'worn in' by cycling; the check is functional."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-276",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ground running an engine for a power check must be done:",
+    "options": [
+      {
+        "id": "A",
+        "text": "inside the hangar with the doors closed, in order to keep the noise of the run inside the building and to prevent the wind from affecting the readings of the instruments during the check"
+      },
+      {
+        "id": "B",
+        "text": "with the personnel assisting in the run standing in line with the arc of the propeller, so that they can observe the front of the engine and the propeller closely while the run is in progress"
+      },
+      {
+        "id": "C",
+        "text": "with the aircraft headed into wind, wheels chocked, brakes held (and the aircraft tied down if the manual requires it), the area behind clear, and all parameters monitored against the manufacturer's limits"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Ground run safety and setup."
+      }
+    ],
+    "explanation": {
+      "correct": "Power runs demand a secured aircraft, cooling airflow, exhaust/FOD clearance and nobody in the propeller plane — per the manufacturer's ground-running instructions.",
+      "whyOthersAreWrong": {
+        "A": "Running at power in a closed hangar risks CO poisoning, fire and loss of control of the aircraft.",
+        "B": "The propeller arc plane is the most dangerous place to stand; observers stay clear."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-277",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine trend-monitoring programme compares successive records of parameters such as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "oil consumption, compression test results, filter debris, CHT/EGT behaviour and power checks, to detect deterioration before it becomes a failure"
+      },
+      {
+        "id": "B",
+        "text": "the opinions of the pilots who fly the aircraft about which of its engines 'feels' the stronger, recorded in the technical log after each flight made"
+      },
+      {
+        "id": "C",
+        "text": "the colour of the paint of the engine cowling over the seasons of the year, recorded photographically at each scheduled inspection of the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Trend monitoring."
+      }
+    ],
+    "explanation": {
+      "correct": "Trend data turns isolated readings into a deterioration picture — rising oil use plus falling compressions plus metal in the filter tells a story no single check can.",
+      "whyOthersAreWrong": {
+        "B": "Subjective feel is not monitoring data; recorded measurements are.",
+        "C": "Paint colour is not an engine health parameter."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-278",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When interpreting a ground-run power check, the mechanic must correct expectations for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the ambient temperature and pressure of the day (the air density), since a normally aspirated engine cannot produce sea-level standard power on a hot day or at a high aerodrome"
+      },
+      {
+        "id": "B",
+        "text": "the colour of the paint of the aircraft and its age in years since manufacture, both of which are recorded in the correction tables given in the maintenance manual for the type"
+      },
+      {
+        "id": "C",
+        "text": "the number of passengers that were carried in the aircraft on its previous flight, which affects the weight at which the ground run has to be carried out for the check to be valid"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Correcting power checks for conditions."
+      }
+    ],
+    "explanation": {
+      "correct": "Static rpm/MAP expectations vary with density: judging a healthy engine against standard-day figures on a hot day condemns it wrongly.",
+      "whyOthersAreWrong": {
+        "B": "Paint colour and aircraft age do not enter the power correction.",
+        "C": "Previous passenger load has no bearing on a ground power check."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-279",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a ground run for a reported 'rough idle', idle rpm is correct but the engine shakes and one cylinder's EGT is far below the others at idle only, smoothing out at cruise. The best combined interpretation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "that cylinder is not contributing at idle — most likely its idle fuel path (nozzle or idle distribution) or its ignition at low speed — while at cruise the main metering supplies it adequately"
+      },
+      {
+        "id": "B",
+        "text": "the engine is in a healthy condition and requires no further investigation, because its running at cruising power is smooth and the idle defect will correct itself in service"
+      },
+      {
+        "id": "C",
+        "text": "the propeller of the aircraft is out of balance and must be replaced before any further checks are made, since an unbalanced propeller always makes one cylinder's EGT read low at idle"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Combined interpretation: idle cylinder dropout."
+      }
+    ],
+    "explanation": {
+      "correct": "A cylinder dropping out only at idle, identified by its cold EGT, with recovery at power, localises the fault to the low-flow fuel path or weak spark for that cylinder — the cruise recovery rules out a dead cylinder mechanically.",
+      "whyOthersAreWrong": {
+        "B": "An idle defect that grounds the aircraft's dispatch standards is not 'healthy' just because cruise is smooth.",
+        "C": "Propeller imbalance shakes at all speeds, worse with rpm, and does not single out one cylinder's EGT."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-280",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The manufacturer's data used for judging a ground run (rpm drops, pressures, temperatures, static rpm) is found in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "any piston engine manual that comes to hand, since all piston engines share the same limits for the magneto check, the oil pressure and the static rpm at full throttle"
+      },
+      {
+        "id": "B",
+        "text": "the maintenance manuals for the engine and the aircraft and the pilot's operating handbook for that exact model — never in generic figures remembered from other engine types"
+      },
+      {
+        "id": "C",
+        "text": "the delivery documentation supplied by the fuel company with each load of fuel, which includes the operating limits for all of the engines approved to use that fuel"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Source of ground-run limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Limits are type-specific: applying another engine's magneto drop or static rpm figures can pass a sick engine or fail a healthy one.",
+      "whyOthersAreWrong": {
+        "A": "Engines differ widely in their specified checks and limits.",
+        "C": "Fuel delivery documents contain no engine operating limits."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-281",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Leaning the mixture during prolonged ground running and taxiing (where the manufacturer recommends it) is done to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "prevent fouling of the spark plugs by the over-rich idle mixture that prolonged ground running would otherwise produce"
+      },
+      {
+        "id": "B",
+        "text": "cool the brakes of the aircraft during long taxi routes, the weaker mixture reducing the temperature of the exhaust gases"
+      },
+      {
+        "id": "C",
+        "text": "increase the power of the engine for taxiing the aircraft uphill on sloping aerodromes, where full rich gives insufficient power"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Ground leaning for plug fouling."
+      }
+    ],
+    "explanation": {
+      "correct": "At ground idle the mixture is set rich for safety in flight conditions; prolonged ground operation on full rich fouls plugs — controlled leaning keeps them clean.",
+      "whyOthersAreWrong": {
+        "B": "Mixture has no connection with brake cooling.",
+        "C": "Taxi power needs no increase; the practice is about plug condition."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-282",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A fire guard posted during engine starting stands by with an extinguisher primarily because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust of the engine is at its hottest during starting and may set fire to the grass of the aerodrome around the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the battery of the aircraft may explode when the starter motor is engaged, scattering acid over the engine compartment"
+      },
+      {
+        "id": "C",
+        "text": "starting is when induction fires and fuel-fed fires most commonly occur — through over-priming, backfiring, or leaks under pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Fire guard at starting."
+      }
+    ],
+    "explanation": {
+      "correct": "Priming fuel, backfires and newly pressurised fuel lines make starting the highest-risk moment for an engine fire — hence the posted guard with an extinguisher and a briefed drill.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust heat at starting is modest compared with running, and grass ignition is not the guard's stated purpose.",
+        "B": "Battery explosion is not the reason for a starting fire guard."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-283",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If an induction (intake) fire occurs during starting, the standard drill is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "keep cranking the engine to draw the flames into the cylinders, with the mixture at idle cut-off and the throttle operated as directed, using the extinguisher if the fire persists after the engine stops"
+      },
+      {
+        "id": "B",
+        "text": "select the mixture to fully rich and continue priming the engine, so that the flow of cold fuel through the induction system cools the intake and puts the fire out from inside"
+      },
+      {
+        "id": "C",
+        "text": "stop cranking the engine at once and abandon the aircraft in all cases, whatever the size of the fire, leaving it to the aerodrome fire service to extinguish when they arrive at the scene"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Induction fire drill."
+      }
+    ],
+    "explanation": {
+      "correct": "Continued cranking sucks the burning mixture through the engine; fuel is cut so nothing feeds the fire; the extinguisher is the back-up if it does not clear.",
+      "whyOthersAreWrong": {
+        "B": "Adding fuel feeds the fire; the drill cuts fuel off.",
+        "C": "Abandoning immediately forfeits the cranking action that usually extinguishes an induction fire in seconds."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-284",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.12",
+        "title": "Engine Monitoring and Ground Operation"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Inspection of an engine after a ground run for a reported oil leak should be carried out:",
+    "options": [
+      {
+        "id": "A",
+        "text": "with the cowls removed after a run long enough to reach operating temperature and pressure, the engine having been cleaned first so that fresh leakage can be traced to its source"
+      },
+      {
+        "id": "B",
+        "text": "by a quick look through the inspection panels of the cowling only, without removing any panels, since the source of a leak can always be seen in this way on a modern engine"
+      },
+      {
+        "id": "C",
+        "text": "only after the aircraft has been flown, since oil leaks do not show themselves during ground runs and can only be found after the engine has been operated in flight conditions"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.12 Engine Monitoring and Ground Operation",
+        "locator": "Appendix I, 16.12",
+        "note": "Oil leak tracing."
+      }
+    ],
+    "explanation": {
+      "correct": "Leak tracing needs a clean engine run at working temperature/pressure, then inspection while the leak path is fresh and visible.",
+      "whyOthersAreWrong": {
+        "B": "Panel peeks rarely localise a leak source in a crowded engine bay.",
+        "C": "Leaks show readily on ground runs at full pressure and temperature; flight is not required."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,818 @@
+[
+  {
+    "id": "EASA-M16-225",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a wet-sump lubrication system, the oil is stored:",
+    "options": [
+      {
+        "id": "A",
+        "text": "in the propeller hub and the reduction gearbox casing, which together form the oil reservoir"
+      },
+      {
+        "id": "B",
+        "text": "in a separate tank mounted above the engine, from which it drains to the pump by gravity"
+      },
+      {
+        "id": "C",
+        "text": "in the sump at the bottom of the crankcase, from which the pressure pump draws it directly"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Wet sump layout."
+      }
+    ],
+    "explanation": {
+      "correct": "Wet-sump engines carry their oil in the crankcase sump; dry-sump engines use the separate tank.",
+      "whyOthersAreWrong": {
+        "A": "The hub and gearbox contain only their local oil, not the engine's supply.",
+        "B": "A separate oil tank is the defining feature of the dry-sump system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-226",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a dry-sump system, scavenge pumps return oil from the sump to the tank. Their combined capacity is greater than the pressure pump's because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the oil becomes much thicker while it is in the sump of the engine and is therefore considerably harder for the pumps to move"
+      },
+      {
+        "id": "B",
+        "text": "the pressure pump is deliberately made undersized in dry-sump engines in order to save weight in the accessory gearbox of the engine"
+      },
+      {
+        "id": "C",
+        "text": "they must handle oil that is aerated and expanded with air and gases from the crankcase, and keep the sump pumped dry at all times"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Dry sump scavenge capacity."
+      }
+    ],
+    "explanation": {
+      "correct": "Scavenge oil is a frothy oil/air mixture of much greater volume; oversize scavenge capacity guarantees the sump never floods.",
+      "whyOthersAreWrong": {
+        "A": "Oil does not thicken in the sump; it is at operating temperature.",
+        "B": "The pressure pump is correctly sized for engine demand; the scavenge side is bigger for aeration reasons."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-227",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The oil pressure relief valve in the lubrication system:",
+    "options": [
+      {
+        "id": "A",
+        "text": "maintains a constant oil temperature in the system by bypassing the oil cooler whenever the temperature of the oil rises above its normal operating value"
+      },
+      {
+        "id": "B",
+        "text": "limits the maximum system pressure by returning excess oil to the pump inlet or sump, its setting determining the normal operating pressure with a hot engine"
+      },
+      {
+        "id": "C",
+        "text": "opens only when the element of the oil filter has become completely blocked, allowing the oil to bypass the filter and reach the bearings of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Oil pressure relief valve."
+      }
+    ],
+    "explanation": {
+      "correct": "The relief valve regulates gallery pressure — especially important with cold, viscous oil that would otherwise over-pressurise the system.",
+      "whyOthersAreWrong": {
+        "A": "Cooler bypass is the job of the thermostatic (viscosity) valve, not the pressure relief valve.",
+        "C": "Filter blockage is handled by the filter's own bypass valve, a separate device."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-228",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The thermostatic bypass valve (vernatherm) at the oil cooler works so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "oil flows through the core of the cooler at all temperatures and in all conditions, the valve serving only to equalise the pressure"
+      },
+      {
+        "id": "B",
+        "text": "hot oil bypasses the cooler core and returns directly to the tank, in order to speed up the warming of the engine after a cold start"
+      },
+      {
+        "id": "C",
+        "text": "cold, viscous oil bypasses the cooler core, and as the oil warms up the valve closes the bypass and routes the oil through the cooler"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Oil cooler thermostatic valve."
+      }
+    ],
+    "explanation": {
+      "correct": "Cold oil is too thick for the cooler matrix and needs no cooling anyway; the vernatherm progressively brings the cooler into circuit as temperature rises.",
+      "whyOthersAreWrong": {
+        "A": "If all oil always went through the core, cold oil would over-pressurise and over-cool the system.",
+        "B": "Hot oil is exactly what must go through the cooler; bypassing it hot would cause overheating."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-229",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the oil filter element becomes blocked, lubrication continues because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a bypass valve in the filter housing opens and passes unfiltered oil to the engine — protection of the engine at the price of filtration"
+      },
+      {
+        "id": "B",
+        "text": "the scavenge pumps of the system reverse their direction and feed the bearings of the engine directly from the oil tank until the filter is changed"
+      },
+      {
+        "id": "C",
+        "text": "the pressure pump stops automatically and the engine continues to run on splash lubrication alone, which is sufficient at low power settings"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Oil filter bypass."
+      }
+    ],
+    "explanation": {
+      "correct": "Unfiltered oil is far better than no oil: the bypass opens on differential pressure and keeps the engine lubricated until the filter can be changed.",
+      "whyOthersAreWrong": {
+        "B": "Scavenge pumps never reverse to feed the pressure gallery.",
+        "C": "The pump keeps running; splash alone could not lubricate a modern engine's bearings."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-230",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The main oil pressure pump is normally of the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "centrifugal type, similar in principle to the impeller of the supercharger of the engine"
+      },
+      {
+        "id": "B",
+        "text": "diaphragm type, worked by the vacuum in the induction manifold of the engine at low speeds"
+      },
+      {
+        "id": "C",
+        "text": "gear (or gerotor) positive-displacement type, driven from the accessory drive of the engine"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Oil pump type."
+      }
+    ],
+    "explanation": {
+      "correct": "Gear pumps give a positive, pressure-capable delivery proportional to speed — what a bearing gallery supply requires.",
+      "whyOthersAreWrong": {
+        "A": "Centrifugal pumps cannot build the required gallery pressures at low speed.",
+        "B": "Diaphragm pumps are low-pressure fuel pumps on some engines, not engine oil pressure pumps."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-231",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Low oil pressure accompanied by high oil temperature in flight most likely indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an oil tank that has been filled above its maximum mark, the excess oil absorbing the heat of the engine and raising its own temperature"
+      },
+      {
+        "id": "B",
+        "text": "a low oil quantity (or breakdown of the oil) — the remaining oil works harder and overheats, while the supply from the pump becomes marginal"
+      },
+      {
+        "id": "C",
+        "text": "a faulty oil pressure gauge and nothing else — the combination of indications is never produced by a genuine defect of the engine itself"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Diagnosis: low pressure, high oil temperature."
+      }
+    ],
+    "explanation": {
+      "correct": "Little oil means poor cooling and aerated, marginal supply: falling pressure with rising temperature is the classic low-quantity signature, calling for a landing as soon as practicable.",
+      "whyOthersAreWrong": {
+        "A": "Over-filling does not over-cool oil; temperature rises in the low-quantity case.",
+        "C": "The combination must be treated as real until proved otherwise; dismissing it as a gauge fault risks engine failure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-232",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "High oil pressure with very cold oil just after a winter start is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "normal within limits, because cold oil is viscous; the relief valve controls the peak and the pressure falls as the oil warms up"
+      },
+      {
+        "id": "B",
+        "text": "proof that the oil pressure relief valve has failed completely and that the engine must never be run again until the valve is replaced"
+      },
+      {
+        "id": "C",
+        "text": "caused by the oil cooler being in circuit and cooling the oil too much, which thickens the oil and raises the pressure in the gallery"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Cold oil pressure behaviour."
+      }
+    ],
+    "explanation": {
+      "correct": "Cold viscous oil resists flow, so gallery pressure reads high until warm-up thins it; the relief valve caps the maximum.",
+      "whyOthersAreWrong": {
+        "B": "High cold pressure alone is expected behaviour, not proof of relief valve failure.",
+        "C": "Cold oil largely bypasses the cooler through the thermostatic valve; the cooler is not the cause."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-233",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Magnetic chip detectors and oil filter inspection at servicing are used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "top up the additive package of the oil automatically as the additives are used up during the operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "detect metallic particles from internal wear or an impending failure, before they can cause a breakdown of the engine"
+      },
+      {
+        "id": "C",
+        "text": "measure the viscosity of the oil in the engine without the need to drain any of it from the sump for laboratory analysis"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Chip detectors and filter inspection."
+      }
+    ],
+    "explanation": {
+      "correct": "Chips and filter debris are the engine's wear diary: unusual metal warns of bearing, gear or ring failure in progress.",
+      "whyOthersAreWrong": {
+        "A": "Detectors add nothing to the oil; they only sense debris.",
+        "C": "Viscosity is assessed by oil analysis/change intervals, not by chip detectors."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-234",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a dry-sump system the oil tank is usually positioned and vented so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the oil has to be pumped uphill from the lowest point of the airframe to the engine, the tank being mounted below the level of the sump"
+      },
+      {
+        "id": "B",
+        "text": "the pressure pump is gravity-fed from the outlet of the tank, and the venting of the tank returns to the crankcase breather system"
+      },
+      {
+        "id": "C",
+        "text": "the tank is sealed completely against the atmosphere, so that the oil inside it is kept under pressure at all times during operation"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Dry sump tank installation."
+      }
+    ],
+    "explanation": {
+      "correct": "A tank above or level with the pump with a flooded suction keeps the pressure pump primed; the tank breathes with the crankcase.",
+      "whyOthersAreWrong": {
+        "A": "Design avoids uphill suction for the pressure stage wherever possible.",
+        "C": "The tank must be vented; a sealed tank would collapse or pressurise as oil level and temperature change."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-235",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The propeller constant-speed unit (governor) on many piston engines is supplied with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "grease that is packed into the hub of the propeller at overhaul and is renewed only when the propeller is removed"
+      },
+      {
+        "id": "B",
+        "text": "engine oil, whose pressure is boosted by the governor's own pump, to move the blades of the propeller in pitch"
+      },
+      {
+        "id": "C",
+        "text": "hydraulic fluid taken from the main hydraulic system of the aircraft, through a pipe from the hydraulic reservoir"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Governor oil supply."
+      }
+    ],
+    "explanation": {
+      "correct": "The governor is an engine accessory that takes engine oil and raises its pressure to drive the pitch-change piston.",
+      "whyOthersAreWrong": {
+        "A": "Blade movement is by oil pressure, not by packed grease.",
+        "C": "Aircraft utility hydraulics do not drive the propeller governor on these installations."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-236",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil dilution systems (fitted historically and on some cold-climate engines) work by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "adding a proportion of water to the oil in the sump, which lowers the freezing point of the oil and keeps it liquid at very low temperatures"
+      },
+      {
+        "id": "B",
+        "text": "adding fuel to the oil before shutdown so the oil stays thin for the next cold start, the fuel boiling off again after the engine has warmed up"
+      },
+      {
+        "id": "C",
+        "text": "thinning the oil permanently with a solvent that remains in the oil throughout its service life, keeping it at starting viscosity at all times"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Oil dilution."
+      }
+    ],
+    "explanation": {
+      "correct": "Petrol mixed into the oil before stopping thins it for a cold start; once running, the fuel evaporates out and normal viscosity returns.",
+      "whyOthersAreWrong": {
+        "A": "Water in oil is a contaminant that causes corrosion and emulsion — never added deliberately.",
+        "C": "The diluent is temporary by design; a permanent solvent would destroy lubrication."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-237",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Excessive oil consumption with oil fouling of the lower spark plugs and a smoky exhaust points most likely to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an oil cooler that is too efficient in cold weather, condensing oil vapour and returning it to the exhaust system"
+      },
+      {
+        "id": "B",
+        "text": "worn piston rings or cylinder bores, letting oil pass the pistons into the combustion chambers of the engine"
+      },
+      {
+        "id": "C",
+        "text": "a pressure relief valve that has been set to too high a pressure, forcing oil past the seals of the crankshaft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Diagnosis: high oil consumption."
+      }
+    ],
+    "explanation": {
+      "correct": "Oil reaching the combustion space in quantity means the ring/bore seal has failed — oil burns (smoke) and fouls plugs on its way through.",
+      "whyOthersAreWrong": {
+        "A": "Cooler efficiency does not cause oil to enter the combustion chambers.",
+        "C": "Relief valve setting affects pressure, not oil burning in the cylinders."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-238",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The oil breather (vent) pipe must remain unobstructed because a blocked breather would:",
+    "options": [
+      {
+        "id": "A",
+        "text": "starve the pressure pump of the engine of oil within a few seconds, causing the bearings to fail from lack of lubrication"
+      },
+      {
+        "id": "B",
+        "text": "pressurise the crankcase, forcing oil out through the seals and gaskets and possibly blowing a seal out completely"
+      },
+      {
+        "id": "C",
+        "text": "stop the magnetos of the engine from producing their sparks, because the pressure in the crankcase affects the magneto drives"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Blocked breather consequences."
+      }
+    ],
+    "explanation": {
+      "correct": "Blow-by gas needs its escape path; block it and crankcase pressure ejects oil past every seal.",
+      "whyOthersAreWrong": {
+        "A": "The pump draws from the sump/tank; breather blockage does not cut its supply.",
+        "C": "Ignition is independent of crankcase venting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-239",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After an engine change or overhaul, the first oil filter check is made early in service because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "new and overhauled engines consume no oil at all until the first filter check has been carried out and signed for in the records"
+      },
+      {
+        "id": "B",
+        "text": "the filter of a new engine is guaranteed to become completely blocked within the first hour of running and must be changed at once"
+      },
+      {
+        "id": "C",
+        "text": "any installation debris or abnormal wear from the new engine will show in the filter first, and early detection can prevent a failure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Post-overhaul filter check."
+      }
+    ],
+    "explanation": {
+      "correct": "The early filter inspection is a deliberate safety net after major work — it catches assembly debris and infant-mortality wear.",
+      "whyOthersAreWrong": {
+        "A": "New engines do consume some oil, especially during running-in; consumption is monitored, not absent.",
+        "B": "A serviceable filter does not block within the first hour as a matter of course."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M16-240",
+    "examCode": "EASA-M16",
+    "topicPath": [
+      {
+        "code": "16.9",
+        "title": "Lubrication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil cooler airflow on a typical installation is controlled or protected by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel mixture control, which the pilot leans in the descent in order to cool the oil of the engine before the aircraft lands at its destination"
+      },
+      {
+        "id": "B",
+        "text": "the cowl flaps (exit air control) and, on some types, a shutter for the cooler air, keeping the oil temperature in its band in climb and descent"
+      },
+      {
+        "id": "C",
+        "text": "the propeller brake, which is applied whenever the engine is run on the ground so that the oil does not overheat during prolonged ground running"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 16: Piston Engine",
+        "topic": "16.9 Lubrication Systems",
+        "locator": "Appendix I, 16.9",
+        "note": "Oil temperature control."
+      }
+    ],
+    "explanation": {
+      "correct": "Oil temperature follows cooling airflow: cowl flap management keeps oil warm enough in descent and cool enough in the climb.",
+      "whyOthersAreWrong": {
+        "A": "Mixture leaning affects cylinder temperatures, not oil cooling airflow.",
+        "C": "There is no propeller brake in this context."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

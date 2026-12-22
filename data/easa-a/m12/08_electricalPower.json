@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "EASA-M12-253",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A lead-acid battery's capacity rating (ampere-hours) is reduced when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "it is discharged at a high rate and/or at low temperature"
+   },
+   {
+    "id": "B",
+    "text": "it is kept fully charged on a constant-voltage charger, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "it is installed in a ventilated battery compartment"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Battery capacity factors (ATA 24)."
+   }
+  ],
+  "explanation": {
+   "correct": "High discharge rates and cold electrolyte both reduce the usable capacity of lead-acid (and NiCd) batteries.",
+   "whyOthersAreWrong": {
+    "B": "Correct charging maintains capacity; it does not reduce it.",
+    "C": "Ventilation is a safety provision, not a capacity factor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-254",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Nickel-cadmium batteries differ from lead-acid in that a NiCd cell has a nominal voltage of about:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2.0 volts per cell"
+   },
+   {
+    "id": "B",
+    "text": "1.5 volts per cell"
+   },
+   {
+    "id": "C",
+    "text": "1.2 volts per cell"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "NiCd cell voltage."
+   }
+  ],
+  "explanation": {
+   "correct": "NiCd cells are 1.2 V nominal (a 24 V battery has 20 cells); lead-acid cells are 2 V (12 cells for 24 V).",
+   "whyOthersAreWrong": {
+    "A": "2.0 V is the lead-acid cell value.",
+    "B": "1.5 V is a primary dry-cell value, not NiCd."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-255",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thermal runaway in a NiCd battery is a condition where:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the battery freezes in cold weather and cannot deliver current, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "rising temperature lowers internal resistance, increasing charge current, which further raises temperature until the battery is damaged"
+   },
+   {
+    "id": "C",
+    "text": "the electrolyte evaporates completely during normal charging, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "NiCd thermal runaway."
+   }
+  ],
+  "explanation": {
+   "correct": "On constant-voltage charging, a hot NiCd draws ever more current; monitoring temperature/charge current and disconnecting are the protections.",
+   "whyOthersAreWrong": {
+    "A": "Freezing is a cold-capacity issue, not thermal runaway.",
+    "C": "Evaporation is gradual venting loss, not the runaway cycle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-256",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The state of charge of a lead-acid battery is checked by measuring:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the colour of the battery case through the inspection window, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the resistance of the battery cables with an ohmmeter, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "electrolyte specific gravity with a hydrometer (and cell voltages under load where applicable)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Lead-acid state of charge."
+   }
+  ],
+  "explanation": {
+   "correct": "Specific gravity falls predictably as the battery discharges (about 1.270 charged to about 1.170 discharged, type dependent).",
+   "whyOthersAreWrong": {
+    "A": "Case colour tells nothing about charge.",
+    "B": "Cable resistance is a connection check, not a charge check."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-257",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A starter-generator on a turbine helicopter provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "AC generation only, starting being done by a separate air starter, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "engine starting as a motor, then generation as a DC generator once the engine is running"
+   },
+   {
+    "id": "C",
+    "text": "battery charging only when the helicopter is on the ground, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Starter-generator operation."
+   }
+  ],
+  "explanation": {
+   "correct": "The same machine cranks the engine electrically, then is driven by it to supply the DC bus — saving weight versus separate units.",
+   "whyOthersAreWrong": {
+    "A": "It produces DC and also performs the starting function.",
+    "C": "It generates whenever the engine runs, in flight and on ground."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-258",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Voltage regulation of a DC generator system maintains bus voltage by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "controlling the generator field current in response to sensed bus voltage"
+   },
+   {
+    "id": "B",
+    "text": "varying the speed of the generator drive from the gearbox"
+   },
+   {
+    "id": "C",
+    "text": "switching the battery in and out of circuit many times a second"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Voltage regulation principle."
+   }
+  ],
+  "explanation": {
+   "correct": "The regulator adjusts excitation: more field current raises output, less lowers it, holding the bus (e.g. 28 V) across speed and load changes.",
+   "whyOthersAreWrong": {
+    "B": "Drive speed is set by the engine/gearbox, not the regulator.",
+    "C": "The battery stays connected as a buffer; it is not switched for regulation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-259",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Reverse current protection in a DC generating system prevents:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the battery discharging back through the generator when generator voltage falls below bus voltage"
+   },
+   {
+    "id": "B",
+    "text": "the generator from ever exceeding its rated voltage output, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "current flowing in the battery cables during engine starting, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Reverse current relay/cut-out."
+   }
+  ],
+  "explanation": {
+   "correct": "If the generator slows or fails, the reverse-current device disconnects it so the battery does not motor it and discharge.",
+   "whyOthersAreWrong": {
+    "B": "Overvoltage is prevented by the regulator/overvoltage protection.",
+    "C": "Starting current in the cables is normal and necessary."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-260",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An aircraft alternator (AC generator) maintains constant frequency output by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the voltage regulator varying the field current at high speed, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "the battery absorbing all frequency variations on the bus, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "a constant-speed drive (CSD) between the engine/gearbox and the alternator, where a constant-frequency system is required"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Constant frequency AC generation."
+   }
+  ],
+  "explanation": {
+   "correct": "Frequency follows rotational speed, so a CSD holds the alternator at constant rpm despite engine speed changes; some modern systems use variable-frequency or convert DC instead.",
+   "whyOthersAreWrong": {
+    "A": "Field control regulates voltage, not frequency.",
+    "B": "Batteries cannot stabilise AC frequency."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-261",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A transformer-rectifier unit (TRU) is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "convert DC power into three-phase AC power for instruments"
+   },
+   {
+    "id": "B",
+    "text": "convert AC power into regulated DC power for the DC buses"
+   },
+   {
+    "id": "C",
+    "text": "step up battery voltage for engine starting purposes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "TRU function."
+   }
+  ],
+  "explanation": {
+   "correct": "TRUs let AC generation feed the DC system (common on larger helicopters), with cooling and fault protection built in.",
+   "whyOthersAreWrong": {
+    "A": "DC-to-AC conversion is an inverter's function.",
+    "C": "Starting uses battery/generator power directly, not a TRU step-up."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-262",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An inverter is fitted in a DC-based electrical system to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "charge the battery from the external AC ground supply, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "convert three-phase AC into DC for the starter motor, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "supply AC power (e.g. 115 V 400 Hz or 26 V) for instruments and equipment that need it"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Inverter function."
+   }
+  ],
+  "explanation": {
+   "correct": "Inverters (static or rotary) create AC from the DC bus for gyro instruments, avionics and AC loads; a standby inverter protects essential AC after generator failure.",
+   "whyOthersAreWrong": {
+    "A": "Battery charging from AC ground power uses a charger/TRU path.",
+    "B": "AC-to-DC is rectification, not inversion."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-263",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Emergency electrical power in flight is provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin lighting circuit, which can back-feed the main buses, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "the battery (and on some types a RAT or emergency generator), supplying essential buses for a limited endurance"
+   },
+   {
+    "id": "C",
+    "text": "the external power receptacle, which stays live in flight, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Emergency power sources."
+   }
+  ],
+  "explanation": {
+   "correct": "After total generator failure the battery powers essential services; endurance is limited (typically 30 minutes minimum design intent), so load shedding matters.",
+   "whyOthersAreWrong": {
+    "A": "Lighting circuits cannot back-feed the buses.",
+    "C": "External power is disconnected before flight."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-264",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Circuit protection devices (fuses and circuit breakers) are rated and selected to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "protect the wiring from overheating by opening the circuit before the wire's current limit is exceeded"
+   },
+   {
+    "id": "B",
+    "text": "protect the connected equipment from any voltage transient, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "allow the wire to carry unlimited current for short periods, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Circuit protection philosophy."
+   }
+  ],
+  "explanation": {
+   "correct": "The protector is sized to the wire, not the load's convenience: it must open before the cable insulation is damaged by overcurrent.",
+   "whyOthersAreWrong": {
+    "B": "Transient suppression is a separate design feature.",
+    "C": "Cable current limits are finite and define the protection rating."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-265",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A current limiter (high-capacity fuse) is typically used:",
+  "options": [
+   {
+    "id": "A",
+    "text": "in heavy power feed lines such as generator or bus-tie circuits, where circuit breakers are impractical"
+   },
+   {
+    "id": "B",
+    "text": "in instrument lighting circuits carrying a few amperes, in all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "as the only protection for the battery charging circuit, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Current limiter application."
+   }
+  ],
+  "explanation": {
+   "correct": "Current limiters protect high-current distribution paths; they are one-shot devices replaced after operation.",
+   "whyOthersAreWrong": {
+    "B": "Small circuits use CBs or fuses of appropriate rating.",
+    "C": "Battery charge protection uses regulation and CBs, not only a limiter."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-266",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Power distribution in a typical system is arranged so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "all buses are permanently connected together in one common line, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "the battery is isolated from the system once the engines start, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "essential buses can be fed from the battery/emergency source, and non-essential loads can be shed to preserve endurance"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Busbar distribution philosophy."
+   }
+  ],
+  "explanation": {
+   "correct": "Bus hierarchy (main, essential, battery, emergency) with bus-tie control lets the crew keep flight-critical services alive on limited power.",
+   "whyOthersAreWrong": {
+    "A": "Buses are selectively connected, not one common line.",
+    "B": "The battery remains connected as buffer and emergency source."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-267",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "External (ground) power connection is protected by interlocks/sensing so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the engines can be started directly from the GPU without the battery fitted, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "power of wrong polarity or voltage cannot be connected to the aircraft buses, and the GPU is not connected in parallel incorrectly"
+   },
+   {
+    "id": "C",
+    "text": "the battery is automatically removed from the aircraft for charging, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "External power protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Sensing relays check polarity/voltage before closing the external power contactor, protecting avionics and the battery.",
+   "whyOthersAreWrong": {
+    "A": "A battery (or approved procedure) is still required; the interlock is about quality of supply.",
+    "C": "The battery stays installed; ground power does not remove it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-268",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When both external power and a generator are available, the system is designed so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "all sources are connected together to share the load equally, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "the battery is charged by both sources at maximum rate, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "sources are not paralleled unless designed for it; selecting one disconnects or supersedes the other in a defined sequence"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Source selection/paralleling rules."
+   }
+  ],
+  "explanation": {
+   "correct": "Uncontrolled paralleling causes circulating currents and damage; bus-tie logic enforces break-before-make or controlled load sharing.",
+   "whyOthersAreWrong": {
+    "A": "Equal sharing happens only in systems designed for parallel operation.",
+    "B": "Charge rate is regulated; dual maximum charging would damage the battery."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-269",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A generator control unit (GCU) in an AC system typically provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the mechanical drive engagement of the constant-speed drive, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "voltage regulation plus protection: over/undervoltage, over/underfrequency, overcurrent and feeder fault protection, controlling the generator breaker"
+   },
+   {
+    "id": "C",
+    "text": "cooling airflow control for the generator oil cooler fan, at all approved weights and altitudes, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "GCU functions."
+   }
+  ],
+  "explanation": {
+   "correct": "The GCU supervises output quality and trips the generator control breaker to isolate a faulty generator from the bus.",
+   "whyOthersAreWrong": {
+    "A": "CSD engagement is a mechanical/hydraulic control, not the GCU's electrical protection role.",
+    "C": "Oil cooling control is not a GCU function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-270",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Load shedding after a generator failure is necessary because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the remaining source(s) must not be overloaded, and battery endurance must be preserved for essential services"
+   },
+   {
+    "id": "B",
+    "text": "the failed generator continues to consume power from the buses, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "the circuit breakers would otherwise trip from excess voltage, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Load shedding purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Shedding galley, utility and other non-essential loads keeps the live source within rating and stretches battery time to a safe landing.",
+   "whyOthersAreWrong": {
+    "B": "A failed generator is disconnected; it does not consume bus power.",
+    "C": "Breakers trip on overcurrent, not on the excess voltage described."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-271",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Battery servicing of a NiCd battery includes checking:",
+  "options": [
+   {
+    "id": "A",
+    "text": "electrolyte level in each cell (with distilled water added only at the specified charge state) and cell balance/capacity checks at intervals"
+   },
+   {
+    "id": "B",
+    "text": "electrolyte specific gravity of each cell with a hydrometer, in every phase of flight and ground operation, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "the acid level and topping up with sulphuric acid as required, under all approved operating conditions, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "NiCd servicing."
+   }
+  ],
+  "explanation": {
+   "correct": "NiCd electrolyte (potassium hydroxide) level is adjusted at full charge; capacity checks find weak cells that unbalance the battery.",
+   "whyOthersAreWrong": {
+    "B": "Specific gravity checks apply to lead-acid, not NiCd.",
+    "C": "Acid is never used in a NiCd battery."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-272",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Mixing maintenance of lead-acid and NiCd batteries in the same area/tooling is prohibited because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the two types have different colours of case and would be confused, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "regulations require separate buildings for each battery type, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "acid and alkaline contamination of each other's electrolyte destroys both types, and tools/fumes cross-contaminate"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Battery shop segregation."
+   }
+  ],
+  "explanation": {
+   "correct": "Separate rooms, tools, clothing and hydrometers prevent acid/alkali cross-contamination, which ruins electrolyte and plates.",
+   "whyOthersAreWrong": {
+    "A": "Colour confusion is not the reason.",
+    "B": "Separate areas within the shop suffice; separate buildings are not required."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-273",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'deep cycle' / capacity test of an aircraft battery determines:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the maximum cranking current for one engine start only, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "the actual ampere-hour capacity delivered against the required minimum, deciding whether the battery remains serviceable"
+   },
+   {
+    "id": "C",
+    "text": "the open-circuit voltage of the battery after charging, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Battery capacity testing."
+   }
+  ],
+  "explanation": {
+   "correct": "Batteries are discharged at a controlled rate to an end voltage; capacity below the manual's limit (often 80–85%) means overhaul or replacement.",
+   "whyOthersAreWrong": {
+    "A": "Cranking current is a different performance measure.",
+    "C": "Open-circuit voltage alone cannot prove capacity."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-274",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bus voltage of a nominal 24 V DC system in normal operation (generator on line) is about:",
+  "options": [
+   {
+    "id": "A",
+    "text": "exactly 24.0 volts at all times and loads"
+   },
+   {
+    "id": "B",
+    "text": "12 volts, because the battery is two 12 V units in parallel"
+   },
+   {
+    "id": "C",
+    "text": "28 volts, regulated above battery voltage so the battery charges"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "System operating voltage."
+   }
+  ],
+  "explanation": {
+   "correct": "Generators regulate around 28–28.5 V so current flows into the 24 V battery to keep it charged.",
+   "whyOthersAreWrong": {
+    "A": "Voltage varies with regulation and load; it is not fixed at 24.0.",
+    "B": "Series connection gives 24 V; the units are not paralleled to 12 V."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-275",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ammeter/loadmeter in a DC generator system showing a discharge with the generator on line indicates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "normal operation during cruise with all services switched on, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "the generator is not supplying the load (failure or regulator fault) and the battery is carrying the system"
+   },
+   {
+    "id": "C",
+    "text": "that the battery is being overcharged by the generator, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Loadmeter interpretation."
+   }
+  ],
+  "explanation": {
+   "correct": "A sustained discharge on line means generation has failed or is insufficient; the crew should follow the electrical failure procedure.",
+   "whyOthersAreWrong": {
+    "A": "On-line generation should show a charge or balanced load, not discharge.",
+    "C": "Overcharge shows as excessive charge current, the opposite indication."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-276",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Static inverters have largely replaced rotary inverters because they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "have no moving parts, giving better reliability, less noise and less maintenance"
+   },
+   {
+    "id": "B",
+    "text": "produce a higher voltage than any rotary inverter can, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "can also act as the aircraft battery in an emergency, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Static inverter advantages."
+   }
+  ],
+  "explanation": {
+   "correct": "Solid-state conversion removed brushes, bearings and commutators from the AC supply path.",
+   "whyOthersAreWrong": {
+    "B": "Voltage capability is not the distinguishing advantage.",
+    "C": "An inverter consumes DC; it cannot store energy like a battery."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-277",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of generator paralleling controls (on systems designed to parallel) is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "share real and reactive loads evenly between generators and prevent circulating currents"
+   },
+   {
+    "id": "B",
+    "text": "allow the generators to run at different frequencies for redundancy, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "disconnect the battery whenever two generators are on line, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Paralleling control."
+   }
+  ],
+  "explanation": {
+   "correct": "Load-sharing circuits balance kW and kVAR between machines so none is overloaded while others idle.",
+   "whyOthersAreWrong": {
+    "B": "Paralleled AC generators must be at the same frequency.",
+    "C": "The battery remains connected as the emergency source."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-278",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Overvoltage protection is essential because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "high voltage would make the cabin lights too bright for the crew, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "overvoltage increases the rotor rpm through the starter-generator, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "a regulator failure can drive bus voltage high enough to damage avionics and overcharge/boil the battery very quickly"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Overvoltage hazard."
+   }
+  ],
+  "explanation": {
+   "correct": "Runaway excitation can reach destructive voltages in seconds; the protection trips the field and disconnects the generator.",
+   "whyOthersAreWrong": {
+    "A": "Lighting brightness is the least of the consequences.",
+    "B": "Bus voltage does not drive rotor rpm in flight."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-279",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bonding and earthing of electrical equipment in the helicopter also serves to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase the resistance of the airframe to lightning strikes, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "provide fault-current paths so protection devices operate, and to prevent static build-up and radio interference"
+   },
+   {
+    "id": "C",
+    "text": "replace the need for insulated cables in the power system, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Bonding in the electrical system."
+   }
+  ],
+  "explanation": {
+   "correct": "A low-resistance structure return/bond network carries fault currents, drains static and screens against interference.",
+   "whyOthersAreWrong": {
+    "A": "Bonding lowers, not raises, the resistance of strike/fault paths.",
+    "C": "Insulation is still required; bonding complements it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-280",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cable (wire) selection for aircraft power circuits must consider:",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the colour code required by the wiring diagram, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the weight of the cable, as the sole deciding factor, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "current rating, voltage drop, insulation temperature rating and environment (fluid, heat, abrasion)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Wire selection criteria."
+   }
+  ],
+  "explanation": {
+   "correct": "Undersized or wrongly insulated cable overheats or drops excessive voltage; derating for bundles and temperature is part of the design standard.",
+   "whyOthersAreWrong": {
+    "A": "Colour identifies circuits but does not size the cable.",
+    "B": "Weight matters but never overrides electrical and environmental ratings."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-281",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'hot battery bus' (direct battery bus) is a bus that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "is only live when the engines are running at full power, in every phase of flight and ground operation, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "remains live from the battery even with the battery master off, feeding items such as clocks, emergency lights or ELT circuits as designed"
+   },
+   {
+    "id": "C",
+    "text": "supplies the engine starter motors during the start sequence, under all approved operating conditions, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Hot battery bus definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Certain services must survive total shutdown or be available before power-up; they are fed ahead of the battery contactor with their own protection.",
+   "whyOthersAreWrong": {
+    "A": "It is live with everything off — the opposite of this statement.",
+    "C": "Starter feed is through the starter contactor circuit, not the hot bus."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-282",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During battery-only operation after total generator failure, the crew should expect:",
+  "options": [
+   {
+    "id": "A",
+    "text": "electrical endurance limited by battery capacity; non-essential services must be switched off and a landing made as soon as practicable"
+   },
+   {
+    "id": "B",
+    "text": "unlimited endurance provided the battery was fully charged, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "the battery to be recharged by the static inverter in flight, whenever the system is in operation, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Battery endurance management."
+   }
+  ],
+  "explanation": {
+   "correct": "Battery capacity is finite (tens of minutes at essential load); load discipline and prompt landing are the procedure.",
+   "whyOthersAreWrong": {
+    "B": "No battery gives unlimited endurance.",
+    "C": "An inverter consumes battery power; it cannot recharge it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-283",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A tripped circuit breaker in flight should generally:",
+  "options": [
+   {
+    "id": "A",
+    "text": "not be reset repeatedly; one reset attempt only if the manual permits and the circuit is essential, otherwise leave it tripped and report it"
+   },
+   {
+    "id": "B",
+    "text": "be reset as many times as needed until it stays in, in accordance with the general design practice for helicopters certificated in this category, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "be held in by hand until the flight is completed, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Circuit breaker reset policy."
+   }
+  ],
+  "explanation": {
+   "correct": "A tripping CB signals a fault; repeated resets or holding it in can cause wiring fire. The flight manual governs any single reset of an essential circuit.",
+   "whyOthersAreWrong": {
+    "B": "Repeated resetting defeats the protection.",
+    "C": "Holding a CB in is a recognised fire risk and prohibited."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-284",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Generator drive warning (e.g. low oil pressure in a CSD or generator chip/temperature) requires:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increasing engine power to raise the drive pressure back to normal, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "ignoring it provided the generator is still producing output, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "disconnecting that generator from the bus and following the flight manual procedure, since drive failure can lead to generator damage or fire"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Generator drive fault response."
+   }
+  ],
+  "explanation": {
+   "correct": "A failing drive can seize or shed debris; electrical isolation and the prescribed procedure protect the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "More power worsens a failing drive.",
+    "B": "Output present now does not make a failing drive safe."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-285",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Rectifiers used in aircraft power supplies commonly employ:",
+  "options": [
+   {
+    "id": "A",
+    "text": "rotating commutators and brushes to convert AC to DC, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "silicon diodes arranged in bridge configurations for full-wave rectification"
+   },
+   {
+    "id": "C",
+    "text": "heated filament valves in glass envelopes for reliability, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Rectifier technology."
+   }
+  ],
+  "explanation": {
+   "correct": "Solid-state diode bridges rectify AC in TRUs and battery chargers with no moving parts.",
+   "whyOthersAreWrong": {
+    "A": "Commutator conversion describes a DC generator/motor, not a rectifier unit.",
+    "C": "Thermionic valves are obsolete in aircraft power supplies."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-286",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When connecting a replacement battery, the correct sequence to avoid short circuits and sparks at the terminals is defined because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the battery will otherwise discharge instantly to zero, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "the terminals are made of a metal that melts at room temperature, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "a wrench bridging the live terminal to structure can weld, spark near battery gases, or damage the battery/airframe"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Battery connection safety."
+   }
+  ],
+  "explanation": {
+   "correct": "Hydrogen from charging plus a spark is an explosion risk; insulated tools and the specified connect/disconnect order (earth last on, first off as applicable) control it.",
+   "whyOthersAreWrong": {
+    "A": "A brief short does not gently discharge the battery; it is a violent fault.",
+    "B": "Terminals are lead/copper alloys with normal melting points."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-287",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electrolyte of a NiCd battery is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "sulphuric acid solution"
+   },
+   {
+    "id": "B",
+    "text": "potassium hydroxide (alkaline) solution"
+   },
+   {
+    "id": "C",
+    "text": "distilled water only, with no active chemical"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "NiCd electrolyte."
+   }
+  ],
+  "explanation": {
+   "correct": "NiCd cells use KOH electrolyte, which does not change specific gravity significantly with charge — hence level and capacity checks instead of hydrometer readings.",
+   "whyOthersAreWrong": {
+    "A": "Sulphuric acid is the lead-acid electrolyte.",
+    "C": "Pure water is only the topping-up medium, not the electrolyte."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-288",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ventilation of the battery compartment is required to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "disperse hydrogen gas given off during charging and prevent explosive accumulation"
+   },
+   {
+    "id": "B",
+    "text": "cool the battery so it can deliver more starting current, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "dry out any electrolyte that has spilled in the bay, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Battery venting."
+   }
+  ],
+  "explanation": {
+   "correct": "Charging liberates hydrogen; vent systems (often with flame traps) keep concentrations safely below explosive limits.",
+   "whyOthersAreWrong": {
+    "B": "Cooling is a side benefit, not the purpose.",
+    "C": "Spilled electrolyte is cleaned up by procedure, not dried by venting."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-289",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An AC generator's output is typically:",
+  "options": [
+   {
+    "id": "A",
+    "text": "115/200 V three-phase at 400 Hz (constant frequency) or variable frequency on modern types"
+   },
+   {
+    "id": "B",
+    "text": "28 V single-phase DC at a fixed voltage only, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "200 V DC for distribution around the airframe, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Typical AC generation values."
+   }
+  ],
+  "explanation": {
+   "correct": "The standard transport-category AC system is 115/200 V, 3-phase, 400 Hz; helicopters may use smaller or variable-frequency variants.",
+   "whyOthersAreWrong": {
+    "B": "28 V DC is the DC system level, not AC generator output.",
+    "C": "200 V DC distribution is not a standard aircraft system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-290",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Frequency of a simple engine-driven alternator without a CSD varies with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the electrical load connected to the alternator output, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the temperature of the alternator windings in operation, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "engine/rotor speed, which is acceptable only for loads that tolerate variable frequency"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Variable-frequency generation."
+   }
+  ],
+  "explanation": {
+   "correct": "Without speed control, alternator frequency tracks its drive speed; only frequency-insensitive loads (e.g. heating, some TRUs) can use it directly.",
+   "whyOthersAreWrong": {
+    "A": "Load affects voltage regulation, not the frequency directly.",
+    "B": "Winding temperature does not set frequency."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-291",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Electrical load analysis during design/modification ensures that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "every circuit breaker in the aircraft has the same rating, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "the total connected load in every flight phase stays within the capacity of the sources, including emergency configurations"
+   },
+   {
+    "id": "C",
+    "text": "the battery is the largest electrical component fitted, in every phase of flight and ground operation, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Load analysis purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Any added equipment needs a load analysis update: generation, distribution and battery endurance must all still close.",
+   "whyOthersAreWrong": {
+    "A": "Breaker ratings are matched to their wires, not made uniform.",
+    "C": "Battery size follows the analysis; it is not an aim in itself."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-292",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.8",
+    "title": "Electrical Power"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A short circuit in a feeder cable is particularly dangerous because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "it reduces the voltage of the battery by exactly half, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "it makes the generator run backwards as a motor, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "very high fault current can cause fire before protection operates if the cable/protection is mismatched, and can disable a whole bus"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.8 Electrical Power",
+    "locator": "Appendix I, 12.8",
+    "note": "Short-circuit hazard."
+   }
+  ],
+  "explanation": {
+   "correct": "Fault energy is limited by correct protection coordination; an unprotected or wrongly protected short is a primary electrical fire source.",
+   "whyOthersAreWrong": {
+    "A": "Voltage collapse is not a neat halving.",
+    "B": "A feeder short does not motor the generator backwards."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:1",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

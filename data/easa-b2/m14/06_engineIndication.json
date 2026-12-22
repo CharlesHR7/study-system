@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "EASA-M14-105",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An exhaust gas temperature (EGT) system on a turbine engine measures temperature using",
+  "options": [
+   {
+    "id": "A",
+    "text": "a Bourdon tube filled with gas mounted behind the turbine, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "an infrared camera aimed at the exhaust pipe, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "C",
+    "text": "thermocouples mounted in the exhaust stream, whose small millivolt output is amplified for indication"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "EGT thermocouple measurement."
+   }
+  ],
+  "explanation": {
+   "correct": "EGT probes are thermocouples; several probes in parallel give an average temperature signal to the indicating system.",
+   "whyOthersAreWrong": {
+    "A": "Bourdon tubes measure pressure mechanically, not exhaust temperature.",
+    "B": "Indication uses contact thermocouple probes, not a camera."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-106",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A thermocouple produces its output because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the junction of two dissimilar metals generates a small voltage proportional to the temperature difference between the measuring and reference junctions"
+   },
+   {
+    "id": "B",
+    "text": "its resistance falls to zero when it becomes hot, in every phase of operation, regardless of altitude effects, by design and in all cases"
+   },
+   {
+    "id": "C",
+    "text": "it contains a gas that expands and moves a pointer, under all approved conditions, with no exceptions in practice, in normal service use"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Thermocouple principle."
+   }
+  ],
+  "explanation": {
+   "correct": "The Seebeck effect: two dissimilar metals joined at the hot junction produce a voltage that varies with junction temperature.",
+   "whyOthersAreWrong": {
+    "B": "Resistance change with temperature describes a resistance thermometer, not a thermocouple.",
+    "C": "Gas expansion describes a vapour-pressure thermometer."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-107",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The thermocouple materials commonly used for turbine EGT measurement are",
+  "options": [
+   {
+    "id": "A",
+    "text": "copper and constantan in all cases"
+   },
+   {
+    "id": "B",
+    "text": "chromel and alumel"
+   },
+   {
+    "id": "C",
+    "text": "iron and lead"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "EGT thermocouple materials."
+   }
+  ],
+  "explanation": {
+   "correct": "Chromel–alumel (type K) couples withstand the high temperatures of the turbine exhaust and are the standard for EGT systems.",
+   "whyOthersAreWrong": {
+    "A": "Copper–constantan is a low-temperature combination, not used for turbine EGT.",
+    "C": "Iron and lead do not form the standard high-temperature EGT couple."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-108",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Several EGT thermocouples are connected in parallel around the exhaust in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "multiply the voltage output by the number of probes, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "measure the temperature at one single hot spot only, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "produce an average temperature of the gas stream and keep the system working if one probe fails"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Parallel EGT probes."
+   }
+  ],
+  "explanation": {
+   "correct": "Parallel probes average out local temperature variations and provide a degree of redundancy.",
+   "whyOthersAreWrong": {
+    "A": "Parallel connection averages; it does not multiply the output voltage.",
+    "B": "The purpose is the opposite: an average, not a single spot reading."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-109",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Interstage turbine temperature (ITT) differs from EGT in that ITT is measured",
+  "options": [
+   {
+    "id": "A",
+    "text": "between turbine stages (e.g. between HP and LP turbines), closer to the hottest part of the engine"
+   },
+   {
+    "id": "B",
+    "text": "in the intake, before the compressor, on the majority of installations, in every phase of operation"
+   },
+   {
+    "id": "C",
+    "text": "in the oil cooler outlet line, regardless of altitude effects, by design and in all cases"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "ITT measurement point."
+   }
+  ],
+  "explanation": {
+   "correct": "ITT probes sit between turbine stages and read a higher, more direct turbine temperature than the exhaust-mounted EGT probes.",
+   "whyOthersAreWrong": {
+    "B": "Intake temperature is TAT/TET-type air data, not ITT.",
+    "C": "ITT is a gas-path temperature, not an oil temperature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-110",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cylinder head temperature (CHT) on a piston engine is usually measured by",
+  "options": [
+   {
+    "id": "A",
+    "text": "a pressure gauge connected to the combustion chamber, as the normal fitted arrangement"
+   },
+   {
+    "id": "B",
+    "text": "a thermocouple (washer type under a spark plug or a bayonet probe) on the cylinder head"
+   },
+   {
+    "id": "C",
+    "text": "a float gauge in the oil sump, under all approved conditions, with no exceptions in practice"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "CHT measurement."
+   }
+  ],
+  "explanation": {
+   "correct": "CHT uses a thermocouple at the hottest cylinder head so the pilot can keep temperatures within limits.",
+   "whyOthersAreWrong": {
+    "A": "A pressure gauge cannot measure head temperature.",
+    "C": "A float gauge measures liquid level, e.g. oil quantity — not temperature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-111",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine coolant temperature indication applies to",
+  "options": [
+   {
+    "id": "A",
+    "text": "air-cooled engines only, measured on the cooling fins, in normal service use, on most types in service today, at all normal power settings"
+   },
+   {
+    "id": "B",
+    "text": "turbine engines, measured in the fuel filter, throughout the flight envelope, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "liquid-cooled engines, using a temperature sensor (resistance type or thermocouple) in the coolant outlet"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Coolant temperature indication."
+   }
+  ],
+  "explanation": {
+   "correct": "Where a liquid cooling system exists, its outlet temperature is sensed electrically and shown on the engine instruments.",
+   "whyOthersAreWrong": {
+    "A": "Air-cooled engines indicate cylinder head temperature, not coolant temperature.",
+    "B": "Fuel filter temperature is not coolant temperature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-112",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Shaft speed indication (N1, N2) on modern engines is commonly sensed by",
+  "options": [
+   {
+    "id": "A",
+    "text": "a tachometer probe counting passing teeth on a phonic wheel (or an alternator/tachogenerator), giving a frequency proportional to speed"
+   },
+   {
+    "id": "B",
+    "text": "a pitot tube in the exhaust stream, on the majority of installations, in every phase of operation, regardless of altitude effects"
+   },
+   {
+    "id": "C",
+    "text": "a Bourdon gauge driven by centrifugal oil pressure, by design and in all cases, as the normal fitted arrangement"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Speed sensing."
+   }
+  ],
+  "explanation": {
+   "correct": "A magnetic probe over a toothed wheel produces pulses whose frequency is directly proportional to shaft rpm; % rpm is displayed.",
+   "whyOthersAreWrong": {
+    "B": "A pitot measures air pressure, not shaft speed.",
+    "C": "Speed is sensed electrically by pulse counting, not by oil pressure."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-113",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "N1 refers to the rotational speed of",
+  "options": [
+   {
+    "id": "A",
+    "text": "the high-pressure compressor spool only, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "B",
+    "text": "the low-pressure spool (fan/LP compressor), expressed as a percentage of its reference maximum"
+   },
+   {
+    "id": "C",
+    "text": "the accessory gearbox input shaft, on most types in service today, at all normal power settings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "N1 definition."
+   }
+  ],
+  "explanation": {
+   "correct": "N1 is the LP spool (the fan on a turbofan); N2 is the HP (core) spool. Both are shown as percentages.",
+   "whyOthersAreWrong": {
+    "A": "The HP spool is designated N2.",
+    "C": "Gearbox speed is not designated N1."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-114",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine pressure ratio (EPR) used as a thrust setting parameter is the ratio of",
+  "options": [
+   {
+    "id": "A",
+    "text": "oil pressure to fuel pressure, throughout the flight envelope, as a matter of standard design"
+   },
+   {
+    "id": "B",
+    "text": "cabin pressure to ambient pressure, on the majority of installations"
+   },
+   {
+    "id": "C",
+    "text": "turbine discharge (exhaust) total pressure to intake total pressure"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "EPR definition."
+   }
+  ],
+  "explanation": {
+   "correct": "EPR compares the pressure at the engine exhaust with the pressure at the intake; it correlates closely with the thrust produced.",
+   "whyOthersAreWrong": {
+    "A": "EPR is a gas-path pressure ratio, unrelated to oil and fuel pressures.",
+    "B": "Cabin differential pressure is a pressurisation parameter, not EPR."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-115",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On engines that do not use EPR as the primary thrust parameter, thrust is normally set by reference to",
+  "options": [
+   {
+    "id": "A",
+    "text": "N1 (fan speed) for turbofans"
+   },
+   {
+    "id": "B",
+    "text": "EGT, which the pilot sets directly to a value"
+   },
+   {
+    "id": "C",
+    "text": "oil temperature, held at a fixed figure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "N1 thrust setting."
+   }
+  ],
+  "explanation": {
+   "correct": "Most modern turbofans are N1-rated: a target N1 gives the required thrust, computed from air data by the control system.",
+   "whyOthersAreWrong": {
+    "B": "EGT is a limiting parameter, never a thrust-setting target.",
+    "C": "Oil temperature is monitored, not used to set thrust."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-116",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine vibration monitoring systems typically measure vibration using",
+  "options": [
+   {
+    "id": "A",
+    "text": "microphones in the passenger cabin, in every phase of operation, regardless of altitude effects, by design and in all cases, as the normal fitted arrangement"
+   },
+   {
+    "id": "B",
+    "text": "accelerometers (piezoelectric pickups) mounted on the engine, with the signal processed to show vibration amplitude and sometimes fan/core balance information"
+   },
+   {
+    "id": "C",
+    "text": "strain gauges glued to the cockpit windows, under all approved conditions, with no exceptions in practice, in normal service use"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Vibration measurement."
+   }
+  ],
+  "explanation": {
+   "correct": "Engine-mounted accelerometers feed the vibration monitoring unit, which displays amplitude and can support trim balancing of the fan.",
+   "whyOthersAreWrong": {
+    "A": "Cabin noise measurement is not engine vibration monitoring.",
+    "C": "Window strain gauges play no part in vibration monitoring."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-117",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A sudden rise in indicated engine vibration accompanied by a fall in oil quantity may indicate",
+  "options": [
+   {
+    "id": "A",
+    "text": "a normal condition that needs no action, at all normal power settings, throughout the flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "an electrical fault in the cabin lighting system, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "a bearing failure or other internal mechanical damage requiring shutdown and inspection"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Vibration warning signs."
+   }
+  ],
+  "explanation": {
+   "correct": "High vibration with oil loss is a classic sign of internal failure; the engine should be shut down and inspected.",
+   "whyOthersAreWrong": {
+    "A": "Rising vibration is never treated as normal.",
+    "B": "The combination points to engine mechanical failure, not cabin electrics."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-118",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Oil pressure indication on the flight deck is provided by",
+  "options": [
+   {
+    "id": "A",
+    "text": "a pressure transmitter (e.g. ratiometer or electronic sensor) sensing pressure in the oil supply line to the bearings"
+   },
+   {
+    "id": "B",
+    "text": "a sight glass on the oil tank read by the crew in flight, on the majority of installations, in every phase of operation"
+   },
+   {
+    "id": "C",
+    "text": "the fuel pressure gauge used for both purposes, regardless of altitude effects, by design and in all cases"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Oil pressure indication."
+   }
+  ],
+  "explanation": {
+   "correct": "An electrical transmitter in the pressure line drives the flight-deck gauge/display so the crew can monitor bearing supply pressure.",
+   "whyOthersAreWrong": {
+    "B": "A sight glass shows quantity on the ground; it cannot be read in flight.",
+    "C": "Fuel and oil pressures have separate sensors and indications."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-119",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Oil temperature is normally sensed",
+  "options": [
+   {
+    "id": "A",
+    "text": "by the EGT probes in the exhaust, as the normal fitted arrangement, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "by a resistance bulb or thermocouple in the oil system, commonly at the tank outlet or in the return/scavenge line as defined by the type"
+   },
+   {
+    "id": "C",
+    "text": "by a bimetal strip on the outside of the cowling, in normal service use, on most types in service today, at all normal power settings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Oil temperature sensing."
+   }
+  ],
+  "explanation": {
+   "correct": "A temperature sensor immersed in the oil flow gives the crew and the monitoring system the oil temperature indication.",
+   "whyOthersAreWrong": {
+    "A": "EGT probes measure gas temperature, not oil temperature.",
+    "C": "Cowling surface temperature is not oil temperature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-120",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel flow indication is measured by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the tank float gauges alone, differentiated in the cockpit, throughout the flight envelope, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "a pressure gauge in the vent line, in every phase of operation, regardless of altitude effects, by design and in all cases"
+   },
+   {
+    "id": "C",
+    "text": "a flow transmitter (e.g. a turbine/vane or mass-flow unit) in the fuel feed line, displayed as flow rate and often totalised as fuel used"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Fuel flow measurement."
+   }
+  ],
+  "explanation": {
+   "correct": "The flowmeter in the engine feed line measures the actual flow to the engine; integrating it gives fuel used.",
+   "whyOthersAreWrong": {
+    "A": "Tank gauges measure quantity, not engine flow rate.",
+    "B": "Vent pressure does not measure fuel flow."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-121",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Manifold pressure (MAP) on a piston engine indicates",
+  "options": [
+   {
+    "id": "A",
+    "text": "the absolute pressure of the air (or mixture) in the induction manifold, and is a primary power-setting reference with rpm"
+   },
+   {
+    "id": "B",
+    "text": "the pressure inside the crankcase, as the normal fitted arrangement, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "C",
+    "text": "the exhaust back-pressure after the muffler, in normal service use, on most types in service today"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Manifold pressure."
+   }
+  ],
+  "explanation": {
+   "correct": "MAP, read on an absolute pressure gauge, together with rpm defines the power of a piston engine, especially with a constant-speed propeller.",
+   "whyOthersAreWrong": {
+    "B": "Crankcase pressure is not manifold pressure.",
+    "C": "Exhaust back-pressure is not used for power setting."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-122",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine torque indication is the primary power parameter on",
+  "options": [
+   {
+    "id": "A",
+    "text": "pure turbojet engines with no shaft output, throughout the flight envelope, as a matter of standard design"
+   },
+   {
+    "id": "B",
+    "text": "turboprop (and turboshaft) engines, measured by a torquemeter in the drive to the propeller/gearbox"
+   },
+   {
+    "id": "C",
+    "text": "gliders with retractable engines only, on the majority of installations, in every phase of operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Torque indication."
+   }
+  ],
+  "explanation": {
+   "correct": "Where power is delivered as shaft torque, a torquemeter (e.g. phase-shift or oil-pressure type) gives the power indication.",
+   "whyOthersAreWrong": {
+    "A": "A turbojet produces jet thrust and has no propeller torquemeter.",
+    "C": "Torque indication is standard on turboprops and turboshafts, not a glider speciality."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-123",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Propeller speed indication is obtained from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the airspeed indicator corrected for altitude, regardless of altitude effects, by design and in all cases, as the normal fitted arrangement"
+   },
+   {
+    "id": "B",
+    "text": "the manifold pressure gauge, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "C",
+    "text": "a tachometer sensor on the propeller shaft or reduction gearbox output, displayed as rpm or percentage"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Propeller speed indication."
+   }
+  ],
+  "explanation": {
+   "correct": "A dedicated speed pickup on the prop shaft/gearbox output drives the propeller rpm indication used by the governing system and crew.",
+   "whyOthersAreWrong": {
+    "A": "Airspeed is not propeller speed.",
+    "B": "MAP indicates induction pressure, not rotational speed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-124",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Nacelle (fire zone) temperature monitoring is fitted in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "detect overheating or fire conditions around the engine so the crew receives an early warning"
+   },
+   {
+    "id": "B",
+    "text": "measure the temperature of the passenger cabin floor, in normal service use, on most types in service today"
+   },
+   {
+    "id": "C",
+    "text": "control the wing anti-icing temperature, at all normal power settings, throughout the flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Nacelle temperature monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Temperature sensors/rate-of-rise detectors in the nacelle warn of hot-gas leaks or fire in the engine compartment.",
+   "whyOthersAreWrong": {
+    "B": "Cabin floor temperature is not monitored by the nacelle system.",
+    "C": "Wing anti-icing has its own control and sensing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-125",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On an electronic engine instrument display (e.g. EICAS/ECAM-type), exceedance of an engine limit typically results in",
+  "options": [
+   {
+    "id": "A",
+    "text": "the display switching off to protect itself, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "the parameter changing colour (amber/red), a warning message and recording of the exceedance for maintenance"
+   },
+   {
+    "id": "C",
+    "text": "the parameter being hidden until the next flight, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Exceedance display behaviour."
+   }
+  ],
+  "explanation": {
+   "correct": "Electronic displays use colour coding and messages to draw attention, and exceedances are latched/recorded for maintenance action.",
+   "whyOthersAreWrong": {
+    "A": "The display stays on; it highlights the exceedance.",
+    "C": "Exceedances are highlighted and recorded, never hidden."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-126",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A resistance temperature detector (RTD) indicates temperature by",
+  "options": [
+   {
+    "id": "A",
+    "text": "generating a voltage at a junction of two metals, by design and in all cases, as the normal fitted arrangement, under all approved conditions"
+   },
+   {
+    "id": "B",
+    "text": "expanding a liquid up a capillary tube, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "C",
+    "text": "the change of electrical resistance of its element with temperature, measured in a bridge or by the indicating unit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "RTD principle."
+   }
+  ],
+  "explanation": {
+   "correct": "RTDs (e.g. platinum or nickel elements) rely on the predictable resistance–temperature relationship of the sensing element.",
+   "whyOthersAreWrong": {
+    "A": "Voltage generation at a junction is the thermocouple principle.",
+    "B": "Liquid expansion describes a simple bulb thermometer."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-127",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Maintenance of engine indicating systems includes checks such as",
+  "options": [
+   {
+    "id": "A",
+    "text": "continuity and insulation checks of thermocouple harnesses, sensor resistance checks and comparison of indicated values against test equipment"
+   },
+   {
+    "id": "B",
+    "text": "repainting the instrument dials every 100 hours, at all normal power settings, throughout the flight envelope, as a matter of standard design"
+   },
+   {
+    "id": "C",
+    "text": "draining the EGT system of its indicating fluid, on the majority of installations, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Indication system maintenance."
+   }
+  ],
+  "explanation": {
+   "correct": "Thermocouple circuit resistance and insulation affect accuracy; sensors are checked against calibrated test sets during troubleshooting.",
+   "whyOthersAreWrong": {
+    "B": "Dial repainting is not an indicating-system maintenance task.",
+    "C": "EGT systems are electrical; there is no indicating fluid to drain."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-128",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.2",
+    "title": "Electric/Electronic Engine Indication Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If an EGT thermocouple harness develops increased circuit resistance (e.g. a corroded connection), a conventional millivolt-type indicator will tend to read",
+  "options": [
+   {
+    "id": "A",
+    "text": "higher than the true temperature in all cases, by design and in all cases"
+   },
+   {
+    "id": "B",
+    "text": "lower than the true temperature, because less current flows in the measuring circuit"
+   },
+   {
+    "id": "C",
+    "text": "exactly the same, because resistance has no effect, as the normal fitted arrangement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.2 Electric/Electronic Engine Indication Systems",
+    "locator": "Appendix I, 14.2",
+    "note": "Thermocouple circuit resistance error."
+   }
+  ],
+  "explanation": {
+   "correct": "In a current-driven millivolt indicator, added loop resistance reduces the current and the deflection — a falsely low reading.",
+   "whyOthersAreWrong": {
+    "A": "Added resistance reduces, not increases, the indicating current.",
+    "C": "Loop resistance is a known error source in these circuits."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

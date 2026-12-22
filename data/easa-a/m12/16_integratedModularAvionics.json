@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "EASA-M12-497",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Integrated modular avionics (IMA) differs from federated avionics in that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "each system keeps its own processor but they are painted the same colour, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "multiple functions share common computing and network resources instead of each function having its own dedicated box"
+   },
+   {
+    "id": "C",
+    "text": "all functions are combined into one single computer with no backup, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "IMA concept (ATA 42)."
+   }
+  ],
+  "explanation": {
+   "correct": "IMA hosts many applications on shared core processing modules with partitioned resources, interconnected by a data network — reducing weight, wiring and spares.",
+   "whyOthersAreWrong": {
+    "A": "Shared resources, not shared paint, define integration.",
+    "C": "IMA uses redundant modules; it is not a single computer."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-498",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Functions that may be hosted in an IMA installation include:",
+  "options": [
+   {
+    "id": "A",
+    "text": "bleed/air management, electrical load management, fuel management, brake/tyre/oleo monitoring, circuit-breaker monitoring and communications routing, among others"
+   },
+   {
+    "id": "B",
+    "text": "only the entertainment system for passengers, as part of the standard design practice for helicopters of this category in service today, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "the primary structure load monitoring of the fuselage, as part of the standard design practice for helicopters of this category in service today, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "IMA hosted functions."
+   }
+  ],
+  "explanation": {
+   "correct": "The Part-66 syllabus lists utility and systems-management functions (air, fuel, electrical, landing gear monitoring, BITE) as typical IMA guests.",
+   "whyOthersAreWrong": {
+    "B": "IMA hosts aircraft system functions, not only entertainment.",
+    "C": "Structural load monitoring is not a typical IMA hosted function in the syllabus list."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-499",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The core system of an IMA installation consists of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "processing modules, power supplies and network interfaces in cabinets, providing the computing platform for the hosted applications"
+   },
+   {
+    "id": "B",
+    "text": "the pilot's control column and the swashplate servos, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "a single large battery that powers all avionics, in every phase of flight and ground operation, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "IMA core system."
+   }
+  ],
+  "explanation": {
+   "correct": "Cabinets with line-replaceable modules (processors, I/O, power) form the core; applications are loaded as software onto this hardware platform.",
+   "whyOthersAreWrong": {
+    "B": "Controls and servos are flight-control equipment, not the IMA core.",
+    "C": "Power supply modules are part of it, but the core is the computing platform."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-500",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Partitioning in IMA ensures that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "each application has its own separate cabinet and wiring loom, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "the applications can only run one at a time in sequence, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "applications are separated in time and memory so a fault in one cannot corrupt or monopolise the resources of another"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "Robust partitioning."
+   }
+  ],
+  "explanation": {
+   "correct": "Spatial and temporal partitioning is the safety basis for mixing criticality levels on shared hardware.",
+   "whyOthersAreWrong": {
+    "A": "Partitioning is logical (software-enforced), not separate cabinets.",
+    "B": "Applications run concurrently within their partitions."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-501",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The network in an IMA system (e.g. AFDX/ARINC 664 type) provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "internet access for passengers in the cabin, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "deterministic data exchange between modules and systems with defined bandwidth and redundancy"
+   },
+   {
+    "id": "C",
+    "text": "the electrical power distribution to all avionics boxes, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "IMA network components."
+   }
+  ],
+  "explanation": {
+   "correct": "Avionics data networks give guaranteed, redundant communication between the core modules and remote data concentrators/systems.",
+   "whyOthersAreWrong": {
+    "A": "Cabin internet is a separate connectivity service.",
+    "C": "Power distribution is by the electrical system, not the data network."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-502",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Remote data concentrators (RDCs) in an IMA architecture are used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "store the passengers' in-flight entertainment content, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "convert AC power to DC for the avionics bay, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "collect analogue/discrete signals from sensors and systems near their source and pass them digitally over the network"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "RDC function."
+   }
+  ],
+  "explanation": {
+   "correct": "Concentrators digitise local signals, saving the weight and complexity of running every wire back to the core cabinets.",
+   "whyOthersAreWrong": {
+    "A": "Entertainment storage is not an RDC function.",
+    "B": "Power conversion is done by TRUs/converters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-503",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A major maintenance advantage of IMA is that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "no software control is needed because the hardware never changes, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "functions can be updated or added by loading approved software onto common hardware, and faulty modules are replaced as LRUs"
+   },
+   {
+    "id": "C",
+    "text": "all avionics faults are repaired by replacing the whole cabinet, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "IMA maintenance concept."
+   }
+  ],
+  "explanation": {
+   "correct": "Hardware/software separation means capability changes are software loads under configuration control; module-level replacement keeps turnaround short.",
+   "whyOthersAreWrong": {
+    "A": "Software loading is strictly controlled configuration work.",
+    "C": "Replacement is at module level, not whole cabinets."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-504",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Electrical load management hosted in IMA can:",
+  "options": [
+   {
+    "id": "A",
+    "text": "shed and restore electrical loads automatically according to the available generation and flight phase"
+   },
+   {
+    "id": "B",
+    "text": "increase the generator output beyond its rated limit, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "replace the circuit breakers protecting the wiring, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "Electrical load management function."
+   }
+  ],
+  "explanation": {
+   "correct": "Load management protects the sources by prioritising loads; wiring protection remains with CBs/limiters.",
+   "whyOthersAreWrong": {
+    "B": "It cannot raise a generator's physical rating.",
+    "C": "Load management complements, not replaces, circuit protection."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-505",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Circuit-breaker monitoring by the IMA system means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the state (open/tripped) of electronic or monitored breakers is known to the system and can be displayed to crew/maintenance instead of relying on physical inspection of a CB panel"
+   },
+   {
+    "id": "B",
+    "text": "the system can reset tripped breakers automatically without limit, in accordance with the general design practice for helicopters certificated in this category, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "physical circuit breakers are no longer fitted anywhere, in accordance with the general design practice for helicopters certificated in this category, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "CB monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Electronic circuit-breaker devices report their state and can be controlled/monitored through the system — with reset policies still governed by procedure.",
+   "whyOthersAreWrong": {
+    "B": "Automatic unlimited resetting would defeat protection.",
+    "C": "Conventional CBs remain in many circuits alongside monitored ones."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-506",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(a)",
+    "title": "Integrated Modular Avionics — System Description and Theory"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fuel management as an IMA function can include:",
+  "options": [
+   {
+    "id": "A",
+    "text": "deciding the price paid for fuel at each uplift, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "replacing the fuel quantity probes in the tanks, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "quantity processing, pump and valve control, refuel sequencing and centre-of-gravity management by transfer scheduling"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(a) Integrated Modular Avionics — System Description and Theory",
+    "locator": "Appendix I, 12.17(a)",
+    "note": "Fuel management function."
+   }
+  ],
+  "explanation": {
+   "correct": "Hosting fuel logic in IMA lets transfer and CG control be automated and integrated with warnings and displays.",
+   "whyOthersAreWrong": {
+    "A": "Fuel purchasing is a commercial matter.",
+    "B": "Probes remain the sensors; IMA processes their signals."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-507",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical IMA layout, the core cabinets are installed:",
+  "options": [
+   {
+    "id": "A",
+    "text": "in the baggage compartment behind loose cargo restraints, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "in the avionics/electrical bay with cooling provision, duplicated so that loss of one cabinet or module does not remove all hosted functions"
+   },
+   {
+    "id": "C",
+    "text": "outside the fuselage in a ventral fairing exposed to the airflow, across the whole approved operating envelope, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "IMA installation layout."
+   }
+  ],
+  "explanation": {
+   "correct": "Redundancy and environment drive the layout: separated, cooled cabinets with segregated network/power feeds.",
+   "whyOthersAreWrong": {
+    "A": "Avionics are never stowed with loose cargo.",
+    "C": "Core computing is installed inside the pressure/environment-controlled airframe."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-508",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A typical IMA layout separates resources so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "all applications, critical or not, share one single module, as specified for helicopters operating under the applicable certification basis for the type, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "non-critical functions are given priority over flight functions, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "critical and non-critical applications are hosted with appropriate redundancy and segregation (e.g. flight-related functions duplicated across cabinets/channels)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "Layout segregation principles."
+   }
+  ],
+  "explanation": {
+   "correct": "Layouts allocate functions to modules/channels by criticality, with cross-channel monitoring and reversion.",
+   "whyOthersAreWrong": {
+    "A": "A single shared module for everything would be a single point of failure.",
+    "B": "Flight functions always have priority in allocation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-509",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Data loading of IMA modules is performed:",
+  "options": [
+   {
+    "id": "A",
+    "text": "by removing the memory chips and posting them to the manufacturer, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "through the aircraft data-loading system using approved software parts, with configuration verification after loading"
+   },
+   {
+    "id": "C",
+    "text": "by the crew in flight whenever a new version is available, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "IMA software loading."
+   }
+  ],
+  "explanation": {
+   "correct": "Loadable software aircraft parts are installed via the data loader (or network) on the ground, followed by part-number/configuration checks.",
+   "whyOthersAreWrong": {
+    "A": "Chips are not removed for routine loads.",
+    "C": "Loading is a ground maintenance task under configuration control."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-510",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "BITE (built-in test equipment) in an IMA system provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "continuous and initiated testing of modules and interfaces, reporting faults to the central maintenance function"
+   },
+   {
+    "id": "B",
+    "text": "a physical test panel with test lamps for each wire, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "the means to bypass failed safety functions in flight, whenever the system is in operation, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "IMA BITE."
+   }
+  ],
+  "explanation": {
+   "correct": "BITE isolates faults to the module/interface level and feeds the on-board maintenance system, reducing no-fault-found removals.",
+   "whyOthersAreWrong": {
+    "B": "BITE is electronic self-test, not a lamp panel.",
+    "C": "BITE never bypasses safety functions."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-511",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If one processing module in an IMA cabinet fails in flight, the typical design response is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the hosted functions on that module are lost or transferred to a redundant module per the redundancy design, with a crew/maintenance status message"
+   },
+   {
+    "id": "B",
+    "text": "all avionics in the helicopter shut down immediately, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "the module is repaired by the crew using spare parts carried on board, throughout the normal flight envelope, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "Module failure behaviour."
+   }
+  ],
+  "explanation": {
+   "correct": "Graceful degradation is the design goal: redundancy absorbs the failure and the status is annunciated for post-flight action.",
+   "whyOthersAreWrong": {
+    "B": "Total shutdown is what redundancy exists to prevent.",
+    "C": "In-flight repair of modules is not a design feature."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-512",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cooling of IMA cabinets is critical because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the modules only work at temperatures below freezing point, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "cooling air is also used to pressurise the cabin, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "concentrated computing modules generate significant heat; cooling failure leads to module shutdowns and loss of hosted functions"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "IMA cooling."
+   }
+  ],
+  "explanation": {
+   "correct": "Avionics ventilation control (itself often an IMA-managed function) keeps the bay within limits; overheat is a monitored fault.",
+   "whyOthersAreWrong": {
+    "A": "Modules work across a normal equipment temperature range, not below freezing only.",
+    "B": "Cabinet cooling air is ventilation, not cabin pressurisation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-513",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A typical layout places remote data concentrators:",
+  "options": [
+   {
+    "id": "A",
+    "text": "all together in one box next to the battery, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "distributed around the airframe near the systems they serve, connected to the core by the redundant network"
+   },
+   {
+    "id": "C",
+    "text": "inside the fuel tanks to sense quantity directly, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "RDC placement."
+   }
+  ],
+  "explanation": {
+   "correct": "Distribution saves wiring weight and keeps analogue runs short; the network carries the digitised data.",
+   "whyOthersAreWrong": {
+    "A": "Concentrating them centrally would defeat their purpose.",
+    "C": "Tank quantity uses its own probes and processing, not RDCs in the tank."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-514",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The network switches in an IMA layout are duplicated because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "two switches are needed to reach the required data speed, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "regulations require every component to be painted in duplicate, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "the network is the communication backbone: a single switch failure must not isolate modules or systems"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "Network redundancy."
+   }
+  ],
+  "explanation": {
+   "correct": "Dual (or more) networks with redundant switches give the deterministic communication the hosted functions depend on.",
+   "whyOthersAreWrong": {
+    "A": "Speed is a design parameter, not the reason for duplication.",
+    "B": "Duplication is for fault tolerance, not appearance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-515",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Configuration of an IMA installation after module replacement is verified by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "flying the aircraft to see whether everything seems to work, following the design and operating practice normally applied to helicopters of this class, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "checking the loaded software part numbers and hardware configuration against the aircraft's approved configuration (e.g. via the maintenance system)"
+   },
+   {
+    "id": "C",
+    "text": "comparing the cabinet's weight before and after the change, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "Post-replacement configuration check."
+   }
+  ],
+  "explanation": {
+   "correct": "Interchangeability depends on correct software/configuration; the maintenance system displays the as-loaded state for verification.",
+   "whyOthersAreWrong": {
+    "A": "A flight is not the configuration verification method.",
+    "C": "Weight comparison proves nothing about configuration."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-516",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.17(b)",
+    "title": "Integrated Modular Avionics — Typical System Layouts"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Compared with a federated layout, an IMA layout typically results in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "fewer unique box types and less wiring, but a greater dependence on correct software configuration and network health"
+   },
+   {
+    "id": "B",
+    "text": "more wiring, because every function needs its own network cable, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "the elimination of all line-replaceable units from the aircraft, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.17(b) Integrated Modular Avionics — Typical System Layouts",
+    "locator": "Appendix I, 12.17(b)",
+    "note": "IMA layout trade-offs."
+   }
+  ],
+  "explanation": {
+   "correct": "Common modules reduce spares variety and harness weight; the price is rigorous software/configuration control.",
+   "whyOthersAreWrong": {
+    "B": "IMA reduces wiring through shared networks and concentrators.",
+    "C": "Modules themselves are the LRUs of an IMA system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

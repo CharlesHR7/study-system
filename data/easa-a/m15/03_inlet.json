@@ -1,0 +1,802 @@
+[
+  {
+    "id": "EASA-M15-049",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The primary purpose of the engine intake (inlet) duct is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "deliver air to the compressor face at a uniform pressure and velocity, with minimum loss and distortion"
+      },
+      {
+        "id": "B",
+        "text": "accelerate the air to the highest possible velocity before it reaches the compressor first stage"
+      },
+      {
+        "id": "C",
+        "text": "heat the incoming air so that icing cannot form on the compressor blades during flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Compressor inlet ducts: function."
+      }
+    ],
+    "explanation": {
+      "correct": "The intake is a diffuser system that slows and conditions the air, presenting an even, low-loss flow to the fan/compressor face in all flight conditions.",
+      "whyOthersAreWrong": {
+        "B": "The intake slows the air (diffusion), it does not accelerate it toward the compressor.",
+        "C": "Intakes do not heat the air as their primary function; anti-icing is a separate protective system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-050",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a subsonic intake, as the air progresses toward the compressor face, its:",
+    "options": [
+      {
+        "id": "A",
+        "text": "velocity increases and its static pressure decreases (expansion)"
+      },
+      {
+        "id": "B",
+        "text": "velocity decreases and its static pressure increases (diffusion)"
+      },
+      {
+        "id": "C",
+        "text": "velocity and static pressure both decrease along the duct length"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Subsonic inlet operation: diffusion."
+      }
+    ],
+    "explanation": {
+      "correct": "The divergent subsonic duct diffuses the flow: kinetic energy is traded for pressure, raising static pressure and lowering velocity and Mach at the fan face.",
+      "whyOthersAreWrong": {
+        "A": "Acceleration with falling pressure describes a nozzle, the opposite of the intake's job.",
+        "C": "Static pressure rises in a diffuser; both quantities do not fall together."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-051",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "At high aircraft incidence or in crosswind take-off conditions, an intake may suffer:",
+    "options": [
+      {
+        "id": "A",
+        "text": "excessive pressure recovery that over-pressurises the fan casing beyond its design limit"
+      },
+      {
+        "id": "B",
+        "text": "complete blockage by the boundary layer air that is deliberately ducted into the intake"
+      },
+      {
+        "id": "C",
+        "text": "flow separation at the lip and distortion at the compressor face, risking compressor stall"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Effects of inlet configurations and operating conditions."
+      }
+    ],
+    "explanation": {
+      "correct": "Separated, uneven flow at the face (distortion) reduces compressor stability margin and can provoke stall or surge, especially at high incidence and crosswinds.",
+      "whyOthersAreWrong": {
+        "A": "Pressure recovery falls, not rises, in these conditions; over-pressurisation is not the hazard.",
+        "B": "Boundary-layer air is kept out by design (e.g. splitter plates/diverters); blockage by it is not the described failure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-052",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Intake ice protection on a turbine engine typically uses:",
+    "options": [
+      {
+        "id": "A",
+        "text": "hot air bled from the compressor, ducted to the intake lip and cowl surfaces"
+      },
+      {
+        "id": "B",
+        "text": "hot exhaust gas routed forward along the outside of the nacelle to the lip"
+      },
+      {
+        "id": "C",
+        "text": "electrical heating mats bonded over the compressor blades themselves"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet ice protection methods."
+      }
+    ],
+    "explanation": {
+      "correct": "Engine anti-icing bleeds hot compressor air into the nose cowl/lip to keep it above freezing; some types add electrical heating on spinner or intake parts.",
+      "whyOthersAreWrong": {
+        "B": "Exhaust gas is far too hot and dirty to route to the intake; compressor bleed air is the standard medium.",
+        "C": "Compressor blades are not electrically heated; the protected parts are the intake lip, cowl and sometimes guide vanes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-053",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ice forming on an unprotected intake during flight is dangerous mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the weight of the ice alone is enough to exceed the nacelle structural design limit load"
+      },
+      {
+        "id": "B",
+        "text": "shed ice can be ingested and damage the fan/compressor, and the build-up distorts the airflow"
+      },
+      {
+        "id": "C",
+        "text": "ice melts into the fuel system and contaminates the fuel with free water at the filter"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Ice protection: hazards of intake icing."
+      }
+    ],
+    "explanation": {
+      "correct": "Intake ice both chokes/distorts the flow and, when it sheds, becomes hard FOD that can wreck rotating blades — hence anti-icing is selected before icing is encountered.",
+      "whyOthersAreWrong": {
+        "A": "Ice weight is a minor factor; ingestion damage and flow distortion are the real dangers.",
+        "C": "Melted intake ice does not reach the fuel system; the systems are entirely separate."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-054",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A bellmouth intake fitted for ground test running is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the thrust measured on the bed by accelerating the air into the compressor face"
+      },
+      {
+        "id": "B",
+        "text": "protect the intake from FOD by completely closing the front of the engine during runs"
+      },
+      {
+        "id": "C",
+        "text": "provide smooth, undistorted airflow into the engine on the test bed, avoiding lip separation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet configurations: bellmouth for testing."
+      }
+    ],
+    "explanation": {
+      "correct": "The flared bellmouth gives the clean, attached flow a test cell needs for accurate performance measurement, replacing the flight intake.",
+      "whyOthersAreWrong": {
+        "A": "A bellmouth does not boost thrust; it standardises the inlet condition for measurement.",
+        "B": "It is open to the airflow; it does not close off the engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-055",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On a supersonic intake, the shock system is designed to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "slow the air to subsonic speed before the compressor face with the least total-pressure loss"
+      },
+      {
+        "id": "B",
+        "text": "keep the air supersonic through the compressor so the stages work at maximum efficiency"
+      },
+      {
+        "id": "C",
+        "text": "cool the air by expansion so the compressor can handle the high flight Mach number flow"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Supersonic inlet operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Compressors cannot accept supersonic axial flow efficiently; ramps/cones position shocks to decelerate the flow to subsonic with good pressure recovery.",
+      "whyOthersAreWrong": {
+        "B": "Compressor blading works with subsonic relative flow at the face; the intake must slow the air first.",
+        "C": "The shocks compress and heat the air, they do not cool it by expansion."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-056",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Pressure recovery of an intake is the ratio of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "static pressure at the compressor face to the ambient static pressure outside"
+      },
+      {
+        "id": "B",
+        "text": "total pressure delivered at the compressor face to the free-stream total pressure"
+      },
+      {
+        "id": "C",
+        "text": "intake exit velocity to free-stream flight velocity at the same flight condition"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet pressure recovery."
+      }
+    ],
+    "explanation": {
+      "correct": "Recovery measures how much of the free-stream total pressure survives the intake; high recovery means low loss and better engine performance.",
+      "whyOthersAreWrong": {
+        "A": "The definition uses total pressures, not static pressures.",
+        "C": "Velocity ratio is not the definition of pressure recovery."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-057",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vortex generators or a vortex dissipator (blow-away jet) on some intakes are used at low speed to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the intake pressure recovery at high cruising Mach numbers during long-range cruise flight"
+      },
+      {
+        "id": "B",
+        "text": "generate extra lift on the nacelle so that the engine can be mounted closer to the ground surface"
+      },
+      {
+        "id": "C",
+        "text": "break up the ground vortex that can form between the intake and the ground, preventing FOD ingestion and distortion"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet vortex control at low speed."
+      }
+    ],
+    "explanation": {
+      "correct": "At high power and low forward speed a vortex can stretch from the ground into the intake, lifting debris and distorting flow; dissipators disrupt it.",
+      "whyOthersAreWrong": {
+        "A": "The ground vortex is a low-speed, high-power phenomenon, not a cruise problem.",
+        "B": "Vortex devices do not produce lift for ground clearance purposes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-058",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A part-span shroud (snubber) is not an intake feature; but intake guide vanes ahead of the fan on some engines serve to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "straighten and direct the airflow onto the fan/compressor at the correct angle"
+      },
+      {
+        "id": "B",
+        "text": "drive the fan from the accessory gearbox during engine starting on the ground"
+      },
+      {
+        "id": "C",
+        "text": "seal the intake against reverse airflow during thrust reverser operation checks"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet guide vanes function."
+      }
+    ],
+    "explanation": {
+      "correct": "Inlet guide vanes (where fitted) condition the flow angle into the first rotating stage; variable types also aid compressor stability control.",
+      "whyOthersAreWrong": {
+        "B": "Guide vanes are stationary aerofoils; they do not drive anything.",
+        "C": "Sealing against reverse flow is not a guide-vane function."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-059",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Intake distortion is most likely to cause which engine response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Turbine blade creep due to the higher temperatures generated inside the intake duct"
+      },
+      {
+        "id": "B",
+        "text": "Compressor stall or surge due to uneven pressure and velocity at the compressor face"
+      },
+      {
+        "id": "C",
+        "text": "Fuel control hunting due to the pressure signals being taken from the intake casing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Effects of inlet distortion."
+      }
+    ],
+    "explanation": {
+      "correct": "Distortion eats into the compressor's stall margin; a stalled sector can trigger rotating stall or a full surge.",
+      "whyOthersAreWrong": {
+        "A": "Creep is a long-term hot-section phenomenon; intake distortion does not heat the intake duct.",
+        "C": "Fuel control sensing uses compressor pressures, and hunting is not the classic distortion outcome."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-060",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a podded underwing intake at take-off rotation, the lower lip is most at risk of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "overheating because of its proximity to the exhaust of the adjacent engine installation"
+      },
+      {
+        "id": "B",
+        "text": "ice accretion because the lower lip is always colder than the upper lip in all conditions"
+      },
+      {
+        "id": "C",
+        "text": "flow separation because the airflow must turn sharply around the lip at high incidence"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet behaviour at high incidence."
+      }
+    ],
+    "explanation": {
+      "correct": "At high angle of attack the flow accelerates around the lower (windward) lip and can separate, causing distortion just when full power is demanded.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust proximity is not a lower-lip hazard on an underwing pod.",
+        "B": "Icing risk depends on conditions and protection, not on an always-colder lower lip."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-061",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An intake anti-ice system left ON at high power in warm conditions can:",
+    "options": [
+      {
+        "id": "A",
+        "text": "raise EGT and reduce available thrust, because bleed air is taken from the compressor"
+      },
+      {
+        "id": "B",
+        "text": "increase thrust, because the hot bleed air adds energy to the intake airflow stream"
+      },
+      {
+        "id": "C",
+        "text": "damage the fuel pump, because the bleed air is also supplied to the fuel system tanks"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Anti-ice bleed: performance penalty."
+      }
+    ],
+    "explanation": {
+      "correct": "Bleed extraction costs compressor work and raises cycle temperatures; the flight manual limits anti-ice use accordingly.",
+      "whyOthersAreWrong": {
+        "B": "Bleed air is a penalty, not a bonus: the bled air has been compressed at the cost of turbine work.",
+        "C": "Intake anti-ice bleed is not routed to the fuel system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-062",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The intake of a turboshaft helicopter installation commonly incorporates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a long supersonic diffuser designed for the high forward speeds of helicopter flight"
+      },
+      {
+        "id": "B",
+        "text": "a particle separator or filter to protect the compressor from sand, dust and FOD"
+      },
+      {
+        "id": "C",
+        "text": "a thrust reverser cascade that is used to slow the helicopter after landing on ground"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Turboshaft inlet configurations."
+      }
+    ],
+    "explanation": {
+      "correct": "Low-level operation in dust and debris makes inlet barrier filters/particle separators standard protection on helicopter turboshafts.",
+      "whyOthersAreWrong": {
+        "A": "Helicopters fly slowly; their intakes are subsonic and short, not supersonic diffusers.",
+        "C": "Helicopter turboshaft intakes do not contain thrust reversers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-063",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Distortion descriptors (such as DC60) are used by engine manufacturers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "state the electrical current rating of the intake anti-ice heating elements fitted to the nose cowl assembly"
+      },
+      {
+        "id": "B",
+        "text": "define the maximum continuous time the intake may be operated with separated flow at the compressor face"
+      },
+      {
+        "id": "C",
+        "text": "quantify the allowable total-pressure distortion at the compressor face for certification of an intake/engine match"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Intake/engine compatibility: distortion measurement."
+      }
+    ],
+    "explanation": {
+      "correct": "Distortion indices summarise the face pressure pattern so a limit can be set that keeps adequate stall margin for the matched intake and engine.",
+      "whyOthersAreWrong": {
+        "A": "The index is aerodynamic, not an electrical rating.",
+        "B": "Operation with separated face flow is not permitted for a set time; distortion limits prevent it."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-064",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.3",
+        "title": "Inlet"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bird strike certification of the intake and fan primarily ensures that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "after striking specified birds, the engine keeps producing useful thrust without dangerous debris release"
+      },
+      {
+        "id": "B",
+        "text": "no bird can ever enter the intake at any speed because of a protective grille fitted at the lip"
+      },
+      {
+        "id": "C",
+        "text": "the intake lip alone absorbs the whole impact without any effect on the running engine behind it"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.3 Inlet",
+        "locator": "Appendix I, 15.3",
+        "note": "Inlet effects: bird ingestion."
+      }
+    ],
+    "explanation": {
+      "correct": "Certification requires demonstrated continued safe operation (or safe shutdown) after bird ingestion, with no hazardous fragments escaping the nacelle.",
+      "whyOthersAreWrong": {
+        "B": "Protective grilles are not fitted to transport intakes; ingestion must be tolerated, not prevented by a screen.",
+        "C": "The whole engine, not just the lip, is involved in surviving the strike."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:2",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

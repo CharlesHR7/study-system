@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "EASA-M12-045",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cyclic control in a helicopter primarily controls:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the total lift of the rotor by changing all blade pitches together, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the tilt of the main-rotor disc, and therefore movement in the horizontal plane"
+   },
+   {
+    "id": "C",
+    "text": "the pitch of the tail rotor to control yaw about the mast axis"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Cyclic control function (ATA 67)."
+   }
+  ],
+  "explanation": {
+   "correct": "Cyclic feathering tilts the tip-path plane; the thrust vector tilts with it, moving the helicopter in the direction of tilt.",
+   "whyOthersAreWrong": {
+    "A": "Changing all pitches together is the collective control.",
+    "C": "Tail-rotor pitch is controlled by the pedals (yaw control)."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-046",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The collective control primarily changes:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the tilt of the swashplate without changing blade pitch angles"
+   },
+   {
+    "id": "B",
+    "text": "the rpm of the rotor by direct mechanical action on the governor"
+   },
+   {
+    "id": "C",
+    "text": "the pitch angle of all main-rotor blades simultaneously and equally"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Collective control function."
+   }
+  ],
+  "explanation": {
+   "correct": "Raising collective increases every blade's pitch together, increasing total rotor thrust for climb or hover.",
+   "whyOthersAreWrong": {
+    "A": "Swashplate tilt is the cyclic function; collective moves the swashplate bodily up or down.",
+    "B": "Rpm is held by the engine governor/throttle correlation, not directly by the collective linkage."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-047",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The swashplate (control plate) assembly consists of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "two rotating stars locked together and driven by the rotor mast, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "a stationary (non-rotating) star and a rotating star separated by a bearing"
+   },
+   {
+    "id": "C",
+    "text": "a single fixed plate through which the pitch links slide freely"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Swashplate construction."
+   }
+  ],
+  "explanation": {
+   "correct": "The lower star takes the control inputs without rotating; the upper star rotates with the rotor and carries the pitch links, the bearing allowing relative rotation.",
+   "whyOthersAreWrong": {
+    "A": "Only the upper star rotates; the lower must stay stationary to accept the servo inputs.",
+    "C": "The pitch links attach to the rotating star; they do not slide through a fixed plate."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-048",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Moving the cyclic forward causes the swashplate to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "tilt so that blade pitch varies cyclically around the disc, tilting the disc forward"
+   },
+   {
+    "id": "B",
+    "text": "rise bodily, increasing the pitch of all blades by the same amount"
+   },
+   {
+    "id": "C",
+    "text": "rotate faster than the mast, advancing the pitch phase by 90 degrees"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Swashplate response to cyclic input."
+   }
+  ],
+  "explanation": {
+   "correct": "Cyclic input tilts the swashplate; each blade's pitch then varies once per revolution, flapping the disc in the commanded direction (with phase lag applied).",
+   "whyOthersAreWrong": {
+    "B": "Bodily rise is the collective input, not cyclic.",
+    "C": "The swashplate rotates at mast speed; phase is set by control geometry, not speed difference."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-049",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Scissors (anti-rotation links) on the swashplate are fitted to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "drive the rotating star with the mast and keep the stationary star from rotating"
+   },
+   {
+    "id": "B",
+    "text": "limit the maximum tilt of the swashplate in any direction of travel"
+   },
+   {
+    "id": "C",
+    "text": "connect the pitch links to the blade pitch horns at the correct angle, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Swashplate scissors function."
+   }
+  ],
+  "explanation": {
+   "correct": "One scissor set drives the rotating star from the mast; another prevents the stationary star rotating with it, keeping control orientation fixed.",
+   "whyOthersAreWrong": {
+    "B": "Tilt limits are set by stops and geometry, not by the scissors.",
+    "C": "Pitch links connect by their own ball joints, not via the scissors."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-050",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Yaw control on a conventional helicopter is achieved by the pedals varying:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the speed of the tail rotor through a variable-ratio gearbox"
+   },
+   {
+    "id": "B",
+    "text": "the deflection of a rudder hinged on the vertical fin surface"
+   },
+   {
+    "id": "C",
+    "text": "the pitch of the tail-rotor blades, changing anti-torque thrust"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Yaw (anti-torque) control."
+   }
+  ],
+  "explanation": {
+   "correct": "Pedal inputs change tail-rotor blade pitch collectively, increasing or decreasing the sideways thrust that balances torque.",
+   "whyOthersAreWrong": {
+    "A": "Tail-rotor speed is a fixed ratio of main-rotor speed.",
+    "B": "A fin rudder is ineffective at hover speeds and is not the yaw control."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-051",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fenestron provides anti-torque thrust by using:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a jet of engine exhaust gas ejected sideways at the tail cone"
+   },
+   {
+    "id": "B",
+    "text": "a multi-blade fan turning inside a duct built into the tail fin"
+   },
+   {
+    "id": "C",
+    "text": "a variable-pitch propeller mounted on the horizontal stabiliser"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Fenestron anti-torque system."
+   }
+  ],
+  "explanation": {
+   "correct": "The ducted fan gives protected, evenly distributed anti-torque thrust; pedal input varies the fan blade pitch.",
+   "whyOthersAreWrong": {
+    "A": "Exhaust jet thrust describes the NOTAR thruster concept, not a fenestron.",
+    "C": "No propeller is fitted to the stabiliser for anti-torque."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-052",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a fully articulated rotor head, each blade is able to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "flap and feather, but never move in the plane of rotation"
+   },
+   {
+    "id": "B",
+    "text": "feather only, all other movement being prevented by the hub"
+   },
+   {
+    "id": "C",
+    "text": "flap, lead-lag and feather about its own hinges or bearings"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Fully articulated rotor head motions."
+   }
+  ],
+  "explanation": {
+   "correct": "Separate flapping and drag hinges plus pitch bearings give each blade three freedoms, relieving root stresses.",
+   "whyOthersAreWrong": {
+    "A": "In-plane movement is provided by the drag hinge; it is essential, not prevented.",
+    "B": "Feathering alone describes no real hub; even rigid heads allow flap flexure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-053",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A semi-rigid (teetering) rotor head, typical of two-blade rotors, allows the blades to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "move independently in flap and lead-lag on separate hinge pins, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "see-saw (teeter) together about a single underslung hinge, with feathering"
+   },
+   {
+    "id": "C",
+    "text": "remain fixed to the hub, flexing only in the blade spars"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Semi-rigid (teetering) head design."
+   }
+  ],
+  "explanation": {
+   "correct": "The two blades form one unit that teeters on the mast; underslinging keeps the rotor CG height constant to reduce vibration.",
+   "whyOthersAreWrong": {
+    "A": "Independent hinges describe a fully articulated head.",
+    "C": "A completely fixed pair describes a rigid rotor, not a teetering one."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-054",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A rigid (hingeless) rotor head transmits flapping and lead-lag movements by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "elastic flexing of the blade root and hub flexures instead of mechanical hinges"
+   },
+   {
+    "id": "B",
+    "text": "large roller bearings that allow unlimited angular movement at the root"
+   },
+   {
+    "id": "C",
+    "text": "hydraulic dampers that pivot the whole head on the mast axis"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Hingeless rotor head principles."
+   }
+  ],
+  "explanation": {
+   "correct": "Composite flexures and blade root bending absorb the motions; the head also transmits large hub moments into the airframe.",
+   "whyOthersAreWrong": {
+    "B": "Hingeless heads deliberately avoid conventional flap/drag hinge bearings.",
+    "C": "Dampers restrain motion; they do not provide the flapping freedom."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-055",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Blade dampers (lead-lag dampers) are usually of which type on modern helicopters?",
+  "options": [
+   {
+    "id": "A",
+    "text": "hydraulic or elastomeric units resisting in-plane blade movement rate"
+   },
+   {
+    "id": "B",
+    "text": "friction discs clamped by springs to prevent all blade movement, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "centrifugal weights that lock the blade at high rotor rpm"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Blade damper types and function."
+   }
+  ],
+  "explanation": {
+   "correct": "Hydraulic or elastomeric dampers control the rate of lead-lag motion, protecting against ground resonance and excessive hunting.",
+   "whyOthersAreWrong": {
+    "B": "Dampers permit movement; they do not clamp blades immobile.",
+    "C": "Centrifugal locking is not a damper function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-056",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Elastomeric bearings in a rotor head are used because they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase the stiffness of the pitch links under high centrifugal loads"
+   },
+   {
+    "id": "B",
+    "text": "act as the primary load path for the fuselage lift structure"
+   },
+   {
+    "id": "C",
+    "text": "provide the required angular movement with no lubrication or rotating parts"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Elastomeric bearing advantages."
+   }
+  ],
+  "explanation": {
+   "correct": "Laminated rubber/metal bearings flex to allow flap, lead-lag and feathering with minimal maintenance and no lubrication.",
+   "whyOthersAreWrong": {
+    "A": "Pitch-link stiffness is a property of the link itself.",
+    "B": "They are hub bearings, not the fuselage primary lift structure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-057",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Main-rotor blades are most commonly constructed today as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "solid spruce laminations covered with doped fabric over the whole blade, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "composite spars and skins with a honeycomb or foam core, often with a replaceable erosion strip"
+   },
+   {
+    "id": "C",
+    "text": "welded steel tubes covered with riveted aluminium sheet panels, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Modern rotor blade construction."
+   }
+  ],
+  "explanation": {
+   "correct": "Composite construction gives tailored stiffness, damage tolerance and a long fatigue life; a metal leading-edge strip protects against rain and sand erosion.",
+   "whyOthersAreWrong": {
+    "A": "Wooden fabric-covered blades are obsolete for modern types.",
+    "C": "Welded tube construction is not used for production rotor blades."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-058",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Rotor blades are attached to the hub in a way that must primarily react:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the weight of the blade only, all other loads being small"
+   },
+   {
+    "id": "B",
+    "text": "the engine torque transmitted through the pitch links alone"
+   },
+   {
+    "id": "C",
+    "text": "the very high centrifugal load of the blade in tension"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Blade attachment loads."
+   }
+  ],
+  "explanation": {
+   "correct": "Centrifugal force is the dominant blade load, and the root attachment (pins, straps or bearings) is designed around carrying it.",
+   "whyOthersAreWrong": {
+    "A": "Blade weight is trivial compared with centrifugal load.",
+    "B": "Pitch links carry only small control loads, not drive torque."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-059",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The tail rotor on many helicopters is of the teetering, delta-hinge type. The delta hinge geometry also provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "automatic tracking adjustment as the blades wear in service, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "pitch-flap coupling that reduces flapping by changing blade pitch"
+   },
+   {
+    "id": "C",
+    "text": "a means of folding the tail rotor for shipboard stowage"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Delta hinge / pitch-flap coupling."
+   }
+  ],
+  "explanation": {
+   "correct": "Angling the flapping hinge makes a flapping blade change pitch toward fine, limiting flap excursions without separate devices.",
+   "whyOthersAreWrong": {
+    "A": "Tracking is adjusted by tabs/links during maintenance, not automatically.",
+    "C": "Folding is a separate mechanical feature unrelated to delta geometry."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-060",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fixed stabiliser on a helicopter tail is often supplemented by an adjustable (variable-incidence) stabiliser (stabilator/sync elevator) to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "keep the fuselage level and reduce download across the speed range"
+   },
+   {
+    "id": "B",
+    "text": "provide the primary pitch control in place of the cyclic control"
+   },
+   {
+    "id": "C",
+    "text": "increase tail-rotor thrust at low speed by directing airflow"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Adjustable stabiliser purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Varying stabiliser incidence with speed and collective keeps fuselage attitude acceptable and limits fuselage download and pitch excursions.",
+   "whyOthersAreWrong": {
+    "B": "Pitch control remains the cyclic; the stabiliser is a trim/stability device.",
+    "C": "It works on fuselage attitude, not on tail-rotor thrust production."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-061",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Trim control in the flight control system allows the pilot to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "relieve sustained control forces, e.g. by a force-trim system holding the cyclic position"
+   },
+   {
+    "id": "B",
+    "text": "disconnect the hydraulic servos so the controls can move freely, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "increase the maximum travel of the swashplate beyond its stops, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Trim control function."
+   }
+  ],
+  "explanation": {
+   "correct": "Force trim (magnetic brake/spring) holds the cyclic where the pilot leaves it, so no continuous force is needed; trim motors/hat switches adjust the datum.",
+   "whyOthersAreWrong": {
+    "B": "Trim never disconnects the servos as a normal function.",
+    "C": "Trim does not extend control travel beyond the designed stops."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-062",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a manually operated (unpowered) control system, the pilot's forces come directly from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "hydraulic servo output pressure acting on the control sticks"
+   },
+   {
+    "id": "B",
+    "text": "electric trim motors driving the control runs against springs"
+   },
+   {
+    "id": "C",
+    "text": "aerodynamic hinge moments and blade loads fed back through the linkage"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Manual control system operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Without power assistance the pilot feels the real rotor loads, which limits unpowered systems to light helicopters.",
+   "whyOthersAreWrong": {
+    "A": "Servo pressure belongs to powered systems.",
+    "B": "Trim motors only set a datum; they do not power manual controls."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-063",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hydraulic flight control servos in a helicopter are normally arranged so that the pilot's input moves:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the main hydraulic pump swashplate, changing system pressure"
+   },
+   {
+    "id": "B",
+    "text": "a servo control valve, and the servo output moves the swashplate"
+   },
+   {
+    "id": "C",
+    "text": "the reservoir selector valve, directing flow to one side only, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Hydraulic control system operation."
+   }
+  ],
+  "explanation": {
+   "correct": "The control run positions the servo valve; hydraulic power then drives the actuator output to the swashplate with forces the pilot could not supply.",
+   "whyOthersAreWrong": {
+    "A": "Control inputs do not modulate pump output directly.",
+    "C": "Reservoir selection is not part of normal control operation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-064",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Irreversibility in a powered flight control system means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the servo cannot be moved at all once hydraulic pressure is removed"
+   },
+   {
+    "id": "B",
+    "text": "the controls can only be moved in one direction from the neutral position"
+   },
+   {
+    "id": "C",
+    "text": "rotor loads cannot drive the controls back toward the pilot (no feedback)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Irreversible powered controls."
+   }
+  ],
+  "explanation": {
+   "correct": "Powered servos isolate the pilot from aerodynamic feedback; artificial feel is then added deliberately to give sensible control forces.",
+   "whyOthersAreWrong": {
+    "A": "The servo can be back-driven on the ground for rigging with pressure off, by design procedure.",
+    "B": "Movement is available in both directions; irreversibility refers to feedback."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-065",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Artificial feel in a helicopter control system is usually provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the natural hinge moments of the blades transmitted to the stick, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "springs (and sometimes viscous dampers) giving force proportional to displacement"
+   },
+   {
+    "id": "C",
+    "text": "a hydraulic accumulator discharging through the servo valve, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Artificial feel provision."
+   }
+  ],
+  "explanation": {
+   "correct": "With irreversible servos, spring feel units create predictable stick forces and a stable neutral position for the pilot.",
+   "whyOthersAreWrong": {
+    "A": "Natural hinge moments are blocked by the irreversible servo.",
+    "C": "Accumulators store pressure; they do not generate control feel."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-066",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A duplex (dual) hydraulic control system is fitted so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "loss of one hydraulic system still leaves powered control available"
+   },
+   {
+    "id": "B",
+    "text": "the pilot can select double pressure for heavy manoeuvring flight"
+   },
+   {
+    "id": "C",
+    "text": "both systems drive one servo to double the available output force"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Redundancy in hydraulic controls."
+   }
+  ],
+  "explanation": {
+   "correct": "Independent systems (often one servo chamber each) ensure a single failure does not remove powered flight controls.",
+   "whyOthersAreWrong": {
+    "B": "Pressure is not doubled for manoeuvres by design.",
+    "C": "The systems provide redundancy, not summed force."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-067",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fly-by-wire flight control in a helicopter differs from a conventional boosted system in that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "pilot inputs are electrical signals processed by computers that command the actuators"
+   },
+   {
+    "id": "B",
+    "text": "the swashplate is driven directly by electric motors without hydraulics, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "mechanical linkages are retained but made from lighter materials"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Fly-by-wire principles."
+   }
+  ],
+  "explanation": {
+   "correct": "Transducers sense control position, flight control computers shape and limit the commands, and actuators (usually still hydraulic) move the surfaces.",
+   "whyOthersAreWrong": {
+    "B": "Actuators are normally still hydraulic; FBW replaces the signalling, not necessarily the power.",
+    "C": "FBW removes the direct mechanical path rather than lightening it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-068",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Balancing of a control circuit during rigging ensures that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the helicopter's centre of gravity is moved to the centre of the mast, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the rotor blades are brought into track at the flat-pitch condition, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "both sides of a differential control (e.g. left/right or fore/aft) share the intended travels and loads"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Balancing in control rigging."
+   }
+  ],
+  "explanation": {
+   "correct": "Rigging balances the system so inputs produce symmetric, correct responses without bias or lost motion.",
+   "whyOthersAreWrong": {
+    "A": "CG positioning is a loading task, not control rigging.",
+    "B": "Blade tracking is a rotor adjustment, separate from control-circuit balancing."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-069",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Rigging of helicopter flight controls is normally carried out with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the engine running at flight idle so the servos are fully pressurised, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "the rotor head/control system set to a defined datum using rigging pins, templates or protractors per the maintenance manual"
+   },
+   {
+    "id": "C",
+    "text": "the blades removed so the swashplate can be moved without restriction, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Flight control rigging practice."
+   }
+  ],
+  "explanation": {
+   "correct": "A defined rigging datum (often flat pitch / neutral controls locked with pins) lets travels and phasing be set accurately and repeatably.",
+   "whyOthersAreWrong": {
+    "A": "Rigging is a parked-aircraft task; running engines are not required and add hazard.",
+    "C": "Blades need not be removed; the head is set to its datum condition."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-070",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Control phasing in a rotor system is necessary because of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the time taken for hydraulic pressure to travel through the servo lines, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the flexibility of the control rods, which delays movement at high load, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "gyroscopic precession: maximum pitch input must lead maximum flapping by about 90 degrees"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Control phasing."
+   }
+  ],
+  "explanation": {
+   "correct": "Phase angle is built into the pitch-link geometry (e.g. pitch horns positioned ahead of the blade) so the disc tilts in the commanded direction.",
+   "whyOthersAreWrong": {
+    "A": "Hydraulic transmission delay is negligible and not the reason for phasing.",
+    "B": "Rod flexibility is a defect to be minimised, not a phasing input."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-071",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A mixing unit in the control system combines:",
+  "options": [
+   {
+    "id": "A",
+    "text": "hydraulic fluid from the two systems into one common pressure line, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "collective and cyclic (and sometimes yaw) inputs so each servo receives the correct summed command"
+   },
+   {
+    "id": "C",
+    "text": "fuel and air in the engine intake before the compressor stage, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Control mixing unit function."
+   }
+  ],
+  "explanation": {
+   "correct": "Mechanical or electronic mixing sums the three control channels so, for example, collective movement does not disturb cyclic tilt.",
+   "whyOthersAreWrong": {
+    "A": "Hydraulic systems are kept independent for redundancy.",
+    "C": "Fuel/air mixing belongs to the engine, not the flight controls."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-072",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When collective is raised in a helicopter without yaw compensation, the helicopter will yaw because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "torque reaction increases with the power absorbed by the rotor"
+   },
+   {
+    "id": "B",
+    "text": "the swashplate tilt changes, tilting the disc toward the tail"
+   },
+   {
+    "id": "C",
+    "text": "the tail rotor slows down as main-rotor pitch is increased"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Collective-yaw coupling."
+   }
+  ],
+  "explanation": {
+   "correct": "More collective means more power and torque; collective-to-yaw mixing (mechanical or electronic) feeds in pedal automatically on many types.",
+   "whyOthersAreWrong": {
+    "B": "Collective moves the swashplate bodily; it does not tilt it.",
+    "C": "Tail-rotor speed ratio is fixed to the main rotor."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-073",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Droop stops on a rotor head are fitted to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "limit blade droop at low or zero rotor rpm and protect the blades and fuselage"
+   },
+   {
+    "id": "B",
+    "text": "limit the maximum coning angle at full rotor rpm in flight"
+   },
+   {
+    "id": "C",
+    "text": "prevent the blades from flapping during normal flight manoeuvres, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Droop stop function."
+   }
+  ],
+  "explanation": {
+   "correct": "At rest or low rpm centrifugal force is too small to hold the blades up, so stops support them clear of the airframe; they disengage (or cease to contact) at flight rpm.",
+   "whyOthersAreWrong": {
+    "B": "Coning in flight is limited aerodynamically, not by droop stops.",
+    "C": "Flapping in flight is normal and necessary; stops do not prevent it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-074",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Flap stops (upper stops) differ from droop stops in that they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "support the blade weight when the rotor is completely stationary"
+   },
+   {
+    "id": "B",
+    "text": "control the blade pitch angle during folding operations only"
+   },
+   {
+    "id": "C",
+    "text": "limit upward blade movement at low rpm, e.g. during start in gusty wind"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Flap (upper) stops."
+   }
+  ],
+  "explanation": {
+   "correct": "Upper stops prevent excessive flapping up at low rpm (wind gusts during start/stop) that could damage the head or strike the airframe.",
+   "whyOthersAreWrong": {
+    "A": "Supporting static weight is the droop stop's role.",
+    "B": "They function whenever rpm is low, not only during folding."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-075",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A blade sailing (blade strike risk) during start or shutdown is most likely with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "high rotor rpm at flat pitch on a calm day with no wind"
+   },
+   {
+    "id": "B",
+    "text": "low rotor rpm in gusty wind, when blades can flap excessively"
+   },
+   {
+    "id": "C",
+    "text": "the rotor brake applied firmly before the engine has shut down"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Blade sailing hazard."
+   }
+  ],
+  "explanation": {
+   "correct": "At low rpm centrifugal stiffening is weak and gusts can lift or drop a blade into the airframe or ground crew area.",
+   "whyOthersAreWrong": {
+    "A": "At flight rpm the blades are held stiff by centrifugal force.",
+    "C": "With the brake applied the rotor is stationary; sailing needs rotation in gusts."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-076",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of the freewheeling (sprag) unit in relation to the controls is that after an engine failure:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the flight controls are automatically disconnected from the rotor head"
+   },
+   {
+    "id": "B",
+    "text": "the collective locks at its position to preserve the pitch setting"
+   },
+   {
+    "id": "C",
+    "text": "the rotor can keep turning for autorotation while the controls remain fully effective"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Freewheel unit and control retention."
+   }
+  ],
+  "explanation": {
+   "correct": "Autorotation is only survivable because the rotor, and with it the swashplate controls, keep working without engine drive.",
+   "whyOthersAreWrong": {
+    "A": "Controls stay connected; that is the point of the freewheel.",
+    "B": "The collective must be lowered at once; it is not locked."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-077",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hydraulic servo 'jump' or control feedback felt after a servo change most often indicates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the new servo having a higher rated pressure than the system, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "air trapped in the servo or system that needs bleeding per the manual"
+   },
+   {
+    "id": "C",
+    "text": "excessive friction in the elastomeric bearings of the head"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Servo replacement troubleshooting."
+   }
+  ],
+  "explanation": {
+   "correct": "Entrained air makes the actuator spongy and can cause feedback/jump; the prescribed bleed procedure restores solid operation.",
+   "whyOthersAreWrong": {
+    "A": "Servos are matched to system pressure by part number; rating is not the usual cause.",
+    "C": "Bearing friction causes stiffness, not hydraulic jump."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-078",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a control travel check after rigging, a control that reaches its stop before the cockpit control does indicates:",
+  "options": [
+   {
+    "id": "A",
+    "text": "lost motion or incorrect rigging in the circuit that must be corrected"
+   },
+   {
+    "id": "B",
+    "text": "normal operation, because the stops are meant to be reached early"
+   },
+   {
+    "id": "C",
+    "text": "that the servo is working correctly at maximum output force"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Rigging check interpretation."
+   }
+  ],
+  "explanation": {
+   "correct": "Travels must be synchronised: full and correct movement at both ends with stops contacted together per the manual; early contact means lost motion or mis-rigging.",
+   "whyOthersAreWrong": {
+    "B": "Early stop contact is a defect, not a design intent.",
+    "C": "It indicates a rigging error, not servo health."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-079",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'jack stall' (servo stall) condition occurs when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aerodynamic load on the rotor exceeds the servo output force available"
+   },
+   {
+    "id": "B",
+    "text": "the hydraulic pump fails and system pressure falls to zero quickly, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "the pilot moves the controls faster than the servo valve can open"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Servo (jack) stall."
+   }
+  ],
+  "explanation": {
+   "correct": "If blade loads exceed actuator capability the servo stalls and control response degrades; types prone to it at high speed/load have published limitations.",
+   "whyOthersAreWrong": {
+    "B": "Pump failure is loss of pressure, a different failure mode.",
+    "C": "Valve rate limits are not the definition of jack stall."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-080",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The rotating swashplate is driven in rotation by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pitch links pulling it around as the blades rotate"
+   },
+   {
+    "id": "B",
+    "text": "a separate electric motor synchronised with the rotor speed"
+   },
+   {
+    "id": "C",
+    "text": "the drive scissor linking it to the mast or hub"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Swashplate drive."
+   }
+  ],
+  "explanation": {
+   "correct": "The upper (rotating) star is positively driven by the scissor assembly so it turns exactly with the rotor.",
+   "whyOthersAreWrong": {
+    "A": "Pitch links follow the swashplate; they are not its rotational drive.",
+    "B": "No separate drive motor is fitted."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-081",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pitch link adjustment is used during maintenance to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "change the overall rotor rpm at which the governor stabilises, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "set individual blade pitch for tracking and basic rigging of the head"
+   },
+   {
+    "id": "C",
+    "text": "adjust the tail-rotor cable tension to the specified value"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Pitch link function in maintenance."
+   }
+  ],
+  "explanation": {
+   "correct": "Lengthening or shortening a pitch link changes that blade's pitch; it is a primary track adjustment and part of head rigging.",
+   "whyOthersAreWrong": {
+    "A": "Governor rpm is an engine control adjustment.",
+    "C": "Cable tension is set by turnbuckles in the cable run, not pitch links."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-082",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cable-operated yaw controls are kept at correct tension partly by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the tail-rotor pitch change bearings absorbing all cable stretch, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "hydraulic tensioners that operate whenever the system is pressurised, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "turnbuckles for adjustment and, on some types, tension regulators compensating airframe temperature changes"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Yaw cable tension control."
+   }
+  ],
+  "explanation": {
+   "correct": "Cable tension varies with airframe expansion; regulators or scheduled tension checks with a tensiometer keep pedal feel and travel correct.",
+   "whyOthersAreWrong": {
+    "A": "Bearings do not absorb cable stretch.",
+    "B": "Flight-control cables are not hydraulically tensioned."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-083",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A gust lock on a helicopter is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "lock the collective in the raised position for engine starting, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "restrain the controls (and sometimes the rotor) when parked, preventing wind damage"
+   },
+   {
+    "id": "C",
+    "text": "prevent the pedals from moving while the helicopter is in flight, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Gust lock purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Engaging the lock on the ground stops controls and surfaces being slammed by gusts; it must be removed before flight.",
+   "whyOthersAreWrong": {
+    "A": "The collective is locked down, not raised, for starting on most types.",
+    "C": "Pedals must remain free in flight; the lock is a ground device."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-084",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before flight after any flight-control maintenance, the essential final checks include:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a full-and-free movement check, correct sense of operation, and an independent (duplicate) inspection where required"
+   },
+   {
+    "id": "B",
+    "text": "a flight test at maximum speed to prove the controls at their limits, in all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "removal of all rigging pins by the pilot during the pre-flight walkaround only, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Post-maintenance control checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Full/free/correct-sense checks plus the required independent inspection of disturbed critical systems are the standard release safeguards.",
+   "whyOthersAreWrong": {
+    "B": "A maximum-speed flight test is not the release check for routine control work.",
+    "C": "Rigging pins are accounted for by the maintenance team, not left to chance at walkaround."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-085",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If a pitch link is found with its locking device missing after installation, the correct action is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "treat the installation as incomplete: refit/verify the link adjustment and locking per the manual before release"
+   },
+   {
+    "id": "B",
+    "text": "note it in the logbook and defer it to the next scheduled inspection, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "wire-lock the link by eye to the nearest convenient attachment point, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Pitch link locking — airworthiness action."
+   }
+  ],
+  "explanation": {
+   "correct": "An unlocked pitch link can unwind and change blade pitch in flight; the installation must be completed and inspected before the aircraft flies.",
+   "whyOthersAreWrong": {
+    "B": "A missing lock on a critical control is not deferrable.",
+    "C": "Improvised locking to a random point is not an approved method."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-086",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a helicopter with a stabiliser bar (Bell-type) rotor head, the stabiliser bar provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the main structural support for the blade grips in the head"
+   },
+   {
+    "id": "B",
+    "text": "hydraulic boost assistance for the cyclic control circuit"
+   },
+   {
+    "id": "C",
+    "text": "gyroscopic damping that smooths control response and improves stability"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Stabiliser bar function."
+   }
+  ],
+  "explanation": {
+   "correct": "The weighted bar acts as a gyroscope whose plane the control input tilts, mixing a stabilising, rate-damping input into the blade pitch.",
+   "whyOthersAreWrong": {
+    "A": "Blade grips are supported by the hub/yoke structure, not the bar.",
+    "B": "The bar is mechanical/aerodynamic, not a hydraulic booster."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-087",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Servo input 'runaway' protection in a fly-by-wire system is provided by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a mechanical stop that prevents any actuator movement beyond neutral, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "monitoring and comparison between channels that disconnect a faulty lane"
+   },
+   {
+    "id": "C",
+    "text": "the pilot holding the controls firmly against the runaway force"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "FBW monitoring and redundancy."
+   }
+  ],
+  "explanation": {
+   "correct": "Cross-channel monitoring detects a lane commanding wrongly and isolates it, leaving the healthy lanes in control.",
+   "whyOthersAreWrong": {
+    "A": "Stops limit travel but cannot stop a runaway command within travel.",
+    "C": "Pilot force is not the designed protection in an FBW lane failure."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-088",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.2",
+    "title": "Flight Control Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The tail-rotor drive failure case: with no anti-torque thrust in a hover, the fuselage will:",
+  "options": [
+   {
+    "id": "A",
+    "text": "remain in heading because the fin balances the torque at low speed"
+   },
+   {
+    "id": "B",
+    "text": "rotate in the same direction as the main rotor blades are turning"
+   },
+   {
+    "id": "C",
+    "text": "rotate in the direction of torque reaction (opposite to rotor rotation)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.2 Flight Control Systems",
+    "locator": "Appendix I, 12.2",
+    "note": "Tail-rotor failure behaviour."
+   }
+  ],
+  "explanation": {
+   "correct": "Unopposed torque reaction spins the fuselage opposite to rotor rotation; in forward flight the fin can partly compensate, allowing a run-on landing.",
+   "whyOthersAreWrong": {
+    "A": "At hover speed the fin has almost no airflow and cannot balance torque.",
+    "B": "The fuselage rotates opposite to the rotor, not with it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "A:2",
+   "B1:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

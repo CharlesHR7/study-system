@@ -1,0 +1,802 @@
+[
+  {
+    "id": "EASA-M15-325",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of an APU is to provide, independently of the main engines:",
+    "options": [
+      {
+        "id": "A",
+        "text": "electrical power and pneumatic (bleed) air on the ground, and a backup source in flight within its envelope"
+      },
+      {
+        "id": "B",
+        "text": "propulsion thrust to taxi the aircraft without starting any of the main engines on the ground, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "hydraulic pressure as the primary source for the flight controls during normal flight operations, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "The APU makes the aircraft self-sufficient on the ground (electrics + air for air conditioning and engine starting) and supports in-flight relight/backup within limits.",
+      "whyOthersAreWrong": {
+        "B": "APUs produce no useful propulsion thrust for taxiing.",
+        "C": "Hydraulics come from engine-driven/electric pumps; the APU is not a hydraulic source."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-326",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A typical APU is a small gas turbine usually of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "twin-spool free-turbine design with a variable-speed output for driving the aircraft propellers, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "single-shaft design, running at essentially constant speed, driving a generator and a load compressor on the same shaft"
+      },
+      {
+        "id": "C",
+        "text": "piston-engine design retained for its simplicity in the tail cone of the aircraft structure, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU construction/operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Constant-speed single-shaft APUs govern to a fixed RPM; bleed is taken from the load compressor or the core compressor as the design dictates.",
+      "whyOthersAreWrong": {
+        "A": "APUs do not drive propellers and are not free-turbine variable-speed units.",
+        "C": "APUs are gas turbines, not piston engines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-327",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU bleed air is used mainly for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pressurising the fuel tanks so that the boost pumps can be switched off during flight, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "driving the thrust reversers during the landing roll after the aircraft has touched down"
+      },
+      {
+        "id": "C",
+        "text": "air conditioning packs on the ground and as the pneumatic source for main engine starting"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU bleed uses."
+      }
+    ],
+    "explanation": {
+      "correct": "Ground air conditioning and engine starting are the APU bleed's two big jobs; in flight, bleed use is limited by the APU's envelope.",
+      "whyOthersAreWrong": {
+        "A": "Tank pressurisation is by vent/ram systems, not APU bleed.",
+        "B": "Reversers use engine bleed/hydraulics/electrics of their own engines, not APU air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-328",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The APU electrical generator provides:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the same type of power as the engine generators (typically 115 V AC, 400 Hz), so it can power the aircraft buses on the ground"
+      },
+      {
+        "id": "B",
+        "text": "only low-voltage DC for charging the aircraft batteries during ground maintenance work, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "power only for the APU's own accessories, never for the aircraft electrical system buses, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU electrical output."
+      }
+    ],
+    "explanation": {
+      "correct": "The APU generator is a full aircraft generator — on the ground it can carry the whole electrical load within its rating.",
+      "whyOthersAreWrong": {
+        "B": "It is a main AC source on the ground, not merely a battery charger.",
+        "C": "Feeding the aircraft buses is precisely its purpose."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-329",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU protective (automatic) shutdowns are triggered by conditions such as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft reaching cruising altitude, where the APU is always shut down by its control, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "overspeed, high EGT, low oil pressure, fire, or FADEC/ECU faults — protecting the unit without crew action"
+      },
+      {
+        "id": "C",
+        "text": "any passenger opening a cabin door while the APU is running on the ground at the gate, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU protective systems."
+      }
+    ],
+    "explanation": {
+      "correct": "The ECU shuts the APU down for damaging conditions (overspeed, overtemp, oil, fire) and logs the cause — most APU shutdowns in service are protective, not failures of the turbine itself.",
+      "whyOthersAreWrong": {
+        "A": "APUs may run in flight within their envelope; altitude alone is not a shutdown trigger.",
+        "C": "Door operation does not trip the APU."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-330",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An APU fire in the tail cone is handled by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "opening the APU doors in flight so that the slipstream blows the fire out of the tail cone, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "spraying fuel onto the compartment to cool it, using the APU's own fuel pump and lines, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "fire detection in the APU compartment, automatic (or crew) shutdown and a dedicated extinguisher bottle discharged into the compartment"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU fire protection."
+      }
+    ],
+    "explanation": {
+      "correct": "The APU bay has its own detection loop and extinguisher (often auto-discharge on the ground); the unit is isolated (fuel/air shut) as part of the response.",
+      "whyOthersAreWrong": {
+        "A": "APU doors are not opened in flight to fight fire.",
+        "B": "Fuel is never sprayed on a fire; fuel is shut off."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-331",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU starting is normally:",
+    "options": [
+      {
+        "id": "A",
+        "text": "electric (starter motor from battery/APU generator bus or ground power), with the ECU sequencing ignition and fuel automatically"
+      },
+      {
+        "id": "B",
+        "text": "pneumatic, using bleed air from a main engine that must already be running first, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "manual, by a hand crank in the tail cone operated by the ground crew for each start, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU starting."
+      }
+    ],
+    "explanation": {
+      "correct": "APUs are electrically started and fully automatically sequenced — a single switch action, with the ECU controlling and monitoring the whole start.",
+      "whyOthersAreWrong": {
+        "B": "An APU that needed an engine running first would defeat its purpose.",
+        "C": "No hand cranking exists on transport APUs."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-332",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The APU intake/exhaust installation in the tail cone must provide:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a thrust reverser, because the APU exhaust produces significant thrust at take-off power, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "B",
+        "text": "air supply with a door/flap that opens for running, and an exhaust duct safely discharging hot gas clear of the structure"
+      },
+      {
+        "id": "C",
+        "text": "direct connection of the exhaust to the cabin so the hot gas can heat the passengers, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU installation basics."
+      }
+    ],
+    "explanation": {
+      "correct": "Intake doors interlock with APU operation (no door, no start), and the exhaust/eductor arrangement protects the tail structure and can pump bay ventilation.",
+      "whyOthersAreWrong": {
+        "A": "APU exhaust thrust is negligible; no reverser is fitted.",
+        "C": "Exhaust gas never heats the cabin directly."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-333",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU fuel is supplied from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a separate small tank in the tail cone that the crew fills by hand before each flight, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the engine fuel manifold, so the APU can only run when a main engine is already running, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "the aircraft fuel system (usually a tank with a dedicated APU pump if needed), through its own fuel control unit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU fuel supply."
+      }
+    ],
+    "explanation": {
+      "correct": "The APU burns aircraft fuel from the normal tanks via its own pump/FCU — it is fully independent of main-engine operation.",
+      "whyOthersAreWrong": {
+        "A": "There is no hand-filled APU tank on transport aircraft.",
+        "B": "The APU is designed to run with all main engines shut down."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-334",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU EGT is a key parameter because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it limits APU operation (load is shed or the unit shuts down on overtemperature) and trends APU health like a main engine"
+      },
+      {
+        "id": "B",
+        "text": "it is used by the crew to set the main engine thrust for take-off from the runway, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "APU EGT has no limits, the unit being small enough to run at any temperature reached, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU temperature limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Small turbines have strict EGT limits too; exceedance protection and trend monitoring apply just as on propulsion engines.",
+      "whyOthersAreWrong": {
+        "B": "Main engine thrust is set from main engine parameters, not APU EGT.",
+        "C": "APU EGT is firmly limited and protected."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-335",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Load control of the APU ensures that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the APU always runs at maximum load so that its efficiency is at the highest possible value, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "combined electrical + pneumatic demand does not overload the unit — pneumatic load is reduced/shed if EGT or load limits are approached"
+      },
+      {
+        "id": "C",
+        "text": "the passengers can connect any load they wish, the APU having unlimited capacity on the ground, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU load management."
+      }
+    ],
+    "explanation": {
+      "correct": "The ECU and the aircraft's load logic prioritise and shed loads (e.g. bleed reduces at high electrical load or altitude) to keep the APU within limits.",
+      "whyOthersAreWrong": {
+        "A": "Maximum load continuously is not the goal; limit protection is.",
+        "C": "APU capacity is finite and actively managed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-336",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An APU that trips off during a ground start attempt with a 'no speed' or low-speed fault most likely has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "suffered a turbine blade failure, which is the only possible cause of a failed APU start"
+      },
+      {
+        "id": "B",
+        "text": "run out of fuel because the APU uses a separate gravity tank that empties first, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "a starter, battery/power supply, or ECU/sequencing problem rather than a turbine defect"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU start fault diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Most failed APU starts are in the start chain (weak battery, starter, sensors, ECU logic) — the ECU's fault codes point the investigation.",
+      "whyOthersAreWrong": {
+        "A": "Blade failure is a rare and dramatic cause, not the default explanation.",
+        "B": "The APU feeds from the aircraft tanks; a dedicated empty gravity tank does not exist."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-337",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "APU oil system is typically:",
+    "options": [
+      {
+        "id": "A",
+        "text": "self-contained within the APU (its own tank/sump, pump, filter and cooler, often cooled by fan air or fuel)"
+      },
+      {
+        "id": "B",
+        "text": "shared completely with the left main engine, whose oil tank also supplies the APU gearbox, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "omitted, because the APU runs at constant speed and its bearings need no lubrication supply, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU lubrication."
+      }
+    ],
+    "explanation": {
+      "correct": "The APU is an independent engine with its own oil system, quantity checks and chip detection — serviced as its own unit.",
+      "whyOthersAreWrong": {
+        "B": "Oil systems are never shared between engines/APU.",
+        "C": "Constant speed does not remove the need for bearing lubrication."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-338",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In-flight APU use is limited by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a rule that APUs may never be operated in flight under any circumstances whatsoever, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "its certified altitude/envelope for starting and operation, and by reduced bleed/electrical capacity at altitude"
+      },
+      {
+        "id": "C",
+        "text": "the APU exhaust freezing shut at altitude, which happens on every flight above the tropics, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU flight envelope."
+      }
+    ],
+    "explanation": {
+      "correct": "Many APUs can start/run in flight up to a stated altitude (useful for ETOPS/backup and relight support), with output derated as air thins.",
+      "whyOthersAreWrong": {
+        "A": "In-flight APU operation is permitted within the envelope on many types.",
+        "C": "Exhaust freezing is not the envelope limiter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-339",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Cooling of the APU compartment is provided by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the aircraft air conditioning packs, which blow cold air into the tail cone continuously, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "fuel circulated around the compartment walls from the aircraft's wing fuel tanks, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "an eductor/exhaust-driven ventilation or a cooling fan that draws air through the bay whenever the APU runs"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU bay cooling."
+      }
+    ],
+    "explanation": {
+      "correct": "Exhaust eductors or fans ventilate the bay, keeping structure and equipment within temperature limits and clearing any fumes.",
+      "whyOthersAreWrong": {
+        "A": "Packs serve the cabin, not the APU bay.",
+        "B": "Fuel does not cool the APU compartment."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-340",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.18",
+        "title": "Auxiliary Power Units (APUs)"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After an automatic protective APU shutdown, the correct maintenance approach is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "interrogate the ECU fault history and troubleshoot the recorded cause before attempting restarts"
+      },
+      {
+        "id": "B",
+        "text": "keep restarting the APU until it runs, because protective shutdowns are usually spurious, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "C",
+        "text": "replace the APU immediately, since a protective shutdown always means the turbine is destroyed"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.18 Auxiliary Power Units (APUs)",
+        "locator": "Appendix I, 15.18",
+        "note": "APU shutdown follow-up."
+      }
+    ],
+    "explanation": {
+      "correct": "The ECU stores the shutdown reason; rectification follows the recorded fault — repeated blind restarts can convert a minor fault into damage.",
+      "whyOthersAreWrong": {
+        "B": "Protective shutdowns are real protections; forcing restarts defeats them.",
+        "C": "Most protective shutdown causes are accessories/sensors/conditions, not a destroyed turbine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

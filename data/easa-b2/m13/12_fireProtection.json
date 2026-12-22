@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "EASA-M13-413",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine fire detection loops on modern aeroplanes are typically arranged as",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single loop only, because two loops would double the number of false warnings in service"
+   },
+   {
+    "id": "B",
+    "text": "dual loops (A and B) with AND/OR logic selectable so that a single false signal does not normally produce a fire warning, while a real fire detected by either logic path still warns"
+   },
+   {
+    "id": "C",
+    "text": "loops that are only tested on the ground, being switched off in flight to avoid false warnings, as part of its normal operation in service, irrespective of the position of the flight controls"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Fire detection loop logic."
+   }
+  ],
+  "explanation": {
+   "correct": "Dual-loop logic balances warning integrity against false alarms: normally both loops must agree (AND) but the system degrades to OR logic with one loop failed, with fault annunciation.",
+   "whyOthersAreWrong": {
+    "A": "Dual loops are fitted precisely to manage false warnings while keeping detection — not avoided because of them.",
+    "C": "Detection is fully active in flight; it is never switched off."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-414",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A typical gas-filled (pneumatic) fire detector element responds to fire by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the gas in the tube expanding with heat and closing a pressure switch (alarm), with an integrity switch monitoring the tube's average pressure for faults"
+   },
+   {
+    "id": "B",
+    "text": "melting at a set temperature and breaking an electrical circuit that the warning system monitors, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "changing its resistance in proportion to temperature, like a thermometer, over its whole length"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Pneumatic fire detector."
+   }
+  ],
+  "explanation": {
+   "correct": "Pneumatic (Systron-Donner type) detectors combine a discrete alarm switch (local heating) with an integrity/averaging function that detects tube leakage as a fault.",
+   "whyOthersAreWrong": {
+    "B": "Melting eutectic elements describe fusible-link/spot detectors, not the gas tube principle.",
+    "C": "Resistance change with temperature along the element describes resistance-type (Fenwal/Kidde continuous) detectors, a different technology."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-415",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Continuous-loop resistance-type fire detectors (e.g. thermistor core coaxial cable) work because",
+  "options": [
+   {
+    "id": "A",
+    "text": "heat makes the element expand until it touches the outer tube and completes a short circuit to earth, under every condition for which the system is certified"
+   },
+   {
+    "id": "B",
+    "text": "the element contains a gas that ionises in a fire and conducts a current to the warning unit"
+   },
+   {
+    "id": "C",
+    "text": "heat reduces the resistance of the element's core material, and the control unit detects the resistance change as an overheat or fire at the set thresholds"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Resistance-type fire loop."
+   }
+  ],
+  "explanation": {
+   "correct": "In thermistor-core detectors the negative-temperature-coefficient filling lowers its resistance with heat; the controller distinguishes overheat from fire by resistance level.",
+   "whyOthersAreWrong": {
+    "A": "Expansion to short against the sheath describes a different (switch-type) construction.",
+    "B": "Ionisation is the principle of some smoke detectors, not of the continuous fire loop."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-416",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cargo smoke detectors on most aeroplanes use",
+  "options": [
+   {
+    "id": "A",
+    "text": "photoelectric (optical) sensing of smoke particles in air sampled from the compartment, usually with dual detectors and voting to reduce false warnings"
+   },
+   {
+    "id": "B",
+    "text": "the same gas-filled fire loops as the engines, because smoke and fire are detected identically, whether the aeroplane is on the ground or in flight, in accordance with its normal design function"
+   },
+   {
+    "id": "C",
+    "text": "temperature sensors only, because smoke cannot be present without a large rise in temperature"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Cargo smoke detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Optical smoke detectors sample compartment air (often by extraction fans through detector chambers); dual-loop voting and fault monitoring are standard.",
+   "whyOthersAreWrong": {
+    "B": "Fire loops sense heat in fire zones; cargo smoke detection is an optical sampling system.",
+    "C": "Smouldering fires produce smoke with little heat rise, which is why temperature alone is inadequate."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-417",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Lavatory smoke detection is required because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the lavatory is a designated smoking area and the detector monitors cigarette smoke levels"
+   },
+   {
+    "id": "B",
+    "text": "smoke in the lavatory is used as the signal to discharge the cargo fire extinguishers automatically, at all times while the system remains serviceable"
+   },
+   {
+    "id": "C",
+    "text": "a fire in a lavatory may develop unseen; detectors give a warning in the cabin (and flight deck on many types) so the crew can act"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Lavatory smoke detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Lavatory detectors (plus automatic waste-bin extinguishers) address the hidden-fire risk in a small, unoccupied, paper-rich compartment.",
+   "whyOthersAreWrong": {
+    "A": "Smoking is prohibited; the detector is a fire safety device, not a smoking monitor.",
+    "B": "Lavatory detection does not discharge cargo extinguishers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-418",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The lavatory waste bin extinguisher operates",
+  "options": [
+   {
+    "id": "A",
+    "text": "when a cabin crew member presses the extinguisher button on the cabin attendant panel, independently of any selection made by the crew"
+   },
+   {
+    "id": "B",
+    "text": "automatically when heat melts its fusible discharge tips/nozzles, discharging its contents into the bin without electrical power"
+   },
+   {
+    "id": "C",
+    "text": "when the smoke detector in that lavatory is activated by any smoke in the compartment"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Lavatory bin extinguisher."
+   }
+  ],
+  "explanation": {
+   "correct": "Bin extinguishers are heat-actuated (fusible plugs at the nozzles) self-contained units — a purely thermal, automatic device checked by weight/condition and date.",
+   "whyOthersAreWrong": {
+    "A": "No crew button discharges the bin extinguisher.",
+    "C": "The smoke detector warns; the bin bottle discharges on heat at the bottle itself."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-419",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine fire extinguishing bottles discharge into the nacelle when",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fire detector first alarms, the bottles discharging automatically without any crew action, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "the engine is shut down for any reason, as part of the normal shutdown sequence"
+   },
+   {
+    "id": "C",
+    "text": "the crew pulls/selects the fire handle (switch) and presses the discharge (agent) button, after the fuel and other services to the engine have been shut off by the fire handle"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Engine fire extinguishing sequence."
+   }
+  ],
+  "explanation": {
+   "correct": "Fires are fought by crew action: the fire handle isolates the engine (fuel, hydraulics, bleed, electrics) and arms the bottles; the crew then discharges one (and the second if needed).",
+   "whyOthersAreWrong": {
+    "A": "Extinguishing is not automatic on detection; crew confirmation and action are required.",
+    "B": "Normal shutdown does not discharge the fire bottles."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-420",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fire bottle's serviceability on the aeroplane is checked by",
+  "options": [
+   {
+    "id": "A",
+    "text": "squeezing the bottle to feel whether it is still full of agent inside"
+   },
+   {
+    "id": "B",
+    "text": "its pressure (gauge or pressure switch indication) and, at shop checks, by weight; a low-pressure bottle gives a discharge/low pressure indication where monitored"
+   },
+   {
+    "id": "C",
+    "text": "discharging a small amount of agent at each check to prove the valve works, with no restriction on its use in normal service, in all normal operating conditions, throughout all phases of flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Fire bottle checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Bottle pressure is temperature-dependent and monitored; weight is the definitive shop check. Test discharge is never used as a serviceability check.",
+   "whyOthersAreWrong": {
+    "A": "Feel gives no measure of bottle contents.",
+    "C": "Discharging agent as a test wastes the bottle and is not a maintenance practice."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-421",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The squib (cartridge) in a fire bottle discharge head is",
+  "options": [
+   {
+    "id": "A",
+    "text": "an electrically fired explosive cartridge that opens the bottle's discharge path when the discharge switch is pressed; its circuit is tested for continuity in the system test"
+   },
+   {
+    "id": "B",
+    "text": "a mechanical valve opened by a cable from the cockpit fire handle in all installations, regardless of the configuration selected, whenever the system is powered and operating"
+   },
+   {
+    "id": "C",
+    "text": "a fuse that melts in a real fire and releases the agent without any electrical signal"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Fire bottle squib."
+   }
+  ],
+  "explanation": {
+   "correct": "Squibs are electro-explosive devices; the fire extinguishing test checks squib circuit continuity (with current-limited test circuits) as part of the system test.",
+   "whyOthersAreWrong": {
+    "B": "Modern bottles are squib-fired electrically, not cable-operated.",
+    "C": "The squib needs the crew's electrical firing signal; it does not melt in the fire."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-422",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "APU fire protection differs from engine fire protection in that the APU",
+  "options": [
+   {
+    "id": "A",
+    "text": "has no fire detection, because the APU compartment is too small to contain a fire, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "may shut down automatically on a fire warning (and on the ground, discharge its bottle automatically on some types), because no crew member is watching it directly"
+   },
+   {
+    "id": "C",
+    "text": "uses the left engine's bottles, which are shared between the engine and the APU"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "APU fire protection."
+   }
+  ],
+  "explanation": {
+   "correct": "APU auto-shutdown on fire (and ground auto-discharge on some types) reflects that the APU runs unattended, including on the ground with no crew aboard.",
+   "whyOthersAreWrong": {
+    "A": "The APU has its own detection loop and warning.",
+    "C": "The APU has its own dedicated bottle, not a share of an engine bottle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-423",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Cargo compartment fire extinguishing on a freighter/passenger aeroplane typically provides",
+  "options": [
+   {
+    "id": "A",
+    "text": "a single bottle that the cabin crew discharges by hand through a port in the cabin floor, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "water spray from the potable water system, selected from the cargo smoke control panel"
+   },
+   {
+    "id": "C",
+    "text": "a knock-down (high rate) discharge followed by a metered (long duration) discharge to suppress the fire for the diversion time, using halon or replacement agents"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Cargo fire extinguishing."
+   }
+  ],
+  "explanation": {
+   "correct": "Cargo systems are sized for suppression over the longest diversion (ETOPS-driven): initial knock-down plus metered bottles keep the agent concentration above the suppression level.",
+   "whyOthersAreWrong": {
+    "A": "Cargo extinguishing is a fixed, cockpit-controlled system, not a hand bottle through the floor.",
+    "B": "Potable water is not a cargo fire extinguishing medium."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-424",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Smoke detection in the avionics (E&E) bay and the associated procedure rely on",
+  "options": [
+   {
+    "id": "A",
+    "text": "smoke detectors in the bay/extract ducting giving a SMOKE warning, with the crew procedure isolating electrical equipment progressively to find and stop the source"
+   },
+   {
+    "id": "B",
+    "text": "the crew's sense of smell as the only means, because detectors cannot be fitted in the avionics bay, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "C",
+    "text": "the cargo smoke detectors, which sample the avionics bay air as part of their normal function"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Avionics smoke detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Avionics smoke detection (in the extract/airflow path) plus a smoke procedure (and on some types a smoke removal configuration) addresses electrical fires in the bay.",
+   "whyOthersAreWrong": {
+    "B": "Detectors are fitted for avionics smoke; smell is not the designed means.",
+    "C": "Cargo detectors sample cargo air, not the avionics bay."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-425",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fire detection system test from the cockpit verifies",
+  "options": [
+   {
+    "id": "A",
+    "text": "the detector loops, the warning lights/bell (or ECAM/EICAS messages) and, for extinguishing, the squib circuit continuity indications"
+   },
+   {
+    "id": "B",
+    "text": "that the bottles discharge correctly by firing a small test charge of agent into the nacelle, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "only the bulbs of the fire warning lights, the detection loops being untestable in service"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Fire system test."
+   }
+  ],
+  "explanation": {
+   "correct": "The FIRE TEST exercises the whole warning chain and the discharge circuit test lights without firing the squibs or discharging agent.",
+   "whyOthersAreWrong": {
+    "B": "No agent is discharged during a system test.",
+    "C": "Loops are testable (resistance/simulated signals) — the test covers them, not just the lamps."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-426",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "False fire warnings are most commonly caused by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the detectors being too sensitive, which the engineer corrects by adjusting the alarm temperature in the field, under every condition for which the system is certified"
+   },
+   {
+    "id": "B",
+    "text": "contamination or damage of detector elements, moisture, chafing of loop wiring, or a failing detector control unit — investigated via the fault history and loop checks"
+   },
+   {
+    "id": "C",
+    "text": "passengers smoking in the lavatories, which always triggers the engine fire warning system"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "False fire warnings."
+   }
+  ],
+  "explanation": {
+   "correct": "Loop contamination (oil, dust), moisture ingress and wiring faults are the classic false-alarm causes; alarm thresholds are fixed by design and not field-adjustable.",
+   "whyOthersAreWrong": {
+    "A": "Detector alarm points are not adjustable by line engineers.",
+    "C": "Lavatory smoking triggers lavatory smoke detection at most, not the engine fire warning."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-427",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Halon extinguishers are being replaced in new designs because",
+  "options": [
+   {
+    "id": "A",
+    "text": "halon does not extinguish fires in aeroplanes, and never worked as an extinguishing agent"
+   },
+   {
+    "id": "B",
+    "text": "halon is too heavy, and the replacement agents make the aeroplane significantly lighter overall, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "halon is an ozone-depleting substance whose production is phased out, so alternative agents are certified for each application"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Halon replacement."
+   }
+  ],
+  "explanation": {
+   "correct": "Halon is highly effective but environmentally restricted (Montreal Protocol); replacements are application-specific and are introduced as they are certified.",
+   "whyOthersAreWrong": {
+    "A": "Halon is one of the most effective agents known; its replacement is environmental, not effectiveness-driven.",
+    "B": "Weight difference is negligible in the decision; ozone depletion is the driver."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-428",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The fire warning bell (or aural warning) can be silenced by the crew, but",
+  "options": [
+   {
+    "id": "A",
+    "text": "silencing the bell also resets the detection system so the warning cannot return"
+   },
+   {
+    "id": "B",
+    "text": "the bell silences itself automatically after ten seconds whether or not the fire continues"
+   },
+   {
+    "id": "C",
+    "text": "the visual fire warning (handle light/ECAM warning) remains until the fire condition actually clears"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Fire warning bell silencing."
+   }
+  ],
+  "explanation": {
+   "correct": "Bell cut-out only mutes the aural alert for crew workload; the warning indication persists while the detector still senses fire — a deliberate design so the condition is not forgotten.",
+   "whyOthersAreWrong": {
+    "A": "Silencing does not reset or inhibit the detection/warning indication.",
+    "B": "The bell does not self-cancel on a timer while the fire persists."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-429",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wheel well fire/overheat detection is provided on some aeroplanes because",
+  "options": [
+   {
+    "id": "A",
+    "text": "a burst tyre, hot brakes or a hydraulic leak in the gear bay can create a fire risk after retraction, when the gear is enclosed"
+   },
+   {
+    "id": "B",
+    "text": "the wheels are heated electrically in flight and the system monitors the heater elements, in accordance with its normal design function"
+   },
+   {
+    "id": "C",
+    "text": "the gear bay is a cargo compartment and must have the same detection as the holds"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Wheel well overheat detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Retracting a wheel with a burst tyre or overheated brakes into a closed bay has caused fires; detection (where fitted) warns the crew after gear-up.",
+   "whyOthersAreWrong": {
+    "B": "Wheels are not electrically heated in flight.",
+    "C": "The gear bay is not a cargo hold; its detection is for the specific brake/tyre fire risk."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-430",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(a)",
+    "title": "Fire protection — Fire and smoke detection and fire-extinguishing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine overheat detection differs from fire detection in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "overheat detection is only fitted to piston engines, never to turbine engine nacelles"
+   },
+   {
+    "id": "B",
+    "text": "overheat is a lower temperature threshold giving a caution-level alert, while fire is the higher threshold requiring the fire procedure"
+   },
+   {
+    "id": "C",
+    "text": "fire detection responds to smoke, while overheat detection responds only to ultraviolet light, at all times while the system remains serviceable"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(a) Fire protection — Fire and smoke detection and fire-extinguishing systems",
+    "locator": "Appendix I, 13.12(a)",
+    "note": "Overheat versus fire detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Dual-threshold systems (overheat caution, fire warning) let the crew deal with a hot-air leak before it becomes a fire; both come from the same loop technology on many types.",
+   "whyOthersAreWrong": {
+    "A": "Turbine nacelles have overheat detection (e.g. for bleed leaks) on many types.",
+    "C": "Fire loops respond to heat, not to smoke or UV, in these installations."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-431",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(b)",
+    "title": "Fire protection — Portable fire extinguisher"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A portable halon (BCF) extinguisher is suitable for use in the cabin because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "cools the fire with a large quantity of water, which is the best agent for electrical fires in the cabin, independently of any selection made by the crew"
+   },
+   {
+    "id": "B",
+    "text": "extinguishes Class A, B and C fires effectively and leaves no residue, and is safe (in the quantities used) in occupied spaces"
+   },
+   {
+    "id": "C",
+    "text": "works by removing the oxygen from the whole cabin, so passengers must first be given oxygen masks"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(b) Fire protection — Portable fire extinguisher",
+    "locator": "Appendix I, 13.12(b)",
+    "note": "Portable halon extinguisher."
+   }
+  ],
+  "explanation": {
+   "correct": "Halon 1211 (BCF) portables are the cabin standard for mixed fire classes with clean, non-conductive agent — being replaced progressively by halon alternatives for environmental reasons.",
+   "whyOthersAreWrong": {
+    "A": "Water is dangerous on electrical fires and is not what a BCF extinguisher contains.",
+    "C": "The small quantity used does not deplete cabin oxygen to a dangerous level."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-432",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(b)",
+    "title": "Fire protection — Portable fire extinguisher"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A water extinguisher (or water-glycol) in the cabin must NOT be used on",
+  "options": [
+   {
+    "id": "A",
+    "text": "paper and wood fires, for which it is the most suitable agent in the cabin"
+   },
+   {
+    "id": "B",
+    "text": "any fire at all, because water extinguishers are carried only as ballast items, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "C",
+    "text": "electrical fires or fires involving flammable liquids, because water conducts electricity and can spread a liquid fire"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(b) Fire protection — Portable fire extinguisher",
+    "locator": "Appendix I, 13.12(b)",
+    "note": "Water extinguisher limitations."
+   }
+  ],
+  "explanation": {
+   "correct": "Water extinguishers are for Class A (solid) fires only; using them on electrical equipment risks shock and on fuel/oil spreads the fire.",
+   "whyOthersAreWrong": {
+    "A": "Class A solids are exactly the water extinguisher's intended use.",
+    "B": "They are functional equipment for Class A fires, not ballast."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-433",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(b)",
+    "title": "Fire protection — Portable fire extinguisher"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Before using a portable extinguisher on an electrical fire in the cabin, the crew should, if possible",
+  "options": [
+   {
+    "id": "A",
+    "text": "remove the electrical power from the affected equipment (pull the circuit breaker/switch off the unit) as well as fight the fire"
+   },
+   {
+    "id": "B",
+    "text": "add water to the fire first to cool the equipment before applying the extinguishing agent, with no restriction on its use in normal service"
+   },
+   {
+    "id": "C",
+    "text": "open the cabin windows to vent the smoke before starting to fight the fire"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(b) Fire protection — Portable fire extinguisher",
+    "locator": "Appendix I, 13.12(b)",
+    "note": "Electrical fire first actions."
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical fires are fought by isolating the power source (stopping the energy feeding the fault) and applying a suitable (halon/CO2-type) agent.",
+   "whyOthersAreWrong": {
+    "B": "Water on an electrical fire is dangerous and must not be applied.",
+    "C": "Cabin windows do not open in flight; smoke procedures are separate from the first extinguishing actions."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-434",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(b)",
+    "title": "Fire protection — Portable fire extinguisher"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A CO2 portable extinguisher is effective mainly because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "soaks into the burning material and prevents it from burning again for several hours afterwards, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "is the best agent for deep-seated Class A fires such as burning seat cushions and paper"
+   },
+   {
+    "id": "C",
+    "text": "displaces oxygen around the fire and provides some cooling, but it has limited range and can be hazardous in a confined unventilated space"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(b) Fire protection — Portable fire extinguisher",
+    "locator": "Appendix I, 13.12(b)",
+    "note": "CO2 extinguisher action."
+   }
+  ],
+  "explanation": {
+   "correct": "CO2 smothers by oxygen displacement; it is clean and non-conductive but short-ranged, and its discharge in a small space is itself an asphyxiation and cold-burn hazard.",
+   "whyOthersAreWrong": {
+    "A": "CO2 leaves nothing soaked in; re-ignition is possible once it disperses.",
+    "B": "Deep-seated Class A fires need water's cooling/soaking; CO2 is poor there."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-435",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(b)",
+    "title": "Fire protection — Portable fire extinguisher"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The serviceability check of a portable extinguisher includes verifying",
+  "options": [
+   {
+    "id": "A",
+    "text": "that its pressure gauge (where fitted) is in the green, the seal/pin is intact, it is in date for its weight/pressure checks and it is correctly stowed at its placarded location"
+   },
+   {
+    "id": "B",
+    "text": "that it has been test-discharged within the last month by a member of the cabin crew"
+   },
+   {
+    "id": "C",
+    "text": "only that it is present, because portable extinguishers cannot lose pressure in service, throughout all phases of flight, regardless of the configuration selected, whenever the system is powered and operating"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(b) Fire protection — Portable fire extinguisher",
+    "locator": "Appendix I, 13.12(b)",
+    "note": "Portable extinguisher checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Portable extinguishers are checked for pressure, integrity of the anti-tamper seal, inspection dates and stowage — by crew pre-flight and at maintenance checks.",
+   "whyOthersAreWrong": {
+    "B": "Test discharging is not a serviceability check; it would empty the extinguisher.",
+    "C": "Extinguishers can and do lose pressure, which is why the gauge is checked."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-436",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.12(b)",
+    "title": "Fire protection — Portable fire extinguisher"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After any use of a portable extinguisher in the cabin, the correct action is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "return the used extinguisher to its stowage, because it refills itself from the cabin air system, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "record it, replace/recharge the used unit before further flight as required, and monitor the area for re-ignition (soaking Class A material with water where appropriate)"
+   },
+   {
+    "id": "C",
+    "text": "throw the extinguisher out of the aeroplane through the nearest exit as soon as possible"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.12(b) Fire protection — Portable fire extinguisher",
+    "locator": "Appendix I, 13.12(b)",
+    "note": "After extinguisher use."
+   }
+  ],
+  "explanation": {
+   "correct": "A used extinguisher is spent (even partially) and must be replaced and documented; fire watches for re-ignition are standard post-fire procedure.",
+   "whyOthersAreWrong": {
+    "A": "Extinguishers do not refill themselves.",
+    "C": "Nothing is thrown from an aeroplane in flight; the unit is retained and replaced on the ground."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "B2:1"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

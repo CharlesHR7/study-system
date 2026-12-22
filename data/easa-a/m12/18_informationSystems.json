@@ -1,0 +1,602 @@
+[
+ {
+  "id": "EASA-M12-533",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Aircraft information systems (ATA 46) are defined as the units that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "generate the primary flight displays for the crew, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "store, update and retrieve digital information traditionally provided on paper, microfilm or microfiche"
+   },
+   {
+    "id": "C",
+    "text": "control the aircraft's flight control computers, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Information systems definition."
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 46 covers the electronic replacement of paper information: libraries, charts and manuals with their storage and display infrastructure.",
+   "whyOthersAreWrong": {
+    "A": "Primary flight displays belong to ATA 31/EFIS.",
+    "C": "Flight control computing is ATA 22/27 territory, not ATA 46."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-534",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Units installed for other purposes and shared with other systems (e.g. a flight-deck printer or a general-use display) are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "excluded from the ATA 46 definition when they are installed for those other uses"
+   },
+   {
+    "id": "B",
+    "text": "always classified as information systems regardless of use, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "removed from the aircraft when an information system is fitted, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Scope exclusion in ATA 46."
+   }
+  ],
+  "explanation": {
+   "correct": "The definition deliberately excludes shared-use units (printer, general display) so the chapter covers the dedicated information function.",
+   "whyOthersAreWrong": {
+    "B": "Classification follows the unit's installed purpose.",
+    "C": "Shared units stay installed; they are simply outside the chapter's scope."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-535",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electronic library system consists typically of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a mass-storage unit (server) holding the data and a controller/display through which users access it"
+   },
+   {
+    "id": "B",
+    "text": "a set of printed manuals carried in the cockpit, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "the aircraft's central maintenance computer alone, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Electronic library components."
+   }
+  ],
+  "explanation": {
+   "correct": "Mass storage plus controller/display form the library system; content is loaded and revision-controlled like any aircraft data.",
+   "whyOthersAreWrong": {
+    "B": "Printed manuals are what the system replaces.",
+    "C": "The CMC is a maintenance system, related but distinct."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-536",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A flight-deck information system typically provides the crew with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "control of the autopilot modes from a keyboard, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the aircraft's fuel quantity indications, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "electronic charts, checklists, performance data and company documentation at the flight deck"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Flight deck information system."
+   }
+  ],
+  "explanation": {
+   "correct": "FDIS/EFB-type functions put charts and documents on flight-deck displays, with position awareness on higher-class installations.",
+   "whyOthersAreWrong": {
+    "A": "Autopilot control remains on the flight control panel.",
+    "B": "Fuel indication is an ATA 28/31 display function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-537",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A maintenance information system provides engineers with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the authority to certify maintenance without further checks, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "on-board access to maintenance documentation, fault data and procedures at the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "passenger load information for weight and balance, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Maintenance information system."
+   }
+  ],
+  "explanation": {
+   "correct": "It brings the manuals and the maintenance data together at the point of work; certification remains the engineer's licensed act.",
+   "whyOthersAreWrong": {
+    "A": "No information system confers certification authority.",
+    "C": "Load information belongs to operations/load-control systems."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-538",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An air traffic and information management system (ATIMS-type) handles:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the physical control of air traffic around the airport, as specified for helicopters operating under the applicable certification basis for the type, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the radar tracking of other aircraft in the vicinity, as specified for helicopters operating under the applicable certification basis for the type, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "datalink communication and information exchange with air traffic services and the operator (e.g. clearances, messages) through the aircraft's communication systems"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "ATIMS function."
+   }
+  ],
+  "explanation": {
+   "correct": "ATIMS manages the message traffic (CPDLC/ACARS-type) between aircraft, ATS and the airline — information exchange, not traffic control itself.",
+   "whyOthersAreWrong": {
+    "A": "ATC control is exercised by controllers on the ground.",
+    "B": "Radar tracking of traffic is surveillance/TCAS, not ATIMS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-539",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A network server system in the aircraft provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the electrical power for all avionics computers, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "file services, hosting and connectivity for the information systems and other connected users (crew, maintenance, sometimes cabin systems)"
+   },
+   {
+    "id": "C",
+    "text": "the hydraulic pressure for the flight controls, at all approved weights and altitudes, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Network server function."
+   }
+  ],
+  "explanation": {
+   "correct": "The server is the information hub: storage, applications and controlled interfaces between domains.",
+   "whyOthersAreWrong": {
+    "A": "Power comes from the electrical system.",
+    "C": "Hydraulics are unrelated to the server."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-540",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Security between information system domains (e.g. flight deck, maintenance, passenger) is important because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the domains have different criticality; interfaces are controlled so a fault or intrusion in a low-criticality domain cannot affect flight-critical functions"
+   },
+   {
+    "id": "B",
+    "text": "passengers must not be able to read the flight manuals, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "the server would otherwise run out of storage space, as part of the standard design practice for helicopters of this category in service today, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Domain segregation."
+   }
+  ],
+  "explanation": {
+   "correct": "Segregation (firewalls, read-only gateways, controlled data flows) is the architectural rule that lets connectivity grow without endangering flight functions.",
+   "whyOthersAreWrong": {
+    "B": "Manual access is a commercial matter, not the safety driver.",
+    "C": "Storage capacity is a sizing issue, not segregation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-541",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Updating the electronic library content is done:",
+  "options": [
+   {
+    "id": "A",
+    "text": "by loading new data through the data-loading process and verifying the revision/effectivity state, since out-of-date charts or manuals are a safety hazard"
+   },
+   {
+    "id": "B",
+    "text": "automatically whenever the aircraft connects to any Wi-Fi network, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "by the crew printing the new pages in flight, in every phase of flight and ground operation, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Library updating."
+   }
+  ],
+  "explanation": {
+   "correct": "Information content is configuration: loads are controlled and the current revision is verified before use.",
+   "whyOthersAreWrong": {
+    "B": "Uncontrolled automatic updates from any network are prohibited.",
+    "C": "Printing pages in flight is not the update mechanism."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-542",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A miscellaneous information system example is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the standby compass correction card system, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "the emergency locator transmitter registration database, as the normal arrangement on helicopters certificated in this category and in service today, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "systems such as electronic logbooks, cabin information/documentation systems or other operator information services hosted on the aircraft network"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Miscellaneous information systems."
+   }
+  ],
+  "explanation": {
+   "correct": "ATA 46's miscellaneous category collects information functions that do not fit the named examples, such as electronic logbooks.",
+   "whyOthersAreWrong": {
+    "A": "A compass card is a placard, not an information system.",
+    "B": "ELT registration is a regulatory record, not an on-board information system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-543",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The aircraft general information system differs from the flight-deck system in that it serves:",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the manufacturer during aircraft production, under the conditions normally encountered in commercial helicopter operations of this kind, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "the wider aircraft user community (cabin crew, maintenance, operations) with general information, not only the flight crew's operational documents"
+   },
+   {
+    "id": "C",
+    "text": "the passengers' personal devices exclusively, under the conditions normally encountered in commercial helicopter operations of this kind, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "General information system scope."
+   }
+  ],
+  "explanation": {
+   "correct": "'General' information systems support all user groups' documentation and data needs across the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Production use ends at delivery; the system serves the operator.",
+    "C": "Passenger connectivity is a separate cabin service domain."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-544",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.19",
+    "title": "Information Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Failure of an information system (library/server) in flight is normally:",
+  "options": [
+   {
+    "id": "A",
+    "text": "an emergency requiring immediate landing at the nearest airfield, as specified for helicopters operating under the applicable certification basis for the type, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "a reason to declare a total electrical failure, as specified for helicopters operating under the applicable certification basis for the type, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "an operational inconvenience handled by backup means (e.g. backup charts/documents per the operator's procedures), not a flight-safety emergency, because flight-critical data does not depend on it"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.19 Information Systems",
+    "locator": "Appendix I, 12.19",
+    "note": "Information system failure effect."
+   }
+  ],
+  "explanation": {
+   "correct": "By design, ATA 46 systems are not in the flight-critical path; operators carry fallbacks (e.g. EFB redundancy/paper backup as their approval requires).",
+   "whyOthersAreWrong": {
+    "A": "Landing immediately is not the response to a library failure.",
+    "B": "It is unrelated to the electrical generation state."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

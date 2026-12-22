@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 22559, `draft count is 22,559 (got ${draft})`); // 22,463 + 96 do curso easa-m17 — EASA Module 17, curso EASA da casa (21/dez/2026)
+check(draft === 26551, `draft count is 26,551 (got ${draft})`); // 22,559 + 3,992 dos bancos de exame EASA M12–M17 (22/dez/2026): 2,192 perguntas únicas × cópias por trilha (M12 544×2, M13 660, M14 160, M15 400×2, M16 300×3, M17 128×3)
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

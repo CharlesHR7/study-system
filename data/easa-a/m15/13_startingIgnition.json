@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "EASA-M15-241",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of the engine starting system is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rotate the engine fast enough for the compressor to deliver sufficient air for a self-sustaining light-up and acceleration to idle"
+      },
+      {
+        "id": "B",
+        "text": "rotate the engine at its maximum speed so that ignition can occur at full airflow through the combustor, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "keep the engine turning after shutdown so that the turbine cools evenly and does not distort, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Starting system purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "The starter must reach a speed where airflow and fuel schedule allow light-up, then assist until the turbine produces enough power to accelerate alone (starter cut-out).",
+      "whyOthersAreWrong": {
+        "B": "Starting occurs at a fraction of max speed; ignition needs only the scheduled cranking airflow.",
+        "C": "Post-shutdown turning (motoring for cooling) is a different, occasional procedure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-242",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An air (pneumatic) starter motor converts air pressure into rotation using:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a reciprocating piston arrangement similar to a piston engine's cylinders inside the starter housing, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "B",
+        "text": "a small turbine wheel geared to the starter output shaft, driven by APU/ground/cross-bleed air through the start valve"
+      },
+      {
+        "id": "C",
+        "text": "an electric generator running in reverse, powered by the aircraft battery bus through the start switch, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Air starter operation."
+      }
+    ],
+    "explanation": {
+      "correct": "The pneumatic starter is an air turbine with a reduction gear and clutch, engaging the accessory gearbox pad to crank the HP spool.",
+      "whyOthersAreWrong": {
+        "A": "It is a turbine, not a piston device.",
+        "C": "Reverse-generator starting describes electric starting, not the air starter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-243",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The starter cut-out (drop-out) speed is the speed at which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the starter begins to engage the gearbox at the start of the starting sequence on the ground, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "the engine must be shut down if it has not lit up, to protect the starter from overheating, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "the starter is disengaged (clutch/valve) because the engine can now accelerate to idle on its own turbine power"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Starter cut-out."
+      }
+    ],
+    "explanation": {
+      "correct": "Cut-out is set where turbine torque takes over; the start valve closes and the sprag/centrifugal clutch disengages the starter.",
+      "whyOthersAreWrong": {
+        "A": "Engagement happens at zero speed at sequence start, not at cut-out speed.",
+        "B": "No-light-up limits are governed by cranking time/fuel logic, distinct from cut-out speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-244",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An electric starter-generator on a small turbine engine performs both duties by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "motoring the engine for starting, then switching to generate electrical power once the engine is running"
+      },
+      {
+        "id": "B",
+        "text": "generating power during starting to charge the battery while a separate air starter turns the engine, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "starting the APU, after which the APU's generator alone cranks the main engine electrically, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Starter-generator dual role."
+      }
+    ],
+    "explanation": {
+      "correct": "Common on small turbines/APUs: one machine cranks the engine and then becomes the DC generator — saving weight and a gearbox pad.",
+      "whyOthersAreWrong": {
+        "B": "In this arrangement the same machine does the cranking; there is no separate air starter.",
+        "C": "The starter-generator is on the engine it starts; it does not start the APU to start the engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-245",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "High-energy ignition systems (HEIU) are used on turbine engines because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the flame in the combustor needs continuous high-energy sparks to keep burning at all power settings, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "B",
+        "text": "they deliver a high-energy spark capable of igniting the fuel spray in cold, low-pressure, high-altitude relight conditions"
+      },
+      {
+        "id": "C",
+        "text": "low-energy sparks would melt the igniter plug electrodes at normal combustor operating temperatures, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Ignition system energy requirement."
+      }
+    ],
+    "explanation": {
+      "correct": "Starting/relight ignition must work in the worst case — cold-soaked, low pressure, wet — so igniter units store and discharge joules-level energy per spark.",
+      "whyOthersAreWrong": {
+        "A": "Ignition is for starting/relight (and selected continuous duties); the flame is self-sustaining in normal operation.",
+        "C": "Spark energy level is about ignition capability, not electrode melting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-246",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Igniter plugs differ from piston-engine spark plugs in that turbine igniters:",
+    "options": [
+      {
+        "id": "A",
+        "text": "must fire continuously at every revolution of the engine like a magneto-driven plug in a piston engine, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "are located in the exhaust duct, where they ignite the fuel after it leaves the combustion chamber, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "typically fire a high-energy discharge across a surface-gap or recessed electrode, are used intermittently, and are cooled by combustor air when off"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Turbine igniter characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "Surface-discharge igniters give a fat, penetrating spark for spray ignition and are not in continuous duty; they sit in the combustor primary zone.",
+      "whyOthersAreWrong": {
+        "A": "Turbine ignition is intermittent (start/relight), not continuous per revolution.",
+        "B": "Igniters are in the combustor, where the mixture is prepared — not in the exhaust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-247",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a normal start, the correct sequence is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "starter cranks engine → ignition on → fuel on at the scheduled speed → light-up → starter cut-out → idle stabilised"
+      },
+      {
+        "id": "B",
+        "text": "fuel on → ignition on → starter cranks engine → light-up → idle → starter cut-out at maximum speed, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "ignition on → fuel on at zero speed → starter cranks → light-up when the fuel reaches the nozzles, irrespective of altitude, temperature or power setting selected"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Start sequence."
+      }
+    ],
+    "explanation": {
+      "correct": "Air first, then spark, then fuel at the right RPM: fuel before airflow would pool and risk a hot/wet start; ignition precedes fuel so spray lights as it arrives.",
+      "whyOthersAreWrong": {
+        "B": "Fuel before cranking fills the engine with unburned fuel — a wet start and fire risk.",
+        "C": "Fuel is never admitted at zero RPM."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-248",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'hot start' is one in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine lights up very quickly and reaches idle faster than the normal scheduled time, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "EGT exceeds the start limit, usually from excess fuel or insufficient airflow — the start must be aborted and fuel cut off"
+      },
+      {
+        "id": "C",
+        "text": "the outside air temperature is high, making the start take longer than on a cold day, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Hot start definition and action."
+      }
+    ],
+    "explanation": {
+      "correct": "Hot start = overtemperature during start (weak starter, tailwind, over-fuelling, low cranking speed): abort, cut fuel, motor to cool/purge.",
+      "whyOthersAreWrong": {
+        "A": "A quick, cool light-up is a good start, not a hot start.",
+        "C": "Ambient heat alone does not define a hot start; the EGT limit does."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-249",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'wet start' (failed start) is indicated by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "EGT rising rapidly above the limit immediately after the fuel is turned on at cranking speed, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "the engine accelerating beyond idle without the starter having disengaged at its cut-out speed, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "no light-up (no EGT rise) within the allowed time after fuel is introduced, with fuel possibly draining from the exhaust/drains"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Wet start recognition."
+      }
+    ],
+    "explanation": {
+      "correct": "Wet start: fuel flows but does not ignite (ignition fault, weak spark, flooded) — no temperature rise; the engine must be purged before another attempt.",
+      "whyOthersAreWrong": {
+        "A": "Rapid EGT rise past limits is a hot start, the opposite failure.",
+        "B": "Failure of starter cut-out is a different malfunction (starter/valve fault)."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-250",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'hung start' is characterised by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "RPM stabilising below idle with high EGT — the engine cannot accelerate itself to idle"
+      },
+      {
+        "id": "B",
+        "text": "RPM continuing to rise past idle to maximum speed without any throttle movement by the pilot"
+      },
+      {
+        "id": "C",
+        "text": "the starter failing to crank the engine at all when the start is selected by the crew"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Hung start recognition."
+      }
+    ],
+    "explanation": {
+      "correct": "In a hung start the turbine cannot quite take over (weak starter, high altitude/hot day, engine deterioration): speed stagnates below idle at high temperature — abort per manual.",
+      "whyOthersAreWrong": {
+        "B": "Runaway past idle is an overspeed/governor fault, not a hung start.",
+        "C": "No cranking at all is a starter/supply failure, a different case."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-251",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ignition is selected to 'continuous' (or auto) for take-off in heavy rain or on contaminated runways because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rain cools the igniter plugs so much that they need continuous operation to stay warm enough, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "water ingestion can quench the flame, and continuous ignition gives immediate relight if combustion is disturbed"
+      },
+      {
+        "id": "C",
+        "text": "continuous ignition increases engine thrust to compensate for the drag of the standing water on the runway, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Continuous ignition use."
+      }
+    ],
+    "explanation": {
+      "correct": "Continuous ignition is a flameout-protection selection for take-off/landing in heavy precipitation, turbulence or icing — it does not add thrust.",
+      "whyOthersAreWrong": {
+        "A": "Plug cooling is not the reason for the selection.",
+        "C": "Ignition has no thrust effect; it only protects combustion."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-252",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Maintenance safety requirements for ignition systems include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "testing the igniters by holding the plug in the hand while a colleague energises the system briefly, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "ignoring the high-voltage warning if the engine has been shut down for more than a few seconds, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "treating the HEIU as a stored-energy/lethal device: isolate, discharge and observe the wait time before handling igniter leads/plugs"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Ignition maintenance safety (15.13)."
+      }
+    ],
+    "explanation": {
+      "correct": "Ignition exciters store charge in capacitors that can deliver a dangerous shock after switch-off; the manual's discharge/wait procedure is mandatory.",
+      "whyOthersAreWrong": {
+        "A": "Hand-holding an energised igniter risks a lethal shock — never done.",
+        "B": "Capacitors hold charge after shutdown; the wait time exists precisely for that reason."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-253",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The starter air valve is opened for starting by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an electrical solenoid (with manual override on many types), admitting pneumatic supply to the starter turbine"
+      },
+      {
+        "id": "B",
+        "text": "the pilot pulling a cable that mechanically lifts the valve against its spring on the engine, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "fuel pressure from the LP pump acting on the valve diaphragm whenever the start switch is selected, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Start valve operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Start valves are electrically commanded (and often pressure-regulated); a manual override lets maintenance open them for motoring checks.",
+      "whyOthersAreWrong": {
+        "B": "Cockpit cables do not operate engine start valves on modern types.",
+        "C": "Fuel pressure does not actuate the pneumatic start valve."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-254",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Starter duty limits (cranking time limits and cooling periods) exist because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine's compressor will stall if it is turned for longer than the duty limit at cranking speeds, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the starter (air turbine gearing/clutch or electric motor) overheats and wears if cranked continuously beyond its rated duty cycle"
+      },
+      {
+        "id": "C",
+        "text": "the fuel in the tanks becomes too hot if the engine is cranked for long periods without running, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Starter duty cycle."
+      }
+    ],
+    "explanation": {
+      "correct": "Starters are intermittent-duty machines: the manual's crank/rest cycles protect windings, gears and clutches from thermal and wear damage.",
+      "whyOthersAreWrong": {
+        "A": "Cranking longer does not stall the compressor; the limit is the starter's own durability.",
+        "C": "Tank fuel heating is unrelated to cranking time."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-255",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "For a ground start with a tailwind, the risk is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the starter being unable to engage because the wind rotates the fan backwards too quickly"
+      },
+      {
+        "id": "B",
+        "text": "the ignition system failing because the wind cools the igniter plugs below their working range"
+      },
+      {
+        "id": "C",
+        "text": "reduced airflow through the engine during cranking, making a hot or hung start more likely"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Tailwind start risk."
+      }
+    ],
+    "explanation": {
+      "correct": "Tailwind opposes the intake flow at low speed, starving the combustor of air for the scheduled fuel — start limits often restrict tailwind starts.",
+      "whyOthersAreWrong": {
+        "A": "Windmilling backwards does not prevent starter engagement; the risk is thermal/aerodynamic.",
+        "B": "Igniter plugs are not cooled to failure by a tailwind."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-256",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An igniter plug that is fouled with carbon typically produces:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a weak or misdirected spark (tracking over the fouled surface) and poor light-up reliability"
+      },
+      {
+        "id": "B",
+        "text": "a stronger spark, because carbon is a better conductor than the plug's ceramic insulator, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "no change in performance, because igniter plugs are completely immune to fouling effects, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Igniter fouling."
+      }
+    ],
+    "explanation": {
+      "correct": "Carbon provides a leakage path that steals the discharge energy; cleaning/replacement restores the fat spark at the gap.",
+      "whyOthersAreWrong": {
+        "B": "Fouling weakens the useful spark; conductivity of deposits is the problem, not a benefit.",
+        "C": "Igniters are routinely inspected/cleaned precisely because fouling degrades them."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-257",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Automatic relight systems (on some FADEC engines) work by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "keeping the igniters firing continuously from engine start until shutdown on every flight sector, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "detecting a flameout signature (rapid speed/temperature decay) and automatically energising ignition and adjusting fuel for a relight attempt"
+      },
+      {
+        "id": "C",
+        "text": "restarting the engine with the starter whenever the aircraft descends below a set altitude value, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Auto-relight function."
+      }
+    ],
+    "explanation": {
+      "correct": "FADEC flameout detection can trigger ignition and a relight schedule without crew action — valuable in weather-induced flameouts.",
+      "whyOthersAreWrong": {
+        "A": "Auto-relight is event-triggered, not continuous ignition for the whole flight.",
+        "C": "Relight attempts use ignition/fuel logic (windmilling or starter-assisted per envelope), not an altitude-triggered starter rule."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-258",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of motoring (dry cranking) an engine after a wet start is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "dry the igniter plugs by heating them with the friction of the rotating compressor blades, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "charge the ignition exciters from the starter-driven generator before the next start attempt, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "blow out accumulated unburned fuel and vapour, making the engine safe for another start attempt"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Dry crank purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Motoring purges fuel from the gas path through the exhaust — the mandatory step between a wet/failed start and the next attempt.",
+      "whyOthersAreWrong": {
+        "A": "Motoring does not heat or dry igniters by blade friction.",
+        "B": "Exciters are powered from the aircraft electrical system, not charged by cranking."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-259",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ignition exciter boxes may be air-cooled or mounted away from the hottest structure because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "their electronic/electrical components (capacitors, transformers) are temperature-sensitive and must stay within limits to deliver rated energy"
+      },
+      {
+        "id": "B",
+        "text": "they must be kept cold so that the spark they produce is blue rather than orange in colour, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "regulations require all electrical boxes to be mounted on the fan casing regardless of temperature, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "Igniter unit installation."
+      }
+    ],
+    "explanation": {
+      "correct": "Exciter output falls and life shortens with heat; mounting and cooling are arranged to keep the unit in its qualified environment.",
+      "whyOthersAreWrong": {
+        "B": "Spark colour is not an installation criterion.",
+        "C": "Mounting position follows the type design, not a universal fan-case rule."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-260",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.13",
+        "title": "Starting and Ignition Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A start that shows normal cranking and fuel flow but repeated failure to light, with fuel dripping from the tailpipe, points first to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel nozzles being oversized, delivering more fuel than the engine was designed to burn"
+      },
+      {
+        "id": "B",
+        "text": "the ignition system (exciters, leads or plugs) failing to produce an effective spark"
+      },
+      {
+        "id": "C",
+        "text": "the oil system, whose pressure is too low to allow the fuel control to open during starting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.13 Starting and Ignition Systems",
+        "locator": "Appendix I, 15.13",
+        "note": "No-light-up diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Fuel present + airflow present + no light = no spark: check ignition power, exciters, leads and plugs first (listening for igniter operation is a classic check).",
+      "whyOthersAreWrong": {
+        "A": "Nozzle size is a build standard, not a service failure causing total failure to light.",
+        "C": "Oil pressure does not gate fuel admission for light-up."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

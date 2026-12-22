@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "EASA-M17-097",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static balancing of a propeller is normally checked with the propeller:",
+    "options": [
+      {
+        "id": "A",
+        "text": "fitted to the engine and run at idle while a mechanic watches for visible shake"
+      },
+      {
+        "id": "B",
+        "text": "Static balance is verified off the aircraft on a near-frictionless mandrel/knife-edge rig, in more than one blade orientation; correction weights are added at the hub or blade roots per the manual."
+      },
+      {
+        "id": "C",
+        "text": "mounted on a mandrel on knife edges (or in a balancing fixture), checking balance in both horizontal and vertical blade positions"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Static balancing method."
+      }
+    ],
+    "explanation": {
+      "correct": "Hanging by a tip is not an approved balancing method and would not reveal couple imbalance.",
+      "whyOthersAreWrong": {
+        "A": "suspended from a crane by one blade tip so that the heavy side hangs downward",
+        "B": "Running at idle on the engine is dynamic checking territory and cannot isolate static imbalance precisely."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-098",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A propeller that is statically out of balance will tend to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rotate on the balancing mandrel until the heaviest blade hangs at the bottom"
+      },
+      {
+        "id": "B",
+        "text": "stay in whatever position it is placed, showing balance is within limits"
+      },
+      {
+        "id": "C",
+        "text": "On knife edges, gravity turns the assembly until the heavy side is lowest; that tendency identifies the imbalance to be corrected."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Static imbalance indication."
+      }
+    ],
+    "explanation": {
+      "correct": "Static imbalance shows itself at rest on the rig; it does not need high RPM to appear.",
+      "whyOthersAreWrong": {
+        "B": "vibrate only at high RPM and remain perfectly still at rest on the rig",
+        "C": "Remaining in any position is the sign of a balanced propeller, not an unbalanced one."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-099",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Static balance correction on a detachable-blade propeller is typically made by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "filing metal from the tip of the lightest blade until the weights match"
+      },
+      {
+        "id": "B",
+        "text": "adding or removing approved weights in the hub or at the blade roots, per the overhaul manual"
+      },
+      {
+        "id": "C",
+        "text": "Approved balance weights (plates, washers, plugs in the hub or root) are the specified means; the blade structure itself is not cut or bent for balance."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Static balance correction."
+      }
+    ],
+    "explanation": {
+      "correct": "Blades must never be bent to achieve balance; a blade needing that is unserviceable.",
+      "whyOthersAreWrong": {
+        "A": "bending the heavy blade slightly until the assembly balances on the rig",
+        "C": "Removing tip metal changes the blade's approved structure and aerodynamics; it is not a balancing method."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-100",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Dynamic balancing of an installed propeller is carried out with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the propeller removed and spun on a lathe in the workshop at high speed"
+      },
+      {
+        "id": "B",
+        "text": "the engine running, using an accelerometer on the engine and a phase reference (phototach/magnetic pickup) to locate the imbalance"
+      },
+      {
+        "id": "C",
+        "text": "Electronic dynamic balancing measures vibration magnitude and phase at running speed, then computes trial/correction weights for the spinner backplate or hub."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Dynamic balancing method."
+      }
+    ],
+    "explanation": {
+      "correct": "Hand turning gives no vibration magnitude or phase data for correction.",
+      "whyOthersAreWrong": {
+        "A": "the engine off, turning the propeller slowly by hand while listening for noise",
+        "C": "A workshop lathe spin is not how installed dynamic balancing is performed."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-101",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In dynamic balancing, the phase angle measurement is needed in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "determine where around the hub the correction weight must be placed"
+      },
+      {
+        "id": "B",
+        "text": "calculate the exact weight of the propeller as an assembly"
+      },
+      {
+        "id": "C",
+        "text": "Magnitude alone says how much weight; phase (from the once-per-revolution reference) says at what angular position to fit it."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Phase reference in dynamic balancing."
+      }
+    ],
+    "explanation": {
+      "correct": "Phase data locates the imbalance; it is not a mount-life assessment.",
+      "whyOthersAreWrong": {
+        "B": "decide whether the engine mounts are due for replacement",
+        "C": "Assembly weight is found by weighing, not by phase measurement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-102",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After dynamic balancing, if the measured vibration is still above the limit, the mechanic should:",
+    "options": [
+      {
+        "id": "A",
+        "text": "keep adding balance weight until the vibration reads zero on the instrument"
+      },
+      {
+        "id": "B",
+        "text": "Persistent high vibration after correct balancing points to another defect — blade angle mismatch, tracking error, worn mounts or engine roughness — which must be found and corrected."
+      },
+      {
+        "id": "C",
+        "text": "investigate other causes such as tracking, blade angle spread, engine condition or mounting, rather than adding ever larger weights"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Dynamic balancing troubleshooting."
+      }
+    ],
+    "explanation": {
+      "correct": "Returning a propeller to service above vibration limits with only a note is not acceptable maintenance.",
+      "whyOthersAreWrong": {
+        "A": "remove the propeller and return it to service with a note to monitor it",
+        "B": "Excessive weight chasing masks a defect and can exceed permitted weight limits."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-103",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Blade tracking is checked to confirm that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "each blade produces exactly the same thrust when measured on a test bench"
+      },
+      {
+        "id": "B",
+        "text": "Tracking compares the tip paths: a blade out of track indicates a bent blade, damaged shank or hub problem and causes vibration and uneven thrust."
+      },
+      {
+        "id": "C",
+        "text": "all blade tips follow in the same plane of rotation, within the tolerance in the manual"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Blade tracking."
+      }
+    ],
+    "explanation": {
+      "correct": "Equal blade weight is a balancing matter, separate from tracking.",
+      "whyOthersAreWrong": {
+        "A": "the blades all have identical weight when removed and weighed separately",
+        "B": "Equal thrust is a consequence of correct geometry, but tracking itself measures tip path plane, not thrust."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-104",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A traditional method of checking tracking on a light aircraft is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "run the engine at full power and photograph the disc from the side"
+      },
+      {
+        "id": "B",
+        "text": "rotate the propeller by hand past a fixed reference (e.g. a stand or marked board) and compare each tip's position"
+      },
+      {
+        "id": "C",
+        "text": "With a fixed pointer/board set just clear of one tip path, each blade is brought to it in turn and the gap compared — simple and effective for small propellers."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Tracking check method."
+      }
+    ],
+    "explanation": {
+      "correct": "Tip-to-ground distance varies with aircraft attitude and does not measure the tip plane accurately.",
+      "whyOthersAreWrong": {
+        "A": "measure the distance from each tip to the ground with the aircraft on jacks",
+        "C": "Full-power running is neither needed nor safe for a tracking check."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-105",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A blade found significantly out of track should lead the mechanic to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "inspect for a bent blade, damaged blade retention or hub defect, and remove the propeller for repair if the cause is not a simple correctable item"
+      },
+      {
+        "id": "B",
+        "text": "bend the blade back into track by hand and return the aircraft to service"
+      },
+      {
+        "id": "C",
+        "text": "Out-of-track is a symptom of structural or hub trouble; the cause must be identified against the manual, and blade bending by hand is prohibited."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Out-of-track disposition."
+      }
+    ],
+    "explanation": {
+      "correct": "Changing idle speed masks the symptom and leaves a defective propeller in service.",
+      "whyOthersAreWrong": {
+        "B": "increase engine idle speed so the vibration from the tracking error is less noticeable",
+        "C": "Manually bending blades is never an approved repair."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-106",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Small nicks and dents on a metal blade leading edge must be dressed out promptly because they:",
+    "options": [
+      {
+        "id": "A",
+        "text": "act as stress raisers that can start fatigue cracks if left sharp"
+      },
+      {
+        "id": "B",
+        "text": "increase the blade's weight enough to put the propeller out of balance"
+      },
+      {
+        "id": "C",
+        "text": "A sharp nick concentrates stress in a highly loaded, vibrating part; blending it out smoothly removes the crack initiation point."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Leading-edge damage: stress raisers."
+      }
+    ],
+    "explanation": {
+      "correct": "Leading-edge nicks are a structural concern; fluid grooves are a separate feature on equipped blades.",
+      "whyOthersAreWrong": {
+        "B": "block the de-icing fluid grooves and stop the fluid system working",
+        "C": "A small nick's weight change is negligible for balance; the danger is fatigue cracking."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-107",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When dressing out damage on a metal blade, the repair must:",
+    "options": [
+      {
+        "id": "A",
+        "text": "be cut out square with sharp corners so the exact depth can be measured easily"
+      },
+      {
+        "id": "B",
+        "text": "Approved dressing removes the minimum material with a smooth, elongated blend; anything beyond the published limits goes to an approved repair/overhaul organisation."
+      },
+      {
+        "id": "C",
+        "text": "blend smoothly into the surrounding surface, stay within the manual's depth/area limits and avoid sharp edges or abrupt section changes"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Blade damage dressing rules."
+      }
+    ],
+    "explanation": {
+      "correct": "Removing full section depth would scrap the blade; repairs are limited, measured blends.",
+      "whyOthersAreWrong": {
+        "A": "always remove material to the full depth of the blade section for safety",
+        "B": "Sharp corners would create new stress raisers — the opposite of the repair's purpose."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-108",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Damage found beyond the limits of the maintenance manual on a blade requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the certifying mechanic to make a local judgement and record 'within limits' if it looks acceptable"
+      },
+      {
+        "id": "B",
+        "text": "referral to the propeller manufacturer or an approved overhaul/repair organisation; the blade is not returned to service locally"
+      },
+      {
+        "id": "C",
+        "text": "Manual limits bound what line maintenance may accept; beyond them only the manufacturer's approved repair schemes or overhaul can restore the blade."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Damage beyond limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Cosmetic filling and painting over structural damage is prohibited and dangerous.",
+      "whyOthersAreWrong": {
+        "A": "the damage to be filled with a suitable compound and painted over before flight",
+        "C": "Visual optimism cannot override published limits on a critical rotating part."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-109",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Erosion of a composite blade's leading-edge shield, if neglected, leads to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "attack of the underlying laminate, moisture ingress and progressive structural degradation"
+      },
+      {
+        "id": "B",
+        "text": "improved aerodynamic performance because the blade becomes lighter at the tip"
+      },
+      {
+        "id": "C",
+        "text": "The shield protects the laminate; once it is worn through, rain and particles erode the composite and water enters the structure."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Erosion assessment on composite blades."
+      }
+    ],
+    "explanation": {
+      "correct": "The shield is a functional protective part, not a cosmetic fitting.",
+      "whyOthersAreWrong": {
+        "B": "no consequence, because the shield is a purely cosmetic fitting on the blade",
+        "C": "Erosion damage reduces performance and integrity; weight loss at the tip is not a benefit."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-110",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Delamination in a composite or wooden blade can be detected during inspection by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pressing the blade tip with full body weight to see if the blade flexes"
+      },
+      {
+        "id": "B",
+        "text": "tap testing (coin tapping) and listening for a dull, dead response instead of a clear ring, backed by the manual's inspection methods"
+      },
+      {
+        "id": "C",
+        "text": "A tap test reveals separated layers by their dead sound; suspect areas are then assessed with the manufacturer's detailed inspection (e.g. ultrasonic) and limits."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Delamination detection."
+      }
+    ],
+    "explanation": {
+      "correct": "Delamination does not reliably change blade angle; angle checks do not detect it.",
+      "whyOthersAreWrong": {
+        "A": "measuring the blade angle, since delaminated blades always show a changed angle",
+        "C": "Loading a blade with body weight is not an inspection method and could cause damage."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-111",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Corrosion found on an aluminium alloy blade is serious because pitting:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only affects the paint scheme, and the blade underneath remains fully strong"
+      },
+      {
+        "id": "B",
+        "text": "Corrosion pits in a blade combine section loss with stress concentration under high cyclic loads; they must be assessed and blended strictly within limits or the blade rejected."
+      },
+      {
+        "id": "C",
+        "text": "reduces the local section and creates stress raisers that can initiate fatigue cracks in a highly stressed rotating part"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Corrosion assessment."
+      }
+    ],
+    "explanation": {
+      "correct": "Corrosion does not change blade angle by swelling; its danger is cracking and section loss.",
+      "whyOthersAreWrong": {
+        "A": "increases the blade angle in service by swelling the surface of the metal",
+        "B": "Pitting is structural damage, not merely a paint defect."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-112",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Following any sudden stoppage or heavy ground strike of the propeller, the correct action is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "run the engine at full power on the ground to check that no vibration is present"
+      },
+      {
+        "id": "B",
+        "text": "remove the propeller and carry out the manufacturer's sudden-stoppage inspection of the propeller and engine before further flight"
+      },
+      {
+        "id": "C",
+        "text": "Impact energy can crack hubs, bend shafts and damage engine internals invisibly; the prescribed shock-load inspection of propeller and engine is mandatory before return to service."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Impact damage / sudden stoppage."
+      }
+    ],
+    "explanation": {
+      "correct": "Straightening tips and continuing ignores possible hub, shaft and engine damage.",
+      "whyOthersAreWrong": {
+        "A": "straighten any bent blade tips and continue flying if the engine still runs",
+        "C": "A full-power run does not clear hidden impact damage and may worsen it."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-113",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A propeller strike on a lightweight object with no visible blade damage still requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "no action at all, because absence of visible damage proves the propeller is serviceable"
+      },
+      {
+        "id": "B",
+        "text": "Manufacturers define strike categories and inspections precisely because critical damage (e.g. hub cracks, crankshaft flange run-out) can be hidden."
+      },
+      {
+        "id": "C",
+        "text": "the inspections called up by the manufacturer for that event, since internal hub or shaft damage may not be visible"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Hidden damage after a strike."
+      }
+    ],
+    "explanation": {
+      "correct": "Washing does not inspect anything; it is not a substitute for the required checks.",
+      "whyOthersAreWrong": {
+        "A": "only a wash of the blades to remove any marks before the next flight",
+        "B": "Invisible damage is exactly the risk; 'no visible damage' does not clear the installation."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-114",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Blade angle checks at the reference station during maintenance are used to verify that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "all blades are set within the specified tolerance of each other and of the datum angle, so thrust is even and governing is correct"
+      },
+      {
+        "id": "B",
+        "text": "the governor oil pressure is correct at the maximum RPM setting"
+      },
+      {
+        "id": "C",
+        "text": "Unequal blade angles cause vibration, uneven thrust and governing errors; the protractor check at the reference station confirms matched settings."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Blade angle verification."
+      }
+    ],
+    "explanation": {
+      "correct": "Static balance is checked on the balancing rig, not by angle measurement.",
+      "whyOthersAreWrong": {
+        "B": "the propeller's static balance is within limits in the vertical position",
+        "C": "Oil pressure is checked with gauges on the governor test, not with a blade protractor."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-115",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Before running an engine for a propeller functional check, the mechanic must ensure:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only that the fuel quantity is sufficient for the run, as ground runs need no other precautions"
+      },
+      {
+        "id": "B",
+        "text": "Propeller engine running is a high-risk activity: security of the aircraft, clear danger area, fire precautions and a briefed crew are prerequisites in the run procedure."
+      },
+      {
+        "id": "C",
+        "text": "the aircraft is chocked/secured, the area is clear, a fire guard is available as required, and all propeller controls and brakes are correctly set and briefed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Propeller engine running: safety."
+      }
+    ],
+    "explanation": {
+      "correct": "Functional checks (governing, feathering) are done with the propeller fitted, not removed.",
+      "whyOthersAreWrong": {
+        "A": "that the propeller is removed, because functional checks are done with a test club only",
+        "B": "Fuel quantity alone is far from sufficient preparation for an engine run."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-116",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During a ground run to check governing, the propeller fails to reach the specified maximum RPM with the lever fully forward. A likely cause to investigate is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blades not reaching the fine pitch stop — e.g. low pitch stop incorrectly set, low governor pressure or excessive blade friction"
+      },
+      {
+        "id": "B",
+        "text": "the spinner being fitted slightly out of alignment with the cowling marks"
+      },
+      {
+        "id": "C",
+        "text": "Static RPM low means the pitch is not fine enough or power is low; stop setting, governor output and pitch-change freedom are the systematic checks."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Ground-run governing fault diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "A light headwind does not prevent reaching governed static RPM.",
+      "whyOthersAreWrong": {
+        "B": "the aircraft being parked facing into a light wind on the ramp",
+        "C": "Spinner alignment marks do not limit pitch travel or static RPM."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-117",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A feathering check during a ground run shows the propeller feathers very slowly. Possible causes include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the de-icing timer cycling too quickly, stealing oil from the feathering circuit"
+      },
+      {
+        "id": "B",
+        "text": "a weak feathering pump or low accumulator pressure, restricted oil lines, or stiff blade bearings increasing pitch-change friction"
+      },
+      {
+        "id": "C",
+        "text": "Slow feathering points to the feathering energy source (pump/accumulator) or to excessive resistance in lines and blade bearings — all checkable items in the manual's fault chart."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Slow feathering diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Balance weights do not resist pitch change; they are fixed masses at the hub.",
+      "whyOthersAreWrong": {
+        "A": "excess static balance weight fitted at the hub during the last balancing",
+        "C": "The de-icing system is separate and does not consume feathering oil."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-118",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Overspeed of the propeller beyond the permitted limit, even briefly, requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only a note in the journey log, provided the engine still sounds normal"
+      },
+      {
+        "id": "B",
+        "text": "the overspeed inspection specified by the manufacturer (which may include removal and strip inspection) before further flight, with the event recorded"
+      },
+      {
+        "id": "C",
+        "text": "Manufacturers grade overspeed events by amount and duration and prescribe inspections accordingly; the event must be recorded and the inspection done before flight."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Overspeed event action."
+      }
+    ],
+    "explanation": {
+      "correct": "An engine change is not automatically required; the prescribed inspection determines the disposition.",
+      "whyOthersAreWrong": {
+        "A": "an immediate engine change in all cases, regardless of the amount of overspeed",
+        "C": "Sounding normal does not clear possible blade/hub overstress; a log note alone is insufficient."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-119",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Wooden propeller blades in service must be inspected particularly for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "moisture ingress, loose leading-edge tipping/screws, fabric damage and signs of glue-line failure or cracking"
+      },
+      {
+        "id": "B",
+        "text": "intergranular corrosion inside the metal core of the blade"
+      },
+      {
+        "id": "C",
+        "text": "Wooden blades suffer from moisture, failing fabric and tipping fasteners, and glue deterioration — the inspection targets those failure modes."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Wooden blade inspection."
+      }
+    ],
+    "explanation": {
+      "correct": "Carbon spar caps belong to composite blades, not wooden ones.",
+      "whyOthersAreWrong": {
+        "B": "delamination of the carbon fibre spar caps under the surface",
+        "C": "A wooden blade has no metal core to corrode intergranularly."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-120",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.6",
+        "title": "Propeller Maintenance"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After installing a propeller and completing the first engine run, good practice per the manual commonly includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "removing the propeller again to weigh it, to confirm the balance was not disturbed"
+      },
+      {
+        "id": "B",
+        "text": "New joints settle; many manuals call for a torque re-check after initial running, done to the specified value and sequence — never to an arbitrary higher torque."
+      },
+      {
+        "id": "C",
+        "text": "re-checking the torque of the hub retaining fasteners after the run/settling period specified, and re-safetying as required"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.6 Propeller Maintenance",
+        "locator": "Appendix I, 17.6",
+        "note": "Post-installation torque re-check."
+      }
+    ],
+    "explanation": {
+      "correct": "Exceeding specified torque can damage the flange/shaft; torque is always to the manual value.",
+      "whyOthersAreWrong": {
+        "A": "increasing the fastener torque by a fixed extra amount beyond the manual value",
+        "B": "Re-weighing after installation is not a standard post-run requirement."
+      }
+    },
+    "difficulty": 3,
+    "tags": [
+      "A:1",
+      "B1:3",
+      "B3:3"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

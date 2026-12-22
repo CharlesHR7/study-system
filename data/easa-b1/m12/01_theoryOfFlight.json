@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "EASA-M12-001",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In helicopter terminology, the disc area of a main rotor is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the area of the circle swept by the blade tips as the rotor turns"
+   },
+   {
+    "id": "B",
+    "text": "the total planform area of all the blades added together"
+   },
+   {
+    "id": "C",
+    "text": "the area of the hub and blade roots inside the tip-path circle, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Rotor disc geometry and terminology."
+   }
+  ],
+  "explanation": {
+   "correct": "The disc area is the area of the circle described by the blade tips; it is the reference area used for disc loading.",
+   "whyOthersAreWrong": {
+    "B": "That sum is the total blade area, used for solidity, not the disc area.",
+    "C": "The hub region lies inside the disc but does not define its area."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-002",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Disc loading of a helicopter is defined as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the rotor thrust divided by the total blade planform area"
+   },
+   {
+    "id": "B",
+    "text": "the gross weight divided by the number of rotor blades fitted"
+   },
+   {
+    "id": "C",
+    "text": "the gross weight divided by the total rotor disc area"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Disc loading definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Disc loading is weight (or thrust) per unit of disc area; high disc loading means high induced velocity and power required in the hover.",
+   "whyOthersAreWrong": {
+    "A": "Thrust over blade area is not the definition; the reference area is the disc.",
+    "B": "Dividing by blade count gives a per-blade load figure, not disc loading."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-003",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Solidity of a rotor is the ratio of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "disc area to total blade area"
+   },
+   {
+    "id": "B",
+    "text": "total blade area to total disc area"
+   },
+   {
+    "id": "C",
+    "text": "blade chord to blade radius at the tip"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Solidity (blade area ratio)."
+   }
+  ],
+  "explanation": {
+   "correct": "Solidity expresses how much of the disc is covered by blade area; it rises with blade number and chord.",
+   "whyOthersAreWrong": {
+    "A": "That is the inverse of solidity.",
+    "C": "Chord over radius is a local geometric ratio, not solidity."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-004",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The coning angle of a rotor blade in flight is the angle between:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the blade chord line and the relative airflow direction"
+   },
+   {
+    "id": "B",
+    "text": "the tip-path plane and the shaft axis of the rotor head"
+   },
+   {
+    "id": "C",
+    "text": "the blade span axis and the plane of rotation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Coning angle definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Lift and centrifugal force balance to set each blade at a coning angle relative to the plane of rotation.",
+   "whyOthersAreWrong": {
+    "A": "Chord to airflow is the angle of attack, not coning.",
+    "B": "Tip-path plane to shaft describes disc tilt, not blade coning."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-005",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Flapping of a rotor blade is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "rotation of the blade about its own spanwise (pitch) axis"
+   },
+   {
+    "id": "B",
+    "text": "up-and-down movement of the blade about a horizontal hinge or flexure"
+   },
+   {
+    "id": "C",
+    "text": "fore-and-aft movement of the blade within the plane of rotation, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Blade flapping motion."
+   }
+  ],
+  "explanation": {
+   "correct": "Flapping hinges (or flexures) let the blade rise and fall to equalise lift around the disc.",
+   "whyOthersAreWrong": {
+    "A": "Rotation about the spanwise axis is feathering (pitch change).",
+    "C": "Fore-and-aft motion in the plane of rotation is lead-lag (dragging)."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-006",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Lead-lag (dragging) movement of a blade occurs:",
+  "options": [
+   {
+    "id": "A",
+    "text": "in the plane of rotation, about a vertical hinge or flexure"
+   },
+   {
+    "id": "B",
+    "text": "vertically, about the flapping hinge at the blade root"
+   },
+   {
+    "id": "C",
+    "text": "about the feathering axis, driven by the pitch links"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Lead-lag motion and drag hinges."
+   }
+  ],
+  "explanation": {
+   "correct": "Coriolis and drag variations make blades hunt fore and aft in the plane of rotation; drag hinges or flexures accommodate this.",
+   "whyOthersAreWrong": {
+    "B": "Vertical motion is flapping, not lead-lag.",
+    "C": "The feathering axis controls pitch, not in-plane hunting."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-007",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Feathering of a rotor blade means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "changing the blade pitch angle by rotating it about its spanwise axis"
+   },
+   {
+    "id": "B",
+    "text": "allowing the blade to flap freely about its horizontal hinge pin, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "cycling the blade fore and aft to compensate for Coriolis forces"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Feathering (pitch change) axis."
+   }
+  ],
+  "explanation": {
+   "correct": "Pitch links rotate each blade about its feathering axis to change pitch collectively and cyclically.",
+   "whyOthersAreWrong": {
+    "B": "Free vertical movement is flapping.",
+    "C": "Fore-and-aft cycling is lead-lag motion."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-008",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Gyroscopic precession means that a force applied to a spinning rotor produces its maximum effect:",
+  "options": [
+   {
+    "id": "A",
+    "text": "immediately at the point where the force is applied"
+   },
+   {
+    "id": "B",
+    "text": "about 90 degrees earlier, against the direction of rotation"
+   },
+   {
+    "id": "C",
+    "text": "about 90 degrees later in the direction of rotation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Gyroscopic precession applied to rotors."
+   }
+  ],
+  "explanation": {
+   "correct": "A gyroscope responds as if the input force acted 90 degrees ahead in the plane of rotation; control phasing is designed around this.",
+   "whyOthersAreWrong": {
+    "A": "The effect is phase-shifted; it does not peak at the input point.",
+    "B": "Precession shifts the response later, not earlier, in rotation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-009",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Because of gyroscopic precession, to tilt the tip-path plane forward the swashplate input is applied so the blade pitch change reaches its maximum effect roughly:",
+  "options": [
+   {
+    "id": "A",
+    "text": "at the same azimuth as the pitch input point itself"
+   },
+   {
+    "id": "B",
+    "text": "a quarter of a revolution after the pitch input point"
+   },
+   {
+    "id": "C",
+    "text": "half a revolution after the pitch input point in rotation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Control phasing and precession."
+   }
+  ],
+  "explanation": {
+   "correct": "Phase lag in the control system (often built into the delta hinge geometry) makes the flapping response peak about 90 degrees after maximum pitch input.",
+   "whyOthersAreWrong": {
+    "A": "Without the 90-degree shift the disc would tilt sideways instead.",
+    "C": "A half revolution would reverse the intended tilt direction."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-010",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When a helicopter rotor produces thrust, the equal and opposite reaction on the fuselage is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a gyroscopic moment tending to pitch the fuselage nose down"
+   },
+   {
+    "id": "B",
+    "text": "a sideways force tending to drift the fuselage toward the tail rotor"
+   },
+   {
+    "id": "C",
+    "text": "a torque reaction tending to rotate the fuselage opposite to rotor rotation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Torque reaction and directional control."
+   }
+  ],
+  "explanation": {
+   "correct": "Newton's third law: driving the rotor one way applies an opposite torque to the airframe, countered by the anti-torque system.",
+   "whyOthersAreWrong": {
+    "A": "Torque reaction is about the mast axis, not a pitching moment.",
+    "B": "Sideways drift is the tail-rotor translating tendency, a different effect."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-011",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The primary purpose of the tail rotor on a conventional single-rotor helicopter is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "provide additional lift to supplement the main rotor in the hover"
+   },
+   {
+    "id": "B",
+    "text": "counteract main-rotor torque reaction and provide yaw control"
+   },
+   {
+    "id": "C",
+    "text": "balance the lateral centre of gravity during cruise flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Anti-torque and yaw control."
+   }
+  ],
+  "explanation": {
+   "correct": "Tail-rotor thrust creates a moment about the mast that opposes torque reaction; varying its pitch gives directional control.",
+   "whyOthersAreWrong": {
+    "A": "Its thrust is horizontal; it is not a lifting rotor.",
+    "C": "Lateral CG is managed by loading and rigging, not by the tail rotor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-012",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dissymmetry of lift in forward flight arises because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the advancing blade meets a higher relative airflow than the retreating blade"
+   },
+   {
+    "id": "B",
+    "text": "the retreating blade has a larger pitch angle applied than the advancing one"
+   },
+   {
+    "id": "C",
+    "text": "the fuselage blocks the airflow over one side of the disc in cruise"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Dissymmetry of lift."
+   }
+  ],
+  "explanation": {
+   "correct": "Forward speed adds to blade velocity on the advancing side and subtracts on the retreating side, so lift would differ without compensation.",
+   "whyOthersAreWrong": {
+    "B": "Pitch is varied by flapping and cyclic feathering to compensate, but the cause is the airflow difference.",
+    "C": "Fuselage blanking is minor and is not the defined cause."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-013",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The principal means by which dissymmetry of lift is compensated is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "blade flapping, which changes each blade's angle of attack around the disc"
+   },
+   {
+    "id": "B",
+    "text": "increasing rotor rpm on the advancing side of the disc only"
+   },
+   {
+    "id": "C",
+    "text": "a fixed twist built into the blade that cannot change in flight, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Compensation for dissymmetry of lift."
+   }
+  ],
+  "explanation": {
+   "correct": "The advancing blade flaps up, reducing its angle of attack; the retreating blade flaps down, increasing its angle of attack, equalising lift.",
+   "whyOthersAreWrong": {
+    "B": "Rotor rpm is governed constant; it is not varied by azimuth.",
+    "C": "Blade twist helps the spanwise distribution but cannot respond around the azimuth."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-014",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Retreating blade stall is most likely to occur at:",
+  "options": [
+   {
+    "id": "A",
+    "text": "low forward speed in a steady hover on a cold day at sea level"
+   },
+   {
+    "id": "B",
+    "text": "high rotor rpm with low collective pitch in autorotation descent"
+   },
+   {
+    "id": "C",
+    "text": "high forward speed combined with high gross weight and high rotor loading"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Retreating blade stall conditions."
+   }
+  ],
+  "explanation": {
+   "correct": "The retreating blade already works at a high angle of attack; high speed, weight, altitude and load factor push its inboard sections past the stalling angle.",
+   "whyOthersAreWrong": {
+    "A": "In the hover there is no dissymmetry, so retreating stall does not develop.",
+    "B": "Autorotation unloads the rotor and lowers blade angles of attack."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-015",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The first indication of retreating blade stall in flight is typically:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a gradual loss of tail-rotor effectiveness with slow yaw to the right, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "a pitch-up tendency with increasing vibration and loss of control response"
+   },
+   {
+    "id": "C",
+    "text": "a smooth increase in rotor rpm accompanied by reduced engine torque"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Retreating blade stall symptoms and recovery."
+   }
+  ],
+  "explanation": {
+   "correct": "Stall spreads on the retreating side, the disc tilts back and the nose pitches up with marked vibration; recovery is to reduce speed, load and collective.",
+   "whyOthersAreWrong": {
+    "A": "Those symptoms describe loss of tail-rotor effectiveness, a different condition.",
+    "C": "Rotor rpm and torque do not behave that way in retreating stall."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-016",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Blade tip stall on the advancing side becomes a limiting factor mainly because of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the low angle of attack maintained by the advancing blade in cruise"
+   },
+   {
+    "id": "B",
+    "text": "centrifugal stiffening reducing the blade's ability to twist at speed"
+   },
+   {
+    "id": "C",
+    "text": "compressibility effects as the advancing tip approaches high Mach numbers"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Advancing blade tip limits."
+   }
+  ],
+  "explanation": {
+   "correct": "Advancing tip speed is rotational plus forward speed; drag divergence and compressibility at the tip limit maximum forward speed.",
+   "whyOthersAreWrong": {
+    "A": "Low angle of attack is not itself the limit; the Mach effects at the tip are.",
+    "B": "Centrifugal stiffening acts at all speeds and is not the speed-limiting factor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-017",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The translating tendency of a single-rotor helicopter is the tendency to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "yaw in the direction opposite to main-rotor rotation"
+   },
+   {
+    "id": "B",
+    "text": "drift laterally in the direction of tail-rotor thrust"
+   },
+   {
+    "id": "C",
+    "text": "pitch nose down whenever collective is raised in the hover"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Translating tendency (tail-rotor drift)."
+   }
+  ],
+  "explanation": {
+   "correct": "Tail-rotor thrust pushes the whole aircraft sideways; pilots or rigging compensate, often leaving a slight hover attitude.",
+   "whyOthersAreWrong": {
+    "A": "Yaw opposite to rotation is torque reaction, corrected by tail-rotor pitch.",
+    "C": "Raising collective increases torque and yaw tendency, not a nose-down drift."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-018",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Translating tendency is commonly corrected by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "rigging the cyclic or tilting the main-rotor mast slightly toward the advancing side"
+   },
+   {
+    "id": "B",
+    "text": "fitting a heavier tail rotor so its thrust is reduced in the hover"
+   },
+   {
+    "id": "C",
+    "text": "raising the hover height so ground effect cancels the sideways force"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Correction of translating tendency."
+   }
+  ],
+  "explanation": {
+   "correct": "A small built-in lateral tilt of the controls or mast makes a component of main-rotor thrust oppose tail-rotor thrust.",
+   "whyOthersAreWrong": {
+    "B": "A heavier tail rotor does not reduce the thrust needed to counter torque.",
+    "C": "Ground effect does not cancel a horizontal thrust force."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-019",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The Coriolis effect on a flapping blade is that when a blade flaps up:",
+  "options": [
+   {
+    "id": "A",
+    "text": "its centre of mass moves closer to the axis, tending to speed the blade up"
+   },
+   {
+    "id": "B",
+    "text": "its centre of mass moves outward, tending to slow the blade down"
+   },
+   {
+    "id": "C",
+    "text": "its pitch angle increases automatically due to the delta-three hinge, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Coriolis effect on rotor blades."
+   }
+  ],
+  "explanation": {
+   "correct": "Like a skater pulling in the arms, a blade flapping up draws mass inward and tends to accelerate forward in the plane of rotation; lead-lag hinges absorb this.",
+   "whyOthersAreWrong": {
+    "B": "Flapping up moves the mass inward, not outward.",
+    "C": "Automatic pitch change from hinge geometry is the delta-three effect, not Coriolis."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-020",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Lead-lag dampers are fitted to rotor blades primarily to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "limit the maximum flapping angle during gust encounters in flight"
+   },
+   {
+    "id": "B",
+    "text": "return the blade to neutral pitch after each cyclic input is made"
+   },
+   {
+    "id": "C",
+    "text": "absorb the in-plane hunting caused by Coriolis and drag variations"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Purpose of lead-lag dampers."
+   }
+  ],
+  "explanation": {
+   "correct": "Dampers control the rate of lead-lag motion and prevent it building into instability such as ground resonance.",
+   "whyOthersAreWrong": {
+    "A": "Flapping limits are set by droop and flap stops, not by lead-lag dampers.",
+    "B": "Pitch return is a function of the control system and feathering bearings."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-021",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Vortex ring state develops when a helicopter:",
+  "options": [
+   {
+    "id": "A",
+    "text": "climbs at high forward speed with maximum continuous power applied"
+   },
+   {
+    "id": "B",
+    "text": "descends steeply at low forward speed with power applied, into its own downwash"
+   },
+   {
+    "id": "C",
+    "text": "descends in autorotation with the rotor driven by the upward airflow, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Vortex ring state conditions."
+   }
+  ],
+  "explanation": {
+   "correct": "In vortex ring the rotor recirculates its own wake: high descent rate, low airspeed and power on produce uncommanded sink and rough, sluggish control.",
+   "whyOthersAreWrong": {
+    "A": "A powered climb cannot recirculate the wake in this way.",
+    "C": "In autorotation the flow through the disc is upward and organised, not vortex ring."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-022",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The recognised recovery from vortex ring state is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase collective pitch to maximum to power out of the descent"
+   },
+   {
+    "id": "B",
+    "text": "hold the hover and wait for the condition to clear itself with time"
+   },
+   {
+    "id": "C",
+    "text": "gain forward speed and/or reduce collective to fly out of the recirculating flow"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Vortex ring recovery."
+   }
+  ],
+  "explanation": {
+   "correct": "Translating into clean air with forward cyclic (and reducing power demand) breaks the recirculation; pulling more collective worsens it.",
+   "whyOthersAreWrong": {
+    "A": "More collective deepens the vortex ring and increases the rate of descent.",
+    "B": "The state persists while the conditions persist; it does not clear itself."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-023",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Power settling is another name associated with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the normal reduction of power needed when entering translational lift, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "settling with power in vortex ring conditions beyond available power to recover"
+   },
+   {
+    "id": "C",
+    "text": "engine power decay caused by a failing fuel control unit in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Power settling / settling with power."
+   }
+  ],
+  "explanation": {
+   "correct": "Settling with power describes the vortex-ring situation where the power required to arrest the descent exceeds what is available.",
+   "whyOthersAreWrong": {
+    "A": "Entering translational lift reduces power required; nothing settles.",
+    "C": "That is an engine malfunction, unrelated to the aerodynamic state."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-024",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Overpitching occurs when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "collective is raised beyond the point where the engine can maintain rotor rpm"
+   },
+   {
+    "id": "B",
+    "text": "the cyclic is pushed too far forward for the prevailing wind conditions"
+   },
+   {
+    "id": "C",
+    "text": "the tail rotor pitch exceeds its mechanical stop during a spot turn"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Overpitching."
+   }
+  ],
+  "explanation": {
+   "correct": "Excessive pitch raises rotor drag beyond engine capability; rotor rpm decays, lift falls and the descent worsens unless collective is lowered.",
+   "whyOthersAreWrong": {
+    "B": "Cyclic position does not define overpitching.",
+    "C": "Tail-rotor stops are a control limit, not overpitching of the main rotor."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-025",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During autorotation, the airflow through the main-rotor disc is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "upward through the disc, keeping the rotor turning without engine power"
+   },
+   {
+    "id": "B",
+    "text": "downward through the disc, driven by the engine through the freewheel"
+   },
+   {
+    "id": "C",
+    "text": "stagnant, because the rotor is windmilling at zero pitch in the descent"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Autorotation airflow."
+   }
+  ],
+  "explanation": {
+   "correct": "In autorotation the descent drives air up through the disc; blade sections are arranged so the resultant forces keep the rotor turning.",
+   "whyOthersAreWrong": {
+    "B": "Downward flow is the powered-flight (propeller) state.",
+    "C": "The rotor turns at governed rpm with working pitch angles, not zero pitch."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-026",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a steady autorotative descent, the blade region near the root (the driven region) tends to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "produce a resultant force tilted forward, driving the rotor faster"
+   },
+   {
+    "id": "B",
+    "text": "stall completely, contributing neither driving nor driven forces"
+   },
+   {
+    "id": "C",
+    "text": "produce a resultant force tilted rearward, absorbing energy and slowing the rotor"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Autorotation blade regions."
+   }
+  ],
+  "explanation": {
+   "correct": "The inboard driven region has a rearward-tilted resultant that balances the forward-tilted resultant of the mid-span driving region.",
+   "whyOthersAreWrong": {
+    "A": "The forward-tilted driving resultant belongs to the mid-span region.",
+    "B": "The driven region is not stalled; it provides the balancing retarding force."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-027",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Entry into autorotation after an engine failure requires the pilot to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "raise the collective immediately to cushion the descent"
+   },
+   {
+    "id": "B",
+    "text": "lower the collective promptly to preserve rotor rpm"
+   },
+   {
+    "id": "C",
+    "text": "increase throttle to maximum to keep the engine driving the rotor"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Autorotation entry technique."
+   }
+  ],
+  "explanation": {
+   "correct": "Lowering collective reduces blade drag and angle of attack so rotor rpm, the source of lift and control, is preserved.",
+   "whyOthersAreWrong": {
+    "A": "Raising collective decays rpm rapidly and can lead to blade stall.",
+    "C": "A failed engine cannot respond; throttle action cannot restore drive."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-028",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground effect reduces the power required to hover because it:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases the air density available to the rotor at low heights"
+   },
+   {
+    "id": "B",
+    "text": "deflects the downwash sideways so the rotor produces no downwash at all"
+   },
+   {
+    "id": "C",
+    "text": "reduces the induced velocity and induced drag of the rotor near the surface"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Ground effect on rotor performance."
+   }
+  ],
+  "explanation": {
+   "correct": "The surface restricts the wake contraction, so for the same thrust the induced velocity and induced power fall within about one rotor diameter of the ground.",
+   "whyOthersAreWrong": {
+    "A": "Density does not change with height above the ground in this sense.",
+    "B": "Downwash still exists; it is its induced velocity that is reduced."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-029",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground effect is considered negligible once the helicopter is higher than approximately:",
+  "options": [
+   {
+    "id": "A",
+    "text": "one fuselage length above the surface"
+   },
+   {
+    "id": "B",
+    "text": "one rotor diameter above the surface"
+   },
+   {
+    "id": "C",
+    "text": "one half of the blade chord above the surface"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Height limit of ground effect."
+   }
+  ],
+  "explanation": {
+   "correct": "By about one rotor diameter the wake develops as in free air and the full induced power is again required.",
+   "whyOthersAreWrong": {
+    "A": "Fuselage length is not the reference dimension for ground effect.",
+    "C": "Chord is far too small a dimension for the effect's extent."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-030",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Effective translational lift is normally gained at about:",
+  "options": [
+   {
+    "id": "A",
+    "text": "16 to 24 knots, when the rotor disc begins to work in undisturbed air"
+   },
+   {
+    "id": "B",
+    "text": "5 knots, as soon as the helicopter begins to move forward at all"
+   },
+   {
+    "id": "C",
+    "text": "60 knots, once the fuselage reaches its cruising attitude in flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Translational lift."
+   }
+  ],
+  "explanation": {
+   "correct": "Around 16–24 kt the wake is blown clear behind the disc, induced flow falls and lift efficiency rises noticeably.",
+   "whyOthersAreWrong": {
+    "B": "At 5 kt the wake still surrounds the disc; the benefit has not developed.",
+    "C": "The benefit arrives well before cruising speed is reached."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-031",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Transverse flow effect is felt as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a vibration and slight nose-up tendency as the helicopter accelerates through about 10 to 20 knots"
+   },
+   {
+    "id": "B",
+    "text": "a yaw to the left whenever the helicopter decelerates to the hover, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "a loss of tail-rotor thrust during sideways flight to the right, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Transverse flow effect."
+   }
+  ],
+  "explanation": {
+   "correct": "The rear of the disc works in air already moving down from the front of the disc, changing the flapping and producing the characteristic vibration and pitch tendency.",
+   "whyOthersAreWrong": {
+    "B": "Deceleration yaw is a torque/throttle coordination matter.",
+    "C": "Sideways-flight thrust changes are part of tail-rotor operating conditions, not transverse flow."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-032",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A helicopter in a steep, powered, low-speed descent with sluggish controls and increasing sink rate is most likely in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "ground resonance"
+   },
+   {
+    "id": "B",
+    "text": "dynamic rollover"
+   },
+   {
+    "id": "C",
+    "text": "vortex ring state"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Recognising vortex ring state."
+   }
+  ],
+  "explanation": {
+   "correct": "The combination of steep descent, low speed, power applied and worsening sink is the classic vortex ring signature.",
+   "whyOthersAreWrong": {
+    "A": "Ground resonance is a ground phenomenon on the undercarriage.",
+    "B": "Dynamic rollover is a ground pivoting accident, not a descent state."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-033",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The rotor blade section's angle of attack is the angle between:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the chord line and the plane of rotation"
+   },
+   {
+    "id": "B",
+    "text": "the chord line and the resultant relative airflow"
+   },
+   {
+    "id": "C",
+    "text": "the pitch link axis and the swashplate plane, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Blade angle of attack definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Angle of attack is measured to the airflow the section actually meets, which combines rotational, induced and forward-flight components.",
+   "whyOthersAreWrong": {
+    "A": "Chord to plane of rotation is the pitch (blade) angle, not the angle of attack.",
+    "C": "That describes control geometry, not an aerodynamic angle."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-034",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Blade (pitch) angle differs from angle of attack because the angle of attack also depends on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the colour of the blade and the ambient temperature on the day"
+   },
+   {
+    "id": "B",
+    "text": "the position of the pitch link on the rotating swashplate ring"
+   },
+   {
+    "id": "C",
+    "text": "the induced flow through the disc and the flapping motion of the blade"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Pitch angle versus angle of attack."
+   }
+  ],
+  "explanation": {
+   "correct": "Inflow and flapping velocity tilt the relative airflow, so the aerodynamic angle differs from the geometric pitch set at the root.",
+   "whyOthersAreWrong": {
+    "A": "Surface colour and temperature do not define the aerodynamic angle.",
+    "B": "Pitch-link position sets pitch; it does not itself define angle of attack."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-035",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Increasing the gross weight of a helicopter, rotor rpm constant, increases the coning angle because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "greater weight reduces centrifugal force, letting the blades droop upward, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "greater lift is required, and the lift/centrifugal balance settles at a larger angle"
+   },
+   {
+    "id": "C",
+    "text": "the blades bend downward under weight and the tips rise aerodynamically"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Coning and gross weight."
+   }
+  ],
+  "explanation": {
+   "correct": "More lift must be generated while centrifugal force is unchanged at constant rpm, so the resultant aligns at a greater coning angle.",
+   "whyOthersAreWrong": {
+    "A": "Centrifugal force depends on rpm and mass distribution, not on gross weight directly.",
+    "C": "Blades cone upward under lift; they do not bend down in flight."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-036",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If rotor rpm is allowed to decay significantly in flight, the most serious consequence is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "loss of lift and centrifugal stiffening, risking excessive coning and blade stall"
+   },
+   {
+    "id": "B",
+    "text": "an immediate increase in tail-rotor thrust that yaws the nose sharply"
+   },
+   {
+    "id": "C",
+    "text": "overheating of the main gearbox due to the reduced oil pressure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Effects of low rotor rpm."
+   }
+  ],
+  "explanation": {
+   "correct": "Lift varies with rpm squared and centrifugal force with rpm squared; decayed rpm means stalled, over-coned blades and loss of control.",
+   "whyOthersAreWrong": {
+    "B": "Tail-rotor thrust falls with rpm, not rises.",
+    "C": "Gearbox oil pressure is driven by its own pumps and is not the primary hazard."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-037",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A NOTAR-type anti-torque system replaces the tail rotor with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "fan-driven air ducted along the tail boom with a rotating cone/thruster at the end"
+   },
+   {
+    "id": "B",
+    "text": "a second main rotor mounted coaxially above the first rotor head, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "a rudder on a large vertical fin deflected by the yaw pedals, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Alternative anti-torque systems (NOTAR)."
+   }
+  ],
+  "explanation": {
+   "correct": "NOTAR uses Coanda-effect circulation on the boom plus a direct jet thruster for yaw control, eliminating the exposed tail rotor.",
+   "whyOthersAreWrong": {
+    "B": "A coaxial second rotor is a different configuration (Kamov type).",
+    "C": "A rudder alone cannot counter hover torque at zero airspeed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-038",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On a tandem-rotor helicopter, torque reaction is cancelled by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a tail rotor mounted at the rear of the aft fuselage"
+   },
+   {
+    "id": "B",
+    "text": "the synchronised intermeshing of the two rotor discs"
+   },
+   {
+    "id": "C",
+    "text": "the two rotors rotating in opposite directions"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Tandem rotor torque cancellation."
+   }
+  ],
+  "explanation": {
+   "correct": "Counter-rotating fore and aft rotors produce equal and opposite torque reactions that cancel within the airframe.",
+   "whyOthersAreWrong": {
+    "A": "Tandem types have no tail rotor.",
+    "B": "Intermeshing describes the synchropter configuration, not tandem rotors."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-039",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Differential collective pitch on a tandem-rotor helicopter provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "yaw control, by tilting both rotor discs sideways together, in both flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "pitch (longitudinal) control, by changing lift at the front and rear rotors oppositely"
+   },
+   {
+    "id": "C",
+    "text": "roll control, by speeding one rotor and slowing the other rotor, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Tandem rotor controls."
+   }
+  ],
+  "explanation": {
+   "correct": "Raising lift at one end and reducing it at the other pitches the fuselage; yaw on tandems comes from differential lateral tilt.",
+   "whyOthersAreWrong": {
+    "A": "Yaw uses differential lateral cyclic, not collective.",
+    "C": "Rotor speeds are governed equal; roll uses lateral cyclic at both heads."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-040",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of blade twist (washout along the blade) is to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase the coning angle so the blades clear the tail boom in flight, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "allow the blade to feather without pitch links at the blade root, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "make the lift distribution along the blade more uniform by reducing tip angle of attack"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Blade twist purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Because local velocity grows toward the tip, built-in negative twist unloads the tip and evens the lift and loading along the span.",
+   "whyOthersAreWrong": {
+    "A": "Twist is an aerodynamic feature, not a clearance device.",
+    "B": "Feathering is provided by the pitch bearings and links regardless of twist."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-041",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hunting (lead-lag) of blades is most dangerous on the ground because it can couple with the undercarriage to produce:",
+  "options": [
+   {
+    "id": "A",
+    "text": "retreating blade stall"
+   },
+   {
+    "id": "B",
+    "text": "ground resonance"
+   },
+   {
+    "id": "C",
+    "text": "translating tendency"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Lead-lag and ground resonance link."
+   }
+  ],
+  "explanation": {
+   "correct": "If blade lead-lag frequencies coincide with the airframe rocking on its gear, ground resonance can destroy the helicopter in seconds.",
+   "whyOthersAreWrong": {
+    "A": "Retreating stall is an airborne high-speed phenomenon.",
+    "C": "Translating tendency is a steady lateral drift, not a resonance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-042",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Dynamic rollover can begin when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a skid or wheel stays in contact and acts as a pivot while lateral thrust and roll continue"
+   },
+   {
+    "id": "B",
+    "text": "the rotor disc is tilted with the helicopter completely clear of the ground"
+   },
+   {
+    "id": "C",
+    "text": "the tail rotor strikes an obstacle during a normal powered take-off run"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Dynamic rollover mechanism."
+   }
+  ],
+  "explanation": {
+   "correct": "Once the aircraft rolls about a stuck gear contact point beyond the critical angle, rotor thrust itself completes the rollover.",
+   "whyOthersAreWrong": {
+    "B": "Clear of the ground there is no pivot, so dynamic rollover cannot develop.",
+    "C": "A tail-rotor strike is a different accident mechanism."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-043",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The critical azimuth area for a tail rotor (loss of tail-rotor effectiveness) is associated with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "winds and flight conditions that make the tail rotor work in disturbed or opposed airflow"
+   },
+   {
+    "id": "B",
+    "text": "the main-rotor blade passing directly over the tail boom in flight, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "the tail rotor reaching its maximum pitch stop in a steady hover, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Loss of tail-rotor effectiveness."
+   }
+  ],
+  "explanation": {
+   "correct": "Certain relative wind azimuths (e.g. main-rotor wake interference, weathercock and vortex-ring effects on the tail rotor) can cause uncommanded yaw.",
+   "whyOthersAreWrong": {
+    "B": "Blade passage over the boom is normal and harmless.",
+    "C": "Reaching a pitch stop is a rigging limit, distinct from aerodynamic LTE."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-044",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.1",
+    "title": "Theory of Flight — Rotary Wing Aerodynamics"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a hover, increasing collective pitch will, if uncorrected:",
+  "options": [
+   {
+    "id": "A",
+    "text": "decrease torque reaction because the rotor becomes more efficient"
+   },
+   {
+    "id": "B",
+    "text": "have no effect on the yaw balance of the helicopter at all"
+   },
+   {
+    "id": "C",
+    "text": "increase torque reaction and require more anti-torque pedal input"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.1 Theory of Flight — Rotary Wing Aerodynamics",
+    "locator": "Appendix I, 12.1",
+    "note": "Collective and torque reaction."
+   }
+  ],
+  "explanation": {
+   "correct": "More pitch means more power absorbed and more torque reaction, so tail-rotor thrust must increase to hold heading.",
+   "whyOthersAreWrong": {
+    "A": "Torque rises with power; efficiency does not reverse this.",
+    "B": "Yaw balance changes with every power change in a single-rotor type."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

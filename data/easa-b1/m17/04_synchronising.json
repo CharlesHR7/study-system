@@ -1,0 +1,602 @@
+[
+  {
+    "id": "EASA-M17-073",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of a propeller synchronising system on a multi-engine aircraft is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "hold all propeller RPMs equal to a master engine, reducing noise and vibration from beat frequencies"
+      },
+      {
+        "id": "B",
+        "text": "ensure all engines produce exactly equal torque by adjusting their fuel controls together"
+      },
+      {
+        "id": "C",
+        "text": "When propeller speeds differ slightly, their sound and vibration beats are very noticeable; synchronising trims the slave engines to the master RPM."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Purpose of synchronising."
+      }
+    ],
+    "explanation": {
+      "correct": "It is an in-flight running system; it has nothing to do with feathered angles on shutdown.",
+      "whyOthersAreWrong": {
+        "B": "keep all propellers feathered to the same blade angle when the engines are shut down",
+        "C": "Synchronising adjusts propeller speed (via governor trim), not fuel scheduling for equal torque."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-074",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a typical synchronising system, the engines are organised as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "several equal engines, each governed independently with no reference engine at all"
+      },
+      {
+        "id": "B",
+        "text": "one master engine whose RPM is the reference, with the other (slave) engines trimmed to match it"
+      },
+      {
+        "id": "C",
+        "text": "The system designates a master; pickups measure each propeller's speed and the controller trims the slave governors until they match the master."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Master and slave engines."
+      }
+    ],
+    "explanation": {
+      "correct": "The reference is a running engine's actual RPM, not a stored ground value.",
+      "whyOthersAreWrong": {
+        "A": "one slave engine that follows a ground-set RPM stored in the synchroniser unit",
+        "C": "Without a reference there is nothing to synchronise to; independent governing is the unsynchronised state."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-075",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Propeller speed signals for a synchronising system are usually obtained from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "oil pressure variations in each governor, converted into an electrical signal"
+      },
+      {
+        "id": "B",
+        "text": "Phase/speed pickups give the controller precise pulse trains proportional to each propeller's RPM and blade position."
+      },
+      {
+        "id": "C",
+        "text": "magnetic pickups or tachometer generators sensing pulses from the propeller shaft or blade passing"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Speed/phase sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "Cabin microphones are not part of synchronising systems; sensing is at the propeller shaft.",
+      "whyOthersAreWrong": {
+        "A": "microphones in the cabin that measure the beat frequency of the sound",
+        "B": "Governor oil pressure is not used as the speed signal for synchronising."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-076",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A synchronising system adjusts a slave engine's RPM by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "moving the slave engine's throttle through a mechanical link from the master engine"
+      },
+      {
+        "id": "B",
+        "text": "applying a small trim signal to the slave engine's governor (e.g. an electric trim actuator)"
+      },
+      {
+        "id": "C",
+        "text": "The controller's authority is a limited trim on the governor setting of each slave engine, leaving the pilot's levers as the primary control."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Synchronising actuation."
+      }
+    ],
+    "explanation": {
+      "correct": "Blade root extension does not exist; RPM trim is done at the governor.",
+      "whyOthersAreWrong": {
+        "A": "changing the slave propeller's diameter setting by extending the blade roots",
+        "C": "Throttles are not linked between engines by the synchronising system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-077",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Synchrophasing differs from simple synchronising in that it also controls:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the direction of rotation, so that all propellers turn the same way on all types"
+      },
+      {
+        "id": "B",
+        "text": "Synchrophasing goes beyond equal RPM: it holds a chosen phase angle between propellers, which can place noise minima at the fuselage and reduce cabin noise further."
+      },
+      {
+        "id": "C",
+        "text": "the relative angular (phase) position of the blades of the different propellers, to minimise cabin noise"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Synchrophasing."
+      }
+    ],
+    "explanation": {
+      "correct": "Engine power-stroke timing is not controlled by propeller phasing equipment.",
+      "whyOthersAreWrong": {
+        "A": "the fuel phase of the engines, so that power strokes occur at the same instant",
+        "B": "Rotation direction is fixed by the installation design, not by the phasing system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-078",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The phase angle in a synchrophasing system is selected because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a particular blade phase relationship gives the lowest noise and vibration at the fuselage"
+      },
+      {
+        "id": "B",
+        "text": "any phase angle is acceptable provided the RPM values are exactly equal in flight"
+      },
+      {
+        "id": "C",
+        "text": "For each installation there is an optimum phase angle found by test; the system maintains that angle, which need not be zero."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Optimum phase angle."
+      }
+    ],
+    "explanation": {
+      "correct": "Zero phase (blades aligned) is not generally the quietest condition and is not required.",
+      "whyOthersAreWrong": {
+        "B": "the phase angle must always be zero, with all blades passing the top together",
+        "C": "Equal RPM alone leaves the phase drifting to whatever value chance gives; phasing fixes the beneficial angle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-079",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Synchronising systems have limited authority, which means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "they can override the pilot's levers completely and set any RPM the system chooses"
+      },
+      {
+        "id": "B",
+        "text": "Trim authority is deliberately small for safety; the pilot must set RPM approximately equal first, then the system takes out the remaining difference."
+      },
+      {
+        "id": "C",
+        "text": "they can only trim RPM over a small range; if a slave engine is outside that range it will not synchronise"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Limited authority of synchronising."
+      }
+    ],
+    "explanation": {
+      "correct": "A feathered, stopped propeller has no RPM to synchronise; the system works on running engines.",
+      "whyOthersAreWrong": {
+        "A": "they can synchronise the propellers even with one engine shut down and feathered",
+        "B": "The system cannot override the pilot; its authority is a limited trim only."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-080",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Synchronising is normally switched off or ineffective during take-off and landing because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the system is intended for cruise, and during take-off/landing full, independent governing authority and maximum power response are required"
+      },
+      {
+        "id": "B",
+        "text": "the propellers rotate too slowly at take-off for the pickups to sense any signal"
+      },
+      {
+        "id": "C",
+        "text": "Manufacturers typically require synchronising off for take-off and landing so nothing limits or delays engine response at the critical phases."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Operating limitations of synchronising."
+      }
+    ],
+    "explanation": {
+      "correct": "The system trims around the pilot's setting; it cannot drive engines to idle.",
+      "whyOthersAreWrong": {
+        "B": "synchronising would force all engines to idle speed during the take-off roll",
+        "C": "Pickups sense speed across the operating range, including take-off RPM."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-081",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the synchronising system fails in flight, the expected outcome is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "all propellers immediately feather together as a protective reaction"
+      },
+      {
+        "id": "B",
+        "text": "the propellers return to normal independent governing; the pilot can set RPM manually with a slight increase in noise/beats"
+      },
+      {
+        "id": "C",
+        "text": "Synchronising is a comfort system layered on normal governing; its failure simply removes the trim, leaving standard governor control."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Failure behaviour of synchronising."
+      }
+    ],
+    "explanation": {
+      "correct": "Governing is independent of the synchroniser; slaves do not overspeed on its failure.",
+      "whyOthersAreWrong": {
+        "A": "the slave engines lose governing and overspeed until the system is reset",
+        "C": "Feathering is not a failure response of the synchronising system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-082",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A synchroscope (or synchronising indicator) in the cockpit shows the flight crew:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exact torque of each engine so the levers can be matched by torque alone"
+      },
+      {
+        "id": "B",
+        "text": "whether the propellers are synchronised, and which propeller is running faster or slower"
+      },
+      {
+        "id": "C",
+        "text": "The synchroscope compares the speed signals and indicates out-of-synchronisation and its sense, helping the crew set up or monitor the system."
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Synchroscope indication."
+      }
+    ],
+    "explanation": {
+      "correct": "Blade angle is not displayed by a synchroscope.",
+      "whyOthersAreWrong": {
+        "A": "the blade angle of each propeller measured at the reference station",
+        "C": "Torque indication is a separate engine instrument; the synchroscope compares propeller speeds/phases."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-083",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The unpleasant 'beat' heard in an unsynchronised multi-engine aircraft is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the small difference between the propeller sound frequencies, producing a slow periodic rise and fall of noise"
+      },
+      {
+        "id": "B",
+        "text": "one propeller producing exactly twice the frequency of the other at all times"
+      },
+      {
+        "id": "C",
+        "text": "Two nearly equal frequencies interfere to give a beat at the difference frequency — a slow throbbing that synchronising removes by making the speeds equal."
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Beat frequency."
+      }
+    ],
+    "explanation": {
+      "correct": "The beat is an interference effect of the propeller sounds, not a fuselage resonance at firing frequency.",
+      "whyOthersAreWrong": {
+        "B": "the fuselage resonating at the engine firing frequency of the master engine",
+        "C": "Beats come from a small frequency difference, not a fixed 2:1 ratio."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M17-084",
+    "examCode": "EASA-M17",
+    "topicPath": [
+      {
+        "code": "17.4",
+        "title": "Propeller Synchronising"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "When engaging synchronising, the correct pilot technique is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "set the slave engines well below the master, then let the system raise them over several minutes"
+      },
+      {
+        "id": "B",
+        "text": "Because trim authority is limited, the crew first matches RPM by ear/indicator; the system then holds the match precisely."
+      },
+      {
+        "id": "C",
+        "text": "first set all propeller RPMs approximately equal manually, then switch the system on to trim out the remainder"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 17: Propeller",
+        "topic": "17.4 Propeller Synchronising",
+        "locator": "Appendix I, 17.4",
+        "note": "Engagement procedure."
+      }
+    ],
+    "explanation": {
+      "correct": "Full-forward levers are not an engagement technique and would overspeed the setup procedure.",
+      "whyOthersAreWrong": {
+        "A": "move all RPM levers fully forward so the system has maximum range to work with",
+        "B": "Large initial differences exceed the trim range and the system cannot capture them."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "B1:2",
+      "B3:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,2158 @@
+[
+ {
+  "id": "EASA-M13-061",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an autopilot pitch channel, the command signal processing compares the demanded attitude with the measured attitude in order to",
+  "options": [
+   {
+    "id": "A",
+    "text": "disconnect the autopilot automatically whenever the two signals differ by any amount, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "generate an error signal that drives the servo until the demanded attitude is achieved"
+   },
+   {
+    "id": "C",
+    "text": "record the difference for maintenance purposes without moving any control surface"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot command signal processing."
+   }
+  ],
+  "explanation": {
+   "correct": "The autopilot is a closed-loop servo system: demand minus feedback gives an error signal that drives the actuator until the error is nulled.",
+   "whyOthersAreWrong": {
+    "A": "A difference between demand and actual is the normal working condition of the loop, not a disconnect condition by itself.",
+    "C": "The error signal is the working signal of the loop; it directly drives the servo, not merely a recorder."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-062",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autopilot engaged in ALT HOLD mode will primarily use which feedback to hold the selected altitude?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Barometric altitude (or altitude error) from the air data system"
+   },
+   {
+    "id": "B",
+    "text": "Cabin altitude from the pressurisation controller output signal, independently of any selection made by the crew"
+   },
+   {
+    "id": "C",
+    "text": "Radio altitude from the radio altimeter transmitter-receiver"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Altitude hold feedback source."
+   }
+  ],
+  "explanation": {
+   "correct": "Altitude hold closes the loop on barometric altitude from the ADC/IRS air data source, commanding pitch to correct altitude error.",
+   "whyOthersAreWrong": {
+    "B": "Cabin altitude is a pressurisation parameter and is not the flight path feedback for altitude hold.",
+    "C": "Radio altitude measures height above terrain and is used for approach and GPWS functions, not cruise altitude hold."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-063",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The yaw damper system improves Dutch roll behaviour by",
+  "options": [
+   {
+    "id": "A",
+    "text": "locking the rudder fully whenever turbulence is detected by the air data computer in cruise flight"
+   },
+   {
+    "id": "B",
+    "text": "deflecting the spoilers differentially in proportion to the rate of turn demanded by the pilot"
+   },
+   {
+    "id": "C",
+    "text": "applying small rudder movements in response to sensed yaw rate, without moving the rudder pedals (on many types)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Yaw damper operation."
+   }
+  ],
+  "explanation": {
+   "correct": "A yaw-rate gyro feeds the yaw damper actuator, which adds damping rudder inputs; on many installations a separate series actuator leaves the pedals stationary.",
+   "whyOthersAreWrong": {
+    "A": "The yaw damper makes small, continuous corrections; it never locks the rudder as a turbulence response.",
+    "B": "Differential spoiler is a roll control function, not the yaw damping function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-064",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An automatic trim system in an autopilot installation is needed because",
+  "options": [
+   {
+    "id": "A",
+    "text": "a series actuator has limited authority, so the trim system re-centres it by trimming out sustained control forces"
+   },
+   {
+    "id": "B",
+    "text": "the elevator trim is used as the primary pitch control surface whenever the autopilot is engaged in any mode"
+   },
+   {
+    "id": "C",
+    "text": "trim motors are faster than the main autopilot servos and are used for all rapid manoeuvre demands"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Automatic trim purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Autopilot servos have limited travel; if a demand persists, autotrim drives the stabiliser/elevator trim to offload the servo and restore its authority around the new trim state.",
+   "whyOthersAreWrong": {
+    "B": "Trim is not the primary control path; the servo moves the surface and trim follows to offload it.",
+    "C": "Trim systems are deliberately slow; rapid demands are met by the main servos."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-065",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A stability augmentation system (SAS) on a helicopter differs from a full autopilot in that it",
+  "options": [
+   {
+    "id": "A",
+    "text": "steers the helicopter along a programmed route using GPS waypoints and altitude constraints"
+   },
+   {
+    "id": "B",
+    "text": "replaces the pilot's cyclic and collective controls entirely whenever it is switched on in flight, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "C",
+    "text": "provides short-term damping and attitude stabilisation, typically without long-term flight path (navigation) modes"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "SAS versus autopilot (helicopters)."
+   }
+  ],
+  "explanation": {
+   "correct": "SAS improves the bare airframe's stability (damping, attitude hold) while full autopilot functions add outer-loop navigation and flight path modes on top.",
+   "whyOthersAreWrong": {
+    "A": "Route steering with waypoints is an FMS/autopilot outer-loop function, not basic SAS.",
+    "B": "SAS works in parallel with the pilot's controls and can be overridden; it does not replace them."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-066",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In autopilot terminology, an 'inner loop' refers to",
+  "options": [
+   {
+    "id": "A",
+    "text": "the navigation loop that guides the aircraft between distant waypoints on a route, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "the attitude stabilisation loop that controls the aircraft's response about its axes"
+   },
+   {
+    "id": "C",
+    "text": "the maintenance loop that returns failed LRUs to the repair shop for overhaul"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot inner loop."
+   }
+  ],
+  "explanation": {
+   "correct": "Inner loops stabilise attitude (pitch/roll/yaw); outer loops then command attitudes to achieve flight path and navigation targets.",
+   "whyOthersAreWrong": {
+    "A": "Waypoint guidance is an outer-loop function built on top of the inner attitude loops.",
+    "C": "The term is a control-system term, not a logistics or repair term."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-067",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A flight director differs from an autopilot in that the flight director",
+  "options": [
+   {
+    "id": "A",
+    "text": "moves the control surfaces but provides no display of what it is doing to the flight crew at any time, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "is only a warning system that sounds an alert when the aircraft deviates from its cleared altitude"
+   },
+   {
+    "id": "C",
+    "text": "computes and displays steering commands for the pilot to follow, but does not itself move the controls"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Flight director versus autopilot."
+   }
+  ],
+  "explanation": {
+   "correct": "The flight director processes the same mode logic and presents command bars (or a flight path director); the autopilot additionally drives the servos.",
+   "whyOthersAreWrong": {
+    "A": "Moving the surfaces is the autopilot's role; the director is a computation and display function.",
+    "B": "A director is a guidance display, not an altitude alerting device."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-068",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When the autopilot is engaged, a force applied by the pilot to the control column on many types will",
+  "options": [
+   {
+    "id": "A",
+    "text": "have no possible effect, because the column is mechanically disconnected from everything while the autopilot is engaged"
+   },
+   {
+    "id": "B",
+    "text": "be sensed and may cause the autopilot to disengage or to synchronise to the new attitude (control wheel steering)"
+   },
+   {
+    "id": "C",
+    "text": "immediately reprogram the flight management computer with a new destination entered by column movement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Pilot override / CWS."
+   }
+  ],
+  "explanation": {
+   "correct": "Control wheel steering (CWS) lets the pilot manoeuvre with the autopilot engaged; exceeding force limits typically disengages the autopilot or re-synchronises the reference.",
+   "whyOthersAreWrong": {
+    "A": "The column remains connected and sensed; pilot override is a designed function.",
+    "C": "Column force cannot enter data into the FMC; that is done through the CDU/MCDU."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-069",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of a servo 'monitor' in an autopilot channel is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "compare the servo's actual response with the commanded response and disconnect the channel if they disagree beyond limits"
+   },
+   {
+    "id": "B",
+    "text": "increase the servo torque gradually as the aircraft gets older so performance stays the same as when new"
+   },
+   {
+    "id": "C",
+    "text": "convert the servo's electrical drive signal into hydraulic pressure for the flight control actuators"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot servo monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Monitoring (often by a model or comparator) detects runaway or failed servos and triggers disengagement before a hazardous surface movement develops.",
+   "whyOthersAreWrong": {
+    "B": "Monitors do not adapt torque with age; torque limits are fixed design values.",
+    "C": "Servo monitors work on electrical command/feedback comparison, not hydraulic conversion."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-070",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autopilot 'hardover' failure is hazardous mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "it causes the autopilot computer to erase the navigation database stored in the flight management system memory, throughout all phases of flight"
+   },
+   {
+    "id": "B",
+    "text": "an uncommanded full-authority servo drive can produce a rapid, large control surface deflection before the crew can react"
+   },
+   {
+    "id": "C",
+    "text": "it locks all passenger doors in the open position so the cabin cannot be pressurised for the next flight sector"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot hardover hazard."
+   }
+  ],
+  "explanation": {
+   "correct": "A hardover applies maximum servo output in one direction; limited authority, monitors and quick disconnect are the protections against the resulting upset.",
+   "whyOthersAreWrong": {
+    "A": "A hardover is an actuator/control failure, not a database erasure event.",
+    "C": "Door operation is unrelated to autopilot servo failures."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-071",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Mach trim is fitted to compensate for",
+  "options": [
+   {
+    "id": "A",
+    "text": "the increase in elevator effectiveness at low speeds that makes the aeroplane too sensitive in pitch on approach"
+   },
+   {
+    "id": "B",
+    "text": "asymmetric thrust after an engine failure, by trimming the rudder automatically at high Mach numbers in cruise"
+   },
+   {
+    "id": "C",
+    "text": "the nose-down pitch tendency (Mach tuck) that appears at high Mach numbers on many swept-wing aeroplanes"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Mach trim function."
+   }
+  ],
+  "explanation": {
+   "correct": "Shock formation moves the centre of pressure and reduces tail effectiveness, causing Mach tuck; Mach trim automatically adjusts the stabiliser/elevator trim with Mach to counter it.",
+   "whyOthersAreWrong": {
+    "A": "Mach trim operates at high speed, not on the low-speed approach.",
+    "B": "Rudder trim for engine failure is a yaw function, not Mach trim."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-072",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a fly-by-wire aircraft with an autopilot engaged, autopilot commands are normally applied",
+  "options": [
+   {
+    "id": "A",
+    "text": "through the flight control computers, which combine them with the normal control laws and protections"
+   },
+   {
+    "id": "B",
+    "text": "directly to the surface actuators by a separate mechanical cable run reserved only for autopilot use"
+   },
+   {
+    "id": "C",
+    "text": "to the trim motors only, because fly-by-wire actuators cannot accept any external electrical commands"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot interface on FBW aircraft."
+   }
+  ],
+  "explanation": {
+   "correct": "On FBW types the autopilot is an input to the flight control computers, so its demands pass through the same control laws, limiting and monitoring as pilot inputs.",
+   "whyOthersAreWrong": {
+    "B": "FBW aircraft have no mechanical cable run for the autopilot; commands are electronic.",
+    "C": "FBW actuators are electrically commanded by the flight control computers, including autopilot demands."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-073",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The autopilot receives navigation steering commands for LNAV-type modes principally from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the flight management system/computer, which computes the lateral path"
+   },
+   {
+    "id": "B",
+    "text": "the weather radar, which steers the aircraft around storm cells automatically"
+   },
+   {
+    "id": "C",
+    "text": "the transponder, which receives the route directly from air traffic control radar"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot navigation interface."
+   }
+  ],
+  "explanation": {
+   "correct": "Lateral navigation modes follow the FMS-computed path; the autopilot executes the steering commands the FMS generates.",
+   "whyOthersAreWrong": {
+    "B": "Weather radar displays weather; it does not generate steering commands for the autopilot.",
+    "C": "The transponder replies to interrogations; it does not carry route guidance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-074",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A rate gyro in an autopilot system is used to measure",
+  "options": [
+   {
+    "id": "A",
+    "text": "the absolute bank angle of the aircraft relative to the true horizon"
+   },
+   {
+    "id": "B",
+    "text": "the angular rate of the aircraft about an axis, providing damping feedback"
+   },
+   {
+    "id": "C",
+    "text": "the distance to the runway threshold remaining during an automatic landing"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Rate gyro function."
+   }
+  ],
+  "explanation": {
+   "correct": "Rate gyros (or IRS rate outputs) give the loop its damping term, sensing how fast the aircraft is rotating rather than the attitude itself.",
+   "whyOthersAreWrong": {
+    "A": "Absolute attitude comes from a vertical gyro/IRS attitude output, not from a rate gyro alone.",
+    "C": "Distance to threshold is a navigation/landing system parameter, not a gyro measurement."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-075",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Autopilot disengagement on most transport aeroplanes is accompanied by",
+  "options": [
+   {
+    "id": "A",
+    "text": "complete silence, so that the crew is not disturbed by unnecessary alerts during the flight"
+   },
+   {
+    "id": "B",
+    "text": "automatic engagement of a second autopilot, with no indication to the crew that anything changed, regardless of the configuration selected"
+   },
+   {
+    "id": "C",
+    "text": "a distinct aural warning and a visual indication, so the crew is positively aware the autopilot is off"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot disengagement warning."
+   }
+  ],
+  "explanation": {
+   "correct": "Certification requires the crew to be alerted to disengagement (e.g. the cavalry charge/wailer and a flashing indication) because manual control has been returned to them.",
+   "whyOthersAreWrong": {
+    "A": "Silent disengagement would leave the crew unaware they are flying manually; it is not permitted.",
+    "B": "Transfer to another autopilot is annunciated; disengagement is always brought to the crew's attention."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-076",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The term 'flight envelope protection' in automatic flight context refers to functions that",
+  "options": [
+   {
+    "id": "A",
+    "text": "protect the flight recorder data from being overwritten during normal operations after a reportable incident, whenever the system is powered and operating"
+   },
+   {
+    "id": "B",
+    "text": "keep the cargo compartment within its certified temperature envelope during long cruise sectors at altitude"
+   },
+   {
+    "id": "C",
+    "text": "prevent the aircraft from exceeding limits such as stall angle, overspeed or excessive bank, even if demanded"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Flight envelope protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Envelope protection limits commands so the aircraft stays within its safe flight envelope, overriding demands that would exceed it.",
+   "whyOthersAreWrong": {
+    "A": "Recorder data protection is a recording-system function, not flight envelope protection.",
+    "B": "Cargo temperature control is an air conditioning function, unrelated to flight envelope protection."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-077",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autopilot actuator connected 'in series' with the control run will",
+  "options": [
+   {
+    "id": "A",
+    "text": "move the control surface without moving the pilot's controls"
+   },
+   {
+    "id": "B",
+    "text": "move the pilot's controls and the surface together, exactly as the pilot does"
+   },
+   {
+    "id": "C",
+    "text": "only operate the trim tab, leaving the main surface fixed in position"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Series actuator operation."
+   }
+  ],
+  "explanation": {
+   "correct": "A series actuator adds its movement downstream of the pilot's control, so the surface moves but the cockpit control stays still — typical of yaw dampers and some autopilot installations.",
+   "whyOthersAreWrong": {
+    "B": "Moving control and surface together describes a parallel actuator.",
+    "C": "Series actuators move the main surface, not only a trim tab."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-078",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A parallel autopilot actuator differs from a series actuator in that it",
+  "options": [
+   {
+    "id": "A",
+    "text": "has unlimited authority and can never be overpowered by the pilot in any failure condition"
+   },
+   {
+    "id": "B",
+    "text": "drives the control run so that the cockpit controls move in sympathy with the surface"
+   },
+   {
+    "id": "C",
+    "text": "operates only when the aircraft is on the ground for control checks by maintenance staff"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Parallel actuator operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Parallel actuators are clutched into the main control run; the crew sees the controls move, and the pilot can overpower or disconnect the actuator.",
+   "whyOthersAreWrong": {
+    "A": "Parallel actuators have limited, overridable authority by design.",
+    "C": "Parallel actuators operate in flight as the normal autopilot drive on many types."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-079",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Automatic stabilisation equipment (ASE) on a helicopter typically uses which sensors as its basic reference?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fuel quantity probes, sensing changes in the centre of gravity position"
+   },
+   {
+    "id": "B",
+    "text": "Attitude and rate gyros (or an AHRS/IRS) sensing pitch, roll and yaw motion"
+   },
+   {
+    "id": "C",
+    "text": "The engine torque gauges, sensing the power being delivered to the rotor"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Helicopter ASE sensors."
+   }
+  ],
+  "explanation": {
+   "correct": "ASE/SCAS loops close around gyro-derived attitude and rate signals to damp the helicopter's inherent instability.",
+   "whyOthersAreWrong": {
+    "A": "Fuel probes measure quantity, not the attitude motion the ASE must stabilise.",
+    "C": "Torque is a power indication; it is not the stabilisation reference."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-080",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the autopilot pitch channel receives a failed (flagged invalid) altitude input while in ALT HOLD, the expected behaviour is that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the autopilot continues indefinitely using the last value without any indication"
+   },
+   {
+    "id": "B",
+    "text": "the pitch channel automatically switches to using cabin differential pressure instead"
+   },
+   {
+    "id": "C",
+    "text": "the mode is lost or the autopilot disconnects, with an annunciation to the crew"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot response to invalid data."
+   }
+  ],
+  "explanation": {
+   "correct": "Invalid voted data causes mode reversion or disengagement with annunciation; the system must not silently fly on invalid data.",
+   "whyOthersAreWrong": {
+    "A": "Continuing silently on frozen invalid data is exactly what validity monitoring is designed to prevent.",
+    "B": "Cabin pressure is not an alternative flight-path reference for the pitch channel."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-081",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Control wheel steering (CWS) allows the pilot to",
+  "options": [
+   {
+    "id": "A",
+    "text": "manoeuvre the aircraft with the autopilot engaged, the autopilot then holding the new attitude when the force is released"
+   },
+   {
+    "id": "B",
+    "text": "steer the nosewheel on the ground using the control wheel instead of the tiller at high taxi speeds"
+   },
+   {
+    "id": "C",
+    "text": "disconnect both the autopilot and the flight director with a single press of the wheel button in flight, without any action being required from the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Control wheel steering."
+   }
+  ],
+  "explanation": {
+   "correct": "In CWS the pilot flies through the autopilot; on release, the system synchronises and holds the attitude (or roll) existing at that moment.",
+   "whyOthersAreWrong": {
+    "B": "CWS is a flight function of the autopilot, not a ground steering function.",
+    "C": "Disconnect is by the disconnect switch; CWS is a manoeuvring function, not a disconnect function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-082",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(a)",
+    "title": "Autoflight — Fundamentals of automatic flight control"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of 'synchronisation' before autopilot engagement is to ensure that",
+  "options": [
+   {
+    "id": "A",
+    "text": "both pilots' watches are set to the same time so that log entries agree after the flight has landed, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the two autopilot channels exchange their software part numbers before either is allowed to engage"
+   },
+   {
+    "id": "C",
+    "text": "the autopilot's internal references match the aircraft's present attitude and trim state, so engagement causes no transient"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(a) Autoflight — Fundamentals of automatic flight control",
+    "locator": "Appendix I, 13.3(a)",
+    "note": "Autopilot synchronisation."
+   }
+  ],
+  "explanation": {
+   "correct": "Synchronising aligns the autopilot reference with current attitude/altitude so that engagement is bumpless, with no sudden surface movement.",
+   "whyOthersAreWrong": {
+    "A": "Time synchronisation of watches is unrelated to autopilot engagement logic.",
+    "B": "Software part number exchange is a configuration check, not the engagement synchronisation function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-083",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The autothrottle system controls thrust principally by",
+  "options": [
+   {
+    "id": "A",
+    "text": "moving the thrust levers (or their servo equivalent) to achieve a target N1, EPR or airspeed computed by the thrust management function"
+   },
+   {
+    "id": "B",
+    "text": "varying the fuel metering unit's bypass valve directly, with the thrust levers remaining fixed at the take-off detent"
+   },
+   {
+    "id": "C",
+    "text": "adjusting the variable stator vanes of the compressor to change the engine's thrust without changing fuel flow"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autothrottle operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Autothrottle closes a loop on engine rating (N1/EPR) or speed, driving the levers through servos so the crew sees the levers move with thrust changes.",
+   "whyOthersAreWrong": {
+    "B": "The autothrottle works through the levers and the FADEC demand; it does not bypass the metering unit independently.",
+    "C": "Variable stator vanes schedule compressor geometry for efficiency/stall margin, not thrust control by the autothrottle."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-084",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In SPEED mode, the autothrottle will",
+  "options": [
+   {
+    "id": "A",
+    "text": "hold the selected altitude exactly and allow the airspeed to vary without any thrust correction at all"
+   },
+   {
+    "id": "B",
+    "text": "adjust thrust to maintain the selected (or FMS) target speed, accepting altitude variation if the autopilot pitch mode is holding a path"
+   },
+   {
+    "id": "C",
+    "text": "set take-off thrust and keep it fixed until the aircraft reaches the cruising level selected on the panel, as part of its normal operation in service"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autothrottle speed mode."
+   }
+  ],
+  "explanation": {
+   "correct": "Speed mode makes thrust the speed-controlling element: levers move to correct speed error while pitch controls the vertical path or altitude.",
+   "whyOthersAreWrong": {
+    "A": "Holding altitude with no speed correction describes a pitch-holds-speed pairing, not autothrottle speed mode.",
+    "C": "Fixed take-off thrust is only the initial take-off phase, not the speed mode function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-085",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During a coupled ILS approach with autoland armed, the radio altimeter becomes critical because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the localizer deviation is computed from radio altitude once the aircraft is below the decision height, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "flare, de-crab and autothrottle retard are controlled by radio altitude in the final phase of the landing"
+   },
+   {
+    "id": "C",
+    "text": "the glideslope receiver is switched off and replaced by the radio altimeter signal below 200 ft"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Radio altimeter in autoland."
+   }
+  ],
+  "explanation": {
+   "correct": "Autoland uses radio altitude for flare initiation, retard and rollout logic because barometric altitude cannot define height above the runway precisely.",
+   "whyOthersAreWrong": {
+    "A": "Localizer deviation comes from the ILS receiver, not from radio altitude.",
+    "C": "The glideslope signal is used down to touchdown in autoland; it is not replaced by the radio altimeter."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-086",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fail-operational autoland system is one that",
+  "options": [
+   {
+    "id": "A",
+    "text": "can complete the landing after a single failure, using remaining redundant channels"
+   },
+   {
+    "id": "B",
+    "text": "must be disconnected at decision height if any single failure occurs in the system, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "can only be used when two pilots are type-rated on the specific runway in use"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Fail-operational autoland."
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-operational means a single failure does not prevent completing the automatic landing (typically triplex or dual-dual architecture with comparison).",
+   "whyOthersAreWrong": {
+    "B": "Needing disconnection after any failure describes a fail-passive system.",
+    "C": "Crew qualification is an operational matter, not the definition of fail-operational."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-087",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A fail-passive autoland system differs from a fail-operational one in that, after a failure,",
+  "options": [
+   {
+    "id": "A",
+    "text": "it produces a large deviation on purpose so that the crew notices the failure without any warning indication being given, under every condition for which the system is certified"
+   },
+   {
+    "id": "B",
+    "text": "it continues the landing with no change in capability, exactly as if no failure had occurred in the system at all"
+   },
+   {
+    "id": "C",
+    "text": "it will not produce a significant deviation, but the automatic landing cannot be continued and the crew must take over or go around"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Fail-passive autoland."
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-passive design guarantees no hazardous transient on failure, but the landing capability is lost; fail-operational retains the capability.",
+   "whyOthersAreWrong": {
+    "A": "A fail-passive system must not deviate significantly; the failure is annunciated, not signalled by a deliberate deviation.",
+    "B": "Continuing with unchanged capability is the fail-operational characteristic."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-088",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For a Category III autoland with no decision height, the system architecture typically requires",
+  "options": [
+   {
+    "id": "A",
+    "text": "multiple independent autopilot channels with continuous monitoring and voting, plus fail-operational rollout control"
+   },
+   {
+    "id": "B",
+    "text": "a single autopilot channel, because the crew can always see the runway at the touchdown point in such operations"
+   },
+   {
+    "id": "C",
+    "text": "the flight director only, with the pilot landing manually using the head-up display as the sole reference"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "CAT III autoland architecture."
+   }
+  ],
+  "explanation": {
+   "correct": "CAT III no-DH operations remove the visual takeover option, so the automatic system must be fail-operational with redundant, monitored channels.",
+   "whyOthersAreWrong": {
+    "B": "A single channel cannot meet the integrity required when there is no decision height.",
+    "C": "A manual HUD landing is a different operation (e.g. CAT IIIa manual after autopilot approach on some approvals), not a no-DH autoland."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-089",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The autothrottle 'RETARD' function during an automatic landing",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases thrust to compensate for the drag rise caused by extending the landing gear"
+   },
+   {
+    "id": "B",
+    "text": "holds climb thrust so that a go-around can be started without moving the thrust levers"
+   },
+   {
+    "id": "C",
+    "text": "reduces thrust to idle at the correct height so the aircraft touches down at the target speed"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autothrottle retard."
+   }
+  ],
+  "explanation": {
+   "correct": "During flare the autothrottle retards the levers to idle, timed by radio altitude, so touchdown occurs at the planned speed and point.",
+   "whyOthersAreWrong": {
+    "A": "Gear drag compensation happens much earlier and is not the retard function.",
+    "B": "Go-around thrust is set by the GA mode when selected, not by the retard function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-090",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "On selecting go-around (TOGA), the automatic flight system will typically",
+  "options": [
+   {
+    "id": "A",
+    "text": "disconnect all automatics silently so the pilot can decide what to do without guidance or thrust change"
+   },
+   {
+    "id": "B",
+    "text": "command a go-around pitch attitude and go-around thrust, with the flight director bars showing the go-around guidance"
+   },
+   {
+    "id": "C",
+    "text": "keep the autoland engaged so the aircraft lands anyway, because go-around is inhibited below decision height, whether the aeroplane is on the ground or in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "TOGA go-around functions."
+   }
+  ],
+  "explanation": {
+   "correct": "TOGA selection sets GA pitch guidance and GA thrust (via autothrottle or lever movement) and sequences the modes for the missed approach.",
+   "whyOthersAreWrong": {
+    "A": "TOGA provides positive guidance and thrust; it does not abandon the crew without them.",
+    "C": "Go-around remains available and is commanded by TOGA selection at any point in the approach."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-091",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Automatic landing requires the aircraft to be aligned with the runway using",
+  "options": [
+   {
+    "id": "A",
+    "text": "GPS guidance only, because the localizer is not accurate enough for the touchdown phase of an automatic landing"
+   },
+   {
+    "id": "B",
+    "text": "the pilot's visual corrections passed through the control wheel steering function during the final approach phase"
+   },
+   {
+    "id": "C",
+    "text": "localizer guidance, with a de-crab (yaw) manoeuvre in the flare on types that land in a crab in crosswind"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autoland runway alignment."
+   }
+  ],
+  "explanation": {
+   "correct": "Autoland tracks the ILS localizer to touchdown; in crosswind many types hold the crab until the flare, then align the fuselage with the runway for touchdown.",
+   "whyOthersAreWrong": {
+    "A": "Autoland is based on ILS (or approved GLS) guidance, not GPS alone.",
+    "B": "An automatic landing by definition does not rely on the pilot's visual corrections."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-092",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Rollout guidance during autoland keeps the aircraft on the runway centreline by using",
+  "options": [
+   {
+    "id": "A",
+    "text": "differential braking controlled by the anti-skid units comparing wheel speeds"
+   },
+   {
+    "id": "B",
+    "text": "localizer deviation (and nosewheel steering/rudder blending) after touchdown"
+   },
+   {
+    "id": "C",
+    "text": "the nosewheel steering tiller, which the pilot must operate throughout the rollout"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autoland rollout guidance."
+   }
+  ],
+  "explanation": {
+   "correct": "After touchdown the system continues to use localizer deviation, blending rudder and then nosewheel steering as speed falls, to track the centreline.",
+   "whyOthersAreWrong": {
+    "A": "Anti-skid controls braking slip; it does not steer the aircraft along the centreline.",
+    "C": "In an automatic rollout the tiller is not the control path; the system steers automatically."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-093",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The flare manoeuvre in an automatic landing is initiated primarily on",
+  "options": [
+   {
+    "id": "A",
+    "text": "radio altitude, typically around 50 ft, progressively reducing the rate of descent"
+   },
+   {
+    "id": "B",
+    "text": "barometric altitude passing the decision height published for the approach in use"
+   },
+   {
+    "id": "C",
+    "text": "a fixed time after the glideslope was captured at the final approach fix position"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Flare initiation."
+   }
+  ],
+  "explanation": {
+   "correct": "Flare law is a function of radio height: the system reduces sink rate progressively from the flare height to achieve a gentle touchdown.",
+   "whyOthersAreWrong": {
+    "B": "Decision height is a decision point for the crew, not the flare trigger.",
+    "C": "Flare is height-based, not time-based from glideslope capture."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-094",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autothrottle system with thrust levers that do not move (fixed levers in some FADEC installations) still controls speed by",
+  "options": [
+   {
+    "id": "A",
+    "text": "releasing the lever brakes so that aerodynamic forces on the levers move them to the correct position automatically"
+   },
+   {
+    "id": "B",
+    "text": "changing the engine thrust demand electrically while the levers remain at a detent, the selected rating being computed by the thrust management function"
+   },
+   {
+    "id": "C",
+    "text": "sending the speed error to the speed brake controller, which adjusts drag to hold the speed without any thrust change, in accordance with its normal design function"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Fixed-lever autothrottle operation."
+   }
+  ],
+  "explanation": {
+   "correct": "On 'fixed lever' types the lever position sets the maximum/rating reference and the autothrottle varies the FADEC thrust demand around it electrically; speed is still closed-loop controlled.",
+   "whyOthersAreWrong": {
+    "A": "Levers on such types stay in the detent; they are not blown to position by aerodynamic force.",
+    "C": "Speed brakes are a pilot-selected drag device, not the autothrottle's speed control effector."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-095",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Alpha floor protection (on types so equipped) will",
+  "options": [
+   {
+    "id": "A",
+    "text": "reduce thrust to idle whenever the aircraft banks more than a set angle in a turn at low altitude after take-off, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "disconnect the autothrottle whenever the stick shaker operates, leaving thrust control entirely to the pilot"
+   },
+   {
+    "id": "C",
+    "text": "automatically apply go-around (full) thrust when the angle of attack reaches a threshold, regardless of lever position"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Alpha floor protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Alpha floor is a low-speed protection: at the alpha threshold the autothrottle/FADEC applies full thrust to recover energy, even with the levers at idle.",
+   "whyOthersAreWrong": {
+    "A": "Alpha floor adds thrust; it does not reduce thrust in a turn.",
+    "B": "The protection applies thrust automatically; disconnection on stick shaker is not its function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-096",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For autoland, the number of autopilot channels engaged in the final phase is typically",
+  "options": [
+   {
+    "id": "A",
+    "text": "two or three channels engaged simultaneously, so that their outputs can be compared and a failure isolated"
+   },
+   {
+    "id": "B",
+    "text": "one channel only, because engaging two channels would cause them to fight each other for control of the surfaces"
+   },
+   {
+    "id": "C",
+    "text": "no channels, because the final phase is always flown by the flight director with the pilot following the bars"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autoland channel engagement."
+   }
+  ],
+  "explanation": {
+   "correct": "Multi-channel engagement with mid-value selection/comparison provides the integrity and fail-operational capability autoland requires.",
+   "whyOthersAreWrong": {
+    "B": "Channels are designed to work together with voting and force equalisation; they do not fight.",
+    "C": "Autoland by definition has the autopilots engaged and flying the final phase."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-097",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Wind shear protection in the automatic flight/thrust system may provide",
+  "options": [
+   {
+    "id": "A",
+    "text": "reactive guidance and maximum thrust commands to help the aircraft escape a windshear encounter"
+   },
+   {
+    "id": "B",
+    "text": "an automatic extension of the landing gear to increase drag and slow the aircraft in the shear, independently of any selection made by the crew"
+   },
+   {
+    "id": "C",
+    "text": "a command to retract the flaps immediately so that the wing loading increases in the shear"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Windshear protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Reactive windshear systems detect the energy loss and command pitch guidance and full thrust to maximise climb performance through the encounter.",
+   "whyOthersAreWrong": {
+    "B": "Increasing drag with gear extension would worsen the energy state in windshear.",
+    "C": "Retracting flaps in windshear reduces lift and is contrary to escape guidance, which keeps the configuration."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-098",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autothrottle failure that leaves thrust frozen at a high setting during approach requires the crew to",
+  "options": [
+   {
+    "id": "A",
+    "text": "leave the autothrottle engaged, because a frozen servo will always correct itself before landing is attempted"
+   },
+   {
+    "id": "B",
+    "text": "disconnect the autothrottle and control thrust manually, because speed will otherwise increase as drag configuration changes"
+   },
+   {
+    "id": "C",
+    "text": "select the other autopilot channel, which will automatically repair the failed thrust servo in flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autothrottle failure response."
+   }
+  ],
+  "explanation": {
+   "correct": "A failed-frozen autothrottle cannot manage speed; manual thrust control after disconnection is the required response, annunciated by the system.",
+   "whyOthersAreWrong": {
+    "A": "A failed servo cannot be relied on to self-correct; continued engagement risks overspeed.",
+    "C": "Autopilot channel selection does not repair a failed autothrottle servo."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-099",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The thrust management function computes target N1 (or EPR) limits taking into account",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the position of the thrust levers, ignoring temperature, altitude and bleed demands from the air conditioning packs"
+   },
+   {
+    "id": "B",
+    "text": "the fuel price at the destination, selecting the cheapest rating for the phase of flight being flown at the time"
+   },
+   {
+    "id": "C",
+    "text": "the selected rating (TO, GA, CLB, CRZ, CON), bleed configuration and environmental conditions such as temperature and altitude"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Thrust rating computation."
+   }
+  ],
+  "explanation": {
+   "correct": "Rating limits are computed from phase, assumed/actual temperature, altitude and bleed extraction, and are displayed as the N1/EPR limit for the crew and autothrottle.",
+   "whyOthersAreWrong": {
+    "A": "Environmental and bleed corrections are fundamental to the computed limit.",
+    "B": "Fuel price plays no part in thrust rating computation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-100",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During take-off, the autothrottle typically engages to set take-off thrust",
+  "options": [
+   {
+    "id": "A",
+    "text": "only after the aircraft has climbed above 400 ft, because thrust cannot be set automatically on the runway"
+   },
+   {
+    "id": "B",
+    "text": "when the parking brake is released for pushback, setting full rated thrust for the whole departure"
+   },
+   {
+    "id": "C",
+    "text": "when the thrust levers are advanced (or the TO/GA switches pressed), holding the computed take-off rating"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autothrottle take-off engagement."
+   }
+  ],
+  "explanation": {
+   "correct": "Autothrottle take-off mode arms on the ground and sets/holds the rated take-off thrust as the levers are advanced for the take-off roll.",
+   "whyOthersAreWrong": {
+    "A": "Thrust is set automatically during the take-off roll itself, well below 400 ft.",
+    "B": "Take-off thrust is set at the start of the take-off roll, not at pushback."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-101",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Below approximately 50 ft radio altitude in an autoland, a go-around is",
+  "options": [
+   {
+    "id": "A",
+    "text": "still possible, but on some types the system is committed and a touchdown may occur during the go-around manoeuvre"
+   },
+   {
+    "id": "B",
+    "text": "impossible because the autothrottle retard and flare laws mechanically lock the controls until the aircraft stops, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "C",
+    "text": "automatically performed by the system whenever any passenger call button is pressed in the cabin"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Late go-around in autoland."
+   }
+  ],
+  "explanation": {
+   "correct": "At very low height a go-around begun may still result in runway contact before climb is established; procedures account for this, but nothing locks the controls.",
+   "whyOthersAreWrong": {
+    "B": "Retard and flare do not lock the controls; the crew retains override and disconnect capability.",
+    "C": "Cabin call buttons have no connection to the flight control system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-102",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'LAND' capability annunciation (e.g. LAND 3 / LAND 2) tells the crew",
+  "options": [
+   {
+    "id": "A",
+    "text": "the number of landings the aircraft may still make before the next scheduled autopilot maintenance check is due"
+   },
+   {
+    "id": "B",
+    "text": "the level of autoland redundancy currently available, based on the serviceability of the required channels and sensors"
+   },
+   {
+    "id": "C",
+    "text": "the runway length available at the destination expressed in thousands of metres for the landing performance calculation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Autoland capability annunciation."
+   }
+  ],
+  "explanation": {
+   "correct": "Capability annunciations are computed from the health of the redundant autoland elements, downgrading (e.g. from LAND 3 to LAND 2) when failures reduce redundancy.",
+   "whyOthersAreWrong": {
+    "A": "The annunciation is about system redundancy now, not a maintenance counter.",
+    "C": "Runway length is a performance figure, not an autoland capability annunciation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-103",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Automatic landing systems require the ILS ground equipment to be protected (critical/sensitive areas) because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the autopilot transmits on the localizer frequency and would interfere with other aircraft using the same runway"
+   },
+   {
+    "id": "B",
+    "text": "vehicle or aircraft movement near the antennas can distort the beams and cause unacceptable guidance deviations close to the ground"
+   },
+   {
+    "id": "C",
+    "text": "the localizer antenna would otherwise be damaged by the jet blast of the landing aircraft during its rollout phase"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "ILS critical area protection for autoland."
+   }
+  ],
+  "explanation": {
+   "correct": "Beam bending from obstructions in critical areas produces guidance errors the aircraft cannot detect; low-visibility procedures protect those areas during autoland.",
+   "whyOthersAreWrong": {
+    "A": "The autopilot is a receiver of ILS signals; it does not transmit on the localizer frequency.",
+    "C": "The concern is signal integrity, not blast damage to the antenna."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-104",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.3(b)",
+    "title": "Autoflight — Autothrottle systems and automatic landing systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If one radio altimeter fails during a fail-operational autoland below the alert height, the system will",
+  "options": [
+   {
+    "id": "A",
+    "text": "immediately disconnect all autopilots and command an automatic go-around using the failed radio altimeter data"
+   },
+   {
+    "id": "B",
+    "text": "ignore the failure completely, because radio altimeters are not used in the flare or rollout phases"
+   },
+   {
+    "id": "C",
+    "text": "continue the landing using the remaining serviceable channels, with the failure annunciated as a capability downgrade as applicable"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.3(b) Autoflight — Autothrottle systems and automatic landing systems",
+    "locator": "Appendix I, 13.3(b)",
+    "note": "Radio altimeter failure in autoland."
+   }
+  ],
+  "explanation": {
+   "correct": "Fail-operational design continues on the healthy channels; failures below alert height are typically not acted on beyond annunciation/downgrade logic.",
+   "whyOthersAreWrong": {
+    "A": "The system neither disconnects everything nor uses failed data for a go-around.",
+    "B": "Radio altitude is essential to flare and retard; its loss is a significant event, not an ignored one."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

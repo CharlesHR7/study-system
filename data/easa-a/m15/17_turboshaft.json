@@ -1,0 +1,802 @@
+[
+  {
+    "id": "EASA-M15-309",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turboshaft engine delivers its output through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a propelling nozzle that produces jet thrust to push the helicopter forward in flight, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the compressor shaft extended forward to the rotor without any gearing reduction stage, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "C",
+        "text": "a power turbine (usually free) driving an output shaft and reduction gearbox to the rotor/load"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft arrangement."
+      }
+    ],
+    "explanation": {
+      "correct": "Turboshafts are shaft-power machines: gas generator + (usually) free power turbine + gearbox, with the exhaust contributing negligible thrust.",
+      "whyOthersAreWrong": {
+        "A": "Helicopters are lifted and propelled by the rotor, not by jet thrust.",
+        "B": "Rotor speeds (~hundreds of RPM) demand large reduction gearing; direct drive is impossible."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-310",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Free-turbine turboshafts dominate helicopters because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rotor can be held at constant speed while gas-generator speed varies with power demand, and starting load is small"
+      },
+      {
+        "id": "B",
+        "text": "they eliminate the need for a main gearbox between the engine and the helicopter rotor system, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "the free turbine allows the rotor to be driven backwards for ground handling of the helicopter, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Free turbine advantages (turboshaft)."
+      }
+    ],
+    "explanation": {
+      "correct": "Decoupled spools suit the helicopter's constant-rotor-speed, variable-power demand, and let the engine be started without turning the rotor train.",
+      "whyOthersAreWrong": {
+        "B": "A main gearbox is still required to reduce output speed to rotor speed.",
+        "C": "Rotors are never driven backwards by the engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-311",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turboshaft exhausts are often turned upward/sideways or fitted with ejectors to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase the jet thrust so that it assists the rotor in lifting the helicopter vertically, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "direct exhaust away from the airframe and use ejector action to cool the installation and draw cooling air"
+      },
+      {
+        "id": "C",
+        "text": "point the exhaust at the tail rotor to increase its effectiveness at low forward speeds, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft exhaust arrangement."
+      }
+    ],
+    "explanation": {
+      "correct": "Exhaust placement protects the airframe and can pump ventilation/cooling air; residual thrust is not the design goal.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust thrust is far too small to meaningfully lift the helicopter.",
+        "C": "The tail rotor is driven mechanically by shaft, not by exhaust gas."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-312",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The engine control of a turboshaft in a helicopter primarily governs:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rotor blade pitch directly, the collective lever being connected only to the engine fuel control, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the tail rotor pitch, which is the helicopter's primary power-absorbing control in flight, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "gas-generator speed (and torque limits) in response to the collective/power demand, keeping rotor speed in its governed band"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft control systems."
+      }
+    ],
+    "explanation": {
+      "correct": "FADEC/hydromechanical controls schedule Ng (and protect torque/T4 limits) while the rotor governing (often via the airframe/engine interface) holds Nr constant.",
+      "whyOthersAreWrong": {
+        "A": "Rotor pitch is controlled by the flight controls/collective; the engine control governs engine parameters.",
+        "B": "Tail rotor pitch is a flight-control (yaw) function, not the engine power control."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-313",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Torque limits on a turboshaft installation protect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "both the engine gearbox/output and the helicopter transmission, whichever limit is reached first in the installation"
+      },
+      {
+        "id": "B",
+        "text": "only the indicating system, torque limits being advisory values with no structural basis, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "C",
+        "text": "the fuel control from over-fuelling, torque having no connection with structural loads, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Torque limitation."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque is a structural load: engine RGB, shafts and the airframe transmission all carry ratings that the control/crew must respect.",
+      "whyOthersAreWrong": {
+        "B": "Torque limits are hard structural limits, not advisory.",
+        "C": "Torque is exactly a structural-load parameter."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-314",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turboshaft with a failed free-turbine (power turbine) overspeed protection risks:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gas generator stopping instantly, because the two turbines share one common shaft, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "burst of the power turbine disc if the load is lost (e.g. shaft failure) and the turbine accelerates unloaded"
+      },
+      {
+        "id": "C",
+        "text": "the rotor speeding up in exact proportion to the gas generator until the fuel is exhausted, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Power turbine overspeed protection."
+      }
+    ],
+    "explanation": {
+      "correct": "An unloaded free turbine can accelerate to destruction in seconds; overspeed trips (fuel cut) are a certification-critical protection.",
+      "whyOthersAreWrong": {
+        "A": "The turbines are on separate shafts — that is the point of the free turbine.",
+        "C": "Loss of load does not speed the rotor up proportionally; the turbine unloads and overspeeds itself."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-315",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Particle separators in turboshaft inlets (e.g. vortex-tube or barrier types) protect against:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bird strikes at high altitude during long-distance cruise flight of the helicopter"
+      },
+      {
+        "id": "B",
+        "text": "ice formation on the compressor blades during flight in freezing fog conditions"
+      },
+      {
+        "id": "C",
+        "text": "sand and dust erosion of the compressor in low-level, unprepared-site operation"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft inlet protection."
+      }
+    ],
+    "explanation": {
+      "correct": "Helicopters live in dust: separators scavenge particles before the compressor, trading a small pressure loss for greatly reduced erosion.",
+      "whyOthersAreWrong": {
+        "A": "Separators are particle devices, not bird-strike protection.",
+        "B": "Icing protection is the anti-ice system's task, not the particle separator's."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-316",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The reduction gearing in a turboshaft installation may be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "partly in the engine (output gearbox) and partly in the airframe main gearbox, together reducing turbine speed to rotor speed"
+      },
+      {
+        "id": "B",
+        "text": "omitted entirely when the helicopter is small, the turbine driving the rotor at its own speed, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "C",
+        "text": "located only in the tail rotor drive shaft, the main rotor being driven at engine output speed, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft drive systems and reduction."
+      }
+    ],
+    "explanation": {
+      "correct": "Total reduction (often ~50–100:1 overall) is split between engine output gearing and the main rotor gearbox as the installation dictates.",
+      "whyOthersAreWrong": {
+        "B": "Turbine speeds (tens of thousands of RPM) can never drive a rotor directly.",
+        "C": "The main reduction is in the main drive path, not only in the tail drive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-317",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Couplings in the turboshaft drive (e.g. freewheel/sprag units) allow:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine to drive the rotor in both directions for ground manoeuvring of the helicopter, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "the rotor to keep turning (autorotation) if the engine stops driving, decoupling the engine from the rotor"
+      },
+      {
+        "id": "C",
+        "text": "two engines to be bolted rigidly together so they always turn at exactly the same speed, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Drive couplings: freewheel function."
+      }
+    ],
+    "explanation": {
+      "correct": "The freewheel (overrunning clutch) is what makes autorotation possible: engine drives rotor, but a slowing engine is automatically outrun and disconnected.",
+      "whyOthersAreWrong": {
+        "A": "Drive is one-directional through the freewheel; reverse drive is not a function.",
+        "C": "Engines are not rigidly coupled to each other."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-318",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turboshaft engines are often mounted with the output shaft forward or aft depending on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the direction of flight, the shaft being moved by the crew before each take-off from the airfield, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "the fuel type in use, kerosene requiring front output and gasoline requiring rear output, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "the installation layout — output may be taken from the front (through the intake area) or the rear of the engine to suit the airframe gearbox position"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft arrangements (output position)."
+      }
+    ],
+    "explanation": {
+      "correct": "Types exist with concentric front output (shaft through the compressor) or rear output — chosen to match the airframe's gearbox and intake arrangement.",
+      "whyOthersAreWrong": {
+        "A": "Output position is a fixed design feature, not a crew selection.",
+        "B": "Fuel type has no bearing on output shaft position."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-319",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Gas generator speed (Ng) on a turboshaft is the parameter that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the control schedules against power demand, while the power turbine/rotor speed (Nf/Nr) is governed near constant"
+      },
+      {
+        "id": "B",
+        "text": "must be held exactly constant at all power settings, like the rotor speed, for safe operation, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "indicates the speed of the tail rotor drive shaft at the rear of the main gearbox casing, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft speed parameters."
+      }
+    ],
+    "explanation": {
+      "correct": "Ng floats with demand (idle to max), Nf/Nr is the governed constant — the two-speed picture every turboshaft crew manages.",
+      "whyOthersAreWrong": {
+        "B": "Ng varies widely with power; only Nr is held near constant.",
+        "C": "Ng is the engine's own gas-generator spool speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-320",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a twin-engine helicopter with both engines feeding one main gearbox, load sharing is managed so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "one engine is always kept at idle as a spare while the other provides all the power needed, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "both engines carry a fair share of the torque (matched by their controls) rather than one engine doing all the work"
+      },
+      {
+        "id": "C",
+        "text": "the engines are run at maximum torque alternately in five-minute intervals by the control system, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Twin-engine load sharing."
+      }
+    ],
+    "explanation": {
+      "correct": "Torque matching (by FADEC or the crew) shares the load, keeping both engines healthy and preserving one-engine-inoperative capability.",
+      "whyOthersAreWrong": {
+        "A": "Both engines work in normal flight; neither idles as a spare.",
+        "C": "Alternating maximum torque is not a load-sharing strategy."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-321",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turboshaft engine's power check (health check) compares:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rotor speed at maximum power against the speed of sound at the current altitude, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "B",
+        "text": "the fuel quantity used on the check flight against the quantity in the aircraft tanks, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "the Ng and turbine temperature needed for a reference torque against the datum/limits, trending engine condition"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft power assurance check."
+      }
+    ],
+    "explanation": {
+      "correct": "Like EGT margin on jets, the power check quantifies deterioration: more Ng/T4 for the same torque = a tired engine.",
+      "whyOthersAreWrong": {
+        "A": "Rotor speed is governed constant and is not compared with the speed of sound.",
+        "B": "Fuel quantity comparison is not the power check."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-322",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The chip detectors and oil system of a turboshaft's output gearbox deserve particular attention because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the gearbox carries the full output torque in a compact, highly loaded gear train whose failure is critical"
+      },
+      {
+        "id": "B",
+        "text": "the output gearbox is lubricated by fuel, so its condition is checked through the fuel filters, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "gearbox oil is never changed, so debris is the only possible indication of its internal condition, whenever the engine is running at any permitted power setting"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Output gearbox monitoring."
+      }
+    ],
+    "explanation": {
+      "correct": "High torque density means gear/bearing distress shows first as debris; MCD inspection criteria are strict for these gearboxes.",
+      "whyOthersAreWrong": {
+        "B": "Gearboxes are oil-lubricated from the engine oil system, not by fuel.",
+        "C": "Gearbox oil is sampled/changed per the maintenance programme like other oil."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-323",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During turboshaft starting, the rotor is usually not yet being driven significantly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the freewheel clutch prevents any torque reaching the rotor until the engine reaches full power, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "at cranking gas-generator speeds the free turbine produces little torque, and many installations hold the rotor with the brake during start"
+      },
+      {
+        "id": "C",
+        "text": "the starter turns the gas generator backwards, so the power turbine cannot produce forward torque, at all power settings used in normal operation of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Turboshaft start behaviour."
+      }
+    ],
+    "explanation": {
+      "correct": "Little gas energy at cranking = little power-turbine torque; the rotor brake (where fitted) keeps the rotor stationary until the engine is ready.",
+      "whyOthersAreWrong": {
+        "A": "The freewheel transmits torque whenever the engine tries to drive faster than the rotor — including at low power once released.",
+        "C": "Starters turn the engine in its normal direction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-324",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.17",
+        "title": "Turboshaft Engines"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Turboshaft intake and exhaust orientation on helicopters must consider:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the colour of the exhaust plume for camouflage purposes on civilian transport helicopters, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "the position of the sun, so that the exhaust never points toward the cockpit windows, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "downwash recirculation and hot-gas re-ingestion during hover, which can cost power and raise temperatures"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.17 Turboshaft Engines",
+        "locator": "Appendix I, 15.17",
+        "note": "Installation considerations (turboshaft)."
+      }
+    ],
+    "explanation": {
+      "correct": "Hover in ground effect can recirculate exhaust into the intake, raising inlet temperature and eroding power — a real installation/design and operating consideration.",
+      "whyOthersAreWrong": {
+        "A": "Plume colour is not an intake/exhaust design driver for civil helicopters.",
+        "B": "Sun position does not drive exhaust orientation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

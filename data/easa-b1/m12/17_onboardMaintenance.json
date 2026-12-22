@@ -1,0 +1,802 @@
+[
+ {
+  "id": "EASA-M12-517",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The central maintenance computer (CMC) of an on-board maintenance system:",
+  "options": [
+   {
+    "id": "A",
+    "text": "collects fault reports from the aircraft systems, correlates them, and presents maintenance messages and test functions to the engineer"
+   },
+   {
+    "id": "B",
+    "text": "replaces the aircraft technical log for recording defects, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "automatically orders spare parts when a fault occurs, at all approved weights and altitudes, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Central maintenance computer function (ATA 45)."
+   }
+  ],
+  "explanation": {
+   "correct": "The CMC is the single interface to the systems' BITE: it stores and displays faults with time/date and flight phase, and runs interactive tests.",
+   "whyOthersAreWrong": {
+    "B": "The tech log remains the legal defect record.",
+    "C": "Parts ordering is a logistics function outside the OMS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-518",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fault messages from the CMC are used by maintenance to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "clear the defect without any further investigation, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "prove that no fault exists if the message has gone away, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "identify the faulty LRU or interface and call up the corresponding fault-isolation procedure in the documentation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Using CMC messages."
+   }
+  ],
+  "explanation": {
+   "correct": "A message is the start of troubleshooting: the fault isolation manual links message codes to tests and probable causes.",
+   "whyOthersAreWrong": {
+    "A": "Messages direct investigation; they do not close defects by themselves.",
+    "B": "An intermittent message that disappears still records a real event to investigate."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-519",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The data-loading system on the aircraft is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "download the passengers' personal data from their devices, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "load approved software and databases (navigation, configuration, LRU software) into the aircraft systems with verification"
+   },
+   {
+    "id": "C",
+    "text": "transfer fuel quantity data to the refuelling bowser, in every phase of flight and ground operation, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Data loading function."
+   }
+  ],
+  "explanation": {
+   "correct": "Data loaders (disk/network/wireless per type) install loadable software aircraft parts under strict part-number and configuration control.",
+   "whyOthersAreWrong": {
+    "A": "Passenger data is not handled by the aircraft data loader.",
+    "C": "Refuelling panels, not the data loader, handle fuel data."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-520",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After loading software into a system, the engineer must verify:",
+  "options": [
+   {
+    "id": "A",
+    "text": "only that the loading screen showed no red messages, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "that the aircraft battery is fully charged afterwards, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "the loaded part number/version against the required configuration and complete any post-load tests required by the procedure"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Post-load verification."
+   }
+  ],
+  "explanation": {
+   "correct": "Configuration verification (via the system pages/CMC) plus specified functional tests are the release evidence for a software load.",
+   "whyOthersAreWrong": {
+    "A": "Absence of red text is not a configuration check.",
+    "B": "Battery state is not the verification criterion."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-521",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The electronic library system on board provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a library of books and films for passenger entertainment, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "access to the technical documentation (manuals, wiring data, illustrated parts) in electronic form for crew and maintenance use"
+   },
+   {
+    "id": "C",
+    "text": "the storage for the cockpit voice recorder audio, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Electronic library function."
+   }
+  ],
+  "explanation": {
+   "correct": "The EFB/electronic library class of systems puts current, controlled documentation at the point of use; revision status is controlled like paper manuals were.",
+   "whyOthersAreWrong": {
+    "A": "Entertainment libraries are IFE, a different system.",
+    "C": "CVR audio is a sealed recorder function, not library content."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-522",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'no fault found' (NFF) removal is a unit removed for a fault that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "cannot be reproduced on the bench; OMS data (fault history, snapshots, wiring checks) helps reduce NFF by better isolation before removal"
+   },
+   {
+    "id": "B",
+    "text": "was invented by the crew to delay the flight, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "is always caused by the central maintenance computer itself, across the whole approved operating envelope, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "NFF and OMS support."
+   }
+  ],
+  "explanation": {
+   "correct": "Intermittent and interface faults dominate NFF; stored fault context and guided tests target the wiring/sensor causes before condemning the box.",
+   "whyOthersAreWrong": {
+    "B": "Crew reports are genuine inputs to the system.",
+    "C": "The CMC reports faults; it is rarely their cause."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-523",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Interactive tests available through the OMS allow the engineer to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "command system tests (e.g. operate a valve, run a BITE sequence) from the maintenance display while observing results, per the manual's safety conditions"
+   },
+   {
+    "id": "B",
+    "text": "operate any system in flight from the maintenance terminal, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "disable warning systems permanently for convenience, in accordance with the general design practice for helicopters certificated in this category, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "OMS interactive testing."
+   }
+  ],
+  "explanation": {
+   "correct": "Ground tests through the CMC standardise troubleshooting; interlocks and procedure conditions keep them safe.",
+   "whyOthersAreWrong": {
+    "B": "Maintenance tests are ground functions with conditions, not in-flight controls.",
+    "C": "Warnings are never permanently disabled via the OMS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-524",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Fault history stored by the OMS is valuable because it records:",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the faults that are still active at shutdown, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "the names of the crew who reported each defect, in every phase of flight and ground operation, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "each fault with its flight leg, phase, time and associated parameters, letting engineers spot intermittents and recurring patterns"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Fault history value."
+   }
+  ],
+  "explanation": {
+   "correct": "History turns one-off reports into trend evidence — essential for intermittent faults that never appear during ground checks.",
+   "whyOthersAreWrong": {
+    "A": "History includes cleared/past faults, not only active ones.",
+    "B": "Crew identity is not part of fault data."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-525",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The OMS interfaces with ground systems so that fault data can be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "sent directly to the aircraft manufacturer without the operator seeing it, under the conditions normally encountered in commercial helicopter operations of this kind, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "transmitted or downloaded (e.g. by ACARS-type link, wireless or media) to the operator's maintenance control for planning before the aircraft lands or at the gate"
+   },
+   {
+    "id": "C",
+    "text": "used to bill passengers for the maintenance performed, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "OMS data transfer."
+   }
+  ],
+  "explanation": {
+   "correct": "Forwarding fault data lets line stations prepare parts and people, cutting turnaround delays.",
+   "whyOthersAreWrong": {
+    "A": "Data goes to the operator's maintenance organisation.",
+    "C": "Fault data has no passenger billing function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-526",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A maintenance access terminal/display (MAT/PMAT) is used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "display passenger information during boarding, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "control the aircraft's flight controls during rigging, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "access the CMC functions either at a fixed terminal or with a portable unit connected to the aircraft"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Maintenance terminal function."
+   }
+  ],
+  "explanation": {
+   "correct": "Fixed or portable terminals are the engineer's window into the OMS; flight-control rigging uses its own procedures and equipment.",
+   "whyOthersAreWrong": {
+    "A": "Passenger displays are part of the cabin system.",
+    "B": "The terminal does not move flight controls for rigging."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-527",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Software configuration control in the OMS context means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "allowing any software version provided it loads successfully, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "knowing and controlling the approved software part numbers in every loadable unit, recorded in the aircraft's configuration records"
+   },
+   {
+    "id": "C",
+    "text": "keeping a paper list of passwords for the maintenance laptops, across the whole approved operating envelope, in all normal operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Configuration control."
+   }
+  ],
+  "explanation": {
+   "correct": "An aircraft is only airworthy in its approved configuration; software parts are configuration items like hardware parts.",
+   "whyOthersAreWrong": {
+    "A": "Successful loading does not make a version approved.",
+    "C": "Passwords are an IT matter, not configuration control."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-528",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If the CMC itself fails, the effect is typically:",
+  "options": [
+   {
+    "id": "A",
+    "text": "loss of the central fault display/test function, while the aircraft systems continue to operate with their own local indications and BITE"
+   },
+   {
+    "id": "B",
+    "text": "loss of all aircraft systems that report to the CMC, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "automatic grounding of the aircraft by the CMC, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "CMC failure effect."
+   }
+  ],
+  "explanation": {
+   "correct": "The CMC is a maintenance aid, not a flight-critical control; dispatch with a failed CMC follows the MEL with manual troubleshooting as fallback.",
+   "whyOthersAreWrong": {
+    "B": "Reporting systems are independent of the CMC for their operation.",
+    "C": "The CMC cannot ground the aircraft by itself."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-529",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Post-flight reports printed/downloaded from the OMS are used to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "hand over the aircraft's fault state to the next maintenance team and populate the technical records"
+   },
+   {
+    "id": "B",
+    "text": "replace the pilot's defect entries in the technical log, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "satisfy the passengers' right to maintenance information, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Post-flight report use."
+   }
+  ],
+  "explanation": {
+   "correct": "The report supports (never replaces) the tech-log process: defects are still raised and cleared in the log by certifying staff.",
+   "whyOthersAreWrong": {
+    "B": "The tech log remains the controlling document.",
+    "C": "Reports are internal maintenance documents."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-530",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Loadable software aircraft parts (LSAP) are controlled because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "software is too large to be stored on the aircraft, at any point in the approved flight envelope, during normal and abnormal operation alike"
+   },
+   {
+    "id": "B",
+    "text": "the parts are classified as dangerous goods for transport, whenever the system is in operation, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "an incorrect software version can change system behaviour; LSAPs are identified by part number and loaded only per approved instructions"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "LSAP control."
+   }
+  ],
+  "explanation": {
+   "correct": "Software is treated as a part: identity, eligibility and loading procedure are all approved data.",
+   "whyOthersAreWrong": {
+    "A": "Storage size is not the control reason.",
+    "B": "Software media are not dangerous goods."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-531",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground-based maintenance software (laptop tools) used with the OMS must be:",
+  "options": [
+   {
+    "id": "A",
+    "text": "any laptop with a serial cable that fits the connector, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "the approved tool/version for the aircraft type, since wrong tools can misread data or corrupt a load"
+   },
+   {
+    "id": "C",
+    "text": "shared freely between operators without version checks, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "Maintenance tool control."
+   }
+  ],
+  "explanation": {
+   "correct": "Tool and database versions are part of the approved procedure; uncontrolled tools are a known cause of bad loads and false diagnoses.",
+   "whyOthersAreWrong": {
+    "A": "Connector fit does not make a tool approved.",
+    "C": "Sharing without control breaks configuration assurance."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-532",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.18",
+    "title": "On-Board Maintenance Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The OMS helps reduce turnaround time mainly by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "allowing engineers to skip the required inspections, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "flying the aircraft with known faults indefinitely, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "isolating faults to an LRU and procedure quickly, so the right part and paperwork meet the aircraft"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.18 On-Board Maintenance Systems",
+    "locator": "Appendix I, 12.18",
+    "note": "OMS operational benefit."
+   }
+  ],
+  "explanation": {
+   "correct": "Speed comes from better information, not from skipping airworthiness steps.",
+   "whyOthersAreWrong": {
+    "A": "Inspections are never skipped because of OMS data.",
+    "B": "Faults are rectified or deferred strictly per MEL, not indefinitely."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

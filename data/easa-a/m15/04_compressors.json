@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "EASA-M15-065",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An axial-flow compressor raises pressure by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "spinning the air once at very high speed in a single impeller and collecting it in a large volute casing chamber"
+      },
+      {
+        "id": "B",
+        "text": "passing the air through successive rotor and stator stages, each adding a small pressure rise while controlling velocity"
+      },
+      {
+        "id": "C",
+        "text": "reciprocating pistons that squeeze the air in cylinders arranged around the compressor main shaft assembly"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Axial compressor operating principle."
+      }
+    ],
+    "explanation": {
+      "correct": "Each axial stage (rotor + stator) gives a modest pressure rise; many stages multiply to the overall ratio while the annulus keeps axial velocity roughly constant.",
+      "whyOthersAreWrong": {
+        "A": "A single impeller and volute describe the centrifugal compressor, not the axial type.",
+        "C": "Pistons belong to reciprocating engines; turbine compressors are continuous-flow machines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-066",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A centrifugal compressor achieves its pressure rise mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a series of stator vanes that progressively close down the annulus area along the compressor axis line"
+      },
+      {
+        "id": "B",
+        "text": "counter-rotating rotors that squeeze the air between them in a positive-displacement pumping action"
+      },
+      {
+        "id": "C",
+        "text": "the impeller accelerating the air outward so that velocity and then diffusion in the diffuser raise its pressure"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Centrifugal compressor operating principle."
+      }
+    ],
+    "explanation": {
+      "correct": "The impeller throws air outward at high velocity; the diffuser then slows it, converting velocity to pressure — a large rise in one stage.",
+      "whyOthersAreWrong": {
+        "A": "Progressive stator rows describe axial staging, not the centrifugal principle.",
+        "B": "Positive displacement describes screw/piston machines, not centrifugal compressors."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-067",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with an axial compressor of similar duty, a centrifugal stage typically gives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a higher pressure rise per stage but is limited in the number of stages that can be combined"
+      },
+      {
+        "id": "B",
+        "text": "a lower pressure rise per stage, so twenty or more stages are normally combined in series, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "exactly the same pressure rise per stage, differing only in the material used for the blades"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Axial versus centrifugal applications."
+      }
+    ],
+    "explanation": {
+      "correct": "A centrifugal stage can give 4–5:1 where an axial stage gives roughly 1.2–1.4:1, but centrifugal stages cannot be stacked many deep, suiting them to small engines and APUs.",
+      "whyOthersAreWrong": {
+        "B": "Many-stage stacking is the axial machine's characteristic, not the centrifugal's.",
+        "C": "The per-stage rises differ greatly; material is not the distinction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-068",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The stator vanes in an axial compressor serve to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "add mechanical work to the air by rotating with the shaft at the same speed as the rotor blades"
+      },
+      {
+        "id": "B",
+        "text": "remove swirl and diffuse the air, converting velocity into pressure before the next rotor stage"
+      },
+      {
+        "id": "C",
+        "text": "cool the air between stages by conducting heat away into the compressor outer casing structure"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Stator vane function."
+      }
+    ],
+    "explanation": {
+      "correct": "Stators straighten and diffuse the flow leaving each rotor, recovering pressure and presenting the air to the next rotor at the right angle.",
+      "whyOthersAreWrong": {
+        "A": "Stators are stationary; only rotors add work to the flow.",
+        "C": "Interstage cooling is not fitted; stators are aerodynamic, not heat exchangers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-069",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor stall is best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a complete reversal of the airflow through the whole engine from the exhaust to the intake inlet, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the mechanical seizure of the compressor rotor caused by loss of bearing oil supply pressure, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "C",
+        "text": "a breakdown of smooth airflow over individual blades or blade rows, with local flow separation and reduced pressure rise"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor stall: causes and effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Stall is an aerodynamic separation on the blading — often in a sector (rotating stall) — causing vibration, noise and loss of pressure rise in the affected stages.",
+      "whyOthersAreWrong": {
+        "A": "Full flow reversal through the engine is surge, the more violent system-level event.",
+        "B": "Stall is aerodynamic, not a mechanical seizure from oil loss."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-070",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor surge is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a violent, cyclic reversal of flow through the compressor when the stall becomes system-wide and unstable"
+      },
+      {
+        "id": "B",
+        "text": "a gentle rise in compressor delivery pressure that occurs whenever the throttle is opened slowly"
+      },
+      {
+        "id": "C",
+        "text": "the normal increase in airflow when the engine accelerates from idle to maximum take-off power"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor surge: causes and effects."
+      }
+    ],
+    "explanation": {
+      "correct": "In surge the compressor can no longer sustain the pressure ratio; flow breaks down and reverses repeatedly, with bangs, vibration and EGT spikes that can damage the engine.",
+      "whyOthersAreWrong": {
+        "B": "Surge is an instability, not a gentle scheduled pressure rise.",
+        "C": "Normal acceleration follows the working line without flow reversal; surge is a departure from stable operation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-071",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Surge is most likely to be provoked by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "operating at high airflow with low pressure ratio during a steady descent at flight idle power, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "operating at high pressure ratio with low corrected airflow, e.g. during rapid acceleration with a malfunctioning bleed or schedule"
+      },
+      {
+        "id": "C",
+        "text": "running the compressor for long periods exactly on its design point at cruise altitude settings, at every stage of the starting and running sequence of the engine"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Causes of stall and surge."
+      }
+    ],
+    "explanation": {
+      "correct": "The surge line is approached when pressure ratio is high but flow is low — acceleration transients, bleed/VSV malfunctions, deterioration or distortion can push the working point over it.",
+      "whyOthersAreWrong": {
+        "A": "High flow with low pressure ratio sits well inside the stable region of the map.",
+        "C": "The design point is chosen with surge margin in hand; steady design-point running does not provoke surge."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-072",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Bleed valves fitted to a compressor are scheduled to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "bleed air from the last stage at maximum power so that the turbine entry temperature is reduced at take-off rating"
+      },
+      {
+        "id": "B",
+        "text": "supply cabin pressurisation air directly from the first stage of the high-pressure compressor at all engine speeds"
+      },
+      {
+        "id": "C",
+        "text": "dump air from intermediate stages at low rotor speeds, unloading the rear stages and preventing stall during starting and acceleration"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Airflow control: bleed valves."
+      }
+    ],
+    "explanation": {
+      "correct": "At low corrected speed the front stages move more air than the rear can swallow; bleeding intermediate air relieves the mismatch and protects starting/acceleration from stall — the valves close as speed rises.",
+      "whyOthersAreWrong": {
+        "A": "Bleeds are a low-speed stability device, not a take-off temperature trim.",
+        "B": "Customer bleed for the cabin is taken from a suitable stage through the pneumatic system, not by the stability bleed valves' scheduling purpose."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-073",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Variable inlet guide vanes (VIGV) and variable stator vanes (VSV) improve compressor stability by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "changing the vane angle with rotor speed so the air meets the following rotor blades at an acceptable incidence at off-design speeds"
+      },
+      {
+        "id": "B",
+        "text": "changing the rotor blade angle in flight so that the compressor can reverse its direction of rotation when required"
+      },
+      {
+        "id": "C",
+        "text": "opening a bypass around the compressor so that excess air skips the high-pressure stages entirely at low power settings"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Airflow control: variable geometry."
+      }
+    ],
+    "explanation": {
+      "correct": "At low speed, closing the variable vanes reduces flow area and re-angles the flow onto the rotors, delaying stall; they open progressively as speed rises toward design.",
+      "whyOthersAreWrong": {
+        "B": "Rotor blades are fixed to the disc; it is the stator/IGV vanes that vary, and rotation never reverses.",
+        "C": "Variable vanes re-angle flow within the compressor; they do not bypass whole stages."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-074",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor ratio (pressure ratio) of a compressor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the compressor delivery temperature divided by the inlet temperature in degrees Celsius"
+      },
+      {
+        "id": "B",
+        "text": "the compressor delivery total pressure divided by the compressor inlet total pressure"
+      },
+      {
+        "id": "C",
+        "text": "the mass flow at delivery divided by the mass flow at the inlet face of the compressor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor ratio definition."
+      }
+    ],
+    "explanation": {
+      "correct": "Overall pressure ratio = P3/P2 across the compressor (or per stage), the headline measure of compressor duty.",
+      "whyOthersAreWrong": {
+        "A": "Temperature ratio follows from pressure ratio but is not its definition, and Celsius ratios are meaningless physically.",
+        "C": "Mass flow in equals mass flow out (bleeds aside); the ratio that defines the machine is pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-075",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Rotor blades of an axial compressor are commonly attached to the disc by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "welding each blade permanently around the full circumference of the disc rim"
+      },
+      {
+        "id": "B",
+        "text": "threading the blades into the casing so they hang inward toward the rotor path"
+      },
+      {
+        "id": "C",
+        "text": "fir-tree or dovetail roots that allow the blade to be replaced individually"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor constructional features."
+      }
+    ],
+    "explanation": {
+      "correct": "Dovetail/fir-tree fixings locate blades in the disc rim and permit individual replacement after damage.",
+      "whyOthersAreWrong": {
+        "A": "Blades are not welded all round; replaceability is a design requirement.",
+        "B": "Rotor blades attach to the rotating disc, not to the static casing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-076",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fan balancing after blade replacement is important because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an out-of-balance fan produces vibration that can damage bearings and structure and exceed vibration limits"
+      },
+      {
+        "id": "B",
+        "text": "an unbalanced fan changes the bypass ratio of the engine beyond its certified design value range"
+      },
+      {
+        "id": "C",
+        "text": "the fan is the only rotating part whose balance is checked; compressor balance is never required"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Fan balancing."
+      }
+    ],
+    "explanation": {
+      "correct": "Mass distribution around the rotor must be even; moment-weight matching of replaced blades and trim balancing keep vibration within limits.",
+      "whyOthersAreWrong": {
+        "B": "Balance does not alter the aerodynamic bypass ratio.",
+        "C": "All rotors require balance control; the fan is simply the most sensitive to blade changes."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-077",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor blade tip clearance is kept small in order to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "allow the blades to rub continuously against the casing to maintain a perfect air seal at speed"
+      },
+      {
+        "id": "B",
+        "text": "minimise leakage of air back over the blade tips, preserving stage pressure rise and efficiency"
+      },
+      {
+        "id": "C",
+        "text": "increase the annulus area so that more air can pass through the rear stages of the compressor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor construction: tip clearances."
+      }
+    ],
+    "explanation": {
+      "correct": "Tip leakage wastes the pressure rise of the stage; small clearances (with abradable linings for safe rubs) keep efficiency and stall margin up.",
+      "whyOthersAreWrong": {
+        "A": "Continuous rubbing is wear, not the design intent; clearances are small but finite, with abradable coatings for incidental contact.",
+        "C": "Smaller clearance reduces, not increases, the leakage path area."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-078",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compressor wash is performed to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lubricate the compressor blades so that they slide more easily through the air at high rotor speeds"
+      },
+      {
+        "id": "B",
+        "text": "flush the fuel nozzles of the combustion section using water injected through the fuel system lines"
+      },
+      {
+        "id": "C",
+        "text": "remove deposits from the blading to restore performance, pressure ratio and EGT margin lost to fouling"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor fouling and washing (compressor topic link)."
+      }
+    ],
+    "explanation": {
+      "correct": "Dirt and salt roughen and reshape blade profiles, reducing flow and efficiency; washing (online or offline) recovers much of the loss.",
+      "whyOthersAreWrong": {
+        "A": "Washing cleans; it does not lubricate the blades.",
+        "B": "Compressor washing uses its own spray system into the intake, not the fuel lines."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-079",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Rotating stall differs from surge in that rotating stall:",
+    "options": [
+      {
+        "id": "A",
+        "text": "involves one or more stalled cells rotating around the annulus while overall flow through the engine continues forward"
+      },
+      {
+        "id": "B",
+        "text": "always stops the engine completely within one second of its first appearance in the compressor annulus"
+      },
+      {
+        "id": "C",
+        "text": "occurs only in the turbine and never in any stage of the axial-flow compressor assembly at any speed"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Rotating stall characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "Stalled cells propagate around the annulus at a fraction of rotor speed; mean flow continues, but vibration and local overheating can damage blades if it persists.",
+      "whyOthersAreWrong": {
+        "B": "Rotating stall does not instantly stop the engine, though it must be cleared by reducing the demand.",
+        "C": "Rotating stall is a compressor phenomenon; the statement reverses the machinery involved."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-080",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The purpose of the compressor diffuser (outlet) section after the last stage is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "accelerate the air to supersonic speed so that it enters the combustor with high energy"
+      },
+      {
+        "id": "B",
+        "text": "slow the air and raise its static pressure before it enters the combustion section"
+      },
+      {
+        "id": "C",
+        "text": "reverse the direction of the airflow so that it passes through the turbine backwards"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor outlet/diffuser function."
+      }
+    ],
+    "explanation": {
+      "correct": "The diffuser converts the remaining velocity into pressure and delivers the air at low velocity suitable for stable combustion.",
+      "whyOthersAreWrong": {
+        "A": "Combustor entry velocity must be low for flame stability, not supersonic.",
+        "C": "Flow continues rearward through the turbine in the normal direction."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-081",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Variable stator vane actuators are usually powered by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust gas pressure acting on pistons inside the compressor casing assembly"
+      },
+      {
+        "id": "B",
+        "text": "centrifugal force alone, with no external power source connected to the vane rings"
+      },
+      {
+        "id": "C",
+        "text": "fuel pressure (fueldraulics) or airframe hydraulics, scheduled by the engine control"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "VSV actuation."
+      }
+    ],
+    "explanation": {
+      "correct": "On many engines the VSV actuator is a fuel-powered servo scheduled by the FADEC/hydromechanical control; others use hydraulic or electric actuation.",
+      "whyOthersAreWrong": {
+        "A": "Exhaust pressure does not actuate compressor variable geometry.",
+        "B": "Centrifugal force does not schedule vane angle against a control law."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-082",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A dual-stage (two-stage) centrifugal compressor or a centrifugal final stage is often found in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "small turbine engines and APUs, where compactness matters more than the last increment of efficiency"
+      },
+      {
+        "id": "B",
+        "text": "large high-bypass turbofans, where it forms the main fan assembly at the front of the engine"
+      },
+      {
+        "id": "C",
+        "text": "supersonic intakes, where it acts as the main shock-positioning device for the inlet system"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Centrifugal compressor applications."
+      }
+    ],
+    "explanation": {
+      "correct": "Centrifugal stages are rugged, cheap and compact — ideal for small cores, APUs and helicopter engines; big fans use all-axial compression.",
+      "whyOthersAreWrong": {
+        "B": "The fan of a large turbofan is an axial stage; centrifugal stages are not used as fans.",
+        "C": "Intakes use ramps/cones for shocks, not centrifugal compressors."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-083",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Blade vibration in a compressor can be excited by aerodynamic disturbances; the design defence includes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "painting the blades with a soft coating that absorbs all vibration energy at every operating speed"
+      },
+      {
+        "id": "B",
+        "text": "staggering stage blade counts and using part-span shrouds or wide-chord blades to control flutter and forced response"
+      },
+      {
+        "id": "C",
+        "text": "running the compressor always above its critical speed so resonance can never be encountered in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor blade vibration control."
+      }
+    ],
+    "explanation": {
+      "correct": "Designers avoid coincident excitation frequencies (Campbell diagram), and shrouded/wide-chord blades raise stiffness and damping against flutter.",
+      "whyOthersAreWrong": {
+        "A": "Paint coatings do not absorb all vibration; the defence is aerodynamic and structural design.",
+        "C": "Critical speeds are crossed during every start; the aim is no damaging resonance in the running range, not permanent operation above a single critical."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-084",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If one bleed valve of a multi-valve system sticks closed at low speed, the likely symptom is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "excessive EGT at cruise because the turbine is being over-cooled by the extra bleed airflow"
+      },
+      {
+        "id": "B",
+        "text": "loss of cabin pressurisation only, with no effect at all on the engine's own operation"
+      },
+      {
+        "id": "C",
+        "text": "compressor stall or hung/slow acceleration because the rear stages are not unloaded as scheduled"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Bleed valve malfunction effects."
+      }
+    ],
+    "explanation": {
+      "correct": "A bleed that fails to open leaves the stage mismatch uncorrected at low speed: expect stall, rumble, slow or hung acceleration.",
+      "whyOthersAreWrong": {
+        "A": "A stuck-closed bleed reduces, not increases, bleed cooling flow; cruise EGT effect is not the classic symptom.",
+        "B": "Stability bleeds are engine devices; their failure affects the engine directly, not only cabin air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-085",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor pressure ratio per axial stage is limited mainly by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the diffusion (deceleration) the blade passages can sustain before the boundary layer separates and the stage stalls"
+      },
+      {
+        "id": "B",
+        "text": "the rotational speed of the aircraft's electrical generators driven from the accessory gearbox"
+      },
+      {
+        "id": "C",
+        "text": "the colour and surface finish of the compressor casing paint specified by the manufacturer"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Stage loading limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Each stage can only diffuse so much before separation; that aerodynamic limit sets the modest per-stage ratio of axial machines.",
+      "whyOthersAreWrong": {
+        "B": "Generator speed has no bearing on stage aerodynamic loading.",
+        "C": "Paint finish is irrelevant to the stage pressure-rise limit."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-086",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During starting, the compressor is most vulnerable to stall because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel flow at starting is so high that the turbine drives the compressor far beyond its design speed limit, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "at low corrected speed the front stages deliver more air than the high-pressure rear stages can pass, choking the rear and stalling the front"
+      },
+      {
+        "id": "C",
+        "text": "the starter turns the compressor backwards until light-up, reversing the airflow through the front stages, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Starting: compressor stability."
+      }
+    ],
+    "explanation": {
+      "correct": "The classic low-speed mismatch: rear stages, sized for dense high-pressure air, cannot swallow the front stages' delivery, so front stages stall unless bled or variable geometry helps.",
+      "whyOthersAreWrong": {
+        "A": "Starting fuel flow is small and speed is low; overspeed is not the starting problem.",
+        "C": "The starter turns the engine in its normal direction of rotation."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-087",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Abradable seals/linings in the compressor casing are provided so that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the blades can be run with zero clearance at all times and the lining replaces the need for any clearance"
+      },
+      {
+        "id": "B",
+        "text": "oil leaking from the front bearing is absorbed by the lining and returned to the lubrication system sump"
+      },
+      {
+        "id": "C",
+        "text": "if a blade tip rubs, the lining wears away harmlessly instead of damaging the blade, keeping clearances tight"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Abradable linings purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "The soft lining sacrifices itself in a rub, protecting the blade and allowing the designer to set minimal running clearances.",
+      "whyOthersAreWrong": {
+        "A": "Zero clearance is never set; the lining is protection for incidental rubs, not a substitute for clearance.",
+        "B": "Abradable linings are aerodynamic seals, not oil absorbers."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-088",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A compressor map (characteristic) plots:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pressure ratio against corrected mass flow for lines of constant corrected speed, with the surge line and working line shown"
+      },
+      {
+        "id": "B",
+        "text": "blade metal temperature against flight altitude for each stage of the high-pressure compressor assembly"
+      },
+      {
+        "id": "C",
+        "text": "fuel flow against throttle angle for the starting sequence only, excluding all steady-state running points"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor map."
+      }
+    ],
+    "explanation": {
+      "correct": "The map is the compressor's fingerprint: ratio vs corrected flow at each corrected speed, bounded by the surge line, with the engine working line showing the running match.",
+      "whyOthersAreWrong": {
+        "B": "Blade temperature is not what a compressor map displays.",
+        "C": "The map covers the whole operating envelope, not just starting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-089",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Foreign object damage to compressor blades typically requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "continued operation without inspection because compressor blades are immune to impact damage effects"
+      },
+      {
+        "id": "B",
+        "text": "blending of minor nicks within limits, or blade replacement if damage exceeds the manufacturer's limits"
+      },
+      {
+        "id": "C",
+        "text": "replacement of the complete engine in every case, however small the damage found on inspection"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor FOD rectification."
+      }
+    ],
+    "explanation": {
+      "correct": "AMM limits allow blend repairs for small damage to restore the profile; beyond limits the blade (or stage) must be replaced.",
+      "whyOthersAreWrong": {
+        "A": "FOD always requires inspection and disposition against limits; it is never ignored.",
+        "C": "Complete engine replacement is reserved for severe cases; most FOD is rectified at blade level."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-090",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The front stages of a high-ratio axial compressor at low RPM tend to stall while the rear stages tend to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "run backwards, driving air forward out of the intake until the engine reaches its idle speed setting"
+      },
+      {
+        "id": "B",
+        "text": "overheat, because the air passing through them is compressed far beyond the design temperature value"
+      },
+      {
+        "id": "C",
+        "text": "choke (reach their maximum flow capacity), which is why bleed and variable geometry are scheduled at low speed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Low-speed stage matching."
+      }
+    ],
+    "explanation": {
+      "correct": "Density rise through the machine falls at low speed, so the small rear annulus chokes while the front stages, over-delivering, stall — the mismatch that bleeds and VSVs correct.",
+      "whyOthersAreWrong": {
+        "A": "Rear stages do not reverse the flow at low speed.",
+        "B": "Rear-stage temperatures at low speed are modest; overheating is not the matching problem."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-091",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Sweep and wide chord on modern fan blades are used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "improve efficiency and stall tolerance and to resist bird/FOD damage better than narrow-chord blades"
+      },
+      {
+        "id": "B",
+        "text": "allow the fan to be driven directly by the exhaust gas without any turbine connection at all"
+      },
+      {
+        "id": "C",
+        "text": "eliminate the need for fan blade containment in the fan casing design of the engine nacelle"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Fan blade design features."
+      }
+    ],
+    "explanation": {
+      "correct": "Wide-chord, swept, shroudless fan blades give better aerodynamics, more stall margin and greater robustness, with hollow titanium construction saving weight.",
+      "whyOthersAreWrong": {
+        "B": "The fan is always turbine-driven through a shaft.",
+        "C": "Containment casing remains mandatory regardless of blade design."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-092",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.4",
+        "title": "Compressors"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compressor efficiency falls when blade profiles are fouled or eroded because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the compressor draws more electrical power from the aircraft generators to maintain its rotational speed"
+      },
+      {
+        "id": "B",
+        "text": "the changed profile and rougher surface increase losses and reduce the pressure rise for the same work input"
+      },
+      {
+        "id": "C",
+        "text": "fouling increases the blade weight so much that the rotor cannot reach its maximum governed speed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.4 Compressors",
+        "locator": "Appendix I, 15.4",
+        "note": "Compressor deterioration effects."
+      }
+    ],
+    "explanation": {
+      "correct": "Fouling/erosion degrade the aerodynamics: less flow, less ratio, more fuel for the same thrust — the trend monitored in service.",
+      "whyOthersAreWrong": {
+        "A": "The compressor is shaft-driven by the turbine, not electrically powered.",
+        "C": "Deposit weight is negligible; the loss is aerodynamic, not inertial."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "EASA-M12-225",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a pitot-static system, the altimeter measures altitude from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the difference between pitot and static pressure at the ports, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "static pressure sensed at the static port, referenced to the subscale setting"
+   },
+   {
+    "id": "C",
+    "text": "the temperature-corrected ram pressure at the pitot head, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Altimeter principle (ATA 31)."
+   }
+  ],
+  "explanation": {
+   "correct": "The altimeter is a sensitive aneroid barometer: it converts static pressure into height using the set datum (QNH/QFE/1013).",
+   "whyOthersAreWrong": {
+    "A": "Pitot-minus-static is dynamic pressure, used by the airspeed indicator.",
+    "C": "Ram pressure alone is not the altimeter's input."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-226",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The airspeed indicator works from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "static pressure alone, compared with a sealed reference capsule"
+   },
+   {
+    "id": "B",
+    "text": "the rate of change of static pressure with time in a climb"
+   },
+   {
+    "id": "C",
+    "text": "dynamic pressure: pitot (total) pressure minus static pressure"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Airspeed indicator principle."
+   }
+  ],
+  "explanation": {
+   "correct": "The ASI capsule sees pitot pressure against static pressure in the case; the deflection is proportional to dynamic pressure.",
+   "whyOthersAreWrong": {
+    "A": "Static alone drives the altimeter.",
+    "B": "Rate of change of static pressure drives the vertical speed indicator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-227",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The vertical speed indicator shows rate of climb or descent by using:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a gyroscope that senses the pitch attitude of the helicopter, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "a calibrated leak in the capsule/case system so a pressure difference develops proportional to the rate of pressure change"
+   },
+   {
+    "id": "C",
+    "text": "the difference between two pitot heads at different heights, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "VSI principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Static pressure enters the capsule directly and the case through a restrictor; the lag difference is proportional to the rate of altitude change.",
+   "whyOthersAreWrong": {
+    "A": "The VSI is a pressure instrument, not gyroscopic.",
+    "C": "It uses one static source with a calibrated leak, not two pitots."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-228",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A blocked static port (pitot remaining open) will cause the airspeed indicator to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "under-read when climbing above the blockage altitude and over-read when descending below it"
+   },
+   {
+    "id": "B",
+    "text": "read zero in all flight conditions from that moment on, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "continue to indicate correctly, because it uses pitot pressure alone, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Static blockage effects on ASI."
+   }
+  ],
+  "explanation": {
+   "correct": "Static pressure trapped in the system is higher than ambient when the aircraft climbs, so the sensed dynamic pressure is too small (under-read); descending reverses the error. The altimeter freezes and the VSI reads zero.",
+   "whyOthersAreWrong": {
+    "B": "The ASI still receives pitot pressure, so it does not fall to zero.",
+    "C": "The ASI needs a live static reference; a blockage corrupts its reading."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-229",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The attitude indicator (artificial horizon) is driven by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a gyroscope with its axis maintained vertical, giving pitch and roll attitude"
+   },
+   {
+    "id": "B",
+    "text": "the magnetic compass card aligned with the earth's field lines, during normal and abnormal operation alike"
+   },
+   {
+    "id": "C",
+    "text": "static pressure capsules arranged around the instrument case"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Attitude indicator principle."
+   }
+  ],
+  "explanation": {
+   "correct": "A vertical gyro (air or electrically driven) stays aligned with the local vertical; the aircraft symbol moves around it to show attitude.",
+   "whyOthersAreWrong": {
+    "B": "The compass gives heading, not attitude.",
+    "C": "Pressure capsules belong to the air-data instruments."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-230",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A turn coordinator differs from a classic turn-and-slip indicator in that its gyro is mounted to sense:",
+  "options": [
+   {
+    "id": "A",
+    "text": "pitch as well as yaw, so it can replace the attitude indicator, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "rate of climb, so it can replace the vertical speed indicator, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "roll as well as yaw, so it shows rate of roll into the turn as well as rate of turn"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Turn coordinator versus turn indicator."
+   }
+  ],
+  "explanation": {
+   "correct": "The canted gyro axis makes the coordinator respond to roll rate first, giving earlier turn information; the ball still shows balance (slip/skid).",
+   "whyOthersAreWrong": {
+    "A": "It cannot show pitch or substitute for the attitude indicator.",
+    "B": "It has no climb-rate function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-231",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The inclinometer (ball) in a turn indicator shows:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the rate of turn in degrees per second in the turn, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "the balance of the turn — whether the helicopter is slipping or skidding"
+   },
+   {
+    "id": "C",
+    "text": "the pitch attitude during the entry to the turn, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Inclinometer function."
+   }
+  ],
+  "explanation": {
+   "correct": "The ball responds to the resultant of gravity and centrifugal effect: centred means balanced flight; displaced means slip or skid, corrected with pedal.",
+   "whyOthersAreWrong": {
+    "A": "Rate of turn is shown by the needle/miniature aircraft.",
+    "C": "Pitch attitude is shown on the attitude indicator."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-232",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A remote-reading (slaved) compass system improves on a direct-reading compass by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "using GPS satellite signals instead of the earth's magnetic field, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "eliminating the need for any deviation correction on the aircraft, in both flight and ground operation, under all approved operating conditions"
+   },
+   {
+    "id": "C",
+    "text": "sensing the magnetic field at a detector unit (flux valve) away from cockpit disturbances and slaving the indicator gyro to it"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Remote compass principles."
+   }
+  ],
+  "explanation": {
+   "correct": "The flux detector sits in a magnetically clean location; the directional gyro is continuously slaved to it, giving a stable, accurate heading display.",
+   "whyOthersAreWrong": {
+    "A": "It still senses the earth's field, just remotely.",
+    "B": "Deviation is reduced, but compass corrections/checks are still required."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-233",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A horizontal situation indicator (HSI) combines in one display:",
+  "options": [
+   {
+    "id": "A",
+    "text": "attitude and altitude information for instrument approaches, across the whole approved operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "heading (compass) information with VOR/ILS deviation and glidepath information"
+   },
+   {
+    "id": "C",
+    "text": "engine torque and rotor rpm in a combined presentation, at all approved weights and altitudes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "HSI functions."
+   }
+  ],
+  "explanation": {
+   "correct": "The HSI overlays a compass card with navigation deviation (course bar, glide slope, to/from), greatly easing instrument interpretation.",
+   "whyOthersAreWrong": {
+    "A": "Attitude/altitude are separate instruments (ADI/altimeter).",
+    "C": "Engine instruments are not part of the HSI."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-234",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An attitude director indicator (ADI) adds to a basic attitude display:",
+  "options": [
+   {
+    "id": "A",
+    "text": "flight director command bars/lines computed from selected guidance modes"
+   },
+   {
+    "id": "B",
+    "text": "a second independent gyroscope as a backup attitude source"
+   },
+   {
+    "id": "C",
+    "text": "a direct readout of the helicopter's gross weight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "ADI functions."
+   }
+  ],
+  "explanation": {
+   "correct": "The ADI presents attitude plus steering commands from the flight director/autopilot so the pilot can fly the computed path.",
+   "whyOthersAreWrong": {
+    "B": "The ADI has one gyro/display source; backup is a separate standby instrument.",
+    "C": "Weight is not displayed on the ADI."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-235",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "HUMS (health and usage monitoring systems) on helicopters monitor:",
+  "options": [
+   {
+    "id": "A",
+    "text": "component usage (flight time, cycles, exceedances) and vibration/health of engines, gearboxes and rotors to support condition-based maintenance"
+   },
+   {
+    "id": "B",
+    "text": "only the fuel remaining, to plan the next refuelling stop, in every phase of flight and ground operation, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "cabin comfort parameters such as temperature and noise level, under all approved operating conditions, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "HUMS purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "HUMS records exceedances and vibration signatures so components are maintained on condition and impending failures are detected early.",
+   "whyOthersAreWrong": {
+    "B": "Fuel monitoring is one small input, not the system's purpose.",
+    "C": "Cabin comfort is not a HUMS function."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-236",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A vibration indicating system permanently installed (part of HUMS) typically uses:",
+  "options": [
+   {
+    "id": "A",
+    "text": "microphones in the cabin that record the noise level in flight, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "strain gauges glued to the inside of the cabin floor panels, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "accelerometers mounted on engines, gearboxes and airframe, processed by a monitoring unit"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Installed vibration monitoring."
+   }
+  ],
+  "explanation": {
+   "correct": "Piezoelectric accelerometers at defined points feed the HUMS processor, which trends levels at component frequencies.",
+   "whyOthersAreWrong": {
+    "A": "Noise recording is not the measurement method.",
+    "B": "Floor strain gauges are not the standard installation."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-237",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'glass cockpit' (EFIS) installation replaces electromechanical instruments with:",
+  "options": [
+   {
+    "id": "A",
+    "text": "projected images on the windscreen only, with no panel displays, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "electronic displays driven by symbol generators/computers, with reversionary modes if a display or generator fails"
+   },
+   {
+    "id": "C",
+    "text": "paper charts illuminated by the instrument lighting system, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Glass cockpit (EFIS) principles."
+   }
+  ],
+  "explanation": {
+   "correct": "EFIS concentrates flight, navigation and engine data on CRT/LCD units with redundancy and reversion so a single failure does not remove essential information.",
+   "whyOthersAreWrong": {
+    "A": "Head-up projection alone is a HUD, not a glass cockpit.",
+    "C": "Paper charts are not part of EFIS."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-238",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine and transmission indications that must be presented to the crew include, as applicable:",
+  "options": [
+   {
+    "id": "A",
+    "text": "only the fuel quantity and the rotor tachometer indications, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "B",
+    "text": "hydraulic pressure and outside air temperature as the primary limits, across the whole approved operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "torque, gas-generator and power-turbine speeds, turbine temperature, oil pressures/temperatures for engine(s) and gearboxes"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Crew instrument indications for powerplant/transmission."
+   }
+  ],
+  "explanation": {
+   "correct": "The powerplant display set lets the crew keep every engine and transmission parameter within its limits, including OEI ratings.",
+   "whyOthersAreWrong": {
+    "A": "The set is far wider than fuel and Nr alone.",
+    "B": "Hydraulics/OAT are secondary to the powerplant limit parameters."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-239",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.1",
+    "title": "Instrument Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Standby instruments required for IFR flight typically include:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a second autopilot control panel mounted on the pedestal, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "a standby attitude indicator (with independent power) and standby altimeter/airspeed or a combined standby display"
+   },
+   {
+    "id": "C",
+    "text": "a duplicate set of engine instruments for the co-pilot, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.1 Instrument Systems",
+    "locator": "Appendix I, 12.7.1",
+    "note": "Standby instrument provision."
+   }
+  ],
+  "explanation": {
+   "correct": "Independent standby flight instruments (often battery-backed) protect against total EFIS failure.",
+   "whyOthersAreWrong": {
+    "A": "An autopilot panel is not a standby instrument.",
+    "C": "Duplicated engine gauges are not the standby flight reference."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "A:1",
+   "B1:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-240",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An automatic flight control system (AFCS/autopilot) in a helicopter can typically provide:",
+  "options": [
+   {
+    "id": "A",
+    "text": "attitude stabilisation and, on higher systems, upper modes such as heading, altitude and navigation coupling"
+   },
+   {
+    "id": "B",
+    "text": "additional engine power in the event of an engine failure, under all approved operating conditions, at any point in the approved flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "automatic refuelling calculations for the flight plan, in every phase of flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "Autoflight fundamentals (ATA 22)."
+   }
+  ],
+  "explanation": {
+   "correct": "Helicopter AFCS ranges from stability augmentation (SAS) through attitude retention to full 4-axis coupled modes, reducing pilot workload.",
+   "whyOthersAreWrong": {
+    "B": "Autopilots do not add engine power.",
+    "C": "Fuel planning is an FMS/crew function, not the AFCS."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-241",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "VHF communications operate in the band approximately:",
+  "options": [
+   {
+    "id": "A",
+    "text": "118 to 137 MHz, amplitude modulated, for short-range air-ground voice"
+   },
+   {
+    "id": "B",
+    "text": "2 to 30 MHz, for long-range air-ground voice communication, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "108 to 118 MHz, shared with the VOR navigation signals"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "VHF comm fundamentals (ATA 23)."
+   }
+  ],
+  "explanation": {
+   "correct": "VHF airband voice uses AM in 118–137 MHz with line-of-sight range.",
+   "whyOthersAreWrong": {
+    "B": "2–30 MHz is the HF band.",
+    "C": "108–118 MHz is the VOR/ILS localiser navigation band."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-242",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "HF communication is retained on some helicopters because it provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "clearer short-range communication than VHF at airports, throughout the normal flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "communication with submarines through seawater, in both flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "long-range (beyond line-of-sight) communication via ionospheric reflection"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "HF comm purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "HF sky-wave propagation allows oceanic/remote-area contact where VHF repeaters do not exist.",
+   "whyOthersAreWrong": {
+    "A": "HF is noisier and less convenient than VHF for short range.",
+    "B": "Aircraft HF does not communicate through seawater."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-243",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The emergency locator transmitter (ELT) transmits on:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the transponder code 7700 frequency band only, at all approved weights and altitudes"
+   },
+   {
+    "id": "B",
+    "text": "121.5 MHz and 406 MHz, the 406 signal carrying the beacon's identification for satellite detection"
+   },
+   {
+    "id": "C",
+    "text": "the VHF guard frequency of the local tower receiver, across the whole approved operating envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "ELT operation."
+   }
+  ],
+  "explanation": {
+   "correct": "Modern ELTs broadcast a digital 406 MHz distress signal (registered to the aircraft) plus a 121.5 MHz homing signal.",
+   "whyOthersAreWrong": {
+    "A": "7700 is a transponder squawk, not a frequency.",
+    "C": "Tower receivers do not define the ELT frequencies."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-244",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cockpit voice recorder (CVR) records:",
+  "options": [
+   {
+    "id": "A",
+    "text": "all passenger cabin conversations for the whole flight, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "engine parameters for post-flight maintenance analysis, in all normal operating conditions, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "crew conversations and cockpit sounds (and typically the last portion of flight on a loop) on a crash-protected medium"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "CVR function."
+   }
+  ],
+  "explanation": {
+   "correct": "The CVR preserves the final period (e.g. 2 hours on modern units) of cockpit audio for accident investigation, in a crash/fire-resistant housing.",
+   "whyOthersAreWrong": {
+    "A": "Cabin conversations are not recorded by the CVR.",
+    "B": "Parameter recording is the FDR's function."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-245",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A VOR receiver determines the aircraft's position relative to the station as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "a distance in nautical miles from the station beacon, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "a magnetic bearing (radial) from the station, from the phase difference between reference and variable signals"
+   },
+   {
+    "id": "C",
+    "text": "a bearing measured from the aircraft's own transmitted signal, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "VOR principle (ATA 34)."
+   }
+  ],
+  "explanation": {
+   "correct": "The phase comparison gives the radial; VOR gives bearing only — distance requires DME.",
+   "whyOthersAreWrong": {
+    "A": "Distance is the DME function.",
+    "C": "VOR is a passive receive-only bearing system."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-246",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "DME (distance measuring equipment) works by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the airborne interrogator timing pulses to a ground transponder, computing slant range"
+   },
+   {
+    "id": "B",
+    "text": "measuring the phase of a continuous VOR signal at two antennas, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "triangulating signals from three satellites in view, at any point in the approved flight envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "DME principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Round-trip pulse timing gives slant distance to the tuned station; groundspeed/time functions derive from its rate of change.",
+   "whyOthersAreWrong": {
+    "B": "Phase measurement describes VOR/ADF techniques.",
+    "C": "Satellite ranging describes GNSS, not DME."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-247",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The ILS localiser provides guidance in:",
+  "options": [
+   {
+    "id": "A",
+    "text": "azimuth (lateral) to the runway centreline, and the glide slope provides vertical guidance"
+   },
+   {
+    "id": "B",
+    "text": "height above the runway only, for the final approach segment, throughout the normal flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "distance to touchdown from the marker beacons only, in both flight and ground operation"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "ILS guidance components."
+   }
+  ],
+  "explanation": {
+   "correct": "Localiser (108–112 MHz) gives left/right guidance; glide slope (UHF) gives the descent path; together they form the precision approach.",
+   "whyOthersAreWrong": {
+    "B": "Height guidance is the glide slope, not the localiser.",
+    "C": "Markers give position fixes, not continuous distance."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-248",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ATC transponder with Mode C/S reports to ATC:",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aircraft's GPS position in latitude and longitude, across the whole approved operating envelope, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "the fuel state and number of persons on board, at all approved weights and altitudes, whenever the system is in operation"
+   },
+   {
+    "id": "C",
+    "text": "the aircraft's identity (squawk) and, with an encoding altimeter, its pressure altitude; Mode S adds selective data exchange"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "Transponder/SSR function."
+   }
+  ],
+  "explanation": {
+   "correct": "Secondary radar interrogates the transponder, which replies with code and altitude; Mode S adds address-selective replies and data capability.",
+   "whyOthersAreWrong": {
+    "A": "Position reporting by satellite data link is ADS-B, a separate function.",
+    "B": "Fuel and POB are passed by voice, not by transponder."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-249",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "TCAS (traffic collision avoidance system) provides:",
+  "options": [
+   {
+    "id": "A",
+    "text": "automatic control of the helicopter to avoid terrain on approach, during normal and abnormal operation alike, in every phase of flight and ground operation"
+   },
+   {
+    "id": "B",
+    "text": "traffic advisories and, with TCAS II, resolution advisories (climb/descend commands) based on transponder interrogation of nearby aircraft"
+   },
+   {
+    "id": "C",
+    "text": "weather avoidance guidance around thunderstorm cells, in all normal operating conditions, throughout the normal flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "TCAS function."
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS tracks transponder-equipped traffic and issues coordinated vertical escape manoeuvres when a collision risk is computed.",
+   "whyOthersAreWrong": {
+    "A": "Terrain avoidance is TAWS/GPWS, not TCAS.",
+    "C": "Weather avoidance is the weather radar's role."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-250",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A weather radar detects weather by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "measuring the electrical charge of clouds as the helicopter approaches, under all approved operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "receiving satellite weather pictures on a dedicated antenna, in every phase of flight and ground operation"
+   },
+   {
+    "id": "C",
+    "text": "transmitting microwave pulses and displaying echoes from precipitation, with intensity related to rainfall/droplet size"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "Weather radar principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Airborne radar paints precipitation returns; heavy rain/hail (and wet turbulence) give strong echoes to be avoided.",
+   "whyOthersAreWrong": {
+    "A": "It does not measure cloud charge.",
+    "B": "Satellite pictures come by datalink, not from the radar set."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-251",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A radio altimeter measures:",
+  "options": [
+   {
+    "id": "A",
+    "text": "barometric altitude above mean sea level at all heights, at any point in the approved flight envelope"
+   },
+   {
+    "id": "B",
+    "text": "height above the terrain directly below the helicopter, typically below about 2,500 ft"
+   },
+   {
+    "id": "C",
+    "text": "distance to the destination airfield for approach planning, whenever the system is in operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "Radio altimeter function."
+   }
+  ],
+  "explanation": {
+   "correct": "FM/CW radar timing to the ground gives true AGL height, used for low-height warnings, approach minima and AFCS modes.",
+   "whyOthersAreWrong": {
+    "A": "Barometric altitude comes from the static system.",
+    "C": "It measures height below the aircraft, not distance to an airfield."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M12-252",
+  "examCode": "EASA-M12",
+  "topicPath": [
+   {
+    "code": "12.7.2",
+    "title": "Avionics Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "General test equipment used on avionics systems includes:",
+  "options": [
+   {
+    "id": "A",
+    "text": "multimeters, oscilloscopes, and dedicated ramp test sets (e.g. for transponder, DME, ILS/VOR) used per the maintenance documentation"
+   },
+   {
+    "id": "B",
+    "text": "a standard domestic television aerial for receiving nav signals, throughout the normal flight envelope, at all approved weights and altitudes"
+   },
+   {
+    "id": "C",
+    "text": "the aircraft battery charger as the only permitted test source, in both flight and ground operation, under all approved operating conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 12: Helicopter Aerodynamics, Structures and Systems",
+    "topic": "12.7.2 Avionics Systems",
+    "locator": "Appendix I, 12.7.2",
+    "note": "Avionics test equipment."
+   }
+  ],
+  "explanation": {
+   "correct": "Avionics maintenance uses calibrated general instruments plus system-specific test sets that simulate ground stations and interrogators.",
+   "whyOthersAreWrong": {
+    "B": "Domestic aerials are not approved test equipment.",
+    "C": "Many more instruments than a charger are required and permitted."
+   }
+  },
+  "difficulty": 1,
+  "tags": [
+   "A:1",
+   "B1:1"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

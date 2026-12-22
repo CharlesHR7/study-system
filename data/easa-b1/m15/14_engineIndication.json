@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "EASA-M15-261",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Exhaust gas temperature (EGT) is measured by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a pressure sensor in the jet pipe whose signal is converted into a temperature equivalent value, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "B",
+        "text": "an optical pyrometer aimed at the turbine blades from the cockpit indicating system computer, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "a set of thermocouple probes in the exhaust/turbine-exit stream, averaged and displayed (often as a trimmed value)"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "EGT measurement."
+      }
+    ],
+    "explanation": {
+      "correct": "Multiple chromel–alumel thermocouples around the annulus are paralleled for an average gas temperature — the engine's key life/limit parameter.",
+      "whyOthersAreWrong": {
+        "A": "EGT is a direct temperature measurement, not a pressure conversion.",
+        "B": "Optical pyrometry exists in research, not as the standard EGT system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-262",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Interstage turbine temperature (ITT) differs from EGT in that the probes are located:",
+    "options": [
+      {
+        "id": "A",
+        "text": "between the HP and LP turbine stages, sensing a hotter gas temperature more closely related to turbine entry conditions"
+      },
+      {
+        "id": "B",
+        "text": "in the intake, where they measure the temperature rise across the fan during normal operation, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "C",
+        "text": "in the oil cooler, where they protect the oil from excessive temperature during ground running, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "ITT probe location."
+      }
+    ],
+    "explanation": {
+      "correct": "ITT/T4-type sensing between turbines gives a higher, more responsive control parameter than exhaust temperature on many engines.",
+      "whyOthersAreWrong": {
+        "B": "Intake temperature (TAT/T1) is a different, control-input measurement.",
+        "C": "Oil temperature has its own sensor in the oil system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-263",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine pressure ratio (EPR) as a thrust indicator is sensed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a single probe in the jet pipe measuring static pressure against the cockpit static pressure source, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "B",
+        "text": "probes measuring intake total pressure and turbine discharge total pressure, the ratio being computed/displayed for setting thrust"
+      },
+      {
+        "id": "C",
+        "text": "the fuel flow transmitter, whose output is calibrated in EPR units for the flight deck displays, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "EPR sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "EPR = Pt7/Pt2 from dedicated rakes/probes; on EPR-rated engines the crew sets thrust by EPR bugs for each condition.",
+      "whyOthersAreWrong": {
+        "A": "EPR uses two total pressures, not one static jet-pipe probe.",
+        "C": "Fuel flow correlates with thrust but is not the EPR measurement."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-264",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "On fan-speed (N1) rated engines, thrust is set primarily by N1 because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "N1 is the only parameter that can be measured accurately on a turbofan engine in service use, at all power settings used in normal operation of the engine"
+      },
+      {
+        "id": "B",
+        "text": "EPR probes are prohibited on turbofan engines by the engine certification requirements basis, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "for a high-bypass turbofan, fan speed correlates directly and repeatably with the thrust produced across conditions"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "N1 as thrust parameter."
+      }
+    ],
+    "explanation": {
+      "correct": "Most modern turbofans are N1-rated: the FADEC computes the N1 target for the selected rating and conditions, and N1 is the crew's thrust reference.",
+      "whyOthersAreWrong": {
+        "A": "Other parameters are measured accurately too; N1 is chosen for its thrust correlation.",
+        "B": "EPR is used on some turbofans; it is not prohibited."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-265",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "N2 (or NH) speed indication is important mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "it shows the core (gas generator) speed used for starting limits, accessory drive and control scheduling"
+      },
+      {
+        "id": "B",
+        "text": "it is the parameter the passengers' cabin display uses to show the aircraft's cruising altitude, in normal service, on every flight and at every maintenance check"
+      },
+      {
+        "id": "C",
+        "text": "it directly indicates the propeller speed on all engines, including pure turbojets and turbofans, at all times, in both ground running and flight operation alike"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Core speed indication."
+      }
+    ],
+    "explanation": {
+      "correct": "Core speed governs starting, idle, control schedules and overspeed protection — the engine's internal heartbeat, while N1 is the thrust gauge.",
+      "whyOthersAreWrong": {
+        "B": "N2 has nothing to do with cabin altitude displays.",
+        "C": "Pure jets have no propeller; N2 is core speed, and propeller speed (NP) is separate on turboprops."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-266",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vibration indication uses accelerometers mounted on the engine to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "measure the noise level inside the cabin so that the crew can balance the engines in flight, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "measure vibration velocity/amplitude at bearing housings/fan frame, displayed in units (e.g. mils or velocity) and trended for condition monitoring"
+      },
+      {
+        "id": "C",
+        "text": "detect ice forming on the fan blades by the change in their natural vibration frequency only, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Vibration measurement and indication."
+      }
+    ],
+    "explanation": {
+      "correct": "Piezoelectric accelerometers at defined locations feed the indicating/monitoring system; exceedance or trend rise signals imbalance or deterioration.",
+      "whyOthersAreWrong": {
+        "A": "Cabin noise is not what engine vibration pickups measure.",
+        "C": "Fan icing is not detected by accelerometer frequency tracking."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-267",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Torque indication on a turboprop/turboshaft is essential because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "torque is used to compute the fuel quantity remaining in the aircraft tanks during flight, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "B",
+        "text": "the engine cannot be started unless the torque gauge reads exactly zero before cranking begins, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "torque is the direct measure of the shaft power being delivered — the engine's useful output and a primary limit"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Torque indication purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Shaft power = torque × speed; torquemeter readings (pressure or phase-shift systems) set and limit power on propeller/rotor engines.",
+      "whyOthersAreWrong": {
+        "A": "Tank quantity comes from the fuel gauging system, not the torquemeter.",
+        "B": "Zero torque before start is normal but is not a start interlock in the sense stated."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-268",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Oil pressure and temperature are indicated to the crew because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "they are the primary in-flight evidence of lubrication system health, with defined limits and warnings"
+      },
+      {
+        "id": "B",
+        "text": "the oil system has no other protection, the crew being the only protection against bearing failure, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "regulations require oil indications solely for recording purposes after the flight has ended, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Oil indication purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Oil P/T are live limit parameters with warnings; other protections (filters, chip detectors, analysis) complement but do shown indications remain primary in flight.",
+      "whyOthersAreWrong": {
+        "B": "Filters, bypasses and chip detection are also protections; the crew is not the only line of defence.",
+        "C": "The indications are operational limits monitored in flight, not just records."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-269",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel pressure indication at the engine is used mainly to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "set the engine thrust, fuel pressure being the primary thrust-setting parameter on turbine engines, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "confirm the pumping system is delivering fuel at adequate pressure and to warn of filter blockage or pump failure (LP pressure warnings)"
+      },
+      {
+        "id": "C",
+        "text": "measure the fuel temperature in the tanks so that the crew can manage the freeze margin manually, as a normal condition of operation throughout the engine's life"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Fuel pressure indication."
+      }
+    ],
+    "explanation": {
+      "correct": "LP fuel pressure switches/gauges guard the feed: low pressure or high filter differential pressure warns before the engine is starved.",
+      "whyOthersAreWrong": {
+        "A": "Thrust is set by N1/EPR, never by fuel pressure.",
+        "C": "Fuel temperature is measured by its own sensor, not inferred from pressure."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-270",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An EGT margin that decreases steadily over many flights indicates:",
+    "options": [
+      {
+        "id": "A",
+        "text": "that the thermocouple harness is improving its accuracy as it ages in the hot exhaust environment, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "B",
+        "text": "that the aircraft is being flown at progressively higher altitudes where EGT naturally reads higher, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "engine deterioration (compressor fouling, turbine efficiency loss, clearance growth) — the engine needs more temperature to make the same thrust"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "EGT margin trend."
+      }
+    ],
+    "explanation": {
+      "correct": "EGT margin (difference from the limit at a standard rating) is the classic health trend: shrinking margin schedules washing, borescope or overhaul.",
+      "whyOthersAreWrong": {
+        "A": "Ageing harnesses drift and fail; they do not self-improve.",
+        "B": "Trending is done at corrected/comparable conditions precisely to remove altitude effects."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-271",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thermocouple failure or harness resistance change typically shows as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "erratic, low or off-scale EGT readings inconsistent with other parameters (N1, fuel flow) — a false indication rather than a real engine change"
+      },
+      {
+        "id": "B",
+        "text": "a genuine rise in engine temperature exactly matching the indicated faulty value at all times, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "C",
+        "text": "loss of all engine indications simultaneously, because all parameters share the EGT harness wiring, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Thermocouple fault symptoms."
+      }
+    ],
+    "explanation": {
+      "correct": "Averaged parallel thermocouples drift with individual failures; cross-checking against N1/FF exposes an indication fault versus a real deterioration.",
+      "whyOthersAreWrong": {
+        "B": "A faulty sensor does not change the real gas temperature.",
+        "C": "Other parameters have separate sensors and wiring; they are not lost with the EGT harness."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-272",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine thrust indication by jet pipe pressure (JPP) or turbine discharge pressure is used on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "helicopters, where it replaces the torquemeter as the main power indicating system on the panel, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "B",
+        "text": "simpler/older turbojets as an alternative to EPR, relating discharge pressure to the thrust produced"
+      },
+      {
+        "id": "C",
+        "text": "APUs, where it is the only parameter displayed to the crew in the cockpit during APU operation, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Jet pipe pressure indication."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbine discharge/jet pipe pressure correlates with thrust on basic engines and was a common early indicating method.",
+      "whyOthersAreWrong": {
+        "A": "Helicopter power is shown by torque (and Ng/Nf), not jet pipe pressure.",
+        "C": "APU panels show EGT, speed and electrical parameters, not JPP thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-273",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel flow indication is given in mass per hour (kg/h or lb/h) because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "volume flow cannot be measured by any instrument that can be fitted to an aircraft fuel system, throughout the whole operating range of the engine in service"
+      },
+      {
+        "id": "B",
+        "text": "the fuel nozzles can only accept fuel measured in mass units by the fuel control scheduling unit, in all engines of the type, throughout their entire service life"
+      },
+      {
+        "id": "C",
+        "text": "engine performance and aircraft planning are mass/energy based, and mass flow removes density ambiguity from the measurement"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Fuel flow units."
+      }
+    ],
+    "explanation": {
+      "correct": "Modern transmitters measure mass flow directly; mass is what the engine burns and what range calculations need.",
+      "whyOthersAreWrong": {
+        "A": "Volumetric flowmeters exist and were long used; mass is preferred, not uniquely possible.",
+        "B": "Nozzles pass whatever the control meters; the unit choice is about measurement quality."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-274",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A sudden EGT rise with falling N1 and rising vibration in flight suggests:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a serious engine event such as compressor stall/surge, FOD or internal failure — follow the engine malfunction checklist"
+      },
+      {
+        "id": "B",
+        "text": "a thermocouple harness fault, which always produces exactly this combination of indications, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "normal engine behaviour during a rapid descent from cruise altitude to a lower flight level, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Abnormal indication diagnosis."
+      }
+    ],
+    "explanation": {
+      "correct": "Coherent changes across independent parameters (temperature, speed, vibration) mean a real engine event, not a single-sensor fault.",
+      "whyOthersAreWrong": {
+        "B": "A harness fault would not move N1 and vibration coherently with EGT.",
+        "C": "Descents reduce power and EGT; they do not produce this signature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-275",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine speed is sensed by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a pitot probe in the exhaust whose pressure signal is calibrated directly in percent RPM units, under both ground and flight conditions, at all ambient temperatures"
+      },
+      {
+        "id": "B",
+        "text": "a phonic wheel (toothed wheel) and magnetic/proximity probe, or a tachogenerator, giving pulses proportional to shaft speed"
+      },
+      {
+        "id": "C",
+        "text": "the vibration accelerometer, whose output frequency is displayed as the engine speed value, throughout the whole operating range of the engine in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Speed sensing."
+      }
+    ],
+    "explanation": {
+      "correct": "Toothed-wheel/probe systems count teeth passing to derive %RPM for each spool — the standard for indication and FADEC inputs.",
+      "whyOthersAreWrong": {
+        "A": "Pitot pressure is not used to indicate RPM.",
+        "C": "Accelerometers measure vibration, not shaft speed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-276",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Power indication on a turboshaft helicopter is primarily by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "EPR, computed from the intake and exhaust pressures of the turboshaft installation, at all times, in both ground running and flight operation alike"
+      },
+      {
+        "id": "B",
+        "text": "thrust in pounds, measured by a load cell in the engine mounting structure, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "torque (often as a percentage), together with gas generator speed and turbine temperature"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Turboshaft power indication."
+      }
+    ],
+    "explanation": {
+      "correct": "Helicopter crews manage torque limits (transmission and engine), with Ng and T4/EGT as the other primary engine gauges.",
+      "whyOthersAreWrong": {
+        "A": "Turboshafts do not use EPR thrust rating.",
+        "B": "Mount load cells are not a flight indication of power."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-277",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The 'trimming' or calibration of EGT systems (e.g. with a resistor/trim plug) ensures:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the indicated EGT matches the engine's certified datum so that limits and margins are comparable across engines of the type"
+      },
+      {
+        "id": "B",
+        "text": "the pilot can adjust the EGT reading in flight to match the outside air temperature indication, under all normal operating conditions encountered in service"
+      },
+      {
+        "id": "C",
+        "text": "all engines indicate identical EGT regardless of their individual condition or deterioration state, during every phase of flight and ground operation of the aircraft"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "EGT system trimming."
+      }
+    ],
+    "explanation": {
+      "correct": "Engines are trimmed to a common datum (jet-pipe temperature trimming) so fleet limits, margins and trend data mean the same thing on every engine.",
+      "whyOthersAreWrong": {
+        "B": "EGT indication is not pilot-adjustable in flight.",
+        "C": "Trimming standardises the measurement datum; it does not force deteriorated engines to read like new ones."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-278",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An oil filter bypass/clogging indication is provided because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the bypass opening increases oil pressure, and the indication warns that pressure is now too high, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "the crew/maintenance must know the oil is running unfiltered so the filter can be changed before debris damages the bearings"
+      },
+      {
+        "id": "C",
+        "text": "the indication is required to start the engine, the bypass being open during every normal start, in normal service, on every flight and at every maintenance check"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Clogging indication purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Impending-bypass and bypass warnings convert a silent protection into a maintenance action — the point of the indication.",
+      "whyOthersAreWrong": {
+        "A": "Bypass does not raise pressure above normal; it prevents pressure loss.",
+        "C": "Bypasses are closed in normal operation, including starts."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-279",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Vibration exceeding limits after a bird strike or FOD event requires:",
+    "options": [
+      {
+        "id": "A",
+        "text": "only a log entry, because vibration limits are advisory and never require any inspection action, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "B",
+        "text": "increasing engine power to maximum so the blades can re-seat themselves in their disc slots, as a normal condition of operation throughout the engine's life"
+      },
+      {
+        "id": "C",
+        "text": "inspection of the fan/compressor and a vibration survey/trim balance action per the manual before further revenue flight beyond the manual's allowances"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Vibration exceedance action."
+      }
+    ],
+    "explanation": {
+      "correct": "High vibration is a damage symptom: borescope/inspection and, where allowed, in-flight restrictions and trim balancing follow the AMM — it is never 'log only'.",
+      "whyOthersAreWrong": {
+        "A": "Vibration limits are mandatory airworthiness limits, not advice.",
+        "B": "Max power on a damaged, vibrating engine risks blade release."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-280",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.14",
+        "title": "Engine Indication Systems"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel used (totalised) indications help the crew/maintenance by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "cross-checking tank quantity changes against burn, exposing leaks or gauge errors when they disagree"
+      },
+      {
+        "id": "B",
+        "text": "replacing the tank quantity system, which is not fitted when a totaliser is installed, at every stage of the starting and running sequence of the engine"
+      },
+      {
+        "id": "C",
+        "text": "controlling the fuel pumps automatically to keep the totaliser reading equal to the tank gauges, in all engines of the type, throughout their entire service life"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.14 Engine Indication Systems",
+        "locator": "Appendix I, 15.14",
+        "note": "Fuel totaliser purpose."
+      }
+    ],
+    "explanation": {
+      "correct": "Burned-fuel totalisers provide an independent check: a mismatch with tank gauges is an early leak/gauging-fault warning.",
+      "whyOthersAreWrong": {
+        "B": "Totalisers complement, never replace, tank gauging.",
+        "C": "Totalisers do not control pumps to force agreement with gauges."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

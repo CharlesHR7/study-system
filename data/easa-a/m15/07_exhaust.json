@@ -1,0 +1,602 @@
+[
+  {
+    "id": "EASA-M15-137",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A convergent propelling nozzle accelerates the exhaust gas because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the decreasing area raises the pressure of the gas so it leaves with greater stored energy"
+      },
+      {
+        "id": "B",
+        "text": "the decreasing area raises the velocity of the subsonic gas as it expands toward ambient pressure"
+      },
+      {
+        "id": "C",
+        "text": "the nozzle adds heat from the turbine casing walls to the gas as it passes through the duct"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Convergent nozzle operation."
+      }
+    ],
+    "explanation": {
+      "correct": "For subsonic flow, convergence speeds the flow up and drops its pressure — converting pressure energy into the kinetic energy of the jet.",
+      "whyOthersAreWrong": {
+        "A": "Pressure falls through the nozzle; it does not rise.",
+        "C": "No heat is added in a plain convergent nozzle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-138",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A convergent–divergent (con-di) nozzle is needed when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the engine is a turboprop and the propeller slipstream must be ducted through the exhaust system casing, during every phase of flight and ground operation of the aircraft"
+      },
+      {
+        "id": "B",
+        "text": "the thrust reverser is of the cascade type and needs a divergent section to turn the bypass airflow forward, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "the nozzle pressure ratio is high enough that the flow would choke and under-expand in a convergent nozzle, e.g. on supersonic or high-ratio engines"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Convergent-divergent nozzles."
+      }
+    ],
+    "explanation": {
+      "correct": "The divergent section lets a choked flow expand supersonically to near ambient pressure, recovering thrust that a convergent nozzle would waste at high pressure ratios.",
+      "whyOthersAreWrong": {
+        "A": "Con-di nozzles are jet-pipe devices; turboprop slipstream is not ducted through them.",
+        "B": "Reverser cascades turn fan air; they are not the reason for a con-di exhaust nozzle."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-139",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A variable-area exhaust nozzle is used principally on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "engines with afterburning (reheat), to match nozzle area to the greatly increased gas volume when reheat is lit"
+      },
+      {
+        "id": "B",
+        "text": "small turboprops, to control propeller speed by varying the exhaust back-pressure on the turbine"
+      },
+      {
+        "id": "C",
+        "text": "APUs, to shut off the exhaust completely when the unit is not delivering electrical power"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Variable area nozzles."
+      }
+    ],
+    "explanation": {
+      "correct": "Reheat raises gas temperature and volume enormously; the nozzle must open for reheat and close for dry operation to keep the engine matched.",
+      "whyOthersAreWrong": {
+        "B": "Propeller speed is governed by the fuel/propeller control, not by nozzle area.",
+        "C": "APU exhausts are fixed; the unit is simply shut down when not needed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-140",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Thrust reversers on a high-bypass turbofan obtain most of their reverse thrust by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "reversing the rotation of the fan so that it blows air forward instead of rearward"
+      },
+      {
+        "id": "B",
+        "text": "deflecting the fan (bypass) stream forward through blocker doors and cascade vanes"
+      },
+      {
+        "id": "C",
+        "text": "closing the core exhaust completely so all gas is forced out through the intake, under both ground and flight conditions, at all ambient temperatures"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Thrust reversers: fan (cold stream) type."
+      }
+    ],
+    "explanation": {
+      "correct": "On high-bypass engines the fan stream is the big mass flow, so translating-cowl/blocker-door reversers turn that stream forward for effective reverse thrust.",
+      "whyOthersAreWrong": {
+        "A": "Fans never reverse rotation for reverse thrust.",
+        "C": "The core exhaust is not closed off and gas is never routed out of the intake."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-141",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Clamshell (bucket) thrust reversers work by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "rotating the whole engine on its mounts so the exhaust points forward during the landing roll"
+      },
+      {
+        "id": "B",
+        "text": "extending perforated spoilers into the bypass duct to create drag without deflecting any airflow"
+      },
+      {
+        "id": "C",
+        "text": "two doors swinging into the exhaust stream to deflect the jet forward around the outside of the nozzle"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Clamshell reverser operation."
+      }
+    ],
+    "explanation": {
+      "correct": "Pneumatically or hydraulically driven clamshell doors meet behind the nozzle and turn the hot stream forward — a hot-stream reverser used on low-bypass/turbojet types.",
+      "whyOthersAreWrong": {
+        "A": "Engines are fixed to their mounts; the jet is deflected, not the engine rotated.",
+        "B": "Perforated panels describe trans-cowl cascade systems for fan air, not clamshells."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-142",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Reverse thrust must not be used (or is limited) at low groundspeed mainly because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the deflected exhaust can be re-ingested and can blow debris forward into the intake, and effectiveness fades as speed falls"
+      },
+      {
+        "id": "B",
+        "text": "the reverser doors overheat within seconds at low speed because there is no airflow over the nacelle exterior"
+      },
+      {
+        "id": "C",
+        "text": "regulations require reverse thrust to be cancelled before the aircraft has moved at all on the runway surface"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Reverse thrust limitations."
+      }
+    ],
+    "explanation": {
+      "correct": "Below roughly taxi-plus speeds the reversed flow recirculates: re-ingestion causes surging/temperature rise and FOD is blown ahead of the intake — so reverse is selected out by the stop speed.",
+      "whyOthersAreWrong": {
+        "B": "Door heating is not the limiting mechanism for low-speed reverse use.",
+        "C": "Reverse is used during the landing roll while the aircraft is moving; it is cancelled approaching low speed, not before moving."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-143",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Engine noise is dominated at take-off in a pure jet by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel pump whine transmitted through the exhaust pipe to the outside of the nacelle"
+      },
+      {
+        "id": "B",
+        "text": "jet mixing noise, which rises steeply (about with the eighth power) of jet velocity"
+      },
+      {
+        "id": "C",
+        "text": "noise from the starter motor, which continues to run throughout the take-off power setting"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Engine noise sources."
+      }
+    ],
+    "explanation": {
+      "correct": "Turbulent mixing of the high-velocity jet with the surrounding air is the classic dominant source — hence the noise benefit of high bypass (lower jet velocity).",
+      "whyOthersAreWrong": {
+        "A": "Fuel pump noise is negligible in the overall engine noise signature.",
+        "C": "The starter disengages after start; it makes no take-off noise."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-144",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Noise reduction features of modern nacelles include:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a roughened exhaust plug surface that deliberately increases jet turbulence to spread the noise energy"
+      },
+      {
+        "id": "B",
+        "text": "louder but shorter noise bursts scheduled by the FADEC to meet the airport noise abatement rules, irrespective of altitude, temperature or power setting selected"
+      },
+      {
+        "id": "C",
+        "text": "acoustic lining (perforated skin over honeycomb) in the intake and bypass duct that absorbs fan noise"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Engine noise reduction."
+      }
+    ],
+    "explanation": {
+      "correct": "Acoustic panels tuned to fan blade-passage frequencies line the ducts and are a primary certification-noise control, alongside low jet velocity.",
+      "whyOthersAreWrong": {
+        "A": "Increasing jet turbulence would increase mixing noise, not reduce it.",
+        "B": "Noise is controlled by design, not by scheduling louder bursts."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-145",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A mixer (forced mixer/lobed mixer) in a turbofan exhaust serves to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "mix the hot core stream with the bypass stream before discharge, improving efficiency and reducing jet noise"
+      },
+      {
+        "id": "B",
+        "text": "mix fuel into the exhaust stream so that unburned fuel from the combustor is consumed in the jet pipe"
+      },
+      {
+        "id": "C",
+        "text": "mix the two engines' exhausts together on twin-engine aircraft to equalise their thrust output values"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Exhaust mixers."
+      }
+    ],
+    "explanation": {
+      "correct": "Lobed mixers fold the streams together so a single, lower-velocity jet leaves the common nozzle — better propulsive efficiency and less noise.",
+      "whyOthersAreWrong": {
+        "B": "Fuel is not added to the jet pipe in a normal (non-reheat) engine.",
+        "C": "Each engine has its own exhaust; streams from different engines are never mixed."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-146",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The exhaust cone (tail cone/plug) in the jet pipe serves to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "block the gas flow partially so that the turbine back-pressure can be adjusted during engine development only"
+      },
+      {
+        "id": "B",
+        "text": "guide the gas smoothly from the turbine annulus, preventing turbulence and recirculation behind the turbine disc"
+      },
+      {
+        "id": "C",
+        "text": "carry the fuel drain mast and the oil vent pipes through the centre of the hot gas stream passage"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Exhaust cone function."
+      }
+    ],
+    "explanation": {
+      "correct": "The cone fairing fills the space behind the turbine disc so the annular flow converges smoothly into the jet pipe without eddies and losses.",
+      "whyOthersAreWrong": {
+        "A": "It is a fixed aerodynamic fairing, not an adjustable back-pressure device.",
+        "C": "Drains and vents are routed separately, not through the hot-stream cone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-147",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Ejector (secondary) nozzles use the exhaust jet's pumping action to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "eject unburned fuel from the combustion section whenever the engine is shut down on the ground"
+      },
+      {
+        "id": "B",
+        "text": "drive the fuel pumps by suction whenever the engine-driven pump has failed in flight operation"
+      },
+      {
+        "id": "C",
+        "text": "entrain cooling air around the jet pipe, cooling the nozzle and adding a small thrust benefit at some conditions"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Ejector nozzle operation."
+      }
+    ],
+    "explanation": {
+      "correct": "The jet entrains a secondary airflow through the nacelle that cools the shroud and can contribute thrust — a classic jet-pipe installation feature.",
+      "whyOthersAreWrong": {
+        "A": "Ejectors are aerodynamic devices; they do not drain fuel.",
+        "B": "Fuel pumps are mechanically driven; ejector suction does not drive them."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-148",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.7",
+        "title": "Exhaust"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A thrust reverser that deploys inadvertently in flight is prevented by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "interlocks and auto-stow/restow systems, with deployment requiring weight-on-wheels and throttle position signals"
+      },
+      {
+        "id": "B",
+        "text": "the aerodynamic load on the doors alone, which is assumed to hold them closed at all flight speeds"
+      },
+      {
+        "id": "C",
+        "text": "a warning placard in the cockpit advising the crew not to select reverse thrust above idle in flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.7 Exhaust",
+        "locator": "Appendix I, 15.7",
+        "note": "Reverser safety systems."
+      }
+    ],
+    "explanation": {
+      "correct": "Reversers are locked by design (hydraulic/electrical interlocks, WOW and lever logic) and monitored; uncommanded deployment protection is a certification requirement.",
+      "whyOthersAreWrong": {
+        "B": "Aerodynamic load is not an acceptable sole safeguard against in-flight deployment.",
+        "C": "Placards do not substitute for engineered interlocks."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

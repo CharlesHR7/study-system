@@ -1,0 +1,786 @@
+[
+ {
+  "id": "EASA-M13-573",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The pneumatic system of a jet transport supplies high-pressure air for",
+  "options": [
+   {
+    "id": "A",
+    "text": "the flight controls' primary actuation, replacing hydraulics on most types, during both ground and flight operation"
+   },
+   {
+    "id": "B",
+    "text": "engine starting, air conditioning/pressurisation, wing and engine anti-icing, hydraulic reservoir pressurisation and other air users"
+   },
+   {
+    "id": "C",
+    "text": "inflating the passenger oxygen generators when they are activated"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Pneumatic system users."
+   }
+  ],
+  "explanation": {
+   "correct": "The bleed/pneumatic manifold is the aeroplane's hot-air utility: starting and air services are its classic loads.",
+   "whyOthersAreWrong": {
+    "A": "Primary flight control actuation is hydraulic (or electric), not pneumatic, on transports.",
+    "C": "Oxygen generators are chemical and need no air supply."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-574",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Engine bleed air is normally taken from",
+  "options": [
+   {
+    "id": "A",
+    "text": "an intermediate and/or high-pressure stage of the engine compressor, selected automatically by the bleed system according to engine speed and demand"
+   },
+   {
+    "id": "B",
+    "text": "the engine exhaust tailpipe, where the air is hottest after combustion, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "the fan bypass duct only, at all engine power settings in flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Bleed air source."
+   }
+  ],
+  "explanation": {
+   "correct": "Bleed ports at IP/HP compressor stages with a high-pressure valve and pressure regulating valve give usable pressure across the RPM range.",
+   "whyOthersAreWrong": {
+    "B": "Exhaust gas is not used as bleed air (it is combustion product, not clean compressed air).",
+    "C": "Fan duct air is low pressure and is not the bleed source."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-575",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The bleed pressure regulating and shutoff valve (PRSOV) functions to",
+  "options": [
+   {
+    "id": "A",
+    "text": "increase the bleed temperature so the air conditioning packs work more efficiently, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "B",
+    "text": "convert bleed air into electrical power for the pneumatic control panel"
+   },
+   {
+    "id": "C",
+    "text": "regulate the manifold pressure and shut off the bleed when commanded or when protection limits are reached"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "PRSOV function."
+   }
+  ],
+  "explanation": {
+   "correct": "The PRSOV is the workhorse of each bleed source: pressure regulation plus shutoff, driven by bleed air pressure itself under controller command.",
+   "whyOthersAreWrong": {
+    "A": "Temperature is controlled by the precooler/fan air valve, not by the PRSOV's pressure function.",
+    "B": "The PRSOV is a pneumatic valve; it generates no electrical power."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-576",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A precooler in the bleed system",
+  "options": [
+   {
+    "id": "A",
+    "text": "uses fan air to limit the bleed air temperature entering the pneumatic manifold (typically to about 200 °C), controlled by the fan air valve"
+   },
+   {
+    "id": "B",
+    "text": "cools the cabin air after it leaves the air conditioning packs, in accordance with its normal design function, at all times while the system remains serviceable"
+   },
+   {
+    "id": "C",
+    "text": "cools the hydraulic fluid using bleed air from the engines"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Precooler function."
+   }
+  ],
+  "explanation": {
+   "correct": "Precoolers protect the manifold and downstream users (aluminium ducts, packs) from excessive compressor delivery temperatures.",
+   "whyOthersAreWrong": {
+    "B": "Cabin air cooling is done inside the packs, not by the engine precooler.",
+    "C": "Hydraulic cooling (where fitted) uses fuel or air heat exchangers, not the bleed precooler."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-577",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Bleed leak (overheat) detection around the pneumatic ducts uses",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin crew, who are expected to hear a leak in the wing root area during flight, independently of any selection made by the crew, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "smoke detectors in the cargo holds, which also sample the pneumatic duct areas"
+   },
+   {
+    "id": "C",
+    "text": "sensing loops/elements along the ducts that detect hot air escaping from a leak and trigger a BLEED TRIP/leak warning, closing the affected bleed"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Bleed leak detection."
+   }
+  ],
+  "explanation": {
+   "correct": "Loop detectors along the duct runs (in wings, pylons, fuselage) identify leaks by local temperature rise before the hot air damages structure and systems.",
+   "whyOthersAreWrong": {
+    "A": "Leaks inside structure cannot be heard by the crew; detection is automatic.",
+    "B": "Cargo smoke detectors do not monitor bleed ducts."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-578",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The crossbleed valve allows",
+  "options": [
+   {
+    "id": "A",
+    "text": "fuel to be transferred between the wing tanks through the pneumatic manifold, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "bleed air from one side's manifold to supply the other side, and is closed in normal two-engine operation on many types"
+   },
+   {
+    "id": "C",
+    "text": "the APU to be started with engine bleed air instead of its own starter"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Crossbleed valve."
+   }
+  ],
+  "explanation": {
+   "correct": "Crossbleed connects the left and right pneumatic manifolds for starting and reconfiguration; normal isolation keeps a leak or fire contained to one side.",
+   "whyOthersAreWrong": {
+    "A": "The pneumatic manifold carries air only, never fuel.",
+    "C": "The APU has its own (electric) starter; engine bleed does not start it."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-579",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "For a crossbleed engine start, the procedure requires",
+  "options": [
+   {
+    "id": "A",
+    "text": "both engines to be shut down and the batteries to turn the starter motors"
+   },
+   {
+    "id": "B",
+    "text": "the fuel crossfeed to be closed so that no fuel can reach the engine being started, in all normal operating conditions, throughout all phases of flight, regardless of the configuration selected"
+   },
+   {
+    "id": "C",
+    "text": "a running engine (or APU/ground source) supplying the manifold at sufficient pressure, the crossbleed configuration set, and the starter valve of the engine to be started opened by its start switch"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Crossbleed start."
+   }
+  ],
+  "explanation": {
+   "correct": "Crossbleed starting is a pneumatic reconfiguration exercise: source pressure, duct configuration and the normal start sequence for the receiving engine.",
+   "whyOthersAreWrong": {
+    "A": "Electric battery starting is not the transport engine start method.",
+    "B": "Fuel must reach the engine being started; closing its feed would prevent the start."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-580",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The APU bleed valve, when open, supplies APU air to",
+  "options": [
+   {
+    "id": "A",
+    "text": "the oxygen system, to recharge the crew cylinders on the ground"
+   },
+   {
+    "id": "B",
+    "text": "the pneumatic manifold for packs and (through crossbleed) engine starting, subject to the APU load control logic that sheds bleed when electrical load or EGT demands it"
+   },
+   {
+    "id": "C",
+    "text": "the tyres, through the ground servicing panel next to the APU compartment, whenever the system is powered and operating, without any action being required from the crew"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "APU bleed supply."
+   }
+  ],
+  "explanation": {
+   "correct": "APU bleed is the ground air source; its load control valve protects the APU (closing bleed on high electrical load/EGT) automatically.",
+   "whyOthersAreWrong": {
+    "A": "APU air never enters the oxygen system.",
+    "C": "Tyre inflation is by servicing bottles, not APU bleed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-581",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Pneumatic system indications available to the crew include",
+  "options": [
+   {
+    "id": "A",
+    "text": "manifold (duct) pressure, bleed valve positions and bleed trip/leak warnings on the bleed/air conditioning panel and systems display"
+   },
+   {
+    "id": "B",
+    "text": "only the temperature of the air in the cabin ducts at the passenger seats"
+   },
+   {
+    "id": "C",
+    "text": "no indications at all, because the pneumatic system is fully automatic and unmonitored, at any altitude within the aeroplane's operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Pneumatic indications."
+   }
+  ],
+  "explanation": {
+   "correct": "Duct pressure gauges (or ECAM BLEED page) plus valve and fault annunciation are the standard pneumatic monitoring set.",
+   "whyOthersAreWrong": {
+    "B": "Cabin duct temperature is an air conditioning zone indication, not the pneumatic system's monitoring.",
+    "C": "The pneumatic system is monitored and has defined failure indications."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-582",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An isolation valve in the pneumatic system is used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "isolate the fuel tanks from the vent system during refuelling operations, as part of its normal operation in service"
+   },
+   {
+    "id": "B",
+    "text": "separate sections of the manifold so a leak or failure can be contained and the remaining system kept in service"
+   },
+   {
+    "id": "C",
+    "text": "stop the engines from producing bleed air at high altitude in the cruise"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Isolation valve purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "Isolation valves (with the crossbleed) give the manifold its reconfiguration options after leaks and fires.",
+   "whyOthersAreWrong": {
+    "A": "Fuel vent isolation is not a pneumatic system function.",
+    "C": "Bleed production is controlled by each source's own valves, not by manifold isolation valves."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-583",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Vacuum for the standby/gyroscopic instruments on smaller aeroplanes is generated by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pneumatic bleed system reduced through the same PRSOV as the jet transports use, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "the cabin pressurisation outflow valve, which sucks air through the instruments"
+   },
+   {
+    "id": "C",
+    "text": "an engine-driven dry air (vacuum) pump, with a regulator and filter, and a suction gauge/warning to show its health"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Instrument vacuum source."
+   }
+  ],
+  "explanation": {
+   "correct": "Light-aeroplane vacuum systems use a dedicated vane pump (with known failure modes — hence suction monitoring and standby arrangements).",
+   "whyOthersAreWrong": {
+    "A": "Small aeroplanes have no bleed PRSOV system of the transport type.",
+    "B": "The outflow valve does not drive the instrument vacuum system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-584",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A vacuum system regulator (relief valve) maintains suction by",
+  "options": [
+   {
+    "id": "A",
+    "text": "admitting filtered air into the system when the suction exceeds the set value, holding the gyro drive pressure differential constant"
+   },
+   {
+    "id": "B",
+    "text": "speeding up the vacuum pump whenever a gyro instrument is switched on, during both ground and flight operation"
+   },
+   {
+    "id": "C",
+    "text": "closing the gyro instruments' air inlets when the suction is correct"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Vacuum regulation."
+   }
+  ],
+  "explanation": {
+   "correct": "The regulator bleeds air in to cap the vacuum at the set value (typically 4–5 inHg) across engine RPM changes.",
+   "whyOthersAreWrong": {
+    "B": "Pump speed follows engine speed; the regulator does not control it.",
+    "C": "The regulator works by controlled air admission, not by closing instrument inlets."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-585",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Ground (external) pneumatic supply connects to the manifold so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "packs can be run and engines started without APU or engine bleed, through the ground air connector with non-return protection"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane's tyres can be serviced from the same connector during the turnaround, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "the vacuum instruments can be tested by blowing air through them backwards"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Ground pneumatic supply."
+   }
+  ],
+  "explanation": {
+   "correct": "The HP ground air connection is the third manifold source (with check valves preventing back-flow out of the connector).",
+   "whyOthersAreWrong": {
+    "B": "Tyre servicing is a separate bottle/regulator task.",
+    "C": "Blowing air backwards through vacuum gyros would damage them; ground air feeds the manifold only."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-586",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If a bleed source trips off due to overheat/overpressure, the crew will",
+  "options": [
+   {
+    "id": "A",
+    "text": "shut down both engines, because a bleed trip always means an engine fire has occurred"
+   },
+   {
+    "id": "B",
+    "text": "follow the procedure for the affected side (the other source and crossbleed configuration keep the essential air users supplied, with performance/anti-ice limitations as applicable)"
+   },
+   {
+    "id": "C",
+    "text": "ignore the trip, because the bleed system resets itself automatically every few seconds, whether the aeroplane is on the ground or in flight, in accordance with its normal design function"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Bleed trip action."
+   }
+  ],
+  "explanation": {
+   "correct": "Bleed trips isolate the faulty source; single-bleed operation is a defined degraded mode with known limits (e.g. no wing anti-ice from one source on some types, altitude limits).",
+   "whyOthersAreWrong": {
+    "A": "A bleed trip is a system protection, not by itself an engine fire indication.",
+    "C": "Trips latch until reset per procedure on the ground or as the checklist directs; they are not self-clearing cycles."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-587",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Starter (air turbine starter) operation uses pneumatic air to",
+  "options": [
+   {
+    "id": "A",
+    "text": "blow air over the fan blades from outside to rotate the engine for starting, at all times while the system remains serviceable, independently of any selection made by the crew"
+   },
+   {
+    "id": "B",
+    "text": "pressurise the fuel tanks so fuel is pushed to the engine for the start"
+   },
+   {
+    "id": "C",
+    "text": "spin the engine through its accessory gearbox via a starter turbine and clutch, cutting out at the starter cutout speed during the start sequence"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Air starter operation."
+   }
+  ],
+  "explanation": {
+   "correct": "The ATS is an air motor geared to the N2 shaft; the start valve admits manifold air and the starter disengages at cutout (with duty cycle limits for repeated starts).",
+   "whyOthersAreWrong": {
+    "A": "The starter drives the core through the gearbox, not by blowing on the fan.",
+    "B": "Tank pressurisation for starting is not a function of the pneumatic system."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-588",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.18",
+    "title": "Pneumatic/vacuum"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Hydraulic reservoir pressurisation air is taken from the pneumatic system (or system pressure) through a regulator because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the reservoir must be kept at full manifold pressure of several hundred psi to work, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "the air is used to drive the hydraulic pumps directly at high pressure"
+   },
+   {
+    "id": "C",
+    "text": "only a modest pressure (tens of psi) is needed, and the supply must be regulated and filtered so the reservoir and its seals are not over-pressurised"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.18 Pneumatic/vacuum",
+    "locator": "Appendix I, 13.18",
+    "note": "Reservoir air supply."
+   }
+  ],
+  "explanation": {
+   "correct": "Reservoir pressurisation is a low-pressure regulated tap from the bleed system (with a depressurisation provision for maintenance).",
+   "whyOthersAreWrong": {
+    "A": "Reservoirs are pressurised to a few tens of psi, not to manifold or hydraulic pressures.",
+    "B": "The air feeds the reservoir head space; it does not drive the pumps."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

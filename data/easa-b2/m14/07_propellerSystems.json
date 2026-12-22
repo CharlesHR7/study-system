@@ -1,0 +1,786 @@
+[
+ {
+  "id": "EASA-M14-129",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Blade angle (pitch) of a propeller blade is measured",
+  "options": [
+   {
+    "id": "A",
+    "text": "at the blade tip only, between the chord and the aircraft longitudinal axis, under all approved conditions"
+   },
+   {
+    "id": "B",
+    "text": "between the two faces of the blade root, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "C",
+    "text": "at a defined reference station, as the angle between the blade chord line and the plane of rotation"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Blade angle definition."
+   }
+  ],
+  "explanation": {
+   "correct": "Blade angle is defined at a reference radius (often 70–75% radius) between the chord line and the plane perpendicular to the shaft axis.",
+   "whyOthersAreWrong": {
+    "A": "The reference is a defined station and the plane of rotation, not the aircraft axis at the tip.",
+    "B": "Blade angle is not measured between the blade root faces."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-130",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The angle of attack of a propeller blade section depends on",
+  "options": [
+   {
+    "id": "A",
+    "text": "the blade angle and the helix angle resulting from the combination of rotational speed and forward speed"
+   },
+   {
+    "id": "B",
+    "text": "the blade angle alone, whatever the aircraft speed, on most types in service today, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "the forward speed alone, whatever the rpm, throughout the flight envelope, as a matter of standard design"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Propeller angle of attack."
+   }
+  ],
+  "explanation": {
+   "correct": "The blade section meets the resultant airflow at an angle set by pitch minus the helix angle (from rpm and forward speed combined).",
+   "whyOthersAreWrong": {
+    "B": "Forward speed changes the helix angle, so blade angle alone does not fix the angle of attack.",
+    "C": "Rpm contributes to the resultant airflow just as forward speed does."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-131",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "As an aircraft with a fixed-pitch propeller accelerates after take-off at constant rpm setting, the blade angle of attack",
+  "options": [
+   {
+    "id": "A",
+    "text": "increases, because the helix angle decreases, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "decreases, because the helix angle increases with forward speed"
+   },
+   {
+    "id": "C",
+    "text": "stays exactly the same at all speeds, in every phase of operation"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Fixed-pitch behaviour."
+   }
+  ],
+  "explanation": {
+   "correct": "More forward speed steepens the helix, reducing the effective angle of attack of the sections — which is why fixed-pitch props are a compromise.",
+   "whyOthersAreWrong": {
+    "A": "The helix angle grows with speed, reducing — not increasing — the angle of attack.",
+    "C": "Angle of attack varies with both speed and rpm."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-132",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Centrifugal force on a rotating propeller blade acts to",
+  "options": [
+   {
+    "id": "A",
+    "text": "push the blade inwards towards the hub, regardless of altitude effects, by design and in all cases, as the normal fitted arrangement"
+   },
+   {
+    "id": "B",
+    "text": "bend the blade forwards in the direction of flight, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "C",
+    "text": "pull the blade outwards from the hub and also tends to turn the blade towards fine pitch (centrifugal twisting moment)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Centrifugal effects on blades."
+   }
+  ],
+  "explanation": {
+   "correct": "Centrifugal effects load the blade root in tension and produce a twisting moment towards fine pitch, which counterweights may be used to oppose.",
+   "whyOthersAreWrong": {
+    "A": "Centrifugal force acts outwards, away from the axis.",
+    "B": "Forward bending is caused by thrust, not centrifugal force."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-133",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Thrust bending force on a propeller blade tends to",
+  "options": [
+   {
+    "id": "A",
+    "text": "bend the blade forwards, in the direction of the thrust produced"
+   },
+   {
+    "id": "B",
+    "text": "bend the blade backwards, opposite to the flight direction"
+   },
+   {
+    "id": "C",
+    "text": "twist the blade towards coarse pitch only, in normal service use"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Thrust bending."
+   }
+  ],
+  "explanation": {
+   "correct": "The thrust load acts at the blade and bends it forwards; the hub and blade root are designed for this bending load.",
+   "whyOthersAreWrong": {
+    "B": "Thrust bends the blade forwards, not backwards.",
+    "C": "Bending and twisting are separate effects; thrust bending is a forward bend."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-134",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A constant-speed propeller governor maintains the selected rpm by",
+  "options": [
+   {
+    "id": "A",
+    "text": "varying the engine fuel flow directly, on most types in service today"
+   },
+   {
+    "id": "B",
+    "text": "varying blade angle: coarsening pitch if rpm rises and fining pitch if rpm falls"
+   },
+   {
+    "id": "C",
+    "text": "opening and closing the intake throttle, at all normal power settings"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Constant-speed governing."
+   }
+  ],
+  "explanation": {
+   "correct": "The governor senses rpm (flyweights/speed sensing) and ports oil to the pitch-change mechanism to hold the set speed.",
+   "whyOthersAreWrong": {
+    "A": "The governor acts on blade angle, not on fuel flow.",
+    "C": "Throttle control is the pilot's/power control's function, not the governor's."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-135",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an electrically controlled propeller system, pitch change is achieved by",
+  "options": [
+   {
+    "id": "A",
+    "text": "oil pressure from the engine in all cases, throughout the flight envelope, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "the pilot pulling a cable connected to each blade, in every phase of operation, regardless of altitude effects"
+   },
+   {
+    "id": "C",
+    "text": "an electric motor (or electrically controlled actuator) driving the pitch-change mechanism under electronic governor control"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Electric pitch change."
+   }
+  ],
+  "explanation": {
+   "correct": "Electrical/electronic systems replace or control the hydraulic pitch change with electric actuation commanded by the electronic controller.",
+   "whyOthersAreWrong": {
+    "A": "Electric systems use electric actuation, not engine oil pressure.",
+    "B": "No per-blade cables are used; actuation is at the hub mechanism."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-136",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Propeller synchronising (synchrophasing aside) ensures that",
+  "options": [
+   {
+    "id": "A",
+    "text": "all propellers on a multi-engine aircraft run at exactly the same rpm, reducing noise and vibration from beat effects"
+   },
+   {
+    "id": "B",
+    "text": "all propellers stop at the same blade position after shutdown, by design and in all cases, as the normal fitted arrangement"
+   },
+   {
+    "id": "C",
+    "text": "the propellers turn in opposite directions on each wing, under all approved conditions, with no exceptions in practice"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Synchronising purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "A synchroniser trims one (slave) engine's governor to match the master engine's rpm, removing the throbbing beat of slightly different speeds.",
+   "whyOthersAreWrong": {
+    "B": "Synchronising concerns running rpm, not the parked blade position.",
+    "C": "Opposite rotation is a design feature (handed propellers), not synchronising."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-137",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Synchrophasing goes one step further than synchronising by also controlling",
+  "options": [
+   {
+    "id": "A",
+    "text": "the fuel flow to each engine in turn, in normal service use, on most types in service today"
+   },
+   {
+    "id": "B",
+    "text": "the relative blade positions (phase angle) between propellers, to minimise cabin noise and vibration"
+   },
+   {
+    "id": "C",
+    "text": "the order in which the engines are started, at all normal power settings, throughout the flight envelope"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Synchrophasing."
+   }
+  ],
+  "explanation": {
+   "correct": "Synchrophasing holds a set phase relationship between the blades of different propellers, tuned for minimum noise/vibration.",
+   "whyOthersAreWrong": {
+    "A": "It controls blade phase, not fuel scheduling.",
+    "C": "Start order is unrelated to synchrophasing."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-138",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Electrical propeller de-icing is accomplished by",
+  "options": [
+   {
+    "id": "A",
+    "text": "spraying alcohol from the hub continuously in flight, as a matter of standard design, on the majority of installations, in every phase of operation"
+   },
+   {
+    "id": "B",
+    "text": "passing hot exhaust gas through hollow blades, regardless of altitude effects, by design and in all cases"
+   },
+   {
+    "id": "C",
+    "text": "heating elements on the blade leading edges (and spinner), energised in a timed cycle so ice is shed by centrifugal force and airflow"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Electric propeller de-icing."
+   }
+  ],
+  "explanation": {
+   "correct": "Electric heater mats heat sections of the blade in sequence; the softened ice layer is thrown off by centrifugal force.",
+   "whyOthersAreWrong": {
+    "A": "Alcohol systems exist but are fluid anti-icing, not electrical de-icing.",
+    "B": "Exhaust-heated blades are not the electrical de-icing method."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-139",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An autofeather system on a turboprop will drive the propeller blades towards the feathered position when",
+  "options": [
+   {
+    "id": "A",
+    "text": "a negative torque signal is sensed with the system armed and the power lever advanced beyond the take-off position"
+   },
+   {
+    "id": "B",
+    "text": "the propeller overspeeds beyond the normal governing range during cruise flight at altitude"
+   },
+   {
+    "id": "C",
+    "text": "the pilot selects the beta range with the power lever for ground manoeuvring and taxying"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Autofeather and negative torque sensing."
+   }
+  ],
+  "explanation": {
+   "correct": "Autofeather is armed for take-off; if the engine fails, the negative torque sensing signal drives the blades towards feather automatically, limiting drag and asymmetric yaw.",
+   "whyOthersAreWrong": {
+    "B": "Propeller overspeed is contained by the overspeed governor and fuel topping protection, not by the autofeather system.",
+    "C": "The beta range is a pilot-selected low-power and ground range controlled through the power lever; it does not command feathering."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-140",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Reverse pitch (beta range below flight fine pitch) is used",
+  "options": [
+   {
+    "id": "A",
+    "text": "in the cruise to increase propeller efficiency, as a matter of standard design, on the majority of installations"
+   },
+   {
+    "id": "B",
+    "text": "on the ground to produce reverse thrust for braking and manoeuvring, with blade angle controlled directly in the beta range"
+   },
+   {
+    "id": "C",
+    "text": "to feather the propeller automatically after shutdown, in every phase of operation, regardless of altitude effects"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Reverse pitch use."
+   }
+  ],
+  "explanation": {
+   "correct": "In beta/reverse, blade angle goes through zero to negative values giving reverse thrust for ground handling and short landings.",
+   "whyOthersAreWrong": {
+    "A": "Reverse pitch is a ground/low-speed function, not a cruise setting.",
+    "C": "Feathering is the coarse position, the opposite end of the range from reverse."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-141",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Propeller overspeed protection is provided because",
+  "options": [
+   {
+    "id": "A",
+    "text": "high rpm would make the propeller too quiet, by design and in all cases, as the normal fitted arrangement, under all approved conditions, with no exceptions in practice"
+   },
+   {
+    "id": "B",
+    "text": "the engine would otherwise produce too little noise for certification, in normal service use, on most types in service today"
+   },
+   {
+    "id": "C",
+    "text": "excessive rpm would overstress the blades and hub by centrifugal force; devices such as an overspeed governor (and feathering on failure) limit the speed"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Overspeed protection."
+   }
+  ],
+  "explanation": {
+   "correct": "Centrifugal loads rise with the square of rpm, so independent overspeed governing protects the propeller and engine.",
+   "whyOthersAreWrong": {
+    "A": "Noise reduction is not the reason for overspeed protection.",
+    "B": "The protection is structural, against centrifugal overstress."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-142",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A typical propeller construction for modern turboprops uses",
+  "options": [
+   {
+    "id": "A",
+    "text": "composite blades with a metal leading-edge erosion shield, mounted in a hub with pitch-change bearings"
+   },
+   {
+    "id": "B",
+    "text": "solid wooden blades glued together with no erosion protection, throughout the flight envelope"
+   },
+   {
+    "id": "C",
+    "text": "hollow rubber blades inflated with air, as a matter of standard design, on the majority of installations"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Propeller construction."
+   }
+  ],
+  "explanation": {
+   "correct": "Composite blades save weight and resist damage; the leading edge carries a metallic sheath against rain and debris erosion.",
+   "whyOthersAreWrong": {
+    "B": "Wooden blades belong to older light aircraft and still need erosion protection.",
+    "C": "Blades are structural composite/metal components, not inflatable rubber."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-143",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Propeller torque and the power it absorbs are related to engine power in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the propeller absorbs no engine power in normal operation, in every phase of operation, regardless of altitude effects"
+   },
+   {
+    "id": "B",
+    "text": "the propeller converts shaft torque at its rpm into thrust; torque reaction is also felt by the aircraft as a rolling tendency"
+   },
+   {
+    "id": "C",
+    "text": "torque only exists when the propeller is feathered, by design and in all cases, as the normal fitted arrangement"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Propeller torque."
+   }
+  ],
+  "explanation": {
+   "correct": "Power equals torque times rotational speed; the reaction to driving the propeller rolls the aircraft opposite to rotation.",
+   "whyOthersAreWrong": {
+    "A": "Absorbing engine power is the propeller's whole function.",
+    "C": "Torque is present whenever the propeller is driven, not only when feathered."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M14-144",
+  "examCode": "EASA-M14",
+  "topicPath": [
+   {
+    "code": "14.3",
+    "title": "Propeller Systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Propeller speed indication for the governing and synchrophasing systems is typically provided by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the pilot counting blade passages per minute, under all approved conditions, with no exceptions in practice, in normal service use"
+   },
+   {
+    "id": "B",
+    "text": "a pressure gauge in the pitch-change oil line, on most types in service today, at all normal power settings"
+   },
+   {
+    "id": "C",
+    "text": "a magnetic speed probe sensing passing targets on the propeller shaft or gearbox, feeding the electronic controller"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 14: Propulsion",
+    "topic": "14.3 Propeller Systems",
+    "locator": "Appendix I, 14.3",
+    "note": "Propeller speed sensing."
+   }
+  ],
+  "explanation": {
+   "correct": "Electronic propeller control relies on an accurate electrical speed signal from a phonic-wheel/magnetic pickup arrangement.",
+   "whyOthersAreWrong": {
+    "A": "Speed sensing is automatic and electrical, not manual counting.",
+    "B": "Oil pressure indicates actuation supply, not rotational speed."
+   }
+  },
+  "difficulty": 2,
+  "tags": [
+   "B2:2"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "EASA-M15-093",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the combustion section, only part of the compressor delivery air is used to burn the fuel directly; the remainder is used to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "drive the fuel pump by passing through a small air turbine inside the combustion casing"
+      },
+      {
+        "id": "B",
+        "text": "pressurise the fuel tanks so that fuel is forced toward the engine-driven pump inlet line"
+      },
+      {
+        "id": "C",
+        "text": "dilute and cool the gas to a temperature the turbine can accept, and to cool the liner walls"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustion air distribution: primary and secondary air."
+      }
+    ],
+    "explanation": {
+      "correct": "Roughly a quarter of the air supports combustion in the primary zone; the rest cools the liner (film/cooling air) and dilutes the gas to a uniform turbine entry temperature.",
+      "whyOthersAreWrong": {
+        "A": "Combustion air does not drive the fuel pump; pumps are shaft-driven from the gearbox.",
+        "B": "Tank pressurisation is not a function of combustor bypass air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-094",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The primary zone of a combustor must keep the local mixture:",
+    "options": [
+      {
+        "id": "A",
+        "text": "near stoichiometric at the flame front to sustain stable burning across the operating range"
+      },
+      {
+        "id": "B",
+        "text": "extremely weak at all times so that the flame temperature stays as low as possible"
+      },
+      {
+        "id": "C",
+        "text": "extremely rich at all times so that unburned fuel can burn later in the turbine stages"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustion section: primary zone."
+      }
+    ],
+    "explanation": {
+      "correct": "A near-stoichiometric primary zone gives a hot, stable flame anchored by recirculation; dilution downstream then brings the overall (weak) mixture temperature down.",
+      "whyOthersAreWrong": {
+        "B": "Too weak a primary mixture would blow out, especially at altitude or low power.",
+        "C": "A very rich primary would smoke, coke and waste fuel, and burning in the turbine is damaging, not intended."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-095",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A can-type combustion system consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a single annular liner wrapped around the shaft between compressor and turbine sections"
+      },
+      {
+        "id": "B",
+        "text": "individual flame tubes, each in its own casing, interconnected for flame propagation and pressure balance"
+      },
+      {
+        "id": "C",
+        "text": "a ring of fuel nozzles without any liner, burning directly inside the turbine inlet casing"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustor types: can (canular arrangement basics)."
+      }
+    ],
+    "explanation": {
+      "correct": "Can systems use separate cans linked by interconnectors so flame spreads at light-up and pressures equalise between cans.",
+      "whyOthersAreWrong": {
+        "A": "A single annular liner describes the annular combustor.",
+        "C": "A liner is always present to contain and shape the flame; nozzles never burn into a bare casing."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-096",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The advantage of an annular combustor over multiple cans is mainly:",
+    "options": [
+      {
+        "id": "A",
+        "text": "much easier removal of a single liner without disturbing the rest of the engine core"
+      },
+      {
+        "id": "B",
+        "text": "elimination of the need for igniters, since the ring flame lights itself at starting"
+      },
+      {
+        "id": "C",
+        "text": "shorter, lighter construction with lower pressure loss and more uniform outlet temperature"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustor types: annular advantages."
+      }
+    ],
+    "explanation": {
+      "correct": "The annular liner gives a compact, light combustor with a smooth temperature traverse — at the cost of harder development and whole-liner removal.",
+      "whyOthersAreWrong": {
+        "A": "Individual liner access is the can system's advantage, not the annular's.",
+        "B": "Annular combustors still need igniter plugs (usually two) to light the ring."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-097",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Fuel is introduced into the combustor through nozzles (burners) that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "atomise the fuel into a fine spray matched to the airflow pattern for rapid mixing and burning"
+      },
+      {
+        "id": "B",
+        "text": "pour a continuous stream of liquid fuel onto the liner wall so that it evaporates slowly"
+      },
+      {
+        "id": "C",
+        "text": "inject fuel only during starting, after which fuel enters through the igniter plug bodies"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Fuel nozzle function."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure-atomising or airblast nozzles create a fine, well-distributed spray in the primary zone so the fuel evaporates and burns within the short liner length.",
+      "whyOthersAreWrong": {
+        "B": "A liquid stream on the wall would coke, smoke and burn poorly; atomisation is essential.",
+        "C": "Fuel flows through the nozzles whenever the engine runs, not only during starting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-098",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A duplex fuel nozzle provides:",
+    "options": [
+      {
+        "id": "A",
+        "text": "two identical nozzles mounted side by side so that one can be removed in flight if the other one becomes blocked by contamination"
+      },
+      {
+        "id": "B",
+        "text": "two flow paths — a primary (pilot) flow for low delivery and a main flow that joins as pressure rises — giving good atomisation over the whole range"
+      },
+      {
+        "id": "C",
+        "text": "a doubled fuel flow at all settings so that the engine can reach twice its normal maximum take-off thrust rating on demand"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Duplex nozzle operation."
+      }
+    ],
+    "explanation": {
+      "correct": "At low flow the primary orifice alone gives high atomising pressure; a pressurising valve opens the main orifice as flow grows, keeping spray quality across the range.",
+      "whyOthersAreWrong": {
+        "A": "The two paths are inside one nozzle body and both are used in normal operation.",
+        "C": "Duplex nozzles meter the scheduled flow; they do not double the engine's rating."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-099",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Swirl vanes around the fuel nozzle in the combustor head serve to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "spin the fuel so fast that it ignites spontaneously without any igniter during engine starting"
+      },
+      {
+        "id": "B",
+        "text": "cool the nozzle tip by throwing the fuel outward against the liner wall before it can burn, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "C",
+        "text": "create a recirculation zone that anchors the flame and mixes fuel and air in the primary zone"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Swirler function in the combustor."
+      }
+    ],
+    "explanation": {
+      "correct": "The swirler's vortex breaks down into a toroidal recirculation that holds hot products against the incoming mixture — the flame-stabilising mechanism of the modern combustor.",
+      "whyOthersAreWrong": {
+        "A": "Swirl stabilises a lit flame; ignition still requires igniter plugs during starting.",
+        "B": "Fuel is directed into the recirculation zone to burn, not thrown unburned at the wall."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-100",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The combustor liner is cooled principally by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "air passing through holes and slots in the liner wall, forming a protective film and cooling the metal"
+      },
+      {
+        "id": "B",
+        "text": "fuel circulated through passages in the liner wall before going to the fuel nozzles for injection"
+      },
+      {
+        "id": "C",
+        "text": "oil sprayed onto the outside of the liner from the engine lubrication system scavenge lines"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Liner cooling methods."
+      }
+    ],
+    "explanation": {
+      "correct": "Cooling air admitted through machined rings, holes and splash-cooling features keeps liner metal temperature survivable beside a ~2000 K flame.",
+      "whyOthersAreWrong": {
+        "B": "Fuel does not cool the liner; on some engines fuel cools oil or accessories, not the combustor walls.",
+        "C": "Oil is confined to bearing chambers; it never sprays the combustor."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-101",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A 'hot spot' or poor temperature traverse at the turbine entry is most likely caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a slightly low oil pressure reading at the front bearing of the gas generator"
+      },
+      {
+        "id": "B",
+        "text": "a blocked, coked or damaged fuel nozzle distorting the local fuel distribution"
+      },
+      {
+        "id": "C",
+        "text": "wear of the compressor blade tips increasing the tip clearance of early stages"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustion faults: temperature traverse."
+      }
+    ],
+    "explanation": {
+      "correct": "Nozzle faults make one sector richer/hotter than the rest, overheating nozzle guide vanes and blades downstream — found by borescope and EGT spread checks.",
+      "whyOthersAreWrong": {
+        "A": "Oil pressure does not shape the combustor exit temperature pattern.",
+        "C": "Compressor wear reduces performance overall; it does not create a single hot sector."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-102",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Combustion pressure loss (typically a few percent of delivery pressure) occurs because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the combustor is deliberately designed to waste pressure so the turbine cannot overspeed at high power"
+      },
+      {
+        "id": "B",
+        "text": "fuel burning reduces the total volume of gas, so the pressure must fall across the combustion chamber"
+      },
+      {
+        "id": "C",
+        "text": "friction, turbulence and the fundamental loss of accelerating/heating the flow in the liner are unavoidable"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustor pressure loss."
+      }
+    ],
+    "explanation": {
+      "correct": "Dumping diffuser and liner losses plus the Rayleigh (heat-addition) loss cost a few percent of total pressure — accepted as the price of stable combustion.",
+      "whyOthersAreWrong": {
+        "A": "Pressure loss is a loss, not a protective design feature.",
+        "B": "Burning increases gas temperature and volume tendency; pressure falls due to losses, not volume shrinkage."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-103",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Igniter plugs are positioned in the combustor to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "produce a spark in or near the primary zone of (usually) two burners, from which flame spreads to the rest"
+      },
+      {
+        "id": "B",
+        "text": "heat the whole combustor continuously during flight so the flame can never be extinguished by rain"
+      },
+      {
+        "id": "C",
+        "text": "measure the flame temperature and send the signal to the EGT indicating system in the cockpit"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Igniter placement and duty."
+      }
+    ],
+    "explanation": {
+      "correct": "Igniters fire only for starting (and selected relight/continuous-ignition duties); flame propagation tubes or the annular space spread the flame from the lit burners.",
+      "whyOthersAreWrong": {
+        "B": "Continuous heating in flight is not an igniter duty; the flame is self-sustaining once lit.",
+        "C": "Flame temperature is not measured by igniters; EGT thermocouples sit downstream."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-104",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Flameout at altitude can result from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the combustor liner becoming too hot, which melts the flame before it can stabilise in the primary zone, whenever the engine is running at any permitted power setting"
+      },
+      {
+        "id": "B",
+        "text": "the mixture becoming too weak to sustain combustion at low pressure, especially with rapid throttle reduction or heavy rain ingestion"
+      },
+      {
+        "id": "C",
+        "text": "excessive fuel pressure forcing the flame to burn inside the fuel manifold instead of the combustion liner, under all normal operating conditions encountered in service"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustion stability limits."
+      }
+    ],
+    "explanation": {
+      "correct": "Low pressure/temperature and weak mixtures shrink the stability loop; a slam decel or water ingestion can push the flame beyond it.",
+      "whyOthersAreWrong": {
+        "A": "Liner heat does not 'melt' a flame; stability is a mixture/pressure/velocity balance.",
+        "C": "Fuel burns in the liner where air is present; manifold burning is not the flameout mechanism."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-105",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Coking of fuel nozzles is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "carbon dust from the combustor being sucked back into the fuel system against the normal fuel flow direction"
+      },
+      {
+        "id": "B",
+        "text": "oil leaking from the front bearing chamber along the shaft and into the fuel manifold connections"
+      },
+      {
+        "id": "C",
+        "text": "fuel breaking down in hot nozzle passages after shutdown heat soak, depositing carbon that distorts the spray"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Nozzle coking."
+      }
+    ],
+    "explanation": {
+      "correct": "Residual fuel in hot nozzles after shutdown cracks into carbon deposits; distorted sprays then cause hot streaks, hence nozzle cleaning/replacement schedules.",
+      "whyOthersAreWrong": {
+        "A": "Flow direction and filtration prevent combustor carbon from entering the fuel system.",
+        "B": "Oil and fuel systems are sealed apart; bearing oil does not reach the fuel manifold."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-106",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Rich blowout and weak blowout (extinction) define:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the fuel/air ratio limits of the combustor's stability loop at a given pressure and airflow"
+      },
+      {
+        "id": "B",
+        "text": "the two approved methods of shutting down an engine by cutting the fuel supply at the lever"
+      },
+      {
+        "id": "C",
+        "text": "the pressure limits of the fuel manifold before a nozzle pressurising valve begins to open"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustion stability loop."
+      }
+    ],
+    "explanation": {
+      "correct": "For each condition there is a band of fuel/air ratios that will keep burning; outside it — too rich or too weak — the flame extinguishes.",
+      "whyOthersAreWrong": {
+        "B": "Blowout is an extinction limit, not a shutdown method.",
+        "C": "Manifold pressures are hardware settings, not stability-loop definitions."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-107",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The dilution zone of the combustor has the task of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "burning the last of the fuel with extra oxygen so that no fuel remains unburned in the exhaust gas"
+      },
+      {
+        "id": "B",
+        "text": "mixing the remaining air into the hot gas to give an acceptably uniform temperature at turbine entry"
+      },
+      {
+        "id": "C",
+        "text": "cooling the outside of the combustor casing so that it can be handled during maintenance work"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Dilution zone function."
+      }
+    ],
+    "explanation": {
+      "correct": "Dilution holes admit the rest of the air to flatten the temperature profile, protecting the turbine from hot streaks and excessive mean temperature.",
+      "whyOthersAreWrong": {
+        "A": "Combustion should be essentially complete before dilution; the dilution zone's job is temperature shaping, not finishing the burning.",
+        "C": "Casing touch temperature is not a design purpose of the dilution zone."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-108",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A can-annular (canular) combustor combines:",
+    "options": [
+      {
+        "id": "A",
+        "text": "an annular liner with the fuel nozzles removed and replaced by a single rotating fuel slinger ring"
+      },
+      {
+        "id": "B",
+        "text": "two complete annular liners in series so the gas is heated twice before reaching the turbine entry"
+      },
+      {
+        "id": "C",
+        "text": "individual cans mounted inside a common annular casing, sharing its structural and air-supply advantages"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Can-annular arrangement."
+      }
+    ],
+    "explanation": {
+      "correct": "Can-annular keeps separate flame tubes (accessible, robust) inside one annular air casing — used on several well-known engines.",
+      "whyOthersAreWrong": {
+        "A": "The slinger ring belongs to small-engine combustors, not to the can-annular definition.",
+        "B": "There is one combustion stage; gas is heated once."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-109",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Smoke and carbon formation in the combustor are reduced by good design of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the primary zone air admission and fuel atomisation, avoiding local over-rich pockets"
+      },
+      {
+        "id": "B",
+        "text": "the turbine blade cooling passages, which burn off carbon as the gas passes through"
+      },
+      {
+        "id": "C",
+        "text": "the exhaust nozzle area, which determines how much smoke is visible from behind"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustion emissions: smoke formation."
+      }
+    ],
+    "explanation": {
+      "correct": "Local rich pockets pyrolyse fuel into soot; airblast atomisation and well-distributed primary air minimise them (modern rich-quench-lean designs develop this further).",
+      "whyOthersAreWrong": {
+        "B": "Turbine cooling passages do not burn off carbon.",
+        "C": "Nozzle area affects performance, not the formation of smoke in the flame."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-110",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "After a failed start with fuel introduced but no light-up, the engine must be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "started again immediately with extra igniter time so the pooled fuel can light the engine"
+      },
+      {
+        "id": "B",
+        "text": "motored over (dry cranked) to purge unburned fuel from the engine before another attempt"
+      },
+      {
+        "id": "C",
+        "text": "left for several hours until all the fuel has evaporated naturally from the exhaust system"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Wet start / purging procedure (combustion safety)."
+      }
+    ],
+    "explanation": {
+      "correct": "A dry crank blows pooled fuel out, preventing a hot start or an exhaust fire on the next attempt.",
+      "whyOthersAreWrong": {
+        "A": "Re-lighting into pooled fuel risks a violent hot start or tailpipe fire.",
+        "C": "Purging by cranking is immediate and positive; waiting hours is neither required nor as safe."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-111",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The overall fuel/air ratio at take-off in a modern combustor is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "exactly stoichiometric throughout the combustor, all of the air being used for burning the fuel"
+      },
+      {
+        "id": "B",
+        "text": "much richer than stoichiometric, the excess fuel being used as the main coolant for the turbine"
+      },
+      {
+        "id": "C",
+        "text": "much weaker than stoichiometric (around 45:1 to 60:1 by mass), with the primary zone locally near stoichiometric"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Overall versus primary-zone mixture strength."
+      }
+    ],
+    "explanation": {
+      "correct": "Only part of the air burns; overall ratios are very weak, which is how turbine entry temperature is held to material limits while the primary zone burns near stoichiometric for stability.",
+      "whyOthersAreWrong": {
+        "A": "If all the air burned stoichiometrically, gas temperature would far exceed turbine capability.",
+        "B": "Excess fuel is not used as turbine coolant; cooling is done with compressor air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-112",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.5",
+        "title": "Combustion Section"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Combustor drain valves are fitted to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "drain unburned fuel from the combustor/manifold after a failed start or shutdown, preventing pooled fuel and fires"
+      },
+      {
+        "id": "B",
+        "text": "drain water from the fuel tanks during the daily inspection of the powerplant installation area"
+      },
+      {
+        "id": "C",
+        "text": "release combustion pressure safely if the turbine entry temperature exceeds its limit in flight"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.5 Combustion Section",
+        "locator": "Appendix I, 15.5",
+        "note": "Combustor drains."
+      }
+    ],
+    "explanation": {
+      "correct": "Drains (often spring-loaded, closed by pressure when running) empty residual fuel overboard after wet starts and shutdowns.",
+      "whyOthersAreWrong": {
+        "B": "Tank water drains are airframe fuel-system items, not combustor drains.",
+        "C": "Drains do not act as pressure relief for overtemperature."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

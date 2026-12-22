@@ -1,0 +1,2550 @@
+[
+ {
+  "id": "EASA-M13-105",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Airband VHF communication between an aeroplane and a ground station is characteristically",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 to 30 MHz, using ground-wave propagation for long oceanic ranges"
+   },
+   {
+    "id": "B",
+    "text": "118 to 137 MHz, using amplitude modulation and line-of-sight propagation"
+   },
+   {
+    "id": "C",
+    "text": "300 to 3000 MHz, using satellite relay for all air-ground voice traffic, with no restriction on its use in normal service"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "VHF comm band and propagation."
+   }
+  ],
+  "explanation": {
+   "correct": "Airband VHF is 118–137 MHz (extended to 136.975), AM, essentially line-of-sight, which is why range depends on altitude.",
+   "whyOthersAreWrong": {
+    "A": "2–30 MHz is the HF band used for long-range communication.",
+    "C": "The UHF/SHF ranges are not the airband VHF voice allocation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-106",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "HF communication is retained on many transport aeroplanes because it",
+  "options": [
+   {
+    "id": "A",
+    "text": "provides long-range (beyond line-of-sight) communication using ionospheric reflection (skywave)"
+   },
+   {
+    "id": "B",
+    "text": "provides the highest-quality short-range communication for tower control at the departure aerodrome"
+   },
+   {
+    "id": "C",
+    "text": "is the only band in which the SELCAL decoder can receive its assigned four-tone code from the ground"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "HF long-range communication."
+   }
+  ],
+  "explanation": {
+   "correct": "HF skywave reflection from the ionosphere gives intercontinental range, complementing line-of-sight VHF on oceanic and remote routes.",
+   "whyOthersAreWrong": {
+    "B": "Short-range tower communication is a VHF function; HF quality is poorer and variable.",
+    "C": "SELCAL works on both HF and VHF ground stations; it is not HF-only."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-107",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "SELCAL allows a ground station to",
+  "options": [
+   {
+    "id": "A",
+    "text": "measure the distance to the aeroplane by timing the reply to a coded interrogation pulse train, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "send a printed weather report to the aeroplane's printer without any voice contact being made"
+   },
+   {
+    "id": "C",
+    "text": "alert a specific aeroplane with a coded tone signal so the crew need not continuously monitor a noisy HF frequency"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "SELCAL function."
+   }
+  ],
+  "explanation": {
+   "correct": "SELCAL decoders compare received tone pairs with the aircraft's assigned code and give a chime/light, allowing HF watch without continuous listening.",
+   "whyOthersAreWrong": {
+    "A": "Distance measurement by pulse timing is DME/transponder operation, not SELCAL.",
+    "B": "Printed data is an ACARS function, not SELCAL."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-108",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ACARS exchanges data between the aeroplane and the ground principally via",
+  "options": [
+   {
+    "id": "A",
+    "text": "digital data link messages over VHF (or HF/satcom), handled by a management/communications unit and displayed or printed for the crew"
+   },
+   {
+    "id": "B",
+    "text": "voice transmissions that the crew must read aloud and copy by hand onto the load sheet before departure from the gate"
+   },
+   {
+    "id": "C",
+    "text": "the secondary surveillance radar, which encodes messages into the transponder reply for the airline operations centre"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "ACARS datalink."
+   }
+  ],
+  "explanation": {
+   "correct": "ACARS is a digital datalink (VHF ground stations, HFDL or satcom) carrying OOOI reports, weather, clearances and free text between aircraft and airline/ATC systems.",
+   "whyOthersAreWrong": {
+    "B": "ACARS is digital; it is not a voice copying system.",
+    "C": "The transponder/SSR carries surveillance replies, not ACARS messages."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-109",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The cockpit voice recorder (CVR) is required to record",
+  "options": [
+   {
+    "id": "A",
+    "text": "the radar picture seen by the controller so that clearances can be verified after any incident has been reported"
+   },
+   {
+    "id": "B",
+    "text": "engine parameters only, for a period of 25 hours, in a recorder mounted in the tail cone of the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "cockpit audio from area and crew microphones (and relevant audio channels) on a crash-protected, looped medium"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "CVR content."
+   }
+  ],
+  "explanation": {
+   "correct": "The CVR captures cockpit sounds and communications (minimum 2 hours on modern standards) in a crash-survivable memory unit.",
+   "whyOthersAreWrong": {
+    "A": "Radar pictures are recorded at ATC facilities, not by the aircraft CVR.",
+    "B": "Engine and flight parameters are the FDR's content, not the CVR's."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-110",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An emergency locator transmitter (ELT) transmits on",
+  "options": [
+   {
+    "id": "A",
+    "text": "243 MHz only, as a voice channel monitored continuously by military rescue coordination centres, throughout all phases of flight"
+   },
+   {
+    "id": "B",
+    "text": "121.5 MHz and 406 MHz, the 406 MHz signal carrying a coded identification detectable by satellite"
+   },
+   {
+    "id": "C",
+    "text": "121.5 MHz only, as an unmodulated carrier that can be received only by overflying aeroplanes"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "ELT frequencies."
+   }
+  ],
+  "explanation": {
+   "correct": "Modern ELTs transmit a 406 MHz digital distress beacon (registered ID, satellite-detected by Cospas-Sarsat) plus a 121.5 MHz homing signal.",
+   "whyOthersAreWrong": {
+    "A": "243 MHz is the military distress frequency, not the sole ELT output.",
+    "C": "121.5 alone describes older ELTs; current ELTs add the 406 MHz satellite beacon."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-111",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A VOR ground station transmits a reference signal and a variable signal so that the airborne receiver can determine",
+  "options": [
+   {
+    "id": "A",
+    "text": "the slant distance to the station in nautical miles from the pulse timing"
+   },
+   {
+    "id": "B",
+    "text": "the height of the aeroplane above the station elevation in thousands of feet"
+   },
+   {
+    "id": "C",
+    "text": "the magnetic bearing of the aeroplane from the station (the radial)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "VOR bearing principle."
+   }
+  ],
+  "explanation": {
+   "correct": "VOR phase comparison (reference vs variable phase) gives the radial — the magnetic bearing from the station to the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Slant distance is measured by DME, not by VOR phase comparison.",
+    "B": "VOR gives no height information; altitude comes from the altimeter/air data system."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-112",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An ADF receiver indicates the",
+  "options": [
+   {
+    "id": "A",
+    "text": "magnetic bearing from the beacon, displayed directly without reference to the aeroplane's heading at any time, regardless of the configuration selected"
+   },
+   {
+    "id": "B",
+    "text": "relative bearing to a non-directional beacon (NDB), which the crew converts to magnetic bearing using the heading"
+   },
+   {
+    "id": "C",
+    "text": "distance to the beacon, derived from the strength of the received signal at the loop antenna"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "ADF indication."
+   }
+  ],
+  "explanation": {
+   "correct": "ADF points its needle at the station relative to the aircraft's nose; magnetic bearing = heading + relative bearing.",
+   "whyOthersAreWrong": {
+    "A": "ADF alone gives relative bearing; heading must be added to obtain a magnetic bearing.",
+    "C": "Signal strength does not give a usable distance in ADF; there is no ranging function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-113",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In an ILS, the localizer provides guidance in",
+  "options": [
+   {
+    "id": "A",
+    "text": "azimuth (lateral deviation from the extended runway centreline)"
+   },
+   {
+    "id": "B",
+    "text": "elevation (vertical deviation from the nominal glide path angle)"
+   },
+   {
+    "id": "C",
+    "text": "range (distance remaining to the runway threshold point)"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "ILS localizer function."
+   }
+  ],
+  "explanation": {
+   "correct": "The localizer's two-lobe (90/150 Hz) pattern gives left/right deviation from the centreline; the glideslope gives the vertical element.",
+   "whyOthersAreWrong": {
+    "B": "Elevation guidance is the glideslope's function.",
+    "C": "ILS gives no range; DME or markers supplement it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-114",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ILS glideslope guidance is generated by a UHF transmitter whose signals are received by the aeroplane at frequencies",
+  "options": [
+   {
+    "id": "A",
+    "text": "selected separately by the crew on a second tuning panel"
+   },
+   {
+    "id": "B",
+    "text": "paired automatically with the selected localizer frequency"
+   },
+   {
+    "id": "C",
+    "text": "in the VOR band, shared with the VOR navigation receivers"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Glideslope frequency pairing."
+   }
+  ],
+  "explanation": {
+   "correct": "Glideslope channels are paired with localizer channels in the published table, so tuning the localizer automatically tunes the glideslope receiver.",
+   "whyOthersAreWrong": {
+    "A": "There is no separate crew tuning for the glideslope; pairing is automatic.",
+    "C": "Glideslope is UHF (329–335 MHz), not in the VOR VHF band."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-115",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "DME determines distance by",
+  "options": [
+   {
+    "id": "A",
+    "text": "comparing the phase of two continuous tones transmitted by the ground station on a VHF carrier frequency"
+   },
+   {
+    "id": "B",
+    "text": "measuring the Doppler shift of the ground station signal as the aeroplane approaches or leaves the station, whenever the system is powered and operating"
+   },
+   {
+    "id": "C",
+    "text": "timing the round trip of interrogation/reply pulse pairs between the aeroplane and the ground transponder, giving slant range"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "DME ranging principle."
+   }
+  ],
+  "explanation": {
+   "correct": "DME is a pulse ranging system: elapsed time between interrogation and reply (minus the fixed ground delay) converts to slant distance.",
+   "whyOthersAreWrong": {
+    "A": "Phase comparison of tones is the VOR principle, not DME.",
+    "B": "Doppler shift is used by some systems (e.g. VOR/Doppler concepts and GNSS), not by DME ranging."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-116",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "GNSS position is determined by the receiver from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the measured pseudoranges to at least four satellites, solving for position and receiver clock error"
+   },
+   {
+    "id": "B",
+    "text": "the bearing of three ground beacons whose positions are stored in the navigation database memory, without any action being required from the crew"
+   },
+   {
+    "id": "C",
+    "text": "a single geostationary satellite that transmits the aeroplane's position computed on the ground"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "GNSS positioning principle."
+   }
+  ],
+  "explanation": {
+   "correct": "With four or more satellite ranges the receiver solves the three position coordinates plus its own clock bias; three satellites suffice only with an exact clock or altitude aiding.",
+   "whyOthersAreWrong": {
+    "B": "Ground beacon bearings describe conventional radio navigation, not GNSS.",
+    "C": "GNSS positions are computed in the receiver from satellite signals, not uplinked from one satellite."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-117",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "RAIM in a GNSS receiver is used to",
+  "options": [
+   {
+    "id": "A",
+    "text": "detect a faulty satellite signal by consistency checking of redundant satellite measurements, providing integrity monitoring"
+   },
+   {
+    "id": "B",
+    "text": "increase the number of satellites in the constellation by relaying signals from other navigation systems"
+   },
+   {
+    "id": "C",
+    "text": "convert satellite position into a format that can be printed on the cockpit printer for the crew's records, at any altitude within the aeroplane's operating envelope"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "RAIM function."
+   }
+  ],
+  "explanation": {
+   "correct": "Receiver autonomous integrity monitoring uses redundant ranges to detect (and with enough satellites, exclude) a failing satellite, alerting the crew when integrity is insufficient.",
+   "whyOthersAreWrong": {
+    "B": "RAIM does not change the constellation; it monitors the signals available.",
+    "C": "RAIM is an integrity function, not a printing or format conversion function."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-118",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An inertial reference system (IRS) determines position and attitude by",
+  "options": [
+   {
+    "id": "A",
+    "text": "receiving signals from ground stations and computing position by multilateration of the replies"
+   },
+   {
+    "id": "B",
+    "text": "integrating the outputs of accelerometers and laser gyros from a known initial position after alignment"
+   },
+   {
+    "id": "C",
+    "text": "measuring the Earth's magnetic field at three points and comparing it with a stored magnetic model"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "IRS principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Strapdown IRS senses acceleration and rotation with accelerometers and ring laser gyros and integrates them from the initialised position — it needs no external signals.",
+   "whyOthersAreWrong": {
+    "A": "Multilateration of ground signals is not an inertial technique.",
+    "C": "Magnetic field measurement is the compass/flux valve function, not inertial navigation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-119",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "During IRS alignment on the ground, the crew must enter (or the system must obtain)",
+  "options": [
+   {
+    "id": "A",
+    "text": "the destination fuel load, so the system can compute the take-off centre of gravity position"
+   },
+   {
+    "id": "B",
+    "text": "the local QNH, so the accelerometers can be corrected for the day's atmospheric pressure"
+   },
+   {
+    "id": "C",
+    "text": "the present position (latitude/longitude), so the system can initialise and compute true heading"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "IRS alignment inputs."
+   }
+  ],
+  "explanation": {
+   "correct": "Alignment levels the platform and gyro-compasses true north, but latitude/longitude must be initialised from a known source (crew entry, FMS or GPS) to start the navigation solution.",
+   "whyOthersAreWrong": {
+    "A": "Fuel load is a loading/FMS performance entry, not an IRS alignment input.",
+    "B": "QNH corrects the altimeter, not the inertial accelerometers."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-120",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The flight management system (FMS) computes the optimum vertical profile using, among other data",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin crew's meal service schedule and the number of passengers in each class"
+   },
+   {
+    "id": "B",
+    "text": "the transponder code assigned by ATC and the squawk ident status of the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "aircraft weight, cost index, winds and the performance database for the type"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "FMS vertical profile inputs."
+   }
+  ],
+  "explanation": {
+   "correct": "VNAV optimisation trades fuel against time via the cost index, using predicted weights, winds and stored performance data.",
+   "whyOthersAreWrong": {
+    "A": "Catering and passenger service data do not enter the vertical profile computation.",
+    "B": "The transponder code is a surveillance setting, irrelevant to FMS performance computation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-121",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A radio altimeter provides the crew with an indication of",
+  "options": [
+   {
+    "id": "A",
+    "text": "the height of the aeroplane above the terrain directly below it, by timing a reflected radio signal"
+   },
+   {
+    "id": "B",
+    "text": "the altitude of the aeroplane above mean sea level, corrected for the local pressure setting (QNH), as part of its normal operation in service"
+   },
+   {
+    "id": "C",
+    "text": "the distance to the runway threshold along the glideslope, using the localizer receiver output"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Radio altimeter measurement."
+   }
+  ],
+  "explanation": {
+   "correct": "The radio (radar) altimeter times its own reflected signal (FMCW or pulse) to give true height above the surface below, accurate at low altitude.",
+   "whyOthersAreWrong": {
+    "B": "Sea-level altitude from pressure is the barometric altimeter's output.",
+    "C": "Distance to threshold is not measured by the radio altimeter."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-122",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The airborne weather radar detects weather by",
+  "options": [
+   {
+    "id": "A",
+    "text": "receiving the natural radio emissions of lightning discharges and plotting them as storm positions on the display, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "transmitting pulses and displaying echoes from precipitation (water droplets), with intensity related to rainfall rate"
+   },
+   {
+    "id": "C",
+    "text": "measuring the temperature of clouds ahead with an infra-red sensor in the nose of the aeroplane"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Weather radar principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Weather radar is an active X-band pulse radar; echo strength from rain gives the green/yellow/red display levels, and modes such as turbulence and windshear use Doppler/ground-clutter processing.",
+   "whyOthersAreWrong": {
+    "A": "Lightning detection is a separate passive stormscope-type function, not weather radar operation.",
+    "C": "The radar uses reflected radio pulses, not infra-red temperature sensing."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-123",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An audio integrating system (audio control panels and remote electronics unit) allows each crew member to",
+  "options": [
+   {
+    "id": "A",
+    "text": "record all cockpit audio onto the flight data recorder for later analysis by the operator's safety department"
+   },
+   {
+    "id": "B",
+    "text": "select which receivers are heard, adjust their volumes, and select the transmitter for their microphone"
+   },
+   {
+    "id": "C",
+    "text": "change the frequencies of the navigation receivers from the audio panel without using the radio tuning panels"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Audio system function."
+   }
+  ],
+  "explanation": {
+   "correct": "The audio system is the crew's selection and mixing point for all comm receivers, interphone and PA, and routes mic audio to the selected transmitter.",
+   "whyOthersAreWrong": {
+    "A": "Cockpit audio is recorded by the CVR, not routed by the audio system to the FDR.",
+    "C": "Receiver frequency tuning is done on the radio tuning panels/FMS, not on the audio panel."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-124",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The service interphone system differs from the flight interphone in that it",
+  "options": [
+   {
+    "id": "A",
+    "text": "is reserved for communication between the two pilots at their stations during normal flight operations only"
+   },
+   {
+    "id": "B",
+    "text": "carries passenger address announcements from the flight deck to the cabin loudspeakers during the flight"
+   },
+   {
+    "id": "C",
+    "text": "connects ground crew and cabin/ground service stations around the aeroplane for maintenance and turnaround communication"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Service interphone."
+   }
+  ],
+  "explanation": {
+   "correct": "Service interphone links external and cabin service handsets (nose gear, cabin stations) for ground operations; flight interphone is the crew's own network.",
+   "whyOthersAreWrong": {
+    "A": "Pilot-to-pilot communication is the flight interphone, the opposite case.",
+    "B": "Passenger address is the PA system, not the service interphone."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-125",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A VHF comm transceiver that is described as '8.33 kHz capable' can",
+  "options": [
+   {
+    "id": "A",
+    "text": "select channels spaced 8.33 kHz apart in the parts of the band where that spacing is mandated"
+   },
+   {
+    "id": "B",
+    "text": "transmit with 8.33 kHz of deviation on a single 25 kHz channel for clearer audio quality"
+   },
+   {
+    "id": "C",
+    "text": "communicate with eight aircraft simultaneously on three different frequencies at the same time"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "8.33 kHz spacing."
+   }
+  ],
+  "explanation": {
+   "correct": "8.33 kHz channel spacing triples the number of assignable channels in congested airspace; radios must be able to tune and filter to that spacing where required.",
+   "whyOthersAreWrong": {
+    "B": "The figure is channel spacing, not transmitter deviation.",
+    "C": "It has nothing to do with simultaneous multi-aircraft communication."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-126",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The marker beacon receiver gives the crew",
+  "options": [
+   {
+    "id": "A",
+    "text": "a continuous readout of distance to the threshold from the moment the localizer is captured inbound, during both ground and flight operation"
+   },
+   {
+    "id": "B",
+    "text": "a warning whenever the aeroplane is more than one dot above the glideslope on the approach"
+   },
+   {
+    "id": "C",
+    "text": "an aural tone and a coloured light as the aeroplane passes over each ILS marker (outer, middle, inner)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Marker beacon indications."
+   }
+  ],
+  "explanation": {
+   "correct": "Markers are 75 MHz fan markers on the approach path; each has a distinct tone/modulation and lamp colour (blue outer, amber middle, white inner).",
+   "whyOthersAreWrong": {
+    "A": "Markers give fixed position points, not a continuous distance readout.",
+    "B": "Glideslope deviation is shown on the ILS display; the marker receiver does not warn about it."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-127",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "In a typical EFIS/FMS installation, the symbol generator/display management computer receives VOR/ILS deviation from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the VOR/ILS (MMR) receivers, via the aircraft data buses"
+   },
+   {
+    "id": "B",
+    "text": "the cockpit voice recorder, which stores the last received deviation values"
+   },
+   {
+    "id": "C",
+    "text": "the cabin system, which relays navigation data through the IFE server"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Navigation data distribution."
+   }
+  ],
+  "explanation": {
+   "correct": "Navigation receiver outputs are distributed on ARINC buses to the display system and flight control/FMS users.",
+   "whyOthersAreWrong": {
+    "B": "The CVR is a recording device and supplies no navigation data.",
+    "C": "Cabin/IFE systems do not relay flight-critical navigation deviations."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-128",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "HF voice quality varies with time of day and conditions mainly because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the HF antenna coupler can only be tuned once per day when the aeroplane is on the ground"
+   },
+   {
+    "id": "B",
+    "text": "ionospheric propagation changes, altering which frequencies are usable (frequency selection is critical)"
+   },
+   {
+    "id": "C",
+    "text": "the sun heats the HF antenna and detunes it whenever the aeroplane flies towards the equator"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "HF propagation variability."
+   }
+  ],
+  "explanation": {
+   "correct": "Skypath reflection height and absorption change with the ionosphere (day/night, solar activity), so the usable HF frequency band moves and crews select accordingly.",
+   "whyOthersAreWrong": {
+    "A": "The coupler retunes automatically on each transmission/frequency change, not once a day.",
+    "C": "Antenna heating by sunlight is not the cause of HF propagation variation."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-129",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The flight interphone 'hot mic' on some types means",
+  "options": [
+   {
+    "id": "A",
+    "text": "the microphone amplifier is heated to prevent condensation forming on the cockpit audio panel in flight"
+   },
+   {
+    "id": "B",
+    "text": "the crew microphones are live to the interphone without pressing a transmit switch, easing crew communication"
+   },
+   {
+    "id": "C",
+    "text": "the transmit function is locked on to the VHF transmitter so the frequency is kept clear for the aeroplane"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Hot mic interphone."
+   }
+  ],
+  "explanation": {
+   "correct": "Hot mic interphone keeps boom-mic audio open between crew stations (with oxygen-mask provisions), improving communication during high workload.",
+   "whyOthersAreWrong": {
+    "A": "It has nothing to do with heating the panel.",
+    "C": "Hot mic concerns the interphone, not locking a VHF transmitter on."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-130",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A multi-mode receiver (MMR) typically combines which functions in one LRU?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ILS localizer/glideslope and GPS (GNSS) landing/navigation functions"
+   },
+   {
+    "id": "B",
+    "text": "VHF voice communication and HF voice communication transceivers"
+   },
+   {
+    "id": "C",
+    "text": "Weather radar transmission and transponder interrogation replies, under every condition for which the system is certified"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "MMR functions."
+   }
+  ],
+  "explanation": {
+   "correct": "MMRs integrate ILS and GNSS (and on some types GLS) in a single unit feeding the display and guidance systems.",
+   "whyOthersAreWrong": {
+    "B": "Comm transceivers are separate LRUs, not part of the MMR.",
+    "C": "Radar and transponder are entirely separate systems from the MMR."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-131",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Static (precipitation static) noise interfering with HF and ADF reception is reduced by",
+  "options": [
+   {
+    "id": "A",
+    "text": "increasing transmitter power on the ground station until the noise is masked by the wanted signal"
+   },
+   {
+    "id": "B",
+    "text": "switching off the aircraft bonding straps so charge cannot reach the antennas from the structure"
+   },
+   {
+    "id": "C",
+    "text": "static dischargers and good bonding, which control the discharge of charge built up in flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "Precipitation static control."
+   }
+  ],
+  "explanation": {
+   "correct": "Controlled discharge through wicks prevents the corona discharges that generate broadband noise affecting sensitive receivers, especially HF and LF/ADF.",
+   "whyOthersAreWrong": {
+    "A": "Masking noise with power is not a design solution and does not remove the interference mechanism.",
+    "B": "Removing bonding would make discharge paths uncontrolled and noise worse."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-132",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(a)",
+    "title": "Communication/navigation — Fundamentals of communication and navigation systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The distance at which VHF communication is usable is limited mainly by",
+  "options": [
+   {
+    "id": "A",
+    "text": "line-of-sight (radio horizon), so range increases with the altitude of the aeroplane"
+   },
+   {
+    "id": "B",
+    "text": "the power of the ground transmitter alone, which can be raised to give any desired range"
+   },
+   {
+    "id": "C",
+    "text": "the number of channels stored in the radio's memory, which must cover the whole route"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(a) Communication/navigation — Fundamentals of communication and navigation systems",
+    "locator": "Appendix I, 13.4(a)",
+    "note": "VHF range limitation."
+   }
+  ],
+  "explanation": {
+   "correct": "VHF waves travel essentially straight; the horizon (about 1.23 x sqrt of height in feet, in NM) sets the range, so high altitude gives long VHF range.",
+   "whyOthersAreWrong": {
+    "B": "No practical power increase overcomes the curvature of the Earth for VHF.",
+    "C": "Channel memory has nothing to do with propagation range."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-133",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A Mode S transponder differs from a Mode A/C transponder in that Mode S",
+  "options": [
+   {
+    "id": "A",
+    "text": "transmits the aeroplane's position continuously without needing any interrogation from a ground radar station"
+   },
+   {
+    "id": "B",
+    "text": "operates without any connection to an altitude encoder or air data source for its replies to interrogations"
+   },
+   {
+    "id": "C",
+    "text": "supports selective interrogation of an individual aeroplane by its unique 24-bit address, and data link exchanges"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "Mode S features."
+   }
+  ],
+  "explanation": {
+   "correct": "Mode S adds a unique ICAO 24-bit address, selective (discrete) interrogation, reduced garbling and Mode S data link (including extended squitter for ADS-B).",
+   "whyOthersAreWrong": {
+    "A": "Mode S is still interrogation-based (plus squitters); it does not broadcast position continuously on its own except via ADS-B extended squitter.",
+    "B": "Mode S replies include encoded altitude from the air data/encoder source, like Mode C and more."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-134",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The transponder code 7500, 7600 and 7700 indicate respectively",
+  "options": [
+   {
+    "id": "A",
+    "text": "general emergency, unlawful interference, and radio failure"
+   },
+   {
+    "id": "B",
+    "text": "unlawful interference (hijack), radio failure, and general emergency"
+   },
+   {
+    "id": "C",
+    "text": "radio failure, general emergency, and unlawful interference"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "Special transponder codes."
+   }
+  ],
+  "explanation": {
+   "correct": "The special codes are 7500 hijack/unlawful interference, 7600 radio communication failure, 7700 emergency.",
+   "whyOthersAreWrong": {
+    "A": "7700 is the general emergency code; 7500 is unlawful interference.",
+    "C": "7600 is radio failure; the order given here is wrong."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-135",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ADS-B OUT transmits the aeroplane's position derived principally from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the DME distances to three ground stations, computed by the transponder itself in the avionics bay"
+   },
+   {
+    "id": "B",
+    "text": "the pilot's manual entry of latitude and longitude on the transponder control panel before departure, whether the aeroplane is on the ground or in flight"
+   },
+   {
+    "id": "C",
+    "text": "the GNSS (GPS) position, broadcast automatically for reception by ground stations and other aeroplanes"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "ADS-B position source."
+   }
+  ],
+  "explanation": {
+   "correct": "Automatic dependent surveillance-broadcast uses the aircraft's GNSS position (dependent = on the onboard navigation source) squittered via the Mode S transponder (1090ES) or UAT.",
+   "whyOthersAreWrong": {
+    "A": "DME multilateration is a ground surveillance technique, not the ADS-B position source.",
+    "B": "Position is automatic from GNSS; the crew does not type coordinates into the transponder panel."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-136",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "TCAS II provides the pilot with",
+  "options": [
+   {
+    "id": "A",
+    "text": "lateral steering commands to fly around conflicting traffic displayed on the weather radar"
+   },
+   {
+    "id": "B",
+    "text": "traffic advisories (TAs) and resolution advisories (RAs) with vertical manoeuvre commands"
+   },
+   {
+    "id": "C",
+    "text": "automatic autopilot manoeuvres that the pilot is forbidden to override in any circumstance"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS II advisories."
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS II computes closest approach and, when needed, issues an RA commanding climb or descent (sense and rate); the crew follows the RA over ATC instructions.",
+   "whyOthersAreWrong": {
+    "A": "TCAS II RAs are vertical only; it gives no lateral steering.",
+    "C": "The crew flies the RA manually (autopilot disconnected per procedure); TCAS does not fly the manoeuvre itself."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-137",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "TCAS determines the range of intruder aeroplanes by",
+  "options": [
+   {
+    "id": "A",
+    "text": "timing the transponder interrogation/reply exchange, and bearing approximately from its directional antenna"
+   },
+   {
+    "id": "B",
+    "text": "measuring the strength of the intruder's navigation lights as seen by a sensor in the nose"
+   },
+   {
+    "id": "C",
+    "text": "receiving the intruder's DME interrogations and computing the distance from their pulse spacing, in accordance with its normal design function"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS ranging."
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS is an active interrogator like a airborne SSR: range from reply timing, altitude from the intruder's Mode C/S reply, bearing roughly from the directional antenna.",
+   "whyOthersAreWrong": {
+    "B": "Light intensity is not a ranging method used by TCAS.",
+    "C": "TCAS interrogates transponders; it does not range on DME pulses."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-138",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "When both aeroplanes in an encounter are TCAS II equipped, the resolution advisories are",
+  "options": [
+   {
+    "id": "A",
+    "text": "both always 'climb', because climb advisories have priority in the TCAS logic for all encounters"
+   },
+   {
+    "id": "B",
+    "text": "coordinated between the two aeroplanes via the Mode S data link so that complementary senses are chosen"
+   },
+   {
+    "id": "C",
+    "text": "displayed only to the aeroplane with the lower altitude, the other receiving no advisory at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS RA coordination."
+   }
+  ],
+  "explanation": {
+   "correct": "Mode S air-air coordination ensures one aircraft is told to climb and the other to descend (or compatible senses), preventing both choosing the same sense.",
+   "whyOthersAreWrong": {
+    "A": "Uncoordinated identical climb commands could keep the conflict; coordination exists precisely to avoid that.",
+    "C": "Both aircraft receive advisories appropriate to the coordinated solution."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-139",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A TCAS resolution advisory is inhibited at low altitude (for example 'descend' RAs and all RAs very close to the ground) because",
+  "options": [
+   {
+    "id": "A",
+    "text": "the transponder cannot reply to TCAS interrogations when the landing gear is extended for landing, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "the crew is not permitted to look at the TCAS display during the final approach phase of flight"
+   },
+   {
+    "id": "C",
+    "text": "the manoeuvre could endanger the aeroplane near the ground; below a set radio height all RAs are inhibited and only TAs are given"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS RA inhibition."
+   }
+  ],
+  "explanation": {
+   "correct": "Inhibit logic protects against manoeuvring into the ground: descend RAs are inhibited below about 1100 ft and all RAs below about 500 ft radio altitude (values type-dependent).",
+   "whyOthersAreWrong": {
+    "A": "Transponder operation is not affected by gear position in this way.",
+    "B": "The crew does monitor TCAS on approach; the inhibition is in the advisory logic, not in looking at the display."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-140",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "EGPWS adds to the basic GPWS functions by using",
+  "options": [
+   {
+    "id": "A",
+    "text": "a worldwide terrain database and the aeroplane's position to give predictive terrain alerts"
+   },
+   {
+    "id": "B",
+    "text": "the cabin altitude signal to warn of excessive rates of descent towards the ground in the landing configuration"
+   },
+   {
+    "id": "C",
+    "text": "a camera in the nose that shows the crew a picture of the terrain ahead in poor visibility conditions"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "EGPWS predictive function."
+   }
+  ],
+  "explanation": {
+   "correct": "Enhanced GPWS looks ahead using GPS position and a terrain/obstacle database, warning before impact rather than only reacting to closure rate like classic GPWS modes.",
+   "whyOthersAreWrong": {
+    "B": "Cabin altitude is not an EGPWS input; classic modes use radio altitude, gear/flap and glideslope signals.",
+    "C": "EGPWS is database/sensor based; it does not use a nose camera picture."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-141",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Classic GPWS Mode 1 warns of",
+  "options": [
+   {
+    "id": "A",
+    "text": "excessive rate of descent with the alert 'SINK RATE' (and 'PULL UP' at higher severity)"
+   },
+   {
+    "id": "B",
+    "text": "excessive closure rate with terrain when the gear is retracted at high altitude"
+   },
+   {
+    "id": "C",
+    "text": "deviation below the glideslope when the aeroplane is in the landing configuration, independently of any selection made by the crew"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "GPWS Mode 1."
+   }
+  ],
+  "explanation": {
+   "correct": "Mode 1 is excessive descent rate versus radio altitude: 'SINK RATE', escalating to 'PULL UP'.",
+   "whyOthersAreWrong": {
+    "B": "Excessive terrain closure rate is Mode 2.",
+    "C": "Below-glideslope deviation is Mode 5."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-142",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "GPWS Mode 4 warns when",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aeroplane climbs too slowly after take-off with the gear still in transit to the retracted position, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane is in an unsafe terrain clearance condition with gear and/or flaps not in the landing configuration at low height/speed"
+   },
+   {
+    "id": "C",
+    "text": "the descent rate exceeds the limit for the current radio altitude with the gear down and locked"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "GPWS Mode 4."
+   }
+  ],
+  "explanation": {
+   "correct": "Mode 4 ('TOO LOW, GEAR/FLAPS') covers low terrain clearance without the landing configuration; sub-modes vary with speed and configuration.",
+   "whyOthersAreWrong": {
+    "A": "Insufficient climb after take-off (loss of altitude) is Mode 3.",
+    "C": "Excessive descent rate is Mode 1, regardless of the gear description given here."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-143",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The purpose of the GPWS glideslope mode (Mode 5) is to alert the crew to",
+  "options": [
+   {
+    "id": "A",
+    "text": "excessive bank angle close to the ground ('BANK ANGLE')"
+   },
+   {
+    "id": "B",
+    "text": "the minimum decision altitude using a recorded voice call ('MINIMUMS')"
+   },
+   {
+    "id": "C",
+    "text": "deviation significantly below the ILS glideslope ('GLIDESLOPE')"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "GPWS Mode 5."
+   }
+  ],
+  "explanation": {
+   "correct": "Mode 5 monitors glideslope deviation below the beam at low radio height, giving soft then hard 'GLIDESLOPE' alerts.",
+   "whyOthersAreWrong": {
+    "A": "Excessive bank angle alert is Mode 6 (on types so equipped).",
+    "B": "Minimums callout is a radio-altimeter based callout (Mode 6 family), not Mode 5."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-144",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Secondary surveillance radar (SSR) differs from primary radar in that SSR",
+  "options": [
+   {
+    "id": "A",
+    "text": "paints returns from the aeroplane's skin without any cooperation from equipment on board the aeroplane"
+   },
+   {
+    "id": "B",
+    "text": "can only be used by the military, because civilian aeroplanes do not carry the required reply equipment"
+   },
+   {
+    "id": "C",
+    "text": "relies on the aeroplane's transponder replying to interrogations, giving identity and altitude as well as position"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "SSR versus primary radar."
+   }
+  ],
+  "explanation": {
+   "correct": "SSR is cooperative: the ground interrogator triggers coded replies carrying the Mode A code and Mode C altitude; primary radar works from skin echoes alone.",
+   "whyOthersAreWrong": {
+    "A": "Skin-paint returns describe primary radar, the system SSR complements.",
+    "B": "SSR is the standard civil surveillance system used worldwide."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-145",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Mode C altitude reporting is derived from",
+  "options": [
+   {
+    "id": "A",
+    "text": "the aeroplane's pressure altitude (referenced to 1013.25 hPa), encoded by the air data system/encoder for the transponder reply"
+   },
+   {
+    "id": "B",
+    "text": "the GPS altitude computed by the GNSS receiver and converted by the transponder into flight levels"
+   },
+   {
+    "id": "C",
+    "text": "the radio altitude measured over the terrain below, transmitted whenever the aeroplane is below 2500 ft, with no restriction on its use in normal service"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "Mode C altitude source."
+   }
+  ],
+  "explanation": {
+   "correct": "Mode C encodes flight-level (standard pressure) altitude so ATC systems can apply their own corrections; it comes from the air data/altimetry source.",
+   "whyOthersAreWrong": {
+    "B": "Mode C is barometric, not GNSS-derived.",
+    "C": "Radio altitude is height above terrain and is not the Mode C source."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-146",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A transponder's 'IDENT' (SPI) function causes",
+  "options": [
+   {
+    "id": "A",
+    "text": "the transponder code to change automatically to 7700 so the controller notices the aeroplane on the radar screen, in all normal operating conditions"
+   },
+   {
+    "id": "B",
+    "text": "a special position identification pulse to be added to the replies for a period, so the controller can positively identify the return"
+   },
+   {
+    "id": "C",
+    "text": "the aeroplane's registration to be transmitted in Morse code on the ATC voice frequency in use at the time"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "Transponder IDENT."
+   }
+  ],
+  "explanation": {
+   "correct": "Pressing IDENT adds the SPI pulse to Mode A replies for about 20 seconds, making that return bloom/highlight on the controller's display.",
+   "whyOthersAreWrong": {
+    "A": "IDENT does not change the squawk code.",
+    "C": "No Morse transmission on the voice frequency is involved."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-147",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Multilateration (MLAT) determines an aeroplane's position by",
+  "options": [
+   {
+    "id": "A",
+    "text": "measuring the bearing of the aeroplane from a single rotating radar antenna at a known rotation speed"
+   },
+   {
+    "id": "B",
+    "text": "comparing the arrival times of its transponder signals at several ground receivers (time difference of arrival)"
+   },
+   {
+    "id": "C",
+    "text": "asking the aeroplane by data link to report its GPS position at regular intervals on the voice frequency, throughout all phases of flight"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "Multilateration principle."
+   }
+  ],
+  "explanation": {
+   "correct": "MLAT uses the time difference of arrival of the same squitter/reply at multiple sensors to hyperbolically fix the position, without needing a rotating radar.",
+   "whyOthersAreWrong": {
+    "A": "A single bearing from one antenna gives a line of position, not an MLAT fix.",
+    "C": "Position reporting by data link describes ADS-B/CPDLC-type functions, not multilateration."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-148",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ACAS is the ICAO term for the airborne collision avoidance system whose implementation in common use is",
+  "options": [
+   {
+    "id": "A",
+    "text": "EGPWS"
+   },
+   {
+    "id": "B",
+    "text": "the weather radar in turbulence mode"
+   },
+   {
+    "id": "C",
+    "text": "TCAS II"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "ACAS / TCAS II."
+   }
+  ],
+  "explanation": {
+   "correct": "ICAO calls the collision avoidance concept ACAS; TCAS II is the widely mandated implementation providing TAs and vertical RAs.",
+   "whyOthersAreWrong": {
+    "A": "EGPWS is a terrain awareness system (TAWS), not ACAS.",
+    "B": "Weather radar turbulence mode is a weather function, not collision avoidance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-149",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "TAWS is the generic term covering systems such as EGPWS, whose function is to",
+  "options": [
+   {
+    "id": "A",
+    "text": "alert the crew to hazardous terrain proximity and reduce controlled flight into terrain (CFIT) risk"
+   },
+   {
+    "id": "B",
+    "text": "warn the crew of other traffic in the vicinity and command avoiding manoeuvres in the vertical plane"
+   },
+   {
+    "id": "C",
+    "text": "provide the autopilot with terrain-following commands for low-level military operations in wart aircraft"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TAWS function."
+   }
+  ],
+  "explanation": {
+   "correct": "TAWS (terrain awareness and warning system) is the class name for GPWS/EGPWS-type functions against CFIT.",
+   "whyOthersAreWrong": {
+    "B": "Traffic alerting and RAs are the TCAS/ACAS function.",
+    "C": "TAWS warns the crew; it does not fly terrain-following autopilot profiles."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-150",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A TCAS traffic advisory (TA) tells the crew that",
+  "options": [
+   {
+    "id": "A",
+    "text": "they must climb immediately at the rate shown on the vertical speed indicator next to the TCAS display"
+   },
+   {
+    "id": "B",
+    "text": "the intruder has been coordinated with ATC and no further action will ever be required in this encounter, regardless of the configuration selected"
+   },
+   {
+    "id": "C",
+    "text": "an intruder may become a threat, typically with an aural 'TRAFFIC, TRAFFIC' and a display of the intruder, but no manoeuvre command"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS traffic advisory."
+   }
+  ],
+  "explanation": {
+   "correct": "A TA is a caution: it directs the crew's attention and prepares them for a possible RA, which is the stage that carries a manoeuvre command.",
+   "whyOthersAreWrong": {
+    "A": "Manoeuvre commands belong to the RA, not the TA.",
+    "B": "A TA can escalate to an RA; it is not a guarantee of no further action."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-151",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The vertical speed display during a TCAS RA shows",
+  "options": [
+   {
+    "id": "A",
+    "text": "red and green regions (or a commanded rate) indicating the vertical speed to avoid and the vertical speed to achieve"
+   },
+   {
+    "id": "B",
+    "text": "the intruder's vertical speed only, so the crew can guess which way to manoeuvre the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "the cabin vertical speed, so the crew can check the pressurisation during the avoiding manoeuvre, whenever the system is powered and operating"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS RA display."
+   }
+  ],
+  "explanation": {
+   "correct": "RA presentation marks the forbidden (red) and required (green) vertical speed ranges on the VSI/attitude display; the crew manoeuvres into the green.",
+   "whyOthersAreWrong": {
+    "B": "The display presents the own-aircraft command, not merely the intruder's rate.",
+    "C": "Cabin rate is a pressurisation parameter, unrelated to RA guidance."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-152",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "If ATC gives an instruction that conflicts with a TCAS resolution advisory, the crew should",
+  "options": [
+   {
+    "id": "A",
+    "text": "follow the ATC instruction, because ATC always has priority over airborne systems"
+   },
+   {
+    "id": "B",
+    "text": "follow the RA, and report the RA to ATC as soon as practicable ('TCAS RA')"
+   },
+   {
+    "id": "C",
+    "text": "level off and wait for a second ATC instruction before manoeuvring the aeroplane"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "RA versus ATC instruction."
+   }
+  ],
+  "explanation": {
+   "correct": "RAs are followed in preference to ATC instructions because TCAS sees the immediate collision geometry; the deviation is reported to ATC.",
+   "whyOthersAreWrong": {
+    "A": "ATC instructions are based on surveillance and clearances; in a conflict the RA takes precedence.",
+    "C": "Delaying to wait for another instruction wastes the short time available in an RA encounter."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-153",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "An intruder aeroplane that has no operating transponder will",
+  "options": [
+   {
+    "id": "A",
+    "text": "be detected by TCAS from its primary radar return relayed from the ground"
+   },
+   {
+    "id": "B",
+    "text": "not be detected by TCAS, because TCAS depends on transponder replies"
+   },
+   {
+    "id": "C",
+    "text": "still generate resolution advisories, because TCAS also uses its own primary radar"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "TCAS dependence on transponders."
+   }
+  ],
+  "explanation": {
+   "correct": "TCAS is a cooperative system: without a transponder reply there is no range, altitude or bearing, so no TA/RA can be generated.",
+   "whyOthersAreWrong": {
+    "A": "TCAS has no ground radar relay input for traffic detection.",
+    "C": "TCAS has no primary radar of its own; the weather radar is not used for TCAS detection."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-154",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "GPWS/EGPWS warnings (as opposed to cautions) such as 'PULL UP' require",
+  "options": [
+   {
+    "id": "A",
+    "text": "an immediate, decisive escape manoeuvre by the crew, without waiting for ATC clearance"
+   },
+   {
+    "id": "B",
+    "text": "the crew to first obtain ATC permission before changing the flight path of the aeroplane"
+   },
+   {
+    "id": "C",
+    "text": "only a note in the technical log after landing, because the warnings are advisory in nature"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "GPWS warning response."
+   }
+  ],
+  "explanation": {
+   "correct": "GPWS warnings indicate imminent terrain danger; the standard response is an immediate maximum-performance pull-up/escape manoeuvre.",
+   "whyOthersAreWrong": {
+    "B": "Waiting for clearance defeats the purpose of a last-resort warning system.",
+    "C": "Warnings demand immediate action in flight, not paperwork after landing."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-155",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The wind shear detection of EGPWS/reactive systems is based mainly on",
+  "options": [
+   {
+    "id": "A",
+    "text": "the crew reporting a sudden change of airspeed on the approach to the tower controller, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "the transponder's ground speed reply being compared with the tower's wind readout"
+   },
+   {
+    "id": "C",
+    "text": "comparing air data and inertial data to detect the energy change caused by a shear (with predictive systems using weather radar Doppler)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "Windshear detection principle."
+   }
+  ],
+  "explanation": {
+   "correct": "Reactive windshear compares inertial acceleration with air-mass movement (airspeed change) to detect the shear; predictive systems look ahead with radar Doppler measurement.",
+   "whyOthersAreWrong": {
+    "A": "Crew reports are operational information, not the system detection method.",
+    "B": "Transponder replies do not provide a windshear detection comparison of this kind."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-156",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.4(b)",
+    "title": "Communication/navigation — Fundamentals of aircraft surveillance systems"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "ADS-B IN, where fitted, allows an aeroplane to",
+  "options": [
+   {
+    "id": "A",
+    "text": "receive and display traffic (and in some installations weather/uplink) information broadcast by other aeroplanes and ground stations"
+   },
+   {
+    "id": "B",
+    "text": "transmit its radar picture to ATC so the controller can see the same weather as the flight crew in the cockpit, as part of its normal operation in service"
+   },
+   {
+    "id": "C",
+    "text": "replace the transponder entirely, because ADS-B IN aeroplanes no longer need to reply to radar interrogations"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.4(b) Communication/navigation — Fundamentals of aircraft surveillance systems",
+    "locator": "Appendix I, 13.4(b)",
+    "note": "ADS-B IN function."
+   }
+  ],
+  "explanation": {
+   "correct": "ADS-B IN is the receive side: cockpit display of traffic information (CDTI) and services such as TIS-B/FIS-B where provided.",
+   "whyOthersAreWrong": {
+    "B": "The weather radar picture is not transmitted to ATC by ADS-B IN (an OUT/receive distinction).",
+    "C": "ADS-B does not remove the transponder requirement; ADS-B OUT is normally transmitted by the Mode S transponder itself."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]

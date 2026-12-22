@@ -1,0 +1,982 @@
+[
+ {
+  "id": "EASA-M13-553",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Crew oxygen on transport aeroplanes is stored as",
+  "options": [
+   {
+    "id": "A",
+    "text": "liquid oxygen in an insulated converter vessel behind the flight deck"
+   },
+   {
+    "id": "B",
+    "text": "high-pressure gas in cylinders (typically about 1850 psi when full), reduced by a regulator for delivery to the crew masks"
+   },
+   {
+    "id": "C",
+    "text": "oxygen generated continuously by an on-board oxygen generating system (OBOGS) on all types, whenever the system is powered and operating"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Crew oxygen storage."
+   }
+  ],
+  "explanation": {
+   "correct": "Gaseous high-pressure storage is the transport standard (some military types use LOX or OBOGS); cylinder pressure is the quantity check.",
+   "whyOthersAreWrong": {
+    "A": "Liquid oxygen converters are a military/older-type solution, not the transport standard.",
+    "C": "OBOGS is a military fighter solution, not standard on civil transports."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-554",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The crew oxygen cylinder pressure indication allows the crew/engineer to",
+  "options": [
+   {
+    "id": "A",
+    "text": "determine the oxygen quantity available (pressure corrected for temperature against the chart/minimum table) and meet the dispatch minimum for the crew and flight profile"
+   },
+   {
+    "id": "B",
+    "text": "measure the oxygen pressure being delivered to a passenger mask during a decompression, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "C",
+    "text": "check the purity of the oxygen in the cylinder before every flight departure"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Oxygen quantity check."
+   }
+  ],
+  "explanation": {
+   "correct": "Cylinder pressure (with temperature correction) is the quantity measure; minimum dispatch pressures are tabulated by crew number and route profile.",
+   "whyOthersAreWrong": {
+    "B": "Passenger masks are fed by their own system (chemical or gaseous cabin system), not by the crew cylinder delivery pressure.",
+    "C": "Purity is a filling-station quality matter, not measured by the cockpit gauge."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-555",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A crew oxygen mask in the '100%' position supplies",
+  "options": [
+   {
+    "id": "A",
+    "text": "oxygen at 100 psi pressure continuously, whether the wearer is breathing or not, as part of its normal operation in service, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "B",
+    "text": "100% of the mask's flow to the smoke goggles only, with nothing to breathe"
+   },
+   {
+    "id": "C",
+    "text": "100% oxygen (undiluted) at ambient (demand) pressure, while the NORMAL position supplies air/oxygen mixture on demand according to cabin altitude"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Crew mask 100% selection."
+   }
+  ],
+  "explanation": {
+   "correct": "Diluter-demand masks mix cabin air with oxygen in NORMAL (saving oxygen and matching physiological need) and give pure oxygen at 100% for smoke/fume or decompression cases; EMERGENCY gives pressure breathing.",
+   "whyOthersAreWrong": {
+    "A": "Demand masks supply on inhalation; 100% refers to concentration, not to a 100 psi continuous flow.",
+    "B": "The 100% selection concerns the breathing gas, not the goggles."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-556",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The EMERGENCY selection on a crew oxygen mask regulator provides",
+  "options": [
+   {
+    "id": "A",
+    "text": "pressure breathing (oxygen delivered under positive pressure), used at very high cabin altitudes or to clear smoke from the mask/goggles"
+   },
+   {
+    "id": "B",
+    "text": "a louder microphone signal so the crew can communicate during the emergency, during both ground and flight operation, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "an automatic distress call transmitted on 121.5 MHz when selected"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Mask emergency pressure breathing."
+   }
+  ],
+  "explanation": {
+   "correct": "Positive-pressure delivery forces oxygen into the lungs where ambient pressure is too low for normal breathing and purges smoke leakage into the mask.",
+   "whyOthersAreWrong": {
+    "B": "The selection is pneumatic, not an audio gain control.",
+    "C": "No radio transmission is triggered by the mask regulator."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-557",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Passenger oxygen on most jet transports is provided by",
+  "options": [
+   {
+    "id": "A",
+    "text": "the crew oxygen cylinders, shared between cockpit and cabin through the distribution manifold, whether the aeroplane is on the ground or in flight, in accordance with its normal design function"
+   },
+   {
+    "id": "B",
+    "text": "oxygen bottles under each passenger seat that the passenger opens by hand"
+   },
+   {
+    "id": "C",
+    "text": "chemical oxygen generators in the passenger service units (or a gaseous cabin system on some types), giving a fixed duration of oxygen to all masks"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Passenger oxygen source."
+   }
+  ],
+  "explanation": {
+   "correct": "PSU generators (about 12–22 minutes depending on type/profile) cover the emergency descent to a breathable altitude; some types use a gaseous cabin distribution instead.",
+   "whyOthersAreWrong": {
+    "A": "Crew and passenger systems are separate, so a cabin event cannot consume the crew's protected supply.",
+    "B": "No hand-opened bottles exist under the seats."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-558",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Once a chemical passenger oxygen generator is activated, it",
+  "options": [
+   {
+    "id": "A",
+    "text": "can be turned off by pushing the mask back into its container and closing the door, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "runs for its full rated duration and cannot be stopped, becoming hot; a used generator must be replaced and the activation recorded"
+   },
+   {
+    "id": "C",
+    "text": "stops automatically when the aeroplane descends below 10,000 ft cabin altitude"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Fired generator behaviour."
+   }
+  ],
+  "explanation": {
+   "correct": "The chlorate candle burns to completion; after any deployment (even partial mask drop with some generators fired) the units are replaced per the AMM.",
+   "whyOthersAreWrong": {
+    "A": "Re-stowing a mask does not stop a fired generator.",
+    "C": "The reaction is self-sustaining and independent of cabin altitude once started."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-559",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Passenger masks are deployed electrically/by pressure switch automatically, but each mask only starts its generator when",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin crew enters the deployment code on the cabin panel after the descent, independently of any selection made by the crew"
+   },
+   {
+    "id": "B",
+    "text": "the aeroplane has been below 10,000 ft for more than two minutes continuously"
+   },
+   {
+    "id": "C",
+    "text": "the wearer pulls the mask down (lanyard/pin release), so generators of unused masks in an empty row section may not all fire"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Generator firing by mask pull."
+   }
+  ],
+  "explanation": {
+   "correct": "Mask presentation drops the masks; pulling one releases its firing pin — which is why post-event maintenance checks which generators actually fired.",
+   "whyOthersAreWrong": {
+    "A": "No cabin panel code is part of generator firing.",
+    "B": "Firing is by the mechanical pull, not by an altitude timer."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-560",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The flight crew oxygen masks must be immediately available, which is why they are",
+  "options": [
+   {
+    "id": "A",
+    "text": "kept in a sealed container in the cargo hold, to be fetched when needed, for as long as the aeroplane remains in that condition, with no restriction on its use in normal service"
+   },
+   {
+    "id": "B",
+    "text": "stowed in quick-donning boxes beside each pilot, donnable with one hand within about 5 seconds, with the mask microphone taking over communications"
+   },
+   {
+    "id": "C",
+    "text": "the same masks as the passengers use, stored above the pilots' seats"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Quick-donning crew masks."
+   }
+  ],
+  "explanation": {
+   "correct": "Quick-donning crew masks (with harness/inflatable head harness on many types) are a certification requirement for rapid decompression protection.",
+   "whyOthersAreWrong": {
+    "A": "Crew masks are at the crew stations, not in the hold.",
+    "C": "Crew masks are diluter-demand regulator masks, entirely different from passenger continuous-flow masks."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-561",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Oxygen system safety during maintenance requires that",
+  "options": [
+   {
+    "id": "A",
+    "text": "no oil, grease or incompatible materials come near oxygen components (fire/explosion risk), tools and hands are clean, and lines are capped against contamination"
+   },
+   {
+    "id": "B",
+    "text": "the system be filled with nitrogen first to clean it before every oxygen refill, in all normal operating conditions, throughout all phases of flight, regardless of the configuration selected"
+   },
+   {
+    "id": "C",
+    "text": "all oxygen work be done with the aeroplane in the hangar with the doors closed"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Oxygen maintenance safety."
+   }
+  ],
+  "explanation": {
+   "correct": "Oil/grease in contact with high-pressure oxygen can ignite spontaneously; oxygen-clean standards govern components, tools and servicing.",
+   "whyOthersAreWrong": {
+    "B": "Nitrogen purging is not a routine pre-fill requirement of this kind.",
+    "C": "The location (hangar or line) is not the safety criterion; cleanliness and correct procedure are."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-562",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A cylinder that has been hydrostatically tested is identified by",
+  "options": [
+   {
+    "id": "A",
+    "text": "a green band painted around the cylinder that is renewed at every refill, whenever the system is powered and operating, without any action being required from the crew"
+   },
+   {
+    "id": "B",
+    "text": "the test date stamped/marked on the cylinder, with defined retest intervals; an out-of-test cylinder must not be refilled or used"
+   },
+   {
+    "id": "C",
+    "text": "a paper label that the engineer signs after each flight sector"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Cylinder hydrostatic test."
+   }
+  ],
+  "explanation": {
+   "correct": "Pressure vessels have life/test control: the stamped test dates and the cylinder's records govern its serviceability, checked at removal and refill.",
+   "whyOthersAreWrong": {
+    "A": "No repainted band at each refill is the test evidence.",
+    "C": "Per-sector signatures are not the cylinder test control."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-563",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The passenger oxygen system on types with a gaseous cabin system differs from chemical systems in that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the masks receive oxygen only when the aeroplane is above 25,000 ft in the cruise, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "there are no masks; passengers breathe through the air conditioning outlets"
+   },
+   {
+    "id": "C",
+    "text": "oxygen is stored in cylinders and distributed by lines to the masks, allowing a longer, controllable supply — at the cost of weight and plumbing"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Gaseous cabin oxygen."
+   }
+  ],
+  "explanation": {
+   "correct": "Gaseous cabin systems (used where longer duration is needed, e.g. high terrain routes) trade weight/complexity for duration and control compared with chemical generators.",
+   "whyOthersAreWrong": {
+    "A": "Distribution is available whenever deployed, not only above 25,000 ft.",
+    "B": "Masks are still the delivery device; gaspers do not deliver oxygen."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-564",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Therapeutic (first aid) oxygen outlets are supplied",
+  "options": [
+   {
+    "id": "A",
+    "text": "from portable bottles or a dedicated part of the oxygen system, providing a controlled flow for a sick passenger, independent of the emergency mask deployment"
+   },
+   {
+    "id": "B",
+    "text": "by the chemical generators, tapped through a valve in the passenger service unit, as part of its normal operation in service, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "C",
+    "text": "from the crew masks, which the cabin crew borrow for passengers in need"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Therapeutic oxygen supply."
+   }
+  ],
+  "explanation": {
+   "correct": "First-aid oxygen is an on-demand medical supply with its own outlets/regulators, usable at any time without deploying the emergency system.",
+   "whyOthersAreWrong": {
+    "B": "Chemical generators cannot be tapped for therapeutic use.",
+    "C": "Crew masks are reserved for the crew; passengers receive portable/therapeutic oxygen."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-565",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Oxygen leak checks after component replacement are made",
+  "options": [
+   {
+    "id": "A",
+    "text": "with the system pressurised, using approved leak detection methods (and never oil-based products), verifying connections before the aeroplane is released"
+   },
+   {
+    "id": "B",
+    "text": "by smelling the connections, because oxygen has a distinctive sweet smell when it leaks, during both ground and flight operation, under every condition for which the system is certified"
+   },
+   {
+    "id": "C",
+    "text": "by holding a lighted match near each joint to see if the flame grows"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Oxygen leak checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Leak detection uses pressure decay and approved (oxygen-compatible) fluids/instruments; oxygen itself is odourless, and any flame near oxygen is prohibited.",
+   "whyOthersAreWrong": {
+    "B": "Oxygen has no smell to detect.",
+    "C": "A flame near an oxygen leak is a severe fire hazard, never a test method."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-566",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The minimum crew oxygen quantity for dispatch depends on",
+  "options": [
+   {
+    "id": "A",
+    "text": "the number of passengers, because the crew share the passenger generators' output, whether the aeroplane is on the ground or in flight, in accordance with its normal design function, at all times while the system remains serviceable"
+   },
+   {
+    "id": "B",
+    "text": "the number of crew, the flight profile (including terrain and decompression descent profiles) and the requirement to supply the crew for the defined period — checked against the pressure/temperature table"
+   },
+   {
+    "id": "C",
+    "text": "the colour of the cylinder, which indicates its capacity for the route"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Oxygen dispatch minimum."
+   }
+  ],
+  "explanation": {
+   "correct": "Dispatch tables relate cylinder pressure (temperature-corrected) to the planned operation; decompression analysis over high terrain can raise the required quantity.",
+   "whyOthersAreWrong": {
+    "A": "Crew oxygen is independent of passenger numbers/generators.",
+    "C": "Cylinder colour does not set the dispatch quantity."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-567",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "A 'RESET' function after passenger oxygen deployment (on the control panel) serves to",
+  "options": [
+   {
+    "id": "A",
+    "text": "restart the chemical generators for a second decompression later in the same flight, independently of any selection made by the crew, for as long as the aeroplane remains in that condition"
+   },
+   {
+    "id": "B",
+    "text": "reset the cabin altitude warning so it cannot sound again during that flight"
+   },
+   {
+    "id": "C",
+    "text": "close the deployment system electrically for subsequent use after the generators/masks have been serviced and re-stowed on the ground (system reset per AMM)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Oxygen system reset."
+   }
+  ],
+  "explanation": {
+   "correct": "Reset restores the control circuit state after the event; the consumed generators themselves are replaced — reset does not regenerate them.",
+   "whyOthersAreWrong": {
+    "A": "Generators are single-shot chemical devices; they cannot be restarted.",
+    "B": "The reset is about the oxygen system state, not about inhibiting the cabin altitude warning."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-568",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Smoke goggles are provided with the crew oxygen so that",
+  "options": [
+   {
+    "id": "A",
+    "text": "pilots can look directly at the sun during high-altitude cruise flight"
+   },
+   {
+    "id": "B",
+    "text": "the crew can inspect the outside of the aeroplane through the cockpit windows at night, with no restriction on its use in normal service"
+   },
+   {
+    "id": "C",
+    "text": "the crew can see and protect their eyes from smoke while breathing oxygen (the mask/goggle combination seals against smoke)"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Smoke goggles purpose."
+   }
+  ],
+  "explanation": {
+   "correct": "In a smoke event the crew needs eye protection that works with the mask (separate goggles or mask-integrated visor) to keep flying the aeroplane.",
+   "whyOthersAreWrong": {
+    "A": "Goggles are smoke protection, not sun shades.",
+    "B": "They are not night-vision or inspection devices."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-569",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Oxygen cylinder handling requires that cylinders",
+  "options": [
+   {
+    "id": "A",
+    "text": "are secured against falling, protected from heat, never lifted by the valve, and transported with valve protection caps fitted where applicable"
+   },
+   {
+    "id": "B",
+    "text": "are rolled along the ground to the aeroplane to save carrying them"
+   },
+   {
+    "id": "C",
+    "text": "are stored lying in direct sunlight so they stay warm and ready for use, in all normal operating conditions, throughout all phases of flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Cylinder handling."
+   }
+  ],
+  "explanation": {
+   "correct": "High-pressure cylinders are pressure vessels with a fragile valve assembly; handling and storage rules prevent valve damage (a sheared valve turns a cylinder into a projectile).",
+   "whyOthersAreWrong": {
+    "B": "Rolling a cylinder risks valve and shell damage and is prohibited.",
+    "C": "Heat and sunlight raise cylinder pressure and are avoided in storage."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-570",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "The oxygen system pressure reducing valve/regulator ensures that",
+  "options": [
+   {
+    "id": "A",
+    "text": "the cabin is pressurised with oxygen if the air conditioning packs fail in flight, regardless of the configuration selected, whenever the system is powered and operating"
+   },
+   {
+    "id": "B",
+    "text": "the high cylinder pressure is reduced to the delivery pressure required by the masks, with relief protection if the regulator fails"
+   },
+   {
+    "id": "C",
+    "text": "the passenger generators produce oxygen at the correct pressure for the cabin"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Oxygen regulator function."
+   }
+  ],
+  "explanation": {
+   "correct": "Crew system regulators step ~1850 psi down to mask delivery pressures and include relief valves venting overboard in a failure.",
+   "whyOthersAreWrong": {
+    "A": "Oxygen is never used to pressurise the cabin.",
+    "C": "Chemical generators have no pressure regulator of this kind."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-571",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "After a decompression event in which passenger oxygen was used, maintenance must",
+  "options": [
+   {
+    "id": "A",
+    "text": "simply close the PSU doors, because the generators refill themselves from the cabin air, without any action being required from the crew, at any altitude within the aeroplane's operating envelope"
+   },
+   {
+    "id": "B",
+    "text": "inspect and replace the fired generators (or service the gaseous system), re-stow/replace masks, check the deployment system and record the work before further flight"
+   },
+   {
+    "id": "C",
+    "text": "remove the oxygen system from the aeroplane for the rest of its service life"
+   }
+  ],
+  "correctOptionId": "B",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Post-decompression maintenance."
+   }
+  ],
+  "explanation": {
+   "correct": "Post-event restoration is a defined maintenance task set (generators are expended, masks may be contaminated, and the system must be proven for the next flight).",
+   "whyOthersAreWrong": {
+    "A": "Generators are expended chemical units; closing doors does not restore them.",
+    "C": "The system is restored, not removed permanently."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ },
+ {
+  "id": "EASA-M13-572",
+  "examCode": "EASA-M13",
+  "topicPath": [
+   {
+    "code": "13.17",
+    "title": "Oxygen"
+   }
+  ],
+  "questionType": "single_choice",
+  "stem": "Portable oxygen bottles for crew use are checked for",
+  "options": [
+   {
+    "id": "A",
+    "text": "their ability to inflate the escape slides in an emergency evacuation"
+   },
+   {
+    "id": "B",
+    "text": "the colour of their carrying bag, which must match the cabin interior scheme, as part of its normal operation in service, irrespective of the position of the flight controls"
+   },
+   {
+    "id": "C",
+    "text": "pressure (quantity), correct stowage/security, mask/regulator condition and inspection dates, as part of the emergency equipment checks"
+   }
+  ],
+  "correctOptionId": "C",
+  "references": [
+   {
+    "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+    "area": "Appendix I — Module 13: Aircraft Aerodynamics, Structures and Systems",
+    "topic": "13.17 Oxygen",
+    "locator": "Appendix I, 13.17",
+    "note": "Portable oxygen checks."
+   }
+  ],
+  "explanation": {
+   "correct": "Portable bottles are emergency equipment with the same discipline: quantity, condition, dates and stowage verified.",
+   "whyOthersAreWrong": {
+    "A": "Slide inflation has its own cylinders, unrelated to portable oxygen.",
+    "B": "Bag colour is not a serviceability criterion."
+   }
+  },
+  "difficulty": 3,
+  "tags": [
+   "B2:3"
+  ],
+  "status": "draft",
+  "version": 1
+ }
+]
