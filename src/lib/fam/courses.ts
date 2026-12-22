@@ -31,6 +31,7 @@ import str1Meta from '../../../data/fam/str1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
 import easaM7Meta from '../../../data/fam/easa-m7/metadata.json';
+import easaM6Meta from '../../../data/fam/easa-m6/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -316,6 +317,23 @@ export const FAM_COURSES: FamCourse[] = [
   // easa-a/b1/b2/b3); não se vende avulso. Páginas desenhadas
   // como o HF1/Balões/REGS/M10/M9.
   toCourse('easa-m7', easaM7Meta),
+  // EASA Module 6 — Materials and Hardware (21/dez/2026, ordem do
+  // dono: "Escreve o M6 a seguir", depois do M10, do M9 e do M7):
+  // o QUARTO curso escrito pela casa para a EASA One, sobre este
+  // motor (category 'licence'). 17 módulos, 68 lições, 204
+  // perguntas, espinha no syllabus ACTUAL do Appendix I ao
+  // Part-66 — sub-módulos 6.1–6.11 na redacção do Regulamento
+  // (UE) 2023/989 (o Regulamento (UE) 2025/111 não tocou no
+  // Módulo 6) — escrito das fontes oficiais (EUR-Lex, Easy
+  // Access Rules/AMC1) e do conhecimento de domínio público
+  // (FAA-H-8083-30B/31, AC 43.13-1B), e confrontado em cobertura
+  // com o mapa do notebook EASA
+  // (auditoria/cobertura-easa-m6-2026-12-21.md). O banco EASA-M6
+  // (exame) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-EASA-M6). Acesso: incluído em QUALQUER passe de
+  // trilha EASA (accessProducts: easa-a/b1/b2/b3); não se vende
+  // avulso. Páginas desenhadas como o HF1/Balões/REGS/M10/M9/M7.
+  toCourse('easa-m6', easaM6Meta),
 ];
 
 /**

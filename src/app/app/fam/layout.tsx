@@ -38,7 +38,10 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   // Curso EASA M7 (21/dez/2026): mesma casca EASA, aviso próprio
   // de práticas de manutenção.
   const easaM7 = pathname?.startsWith('/app/fam/easa-m7') ?? false;
-  const easaCourse = easaM10 || easaM9 || easaM7;
+  // Curso EASA M6 (21/dez/2026): mesma casca EASA, aviso próprio
+  // de materiais e hardware.
+  const easaM6 = pathname?.startsWith('/app/fam/easa-m6') ?? false;
+  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6;
   return (
     <AppShell
       title={training ? t('trChip') : easaCourse ? 'EASA One' : licence ? 'AME One' : 'FAM One'}
@@ -60,6 +63,8 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
                   ? t('easaM9NotCertShort')
                 : easaM7
                   ? t('easaM7NotCertShort')
+                : easaM6
+                  ? t('easaM6NotCertShort')
                 : licence
                   ? t('lcNotCertShort')
                   : t('fmNotCertShort')}
