@@ -628,5 +628,901 @@
     "D": "Choosing a revision for convenience is not permitted; only the specified current revision governs the repair."
    }
   }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "stations"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-050-011",
+  "stem": "On a structural repair drawing, the 'station' dimension given for a fuselage repair locates it:",
+  "options": [
+   {
+    "id": "A",
+    "text": "By counting rivets from the nose along the fuselage to locate the repair station"
+   },
+   {
+    "id": "B",
+    "text": "By the nearest passenger window number, used as the reference for the repair"
+   },
+   {
+    "id": "C",
+    "text": "By its measured distance from the datum/reference plane defined for that aircraft"
+   },
+   {
+    "id": "D",
+    "text": "By the seat row above the damage, used as the reference for locating the repair"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Stations are the coordinate system of the airframe: distances from a defined datum locate any structural point unambiguously.",
+   "whyOthersAreWrong": {
+    "A": "Rivet counting is not a location system.",
+    "B": "Windows and seats are not structural references.",
+    "D": "Cabin layout references do not define structure position."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "units"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-050-012",
+  "stem": "A drawing note states 'ALL DIMENSIONS IN MILLIMETRES'. A hole is dimensioned 0.25 without a unit callout exception. The technician should:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Assume inches because the aircraft is American-built, reading every dimension on the drawing in inches regardless of the general note on the sheet"
+   },
+   {
+    "id": "B",
+    "text": "Convert it to centimetres for convenience, changing the stated value into the unit the technician prefers to work with on that particular job"
+   },
+   {
+    "id": "C",
+    "text": "Ignore the note and measure the old part instead, taking the size of the feature from the removed part rather than from the drawing dimension"
+   },
+   {
+    "id": "D",
+    "text": "Read it as 0.25 mm as the note directs, and query the drawing if that value is implausible for the feature"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "General notes govern the whole drawing; unit discipline prevents the classic inch/mm error, and implausible values are queried, not assumed.",
+   "whyOthersAreWrong": {
+    "A": "Origin of the aircraft does not override the drawing's own note.",
+    "B": "Changing units informally invites error; the note fixes the unit.",
+    "C": "Measuring the old part does not replace drawing dimensions."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "notes"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-050-013",
+  "stem": "In a repair scheme, a leader line points to a hole pattern with the note 'TYP 4 PLACES'. This means:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The dimension/specification shown applies identically to all four indicated locations"
+   },
+   {
+    "id": "B",
+    "text": "Only four fasteners are needed for the whole repair, so the entire scheme is completed with a total of four fasteners across all its locations"
+   },
+   {
+    "id": "C",
+    "text": "The note is a title for the drawing sheet, naming the sheet in the same way as the title block that appears at the corner of the drawing"
+   },
+   {
+    "id": "D",
+    "text": "The pattern may be used in four different aircraft, permitting the same hole pattern to be applied to any four aircraft of the operator's fleet"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "'Typical' notes avoid repeating identical callouts; every marked location must meet the same requirement.",
+   "whyOthersAreWrong": {
+    "B": "The fastener count comes from the pattern itself, not the TYP note.",
+    "C": "Sheet titles are in the title block, not leader notes.",
+    "D": "Typicality is within the drawing, not across aircraft."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "views"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-050-014",
+  "stem": "A section view in an SRM repair figure is provided mainly so the technician can see:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The colour scheme of the repaired area, showing colours applied when the finish is restored"
+   },
+   {
+    "id": "B",
+    "text": "Internal arrangement — doublers, angles and fastener grip — that the outside view cannot show"
+   },
+   {
+    "id": "C",
+    "text": "The view the pilot has of the repair from the flight deck during normal operation"
+   },
+   {
+    "id": "D",
+    "text": "A decorative cross-hatching pattern added purely to improve the figure's appearance"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Sections expose the stack-up inside the joint: which parts overlap, where doublers sit and how fasteners pass through.",
+   "whyOthersAreWrong": {
+    "A": "Colours are finish-schedule information.",
+    "C": "Pilot visibility is irrelevant to repair figures.",
+    "D": "Hatching identifies cut material; it is functional, not decorative."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "lines"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-050-015",
+  "stem": "Hidden lines (dashed) on a structural drawing view represent:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Parts that have been deleted from the design, shown dashed on the view to indicate features that were removed from the aircraft at an earlier revision"
+   },
+   {
+    "id": "B",
+    "text": "Where the technician should cut the skin, marking the lines along which the skin panel is to be cut when the repair shown on the drawing is carried out"
+   },
+   {
+    "id": "C",
+    "text": "Edges or features that exist behind the visible surface in that view"
+   },
+   {
+    "id": "D",
+    "text": "Optional parts that may be left off, indicating structure that the installer may omit from the assembly if it is not available at the time of the repair"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Dashed hidden lines show real geometry obscured by material in front of it — essential when locating internal frames from outside.",
+   "whyOthersAreWrong": {
+    "A": "Deleted features are removed by revision, not dashed.",
+    "B": "Cutting lines are chain/thick lines with arrows, a different convention.",
+    "D": "Hidden features are mandatory structure, not options."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "tolerances"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-050-016",
+  "stem": "A repair drawing shows a tolerance block: unless otherwise stated, dimensions are ±0.5 mm. A measured feature is 0.7 mm oversize with no specific tolerance on its callout. Disposition:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Accept it, because general tolerances are advisory only, and a feature outside the stated general tolerance may still be used without any further action"
+   },
+   {
+    "id": "B",
+    "text": "Accept it if the part still fits by force, driving the oversize feature into place and treating a forced fit as proof that the dimension is acceptable"
+   },
+   {
+    "id": "C",
+    "text": "Rework is needed only beyond ±1.0 mm, applying a wider limit than the tolerance block states before any correction of the feature becomes necessary"
+   },
+   {
+    "id": "D",
+    "text": "The feature is out of tolerance and must be corrected or referred; the general tolerance block applies"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The tolerance block is part of the drawing requirements; exceeding it is a non-conformance needing correction or engineering disposition.",
+   "whyOthersAreWrong": {
+    "A": "General tolerances are binding requirements.",
+    "B": "Forcing a fit does not cure a dimensional non-conformance.",
+    "C": "The applicable limit is the stated ±0.5 mm, not an invented ±1.0."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "revisions"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-050-017",
+  "stem": "The revision block on a repair drawing matters to the technician because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Work must be done to the current revision; revisions can change dimensions, materials or fastener callouts"
+   },
+   {
+    "id": "B",
+    "text": "It shows who drew the original part in 1960, recording the draughtsman who first produced the drawing"
+   },
+   {
+    "id": "C",
+    "text": "Revisions never change anything structural, so any revision of the drawing may be used for the repair"
+   },
+   {
+    "id": "D",
+    "text": "Only the first revision of any drawing may be used, and later revisions must be disregarded for the work"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Using a superseded revision is a classic cause of wrong repairs; the block records what changed and when.",
+   "whyOthersAreWrong": {
+    "B": "Authorship history is not the operational point.",
+    "C": "Revisions exist precisely because requirements change.",
+    "D": "The current revision, not the first, is the valid one."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "parts-list"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-050-018",
+  "stem": "On an assembly drawing, a 'balloon' number in a circle pointing to a part refers the reader to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The torque value for that part's fasteners, giving the tightening torque to be applied to the fasteners that secure the part in the assembly"
+   },
+   {
+    "id": "B",
+    "text": "The parts list / bill of material entry giving that part's number, material and quantity"
+   },
+   {
+    "id": "C",
+    "text": "The page where the part is painted, directing the reader to the part of the manual that describes the painting of that particular component"
+   },
+   {
+    "id": "D",
+    "text": "A warning note about the part, alerting the reader to a hazard or precaution that applies whenever that part is handled or installed"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Balloons (find numbers) link the picture to the parts list, which carries the authoritative part identification.",
+   "whyOthersAreWrong": {
+    "A": "Torque values appear in notes or tables, not balloons.",
+    "C": "Painting data is in finish schedules.",
+    "D": "Warnings are boxed notes, not balloon references."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "materials"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-050-019",
+  "stem": "A structural drawing uses the abbreviation 'CRES' in a material callout. It means the part is made of:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cast resin epoxy sheet, a sheet material formed from cast epoxy resin and used for structural parts called out with that abbreviation"
+   },
+   {
+    "id": "B",
+    "text": "Cold-rolled electrical steel, a steel produced for electrical applications and used in airframe parts under that material abbreviation"
+   },
+   {
+    "id": "C",
+    "text": "Corrosion-resistant steel (stainless steel)"
+   },
+   {
+    "id": "D",
+    "text": "Carbon-reinforced epoxy structure, a composite structure of carbon reinforcement in epoxy called out by that abbreviation on drawings"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "CRES is the standard abbreviation for corrosion-resistant (stainless) steel in aircraft material callouts.",
+   "whyOthersAreWrong": {
+    "A": "Resin sheet is not abbreviated CRES.",
+    "B": "Electrical steels are not an airframe structural callout.",
+    "D": "Carbon composite is called out by its material specification, not CRES."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "types"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-050-020",
+  "stem": "Detail, assembly and installation drawings differ in that an installation drawing primarily shows:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The manufacturing dimensions of a single part, giving every dimension needed to make that one part in the workshop from raw material"
+   },
+   {
+    "id": "B",
+    "text": "The chemical composition of the materials, listing the elements and proportions that make up each material used in the assembly shown"
+   },
+   {
+    "id": "C",
+    "text": "Only an artistic rendering of the finished aircraft, presenting an impression of the complete aircraft rather than any technical information"
+   },
+   {
+    "id": "D",
+    "text": "How a part or assembly is positioned and attached in the aircraft, with the locating dimensions"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The drawing family divides the work: detail = make the part, assembly = join the parts, installation = locate it in the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Single-part manufacturing dimensions belong to the detail drawing.",
+    "B": "Composition is in material specifications.",
+    "C": "Renderings do not carry installation dimensions."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "notes"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-050-021",
+  "stem": "A note on a repair figure reads 'SEAL ALL FAYING SURFACES'. Faying surfaces are:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The mating faces of parts that contact each other in the assembled joint"
+   },
+   {
+    "id": "B",
+    "text": "Only the outside aerodynamic surface, the external face of the skin that meets the airflow when the aircraft is in flight and in service"
+   },
+   {
+    "id": "C",
+    "text": "The surfaces exposed after the aircraft is painted, meaning any face that becomes visible once the finish has been applied to the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Any surface the inspector can see, so that every face open to view during an inspection counts as a faying surface for sealing purposes"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Faying surfaces are the contact faces inside a joint; sealing them keeps moisture out of the crevice where corrosion starts.",
+   "whyOthersAreWrong": {
+    "B": "The outer surface is the mould line, not the faying surface.",
+    "C": "Hidden contact faces are exactly the ones meant.",
+    "D": "Visibility is not the definition; contact is."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "repairs"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-050-022",
+  "stem": "In SRM figures, dimensions for a repair doubler are often given as minimum overlaps beyond the damage cut-out. The overlap exists to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Make the doubler easier to hold during installation, giving the installer a larger piece of material to grip while the fasteners are being fitted"
+   },
+   {
+    "id": "B",
+    "text": "Provide room for the required fastener rows at correct edge distance and pitch around the cut-out"
+   },
+   {
+    "id": "C",
+    "text": "Ensure the doubler covers the painted area completely, extending the repair piece far enough to overlap all of the painted surface around the damage"
+   },
+   {
+    "id": "D",
+    "text": "Allow trimming the doubler to any smaller size, so the installer may cut the piece down below the given dimensions to suit the space available"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Overlap is structural: it must fit the fastener pattern with code edge distances while clearing the damage by the specified margin.",
+   "whyOthersAreWrong": {
+    "A": "Handling convenience is not the design reason.",
+    "C": "Paint coverage does not size structural overlaps.",
+    "D": "Trimming below the minimum defeats the fastener geometry."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "symbols"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-050-023",
+  "stem": "A drawing symbol shows a hole with a countersink mark and '100°' beside it. This specifies:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A hole drilled at 100 degrees to the surface, inclined at that angle from the panel surface instead of being drilled squarely through the material"
+   },
+   {
+    "id": "B",
+    "text": "A hole that must be heated to 100 degrees, bringing the material around the hole up to that temperature before the fastener is installed in it"
+   },
+   {
+    "id": "C",
+    "text": "A flush-head fastener hole with a 100-degree countersink angle, matching standard flush rivet/bolt heads"
+   },
+   {
+    "id": "D",
+    "text": "A decorative dimple of 100 mm diameter, formed in the surface as a styling feature with a diameter of one hundred millimetres across its face"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Countersink callouts give the included angle of the conical seat so the flush head sits correctly in the hole.",
+   "whyOthersAreWrong": {
+    "A": "The angle is the cone angle, not a drilling inclination.",
+    "B": "Temperature is unrelated to the symbol.",
+    "D": "The value is an angle in degrees, not a diameter."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "5.0",
+  "tcSectionTitle": "Drawings & Structural Diagrams",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "Drawings & Structural Diagrams",
+  "topicPath": [
+   {
+    "code": "5.0",
+    "title": "Drawings & Structural Diagrams"
+   },
+   {
+    "code": "5.1",
+    "title": "Drawings & Structural Diagrams"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "drawings",
+   "data"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "5.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-050-024",
+  "stem": "When a repair figure and the written SRM text appear to conflict, the technician must:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Follow whichever instruction is faster, choosing between the figure and the text according to which one allows the repair to be finished sooner"
+   },
+   {
+    "id": "B",
+    "text": "Always follow the figure over the text, treating the drawing as the governing instruction whenever the figure and the written procedure disagree"
+   },
+   {
+    "id": "C",
+    "text": "Always follow the text over the figure, treating the written procedure as the governing instruction whenever the text and the figure disagree"
+   },
+   {
+    "id": "D",
+    "text": "Stop and resolve the conflict through the current manual revision/engineering before proceeding, not choose the easier instruction"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Approved data is a single consistent set; an apparent conflict signals a revision or reading error that must be cleared before work.",
+   "whyOthersAreWrong": {
+    "A": "Speed never decides between conflicting requirements.",
+    "B": "No blanket rule ranks figure above text.",
+    "C": "No blanket rule ranks text above figure either."
+   }
+  }
  }
 ]

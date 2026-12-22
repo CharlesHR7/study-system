@@ -756,5 +756,965 @@
    }
   ],
   "version": 1
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "stress"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-070-013",
+  "stem": "Ultimate tensile strength differs from yield strength in that ultimate strength is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The stress where permanent deformation first starts, ultimate strength being simply another name for the point at which yielding begins in the material"
+   },
+   {
+    "id": "B",
+    "text": "Always lower than the yield strength of the same alloy, the ultimate strength of any alloy being a smaller value than the stress at which it yields"
+   },
+   {
+    "id": "C",
+    "text": "Measured only on non-metallic materials, tensile ultimate strength being a property that is determined and used only for composites and plastics"
+   },
+   {
+    "id": "D",
+    "text": "The maximum stress the material withstands before it begins to neck down and fracture"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Yield is the onset of permanent deformation; ultimate is the peak stress on the curve before failure.",
+   "whyOthersAreWrong": {
+    "A": "Onset of permanent deformation defines yield strength.",
+    "B": "Ultimate strength is higher than yield in ductile structural alloys.",
+    "C": "Both properties are standard for metals."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "properties"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-070-014",
+  "stem": "A metal described as ductile is one that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Can be permanently deformed, drawn or bent considerably without breaking"
+   },
+   {
+    "id": "B",
+    "text": "Breaks suddenly with almost no deformation or visible warning"
+   },
+   {
+    "id": "C",
+    "text": "Cannot be machined or drilled with ordinary shop tools at all"
+   },
+   {
+    "id": "D",
+    "text": "Always returns to its original shape after loading is removed"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Ductility is the ability to undergo significant plastic deformation before fracture, essential for forming and for warning before failure.",
+   "whyOthersAreWrong": {
+    "B": "Sudden fracture with little deformation describes brittleness.",
+    "C": "Ductile metals machine readily.",
+    "D": "Returning to shape describes elasticity, not ductility."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "fatigue"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-070-015",
+  "stem": "Fatigue failure of a structural part is best described as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Failure caused by a single overload beyond ultimate strength, one application of an excessive load being the whole mechanism of a fatigue failure"
+   },
+   {
+    "id": "B",
+    "text": "Cracking that starts and grows under repeated cyclic loading at stresses below the static strength"
+   },
+   {
+    "id": "C",
+    "text": "Softening of the metal after long exposure to heat, fatigue being the gradual loss of hardness that occurs when a part is kept hot for a long period"
+   },
+   {
+    "id": "D",
+    "text": "Corrosion that eats through the full thickness, fatigue being simply the name given to corrosion that has penetrated completely through a part"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Fatigue cracks initiate at stress concentrations and propagate cycle by cycle until the remaining section fails.",
+   "whyOthersAreWrong": {
+    "A": "A single overload failure is a static fracture, not fatigue.",
+    "C": "Heat softening describes annealing or creep effects.",
+    "D": "Through-thickness corrosion is wastage, a different damage mode."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "fatigue"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-070-016",
+  "stem": "Why are sharp internal corners, abrupt section changes and tool marks dangerous in fatigue-critical parts?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They make the part heavier than designed at the point where the mark is made"
+   },
+   {
+    "id": "B",
+    "text": "They prevent protective paint from curing over the marked area"
+   },
+   {
+    "id": "C",
+    "text": "They concentrate stress locally, multiplying the applied stress where cracks then start"
+   },
+   {
+    "id": "D",
+    "text": "They change the alloy composition at the surface of the metal"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Stress concentration factors at notches raise local stress well above nominal, which is where fatigue cracks initiate.",
+   "whyOthersAreWrong": {
+    "A": "Their effect is on stress, not weight.",
+    "B": "Paint curing is unaffected by geometry in this sense.",
+    "D": "Composition is unchanged; the geometry is the problem."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "testing"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-070-017",
+  "stem": "Brinell hardness testing differs from Rockwell testing in that Brinell:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Uses a diamond cone and reads depth on a dial for all metals, the Brinell tester applying a diamond cone indenter and reading penetration depth directly"
+   },
+   {
+    "id": "B",
+    "text": "Can be used on the thinnest aircraft sheet without support, the Brinell impression being so shallow that unsupported thin sheet gives an accurate reading"
+   },
+   {
+    "id": "C",
+    "text": "Leaves no visible mark on the part, a Brinell test being completely non-marking so the tested surface shows no trace of the impression afterward"
+   },
+   {
+    "id": "D",
+    "text": "Uses a large ball indenter and measures the diameter of the impression optically"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "The Brinell test presses a hardened ball into the surface and the hardness number comes from the measured impression diameter.",
+   "whyOthersAreWrong": {
+    "A": "Diamond cone and depth reading describe Rockwell C practice.",
+    "B": "The large impression makes Brinell unsuitable for thin sheet.",
+    "C": "Brinell leaves a relatively large, visible indentation."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "testing"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-070-018",
+  "stem": "A file test is sometimes used in the shop to estimate hardness. Its principle is that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A file of known hardness will skate over material harder than itself and bite into softer material"
+   },
+   {
+    "id": "B",
+    "text": "The colour of the filings gives the exact Rockwell number, the technician reading the hardness value directly from the colour of the metal the file removes"
+   },
+   {
+    "id": "C",
+    "text": "It measures the thickness of the part at the same time, the file test giving the part thickness as well as an indication of the hardness of the material"
+   },
+   {
+    "id": "D",
+    "text": "It works only on non-ferrous metals, the file test being useless on steel and other ferrous alloys and applicable only to aluminum and its alloys"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Comparing the file's bite against its known hardness brackets the part's hardness in a quick, approximate check.",
+   "whyOthersAreWrong": {
+    "B": "Filing colour gives no hardness number.",
+    "C": "Thickness measurement is unrelated to the file test.",
+    "D": "The method is used on steels principally, and on other metals with care."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "forging"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-070-019",
+  "stem": "What does the term 'grain flow' mean in a forged structural fitting?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fitting was cast with large visible crystals, forging being a casting process in which large crystals form as the molten metal cools in the mould"
+   },
+   {
+    "id": "B",
+    "text": "The metal's grain structure follows the contour of the part, giving strength along the load paths"
+   },
+   {
+    "id": "C",
+    "text": "Grain is a coating applied after forging, the grain flow being a surface coating put on the finished forging to protect it against corrosion in service"
+   },
+   {
+    "id": "D",
+    "text": "It refers to abrasive grit used to finish the part, grain flow describing the grit pattern left on the surface of the forging by the finishing process"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Forging works the metal so its internal grain aligns with the part shape and loading, unlike machining that cuts across the grain.",
+   "whyOthersAreWrong": {
+    "A": "Castings have a different, non-directional grain structure.",
+    "C": "Grain is an internal metallurgical feature, not a coating.",
+    "D": "Finishing grit is unrelated to internal grain flow."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "castings"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-070-020",
+  "stem": "Why must the distinction between wrought and cast products matter to a structures technician?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cast parts are always stronger than wrought parts, a casting having higher strength than a forging or rolled part of the same alloy in every application"
+   },
+   {
+    "id": "B",
+    "text": "Wrought parts cannot be welded under any circumstances, welding of wrought material being prohibited even where approved welding data exists for the part"
+   },
+   {
+    "id": "C",
+    "text": "Castings generally have lower and less predictable strength and are repaired only per specific approved data"
+   },
+   {
+    "id": "D",
+    "text": "Castings never appear on certified aircraft, cast parts being excluded from certified designs and found only on experimental or homebuilt aircraft"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Cast structure has different properties and inspection/repair rules; welding or straightening a casting without approved data is prohibited.",
+   "whyOthersAreWrong": {
+    "A": "Wrought products are generally stronger and more reliable than castings.",
+    "B": "Many wrought alloys are routinely welded per approved procedures.",
+    "D": "Castings are common in fittings and housings on certified aircraft."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "creep"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-070-021",
+  "stem": "Creep in a structural metal is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The elastic recovery that occurs after unloading, creep being the amount by which a part springs back toward its original shape when the load is removed"
+   },
+   {
+    "id": "B",
+    "text": "A type of corrosion found in exhaust systems, creep being the surface attack that develops on hot exhaust components after long exposure in service"
+   },
+   {
+    "id": "C",
+    "text": "The sound a riveted joint makes under load, creep being the audible noise produced by a riveted joint as it takes up its load in the structure"
+   },
+   {
+    "id": "D",
+    "text": "Slow, permanent deformation that continues over time under constant load, strongly increased by high temperature"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Creep is time-dependent plastic strain under sustained stress, a design concern for hot parts such as turbine and exhaust structure.",
+   "whyOthersAreWrong": {
+    "A": "Elastic recovery after unloading is springback, not creep.",
+    "B": "Corrosion is chemical attack, not deformation.",
+    "C": "Joint noise has no relation to the metallurgical definition."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "corrosion",
+   "metallurgy"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "7.0",
+    "locator": "AC 43.13-1B, Chapter 6 — Corrosion, Inspection and Protection",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-070-022",
+  "stem": "Intergranular corrosion attacks an aluminum alloy along its grain boundaries most often because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Improper heat treatment left the grain-boundary regions anodic to the grain interiors"
+   },
+   {
+    "id": "B",
+    "text": "The alloy was painted with the wrong colour primer, an incorrect primer colour being enough by itself to set up intergranular attack in the alloy"
+   },
+   {
+    "id": "C",
+    "text": "The part was stored in direct sunlight, exposure to sunlight alone causing the grain-boundary attack that produces this form of corrosion damage"
+   },
+   {
+    "id": "D",
+    "text": "Excessive polishing removed the cladding only, loss of the cladding layer being the whole cause of intergranular corrosion in the affected part"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Incorrect quenching or aging precipitates constituents at the boundaries, making them corrode preferentially and weakening the part internally.",
+   "whyOthersAreWrong": {
+    "B": "Primer colour has no metallurgical effect.",
+    "C": "Sunlight exposure does not cause intergranular attack.",
+    "D": "Cladding loss leads to surface attack, a different pattern."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "corrosion",
+   "fretting"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "7.0",
+    "locator": "AC 43.13-1B, Chapter 6 — Corrosion, Inspection and Protection",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-070-023",
+  "stem": "Fretting corrosion at a bolted joint is recognised by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Long worm-like tracks under the paint film, fretting corrosion presenting as worm-shaped tracks that wander under an otherwise intact paint coating"
+   },
+   {
+    "id": "B",
+    "text": "Dark debris and pitting at the faying surfaces caused by slight relative movement between the parts"
+   },
+   {
+    "id": "C",
+    "text": "White powder covering a magnesium casting, fretting corrosion being identified by a general covering of white corrosion powder over a magnesium part"
+   },
+   {
+    "id": "D",
+    "text": "Green deposits on copper electrical terminals, fretting corrosion appearing as green deposits that form on the terminals of copper electrical connections"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Micro-motion between clamped surfaces breaks the oxide film and produces oxide debris and pitting characteristic of fretting.",
+   "whyOthersAreWrong": {
+    "A": "Worm-like tracks under paint describe filiform corrosion.",
+    "C": "White powdery deposits are typical of magnesium corrosion products.",
+    "D": "Green deposits on copper are a different corrosion product and location."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "corrosion",
+   "galvanic"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "7.0",
+    "locator": "AC 43.13-1B, Chapter 6 — Corrosion, Inspection and Protection",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-070-024",
+  "stem": "In the galvanic series used for aircraft corrosion control, when two dissimilar metals are joined with an electrolyte present, which metal corrodes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The more noble metal of the pair"
+   },
+   {
+    "id": "B",
+    "text": "Whichever metal is painted"
+   },
+   {
+    "id": "C",
+    "text": "The more anodic (active) metal of the pair"
+   },
+   {
+    "id": "D",
+    "text": "Both metals corrode at exactly the same rate"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Galvanic attack sacrifices the anodic metal; this is why material pairing and protection follow the galvanic series.",
+   "whyOthersAreWrong": {
+    "A": "The noble metal is protected by the couple, not attacked.",
+    "B": "Paint condition affects rate but does not choose which metal is anodic.",
+    "D": "Rates differ according to the metals' positions in the series."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "corrosion",
+   "protection"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "7.0",
+    "locator": "AC 43.13-1B, Chapter 6 — Corrosion, Inspection and Protection",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-070-025",
+  "stem": "A sacrificial protective coating such as cadmium or zinc on steel works because the coating:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Forms a completely inert ceramic layer, the zinc chromate converting on the surface into a ceramic coating that takes no part in any corrosion reaction"
+   },
+   {
+    "id": "B",
+    "text": "Makes the steel itself noble, the treatment changing the steel beneath the coating into a noble metal that can no longer corrode in a galvanic couple"
+   },
+   {
+    "id": "C",
+    "text": "Prevents all moisture from ever reaching the joint, the coating sealing the joint so completely that no moisture can reach the metal at any time in service"
+   },
+   {
+    "id": "D",
+    "text": "Is anodic to the steel and corrodes preferentially, protecting the base metal even at small breaks"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Sacrificial coatings corrode in place of the substrate, so scratches do not immediately expose the steel to attack.",
+   "whyOthersAreWrong": {
+    "A": "These are metallic coatings, not ceramics.",
+    "B": "The steel's own nobility is unchanged; the coating takes the attack.",
+    "C": "No coating guarantees moisture never reaches a joint."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "corrosion",
+   "metallurgy"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "7.0",
+    "locator": "AC 43.13-1B, Chapter 6 — Corrosion, Inspection and Protection",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-070-026",
+  "stem": "Stress-corrosion cracking requires which combination to occur?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only very high temperature and vibration acting together on the part in service"
+   },
+   {
+    "id": "B",
+    "text": "A susceptible alloy, a corrosive environment and a sustained tensile stress acting together"
+   },
+   {
+    "id": "C",
+    "text": "A scratch through the paint and nothing else acting on the part"
+   },
+   {
+    "id": "D",
+    "text": "Galvanic contact between two metals in dry air with no moisture"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Stress corrosion needs all three: susceptible material, corrosive medium and constant tensile stress; removing any one stops it.",
+   "whyOthersAreWrong": {
+    "A": "Temperature and vibration alone describe other failure modes such as creep or fatigue.",
+    "C": "A scratch alone does not produce stress-corrosion cracking.",
+    "D": "Galvanic corrosion needs an electrolyte; dry air does not support it."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "7.0",
+  "tcSectionTitle": "Corrosion & Metallurgy",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Corrosion & Metallurgy",
+  "topicPath": [
+   {
+    "code": "7.0",
+    "title": "Corrosion & Metallurgy"
+   },
+   {
+    "code": "7.1",
+    "title": "Corrosion & Metallurgy"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "metallurgy",
+   "stress"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "area": "Airframe",
+    "topic": "7.0",
+    "locator": "FAA-H-8083-31B, Chapter 4 — Aircraft Materials, Processes and Hardware (metals and heat treatment)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-070-027",
+  "stem": "What is the practical meaning of the elastic limit of a structural metal?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The stress at which the metal melts when pulled in a standard tensile test rig"
+   },
+   {
+    "id": "B",
+    "text": "The load at which the metal breaks in two in a tensile test"
+   },
+   {
+    "id": "C",
+    "text": "The maximum stress it can take and still return to its original shape when the load is removed"
+   },
+   {
+    "id": "D",
+    "text": "The stress below which the metal cannot bend at all under load"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Below the elastic (proportional) limit, deformation is recoverable; beyond it, permanent set remains after unloading.",
+   "whyOthersAreWrong": {
+    "A": "Melting is a thermal property, not a stress limit.",
+    "B": "Breaking load is the ultimate/fracture strength, higher than the elastic limit.",
+    "D": "Metals deform elastically under any load; the limit concerns recovery."
+   }
+  }
  }
 ]

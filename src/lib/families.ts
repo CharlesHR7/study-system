@@ -163,9 +163,17 @@ export const FAMILIES: Family[] = [
       // 2.592 contadas uma vez) + FAM 1.701 + Training 882 =
       // 12.077 — é esse o número que a landing computa daqui e
       // rotula "unique questions in total".
+      // +186 no S a 22/dez/2026 (publicação dos rascunhos S1/S2/S3,
+      // ordem do dono): reequilíbrio de comprimento dos 186 itens
+      // (175 violavam a régua chave >1,25× o distractor mais longo)
+      // + auditoria independente de chaves 186/186 + renumeração de
+      // 14 IDs em colisão — S 313→499 (SP 169→260, Structures
+      // 144→239); AME 3.542→3.728; total único da plataforma
+      // 12.077→12.263. Relatório em
+      // auditoria/banco-s-rascunhos-publicados-2026-12-22.md.
       { id: 'm', questions: 1655, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'e', questions: 996, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 's', questions: 313, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 's', questions: 499, oneTime: LICENCE_AM, monthly: LICENCE_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'regs', questions: 538, oneTime: SMALL_AM, monthly: SMALL_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'balloons', questions: 40, oneTime: SMALL_AM, monthly: SMALL_AM_MONTHLY, validityMonths: 12, includesLogbook: true },
       {

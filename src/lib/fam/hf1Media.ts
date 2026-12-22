@@ -442,7 +442,8 @@ export type DesignedBlock =
   | { type: 'list'; html: string }
   | { type: 'ramp'; label: string; html: string }
   | { type: 'bridge'; label: string; html: string }
-  | { type: 'keyTerms'; label: string; terms: { term: string; defHtml: string }[] };
+  | { type: 'keyTerms'; label: string; terms: { term: string; defHtml: string }[] }
+  | { type: 'traps'; label: string; terms: { term: string; defHtml: string }[] };
 
 export type DesignedLesson = {
   id: string;

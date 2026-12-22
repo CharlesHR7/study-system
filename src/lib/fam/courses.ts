@@ -34,6 +34,7 @@ import faaa1Meta from '../../../data/fam/faaa1/metadata.json';
 import faap1Meta from '../../../data/fam/faap1/metadata.json';
 import ancbas1Meta from '../../../data/fam/ancbas1/metadata.json';
 import anccel1Meta from '../../../data/fam/anccel1/metadata.json';
+import ancgmp1Meta from '../../../data/fam/ancgmp1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -351,6 +352,21 @@ export const FAM_COURSES: FamCourse[] = [
   // Páginas desenhadas como o ancbas1; marcadores do molde em
   // inglês (chaves do parser), corpo em PT-BR.
   toCourse('anccel1', anccel1Meta),
+  // ANAC Grupo Motopropulsor — O Curso da Habilitação GMP (MMA)
+  // (ancgmp1, 22/dez/2026): curso de LICENÇA sobre este motor
+  // (category 'licence'). Produto = o passe 'anac-gmp':
+  // accessProducts lista só 'anac-gmp' — o pacote MMA
+  // ('anac-bundle') concede a linha 'anac-gmp' em purchaseRules e
+  // abre o curso por ela; passes avulsos de CEL/AVI NÃO abrem o
+  // GMP. 11 módulos, 44 lições, 132 perguntas, espinha na ementa
+  // oficial do GMP (RBAC 65 / IS 00-003 / IS 65-001; exame GMP =
+  // BAS + GMP1 + GMP2, 20 questões/30 min por prova, 70%). O
+  // banco ANAC GMP (data/anac-gmp) NÃO é tocado — examCode
+  // próprio (FAM-ANCGMP). Primeiro curso já nascido com o bloco
+  // Exam traps em todos os módulos (padrão da casa, 22/dez/2026).
+  // Páginas desenhadas como o anccel1; marcadores do molde em
+  // inglês (chaves do parser), corpo em PT-BR.
+  toCourse('ancgmp1', ancgmp1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do

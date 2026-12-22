@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 
 import ForcePtBr from '@/components/anac/ForcePtBr';
 import ExamSpaceHome from '@/components/spaces/ExamSpaceHome';
+import Ancgmp1CourseCard from '@/components/spaces/Ancgmp1CourseCard';
 import { AnacExamNote } from '@/components/spaces/ExamNotes';
 import { getExamSpace, getExamWorldData } from '@/lib/examSpaceServer';
 import { getHubUser } from '@/lib/hub/server';
@@ -63,6 +64,7 @@ export default async function AnacGmpSpacePage() {
           </p>
         }
         note={<AnacExamNote />}
+        courseSlot={<Ancgmp1CourseCard licenceId="anac-gmp" />}
       />
     </>
   );

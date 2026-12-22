@@ -833,5 +833,901 @@
    }
   ],
   "version": 1
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "frames"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-110-014",
+  "stem": "Frames (formers) in a semimonocoque fuselage principally serve to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carry all the longitudinal bending of the fuselage alone, without help from the skin or the stringers"
+   },
+   {
+    "id": "B",
+    "text": "Act as the primary pressure seal of the cabin, sealing the shell at each frame station against air loss"
+   },
+   {
+    "id": "C",
+    "text": "Replace the need for stringers in the shell, making stiffeners unnecessary in the fuselage shell"
+   },
+   {
+    "id": "D",
+    "text": "Maintain the shell shape, support the skin against buckling and distribute concentrated loads into the shell"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Frames hold cross-section shape, stabilise skin panels and introduce loads such as landing-gear and door loads into the shell.",
+   "whyOthersAreWrong": {
+    "A": "Longitudinal bending is carried mainly by skin, stringers and longerons.",
+    "B": "Sealing is done by the skin and sealant, not the frames.",
+    "C": "Frames and stringers work together in the stiffened shell."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "wing"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-110-015",
+  "stem": "A wing spar's caps (flanges) and web divide the bending work as follows:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The caps carry the axial tension/compression from bending while the web carries the vertical shear"
+   },
+   {
+    "id": "B",
+    "text": "The web carries all bending tension and the caps carry shear, with the thin web between the caps taking the tension and compression of bending"
+   },
+   {
+    "id": "C",
+    "text": "Both caps carry only torsion, twisting loads being the sole function of the upper and lower flanges that run along the length of the spar"
+   },
+   {
+    "id": "D",
+    "text": "The web's only job is to hold the fuel, forming one wall of the integral fuel tank so that the fuel stays inside the wing box in flight"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "In beam action, flange material far from the neutral axis resists bending; the web between them transmits shear and keeps the caps apart.",
+   "whyOthersAreWrong": {
+    "B": "That reverses the two roles.",
+    "C": "Torsion is carried by the closed wing box/skin, not the caps alone.",
+    "D": "Fuel containment is a tank function, not the web's structural role."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "torsion"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-110-016",
+  "stem": "Torsion on a wing or fuselage is resisted most effectively by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A single open angle section, using one angle profile on its own to resist the twisting applied to the structure along its length"
+   },
+   {
+    "id": "B",
+    "text": "A closed-section (box) structure, where the skin and spars form a continuous torque tube"
+   },
+   {
+    "id": "C",
+    "text": "Adding more rivets to one spar only, increasing the fastener count along a single spar until its resistance to twisting is sufficient"
+   },
+   {
+    "id": "D",
+    "text": "Making one skin panel much thinner, reducing the gauge of a single panel so that the rest of the structure can twist more freely around it"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Closed sections give orders-of-magnitude higher torsional stiffness because shear flows around the whole perimeter.",
+   "whyOthersAreWrong": {
+    "A": "Open sections twist easily under torque.",
+    "C": "One spar alone cannot close the torque path.",
+    "D": "Thinning a panel reduces the closed box's capability."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "joints"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-110-017",
+  "stem": "A structural joint designed 'in double shear' for a bolt is stronger in bearing/shear terms than single shear because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The bolt is loaded in pure tension instead, along its axis, not across the plates"
+   },
+   {
+    "id": "B",
+    "text": "Double shear removes the need for a nut, the plates alone holding the bolt in place"
+   },
+   {
+    "id": "C",
+    "text": "The bolt's shear load is shared across two shear planes, halving the load per plane"
+   },
+   {
+    "id": "D",
+    "text": "The joint needs no edge distance, so the bolt may be placed close to the plate edge"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Two shear planes split the transferred load, and the symmetric arrangement also removes the bending that single-shear joints impose.",
+   "whyOthersAreWrong": {
+    "A": "The bolt is still in shear, just on two planes.",
+    "B": "A nut/collar is still required to clamp the joint.",
+    "D": "Edge distance rules still fully apply."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "joints"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-110-018",
+  "stem": "Bearing failure at a fastener hole appears as:",
+  "options": [
+   {
+    "id": "A",
+    "text": "A crack running parallel to the skin surface inside the laminate, separating the layers of material beneath the surface around the fastener hole"
+   },
+   {
+    "id": "B",
+    "text": "Complete melting of the fastener, with the fastener material softening and losing its shape under the load applied through the joint"
+   },
+   {
+    "id": "C",
+    "text": "Corrosion powder around the joint only, the presence of corrosion products at the fastener being the visible sign that bearing failure has occurred"
+   },
+   {
+    "id": "D",
+    "text": "An elongated (oval) hole from the fastener crushing the material ahead of it"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Excess bearing stress yields the hole wall, ovalising the hole — a distinct failure mode checked in joint design and inspection.",
+   "whyOthersAreWrong": {
+    "A": "Internal separation describes delamination, not bearing.",
+    "B": "Melting is not a mechanical bearing failure mode.",
+    "C": "Corrosion may coexist but is not the definition of bearing failure."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "bending"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-110-019",
+  "stem": "The neutral axis of a beam in bending is the line along which:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The bending stress is zero, with tension on one side and compression on the other"
+   },
+   {
+    "id": "B",
+    "text": "The stress is maximum at the surface, reaching its highest bending value along the neutral axis rather than at the outer fibres of the beam"
+   },
+   {
+    "id": "C",
+    "text": "Shear is always maximum in every beam, with the greatest shear stress in any section occurring along the neutral axis whatever the beam's shape"
+   },
+   {
+    "id": "D",
+    "text": "The beam's weight is concentrated, the whole mass of the beam acting along that line so that it forms the balance point of the structure"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Bending stress varies linearly from compression through zero at the neutral axis to tension at the far surface.",
+   "whyOthersAreWrong": {
+    "B": "Maximum stress occurs at the outer fibres, not the neutral axis.",
+    "C": "Shear distribution depends on section shape; the definition given is wrong.",
+    "D": "Weight acts through the centre of gravity, a different concept."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "buckling"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-110-020",
+  "stem": "A long, slender compression member (such as a strut) usually fails by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Melting at the ends, where the material softens under the compressive load on the strut"
+   },
+   {
+    "id": "B",
+    "text": "Buckling — sudden lateral deflection at a load below the material's compressive strength"
+   },
+   {
+    "id": "C",
+    "text": "Pure crushing with no deflection in all cases, the member simply shortening under load"
+   },
+   {
+    "id": "D",
+    "text": "Fatigue after one load application, failing the member on its first compressive loading"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Slender columns lose stability and buckle; their allowable load is set by stiffness and length, not just material strength.",
+   "whyOthersAreWrong": {
+    "A": "Melting is not a structural load failure mode.",
+    "C": "Short blocks crush; slender members buckle first.",
+    "D": "One application can buckle a strut — fatigue is not required."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "buckling"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-110-021",
+  "stem": "Skin panels between stiffeners are designed allowing controlled buckling ('oil-canning' elasticity) in some structures because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Buckled skin has failed and must always be replaced, renewing the panel whenever any elastic buckling ripple has appeared in the skin in service"
+   },
+   {
+    "id": "B",
+    "text": "Any visible skin waviness means the aircraft is unairworthy, and the aircraft cannot be released until the wavy panel has been repaired or renewed"
+   },
+   {
+    "id": "C",
+    "text": "Thin skins can carry load after elastic buckling in a diagonal-tension/post-buckled mode within design limits"
+   },
+   {
+    "id": "D",
+    "text": "Post-buckling behaviour is prohibited in certified design, so no certified structure is ever allowed to carry load in a buckled condition"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Many airframe skins are intentionally allowed to buckle elastically under shear and keep carrying load — permanent set, not elastic ripple, is the defect.",
+   "whyOthersAreWrong": {
+    "A": "Elastic buckling within design is not failure.",
+    "B": "Normal design ripples differ from damage; assessment uses the manual's criteria.",
+    "D": "Post-buckled design is a long-standing certified practice."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "cutouts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-110-022",
+  "stem": "Stress is carried around a door cutout in the fuselage mainly by:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The door itself when it is closed and latched, carrying the shell loads around the opening through the door structure whenever it is shut"
+   },
+   {
+    "id": "B",
+    "text": "The passenger floor alone, passing the interrupted shell loads through the cabin floor structure beneath the door opening on its own"
+   },
+   {
+    "id": "C",
+    "text": "The paint and sealant around the opening, transferring the loads across the cutout through the finish and sealing applied at its edges"
+   },
+   {
+    "id": "D",
+    "text": "Reinforced frames and doublers around the opening that reroute the shell loads past the cutout"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Cutouts interrupt the shell, so surrounding reinforced structure collects and redistributes the interrupted loads.",
+   "whyOthersAreWrong": {
+    "A": "Doors are generally non-load-carrying for shell stresses (plug doors carry pressure only as designed).",
+    "B": "The floor is a separate load path and does not close the shell around the door.",
+    "C": "Finishes carry no structural load."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "pse"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus Structure Training",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "Airbus Structure Training material - SRM-based damage assessment and repair classification practice",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-110-023",
+  "stem": "A 'principal structural element' (PSE) is significant for maintenance because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its failure could be catastrophic, so PSEs are listed and receive defined inspection in the structural programme"
+   },
+   {
+    "id": "B",
+    "text": "PSEs never need inspection once manufactured, being built to a standard that removes any need to inspect them"
+   },
+   {
+    "id": "C",
+    "text": "The term applies only to engine parts, classifying the rotating and hot-section components of the engine"
+   },
+   {
+    "id": "D",
+    "text": "Any technician may redesign a PSE repair locally, working out a scheme in the hangar without approved data"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "PSE identification drives the structural inspection programme (SSI tasks); repairs to PSEs demand approved data and recording.",
+   "whyOthersAreWrong": {
+    "B": "PSEs are precisely the parts that must be inspected.",
+    "C": "PSE is an airframe structural classification.",
+    "D": "Local redesign of PSE repairs is prohibited."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "loads"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-110-024",
+  "stem": "Load factor (n) acting on the structure in a steep turn or pull-up multiplies which loads on the wing?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the weight of the fuel in the tanks, increasing the load carried by the fuel alone while the rest of the aircraft weight stays unchanged"
+   },
+   {
+    "id": "B",
+    "text": "The lift the wing must produce, and therefore the bending loads in the wing structure, by the factor n"
+   },
+   {
+    "id": "C",
+    "text": "The cabin pressure differential, raising the difference between cabin and outside pressure in proportion to the load factor in the manoeuvre"
+   },
+   {
+    "id": "D",
+    "text": "The drag of the fuselage only, increasing the air resistance of the fuselage while the lift required from the wing remains exactly the same"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "At load factor n the wing supports n times the aircraft weight, so spar bending and attachment loads scale with n.",
+   "whyOthersAreWrong": {
+    "A": "Fuel weight is part of aircraft weight but the factor applies to total lift, not fuel alone.",
+    "C": "Pressure differential is set by the pressurisation system, not manoeuvre load factor.",
+    "D": "Drag is not multiplied by the manoeuvre load factor in this sense."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "fail-safe"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-110-025",
+  "stem": "A fail-safe structure differs from a safe-life structure in that fail-safe design:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Provides multiple load paths so that failure of one element is survived until it is detected at inspection"
+   },
+   {
+    "id": "B",
+    "text": "Guarantees the part can never crack, because the design ensures cracking cannot occur in service"
+   },
+   {
+    "id": "C",
+    "text": "Removes the need for any inspection programme, leaving the structure in service without inspections"
+   },
+   {
+    "id": "D",
+    "text": "Is designed for one single load path of maximum strength, concentrating the load in one strong element"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Fail-safe philosophy assumes damage can occur and ensures residual strength with detectable damage; safe-life instead retires parts at a calculated life.",
+   "whyOthersAreWrong": {
+    "B": "Cracking is assumed possible; detection and redundancy manage it.",
+    "C": "Inspections are essential to the fail-safe concept.",
+    "D": "Multiple paths are the opposite of a single path design."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "damage-tolerance"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-110-026",
+  "stem": "Damage tolerance design adds which requirement on top of fail-safe redundancy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The structure must be replaced at half its calculated life, retiring the complete structure at the midpoint of the life originally calculated for it"
+   },
+   {
+    "id": "B",
+    "text": "Demonstrated slow crack growth and inspection intervals set so damage is found before residual strength falls below the required level"
+   },
+   {
+    "id": "C",
+    "text": "Cracks must be impossible by material choice, selecting materials in which cracks can never start so that growth behaviour does not have to be considered"
+   },
+   {
+    "id": "D",
+    "text": "Only one inspection at manufacture is required, with no further inspections needed once the structure has been checked before entering service"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Damage tolerance quantifies crack growth and ties inspection intervals to it, keeping residual strength above the regulatory minimum.",
+   "whyOthersAreWrong": {
+    "A": "Fixed retirement is the safe-life approach, not damage tolerance.",
+    "C": "No material makes cracks impossible.",
+    "D": "Intervals are recurring and calculated, not a single check."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "11.0",
+  "tcSectionTitle": "Basic Structural Concepts",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Basic Structural Concepts",
+  "topicPath": [
+   {
+    "code": "11.0",
+    "title": "Basic Structural Concepts"
+   },
+   {
+    "code": "11.1",
+    "title": "Basic Structural Concepts"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "structure",
+   "loads"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "11.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-110-027",
+  "stem": "In a pressurised fuselage, the skin mainly carries cabin pressure as which type of stress in the shell?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pure bending stress only, acting on the shell as the cabin pressure bends the fuselage skin between the frames that support it along its length"
+   },
+   {
+    "id": "B",
+    "text": "Torsional shear from the engines, twisting the fuselage shell as engine torque is transmitted back through the airframe structure behind them"
+   },
+   {
+    "id": "C",
+    "text": "Hoop (circumferential) tensile stress, about twice the longitudinal stress from pressure"
+   },
+   {
+    "id": "D",
+    "text": "Compressive buckling stress, squeezing the shell panels until they buckle under the pressure acting on the cabin from the outside in flight"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Pressure loads a cylinder in tension: hoop stress is the dominant shell stress and is roughly double the longitudinal pressure stress.",
+   "whyOthersAreWrong": {
+    "A": "Bending exists from flight loads but pressure itself loads the shell in tension.",
+    "B": "Engine torque does not load the fuselage shell this way.",
+    "D": "Pressure puts the shell in tension, not compression."
+   }
+  }
  }
 ]

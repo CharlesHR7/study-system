@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Compass, KeyRound, MapPin } from 'lucide-react';
+import { AlertTriangle, Compass, KeyRound, MapPin } from 'lucide-react';
 
 import type {
   DesignedBlock,
@@ -128,6 +128,36 @@ function RenderBlock({ block }: { block: DesignedBlock }) {
               >
                 <span className="absolute left-1/2 top-0 h-2.5 w-14 -translate-x-1/2 -translate-y-1/2 rotate-[-1.5deg] rounded-[2px] bg-[#f59e0b]/50" aria-hidden />
                 <div className="font-display text-[13px] font-extrabold text-[#0b1e3a]">{t.term}</div>
+                <div
+                  className="mt-0.5 text-[13px] leading-snug text-[#334155]"
+                  dangerouslySetInnerHTML={{ __html: t.defHtml }}
+                />
+              </div>
+            ))}
+          </div>
+        </section>
+      );
+    case 'traps':
+      // Exam traps (padrão da casa, Charles 22/dez/2026): post-its
+      // rosa de aviso — mesmo molde dos Key terms, cor e ícone de
+      // armadilha; cada post-it é uma armadilha nomeada e classificada
+      // ("Nome (tipo)" + como ela aparece na prova).
+      return (
+        <section>
+          <div className="mb-2 flex items-center gap-2">
+            <AlertTriangle className="h-4 w-4 text-[#be123c]" />
+            <h3 className="font-display text-[12px] font-extrabold uppercase tracking-[0.14em] text-[#881337]">
+              {block.label}
+            </h3>
+          </div>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {block.terms.map((t) => (
+              <div
+                key={t.term}
+                className="relative rounded-[6px] border border-[#fda4af] bg-[#fff1f2] px-3.5 pb-3 pt-4 shadow-[0_2px_8px_rgba(13,33,63,0.06)]"
+              >
+                <span className="absolute left-1/2 top-0 h-2.5 w-14 -translate-x-1/2 -translate-y-1/2 rotate-[1.5deg] rounded-[2px] bg-[#f43f5e]/40" aria-hidden />
+                <div className="font-display text-[13px] font-extrabold text-[#881337]">{t.term}</div>
                 <div
                   className="mt-0.5 text-[13px] leading-snug text-[#334155]"
                   dangerouslySetInnerHTML={{ __html: t.defHtml }}

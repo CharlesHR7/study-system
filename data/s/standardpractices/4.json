@@ -1084,5 +1084,1285 @@
    }
   ],
   "version": 1
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "turnbuckles"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-018",
+  "stem": "A turnbuckle is safetied and inspection shows three threads exposed outside the barrel on one terminal. What is the rule?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No more than three threads may be exposed outside the turnbuckle barrel"
+   },
+   {
+    "id": "B",
+    "text": "Up to six threads may be exposed if the cable tension is correct, correct tension alone being enough to accept a terminal showing six threads"
+   },
+   {
+    "id": "C",
+    "text": "Thread exposure is not limited if safety wire is installed, the safety wire making any amount of exposed thread at the barrel acceptable"
+   },
+   {
+    "id": "D",
+    "text": "Exposed threads are only a cosmetic concern, the number showing outside the barrel having no bearing on the strength of the terminal connection"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The three-thread limit ensures enough thread engagement remains inside the barrel for full terminal strength.",
+   "whyOthersAreWrong": {
+    "B": "Six exposed threads would leave engagement below the required minimum.",
+    "C": "Safety wire does not change the engagement requirement.",
+    "D": "Thread engagement is a strength requirement, not cosmetics."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "cables"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-019",
+  "stem": "Which cable construction is described as 7 x 19?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nineteen strands of seven wires each, a very stiff cable, the 7x19 designation being read with the strand count given by the second number"
+   },
+   {
+    "id": "B",
+    "text": "Seven strands, each made of nineteen wires, giving a flexible cable used where it runs over pulleys"
+   },
+   {
+    "id": "C",
+    "text": "A single strand of nineteen wires used for bracing, the designation describing one strand only rather than a stranded cable construction"
+   },
+   {
+    "id": "D",
+    "text": "Seven wires total, twisted into one strand, the two numbers in the designation together giving the total wire count of the finished cable"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "In 7x19, the first number is the strand count and the second the wires per strand; the many fine wires make it extra flexible for pulley runs.",
+   "whyOthersAreWrong": {
+    "A": "That reverses the designation; 19x7 would be the stiff construction described.",
+    "C": "One strand of 19 wires is 1x19, used for bracing, not 7x19.",
+    "D": "Seven wires in one strand would be 1x7, not a standard flexible control cable."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "cables"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-040-020",
+  "stem": "A control cable shows a broken wire at a point where it passes over a pulley. Why is this location treated so seriously?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because pulleys are the only place cables can break, wear elsewhere along the cable run never being a reason to reject a control cable"
+   },
+   {
+    "id": "B",
+    "text": "Because broken wires at pulleys can always be repaired by splicing, a worn section at a pulley being restored to full strength by a splice"
+   },
+   {
+    "id": "C",
+    "text": "Repeated bending over pulleys fatigues the outer wires, and wear there indicates the cable is at the end of its service life"
+   },
+   {
+    "id": "D",
+    "text": "Because the pulley, not the cable, must always be replaced, cable wear found at a pulley being treated as a defect of the pulley itself alone"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Flexing over pulleys concentrates wear and fatigue on the cable's outer wires; broken wires there are a reject condition for the cable.",
+   "whyOthersAreWrong": {
+    "A": "Cables can fail elsewhere, but pulley contact is the most severe wear zone.",
+    "B": "Aircraft control cables are not repaired by splicing in service.",
+    "D": "The finding condemns the cable; pulley condition is checked separately."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "cables"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-021",
+  "stem": "What is the purpose of the fairlead through which a control cable passes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To change the cable direction by ninety degrees, the fairlead acting as the turning point that redirects the cable run around the structure"
+   },
+   {
+    "id": "B",
+    "text": "To increase cable tension automatically, the fairlead taking up slack in the run and raising the rigging tension as the cable passes through it"
+   },
+   {
+    "id": "C",
+    "text": "To splice two cable lengths together, the fairlead serving as the joint where the ends of two cable lengths are permanently connected to each other"
+   },
+   {
+    "id": "D",
+    "text": "To guide the cable and prevent it from chafing against structure, without changing its direction significantly"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Fairleads support and align cables where they pass through structure, preventing contact and wear; large direction changes use pulleys.",
+   "whyOthersAreWrong": {
+    "A": "Ninety-degree direction changes are the job of pulleys.",
+    "B": "Tension is set by turnbuckles, not fairleads.",
+    "C": "Splicing is done with swaged terminals, not fairleads."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "cables"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-022",
+  "stem": "A swaged terminal on a control cable must be checked after swaging with a gauge. What does the gauge verify?",
+  "options": [
+   {
+    "id": "A",
+    "text": "That the terminal has been compressed to the correct after-swage diameter, indicating full strength"
+   },
+   {
+    "id": "B",
+    "text": "That the cable tension is within limits, the after-swage diameter of the terminal being the measurement from which rigging tension is read off"
+   },
+   {
+    "id": "C",
+    "text": "That the terminal is the correct colour code, the go/no-go gauge checking the colour marking applied to the terminal at the time of manufacture"
+   },
+   {
+    "id": "D",
+    "text": "That the threads match the turnbuckle barrel, the gauge confirming that the terminal thread form and pitch are correct for the barrel it screws into"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Go/no-go gauging of the swaged dimension proves the compression achieved the specified grip on the cable.",
+   "whyOthersAreWrong": {
+    "B": "Cable tension is measured with a tensiometer, not the swage gauge.",
+    "C": "Colour is not a swaging acceptance criterion.",
+    "D": "Thread fit is checked by engagement, not by the swage gauge."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "bolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-023",
+  "stem": "Why are aluminum alloy bolts restricted in structural use?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They cannot be manufactured with threads, aluminum being impossible to thread, so aluminum bolts are always used in plain unthreaded holes only"
+   },
+   {
+    "id": "B",
+    "text": "They have lower strength and are used mainly in light, non-critical applications with specific markings"
+   },
+   {
+    "id": "C",
+    "text": "They corrode instantly on contact with steel structure, an aluminum bolt dissolving as soon as it touches steel, whatever protection is applied"
+   },
+   {
+    "id": "D",
+    "text": "They are reserved for propeller and rotor hubs, aluminum bolts being the specified fastener for the highly loaded hub installations on the aircraft"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Aluminum bolts are limited to lightly loaded applications; primary structure uses steel bolts of the specified grade.",
+   "whyOthersAreWrong": {
+    "A": "They are threaded normally; strength is the limitation.",
+    "C": "They need galvanic protection with steel, but do not corrode instantly.",
+    "D": "Propeller hubs require high-strength steel bolts, the opposite application."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "bolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-024",
+  "stem": "A technician must distinguish a close-tolerance bolt from a standard bolt. What identifies it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is always longer than a standard bolt, close-tolerance bolts being made longer than ordinary bolts of the same nominal diameter in every case"
+   },
+   {
+    "id": "B",
+    "text": "It has finer threads along its whole length, the close tolerance referring to the thread pitch, which is finer than that of a standard bolt throughout"
+   },
+   {
+    "id": "C",
+    "text": "Special head marking, and a shank machined to very tight diameter tolerance for interference-free precision fits"
+   },
+   {
+    "id": "D",
+    "text": "It is identified only by its packaging label, the bolt itself carrying no head marking or other feature by which it can be recognised once unpacked"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Close-tolerance bolts carry a distinctive marking (such as a raised triangle) and are used where holes are reamed to a precise fit.",
+   "whyOthersAreWrong": {
+    "A": "Length is independent of tolerance class.",
+    "B": "Thread pitch is not the distinguishing feature.",
+    "D": "Markings on the bolt itself provide identification in the shop."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "bolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-040-025",
+  "stem": "What does the part number AN4-6A tell the technician about a bolt?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is a 4-inch long bolt with 6 threads per inch, the two numbers in the part number giving the length in inches and the thread pitch directly"
+   },
+   {
+    "id": "B",
+    "text": "It is an aluminum bolt for 6-volt electrical use, the numbers in the part number referring to the bolt material and the voltage of the circuit it serves"
+   },
+   {
+    "id": "C",
+    "text": "The numbers give the torque value to apply, the part number telling the technician exactly how much torque the installed bolt must be tightened to"
+   },
+   {
+    "id": "D",
+    "text": "AN standard, 1/4-inch diameter (4/16), 6/8-inch nominal length, with an undrilled shank (A suffix)"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "In AN numbering, the first figure is diameter in sixteenths of an inch and the second is length in eighths; 'A' means no cotter hole in the shank.",
+   "whyOthersAreWrong": {
+    "A": "The figures are coded sixteenths and eighths, not inches and thread pitch.",
+    "B": "The code says nothing about electrical use.",
+    "C": "Torque comes from torque tables, not the part number."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "blind-fasteners"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-026",
+  "stem": "Blind rivets (such as CherryMAX or Huck types) are selected for a repair when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Access is available from only one side of the joint and the specific blind fastener is approved for that structural application"
+   },
+   {
+    "id": "B",
+    "text": "The joint is a primary wing spar splice, blind fasteners being the approved choice for splicing primary spar structure wherever access is difficult"
+   },
+   {
+    "id": "C",
+    "text": "Solid rivets would take too long to install, installation time alone being sufficient reason to substitute blind fasteners for solid rivets in structure"
+   },
+   {
+    "id": "D",
+    "text": "The repair is inside a sealed fuel tank in all cases, blind fasteners being used only for tank repairs and never for other one-sided structural joints"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Blind fasteners exist for one-side access, but only types and locations approved in the repair data may be used structurally.",
+   "whyOthersAreWrong": {
+    "B": "Primary spar splices require solid fasteners per the design data.",
+    "C": "Convenience or speed never justifies a fastener substitution.",
+    "D": "Tank repairs have their own restrictions on blind fasteners."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "lockbolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-027",
+  "stem": "A hi-shear rivet / lockbolt system (such as Hi-Lok) achieves its clamping because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The pin melts slightly during installation to fuse the sheets, the heat generated as the pin is driven welding the pin and the sheets into one piece"
+   },
+   {
+    "id": "B",
+    "text": "A pin is installed to a controlled fit and a collar is swaged or torqued to a set preload, giving a consistent clamp-up"
+   },
+   {
+    "id": "C",
+    "text": "The collar is purely decorative after installation, the collar contributing nothing to the clamp-up or strength of the finished lockbolt joint"
+   },
+   {
+    "id": "D",
+    "text": "It depends on the bucking bar weight used, the clamp-up of a lockbolt joint varying with the weight of the bar held against it during installation"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Pin-and-collar fasteners give a controlled, repeatable preload and are inspected by collar condition and pin protrusion.",
+   "whyOthersAreWrong": {
+    "A": "No melting or fusing occurs in these mechanical fasteners.",
+    "C": "The collar carries the locking and preload function; it is structural.",
+    "D": "They are installed with dedicated tooling, not bucking bars."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "panel-fasteners"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-028",
+  "stem": "Dzus-type quarter-turn fasteners are used on cowls and access panels because they:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Carry primary structural loads between panels, quarter-turn fasteners being designed to transfer the main structural loads across a removable panel joint"
+   },
+   {
+    "id": "B",
+    "text": "Are installed permanently with rivets, a quarter-turn fastener becoming a permanent part of the panel once it has been riveted into place at manufacture"
+   },
+   {
+    "id": "C",
+    "text": "Allow rapid opening and closing while positively locking with a quarter turn, but are not structural fasteners"
+   },
+   {
+    "id": "D",
+    "text": "Provide a fluid-tight seal around the panel, the quarter-turn fastener compressing the panel edge to seal the joint against fluids and pressure leakage"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Quarter-turn fasteners give quick access with a positive lock indication, sized for panel retention, not primary structure.",
+   "whyOthersAreWrong": {
+    "A": "They must not be used as structural joints.",
+    "B": "They are removable by design, the opposite of permanent riveting.",
+    "D": "Sealing is provided by gaskets or sealant, not the fastener itself."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "corrosion"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-029",
+  "stem": "When different metals must be joined, why is cadmium plating used on steel fasteners installed in aluminum structure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cadmium makes the fastener magnetic for inspection, the plating allowing magnetic inspection methods to be used on the installed fastener in the joint"
+   },
+   {
+    "id": "B",
+    "text": "Cadmium increases the fastener's tensile strength significantly, the thin plating layer adding a large part of the total tensile strength of the fastener"
+   },
+   {
+    "id": "C",
+    "text": "Cadmium prevents the need for any torque control, a cadmium-plated fastener being tightened by feel alone with no specified torque value to be observed"
+   },
+   {
+    "id": "D",
+    "text": "Cadmium is galvanically close to aluminum, reducing corrosion of the joint, and it also protects the steel"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Cadmium plating places the fastener near aluminum in the galvanic series, limiting corrosion while protecting the steel bolt itself.",
+   "whyOthersAreWrong": {
+    "A": "Magnetism is not the purpose of the plating.",
+    "B": "Plating does not change the bolt's rated strength.",
+    "C": "Torque control is still fully required."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "nuts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-040-030",
+  "stem": "A nut plate (anchor nut) is riveted inside a closed structure. What is its function?",
+  "options": [
+   {
+    "id": "A",
+    "text": "It provides a fixed threaded anchor so a bolt or screw can be installed and removed from one side"
+   },
+   {
+    "id": "B",
+    "text": "It reinforces the skin against bending loads in the area around the fastener hole"
+   },
+   {
+    "id": "C",
+    "text": "It acts as a washer that can be replaced from outside when worn"
+   },
+   {
+    "id": "D",
+    "text": "It locks two skins together permanently once it is riveted in place"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Anchor nuts are fixed internally so removable panels and equipment can be bolted without access to the nut side.",
+   "whyOthersAreWrong": {
+    "B": "They are fastening devices, not structural reinforcement.",
+    "C": "The nut element can be replaced on some types, but that is not its primary function.",
+    "D": "Bolts through them are removable, so the joint is not permanent."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "bolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-031",
+  "stem": "A bolt head is marked with a single raised line (dash) through the centre. In the standard marking system this identifies:",
+  "options": [
+   {
+    "id": "A",
+    "text": "An aluminum alloy bolt"
+   },
+   {
+    "id": "B",
+    "text": "A corrosion-resistant steel bolt"
+   },
+   {
+    "id": "C",
+    "text": "A standard steel bolt of commercial grade"
+   },
+   {
+    "id": "D",
+    "text": "A close-tolerance bolt"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A single line across the head is the marking for corrosion-resistant (stainless) steel bolts in the aircraft bolt marking system.",
+   "whyOthersAreWrong": {
+    "A": "Aluminum alloy bolts carry different markings (raised lines pattern differs) and are limited in use.",
+    "C": "Standard steel bolts are marked with a triangle-type or asterisk marking, not a single line.",
+    "D": "Close tolerance is shown by a raised triangle or similar special marking."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "bolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-032",
+  "stem": "Why must a bolt be installed with the head up, or toward the front of the aircraft, where the design allows a choice?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the threads are stronger in that direction, a bolt installed head-up carrying its load mainly on the threaded portion of the shank"
+   },
+   {
+    "id": "B",
+    "text": "To make the bolt easier to paint, the head-up position presenting the head to the spray gun when the structure is finished after assembly"
+   },
+   {
+    "id": "C",
+    "text": "So that if the nut is lost, gravity or airflow tends to keep the bolt in the hole"
+   },
+   {
+    "id": "D",
+    "text": "Because nuts are only manufactured for that orientation, a nut made for a head-up bolt being physically unable to run onto a bolt installed the other way"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "The convention keeps a bolt from falling out of its hole if the nut works off, preserving the joint until inspection.",
+   "whyOthersAreWrong": {
+    "A": "Thread strength does not depend on installed direction.",
+    "B": "Painting is not the reason for the convention.",
+    "D": "Nuts fit either orientation; the rule is about retention."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "bolts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-033",
+  "stem": "Grip length of a bolt should be chosen so that:",
+  "options": [
+   {
+    "id": "A",
+    "text": "At least half the threads are inside the material stack, the bolt being selected so the threaded portion bears against the inside of the holes"
+   },
+   {
+    "id": "B",
+    "text": "The bolt is as long as possible to allow extra washers, the grip being deliberately oversized so washers can be stacked under the head and nut"
+   },
+   {
+    "id": "C",
+    "text": "One full thread must remain inside the nut after torquing is hidden, the grip being chosen so the bolt end does not protrude beyond the nut face at all"
+   },
+   {
+    "id": "D",
+    "text": "The grip equals the total thickness of the material being joined, with threads clear of the bearing surfaces"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Threads in bearing reduce joint strength and can damage the hole; the unthreaded grip must span the material thickness.",
+   "whyOthersAreWrong": {
+    "A": "Threads should not bear in the material at all.",
+    "B": "Excess length with washer stacks is limited and not a selection goal.",
+    "C": "Thread protrusion beyond the nut is required, not hidden threads."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "washers"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-034",
+  "stem": "What is the purpose of a washer under the nut (or bolt head) in aircraft installations?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To distribute the clamping load, protect the surface and provide a smooth bearing surface for torquing"
+   },
+   {
+    "id": "B",
+    "text": "To make up for using a bolt that is too short, the washer stack taking up the extra length so a short bolt can still be torqued in the joint"
+   },
+   {
+    "id": "C",
+    "text": "To lock the nut so no cotter pin is needed, the plain washer providing the locking action that keeps the nut from backing off in service"
+   },
+   {
+    "id": "D",
+    "text": "To insulate the joint electrically in all cases, every plain washer being an electrical insulator between the bolt head or nut and the structure"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Washers spread load, prevent galling of the parent material and give a consistent friction surface for correct torque.",
+   "whyOthersAreWrong": {
+    "B": "Washers compensate only small grip differences within limits; they do not fix a short bolt.",
+    "C": "A plain washer provides no locking function.",
+    "D": "Electrical insulation is a special-purpose washer, not the general purpose."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "nuts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-040-035",
+  "stem": "A self-locking nut that can be screwed onto the bolt by hand, with no drag, is found during installation. What must be done?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use it, but add a second plain nut behind it as a locknut"
+   },
+   {
+    "id": "B",
+    "text": "Replace the nut; it has lost its locking friction and must not be reused"
+   },
+   {
+    "id": "C",
+    "text": "Use it with thread-locking compound to restore the lost drag"
+   },
+   {
+    "id": "D",
+    "text": "Use it only on non-structural joints where locking matters less"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Self-locking nuts depend on built-in friction; a nut that spins on freely has lost its locking feature and is unserviceable.",
+   "whyOthersAreWrong": {
+    "A": "Jam-nutting is not an approved substitute in this case.",
+    "C": "Compound does not restore the nut's designed locking action.",
+    "D": "Loss of locking action rejects the nut for any aircraft use."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "nuts"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-040-036",
+  "stem": "Where are castellated shear nuts (AN320 type) intended to be used?",
+  "options": [
+   {
+    "id": "A",
+    "text": "On bolts carrying high tensile loads in the joint assembly"
+   },
+   {
+    "id": "B",
+    "text": "As a substitute for elastic stop nuts in hot areas of the aircraft structure"
+   },
+   {
+    "id": "C",
+    "text": "On bolts loaded in shear only, where lower torque and a cotter pin provide the locking"
+   },
+   {
+    "id": "D",
+    "text": "On propeller hub bolts subject to high vibratory loads in service"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Shear nuts are thin, designed for shear-loaded bolts, torqued low and locked with a cotter pin through the castellations.",
+   "whyOthersAreWrong": {
+    "A": "Their thin section is not rated for high tension loads.",
+    "B": "Hot-area locking uses all-metal locknuts, not shear nuts.",
+    "D": "Propeller bolts use specified tension nuts and procedures."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "4.0",
+  "tcSectionTitle": "Hardware & Materials",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Hardware & Materials",
+  "topicPath": [
+   {
+    "code": "4.0",
+    "title": "Hardware & Materials"
+   },
+   {
+    "code": "4.1",
+    "title": "Hardware & Materials"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "hardware",
+   "safety-wire"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "4.0",
+    "locator": "AC 43.13-1B, Chapter 7 — Aircraft Hardware, Control Cables and Turnbuckles",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-040-037",
+  "stem": "What is the correct way to safety-wire two bolts so the wire works properly?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The wire should be as loose as possible to allow inspection movement, slack in the wire making it easier to check that the bolts are still in place"
+   },
+   {
+    "id": "B",
+    "text": "Both bolts must be wired in the loosening direction for removal ease, so that cutting and removing the wire for maintenance is as simple as possible"
+   },
+   {
+    "id": "C",
+    "text": "A single strand of wire is acceptable for structural bolts, one strand providing all the locking security that a structural bolted joint requires"
+   },
+   {
+    "id": "D",
+    "text": "The wire must be installed so that any loosening rotation of either bolt pulls the wire tighter"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Safety wire is routed so the strand between fasteners is in tension against the loosening direction of each bolt.",
+   "whyOthersAreWrong": {
+    "A": "Slack wire cannot restrain loosening and is a defect.",
+    "B": "Wiring in the loosening direction defeats the purpose entirely.",
+    "C": "Structural bolting uses the specified double-strand (twisted) method."
+   }
+  }
  }
 ]

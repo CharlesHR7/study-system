@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
 import {
@@ -176,7 +177,7 @@ type SignatoryCopyFile = {
 const cx = (...classes: Array<string | false | null | undefined>) =>
   classes.filter(Boolean).join(' ');
 
-const LOGO_SRC = '/ame-one-logo.png'; // put in /public
+const LOGO_SRC = '/logo.png'; // logótipo da casa (Hangar 101), em /public
 
 const signatoryRows = Array.from({ length: 15 }, (_, i) => i);
 
@@ -651,15 +652,55 @@ export default function LogbookUI({
     signatoriesExpanded,
   ]);
 
+  const expandedGroupsRef = useRef(expandedGroups);
+  const signatoriesExpandedRef = useRef(signatoriesExpanded);
   useEffect(() => {
-    // Printing always shows the FULL logbook: every ATA group and the
-    // signatory table expand for print, whatever the screen state is.
-    const onBeforePrint = () => {
-      setExpandedGroups(TASK_GROUPS.map(() => true));
-      setSignatoriesExpanded(true);
+    expandedGroupsRef.current = expandedGroups;
+    signatoriesExpandedRef.current = signatoriesExpanded;
+  }, [expandedGroups, signatoriesExpanded]);
+
+  useEffect(() => {
+    // Imprimir = documento completo: TODOS os grupos ATA e a tabela
+    // de signatários expandem para a impressão, qualquer que seja o
+    // estado no ecrã — e o ecrã volta ao que estava no afterprint.
+    // flushSync: sem ele, o setState do beforeprint pode não
+    // renderizar antes de o browser fotografar a página para a
+    // pré-visualização (era assim que secções recolhidas saíam
+    // impressas recolhidas — queixa do dono, 22/dez/2026). O
+    // matchMedia('print') cobre os browsers que não disparam
+    // beforeprint a tempo.
+    let saved: { groups: boolean[]; signatories: boolean } | null = null;
+    const expandForPrint = () => {
+      if (saved) return;
+      saved = {
+        groups: expandedGroupsRef.current,
+        signatories: signatoriesExpandedRef.current,
+      };
+      flushSync(() => {
+        setExpandedGroups(TASK_GROUPS.map(() => true));
+        setSignatoriesExpanded(true);
+      });
     };
-    window.addEventListener('beforeprint', onBeforePrint);
-    return () => window.removeEventListener('beforeprint', onBeforePrint);
+    const restoreAfterPrint = () => {
+      if (!saved) return;
+      const s = saved;
+      saved = null;
+      setExpandedGroups(s.groups);
+      setSignatoriesExpanded(s.signatories);
+    };
+    const mq = window.matchMedia('print');
+    const onMq = (e: MediaQueryListEvent) => {
+      if (e.matches) expandForPrint();
+      else restoreAfterPrint();
+    };
+    window.addEventListener('beforeprint', expandForPrint);
+    window.addEventListener('afterprint', restoreAfterPrint);
+    mq.addEventListener?.('change', onMq);
+    return () => {
+      window.removeEventListener('beforeprint', expandForPrint);
+      window.removeEventListener('afterprint', restoreAfterPrint);
+      mq.removeEventListener?.('change', onMq);
+    };
   }, [TASK_GROUPS]);
 
   useEffect(() => {
@@ -1107,7 +1148,70 @@ export default function LogbookUI({
   );
 
   return (
-    <div className="p-4 md:p-8 flex justify-center">
+    <div className="logbook-print-outer p-4 md:p-8 flex justify-center">
+      {/* IMPRESSÃO = DOCUMENTO, NÃO A PÁGINA (dono, 22/dez/2026):
+          ao imprimir o logbook sai só o documento (folha de rosto +
+          folhas do logbook) — a moldura da app (header global, zona
+          da barra lateral, separadores) fica fora, os contentores da
+          app perdem largura máxima e enchimento, nenhuma linha ou
+          secção é cortada a meio, os cabeçalhos das tabelas repetem
+          em cada página e os campos viram linhas de documento. As
+          regras com :has(.logbook-root) só valem com o logbook na
+          página. */}
+      <style jsx global>{`
+        @media print {
+          body:has(.logbook-root) header,
+          body:has(.logbook-root) [data-slot="separator-root"] {
+            display: none !important;
+          }
+          body:has(.logbook-root) div:has(> div > main .logbook-root) {
+            max-width: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+          }
+          body:has(.logbook-root) div:has(> main .logbook-root) > div {
+            display: none !important;
+          }
+          body:has(.logbook-root) main {
+            margin: 0 !important;
+            padding: 0 !important;
+          }
+          .logbook-print-outer {
+            display: block !important;
+            padding: 0 !important;
+          }
+          .logbook-root {
+            max-width: none !important;
+            width: 100% !important;
+          }
+          .logbook-root tr {
+            break-inside: avoid;
+            page-break-inside: avoid;
+          }
+          .logbook-root thead {
+            display: table-header-group;
+          }
+          .logbook-root tfoot {
+            display: table-footer-group;
+          }
+          .logbook-root input:not([type="checkbox"]):not([type="radio"]),
+          .logbook-root textarea,
+          .logbook-root select {
+            border: none !important;
+            border-bottom: 1px solid #000 !important;
+            background: transparent !important;
+            -webkit-appearance: none;
+            appearance: none;
+          }
+          .logbook-cover-band {
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+          }
+          @page {
+            margin: 10mm;
+          }
+        }
+      `}</style>
       {featuresLocked && (
         <>
           {/* Sem passe, nem o Ctrl+P imprime o logbook: a folha
@@ -1239,44 +1343,67 @@ export default function LogbookUI({
           </div>
         </div>
 
-        {/* COVER (PRINT ONLY) — no Applicant/File */}
+        {/* COVER (PRINT ONLY) — folha de rosto Hangar 101 (dono,
+            22/dez/2026): página 1 do documento, com a identidade da
+            casa (marinho/âmbar, nome e logótipo), o título do
+            logbook e o nome do candidato. */}
         <div className="print-only break-after-page">
-          <div className="border border-black min-h-[1050px] p-10 relative overflow-hidden">
+          <div className="border-2 border-[#0b1e3a] min-h-[1050px] relative overflow-hidden flex flex-col">
+            <div className="logbook-cover-band bg-[#0b1e3a] text-white px-10 py-8 flex items-center gap-4">
+              <div className="rounded-xl bg-white p-2 shrink-0">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={LOGO_SRC} alt="" className="w-14 h-14 object-contain" />
+              </div>
+              <div>
+                <div className="text-[32px] font-black tracking-wide leading-none">
+                  HANGAR 101
+                </div>
+                <div className="mt-1 text-[11px] uppercase tracking-[0.3em] text-amber-400">
+                  Aircraft Maintenance Training
+                </div>
+              </div>
+            </div>
+            <div className="logbook-cover-band h-2 bg-amber-500" />
+
             <div
               className="absolute inset-0 flex items-center justify-center pointer-events-none"
               style={{ transform: 'rotate(-25deg)' }}
             >
-              <div className="text-[120px] font-black tracking-widest opacity-10">
-                AME ONE
+              <div className="text-[110px] font-black tracking-widest opacity-10">
+                HANGAR 101
               </div>
             </div>
 
-            <div className="relative">
-              <div className="flex items-center justify-center mb-8">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={LOGO_SRC} alt="" className="w-40 opacity-95" />
-              </div>
-
-              <div className="text-[14px] font-semibold text-center">
+            <div className="relative flex-1 flex flex-col items-center justify-center px-10 text-center">
+              <div className="text-[14px] font-semibold">
                 Transport Canada – Maintenance Task Log
               </div>
 
-              <div className="text-[42px] font-black mt-3 text-center">
-                LOGBOOK
-              </div>
+              <div className="text-[46px] font-black mt-3">LOGBOOK</div>
 
-              <div className="mt-3 text-[16px] text-center">
+              <div className="mt-3 text-[16px]">
                 Licence: <span className="font-semibold">{licenceType}</span>{' '}
                 <span className="text-gray-700">— {licenceSubtitle}</span>
               </div>
 
-              <div className="mt-10 text-center text-[12px] text-gray-700">
-                Generated on {generatedDate}
+              <div className="mt-12 w-full max-w-md text-left text-[13px]">
+                <div className="border-b border-black pb-1">
+                  <span className="font-semibold">Applicant name:</span>{' '}
+                  {applicantName || '—'}
+                </div>
+                <div className="border-b border-black pb-1 mt-4">
+                  <span className="font-semibold">File Number:</span>{' '}
+                  {fileNumber || '—'}
+                </div>
               </div>
 
-              <div className="absolute left-10 right-10 bottom-10 text-[11px] text-gray-700 text-center">
-                AME ONE — Logbook Module (Print edition)
+              <div className="mt-10 text-[12px] text-gray-700">
+                Generated on {generatedDate}
               </div>
+            </div>
+
+            <div className="relative px-10 pb-8 text-[11px] text-gray-700 text-center">
+              Hangar 101 — Logbook Module (Print edition)
             </div>
           </div>
         </div>
@@ -2207,11 +2334,11 @@ export default function LogbookUI({
           <div className="border border-black min-h-[1050px] p-10 relative flex flex-col">
             <div className="flex-1 flex items-center justify-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={LOGO_SRC} alt="" className="w-80 opacity-90" />
+              <img src={LOGO_SRC} alt="" className="w-80 max-h-80 object-contain opacity-90" />
             </div>
 
             <div className="text-center text-[11px] text-gray-600 mt-6">
-              AME ONE — Aircraft Maintenance Engineer Platform
+              HANGAR 101 — Aircraft Maintenance Training
               <br />
               Logbook module · Generated on {generatedDate}
             </div>

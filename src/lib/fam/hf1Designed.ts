@@ -37,6 +37,7 @@ import { FAAA1_MEDIA } from './faaa1Media';
 import { FAAP1_MEDIA } from './faap1Media';
 import { ANCBAS1_MEDIA } from './ancbas1Media';
 import { ANCCEL1_MEDIA } from './anccel1Media';
+import { ANCGMP1_MEDIA } from './ancgmp1Media';
 import { TCE1_MEDIA } from './tce1Media';
 import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
@@ -173,6 +174,19 @@ async function lessonBlocks(body: string): Promise<DesignedBlock[]> {
       });
       continue;
     }
+    if (labelled && /^exam traps$/i.test(labelled.label)) {
+      // Exam traps (padrão da casa, Charles 22/dez/2026): bloco de
+      // armadilhas de exame classificadas, no fim da última lição de
+      // cada módulo — mesma chave de parser e mesma segmentação dos
+      // Key terms ("*Nome (tipo)* — descrição."), bloco próprio
+      // 'traps' com post-its próprios no renderer.
+      out.push({
+        type: 'traps',
+        label: labelled.label,
+        terms: await parseKeyTerms(labelled.rest),
+      });
+      continue;
+    }
     if (labelled && /^licence bridge$/i.test(labelled.label)) {
       out.push({ type: 'bridge', label: labelled.label, html: await marked.parse(labelled.rest) });
       continue;
@@ -239,6 +253,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'faap1') return loadDesignedModule('faap1', moduleNum, FAAP1_MEDIA);
   if (courseSlug === 'ancbas1') return loadDesignedModule('ancbas1', moduleNum, ANCBAS1_MEDIA);
   if (courseSlug === 'anccel1') return loadDesignedModule('anccel1', moduleNum, ANCCEL1_MEDIA);
+  if (courseSlug === 'ancgmp1') return loadDesignedModule('ancgmp1', moduleNum, ANCGMP1_MEDIA);
   if (courseSlug === 'tce1') return loadDesignedModule('tce1', moduleNum, TCE1_MEDIA);
   if (courseSlug === 'dgr1') return loadDesignedModule('dgr1', moduleNum, DGR1_MEDIA);
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);

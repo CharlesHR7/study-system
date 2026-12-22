@@ -763,5 +763,1797 @@
    }
   ],
   "version": 1
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "allowable-damage"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-013",
+  "stem": "A dent is classified as 'allowable damage' in the SRM. What does that mean operationally?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The damage must be repaired before the next flight, using a published repair scheme, even though its measured size falls inside the limits given in the data"
+   },
+   {
+    "id": "B",
+    "text": "The aircraft is grounded until the manufacturer approves a concession, with a specific engineering disposition issued for this individual damage case"
+   },
+   {
+    "id": "C",
+    "text": "The damage may remain in service as-is (after any specified cleanup/blending and recording) because it does not reduce strength below required limits"
+   },
+   {
+    "id": "D",
+    "text": "The damage never needs to be recorded or re-inspected, so it can be left off the aircraft records entirely and excluded from all later structural checks"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Allowable damage is damage the SRM permits to stay, with stated conditions such as smooth blending, protection and documentation.",
+   "whyOthersAreWrong": {
+    "A": "Repair before flight applies to damage beyond allowable limits.",
+    "B": "Concessions are for cases outside published data, not for SRM-allowable damage.",
+    "D": "Allowable damage is recorded and monitored per the SRM/programme."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "classification"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-014",
+  "stem": "Damage exceeds the SRM allowable limits but a repair for that element exists in the SRM. The correct classification is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Allowable damage, because a repair exists in the manual for that element, the damage itself can remain in service exactly as found without any work"
+   },
+   {
+    "id": "B",
+    "text": "Non-repairable: the element must always be replaced, since no published repair is ever permitted once the allowable limits have been exceeded"
+   },
+   {
+    "id": "C",
+    "text": "A cosmetic defect that can be filled and painted, treated as a surface finish item with no structural repair and no further engineering assessment"
+   },
+   {
+    "id": "D",
+    "text": "Repairable damage: perform the published SRM repair (or an approved equivalent) and record it as a structural repair"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Damage beyond allowable limits with a published repair is 'repairable damage' — the middle SRM category between allowable and non-repairable.",
+   "whyOthersAreWrong": {
+    "A": "Existence of a repair means the damage is not allowable as-is.",
+    "B": "Replacement is only required when no approved repair covers the damage.",
+    "C": "Structural damage beyond limits is never a cosmetic fill."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "classification"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-120-015",
+  "stem": "When damage is outside both the allowable limits and all published SRM repairs, the disposition must come from:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft manufacturer's engineering (or an approved design organisation) through a specific repair approval before return to service"
+   },
+   {
+    "id": "B",
+    "text": "The senior mechanic's experience with similar damage, relying on repairs he has seen work before on comparable structure in the past"
+   },
+   {
+    "id": "C",
+    "text": "A general AC 43.13 repair chosen by analogy, adapted from a similar-looking case even though the type design data does not cover it"
+   },
+   {
+    "id": "D",
+    "text": "The next scheduled heavy check, with the aircraft flying meanwhile, deferring disposition until the damage is examined at that check"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Non-repairable-per-SRM damage needs a manufacturer/DOA-approved specific repair (often called a concession/RDA-type approval); improvisation is not permitted.",
+   "whyOthersAreWrong": {
+    "B": "Experience does not create design approval for primary structure.",
+    "C": "Generic data cannot be substituted where type-design SRM coverage is exceeded.",
+    "D": "The aircraft cannot keep flying on unapproved structural damage."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "identification"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-016",
+  "stem": "Why does the SRM ask for the damage location by frame and stringer numbers on the fuselage?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Frame numbers are only used for painting references, so that the correct paint scheme and colour boundaries can be applied in each fuselage bay"
+   },
+   {
+    "id": "B",
+    "text": "Allowable limits and repair schemes differ by zone, so the exact structural position decides which figures and limits apply"
+   },
+   {
+    "id": "C",
+    "text": "So the damage can be photographed from outside, giving the photographer a reference point for aiming the camera at the right part of the fuselage"
+   },
+   {
+    "id": "D",
+    "text": "Because stringers are numbered only on the left side, and the frame and stringer references simply mirror that one-sided numbering across the shell"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Fuselage shells are divided into panels between frames/stringers with different gauges and loads; position selects the correct data. Stringers are numbered on both sides.",
+   "whyOthersAreWrong": {
+    "A": "Paint references use zones too, but the structural reason is data selection.",
+    "C": "Photography documents damage but is not why location is defined this way.",
+    "D": "The SRM guide itself stresses LH/RH stringer numbering on both sides."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "dents"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-017",
+  "stem": "In SRM damage measurement, a dent's 'depth-to-width' relationship matters because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the depth of a dent is ever limited, with no regard to how wide or smooth the dent is across the surface of the affected skin panel"
+   },
+   {
+    "id": "B",
+    "text": "Wide dents are always more dangerous than narrow ones, so a broad shallow dent of a given depth is always the worst case for the skin panel"
+   },
+   {
+    "id": "C",
+    "text": "A deep, narrow dent concentrates stress and may hide cracking, while a shallow, wide dent of the same depth may be allowable"
+   },
+   {
+    "id": "D",
+    "text": "Dent shape has no effect once the paint is intact, because an undamaged paint film over the dent proves the skin underneath has not been harmed"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "SRM dent criteria use depth together with width/length (smoothness) because sharp dents are stress raisers and may include cracks at the bottom.",
+   "whyOthersAreWrong": {
+    "A": "Depth alone is not the criterion; ratio and smoothness are specified.",
+    "B": "For the same depth, the narrow sharp dent is the worse case.",
+    "D": "Paint condition does not change the structural assessment."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "scratches"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-018",
+  "stem": "A scratch on aluminum skin is assessed by measuring its depth after cleanup. Why does the SRM limit scratch depth as a percentage of skin thickness in many areas?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because scratches deeper than the limit change the alloy of the skin and alter its material properties"
+   },
+   {
+    "id": "B",
+    "text": "Because deep scratches make the skin magnetic and interfere with the compass and nearby instruments"
+   },
+   {
+    "id": "C",
+    "text": "Because the limit is set by paint adhesion only, since deeper scratches let the paint film lift and peel"
+   },
+   {
+    "id": "D",
+    "text": "Because a scratch is a stress concentration whose severity grows with the fraction of thickness it removes"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Scratch limits protect residual strength and fatigue life; blending limits likewise cap how much thickness rework may remove.",
+   "whyOthersAreWrong": {
+    "A": "Scratching does not change alloy composition.",
+    "B": "Magnetism is irrelevant to aluminum skin scratches.",
+    "C": "Paint adhesion is secondary to the structural limit."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "rework"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-019",
+  "stem": "Blend-out (rework) of surface damage must be smoothly faired, typically with a length-to-depth ratio required by the data, in order to:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Avoid creating a new stress concentration at the edge of the reworked area"
+   },
+   {
+    "id": "B",
+    "text": "Make the area invisible after painting, so that no trace of the rework can be seen once the finish has been applied over the blended region"
+   },
+   {
+    "id": "C",
+    "text": "Reduce the weight of the skin panel, removing enough material over a wide area to give a measurable saving in the weight of the structure"
+   },
+   {
+    "id": "D",
+    "text": "Allow the use of coarser abrasives, so the blending can be finished more quickly with heavier grades than a smooth fairing would permit"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "A smooth, gradual blend spreads stress flow; a dished or stepped rework would itself become the crack starter.",
+   "whyOthersAreWrong": {
+    "B": "Invisibility is cosmetic and not the engineering reason.",
+    "C": "Weight change from blending is negligible.",
+    "D": "Abrasive grade is specified separately; ratio is about geometry."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "cracks"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-120-020",
+  "stem": "A crack is found in a skin panel. Unlike a dent, a crack in primary structure is generally:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Always allowable if shorter than the dent limit, applying the same dimensional criteria used for dents to decide whether the crack can stay"
+   },
+   {
+    "id": "B",
+    "text": "Not allowable as-is: it must be repaired or the part replaced per approved data, because cracks grow under cyclic load"
+   },
+   {
+    "id": "C",
+    "text": "Repairable by blending alone in all cases, simply dressing out the cracked area with abrasive until the surface appears smooth again"
+   },
+   {
+    "id": "D",
+    "text": "Acceptable if it stops at a rivet hole, because the hole arrests the crack and no further action is needed while it remains at that hole"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Cracks propagate with pressurisation cycles, so SRM practice gives them no general allowable category; disposition is repair/replace per data.",
+   "whyOthersAreWrong": {
+    "A": "Dent limits do not apply to cracks.",
+    "C": "Blending cannot remove a through-crack's structural effect.",
+    "D": "A crack reaching a hole is still a crack requiring approved disposition."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "corrosion"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-021",
+  "stem": "Corrosion damage in the SRM is dispositioned after cleanup by measuring the remaining thickness because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Corrosion is allowable in any amount if painted over, sealing the surface under a coat of paint"
+   },
+   {
+    "id": "B",
+    "text": "Thickness is measured only to select the paint colour for the finish over the cleaned area"
+   },
+   {
+    "id": "C",
+    "text": "The element must still meet its minimum allowable thickness after all corroded material is removed"
+   },
+   {
+    "id": "D",
+    "text": "Cleanup depth is not limited in the SRM, so material may be removed to any depth necessary"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Corrosion assessment ends at clean metal; the remaining gauge is compared with SRM minimums to decide allowable vs repair.",
+   "whyOthersAreWrong": {
+    "A": "Painting over corrosion is prohibited practice.",
+    "B": "Colour selection is unrelated to structural thickness.",
+    "D": "Cleanup/rework depth is explicitly limited by the data."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "lightning"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-022",
+  "stem": "A lightning strike leaves small melted spots and a burned fastener row on the fuselage. After the visible damage is assessed, SRM practice also requires:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only repainting of the burned paint, restoring the finish over the melted spots and the fastener row without inspecting anything beyond the marks"
+   },
+   {
+    "id": "B",
+    "text": "No further action if the skin is not punctured, since an unbroken skin surface shows that the strike current caused no damage anywhere else"
+   },
+   {
+    "id": "C",
+    "text": "Replacement of the complete fuselage section in all cases, regardless of what the inspection finds in the structure around the strike marks"
+   },
+   {
+    "id": "D",
+    "text": "Inspection for secondary damage along the current path, including bonding straps, bearings and nearby structure and systems"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Lightning current travels through structure and bonding; exit points and attached systems can be damaged far from the entry mark.",
+   "whyOthersAreWrong": {
+    "A": "Repainting alone ignores current-path damage.",
+    "B": "Absence of puncture does not clear bearings, bonds and systems.",
+    "C": "Section replacement is decided by findings, not automatic."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "impact"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-023",
+  "stem": "Bird-strike damage to a leading edge is found to have deformed the skin and a rib behind it. Why must the inspection extend beyond the visible dent?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Impact energy transfers into supporting structure, so hidden deformation or cracking behind the skin must be excluded before disposition"
+   },
+   {
+    "id": "B",
+    "text": "Because bird strikes always damage the engines as well, and the engines must therefore be inspected whenever any leading edge strike is reported"
+   },
+   {
+    "id": "C",
+    "text": "Only the outer skin is ever inspected after a strike, because the internal structure behind the skin is never affected by an impact of this kind"
+   },
+   {
+    "id": "D",
+    "text": "The rib is inspected only if the skin is punctured through, since hidden damage behind the skin can only occur when the skin itself is breached"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "SRM damage assessment includes the load path behind the impact: ribs, spars and attachments can be bent or cracked under intact-looking skin.",
+   "whyOthersAreWrong": {
+    "B": "Engine involvement depends on strike location; it is not the reason here.",
+    "C": "Internal structure inspection is a standard part of impact assessment.",
+    "D": "Hidden damage can exist without through-puncture."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "repairs"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-024",
+  "stem": "When an SRM repair calls for a doubler with a specific material and thickness, substituting a thicker doubler 'to be safe' is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Always an improvement over the published repair, since a thicker doubler adds extra strength to the joint in every case"
+   },
+   {
+    "id": "B",
+    "text": "Not permitted without approval, because added stiffness changes load distribution and can overload adjacent structure and fasteners"
+   },
+   {
+    "id": "C",
+    "text": "Allowed if the same alloy family is used, provided the substitute belongs to the same general alloy group as specified"
+   },
+   {
+    "id": "D",
+    "text": "Permitted only on fuselage, not on wings, because load distribution concerns apply to wing structure but not the fuselage"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Repairs are designed as a system: an over-stiff patch attracts load and can fail the surrounding original structure.",
+   "whyOthersAreWrong": {
+    "A": "Thicker is not automatically safer in a designed repair.",
+    "C": "Alloy family alone does not make a substitution approved.",
+    "D": "The rule applies to all primary structure."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "repairs"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-120-025",
+  "stem": "An SRM temporary repair (such as a speed-tape or a time-limited patch repair where published) differs from a permanent repair in that it:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Never needs to be recorded in the aircraft records, so the temporary repair can be carried without any entry in the technical or structural files"
+   },
+   {
+    "id": "B",
+    "text": "Can be installed by any person without reference to the SRM, following general workshop practice rather than a published procedure for the repair"
+   },
+   {
+    "id": "C",
+    "text": "Has an explicit life limit or inspection threshold by which the permanent repair must be accomplished"
+   },
+   {
+    "id": "D",
+    "text": "Is stronger than the permanent repair, giving the structure greater strength than the final repair that will eventually replace the temporary one"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Temporary repairs restore service for a defined interval only; the limit is tracked until the permanent repair closes the finding.",
+   "whyOthersAreWrong": {
+    "A": "Temporary repairs are fully documented like any structural work.",
+    "B": "They are installed strictly per the published SRM procedure.",
+    "D": "They are interim strength restorations, not superior ones."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "general-repairs"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-026",
+  "stem": "The SRM 'general repair' sections (such as typical skin repair procedures in chapter 51) are used when:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The technician cannot find the aircraft's own SRM, so a typical repair from any available source may be used as a substitute for the missing data"
+   },
+   {
+    "id": "B",
+    "text": "Any repair is needed on any aircraft type, because the typical repair procedures apply without restriction to every structure and every model"
+   },
+   {
+    "id": "C",
+    "text": "The damage is in the cabin furnishings, since the general repair sections also cover the repair of seats, panels and other interior equipment"
+   },
+   {
+    "id": "D",
+    "text": "The element chapter refers the technician to a standard typical repair for that class of damage"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Chapter 51 standard practices host typical repairs that element chapters invoke; they are part of the same approved SRM system.",
+   "whyOthersAreWrong": {
+    "A": "Typical repairs apply only within the type's SRM, not as a substitute for it.",
+    "B": "They cover defined structural damage classes, not everything.",
+    "C": "Furnishings are not structural SRM repairs."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "records"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-027",
+  "stem": "A repair is completed exactly per an SRM figure. What records must accompany it?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A structural repair record identifying the aircraft, location, SRM reference used, materials and the inspection/release entry, retained with the aircraft's structural repair file"
+   },
+   {
+    "id": "B",
+    "text": "Only a verbal report to the next shift, mentioning the repair during the handover so the following crew knows the work was done on that aircraft"
+   },
+   {
+    "id": "C",
+    "text": "A note in the cabin defect log only, recording the structural repair among the cabin items rather than in the aircraft's structural repair file"
+   },
+   {
+    "id": "D",
+    "text": "No record, because SRM repairs are pre-approved, and pre-approved work does not need to be documented in the records kept for the aircraft"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Pre-approved design does not remove documentation: operators keep a structural repair map/file so later inspections and repairs account for it.",
+   "whyOthersAreWrong": {
+    "B": "Verbal handovers are not maintenance records.",
+    "C": "Structural repairs belong in the technical/structural records, not only the cabin log.",
+    "D": "Pre-approval covers design, not the recording obligation."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "assessment"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-028",
+  "stem": "Before assessing damage near a repair that already exists, the technician must check the existing repair because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Old repairs never affect new damage assessment, so the condition of the structure around an existing repair can be disregarded completely"
+   },
+   {
+    "id": "B",
+    "text": "Overlapping or adjacent repairs interact: combined damage-plus-repair may exceed limits that each item meets alone"
+   },
+   {
+    "id": "C",
+    "text": "The SRM forbids any second repair in the same bay, so new damage next to an existing repair can only be dealt with by replacing the whole bay"
+   },
+   {
+    "id": "D",
+    "text": "Existing repairs must always be removed first, taking out the old doubler and fasteners before the new damage in the area can be assessed at all"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "SRM assessment considers the structural state as found; a previous doubler changes stiffness and remaining margins around new damage.",
+   "whyOthersAreWrong": {
+    "A": "Previous repairs are central to correct assessment.",
+    "C": "Second repairs are possible when the data permits them.",
+    "D": "Removal is decided by the data, not automatic."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "identification"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-029",
+  "stem": "In the Airbus SRM, 'identification' figures for a fuselage panel typically show which information needed for assessment?",
+  "options": [
+   {
+    "id": "A",
+    "text": "The passenger seat layout above the panel, showing which seats are installed over the area so the technician can find the panel from inside the cabin"
+   },
+   {
+    "id": "B",
+    "text": "The paint scheme codes for the zone, identifying the colours and finish boundaries that apply to the exterior surface of that part of the fuselage"
+   },
+   {
+    "id": "C",
+    "text": "Panel boundaries, material and thickness, frame/stringer layout and the rivet pattern of the area"
+   },
+   {
+    "id": "D",
+    "text": "Only the part number of the complete fuselage, giving the single identification number under which the whole fuselage assembly is ordered and supplied"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Identification data defines the element as designed — gauge, material, supports — which the allowable-damage tables then reference.",
+   "whyOthersAreWrong": {
+    "A": "Seat layout is cabin configuration data, not structural identification.",
+    "B": "Paint codes do not define structural capability.",
+    "D": "Part numbers alone do not give gauges and layouts needed."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "damage"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-120-030",
+  "stem": "A nick on the edge of a frame flange is found during inspection. Edge damage is treated strictly in SRM practice because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Edges are never load-carrying parts of a frame, so material lost at a flange edge has no effect on strength"
+   },
+   {
+    "id": "B",
+    "text": "Edge nicks are purely cosmetic findings, affecting only the appearance of the flange and never its strength"
+   },
+   {
+    "id": "C",
+    "text": "The edge can always be filed without limits, dressing out any nick regardless of the material removed"
+   },
+   {
+    "id": "D",
+    "text": "Material removed from a free edge reduces the section where stresses are already highest and can start a crack"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Free edges of flanges carry significant stress; SRM edge-damage limits and blend rules protect the remaining section.",
+   "whyOthersAreWrong": {
+    "A": "Flange edges are part of the load path.",
+    "B": "A nick is a stress raiser, not a cosmetic item.",
+    "C": "Filing/blending is limited by the published rework limits."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "allowable-damage"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-031",
+  "stem": "Why do SRM allowable-damage tables often give smaller limits in pressurised shell areas near doors and windows?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cutouts and pressurisation loads raise local stresses, so those zones have less margin for damage"
+   },
+   {
+    "id": "B",
+    "text": "Because doors and windows are inspected more often, and the smaller limits simply reflect the shorter inspection intervals applied in those areas"
+   },
+   {
+    "id": "C",
+    "text": "Because those areas are made of thicker material, and the thicker skin around the openings is given tighter damage limits for that reason alone"
+   },
+   {
+    "id": "D",
+    "text": "Because passengers can see damage there, and the limits are kept small in those zones so that visible damage never upsets the travelling public"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Door and window surrounds are reinforced cutout zones with high local stress; damage tolerance there is tighter by design.",
+   "whyOthersAreWrong": {
+    "B": "Inspection frequency does not set the engineering limit.",
+    "C": "Thicker material does not explain smaller allowable damage.",
+    "D": "Visibility to passengers is not a structural criterion."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "effectivity"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-032",
+  "stem": "A technician using AirNavX opens the SRM for the wrong aircraft MSN/variant effectivity. Why is that a real risk to the disposition?",
+  "options": [
+   {
+    "id": "A",
+    "text": "AirNavX data is identical for every Airbus ever built, so the limits and repairs shown are the same no matter which aircraft is selected in the system"
+   },
+   {
+    "id": "B",
+    "text": "Allowable limits and repairs are effectivity-dependent; another variant's data may allow damage this aircraft cannot accept"
+   },
+   {
+    "id": "C",
+    "text": "Effectivity only changes the language of the manual, translating the same structural data into the language chosen by the person reading the manual"
+   },
+   {
+    "id": "D",
+    "text": "The SRM contains no variant differences, because all variants of the type share identical structure, gauges and repair schemes throughout"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Structural gauges and repairs vary by variant and MSN; the guide for SRM use stresses checking effectivity before applying limits.",
+   "whyOthersAreWrong": {
+    "A": "Airbus publishes variant-specific structural data.",
+    "C": "Language is a display setting, not effectivity.",
+    "D": "Variant differences are exactly what effectivity flags."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "mapping"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-033",
+  "stem": "During damage mapping, the technician sketches the dent with its length, width, depth and distance to the nearest frame, stringer and fastener row. This mapping is required because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "The sketch is only for the insurance claim, providing the measurements the insurer needs to settle the claim"
+   },
+   {
+    "id": "B",
+    "text": "SRM limits depend only on the dent's colour after cleaning, the single parameter used to classify the dent"
+   },
+   {
+    "id": "C",
+    "text": "Every one of those parameters appears in the SRM allowable-damage criteria or repair selection for the element"
+   },
+   {
+    "id": "D",
+    "text": "Distances to structure are never part of the criteria, so the dent's position by frames does not matter"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "SRM criteria combine size, depth and proximity to supporting structure and holes; an incomplete map cannot be dispositioned correctly.",
+   "whyOthersAreWrong": {
+    "A": "The map is an engineering record first.",
+    "B": "Colour is not a criterion.",
+    "D": "Proximity to frames, stringers and fasteners is explicitly used."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "ndt"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-034",
+  "stem": "A dent is smooth, within size limits, but a crack is suspected at its deepest point. The correct next action is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Classify it allowable, since the dent dimensions pass, and the dimensional check alone is enough to close the finding without any further inspection"
+   },
+   {
+    "id": "B",
+    "text": "Fill the dent and monitor it in service, covering the suspect area with filler and watching it during normal operation for any later change"
+   },
+   {
+    "id": "C",
+    "text": "Ignore the suspicion if the dent is shallow, because a shallow dent cannot contain a crack at its base and needs no further examination at all"
+   },
+   {
+    "id": "D",
+    "text": "Perform the NDT method specified for the area (such as HFEC or penetrant after paint removal as applicable) before classifying the dent as allowable"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "A crack changes the disposition completely, so suspected cracking must be excluded by inspection before using dent allowables.",
+   "whyOthersAreWrong": {
+    "A": "Dimensional pass does not cover a possible crack.",
+    "B": "Filling hides a crack and is prohibited as a disposition.",
+    "C": "Depth does not rule out a crack at the dent base."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "records"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus Structure Training",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Airbus Structure Training material - SRM-based damage assessment and repair classification practice",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 3,
+  "id": "ST-120-035",
+  "stem": "Repairs classified as 'major' in structural terms require, beyond the SRM reference itself, what organisational control?",
+  "options": [
+   {
+    "id": "A",
+    "text": "They must be tracked in the operator's structural repair records and considered in the ageing/repair assessment programme for the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "They can be deleted from records after one year, once twelve months have passed since the repair was completed and signed off in the aircraft files"
+   },
+   {
+    "id": "C",
+    "text": "They are exempt from all future inspections, so the repaired area never has to be examined again at any later check during the aircraft's life"
+   },
+   {
+    "id": "D",
+    "text": "They remove the area from the structural sampling programme, taking that part of the structure out of the sampling inspections from then on"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "Major structural repairs stay in the aircraft's permanent structural documentation and feed repair-assessment requirements.",
+   "whyOthersAreWrong": {
+    "B": "Structural records are permanent, not deleted after a year.",
+    "C": "Repaired areas receive specified follow-up inspections.",
+    "D": "Repairs add inspection obligations; they do not remove them."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "classification"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "AC 43.13-1B",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "AC 43.13-1B, Chapter 1 — Structures (general repair principles and inspection)",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-036",
+  "stem": "What is the role of the 'negligible damage' concept found in some SRM/general data?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Damage that the technician may ignore without looking at it, passing the area without examining it against any stated limit"
+   },
+   {
+    "id": "B",
+    "text": "Very minor damage (such as slight scratches within stated limits) that needs no repair and no structural record beyond routine noting"
+   },
+   {
+    "id": "C",
+    "text": "Any damage smaller than the palm of a hand, using hand size as the practical measure of what counts as negligible"
+   },
+   {
+    "id": "D",
+    "text": "Damage that can be hidden under paint, covering it with the finish coat so it no longer shows on the surface"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Negligible damage is a defined, limited category in the data — it still requires the damage to be checked against the stated limits.",
+   "whyOthersAreWrong": {
+    "A": "It must be assessed against the definition, not ignored unseen.",
+    "C": "Size alone, by a hand rule, is not the definition.",
+    "D": "Concealing damage is never an approved category."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "repairs"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-037",
+  "stem": "An SRM skin repair figure specifies fastener type, pitch and edge distances. During installation the mechanic finds one specified fastener unavailable and proposes a visually similar substitute. The correct action is:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Substitute it, because similar-looking fasteners are equivalent, and a fastener of the same appearance will perform the same function in the joint"
+   },
+   {
+    "id": "B",
+    "text": "Add one extra substitute fastener to compensate, installing an additional fastener alongside the substitute to make up for any difference in strength"
+   },
+   {
+    "id": "C",
+    "text": "Do not substitute: use only the fastener specified, or obtain an approved alternative through engineering/the manufacturer"
+   },
+   {
+    "id": "D",
+    "text": "Leave that fastener position empty, omitting the unavailable fastener and completing the repair with one fewer fastener than the figure specifies"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Fastener strength, bearing and galvanic behaviour are part of the repair design; unapproved substitution invalidates the repair.",
+   "whyOthersAreWrong": {
+    "A": "Appearance does not establish equivalence of strength or material.",
+    "B": "Adding fasteners changes the designed pattern and load sharing.",
+    "D": "An empty position removes designed strength from the joint."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "protection"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-038",
+  "stem": "After a permanent structural repair, a corrosion-protection and finish restoration step is mandatory because:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Paint is needed to hide the repair from passengers, so that the doubler and fastener rows cannot be noticed by anyone looking at the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Protection is only required on military aircraft, whose operating environments make corrosion protection necessary in a way civil aircraft do not need"
+   },
+   {
+    "id": "C",
+    "text": "New doublers are supplied already protected for life, carrying a finish from the supplier that never needs renewal after the doubler is installed"
+   },
+   {
+    "id": "D",
+    "text": "The repair exposes bare metal and disturbed faying surfaces; without protection the repaired area becomes the next corrosion site"
+   }
+  ],
+  "correctOptionId": "D",
+  "explanation": {
+   "correct": "Cut edges, drilled holes and faying surfaces lose their original protection during repair; restoring it is part of the SRM repair procedure.",
+   "whyOthersAreWrong": {
+    "A": "The reason is durability, not concealment.",
+    "B": "Civil structural repairs equally require protection restoration.",
+    "C": "Doubler material protection does not cover cut edges and joints made in the shop."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "ata"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 1,
+  "id": "ST-120-039",
+  "stem": "In Airbus SRM practice, structural data is organised by ATA chapter. Fuselage structure damage is found primarily in which SRM chapter?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chapter 53, which covers fuselage structure, its damage identification and allowable damage"
+   },
+   {
+    "id": "B",
+    "text": "Chapter 51, which covers only standard practices for all aircraft parts, with the general procedures that apply uniformly to every structural zone"
+   },
+   {
+    "id": "C",
+    "text": "Chapter 57, which covers the wings only, including the damage identification and allowable-damage data published for wing structure and its panels"
+   },
+   {
+    "id": "D",
+    "text": "Chapter 25, which covers equipment and furnishings, including the cabin installations, seats and interior fittings fitted throughout the passenger cabin"
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "correct": "The SRM follows ATA 100: 51 is general/standard practices, 52 doors, 53 fuselage, 54 nacelles, 55 stabilisers, 56 windows, 57 wings.",
+   "whyOthersAreWrong": {
+    "B": "Chapter 51 holds general procedures, not the fuselage damage data itself.",
+    "C": "Chapter 57 is wings, a different zone.",
+    "D": "Chapter 25 is cabin equipment, not primary fuselage structure."
+   }
+  }
+ },
+ {
+  "ratingCode": "S",
+  "examCode": "ST",
+  "tcSectionCode": "12.0",
+  "tcSectionTitle": "Maintenance Procedures",
+  "tcTopicCode": "12.1",
+  "tcTopicTitle": "Maintenance Procedures",
+  "topicPath": [
+   {
+    "code": "12.0",
+    "title": "Maintenance Procedures"
+   },
+   {
+    "code": "12.1",
+    "title": "Maintenance Procedures"
+   }
+  ],
+  "questionType": "single_choice",
+  "tags": [
+   "srm",
+   "workflow"
+  ],
+  "status": "draft",
+  "version": 1,
+  "references": [
+   {
+    "doc": "Airbus A320neo SRM (via AirNavX)",
+    "area": "Structures",
+    "topic": "12.0",
+    "locator": "Guia pratico SRM A320Neo - MCC Azul (2018) - auxiliary guide to locating damage identification and allowable-damage data in the Airbus SRM; final disposition always per the SRM itself",
+    "note": "Draft for in-app validation."
+   }
+  ],
+  "difficulty": 2,
+  "id": "ST-120-040",
+  "stem": "Before using the SRM allowable-damage section for a dent in the fuselage skin, the technician must first complete which step in the SRM workflow?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Order the repair parts from the illustrated parts catalogue, selecting the part numbers listed for the damaged area before assessment"
+   },
+   {
+    "id": "B",
+    "text": "Damage identification: locate the exact structural element, its station/frame/stringer position and the applicable figure in the identification section"
+   },
+   {
+    "id": "C",
+    "text": "Remove the dent by blending and measure afterwards, reworking the damaged skin first and then checking the result against the limits"
+   },
+   {
+    "id": "D",
+    "text": "Ask the operator's MCC to classify the damage by phone, describing the dent verbally and accepting the classification given for it"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "SRM use is sequential: identify the damaged element precisely (chapter identification figures), then read its allowable damage, then select a repair if needed.",
+   "whyOthersAreWrong": {
+    "A": "Parts ordering comes after a repair has been selected.",
+    "C": "Blending before knowing the limits can remove material beyond what is allowed.",
+    "D": "MCC support does not replace the SRM identification step."
+   }
+  }
  }
 ]

@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 27763, `draft count is 27,763 (got ${draft})`); // 27,583 + 180 perguntas de curso do anccel1 (ANAC Célula, 22/dez/2026 — perguntas de curso FAM-ANCCEL, NÃO banco de exame); antes: 27,379 + 204 do ancbas1
+check(draft === 28081, `draft count is 28,081 (got ${draft})`); // 27,895 + 186 questões do banco S (publicação dos rascunhos S1/S2/S3 após reequilíbrio de comprimento e auditoria independente de chaves, 22/dez/2026 — banco de exame, NÃO perguntas de curso; ver auditoria/banco-s-rascunhos-publicados-2026-12-22.md); antes: 27,763 + 132 do ancgmp1
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

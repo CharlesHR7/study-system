@@ -38,7 +38,7 @@ export const PART_A: Record<string, Hf1MediaEntry> = {
       kind: 'cols',
       cols: [
         { title: 'Quick test', lines: ['Three questions per lesson:', 'did the lesson land?'] },
-        { title: 'S bank', lines: ['313 exam-style questions:', 'rehearse the S examinations'] },
+        { title: 'S bank', lines: ['499 exam-style questions:', 'rehearse the S examinations'] },
         { title: 'Module', lines: ['Lessons on one area,', 'closing with its glossary'] },
         { title: 'Licence bridge', lines: ['Closing paragraph tying module', 'to licence and examinations'] },
       ],
