@@ -24,7 +24,7 @@ import {
   GRANT_LOGBOOK_KEY,
   getReviewerGrantScope,
 } from '@/lib/grants';
-import { ALL_LICENCE_IDS, effectiveEntitlement } from '@/lib/planEntitlements';
+import { ALL_LICENCE_IDS, effectiveEntitlement, logbookFeaturesAllowed } from '@/lib/planEntitlements';
 import { FAM_COURSES, courseAccessProducts, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
 import { isDemoFamProduct } from '@/lib/fam/foundingAccess';
 
@@ -251,19 +251,20 @@ export function canAccessModule(access: UserAccess, moduleKey: string): boolean 
 /**
  * Funções do logbook que exigem passe (correção do dono, 12/dez/2026):
  * imprimir, adicionar o mecânico signatário (endorser) e pedir
- * assinaturas. Vale a flag `logbook` da licença do logbook OU de
- * qualquer licença (a compra avulsa do logbook acende a flag em
- * todas) OU a linha de produto 'logbook' de um grant com escopo.
- * Registar tarefas NÃO passa por aqui — é do gratuito.
+ * assinaturas. Vale a flag `logbook` da licença DESSE logbook (o
+ * passe da própria licença acende-a na sua linha; a compra avulsa
+ * do logbook acende-a em TODAS as linhas, no webhook) OU a linha de
+ * produto 'logbook' de um grant com escopo. Um passe de OUTRA
+ * licença não destrava as funções deste logbook (furo corrigido
+ * 22/dez/2026 — a régua pura é logbookFeaturesAllowed, em
+ * planEntitlements.ts). Registar tarefas NÃO passa por aqui — é do
+ * gratuito.
  */
 export function canUseLogbookFeatures(
   access: UserAccess,
   licenceId?: string | null,
 ): boolean {
-  const key = String(licenceId ?? '').trim().toLowerCase();
-  if (key && access.licenseEntitlements[key]?.logbook) return true;
-  if (access.licenseEntitlements[GRANT_LOGBOOK_KEY]?.logbook) return true;
-  return Object.values(access.licenseEntitlements).some((e) => e.logbook);
+  return logbookFeaturesAllowed(access.licenseEntitlements, licenceId);
 }
 
 /** Mensagem única das rotas quando o basic tenta uma função do passe. */

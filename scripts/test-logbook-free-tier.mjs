@@ -91,7 +91,9 @@ check('null state grants nothing', client.canAccessModuleFromState(null, 'e.logb
 console.log('server + routes — source:');
 const serverAuth = fs.readFileSync('src/lib/serverAuth.ts', 'utf8');
 check("serverAuth.canAccessModule opens '<lic>.logbook' for any licence holder", /if \(moduleId === 'logbook'\) return true;/.test(serverAuth));
-check('serverAuth.canUseLogbookFeatures reads the logbook flags', /export function canUseLogbookFeatures[\s\S]*?licenseEntitlements\[key\]\?\.logbook/.test(serverAuth));
+check('serverAuth.canUseLogbookFeatures delegates to the pure rule (logbookFeaturesAllowed)', /export function canUseLogbookFeatures[\s\S]*?logbookFeaturesAllowed\(access\.licenseEntitlements/.test(serverAuth));
+const planEnt = fs.readFileSync('src/lib/planEntitlements.ts', 'utf8');
+check('logbookFeaturesAllowed reads the flag of THAT licence (no any-licence fallback)', /export function logbookFeaturesAllowed[\s\S]*?entitlements\[key\]\?\.logbook/.test(planEnt) && !/Object\.values\(entitlements\)\.some/.test(planEnt));
 check('serverAuth exports the shared locked error', /export const LOGBOOK_FEATURES_LOCKED_ERROR/.test(serverAuth));
 
 const create = fs.readFileSync('src/app/api/logbook/create/route.ts', 'utf8');

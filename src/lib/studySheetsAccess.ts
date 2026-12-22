@@ -11,6 +11,7 @@ import {
   type SheetLicence,
 } from '@/lib/studySheets/data';
 import { MODULE_SHEETS } from '@/lib/studySheets/moduleSheets';
+import { sheetOpensFor } from '@/lib/studySheets/sheetGate';
 
 // Study Sheets — régua do dono, 21/dez/2026 (decisões 02:15–02:18):
 //
@@ -30,6 +31,12 @@ import { MODULE_SHEETS } from '@/lib/studySheets/moduleSheets';
 //    comprou mantém o acesso até ao fim do período pago: a linha
 //    'sheets-<licença>' premium continua a abrir a casa inteira.
 // 4. Sem folhas grátis desde 21/dez/2026 (a amostra é a demo).
+// 5. Correção 22/dez/2026 (prova ao vivo com a Compra Teste): o
+//    passe de Balloons deixou de derivar a casa AME, e a decisão de
+//    abertura (studySheets/sheetGate.ts) passou a decidir folhas
+//    ligadas a módulos PELAS LIGAÇÕES — antes, uma casa aberta
+//    qualquer abria todas as folhas de agência ALL, ligadas ou não
+//    a licenças do aluno (P05/C01 inteiras com só Balloons+HF1).
 // DONO/ADMIN + validador pleno entram direto ('all').
 
 /** Corte da granularidade: linhas premium concedidas antes disto
@@ -45,6 +52,15 @@ const SHEET_LICENCE_LINKS: Map<string, Set<string>> = (() => {
       if (!map.has(link.sheetId)) map.set(link.sheetId, new Set());
       map.get(link.sheetId)!.add(licenceId);
     }
+  }
+  return map;
+})();
+
+/** Licença de banco → casa (família) a que pertence. */
+const HOUSE_OF_LICENCE: Map<string, SheetLicence> = (() => {
+  const map = new Map<string, SheetLicence>();
+  for (const house of Object.keys(SHEET_FAMILY_LICENCES) as SheetLicence[]) {
+    for (const id of SHEET_FAMILY_LICENCES[house]) map.set(id, house);
   }
   return map;
 })();
@@ -90,7 +106,15 @@ export async function sheetAccessDetailForUser(): Promise<SheetAccessDetail | 'a
       detail.houseOpen.add(licence);
       continue;
     }
-    const familyRows = SHEET_FAMILY_LICENCES[licence].filter((id) => premium.has(id));
+    // Balloons NÃO conta como linha-fonte da casa AME (correção
+    // 22/dez/2026): é licença própria, com passe próprio — quem só
+    // tem Balloons abre as folhas de Balloons (abaixo), não a casa
+    // AME inteira. Antes, um passe de Balloons pré-corte derivava
+    // houseOpen=AME por esta lista e, combinado com as folhas de
+    // agência ALL, abria folhas de licenças nunca compradas.
+    const familyRows = SHEET_FAMILY_LICENCES[licence].filter(
+      (id) => id !== 'balloons' && premium.has(id),
+    );
     if (familyRows.length === 0) continue;
     const grandfathered = familyRows.some(
       (id) => (premium.get(id) ?? 0) < SHEETS_GRANULARITY_CUTOFF_MS,
@@ -102,19 +126,25 @@ export async function sheetAccessDetailForUser(): Promise<SheetAccessDetail | 'a
       detail.granularHouses.add(licence);
     }
   }
+  // Passe de Balloons: derivação granular da própria licença — abre
+  // as folhas ligadas aos módulos de Balloons (ex.: R-TC05/BREGS) e
+  // mais nenhuma. (O bundle traz Balloons junto com M/E/S/REGS; as
+  // folhas AME desses clientes vêm das linhas dessas licenças.)
+  if (premium.has('balloons')) detail.granularLicences.add('balloons');
   return detail;
 }
 
 function detailOpensSheet(detail: SheetAccessDetail, sheetId: string): boolean {
-  const licences = sheetLicences(sheetId);
-  if (licences.some((l) => detail.houseOpen.has(l))) return true;
+  // A decisão pura vive em studySheets/sheetGate.ts (uma só régua
+  // para leitor novo, vista legada e listagens): folha ligada a
+  // módulos decide pelas ligações; sem ligação, pela casa.
   const linked = SHEET_LICENCE_LINKS.get(sheetId);
-  if (linked && linked.size > 0) {
-    for (const id of linked) if (detail.granularLicences.has(id)) return true;
-    return false;
-  }
-  // Folha sem ligação a módulos: abre com qualquer passe da casa.
-  return licences.some((l) => detail.granularHouses.has(l));
+  return sheetOpensFor(
+    detail,
+    sheetLicences(sheetId),
+    linked ? [...linked] : undefined,
+    (id) => HOUSE_OF_LICENCE.get(id),
+  );
 }
 
 /** Licenças (casas) de Study Sheets com algum acesso — para listagens. */

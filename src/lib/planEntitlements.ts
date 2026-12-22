@@ -112,6 +112,32 @@ export function hasActiveLogbook(
   return rows.some((row) => effectiveEntitlement(row, now).logbook);
 }
 
+/**
+ * Funções do logbook de UMA licença (imprimir, signatários e pedidos
+ * de assinatura desse logbook) — função pura, sem sessão nem BD.
+ * Vale a flag `logbook` da licença DESSE logbook, ou a linha avulsa
+ * 'logbook' (GRANT_LOGBOOK_KEY, de grant de validador). A compra
+ * avulsa do logbook acende a flag em TODAS as linhas (webhook), e o
+ * passe da própria licença acende a flag na sua linha — por isso a
+ * verificação por licença chega.
+ *
+ * Furo corrigido (22/dez/2026, ordem do dono): a versão anterior
+ * aceitava a flag de QUALQUER licença (`some(e => e.logbook)`), e
+ * como comprar um passe acende a flag na linha desse passe, um passe
+ * de Balloons (sem logbook nenhum) destravava imprimir e pedir
+ * assinaturas no logbook M. Um passe de outra licença NÃO destrava
+ * as funções deste logbook.
+ */
+export function logbookFeaturesAllowed(
+  entitlements: Record<string, { logbook?: boolean | null } | undefined>,
+  licenceId?: string | null,
+): boolean {
+  const key = String(licenceId ?? '').trim().toLowerCase();
+  if (key && entitlements[key]?.logbook) return true;
+  if (entitlements['logbook']?.logbook) return true;
+  return false;
+}
+
 // Central mapping (no complicated counters in DB)
 export function experienceForPlan(plan: PlanTier): Omit<LicenseExperience, 'plan'> {
   if (plan === 'premium') {

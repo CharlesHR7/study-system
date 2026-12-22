@@ -225,9 +225,14 @@ export function canAccessModuleFromState(state: StudentState | null, moduleKey: 
 /**
  * Funções do logbook que exigem passe (12/dez/2026): imprimir,
  * adicionar o mecânico signatário e pedir assinaturas. Espelho de
- * serverAuth.canUseLogbookFeatures — vale a flag da licença pedida,
- * a de qualquer licença (o avulso acende todas) ou a linha de
- * produto 'logbook' de um grant. Linha ausente = basic = sem funções.
+ * serverAuth.canUseLogbookFeatures (régua pura: logbookFeaturesAllowed
+ * em planEntitlements.ts) — vale a flag da licença DESSE logbook (o
+ * passe da própria licença acende-a na sua linha; o avulso acende-a
+ * em todas as linhas, no webhook) ou a linha de produto 'logbook'
+ * de um grant. Um passe de OUTRA licença NÃO destrava as funções
+ * deste logbook (furo corrigido 22/dez/2026: o antigo `some()` sobre
+ * todas as linhas deixava um passe de Balloons abrir imprimir/pedir
+ * assinatura no logbook M). Linha ausente = basic = sem funções.
  */
 export function hasLogbookFeaturesFromState(
   state: StudentState | null,
@@ -237,9 +242,7 @@ export function hasLogbookFeaturesFromState(
   const key = String(licenceId ?? '').trim().toLowerCase();
   if (key && state.licenseEntitlements?.[key]?.logbook) return true;
   if (state.licenseEntitlements?.['logbook']?.logbook) return true;
-  return Object.values(state.licenseEntitlements ?? {}).some(
-    (e) => !!e?.logbook,
-  );
+  return false;
 }
 
 export async function hasModule(moduleKey: string): Promise<boolean> {
