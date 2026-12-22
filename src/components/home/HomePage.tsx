@@ -272,7 +272,7 @@ const PT: Dict = {
   ],
   demoTitle: 'Experimenta agora',
   demoLead:
-    'A amostra jogável da casa: três questões reais, com correção imediata e a fonte nomeada — como acontece dentro do curso. Sem conta, sem email.',
+    'A amostra jogável da casa: três questões do banco de amostra, com correção imediata e a fonte nomeada — como acontece dentro do curso. Sem conta, sem email.',
   hfTitle: 'A demo completa — Human Factors One',
   hfText: 'Um curso inteiro aberto, sem conta: folhas, questões comentadas e simulado. É a única coisa grátis da casa — o resto abre com o passe.',
   hfBtn: 'Abrir a demo completa',
@@ -506,7 +506,7 @@ const EN: Dict = {
   ],
   demoTitle: 'Try it now',
   demoLead:
-    'The house’s playable sample: three real questions, with instant correction and the source named — just like inside the course. No account, no email.',
+    'The house’s playable sample: three questions from the sample set, with instant correction and the source named — just like inside the course. No account, no email.',
   hfTitle: 'The full demo — Human Factors One',
   hfText: 'A whole course open, no account: sheets, explained questions and a mock exam. It is the only free thing in the house — everything else opens with a pass.',
   hfBtn: 'Open the full demo',
@@ -740,7 +740,7 @@ const ES: Dict = {
   ],
   demoTitle: 'Pruébalo ahora',
   demoLead:
-    'La muestra jugable de la casa: tres preguntas reales, con corrección inmediata y la fuente nombrada — como ocurre dentro del curso. Sin cuenta, sin correo.',
+    'La muestra jugable de la casa: tres preguntas del banco de muestra, con corrección inmediata y la fuente nombrada — como ocurre dentro del curso. Sin cuenta, sin correo.',
   hfTitle: 'La demo completa — Human Factors One',
   hfText: 'Un curso entero abierto, sin cuenta: hojas, preguntas comentadas y simulacro. Es lo único gratis de la casa — el resto se abre con el pase.',
   hfBtn: 'Abrir la demo completa',
@@ -974,7 +974,7 @@ const FR: Dict = {
   ],
   demoTitle: 'Essayez maintenant',
   demoLead:
-    'L’échantillon jouable de la maison : trois vraies questions, correction immédiate et source nommée — comme dans le cours. Sans compte, sans courriel.',
+    'L’échantillon jouable de la maison : trois questions de la banque d’échantillon, correction immédiate et source nommée — comme dans le cours. Sans compte, sans courriel.',
   hfTitle: 'La démo complète — Human Factors One',
   hfText: 'Un cours entier ouvert, sans compte : fiches, questions commentées et examen blanc. C’est la seule chose gratuite de la maison — le reste s’ouvre avec un pass.',
   hfBtn: 'Ouvrir la démo complète',

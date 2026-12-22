@@ -48,7 +48,7 @@ export default async function PublicStudySheetPage({
             <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-slate-600">
               As Study Sheets estão incluídas no passe de cada licença — quem paga o
               banco recebe o curso de folhas da mesma licença. A amostra grátis da
-              casa é o modo demo: questões reais, sem conta.
+              casa é o modo demo: questões de amostra, sem conta.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <Link

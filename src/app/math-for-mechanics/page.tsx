@@ -70,7 +70,7 @@ export default function MathForMechanicsPage() {
             <b>Nível 3 · Física aplicada</b> → <b>Nível 4 · Elétrica e digital</b> →{' '}
             <b>Nível 5 · Prova e hangar</b>. Sem garantia e sem magia: quem fecha o pacote de ~20 min por dia
             domina a escada em três meses; quem não faz, não domina. A amostra da casa é a
-            demo pública — questões reais, sem conta.
+            demo pública — questões de amostra, sem conta.
           </p>
           <div className="mt-5">
             <Link

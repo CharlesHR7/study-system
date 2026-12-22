@@ -74,7 +74,7 @@ export default function MetrologyForMechanicsPage() {
             <b>Nível 5 · No hangar</b> — decisão serve/condena, calibração, repetibilidade, caso
             final. Sem garantia e sem magia: quem fecha o pacote de ~20 min por dia domina a
             escada; quem não faz, não domina. A amostra da casa é a
-            demo pública — questões reais, sem conta.
+            demo pública — questões de amostra, sem conta.
           </p>
           <div className="mt-5">
             <Link
