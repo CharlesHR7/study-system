@@ -77,5 +77,17 @@ for (const lic of ['e', 's', 'balloons']) {
   check(`logbook ${lic} reutiliza o mesmo LogbookUI`, wrapper.includes("from '@/app/app/m/logbook/LogbookUI'"));
 }
 
+console.log('6. defeitos da verificação autenticada (Compra Teste, 22/dez/2026):');
+{
+  const shellHeader = read('src/components/AppShellHeader.tsx');
+  check('AppShellHeader tem a classe app-shell-header', shellHeader.includes('app-shell-header flex items-center'));
+  check('regra :has(.logbook-root) esconde o cabeçalho da secção', ui.includes('body:has(.logbook-root) .app-shell-header'));
+  check('folha de rosto cabe numa página (250mm, não 1050px)', ui.includes('min-h-[250mm]') && !ui.includes('min-h-[1050px]'));
+  check('capa deriva a licença do próprio logbook (licenceKey)', ui.includes("licenceKey === 'balloons'") && ui.includes('ownLicenceType'));
+  check('estado da capa nasce na licença própria', /useState<'M' \| 'E' \| 'S' \| 'B'>\(\s*ownLicenceType,?\s*\)/.test(ui));
+  check('sem selector livre da licença da capa', !ui.includes('setLicenceType(e.target.value'));
+  check('carregamentos corrigem valores divergentes', (ui.match(/setLicenceType\(ownLicenceType\)/g) ?? []).length >= 2);
+}
+
 console.log(`\n${checks} verificações, ${failures} falhas`);
 process.exit(failures ? 1 : 0);

@@ -286,8 +286,24 @@ export default function LogbookUI({
   const [applicantName, setApplicantName] = useState('');
   const [fileNumber, setFileNumber] = useState('');
 
-  // ✅ normalized licenceType for cover
-  const [licenceType, setLicenceType] = useState<'M' | 'E' | 'S' | 'B'>('M');
+  // A licença da capa é a DESTE logbook — a da rota que o abre
+  // (m/e/s/balloons) — nunca uma escolha livre: cada página de
+  // logbook é de uma licença só. O selector livre antigo, com
+  // default 'M', punha "Licence: M — Airplane & Helicopter" na
+  // capa do logbook de Balloons (verificação autenticada como
+  // Compra Teste, 22/dez/2026). Valores guardados que divirjam
+  // são corrigidos para a licença própria nos carregamentos.
+  const ownLicenceType: 'M' | 'E' | 'S' | 'B' =
+    licenceKey === 'e'
+      ? 'E'
+      : licenceKey === 's'
+        ? 'S'
+        : licenceKey === 'balloons'
+          ? 'B'
+          : 'M';
+  const [licenceType, setLicenceType] = useState<'M' | 'E' | 'S' | 'B'>(
+    ownLicenceType,
+  );
 
   const generatedDate = useMemo(() => new Date().toISOString().slice(0, 10), []);
 
@@ -467,13 +483,14 @@ export default function LogbookUI({
           setApplicantName(parsed.applicantName);
         if (parsed?.fileNumber !== undefined) setFileNumber(parsed.fileNumber);
 
-        // ✅ allow loading older values safely
+        // ✅ allow loading older values safely — mas a capa é
+        // sempre a licença deste logbook (ownLicenceType).
         if (parsed?.licenceType) {
           const t = String(parsed.licenceType).toUpperCase();
           if (t === 'M' || t === 'E' || t === 'S' || t === 'B') {
-            setLicenceType(t as 'M' | 'E' | 'S' | 'B');
+            setLicenceType(ownLicenceType);
           } else if (t === 'M1/M2' || t === 'M1M2') {
-            setLicenceType('M'); // previous value -> new
+            setLicenceType(ownLicenceType); // previous value -> own licence
           }
         }
 
@@ -815,7 +832,8 @@ export default function LogbookUI({
             setFileNumber(payload.cover.fileNumber);
             const t = String(payload.cover.licenceType).toUpperCase();
             if (t === 'M' || t === 'E' || t === 'S' || t === 'B') {
-              setLicenceType(t as 'M' | 'E' | 'S' | 'B');
+              // A capa é sempre a licença deste logbook.
+              setLicenceType(ownLicenceType);
             }
             setTaskStatus(arr.taskStatus);
             setDateCompleted(arr.dateCompleted);
@@ -1205,6 +1223,13 @@ export default function LogbookUI({
             body:has(.logbook-root) [data-slot="separator-root"] {
               display: none !important;
             }
+            /* O cabeçalho da secção (AppShellHeader: voltar +
+               título da secção) NÃO é um <header> — é uma div;
+               sem esta regra ele imprimia por cima da folha de
+               rosto (verificação autenticada, 22/dez/2026). */
+            body:has(.logbook-root) .app-shell-header {
+              display: none !important;
+            }
             body:has(.logbook-root) div:has(> div > main .logbook-root) {
               max-width: none !important;
               margin: 0 !important;
@@ -1271,19 +1296,14 @@ export default function LogbookUI({
             </button>
 
             <div className="flex items-center gap-2">
-              <select
-                className="rounded-full border border-white/40 bg-[#0b1e3a] px-2 py-1 font-semibold text-white"
-                value={licenceType}
-                onChange={(e) =>
-                  setLicenceType(e.target.value as 'M' | 'E' | 'S' | 'B')
-                }
-                title="Licence type (cover)"
+              {/* A licença da capa é a deste logbook — leitura,
+                  não escolha (ver ownLicenceType). */}
+              <span
+                className="rounded-full border border-white/40 bg-[#0b1e3a] px-3 py-1 font-semibold text-white"
+                title="Licence type (cover) — the licence of this logbook"
               >
-                <option value="M">M</option>
-                <option value="E">E</option>
-                <option value="S">S</option>
-                <option value="B">B</option>
-              </select>
+                {licenceType}
+              </span>
 
               <button
                 type="button"
@@ -1350,9 +1370,15 @@ export default function LogbookUI({
         {/* COVER (PRINT ONLY) — folha de rosto Hangar 101 (dono,
             22/dez/2026): página 1 do documento, com a identidade da
             casa (marinho/âmbar, nome e logótipo), o título do
-            logbook e o nome do candidato. */}
+            logbook e o nome do candidato.
+            Altura da folha: 250mm — cabe na área imprimível com a
+            margem @page de 10mm TANTO em Letter (259,4mm úteis;
+            papel da verificação de 22/dez) como em A4 (277mm). Os
+            1050px antigos (~277,8mm) passavam a área do Letter e o
+            rodapé da capa caía sozinho na página 2, empurrando o
+            corpo para a 3. */}
         <div className="print-only break-after-page">
-          <div className="border-2 border-[#0b1e3a] min-h-[1050px] relative overflow-hidden flex flex-col">
+          <div className="border-2 border-[#0b1e3a] min-h-[250mm] relative overflow-hidden flex flex-col">
             <div className="logbook-cover-band bg-[#0b1e3a] text-white px-10 py-8 flex items-center gap-4">
               <div className="rounded-xl bg-white p-2 shrink-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -2333,9 +2359,11 @@ export default function LogbookUI({
           </tbody>
         </table>
 
-        {/* BACK COVER (PRINT ONLY) — no Applicant/File */}
+        {/* BACK COVER (PRINT ONLY) — no Applicant/File.
+            Mesma régua da folha de rosto: 250mm, para caber numa
+            página em Letter e A4 (1050px fragmentava no fim). */}
         <div className="print-only">
-          <div className="border border-black min-h-[1050px] p-10 relative flex flex-col">
+          <div className="border border-black min-h-[250mm] p-10 relative flex flex-col">
             <div className="flex-1 flex items-center justify-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={LOGO_SRC} alt="" className="w-80 max-h-80 object-contain opacity-90" />

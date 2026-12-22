@@ -66,7 +66,7 @@ export default function AppShellHeader({
   const showTitle = !hideTitle && !!(displayTitle || displaySubtitle);
 
   return (
-    <div className="flex items-center justify-between gap-3">
+    <div className="app-shell-header flex items-center justify-between gap-3">
       <Button asChild variant="outline" className="btn-outline-light">
         <Link href={backHref}>
           <ArrowLeft className="h-4 w-4" />
