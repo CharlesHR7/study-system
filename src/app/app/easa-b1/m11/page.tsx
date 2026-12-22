@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
+import EasaM11CourseCard from '@/components/spaces/EasaM11CourseCard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
@@ -46,6 +47,7 @@ export default function EasaStudyPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
+          courseSlot={<EasaM11CourseCard licenceId="easa-b1" bare />}
           defaultTestQuestionCount={140}
         />
       ) : locked ? (

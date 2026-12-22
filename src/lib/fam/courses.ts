@@ -32,6 +32,7 @@ import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
 import easaM7Meta from '../../../data/fam/easa-m7/metadata.json';
 import easaM6Meta from '../../../data/fam/easa-m6/metadata.json';
+import easaM11Meta from '../../../data/fam/easa-m11/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -334,6 +335,27 @@ export const FAM_COURSES: FamCourse[] = [
   // trilha EASA (accessProducts: easa-a/b1/b2/b3); não se vende
   // avulso. Páginas desenhadas como o HF1/Balões/REGS/M10/M9/M7.
   toCourse('easa-m6', easaM6Meta),
+  // EASA Module 11 — Aeroplane Aerodynamics, Structures and
+  // Systems (21/dez/2026, ordem do dono: "Pode fazer até finalizar
+  // todos" — o M11 é a primeira frente da cadeia de fecho EASA):
+  // o QUINTO curso escrito pela casa para a EASA One, sobre este
+  // motor (category 'licence'). 23 módulos, 92 lições, 276
+  // perguntas, espinha no syllabus ACTUAL do Appendix I ao Part-66
+  // — sub-módulos 11.1–11.21 na redacção do Regulamento (UE)
+  // 2023/989 COM as alterações do Regulamento (UE) 2025/111
+  // (título do módulo e linhas 11.8/11.10 substituídas; 11.8(a) ao
+  // nível 3 para B1.1/B1.2; 11.10 em cinco partes, ATA 28+47) —
+  // escrito das fontes oficiais (EUR-Lex, Easy Access Rules/AMC1,
+  // corrigendum EASA ao ED Decision 2023/019/R) e do conhecimento
+  // de domínio público (FAA-H-8083-31/32, AC 43.13-1B), e
+  // confrontado em cobertura com o mapa do notebook EASA
+  // (auditoria/cobertura-easa-m11-2026-12-21.md). O banco EASA-M11
+  // (exame) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-EASA-M11). Acesso: incluído nos passes das trilhas
+  // que TÊM M11 (accessProducts: easa-a/b1/b3 — a trilha B2 não tem
+  // Módulo 11); não se vende avulso. Páginas desenhadas como o
+  // HF1/Balões/REGS/M10/M9/M7/M6.
+  toCourse('easa-m11', easaM11Meta),
 ];
 
 /**
