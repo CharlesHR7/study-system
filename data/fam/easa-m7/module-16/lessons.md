@@ -1,0 +1,91 @@
+# EASA One · Module 7 — Module 16: 7.14.3 Additive Manufacturing
+
+*Sub-module 7.14.3 closes the materials-and-processes block of Module 7 with the newest way of making a part: building it layer by layer from a digital model instead of cutting it from solid. The syllabus asks for the common additive manufacturing techniques and their influence on the mechanical properties of the finished part, and for the inspection of additively manufactured parts together with the common production failures the inspector must be able to recognise.*
+
+---
+
+## Lesson 16.1 — Common Additive Manufacturing Techniques
+
+Every conventional process you have met in this module takes material away or forces it into shape: machining cuts, forging squeezes, casting pours. **Additive manufacturing builds the part up**, depositing material only where the finished component needs it, one thin layer at a time, under the control of a digital model. The word "additive" is the whole definition — nothing is subtracted to reach the final shape, although a printed part may still be machined afterwards to finish its critical faces.
+
+The family divides by the form in which the feedstock arrives and the energy that fixes it. In **powder bed fusion**, a thin layer of metal powder is spread across a build plate and a laser or electron beam melts the areas the model calls for; the plate drops by one layer thickness, fresh powder is spread, and the cycle repeats until the part stands complete inside a cake of unmelted powder. This is the process behind most flight-worthy metal additive parts, because it produces dense material with fine detail. In **directed energy deposition**, powder or wire is fed directly into a melt pool created by a laser, arc or electron beam as the head moves — a coarser, faster process, well suited to adding material onto an existing part or building large, simple shapes. In **material extrusion**, a heated filament of polymer is laid down in beads through a nozzle, the process of the familiar desktop printer, used in aviation mainly for tooling, jigs, cabin items and prototypes rather than primary structure. **Binder jetting** glues powder together with a printed binder and sinters the result afterwards, and **sheet lamination** bonds and cuts stacked sheets; both appear in the syllabus family even though their flight applications are narrower.
+
+What all of these share matters more to the maintainer than what separates them. The part is born from **a qualified digital definition**: the model, the machine, the feedstock batch, the process parameters and the post-processing together form the approved data for that part. Change one element and you have, in certification terms, a different part until the change is substantiated. That is why an additively manufactured component arrives with a pedigree — build records, feedstock traceability and test evidence — that a casting or a machined blank never needed in the same form.
+
+It also explains where additive parts are actually used. The process rewards **complexity that machining punishes**: internal cooling passages, lattice structures that are light because they are mostly air, brackets consolidated from an assembly of pieces into one printed piece, and obsolete parts re-created from a scanned or remodelled definition when the original tooling is long gone. Where a part is a simple block with holes, machining still wins on cost and certainty, and the competent technician is not surprised to find both processes on the same aircraft.
+
+**On the ramp:** when a printed part reaches your bench, treat its paperwork as part of the component. The build record and material traceability are not bureaucracy around the part — for an additive part, they are how you know what the part actually is.
+
+**Key terms:** *Additive manufacturing* — building a part layer by layer from a digital model by depositing material only where the finished part needs it. *Powder bed fusion* — an additive process in which a laser or electron beam selectively melts layers of metal powder spread on a build plate. *Directed energy deposition* — an additive process in which powder or wire is fed into a melt pool created by a laser, arc or electron beam as the head moves. *Material extrusion* — an additive process in which heated polymer filament is laid down in beads through a nozzle. *Layer* — one deposited thickness of material; the finished part is the sum of its layers and their bonding.
+
+---
+
+## Lesson 16.2 — How the Process Shapes Mechanical Properties
+
+A machined part inherits its properties from the billet it was cut from: material made in bulk, tested in bulk, and predictable in every direction. An additive part makes its material **at the same time as it makes its shape**, and that single fact governs everything the syllabus wants you to understand about its mechanical properties. The properties are not bought with the powder; they are created by the process, layer by layer, and they vary with how the part was built.
+
+The first consequence is **anisotropy — properties that differ with direction**. Layers bond to each other across interfaces, and the bond between layers is rarely the equal of the material within a layer. A part loaded along its layers and the same part loaded across them can behave as two different materials, the cross-layer direction typically the weaker. The designer answers this with **build orientation**: choosing which way the part stands in the machine so that the principal loads in service run in the strong directions. Orientation is therefore part of the approved definition, not a workshop preference — a part printed in a different orientation from the qualified build is not the same part.
+
+The second consequence is **porosity**. Where the energy delivered is insufficient, or the powder is disturbed, microscopic voids remain between tracks and layers. Each void is a stress raiser and a fatigue initiation site, and a population of them lowers strength and, above all, fatigue life. The third is **residual stress**: every layer is melted, contracts as it cools, and is restrained by the cold material beneath it, so a finished part can carry locked-in stresses large enough to distort it when it is cut from the build plate, or to add silently to the service loads. The fourth is surface condition: an as-built additive surface is rough by machined standards, and roughness is a fatigue debit that must be accounted for or removed.
+
+The industry answers all four with **post-processing**, and the student should read post-processing as part of manufacture, not as optional finishing. Stress-relief heat treatment relaxes the locked-in stresses; **hot isostatic pressing** — heat under high gas pressure — closes internal porosity; machining finishes the faces where fit and fatigue demand a machined surface; and the full heat treatment develops the final microstructure and properties. The mechanical properties quoted for an additive part are the properties **after** its specified post-processing, produced by its specified parameters, in its specified orientation. Strip any of those away and the quoted numbers no longer describe the part in your hand.
+
+**On the ramp:** never judge an additive part by the standards of a casting or a forging. Rough as-built surfaces, visible layer lines and support marks can all be normal for the process; what matters is whether the part matches its own approved definition — and that is a question for the part's data and records, not for your eye alone.
+
+**Key terms:** *Anisotropy* — mechanical properties that differ with the direction in which the material is loaded; in additive parts, the cross-layer direction is typically the weakest. *Porosity* — microscopic voids left within the material where tracks or layers failed to fuse completely; each void is a fatigue initiation site. *Residual stress* — stress locked into a part by the repeated melting and constrained cooling of its layers, capable of distorting the part or adding to service loads. *Build orientation* — the direction in which a part stands in the machine during the build, chosen so principal service loads run in the strong directions; part of the approved definition. *Post-processing* — the operations after the build — stress relief, hot isostatic pressing, heat treatment, machining — that develop the part's final properties.
+
+---
+
+## Lesson 16.3 — Inspection of Additively Manufactured Parts
+
+Inspection of a conventional part asks one question: does this piece match the drawing? Inspection of an additive part asks that question and a harder one behind it: **was the material itself made correctly?** The defects that matter most in additive manufacture — porosity, unfused layers, internal voids — are inside the part, invisible to the eye and to the micrometer. The inspection system for additive parts is therefore built in layers of its own, and the syllabus expects you to know each of them.
+
+The first layer is **process evidence**. Because the material is created during the build, the build itself is inspected: machine records of parameters, alarms and interruptions, the identity and condition of the feedstock batch, and the calibration state of the machine. Alongside the parts, the build normally carries **witness coupons** — test pieces built in the same run, from the same powder, under the same parameters, which can be destructively tested for tensile strength and examined in section so that the parts themselves do not have to be cut up. The coupon is the part's representative at its own trial: what the coupon shows, the build is taken to be.
+
+The second layer is **inspection of the part itself**, and it divides by what each method can see. Dimensional inspection — by coordinate measuring machine or by scanning — verifies the geometry, remembering that an additive part may distort when freed from its supports. Surface inspection, visual and with the surface NDT of Module 7.18, addresses the as-built finish and any surface-breaking flaws. For the interior, the workhorse is **computed tomography**: X-ray scanning that reconstructs the part in three dimensions and reveals internal porosity, inclusions and unfused regions that no surface method can reach. Conventional ultrasonics and radiography have their place on simpler geometries, but the complex internal shapes that justify additive manufacture are exactly the shapes that defeat them, which is why CT grew up with the process.
+
+The third layer is judgement. Acceptance of an additive part is made **against the criteria of its own approved data** — the allowable size, number and location of indications for that part, in that material, for that application. There is no universal "small pores are fine" rule the inspector may carry from part to part, because a pore population that a cabin bracket tolerates may be unacceptable in a fatigue-critical fitting. Where the evidence does not meet the criteria, the part is rejected or referred to the design organisation; it is never argued into service on the ramp.
+
+**On the ramp:** an additive part with missing build records is an unserviceable part, however good it looks. The records, the coupon results and the inspection evidence are the chain that connects the physical piece to its approval — break the chain and the piece is just metal in the shape of a part.
+
+**Key terms:** *Computed tomography (CT)* — X-ray scanning that reconstructs a part in three dimensions, revealing internal porosity, inclusions and unfused regions. *Witness coupon* — a test piece built in the same run, from the same feedstock and parameters as the parts, destructively tested as their representative. *Dimensional inspection* — verification of a part's geometry, by measuring machine or scanning, against its digital definition. *Surface finish* — the roughness of the as-built surface, a fatigue factor that the approved data either accepts, limits or requires to be machined away. *Traceability* — the unbroken record linking a part to its feedstock batch, machine, build parameters and inspection evidence.
+
+---
+
+## Lesson 16.4 — Common Production Failures
+
+The failure catalogue of additive manufacturing follows from its physics: a part made of thousands of melted layers can fail wherever a layer was wrong, and the syllabus asks you to recognise the common ways that happens. Learn them as causes, not just as appearances, because the same appearance can come from different causes and the disposition depends on which one it was.
+
+**Lack of fusion** is the fundamental defect: regions where the melt pool failed to bond a track or a layer to the material beneath, leaving flat, crack-like voids inside the part. Its causes are process causes — insufficient energy, excessive speed, a disturbed powder layer, contaminated feedstock — and its danger is that a part can be dimensionally perfect and still be laminated with hidden separations. **Porosity** is its smaller cousin: rounded gas pores from trapped gas in the powder or the melt, or keyhole voids where excessive energy vaporised metal that collapsed into holes. Both live inside the material and are found by the volumetric inspection of the previous lesson, not by looking harder at the surface.
+
+A second family is geometric. **Warping and distortion** come from the residual stresses of Lesson 16.2 winning against the part's stiffness or its supports: corners lift, thin sections curl, and the part leaves the machine a slightly different shape from its model. **Support failure** — supports that detach, break or were inadequate — lets a section move or overheat mid-build and ruins everything above it. **Delamination** is the gross form of poor bonding, whole layers separating, visible at the surface and fatal to the part. A build can also simply stop: power loss, machine fault or an empty feedstock supply leaves an interrupted build, and whether it may be resumed at all is a question for the qualified process, never for the operator's optimism.
+
+A third family is material. **Contaminated or degraded powder** — powder mixed between alloys, carrying moisture or oxide, or re-used beyond its qualified life — poisons the whole build quietly: the machine runs perfectly and produces parts whose material was never the specified material. **Surface defects** complete the catalogue: partially melted particles stuck to the surface, stair-stepping on shallow angles, and roughness beyond the qualified condition, each a fatigue and fit problem in its own right.
+
+The professional conclusion is the one this sub-module has been building towards. In additive manufacture, **production and inspection are one system**: the failures are process failures, the evidence is process evidence, and the maintainer's protection is to work only with parts whose pedigree he can read. A part that arrives without it does not get the benefit of the doubt.
+
+**On the ramp:** if a printed part shows layer separation, distortion or a surface unlike the parts you usually see, do not dress it, blend it or fit it and hope. Quarantine it and raise it through the quality system — with additive parts, a visible oddity is often the surface sign of an invisible condition.
+
+**Key terms:** *Lack of fusion* — flat, crack-like internal voids where the melt pool failed to bond a track or layer to the material beneath; the fundamental additive defect. *Delamination* — gross separation between layers of a build, visible at the surface and fatal to the part. *Warping* — distortion of a part during or after the build as residual stresses overcome its stiffness or supports. *Contaminated powder* — feedstock mixed between alloys, carrying moisture or oxide, or re-used beyond its qualified life, producing parts of the wrong material. *Support failure* — detachment, breakage or inadequacy of the structures holding a part during the build, ruining the sections above the failure.
+
+**Licence bridge:** sub-module 7.14.3 is set at **Level 1 for every category — A, B1, B2 and B3 alike**: familiarisation with the principal elements, knowing the common techniques, how the process shapes the finished part's properties, how such parts are inspected and how their production commonly fails. It sits inside the Module 7 examination, which Appendix II to Part-66 sets at **76 multiple-choice questions in 95 minutes for Category A, 80 in 100 minutes for B1, 60 in 75 minutes for B2 and 80 in 100 minutes for B3, with a pass mark of 75 percent — plus two essay questions of 20 minutes each**, Module 7 being the only Part-66 module that kept essay questions. The Module 7 question bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+## Module 16 Glossary
+
+| Term | Meaning |
+|---|---|
+| Additive manufacturing | Building a part layer by layer from a digital model by depositing material only where needed |
+| Powder bed fusion | Additive process melting layers of metal powder with a laser or electron beam |
+| Directed energy deposition | Additive process feeding powder or wire into a melt pool as the head moves |
+| Material extrusion | Additive process laying down heated polymer filament in beads |
+| Binder jetting | Additive process gluing powder with a printed binder, sintered afterwards |
+| Anisotropy | Mechanical properties that differ with the direction of loading |
+| Porosity | Microscopic voids within the material, each a fatigue initiation site |
+| Residual stress | Stress locked in by repeated melting and constrained cooling of layers |
+| Build orientation | The direction a part stands in the machine; part of its approved definition |
+| Hot isostatic pressing | Heat under high gas pressure, used to close internal porosity |
+| Witness coupon | A test piece built with the parts and destructively tested as their representative |
+| Computed tomography | X-ray scanning reconstructing a part in 3D to reveal internal defects |
+| Lack of fusion | Flat internal voids where a track or layer failed to bond to the material beneath |
+| Delamination | Gross separation between layers of a build |
+| Traceability | The unbroken record linking a part to its feedstock, machine, parameters and inspection |

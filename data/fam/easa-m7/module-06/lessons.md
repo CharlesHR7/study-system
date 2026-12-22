@@ -1,0 +1,92 @@
+# EASA One · Module 7 — Module 06: 7.6 Fits and Clearances
+
+*Sub-module 7.6 turns the drawing's promises into metal: fits and clearances. Its topics run from drill sizes for bolt holes and the classes of fit, through the common system by which fits and clearances are specified, to the schedules of fits and clearances published for aircraft and engines. It closes with the limits for bow, twist and wear, and the standard methods for checking shafts, bearings and other parts — the measurements by which a technician decides whether a used part may go back into service or has reached the end of its life.*
+
+---
+
+## Lesson 6.1 — Drill Sizes and Classes of Fit
+
+A fit begins with a hole, and a hole begins with a drill. The syllabus opens this sub-module with **drill sizes for bolt holes** because the quality of a bolted joint is decided before the bolt is ever offered up: a hole drilled oversize, oval or off position cannot be rescued by the fastener that follows it. Drills are sized in the systems the workshop actually stocks — **metric sizes, fractional inch sizes, and the number and letter gauge series** of the inch system — and the technician selects the drill that produces the hole the drawing and the fit require, allowing for the fact that a drill does not cut a perfect hole of exactly its own diameter: drill condition, material, speed and feed all influence the finished size, which is why critical holes are finished by **reaming** to size rather than trusted to the drill alone.
+
+Between the hole that results and the shaft or bolt that enters it, there is a relationship, and that relationship is the **fit**. Fits divide into three classes, and the names must be exact. A **clearance fit** always leaves a gap: the largest shaft is still smaller than the smallest hole, so the parts assemble freely and can move relative to each other — the fit of a bolt in a clearance hole, or a shaft intended to rotate in a bush. An **interference fit** always overlaps: the smallest shaft is larger than the largest hole, so assembly requires force, heat or cold, and the parts are locked together by the resulting pressure — the fit of a bush pressed into its housing, or a bearing race shrunk onto its seat. A **transition fit** may do either: depending on where the actual sizes fall within their tolerances, the result is a small clearance or a small interference.
+
+Why three classes? Because the joint's job decides its fit. Parts that must move need clearance, and enough of it to hold a lubricant film and to allow for temperature change and contamination. Parts that must never move — that must transmit load as if they were one piece — use interference. Parts that must locate accurately yet still be separable for maintenance live in the transition band. **The class of fit is a design decision recorded on the drawing and in the fits schedule**; it is never the fitter's preference. A clearance hole "improved" by reaming it tight, or an interference bush eased to slip in by hand, is a joint redesigned by the person least authorised to redesign it.
+
+The practical disciplines follow. Drill and ream to the size the data states, with the hole **debured and inspected** before assembly. Keep drills sharp and correctly ground; a blunt or badly ground drill cuts oversize and wanders. Where a hole has been damaged or worn beyond its limit, the repair — oversize fastener, bush, or replacement of the part — is the one the approved data prescribes, at the sizes it prescribes. The hole is small; the consequences travel the whole life of the joint.
+
+**On the ramp:** a bolt that needs drifting in, or drops through under its own weight, is telling you the fit is wrong. Believe it, measure, and consult the schedule — never persuade a joint with a hammer.
+
+**Key terms:** *Fit* — the relationship between the sizes of mating parts, deciding whether they assemble with clearance, interference or either. *Clearance fit* — a fit that always leaves a gap between the mating parts. *Interference fit* — a fit that always overlaps, requiring force, heat or cold to assemble and locking the parts together. *Transition fit* — a fit that may result in small clearance or small interference, depending on actual sizes. *Reaming* — finishing a drilled hole to accurate size and finish with a reamer.
+
+---
+
+## Lesson 6.2 — The Common System of Fits and Clearances
+
+Individual fits on individual drawings would be chaos if every designer invented his own numbers. The industry's answer is the **common system of fits and clearances**: a standardised scheme — the ISO system of limits and fits — in which every fit is built from two ideas the technician must hold clearly: the **basic size**, the nominal dimension from which everything is calculated, and the **tolerance**, the permitted variation on each part, positioned deliberately above, below or astride the basic size to produce the class of fit required.
+
+The system works through two complementary arrangements. In the **hole-basis system**, the hole is kept at a standard condition — its lower limit at the basic size — and the fit is obtained by varying the shaft: smaller for clearance, larger for interference. Hole-basis is the workshop's favourite because holes are made with fixed-size tools — drills and reamers — while shafts are easily turned or ground to any size required. In the **shaft-basis system** the arrangement reverses: the shaft is standard and the hole is varied, used where a single shaft carries several parts requiring different fits, or where standard bar or ground stock dictates the shaft size. Aircraft practice meets both, and the schedule or drawing states which is in use; what matters is that the technician can read the designation and know what it commands.
+
+Designations in the system combine a number and letters: the **basic size**, a letter or letters stating the **fundamental deviation** — where the tolerance zone sits relative to the basic size — and a number stating the **tolerance grade**, how wide the zone is. Capital letters denote holes, small letters shafts. The student is not asked to memorise the tables; he is asked to understand what a designation means when he meets one: that the fit it names is not an accident of two random parts but a **specified relationship**, chosen from standard combinations so that any conforming hole and any conforming shaft, made anywhere, assemble to the intended fit.
+
+One habit of mind completes the picture before the vocabulary does. Because the system is standardised, **a fit is portable knowledge**: the same designation, read on a drawing from any design organisation working to the system, commands the same relationship between the same sizes. That portability is what allows parts made on different continents, in different decades, to meet in one joint and behave as the designer intended — and it is why the technician's duty is to the designation as written. He does not round a tolerance because the workshop's stock is nearer another size, and he does not treat a grade as approximate because the fit "feels" achievable another way. The system's whole value lies in everyone meaning the same thing by the same code.
+
+Two quantities complete the technician's working vocabulary. The **limits** of a part are its maximum and minimum permitted sizes; a part measured outside them is rejected, however well it seems to fit its mate. The **allowance** is the designed difference between the mating limits — the minimum clearance or maximum interference the designer intended. Between the drawing, the designation and the schedule of the next lesson, the system gives maintenance a complete language: any fit can be specified, measured, judged and recorded without opinion entering the sentence.
+
+**On the ramp:** measure both parts, not the assembly's feel. A fit is two numbers compared with four limits — and "it felt right" has never appeared in any schedule as an acceptance criterion.
+
+**Key terms:** *Basic size* — the nominal dimension from which limits and fits are calculated. *Hole-basis system* — the system in which the hole is standard and the fit is obtained by varying the shaft. *Shaft-basis system* — the system in which the shaft is standard and the fit is obtained by varying the hole. *Fundamental deviation* — the position of a tolerance zone relative to the basic size, denoted by a letter in the fits designation. *Allowance* — the designed difference between mating limits: the minimum clearance or maximum interference intended.
+
+---
+
+## Lesson 6.3 — Schedules of Fits and Clearances for Aircraft and Engines
+
+The common system explains how fits are specified in general. The aircraft in front of the technician is governed by something more specific: the **schedule of fits and clearances** published in the approved data for that aircraft or engine. This is the table — in the maintenance manual, the overhaul manual or the structural repair data, according to the component — that lists, joint by joint, **the dimensions and limits that decide serviceability**: the hole and shaft sizes for a new assembly, and, just as importantly, the **wear limits** beyond which a used part may not be returned to service.
+
+Read a schedule entry as a complete instruction. It names the parts and the joint; it gives the new-part dimensions or the fit to be obtained on assembly; and it gives the permissible wear — the maximum bore, the minimum shaft, the greatest clearance — at which the part remains acceptable. Between the new fit and the wear limit lies the part's working life, and the schedule is the only authority on where that life ends. A bush worn beyond the tabulated clearance is scrap or repair-scheme material, **even if it still "works"** — because the schedule's limit already contains the margin the designer judged necessary for the loads, the fretting, the lubrication and the life remaining until the next check.
+
+Engines make the point most sharply. Their schedules cover the fits on which the rotating machine depends: bearing journals and housings, gear teeth backlash, blade tip clearances, piston and liner or their equivalents in the type's architecture, and the clearances that set oil films and gas paths. Airframe schedules cover the joints the loads travel through: hinge and attachment bores, actuator mountings, control runs, undercarriage pins and bushes. In both cases the same discipline applies — **the measurement is compared with the schedule for that part number and that position**, not with the technician's experience of similar joints on other types. Fits that were generous on one engine are failure on another.
+
+Reading the schedule well is itself a skill the examination respects. The entries are organised by the manual's own logic — by part, by assembly or by joint — and the same physical joint may appear in more than one place: in the removal and installation data as a fit to obtain, and in the inspection data as a wear limit to judge. The technician uses each entry for its own purpose and does not borrow a limit from a neighbouring line because the parts look similar. Where the schedule offers more than one column — new-part limits, in-service limits, and sometimes a further limit for a part already once repaired — **the column that applies is the one matching the part's actual history**, and choosing the generous column for a part that has not earned it is a falsification by selection, however honest the measurement itself was.
+
+The schedule also governs assembly decisions. Where the tabulated fit cannot be obtained with standard parts, the approved data may offer **selective assembly** — grading parts so that a large-within-limits hole meets a large-within-limits shaft — or oversize and undersize parts manufactured for the purpose. What it never offers is improvisation: no machining, lapping or easing of a part outside the published repair schemes. And every measurement taken against a schedule is a record: the value found, the limit applied and the decision made belong in the maintenance record, because the next technician's judgement starts from the wear state you certified.
+
+**On the ramp:** the schedule, not the part's appearance, decides. A bright, smooth, beautifully polished bore can be worn beyond limits — polish is what wear looks like when it has had time.
+
+**Key terms:** *Schedule of fits and clearances* — the approved table of dimensions, fits and wear limits for the joints of an aircraft or engine. *Wear limit* — the maximum wear at which a part may still be returned to service. *Selective assembly* — matching graded parts within their limits to obtain the specified fit. *Backlash* — the clearance between mating gear teeth, measured and limited by the schedule. *Serviceability* — the state of a part that meets all its dimensional and condition limits for return to service.
+
+---
+
+## Lesson 6.4 — Limits for Bow, Twist and Wear: Checking Shafts and Bearings
+
+The last lesson of the sub-module moves from fits between parts to the condition of the parts themselves: **bow, twist and wear**, and the standard methods by which shafts, bearings and other parts are checked against their limits. A part can be the right diameter at every measured point and still be unserviceable — because it is bent, because it is twisted, or because wear has taken it out of shape rather than simply down in size. The schedule's limits cover all three, and each has its method.
+
+**Bow** is curvature: a shaft that should be straight has taken a bend, from overload, from a shock load, or from careless handling and storage. It is checked by supporting the shaft on its journals — on V-blocks or between centres — and measuring **run-out** with a dial indicator as the shaft is rotated: the needle's total movement states how far the surface departs from true rotation, and the schedule states the limit. **Twist** is angular displacement along the part's length — a shaft or a structure that has been wrung by torque beyond its elastic range — detected by comparing the alignment of features at each end against the datum the data specifies. Bow and twist are both **permanent set**: the part does not recover, and straightening is a repair only where, and exactly as, the approved data permits it.
+
+**Wear** is the loss of material in service, and its shapes matter as much as its amount. A journal may wear **oval**, a bore may wear **tapered or bell-mouthed**, a bush may wear on its loaded side only — which is why the standard method measures **at several positions around and along the part**: diameters at right angles to each other, at both ends and in the middle, compared point by point with the limits. A single measurement can pass a part that three measurements condemn. The instruments are the workshop standards — micrometers for shafts, bore gauges and internal micrometers for holes, feeler gauges for clearances, dial indicators for run-out — each **calibrated, in date, and read at the resolution the limit demands**.
+
+Bearings gather all of this into one component. A rolling-element bearing is checked for wear by feel and by measurement as the data directs: roughness, brinelling — the indenting of races by the elements under shock load — discoloration from overheating, corrosion, and the internal clearance where the schedule specifies it. Plain bearings and bushes are measured for bore wear and clearance against the shaft exactly as Lesson 6.3's schedule directs. The verdicts available are only three: **serviceable, repairable by an approved scheme, or scrap** — and the technician who finds the limit exceeded does not negotiate with it. He records the measurement, applies the schedule, and lets the part go.
+
+**On the ramp:** measure in threes — around, along and against the limit. Wear hides in the position you did not measure, and a bent shaft passes every diameter check you can give it.
+
+**Key terms:** *Bow* — permanent curvature of a part that should be straight. *Twist* — permanent angular displacement along a part's length, caused by torque beyond the elastic range. *Run-out* — the total movement of a dial indicator on a surface as the part is rotated, showing departure from true running. *Brinelling* — indenting of bearing races by the rolling elements, typically from shock load. *Dial indicator* — a precision gauge measuring small displacements, used for run-out and alignment checks.
+
+**Licence bridge:** this sub-module is examined at **Level 1 for Category A, Level 2 for Categories B1 and B3, and Level 1 for Category B2** under Appendix I to Part-66. The Module 7 examination itself is held under Appendix II to Part-66 as follows: **Category A — 76 multiple-choice questions in 95 minutes; Category B1 — 80 questions in 100 minutes; Category B2 — 60 questions in 75 minutes; Category B3 — 80 questions in 100 minutes**, in every case at a pass mark of **75 percent** — **plus two essay questions, each of 20 minutes**, because **Module 7 is the only Part-66 module that kept essay questions** under the current examination standard. The Module 7 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+## Module 6 Glossary
+
+| Term | Meaning |
+|---|---|
+| Fit | The relationship between mating part sizes: clearance, interference or transition |
+| Clearance fit | A fit that always leaves a gap between the mating parts |
+| Interference fit | A fit that always overlaps, locking the parts together on assembly |
+| Transition fit | A fit that may give small clearance or small interference |
+| Reaming | Finishing a drilled hole to accurate size with a reamer |
+| Basic size | The nominal dimension from which limits and fits are calculated |
+| Hole-basis system | The fits system in which the hole is standard and the shaft is varied |
+| Fundamental deviation | The position of the tolerance zone relative to the basic size |
+| Allowance | The designed difference between mating limits |
+| Schedule of fits and clearances | The approved table of dimensions, fits and wear limits for an aircraft or engine |
+| Wear limit | The maximum wear at which a part may still return to service |
+| Bow | Permanent curvature of a part that should be straight |
+| Run-out | Total dial-indicator movement as a part rotates, showing departure from true running |
+| Brinelling | Indenting of bearing races by the rolling elements under shock load |

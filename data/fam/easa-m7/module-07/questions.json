@@ -1,0 +1,806 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Bonding is judged by value, not by sound: the path must measure within the stated limit, which requires a low-resistance measurement, not a continuity indication.",
+   "whyOthersAreWrong": {
+    "A": "Continuity testers are legitimate instruments — for continuity, not for proving bonding resistance values.",
+    "C": "Bonding paths are conductors and must show continuity — of a specified quality.",
+    "D": "Instrument condition matters generally, but the point is that a buzzer gives no resistance value at all."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because buzzers are not permitted on aircraft"
+   },
+   {
+    "id": "B",
+    "text": "Because a buzzer shows only that some path exists; bonding quality is a measured low resistance, taken with a suitable low-resistance ohmmeter against the limit in the data"
+   },
+   {
+    "id": "C",
+    "text": "Because bonding paths have no continuity"
+   },
+   {
+    "id": "D",
+    "text": "Because the buzzer's battery may be flat"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Bonding is judged by value, not by sound: the path must measure within the stated limit, which requires a low-resistance measurement, not a continuity indication.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is a continuity buzzer not sufficient evidence of a good bonding path?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Continuity, Insulation and Bonding: Techniques and Testing",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.1",
+    "title": "Continuity, Insulation and Bonding: Techniques and Testing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Insulation testers use voltages that can damage electronics; the test is applied only to the circuits and at the values the approved data specifies.",
+   "whyOthersAreWrong": {
+    "A": "Maximum voltage on any circuit is precisely the misuse the rule prevents.",
+    "B": "Insulation testing is done on isolated, de-energised circuits.",
+    "D": "Inspection and testing are complementary; neither replaces the other."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "It may be applied to any circuit at maximum tester voltage"
+   },
+   {
+    "id": "B",
+    "text": "It must be done with the aircraft powered"
+   },
+   {
+    "id": "C",
+    "text": "It is performed only where and as the approved data directs, because test voltages harmless to insulation can damage connected electronic equipment"
+   },
+   {
+    "id": "D",
+    "text": "It replaces visual inspection of the wiring"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Insulation testers use voltages that can damage electronics; the test is applied only to the circuits and at the values the approved data specifies.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "What precaution governs insulation resistance testing of aircraft wiring?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Continuity, Insulation and Bonding: Techniques and Testing",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.1",
+    "title": "Continuity, Insulation and Bonding: Techniques and Testing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "A bonding connection works through its interface: paint, sealant or corrosion at the faying surface defeats it, however sound the strap looks. The surface is prepared to bright metal, assembled correctly, then protected against corrosion.",
+   "whyOthersAreWrong": {
+    "A": "Paint under the strap is an insulator in the bonding path — the classic hidden bonding failure.",
+    "B": "Length affects resistance slightly but does not explain a failed joint over paint.",
+    "D": "The measurement is reporting the joint correctly; blaming the meter avoids the defect."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing; paint improves corrosion protection of the joint"
+   },
+   {
+    "id": "B",
+    "text": "The strap is too long"
+   },
+   {
+    "id": "C",
+    "text": "Bonding requires clean metal-to-metal contact at the interface; paint insulates the joint, so the interface must be prepared as the data directs and the joint protected after assembly"
+   },
+   {
+    "id": "D",
+    "text": "The meter must be faulty"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "A bonding connection works through its interface: paint, sealant or corrosion at the faying surface defeats it, however sound the strap looks. The surface is prepared to bright metal, assembled correctly, then protected against corrosion.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "A bonding strap is refitted over a painted surface and measures above its resistance limit. What is wrong?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Continuity, Insulation and Bonding: Techniques and Testing",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.1",
+    "title": "Continuity, Insulation and Bonding: Techniques and Testing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The ratchet locks the cycle: the tool cannot open until the crimp is fully formed, removing the classic error of the partially crimped terminal.",
+   "whyOthersAreWrong": {
+    "A": "The ratchet is a quality device, not a speed device.",
+    "C": "Gauge selection is by die and positioner or tool setting, not by the ratchet.",
+    "B": "Crimp tools do not cut wire to length; stripping and cutting are separate operations."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "It makes the tool faster to use"
+   },
+   {
+    "id": "B",
+    "text": "It cuts the wire to length"
+   },
+   {
+    "id": "C",
+    "text": "It adjusts the tool for different wire gauges"
+   },
+   {
+    "id": "D",
+    "text": "It prevents the tool releasing before the full crimp cycle is complete, so a half-made crimp cannot be withdrawn and mistaken for a finished joint"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "The ratchet locks the cycle: the tool cannot open until the crimp is fully formed, removing the classic error of the partially crimped terminal.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the purpose of the ratchet in a quality hand crimp tool?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Crimp Tools and Crimp Joints",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.2",
+    "title": "Crimp Tools and Crimp Joints"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The pull test is the objective proof of a crimp process: joints must withstand the tabulated tensile load, and a failure stops production until the cause is found.",
+   "whyOthersAreWrong": {
+    "A": "Crimp quality is a process property with test evidence, not a personal attribute.",
+    "B": "Terminal colour codes identify size or type, not joint strength.",
+    "D": "Length is a dimensional check; strength is proved by pulling."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the seniority of the person crimping"
+   },
+   {
+    "id": "B",
+    "text": "By the colour of the terminal"
+   },
+   {
+    "id": "C",
+    "text": "By pull testing sample joints to the specified tensile value for the wire and terminal; a failure condemns the tool setting, batch or technique"
+   },
+   {
+    "id": "D",
+    "text": "By measuring the finished joint's length"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "The pull test is the objective proof of a crimp process: joints must withstand the tabulated tensile load, and a failure stops production until the cause is found.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is the quality of crimp production proved beyond visual inspection?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Crimp Tools and Crimp Joints",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.2",
+    "title": "Crimp Tools and Crimp Joints"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Nicked strands reduce both strength and current capacity and will fail in service; the wire is cut back to undamaged conductor and stripped correctly.",
+   "whyOthersAreWrong": {
+    "A": "The joint's rating assumes the full conductor; damaged strands void it.",
+    "B": "Twisting does not restore a nicked strand's cross-section.",
+    "C": "Solder at a crimp is not an approved repair for damaged strands and changes the joint's behaviour."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Crimp anyway; the remaining strands carry the load"
+   },
+   {
+    "id": "B",
+    "text": "Twist the nicked strands back into place"
+   },
+   {
+    "id": "C",
+    "text": "Solder over the nicks before crimping"
+   },
+   {
+    "id": "D",
+    "text": "Cut the wire back and strip again: a nicked strand is already failed, and the joint is rated on whole conductors"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Nicked strands reduce both strength and current capacity and will fail in service; the wire is cut back to undamaged conductor and stripped correctly.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "A wire is stripped for crimping and several strands are found nicked. What is the correct action?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "Crimp Tools and Crimp Joints",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.2",
+    "title": "Crimp Tools and Crimp Joints"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The tug test is the standard proof: a light pull on the wire shows whether the locking feature has engaged; a contact that moves is not seated.",
+   "whyOthersAreWrong": {
+    "B": "Force can damage the contact and the connector's retention system.",
+    "C": "The shell closes over unseated contacts just as happily; it proves nothing.",
+    "D": "Voltage checks come later and do not prove mechanical locking."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "By the gentle tug test on the wire, confirming the contact's lock has engaged"
+   },
+   {
+    "id": "B",
+    "text": "By pushing the wire as hard as possible"
+   },
+   {
+    "id": "C",
+    "text": "By closing the connector shell"
+   },
+   {
+    "id": "D",
+    "text": "By measuring the circuit voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "The tug test is the standard proof: a light pull on the wire shows whether the locking feature has engaged; a contact that moves is not seated.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "After inserting a contact into a connector, how is correct seating proved?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Connectors, Coaxial Cables and Wire Types",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.3",
+    "title": "Connectors, Coaxial Cables and Wire Types"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Each connector family's contacts lock differently; the correct tool releases the lock cleanly, while force destroys the retention that the next contact depends on.",
+   "whyOthersAreWrong": {
+    "A": "Tool cost is not the reason; connector damage is.",
+    "C": "Contacts are designed to be removable and replaceable with the right tool.",
+    "D": "Colour coding aids identification but is not the engineering reason."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because other tools are too expensive"
+   },
+   {
+    "id": "B",
+    "text": "Because the tool releases that connector's locking feature as designed; forcing a contact out damages the retention system for every contact that follows"
+   },
+   {
+    "id": "C",
+    "text": "Because contacts can only be removed once"
+   },
+   {
+    "id": "D",
+    "text": "Because extraction tools are colour-coded for the hangar"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Each connector family's contacts lock differently; the correct tool releases the lock cleanly, while force destroys the retention that the next contact depends on.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why must the specified extraction tool be used to remove a connector contact?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Connectors, Coaxial Cables and Wire Types",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.3",
+    "title": "Connectors, Coaxial Cables and Wire Types"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "A coax cable's electrical character lives in its exact geometry; kinks, crushing and over-bending deform the dielectric and shield spacing and corrupt the signal path, sometimes invisibly.",
+   "whyOthersAreWrong": {
+    "A": "Correct support is good practice, not abuse.",
+    "C": "Specified tooling is the correct method of termination.",
+    "D": "Routing with looms is normal where the data permits; deformation is the abuse."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Supporting it at the intervals the data specifies"
+   },
+   {
+    "id": "B",
+    "text": "Bending it beyond its minimum bend radius, kinking or crushing it, which destroys its controlled construction and RF performance"
+   },
+   {
+    "id": "C",
+    "text": "Terminating it with its specified tooling"
+   },
+   {
+    "id": "D",
+    "text": "Routing it with other looms"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "A coax cable's electrical character lives in its exact geometry; kinks, crushing and over-bending deform the dielectric and shield spacing and corrupt the signal path, sometimes invisibly.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which installation abuse is most characteristic of coaxial cable damage?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Connectors, Coaxial Cables and Wire Types",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.3",
+    "title": "Connectors, Coaxial Cables and Wire Types"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Vibration turns every contact between wire and structure into a slow saw; looming, support, clamping, edging and sleeving are all, at root, anti-chafing measures.",
+   "whyOthersAreWrong": {
+    "A": "UV affects exposed materials but is not the organising enemy of wiring protection.",
+    "C": "Dust is a cleanliness concern; chafing is the destructive mechanism protection addresses.",
+    "B": "Static is managed by bonding; it is not what clamps and sleeving defend against."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ultraviolet light"
+   },
+   {
+    "id": "B",
+    "text": "Static electricity in the cabin"
+   },
+   {
+    "id": "C",
+    "text": "Dust accumulation"
+   },
+   {
+    "id": "D",
+    "text": "Chafing — wear of insulation by rubbing under vibration"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Vibration turns every contact between wire and structure into a slow saw; looming, support, clamping, edging and sleeving are all, at root, anti-chafing measures.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the governing enemy that most EWIS wiring-protection rules exist to prevent?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Wiring Protection, HIRF and Soldering Standards",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.4",
+    "title": "Wiring Protection, HIRF and Soldering Standards"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Protection against high-intensity radiated fields is designed into the whole installation; a missing bonding strap, an over-long shield pigtail or a gasket left off each opens the armour.",
+   "whyOthersAreWrong": {
+    "B": "One cable's shield is a component of the system, not the protection itself.",
+    "C": "Finishes may contribute to other protections; HIRF protection is an installation property.",
+    "D": "HIRF integrity must be maintained at every maintenance action, not only proved when built."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "A system property living in shielding, bonding, connector shells, gaskets and apertures together — and destroyed by small neglects in any of them"
+   },
+   {
+    "id": "B",
+    "text": "A property of one shielded cable"
+   },
+   {
+    "id": "C",
+    "text": "A paint finish applied to the fuselage"
+   },
+   {
+    "id": "D",
+    "text": "A test performed only at manufacture"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Protection against high-intensity radiated fields is designed into the whole installation; a missing bonding strap, an over-long shield pigtail or a gasket left off each opens the armour.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "HIRF protection is best described as:",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Wiring Protection, HIRF and Soldering Standards",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.4",
+    "title": "Wiring Protection, HIRF and Soldering Standards"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 3,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Loose conductive debris in a loom or bay is a latent short circuit and a chafing agent; EWIS work ends with the area clean and tools accounted for.",
+   "whyOthersAreWrong": {
+    "A": "Appearance is the least of it; the debris is an electrical hazard.",
+    "C": "The weight of clippings is negligible; their conductivity is the issue.",
+    "D": "They threaten the wiring itself in service, not only measurements on the day."
+   }
+  },
+  "id": "FAM-EASA-M7-M07-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because they make the bay look untidy for inspection"
+   },
+   {
+    "id": "B",
+    "text": "Because they are conductors waiting for vibration to move them into contact with wiring and terminals, creating shorts and chafe points"
+   },
+   {
+    "id": "C",
+    "text": "Because they add weight to the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Because they interfere with bonding measurements only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.7",
+    "note": "Loose conductive debris in a loom or bay is a latent short circuit and a chafing agent; EWIS work ends with the area clean and tools accounted for.",
+    "topic": "7.7 EWIS"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does the EWIS cleanliness standard treat wire clippings and metal filings left in a bay as defects?",
+  "tags": [
+   "A:1",
+   "B1:3",
+   "B2:3",
+   "B3:3",
+   "7.7"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "EASA M7 - 7.7 EWIS",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Wiring Protection, HIRF and Soldering Standards",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "EASA M7 - 7.7 EWIS"
+   },
+   {
+    "code": "7.4",
+    "title": "Wiring Protection, HIRF and Soldering Standards"
+   }
+  ],
+  "version": 1
+ }
+]

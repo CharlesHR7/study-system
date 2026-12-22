@@ -1,0 +1,806 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Additive manufacturing builds the part up in layers from a digital model, adding material only where the part needs it — the opposite logic to machining, which subtracts.",
+   "whyOthersAreWrong": {
+    "A": "That is subtractive machining, the conventional process additive manufacture is contrasted with.",
+    "C": "Casting fills a mould with molten material; no layers are built.",
+    "D": "Forging shapes material by pressure; nothing is deposited layer by layer."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Machining a part from a solid billet to final shape"
+   },
+   {
+    "id": "B",
+    "text": "Building a part layer by layer from a digital model, depositing material only where the finished part needs it"
+   },
+   {
+    "id": "C",
+    "text": "Casting molten material into a mould"
+   },
+   {
+    "id": "D",
+    "text": "Forging heated material into shape under pressure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "AM builds layer by layer from a digital model.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "What defines additive manufacturing as a production process?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Common Additive Manufacturing Techniques",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.1",
+    "title": "Common Additive Manufacturing Techniques"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Powder bed fusion spreads a thin layer of powder and melts the areas the model calls for with a laser or electron beam, layer after layer.",
+   "whyOthersAreWrong": {
+    "A": "That describes material extrusion.",
+    "B": "That describes binder jetting, which is sintered afterwards.",
+    "D": "That describes directed energy deposition."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "A nozzle extrudes a bead of molten polymer"
+   },
+   {
+    "id": "B",
+    "text": "A binder is printed onto the powder to glue it"
+   },
+   {
+    "id": "C",
+    "text": "A laser or electron beam selectively melts powder spread in a thin layer on the build plate"
+   },
+   {
+    "id": "D",
+    "text": "Wire is fed into an arc as the head moves"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Powder bed fusion melts spread powder layers with a beam.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "In powder bed fusion, how is each layer of the part formed?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Common Additive Manufacturing Techniques",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.1",
+    "title": "Common Additive Manufacturing Techniques"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Directed energy deposition feeds powder or wire into a melt pool as the head moves: coarser and faster than powder bed fusion, and able to add material onto an existing part.",
+   "whyOthersAreWrong": {
+    "A": "Fine detail is the strength of powder bed fusion, not deposition.",
+    "B": "Polymer tooling is typically material extrusion.",
+    "C": "Every flight additive part needs inspection; the process changes the method, not the need."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Producing the finest internal detail of any additive process"
+   },
+   {
+    "id": "B",
+    "text": "Making disposable polymer tooling"
+   },
+   {
+    "id": "C",
+    "text": "Printing parts that need no inspection"
+   },
+   {
+    "id": "D",
+    "text": "Adding material onto an existing part, and building large, simple shapes"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "DED adds material to existing parts and builds large shapes.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "Directed energy deposition is particularly well suited to which application?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.1",
+  "tcTopicTitle": "Common Additive Manufacturing Techniques",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.1",
+    "title": "Common Additive Manufacturing Techniques"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Because a printed part is a stack of bonded layers, the bond between layers is rarely the equal of the material within a layer: properties depend on direction, and across the layers is usually weakest.",
+   "whyOthersAreWrong": {
+    "B": "That is isotropy — the property of bulk material such as a billet.",
+    "C": "Colour variation is cosmetic and not what the syllabus means by anisotropy.",
+    "D": "Load is carried by the whole section; the point is that its strength varies with direction."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its mechanical properties differ with the direction of loading, the cross-layer direction typically being the weakest"
+   },
+   {
+    "id": "B",
+    "text": "The part has the same properties in every direction"
+   },
+   {
+    "id": "C",
+    "text": "The part's colour varies between layers"
+   },
+   {
+    "id": "D",
+    "text": "Only the surface layers carry load"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Anisotropy: properties vary with direction; cross-layer is weakest.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does anisotropy mean in an additively manufactured part?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "How the Process Shapes Mechanical Properties",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.2",
+    "title": "How the Process Shapes Mechanical Properties"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "A void inside loaded material concentrates stress at its edge and gives a fatigue crack a place to start; a population of pores lowers strength and above all fatigue life.",
+   "whyOthersAreWrong": {
+    "A": "Voids remove material; weight is not the concern.",
+    "B": "Painting is not the issue; internal voids matter even under a perfect finish.",
+    "D": "Porosity is an internal structural defect, not a cosmetic one."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porosity makes the part too heavy"
+   },
+   {
+    "id": "B",
+    "text": "Porosity prevents the part being painted"
+   },
+   {
+    "id": "C",
+    "text": "Each void acts as a stress raiser and a fatigue initiation site"
+   },
+   {
+    "id": "D",
+    "text": "Porosity only affects the part's appearance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Pores are stress raisers and fatigue initiation sites.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is porosity in an additive part a particular concern for fatigue?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "How the Process Shapes Mechanical Properties",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.2",
+    "title": "How the Process Shapes Mechanical Properties"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Hot isostatic pressing subjects the part to heat under high gas pressure, closing internal pores that the build left behind; it is part of how the quoted properties are achieved.",
+   "whyOthersAreWrong": {
+    "A": "Removal from the plate is a cutting operation, unrelated to pressing.",
+    "B": "HIP acts on the interior; surface finish is addressed by machining or finishing.",
+    "C": "The layers are fused during the build itself; HIP closes voids afterwards."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "To remove the part from the build plate"
+   },
+   {
+    "id": "B",
+    "text": "To polish the external surface"
+   },
+   {
+    "id": "C",
+    "text": "To glue the layers together before heat treatment"
+   },
+   {
+    "id": "D",
+    "text": "To close internal porosity by applying heat under high gas pressure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "HIP closes internal porosity with heat and gas pressure.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the purpose of hot isostatic pressing in the post-processing of an additive part?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.2",
+  "tcTopicTitle": "How the Process Shapes Mechanical Properties",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.2",
+    "title": "How the Process Shapes Mechanical Properties"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The coupon shares the build's powder, machine and parameters, so it can be cut up and tensile-tested to prove the material of the parts that cannot themselves be destroyed.",
+   "whyOthersAreWrong": {
+    "B": "An operator's statement is not physical evidence of material properties.",
+    "C": "A powder sample shows feedstock identity, not the properties of the built material.",
+    "D": "Scanner calibration is a separate equipment matter."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "A test piece built in the same run, from the same feedstock and parameters as the parts, destructively tested as their representative"
+   },
+   {
+    "id": "B",
+    "text": "A signed statement by the machine operator"
+   },
+   {
+    "id": "C",
+    "text": "A sample of raw powder kept for the records"
+   },
+   {
+    "id": "D",
+    "text": "A calibration block for the CT scanner"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Witness coupons are destructively tested as the build's representative.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is a witness coupon in additive manufacturing?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Inspection of Additively Manufactured Parts",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.3",
+    "title": "Inspection of Additively Manufactured Parts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The defects that matter in additive parts are internal, and the complex internal geometry defeats most conventional volumetric methods; CT images the interior in 3D.",
+   "whyOthersAreWrong": {
+    "A": "CT is among the more costly methods; it is used because of what it can see.",
+    "C": "External dimensions are checked by measuring machines and scanners; CT's value is the interior.",
+    "D": "CT is an inspection method; it does not repair anything."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is the cheapest inspection method available"
+   },
+   {
+    "id": "B",
+    "text": "It reconstructs the part in three dimensions and reveals internal porosity, inclusions and unfused regions"
+   },
+   {
+    "id": "C",
+    "text": "It measures only the external dimensions"
+   },
+   {
+    "id": "D",
+    "text": "It repairs small defects as it scans"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "CT reveals internal defects in three dimensions.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is computed tomography (CT) widely used to inspect additive parts?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Inspection of Additively Manufactured Parts",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.3",
+    "title": "Inspection of Additively Manufactured Parts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "For an additive part, the build records, coupon results and inspection evidence are the chain connecting the physical piece to its approval. Break the chain and the piece is only metal in the shape of a part.",
+   "whyOthersAreWrong": {
+    "A": "Internal material quality cannot be judged by appearance.",
+    "B": "Visual inspection cannot see porosity or lack of fusion inside the part.",
+    "C": "A hardness test does not replace the build's qualified evidence."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Serviceable — appearance is what matters"
+   },
+   {
+    "id": "B",
+    "text": "Serviceable if a senior technician inspects it visually"
+   },
+   {
+    "id": "C",
+    "text": "Serviceable if it passes a hardness test"
+   },
+   {
+    "id": "D",
+    "text": "Unserviceable — without its records the part cannot be shown to be the approved part"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Missing records break traceability; the part cannot be accepted.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "An additive part arrives for fitting with its build records and traceability missing, though the part itself looks perfect. What is its status?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.3",
+  "tcTopicTitle": "Inspection of Additively Manufactured Parts",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.3",
+    "title": "Inspection of Additively Manufactured Parts"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Lack of fusion is the fundamental additive defect: insufficient energy, excessive speed or disturbed powder leaves internal separations that a dimensionally perfect part can still hide.",
+   "whyOthersAreWrong": {
+    "B": "Support removal marks are surface features, not internal fusion defects.",
+    "C": "Discoloration may indicate heat effects but is not lack of fusion.",
+    "D": "Loose surface powder is a finishing matter; lack of fusion is inside the material."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Flat, crack-like internal voids where the melt pool failed to bond a track or layer to the material beneath"
+   },
+   {
+    "id": "B",
+    "text": "A surface scratch caused by removing the supports"
+   },
+   {
+    "id": "C",
+    "text": "A colour change caused by overheating"
+   },
+   {
+    "id": "D",
+    "text": "Powder left unmelted on the outside of the part"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Lack of fusion: internal voids where layers failed to bond.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "Lack of fusion in an additive build is best described as:",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Common Production Failures",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.4",
+    "title": "Common Production Failures"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Each layer contracts as it cools against the cold material beneath it; the locked-in stresses can lift corners and curl thin sections once they exceed what the part and its supports can hold.",
+   "whyOthersAreWrong": {
+    "A": "Speed alone is not the mechanism; thermal contraction against restraint is.",
+    "C": "Roughness is a surface condition, not a cause of distortion.",
+    "D": "Coupons share the build but do not distort the parts."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The part being printed too slowly"
+   },
+   {
+    "id": "B",
+    "text": "Residual stresses from repeated melting and constrained cooling overcoming the part's stiffness or supports"
+   },
+   {
+    "id": "C",
+    "text": "Excessive surface roughness"
+   },
+   {
+    "id": "D",
+    "text": "Using a witness coupon in the same build"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Warping comes from residual stress beating stiffness and supports.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "Warping of an additive part during or after the build is caused mainly by:",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Common Production Failures",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.4",
+    "title": "Common Production Failures"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Powder mixed between alloys, carrying moisture or oxide, or re-used beyond its qualified life poisons the build quietly: parameters look right, but the parts are made of the wrong material.",
+   "whyOthersAreWrong": {
+    "A": "Powder bed machines have no extrusion nozzle to block, and the danger is not a stoppage.",
+    "B": "The effect is on material properties, not colour.",
+    "D": "Cost is irrelevant beside the airworthiness consequence."
+   }
+  },
+  "id": "FAM-EASA-M7-M16-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "It blocks the machine's nozzles immediately"
+   },
+   {
+    "id": "B",
+    "text": "It only changes the colour of the finished parts"
+   },
+   {
+    "id": "C",
+    "text": "The machine can run perfectly while producing parts whose material was never the specified material"
+   },
+   {
+    "id": "D",
+    "text": "It makes the powder too expensive to use"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.14.3",
+    "note": "Degraded powder makes wrong-material parts under a perfect process.",
+    "topic": "7.14.3 Additive Manufacturing"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is contaminated or over-used powder such a serious production failure?",
+  "tags": [
+   "A:1",
+   "B1:1",
+   "B2:1",
+   "B3:1",
+   "7.14.3"
+  ],
+  "tcSectionCode": "16",
+  "tcSectionTitle": "EASA M7 - 7.14.3 Additive Manufacturing",
+  "tcTopicCode": "16.4",
+  "tcTopicTitle": "Common Production Failures",
+  "topicPath": [
+   {
+    "code": "16",
+    "title": "EASA M7 - 7.14.3 Additive Manufacturing"
+   },
+   {
+    "code": "16.4",
+    "title": "Common Production Failures"
+   }
+  ],
+  "version": 1
+ }
+]

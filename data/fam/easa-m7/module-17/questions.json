@@ -1,0 +1,788 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Moment is weight times arm: the item's weight acting at its distance from the datum. Moments are what are added and divided to find the centre of gravity.",
+   "whyOthersAreWrong": {
+    "A": "Division gives neither a moment nor a usable balance quantity.",
+    "C": "That ratio has no role in the CG calculation.",
+    "D": "That would multiply the moment by itself in effect; the item's own moment is weight times its own arm."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its weight divided by its arm"
+   },
+   {
+    "id": "B",
+    "text": "Its weight multiplied by its arm — its distance from the datum"
+   },
+   {
+    "id": "C",
+    "text": "Its arm divided by the total weight"
+   },
+   {
+    "id": "D",
+    "text": "Its weight multiplied by the total moment"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (a)",
+    "note": "Moment = weight × arm from the datum.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "The moment of an item in weight and balance work is calculated as:",
+  "tags": [
+   "B1:2",
+   "B2:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Centre of Gravity: The Documents and the Calculation",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.1",
+    "title": "Centre of Gravity: The Documents and the Calculation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The datum is the manufacturer's fixed reference plane — often at or ahead of the nose — from which every arm is measured, so that all documents speak the same language.",
+   "whyOthersAreWrong": {
+    "A": "The balance point is the CG itself, which moves with loading; the datum never moves.",
+    "B": "The gear position is one station among many, not the reference.",
+    "D": "The leading edge is used for expressing CG as a percentage of MAC, not as the datum for arms."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "The point at which the aircraft balances on its jacks"
+   },
+   {
+    "id": "B",
+    "text": "The centre of the main landing gear"
+   },
+   {
+    "id": "C",
+    "text": "A reference plane, fixed by the manufacturer, from which all arms (stations) are measured"
+   },
+   {
+    "id": "D",
+    "text": "The leading edge of the wing in all cases"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (a)",
+    "note": "The datum is the fixed reference plane for all arms.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the datum in aircraft weight and balance?",
+  "tags": [
+   "B1:2",
+   "B2:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Centre of Gravity: The Documents and the Calculation",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.1",
+    "title": "Centre of Gravity: The Documents and the Calculation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "CG arm = total moment ÷ total weight. The same arithmetic underlies every load sheet and every weighing calculation, whether done by hand, by index or by software.",
+   "whyOthersAreWrong": {
+    "A": "That inverts the calculation and gives a meaningless figure.",
+    "B": "Averaging arms ignores that heavy items pull the CG more than light ones.",
+    "C": "The heaviest item influences the CG but does not define its position."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Divide the total weight by the total moment"
+   },
+   {
+    "id": "B",
+    "text": "Add all the arms and divide by the number of items"
+   },
+   {
+    "id": "C",
+    "text": "Take the arm of the heaviest item"
+   },
+   {
+    "id": "D",
+    "text": "Divide the total moment by the total weight, giving the arm of the CG from the datum"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (a)",
+    "note": "CG arm = total moment ÷ total weight.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is the centre of gravity position found from a loading calculation?",
+  "tags": [
+   "B1:2",
+   "B2:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "Centre of Gravity: The Documents and the Calculation",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.1",
+    "title": "Centre of Gravity: The Documents and the Calculation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The weight schedule is the aircraft's individual record: its weighed basic weight and CG and the equipment state they belong to, amended whenever equipment changes alter them.",
+   "whyOthersAreWrong": {
+    "B": "Weighing periodicity is set by the maintenance programme, not by the schedule document.",
+    "C": "Maximum weights come from the flight manual; the schedule records this individual aircraft's actual basic state.",
+    "D": "Fuel records are operational documents, not the weight schedule."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "The document recording the aircraft's basic weight, its CG, and the equipment included, from which all loading calculations start"
+   },
+   {
+    "id": "B",
+    "text": "The operator's timetable for weighing the fleet"
+   },
+   {
+    "id": "C",
+    "text": "A list of maximum weights only"
+   },
+   {
+    "id": "D",
+    "text": "The fuel uplift record for the last flight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (a)",
+    "note": "The weight schedule records basic weight, CG and equipment state.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the weight schedule (weight and balance report) for an aircraft?",
+  "tags": [
+   "B1:2",
+   "B2:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Balance Limits and the Weight Schedule",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.2",
+    "title": "Balance Limits and the Weight Schedule"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "As the CG moves aft, the aircraft's natural stability shrinks; beyond the certified aft limit the aircraft may not recover from a stall. Weight within limits does not cure a CG outside them.",
+   "whyOthersAreWrong": {
+    "A": "Fuel burn is a minor side effect; controllability is the issue.",
+    "B": "An aft CG unloads the nose gear; it is a forward CG that loads it.",
+    "D": "Weight and CG are separate limits and both must be respected."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "An aft CG increases fuel consumption only"
+   },
+   {
+    "id": "B",
+    "text": "An aft CG overloads the nose gear"
+   },
+   {
+    "id": "C",
+    "text": "Beyond the aft limit, longitudinal stability is reduced and stall recovery may become impossible"
+   },
+   {
+    "id": "D",
+    "text": "An aft CG has no effect if the weight is within limits"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (a)",
+    "note": "Aft of the limit: stability reduced, stall recovery at risk.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is the aft centre-of-gravity limit critical to safety?",
+  "tags": [
+   "B1:2",
+   "B2:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Balance Limits and the Weight Schedule",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.2",
+    "title": "Balance Limits and the Weight Schedule"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Ballast changes the aircraft's weight and balance state, so it is treated as part of the aircraft: weighed, secured, identified and recorded, so the next calculation starts from the truth.",
+   "whyOthersAreWrong": {
+    "A": "Unrecorded ballast falsifies every later calculation.",
+    "B": "Loose ballast can shift in flight and become a hazard in its own right.",
+    "C": "Ballast is placed where the calculation requires it, forward or aft."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — ballast is a temporary ramp expedient"
+   },
+   {
+    "id": "B",
+    "text": "The ballast may be carried loose if it is heavy enough"
+   },
+   {
+    "id": "C",
+    "text": "Ballast is only permitted in the nose"
+   },
+   {
+    "id": "D",
+    "text": "The ballast must be weighed, secured against movement, placarded where required and recorded in the weight schedule or aircraft records"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (a)",
+    "note": "Ballast is weighed, secured and recorded.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "When ballast is used to bring the centre of gravity within limits, what must be done?",
+  "tags": [
+   "B1:2",
+   "B2:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Balance Limits and the Weight Schedule",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.2",
+    "title": "Balance Limits and the Weight Schedule"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The weighing must produce the basic weight in a defined state: fuel drained down to the unusable quantity that is part of the basic weight, exactly as the weighing procedure specifies.",
+   "whyOthersAreWrong": {
+    "B": "Full fuel is a variable load, not part of the defined basic state.",
+    "C": "An unknown fuel quantity makes the weighing result meaningless.",
+    "D": "Half tanks is neither defined nor repeatable."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tanks drained to the unusable fuel quantity (or defuelled and the residual accounted for as specified)"
+   },
+   {
+    "id": "B",
+    "text": "Full tanks, so the result is repeatable"
+   },
+   {
+    "id": "C",
+    "text": "Whatever fuel happens to be on board"
+   },
+   {
+    "id": "D",
+    "text": "Half tanks, as an average condition"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (b)",
+    "note": "Weigh in the specified state: fuel at unusable quantity.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "Before weighing, the aircraft's fuel state must be brought to the condition specified for the weighing, which is normally:",
+  "tags": [
+   "B1:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Preparing the Aircraft for Weighing",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.3",
+    "title": "Preparing the Aircraft for Weighing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Moving air over the wings produces real aerodynamic forces; a gust during weighing adds or removes apparent weight and the readings wander. Still air is a measurement requirement.",
+   "whyOthersAreWrong": {
+    "A": "Comfort is incidental; accuracy is the reason.",
+    "C": "Scales work wherever they are set up correctly; the aircraft is the sensitive element.",
+    "D": "Privacy plays no part in a weighing procedure."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "To keep the weighing team comfortable"
+   },
+   {
+    "id": "B",
+    "text": "Because wind and air movement over the aircraft create lift and unsteady loads that falsify the scale readings"
+   },
+   {
+    "id": "C",
+    "text": "Because scales only work indoors"
+   },
+   {
+    "id": "D",
+    "text": "To prevent the public seeing the aircraft"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (b)",
+    "note": "Still air: wind creates lift and unsteady readings.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is an aircraft normally weighed inside a closed hangar with ventilation off?",
+  "tags": [
+   "B1:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Preparing the Aircraft for Weighing",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.3",
+    "title": "Preparing the Aircraft for Weighing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Arms and the CG calculation assume the aircraft in its reference (rigging) attitude; weighing it nose-high or nose-low moves every reaction's geometry and corrupts the result.",
+   "whyOthersAreWrong": {
+    "A": "Zeroing is done with the tare, before the aircraft is on the scales.",
+    "B": "Drainage is a separate preparation step.",
+    "C": "Every aircraft type has a specified levelling means, whatever its gear layout."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "So the scales read zero"
+   },
+   {
+    "id": "B",
+    "text": "So fuel can be drained faster"
+   },
+   {
+    "id": "C",
+    "text": "Levelling is only needed for tailwheel aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Because the CG position is calculated from the reactions using the aircraft's geometry in its reference attitude"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (b)",
+    "note": "Level to the reference attitude the calculation assumes.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why must the aircraft be levelled to its specified attitude before the weighing readings are taken?",
+  "tags": [
+   "B1:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Preparing the Aircraft for Weighing",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.3",
+    "title": "Preparing the Aircraft for Weighing"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Jack weighing with calibrated load cells at the jacking points is a standard method, alongside platform scales under the wheels; both measure every reaction directly.",
+   "whyOthersAreWrong": {
+    "B": "An estimate is not a weighing; the schedule is amended from measured results.",
+    "C": "Strut extension does not give a certifiable weight.",
+    "D": "Reactions are not symmetric; every point must be measured."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Load cells placed on top of the jacks at the aircraft's jacking points"
+   },
+   {
+    "id": "B",
+    "text": "Estimating from the last weight schedule"
+   },
+   {
+    "id": "C",
+    "text": "Reading the strut extensions and calculating from a chart"
+   },
+   {
+    "id": "D",
+    "text": "Weighing only the nose gear and doubling the result"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (b)",
+    "note": "Jack load cells or platform scales measure every reaction.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which of the following is a recognised method of weighing an aircraft?",
+  "tags": [
+   "B1:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "The Weighing Itself",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.4",
+    "title": "The Weighing Itself"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "Anything on the scales that is not aircraft — chocks, adaptors, loose equipment — is tare: weighed or known, and deducted, so the result is the aircraft alone.",
+   "whyOthersAreWrong": {
+    "A": "That is the basic (empty) weight the weighing is trying to establish.",
+    "C": "Scale accuracy is calibration, a separate requirement.",
+    "D": "Unusable fuel is part of the aircraft's basic weight, not tare."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The weight of the empty aircraft"
+   },
+   {
+    "id": "B",
+    "text": "The weight of equipment placed on the scales with the aircraft — chocks, jack adaptors and the like — which must be deducted from the readings"
+   },
+   {
+    "id": "C",
+    "text": "The error allowed in the scales"
+   },
+   {
+    "id": "D",
+    "text": "The weight of unusable fuel"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (b)",
+    "note": "Tare: non-aircraft weight on the scales, deducted.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does 'tare' mean in an aircraft weighing?",
+  "tags": [
+   "B1:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "The Weighing Itself",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.4",
+    "title": "The Weighing Itself"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M7",
+  "explanation": {
+   "correct": "The whole purpose of the weighing is a new truth for the records: the weight schedule is amended to the measured weight and CG, and later loading calculations start from those figures.",
+   "whyOthersAreWrong": {
+    "A": "Results that are not recorded do not change the aircraft's documents — the weighing would be wasted.",
+    "B": "Repainting is one reason to reweigh, not a consequence of weighing.",
+    "D": "Two conflicting schedules would make every later calculation a guess."
+   }
+  },
+  "id": "FAM-EASA-M7-M17-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "The results are kept by the weighing team only"
+   },
+   {
+    "id": "B",
+    "text": "The aircraft is automatically due for repainting"
+   },
+   {
+    "id": "C",
+    "text": "The new basic weight and CG are entered in the weight schedule and aircraft records, superseding the old figures"
+   },
+   {
+    "id": "D",
+    "text": "The old weight schedule remains valid alongside the new one"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 7: Maintenance Practices",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 7, sub-module 7.16 (b)",
+    "note": "Record the new weight and CG in the weight schedule.",
+    "topic": "7.16 Aircraft Weight and Balance"
+   }
+  ],
+  "status": "draft",
+  "stem": "Once the weighing is complete and the calculations checked, what must happen?",
+  "tags": [
+   "B1:2",
+   "B3:2",
+   "7.16"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M7 - 7.16 Weight and Balance",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "The Weighing Itself",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M7 - 7.16 Weight and Balance"
+   },
+   {
+    "code": "17.4",
+    "title": "The Weighing Itself"
+   }
+  ],
+  "version": 1
+ }
+]

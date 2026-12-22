@@ -30,6 +30,7 @@ import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
+import easaM7Meta from '../../../data/fam/easa-m7/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -297,6 +298,24 @@ export const FAM_COURSES: FamCourse[] = [
   // trilha EASA (accessProducts: easa-a/b1/b2/b3); não se vende
   // avulso. Páginas desenhadas como o HF1/Balões/REGS/M10.
   toCourse('easa-m9', easaM9Meta),
+  // EASA Module 7 — Maintenance Practices (21/dez/2026, ordem do
+  // dono: "Pode fazer", depois do M10 e do M9): o TERCEIRO curso
+  // escrito pela casa para a EASA One, sobre este motor (category
+  // 'licence'). 23 módulos, 92 lições, 276 perguntas, espinha no
+  // syllabus ACTUAL do Appendix I ao Part-66 — sub-módulos
+  // 7.1–7.21 na redacção do Regulamento (UE) 2023/989, com o 7.4
+  // (perigos eléctricos e equipamento de protecção) na redacção do
+  // Regulamento (UE) 2025/111, aplicável desde 13/Fev/2026 —
+  // escrito das fontes oficiais (EUR-Lex, Easy Access Rules/AMC1)
+  // e do conhecimento de domínio público (FAA-H-8083-30B,
+  // AC 43.13-1B), e confrontado em cobertura com o mapa do
+  // notebook EASA (auditoria/cobertura-easa-m7-2026-12-21.md).
+  // O banco EASA-M7 (exame) NÃO é tocado — as perguntas do curso
+  // têm examCode próprio (FAM-EASA-M7). Acesso: incluído em
+  // QUALQUER passe de trilha EASA (accessProducts:
+  // easa-a/b1/b2/b3); não se vende avulso. Páginas desenhadas
+  // como o HF1/Balões/REGS/M10/M9.
+  toCourse('easa-m7', easaM7Meta),
 ];
 
 /**
