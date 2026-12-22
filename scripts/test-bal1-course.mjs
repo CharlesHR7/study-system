@@ -1,6 +1,6 @@
 /* Curso de Balões (bal1) — guarda estrutural (21/dez/2026).
    O curso segue o molde do Human Factors One (páginas desenhadas):
-   14 módulos, 58 lições, 174 perguntas de curso (3 por lição), cada
+   15 módulos, 62 lições, 186 perguntas de curso (3 por lição), cada
    lição com "On the ramp", "Key terms", ponte para a licença na última
    lição de cada módulo, glossário por módulo, e media registada para
    TODAS as lições (fotografia de domínio público ou diagrama da casa).
@@ -17,7 +17,13 @@ function check(label, cond, extra = '') {
 
 const base = 'data/fam/bal1';
 const meta = JSON.parse(fs.readFileSync(`${base}/metadata.json`, 'utf8'));
-check('metadata: 14 módulos', meta.modules.length === 14, `=${meta.modules.length}`);
+check('metadata: 15 módulos', meta.modules.length === 15, `=${meta.modules.length}`);
+check('metadata: accessProducts [balloons] (paridade tcm1/tce1/str1/reg1)',
+  JSON.stringify(meta.accessProducts) === JSON.stringify(['balloons']),
+  `=${JSON.stringify(meta.accessProducts)}`);
+check('metadata: contagens 15/62/186',
+  meta.moduleCount === 15 && meta.lessonCount === 62 && meta.questionCount === 186,
+  `=${meta.moduleCount}/${meta.lessonCount}/${meta.questionCount}`);
 
 const mediaTs = fs.readFileSync('src/lib/fam/bal1Media.ts', 'utf8')
   + fs.readFileSync('src/lib/fam/bal1Diagrams.ts', 'utf8');
@@ -67,12 +73,25 @@ for (const mod of meta.modules) {
   totalQuestions += qs.length;
 }
 
-check('total: 58 lições', totalLessons === 58, `=${totalLessons}`);
-check('total: 174 perguntas', totalQuestions === 174, `=${totalQuestions}`);
+check('total: 62 lições', totalLessons === 62, `=${totalLessons}`);
+check('total: 186 perguntas', totalQuestions === 186, `=${totalQuestions}`);
 
 // Fotografias referenciadas têm de existir em public/figures/bal1/
 for (const m of mediaTs.matchAll(/src: '\/figures\/bal1\/([^']+)'/g)) {
   check(`foto existe: ${m[1]}`, fs.existsSync(`public/figures/bal1/${m[1]}`));
+}
+
+// Âncora TC (auditoria 22/dez/2026): o módulo 14 e a lição 0.4 citam o
+// TP 14038 (guia do exame BREGS); o defeito TP 12881 do str1/reg1 nunca
+// existiu aqui e não pode entrar.
+{
+  const all = meta.modules.map((m) => fs.readFileSync(`${base}/module-${m.id}/lessons.md`, 'utf8')).join('\n');
+  check('âncora: TP 14038 citado (módulo 14 + 0.4)', (all.match(/TP 14038/g) || []).length >= 3,
+    `=${(all.match(/TP 14038/g) || []).length}`);
+  check('âncora: TP 12881 ausente', !all.includes('TP 12881'));
+  check('módulo 14: formato BREGS (25 questions / 70%)',
+    fs.readFileSync(`${base}/module-14/lessons.md`, 'utf8').includes('25 multiple-choice questions')
+    && fs.readFileSync(`${base}/module-14/lessons.md`, 'utf8').includes('70%'));
 }
 
 console.log(failures === 0 ? '\nBAL1 COURSE GUARD: ALL OK' : `\nBAL1 COURSE GUARD: ${failures} FAILURES`);

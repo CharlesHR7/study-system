@@ -250,13 +250,14 @@ export const FAM_COURSES: FamCourse[] = [
   // Balloons — The Balloon Course (21/dez/2026, ordem do dono "depois
   // disso façamos o curso do Balloons", no molde do Human Factors One):
   // o primeiro curso de LICENÇA sobre este motor (category 'licence').
-  // Produto = a própria licença 'balloons': quem tem o passe Balloons
-  // (C$48.40 / C$11.20 mensal) tem o curso — famTiers deriva do
-  // entitlement da licença sem código novo de acesso. 14 módulos,
-  // 54 lições, 162 perguntas, espinha FAA-H-8083-11B (Balloon Flying
-  // Handbook, 2024) lida na íntegra: o curso cobre TODO o handbook;
-  // o exame BREGS continua a cobrar só o programa da TC (banco de 40
-  // questões intocado). Páginas desenhadas como o HF1 (bal1Designed).
+  // Balloons (C$48.40 / C$11.20 mensal) tem o curso (accessProducts
+  // ['balloons'], paridade tcm1/tce1/str1/reg1 — auditoria
+  // 22/dez/2026). 15 módulos, 62 lições, 186 perguntas, espinha
+  // FAA-H-8083-11B (Balloon Flying Handbook, 2024) lida na íntegra:
+  // o curso cobre TODO o handbook e fecha com o módulo 14 do
+  // enquadramento canadiano (CARs/TP 14038); o exame BREGS continua
+  // a cobrar só o programa da TC (banco de 40 questões intocado).
+  // Páginas desenhadas como o HF1 (bal1Designed).
   toCourse('bal1', bal1Meta),
   // Structures — The S Licence Course (21/dez/2026, ordem do dono
   // "Constrói o curso da licença S no mesmo molde"): o terceiro curso

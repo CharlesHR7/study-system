@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 26887, `draft count is 26,887 (got ${draft})`); // 26,875 + 12 perguntas de curso do módulo 12 do reg1 (REGS, 22/dez/2026 — perguntas de curso FAM-REG1, NÃO banco de exame)
+check(draft === 26899, `draft count is 26,899 (got ${draft})`); // 26,887 + 12 perguntas de curso do módulo 14 do bal1 (Balloons, 22/dez/2026 — perguntas de curso FAM-BAL1, NÃO banco de exame)
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

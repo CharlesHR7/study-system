@@ -3,11 +3,12 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { BookOpen, ClipboardList, GraduationCap } from 'lucide-react';
+import { BookOpen, ClipboardList } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
 import { useLang } from '@/lib/i18n';
 import UnlockCard from '@/components/student/UnlockCard';
+import Bal1CourseCard from '@/components/spaces/Bal1CourseCard';
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import { SpaceBreadcrumb } from '@/components/spaces/SpaceChrome';
 import { CardArtBand } from '@/components/student-home/SpaceBits';
@@ -120,19 +121,10 @@ export default function BalloonsMenuPage() {
       bullets: [t('blnLogL1'), t('blnLogL2'), t('blnLogL3')],
       cta: t('blnLogOpen'),
     },
-    {
-      // O curso desenhado no molde do HF1 (21/dez/2026), dentro do
-      // passe Balloons — a faixa usa a primeira fotografia do
-      // próprio curso (domínio público, registo bal1Media).
-      href: ROUTES.famCourse('bal1'),
-      art: '/figures/bal1/mass-ascent.jpg',
-      emblem: '/emblems/ame.png',
-      icon: <GraduationCap className="h-4 w-4 text-[#0d213f]" />,
-      title: t('blnCourseT'),
-      description: t('blnCourseD'),
-      bullets: [t('blnCourseL1'), t('blnCourseL2'), t('blnCourseL3')],
-      cta: t('blnCourseOpen'),
-    },
+    // O terceiro cartão (o curso desenhado bal1) deixou de ser uma
+    // entrada em linha: é o componente Bal1CourseCard (auditoria
+    // 22/dez/2026, paridade tcm1/tce1/str1/reg1), renderizado ao lado
+    // desta grelha com as mesmas chaves blnCourse*.
   ];
 
   return (
@@ -177,6 +169,7 @@ export default function BalloonsMenuPage() {
         {entries.map((e) => (
           <EntryCard key={e.href} entry={e} locked={locked} />
         ))}
+        <Bal1CourseCard />
       </div>
 
       {/* Cartão final — esqueleto comum (Alternativa A, 4/dez/2026) */}
