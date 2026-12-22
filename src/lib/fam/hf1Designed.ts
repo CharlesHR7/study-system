@@ -47,6 +47,7 @@ import { EASA_M13_MEDIA } from './easaM13Media';
 import { EASA_M14_MEDIA } from './easaM14Media';
 import { EASA_M15_MEDIA } from './easaM15Media';
 import { EASA_M16_MEDIA } from './easaM16Media';
+import { EASA_M17_MEDIA } from './easaM17Media';
 import { EASA_M1_MEDIA } from './easaM1Media';
 import { EASA_M2_MEDIA } from './easaM2Media';
 import { EASA_M3_MEDIA } from './easaM3Media';
@@ -241,6 +242,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'easa-m14') return loadDesignedModule('easa-m14', moduleNum, EASA_M14_MEDIA);
   if (courseSlug === 'easa-m15') return loadDesignedModule('easa-m15', moduleNum, EASA_M15_MEDIA);
   if (courseSlug === 'easa-m16') return loadDesignedModule('easa-m16', moduleNum, EASA_M16_MEDIA);
+  if (courseSlug === 'easa-m17') return loadDesignedModule('easa-m17', moduleNum, EASA_M17_MEDIA);
   if (courseSlug === 'easa-m1') return loadDesignedModule('easa-m1', moduleNum, EASA_M1_MEDIA);
   if (courseSlug === 'easa-m2') return loadDesignedModule('easa-m2', moduleNum, EASA_M2_MEDIA);
   if (courseSlug === 'easa-m3') return loadDesignedModule('easa-m3', moduleNum, EASA_M3_MEDIA);

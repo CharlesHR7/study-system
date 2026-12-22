@@ -38,6 +38,7 @@ import easaM13Meta from '../../../data/fam/easa-m13/metadata.json';
 import easaM14Meta from '../../../data/fam/easa-m14/metadata.json';
 import easaM15Meta from '../../../data/fam/easa-m15/metadata.json';
 import easaM16Meta from '../../../data/fam/easa-m16/metadata.json';
+import easaM17Meta from '../../../data/fam/easa-m17/metadata.json';
 import easaM1Meta from '../../../data/fam/easa-m1/metadata.json';
 import easaM2Meta from '../../../data/fam/easa-m2/metadata.json';
 import easaM3Meta from '../../../data/fam/easa-m3/metadata.json';
@@ -459,6 +460,29 @@ export const FAM_COURSES: FamCourse[] = [
   // não se vende avulso. Páginas desenhadas como o
   // HF1/Balões/REGS/M10/M9/M7/M6/M11/M12/M13/M14/M15.
   toCourse('easa-m16', easaM16Meta),
+  // EASA Module 17 — Propeller (21/dez/2026, ordem do dono:
+  // "Pode fazer até finalizar todos" — FRENTE FINAL da cadeia
+  // EASA): curso escrito pela casa sobre este motor (category
+  // 'licence'). 8 módulos, 32 lições, 96 perguntas, espinha no
+  // syllabus ACTUAL do Appendix I ao Part-66 — sub-módulos
+  // 17.1–17.7 na redacção do Regulamento (UE) 2023/989, que fundiu
+  // os antigos 17A/17B num módulo único (o B3 partilha os níveis
+  // B1, incluindo o nível 3 no 17.6); o Regulamento (UE) 2025/111
+  // substituiu APENAS a linha de título da tabela do M17,
+  // acrescentando a coluna B1.E — verificado directamente no
+  // EUR-Lex (auditoria/syllabus-easa-m17-oficial-2026-12-21.md) —
+  // escrito das fontes oficiais (EUR-Lex, Easy Access Rules/AMC1)
+  // e do conhecimento de domínio público (FAA-H-8083-32), e
+  // confrontado em cobertura com o mapa do notebook EASA — que NÃO
+  // tem fonte do M17 (auditoria/cobertura-easa-m17-2026-12-21.md).
+  // NÃO há banco EASA-M17 no site (decks com sets vazios): as
+  // pontes declaram o formato oficial do exame sem prometer
+  // banco; as perguntas do curso têm examCode próprio
+  // (FAM-EASA-M17). Acesso: incluído nos passes das trilhas que
+  // TÊM M17 (accessProducts: easa-a/b1/b3 — NÃO existe em B2);
+  // não se vende avulso. Páginas desenhadas como o
+  // HF1/Balões/REGS/M10/M9/M7/M6/M11/M12/M13/M14/M15/M16.
+  toCourse('easa-m17', easaM17Meta),
 
   // EASA Module 1 — Mathematics (21/dez/2026, ordem do dono:
   // "Pode fazer até finalizar todos" — cadeia de fecho EASA): o

@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 22463, `draft count is 22,463 (got ${draft})`); // 22,259 + 204 do curso easa-m16 — EASA Module 16, curso EASA da casa (21/dez/2026)
+check(draft === 22559, `draft count is 22,559 (got ${draft})`); // 22,463 + 96 do curso easa-m17 — EASA Module 17, curso EASA da casa (21/dez/2026)
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 
