@@ -71,7 +71,13 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   // — o prefixo '/app/fam/easa-m12' colidiria com a leitura de
   // prefixo do easa-m1, por isso a igualdade é obrigatória aqui.
   const easaM12 = (pathname === '/app/fam/easa-m12' || (pathname?.startsWith('/app/fam/easa-m12/') ?? false));
-  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6 || easaM11 || easaM1 || easaM2 || easaM3 || easaM4 || easaM5 || easaM8 || easaM12;
+  // Curso EASA M13 (21/dez/2026): mesma casca EASA, aviso próprio
+  // de aerodinâmica, estruturas e sistemas (B2). Guarda por
+  // IGUALDADE EXACTA de slug (padrão actual dos avisos NotCert)
+  // — o prefixo '/app/fam/easa-m13' colidiria com a leitura de
+  // prefixo do easa-m1, por isso a igualdade é obrigatória aqui.
+  const easaM13 = (pathname === '/app/fam/easa-m13' || (pathname?.startsWith('/app/fam/easa-m13/') ?? false));
+  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6 || easaM11 || easaM1 || easaM2 || easaM3 || easaM4 || easaM5 || easaM8 || easaM12 || easaM13;
   return (
     <AppShell
       title={training ? t('trChip') : easaCourse ? 'EASA One' : licence ? 'AME One' : 'FAM One'}
@@ -111,6 +117,8 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
                   ? t('easaM8NotCertShort')
                 : easaM12
                   ? t('easaM12NotCertShort')
+                : easaM13
+                  ? t('easaM13NotCertShort')
                 : licence
                   ? t('lcNotCertShort')
                   : t('fmNotCertShort')}
