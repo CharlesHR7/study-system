@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Continuity versus steps: that is the border data conversion crosses.",
+   "whyOthersAreWrong": {
+    "B": "Both are electrical; the difference is continuous versus discrete.",
+    "C": "Age is not the distinction — both are in daily use on the same aircraft.",
+    "D": "Digital is quantised but repeatable and checkable; analogue drifts and degrades."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Analogue is continuous; digital is discrete steps coded as binary values"
+   },
+   {
+    "id": "B",
+    "text": "Analogue is electrical, digital is mechanical"
+   },
+   {
+    "id": "C",
+    "text": "Analogue is old, digital is new"
+   },
+   {
+    "id": "D",
+    "text": "Analogue is accurate, digital is approximate in every way"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Continuity versus steps: that is the border data conversion crosses.",
+    "topic": "Analogue and Digital: Two Ways of Carrying the World"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the fundamental difference between analogue and digital representation?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Analogue and Digital: Two Ways of Carrying the World",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.1",
+    "title": "Analogue and Digital: Two Ways of Carrying the World"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Resolution = range / 2ⁿ = 10 / 1024 ≈ 9.8 mV.",
+   "whyOthersAreWrong": {
+    "A": "That would be a 10-step converter, not 10-bit.",
+    "C": "1 mV needs about 10,000 steps — roughly 14 bits.",
+    "D": "100 mV is 100 steps — under 7 bits."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 V"
+   },
+   {
+    "id": "B",
+    "text": "About 10 mV — 10 V divided by 1024 steps"
+   },
+   {
+    "id": "C",
+    "text": "10 mV is wrong — it is 1 mV"
+   },
+   {
+    "id": "D",
+    "text": "100 mV"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Resolution = range / 2ⁿ = 10 / 1024 ≈ 9.8 mV.",
+    "topic": "Analogue and Digital: Two Ways of Carrying the World"
+   }
+  ],
+  "status": "draft",
+  "stem": "A 10-bit converter spans 0–10 V. What is its resolution?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Analogue and Digital: Two Ways of Carrying the World",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.1",
+    "title": "Analogue and Digital: Two Ways of Carrying the World"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Discrete values plus error detection: copies stay exact, errors announce themselves.",
+   "whyOthersAreWrong": {
+    "A": "Strength is not the property; discreteness and checking are.",
+    "B": "Analogue amplification is routine — it amplifies the noise too.",
+    "D": "Aircraft digital buses use modest voltages; robustness comes from coding, not voltage."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because digital signals are stronger"
+   },
+   {
+    "id": "B",
+    "text": "Because analogue signals cannot be amplified"
+   },
+   {
+    "id": "C",
+    "text": "Because a word is either read correctly or detectably wrong — it does not gradually degrade"
+   },
+   {
+    "id": "D",
+    "text": "Because digital uses higher voltages"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Discrete values plus error detection: copies stay exact, errors announce themselves.",
+    "topic": "Analogue and Digital: Two Ways of Carrying the World"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does digital data survive copying and transmission better than analogue?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.1",
+  "tcTopicTitle": "Analogue and Digital: Two Ways of Carrying the World",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.1",
+    "title": "Analogue and Digital: Two Ways of Carrying the World"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Bit-by-bit convergence against a DAC: n comparisons for n bits.",
+   "whyOthersAreWrong": {
+    "A": "That describes a counting/ramp converter, not successive approximation.",
+    "B": "That is the flash converter.",
+    "C": "That is the integrating (dual-slope) converter."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "It counts pulses until the count equals the input"
+   },
+   {
+    "id": "B",
+    "text": "It compares the input with all thresholds simultaneously"
+   },
+   {
+    "id": "C",
+    "text": "It integrates the input over a fixed period"
+   },
+   {
+    "id": "D",
+    "text": "It tests the bits from MSB down, comparing the input with a DAC trial value and keeping or clearing each bit"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Bit-by-bit convergence against a DAC: n comparisons for n bits.",
+    "topic": "The Analogue-to-Digital Converter"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does a successive-approximation ADC work?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "The Analogue-to-Digital Converter",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.2",
+    "title": "The Analogue-to-Digital Converter"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Conversion takes time; the hold freezes the moment being converted.",
+   "whyOthersAreWrong": {
+    "B": "Amplification is a separate stage; the hold's job is steadiness in time.",
+    "C": "That is the multiplexer's job — one converter, many inputs, in sequence.",
+    "D": "The result is stored in a register; the hold stores the analogue sample."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "To hold the input steady during conversion, so a changing signal is converted as one instant's value"
+   },
+   {
+    "id": "B",
+    "text": "To increase the input voltage"
+   },
+   {
+    "id": "C",
+    "text": "To convert several inputs at once"
+   },
+   {
+    "id": "D",
+    "text": "To store the digital result"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Conversion takes time; the hold freezes the moment being converted.",
+    "topic": "The Analogue-to-Digital Converter"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is a sample-and-hold used before an ADC?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "The Analogue-to-Digital Converter",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.2",
+    "title": "The Analogue-to-Digital Converter"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Bits divide the range: 2ⁿ steps. Accuracy is a separate, harder property.",
+   "whyOthersAreWrong": {
+    "A": "Architecture sets speed more than bit count does.",
+    "C": "Range is set by design and reference, not by bits.",
+    "D": "More bits cannot fix offset, gain or linearity errors — resolution is not accuracy."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Conversion speed in all designs"
+   },
+   {
+    "id": "B",
+    "text": "Resolution — the number of steps across the range"
+   },
+   {
+    "id": "C",
+    "text": "Input voltage range"
+   },
+   {
+    "id": "D",
+    "text": "Accuracy by itself"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Bits divide the range: 2ⁿ steps. Accuracy is a separate, harder property.",
+    "topic": "The Analogue-to-Digital Converter"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which ADC property does the number of bits set directly?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.2",
+  "tcTopicTitle": "The Analogue-to-Digital Converter",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.2",
+    "title": "The Analogue-to-Digital Converter"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Two resistor values, repeated — the ladder is why DACs are cheap and precise.",
+   "whyOthersAreWrong": {
+    "A": "Storage is a register's job; the ladder performs the conversion weighting.",
+    "B": "Filtering is a separate smoothing stage after the ladder.",
+    "D": "The ladder works in the DAC direction: word in, voltage out."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stores the input word"
+   },
+   {
+    "id": "B",
+    "text": "Filters the output staircase"
+   },
+   {
+    "id": "C",
+    "text": "Sums the bit-weighted contributions using only two resistor values, R and 2R"
+   },
+   {
+    "id": "D",
+    "text": "Converts analogue to digital"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Two resistor values, repeated — the ladder is why DACs are cheap and precise.",
+    "topic": "The Digital-to-Analogue Converter"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does an R-2R ladder do in a DAC?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "The Digital-to-Analogue Converter",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.3",
+    "title": "The Digital-to-Analogue Converter"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Digital command out (DAC), analogue position back (ADC): the loop crosses the border twice.",
+   "whyOthersAreWrong": {
+    "A": "The feedback path usually needs an ADC; the command path needs the DAC.",
+    "B": "Digital flight controls close their loops through converters in both directions.",
+    "C": "DACs work continuously in flight, not only on test."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the feedback sensor only"
+   },
+   {
+    "id": "B",
+    "text": "Nowhere — servo loops are purely analogue"
+   },
+   {
+    "id": "C",
+    "text": "Only during ground test"
+   },
+   {
+    "id": "D",
+    "text": "Turning the computer's digital command into the analogue drive the actuator electronics accept"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Digital command out (DAC), analogue position back (ADC): the loop crosses the border twice.",
+    "topic": "The Digital-to-Analogue Converter"
+   }
+  ],
+  "status": "draft",
+  "stem": "Where does a DAC appear in a servo loop?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "The Digital-to-Analogue Converter",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.3",
+    "title": "The Digital-to-Analogue Converter"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Half-scale transitions are the classic case: 0111→1000 with uneven switch timing.",
+   "whyOthersAreWrong": {
+    "B": "Offset is a steady error; a glitch is transient.",
+    "C": "Power loss gives no output at all, not a spike.",
+    "D": "The word can be perfect; the glitch is born in the switching."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "A brief output spike at a major bit transition, when the bit switches do not change at the same instant"
+   },
+   {
+    "id": "B",
+    "text": "A permanent output offset"
+   },
+   {
+    "id": "C",
+    "text": "A loss of input power"
+   },
+   {
+    "id": "D",
+    "text": "An error in the input word"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Half-scale transitions are the classic case: 0111→1000 with uneven switch timing.",
+    "topic": "The Digital-to-Analogue Converter"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is a DAC glitch?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.3",
+  "tcTopicTitle": "The Digital-to-Analogue Converter",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.3",
+    "title": "The Digital-to-Analogue Converter"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Common-mode noise cancels in a differential measurement — worth the second wire.",
+   "whyOthersAreWrong": {
+    "A": "They still need references and ranges; their virtue is noise rejection.",
+    "C": "Resolution is set by bits, not by input configuration.",
+    "D": "Two wires cost more than one; the aircraft pays for the noise immunity."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Differential inputs need no reference"
+   },
+   {
+    "id": "B",
+    "text": "Noise picked up equally on both wires cancels, because only the difference is measured"
+   },
+   {
+    "id": "C",
+    "text": "They double the resolution"
+   },
+   {
+    "id": "D",
+    "text": "They are cheaper to wire"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Common-mode noise cancels in a differential measurement — worth the second wire.",
+    "topic": "Inputs, Outputs and Limitations: Living on the Border"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does the aircraft prefer differential inputs for sensor runs?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Inputs, Outputs and Limitations: Living on the Border",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.4",
+    "title": "Inputs, Outputs and Limitations: Living on the Border"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Nyquist: sample faster than twice the highest frequency, or the data lies smoothly.",
+   "whyOthersAreWrong": {
+    "A": "The rule is twice the highest frequency: 500 < 800, so aliasing occurs.",
+    "B": "Aliasing is a data error, not a thermal one.",
+    "D": "Sample rate does not change resolution; undersampling corrupts the data."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — any rate above the signal's average works"
+   },
+   {
+    "id": "B",
+    "text": "The converter overheats"
+   },
+   {
+    "id": "C",
+    "text": "Aliasing — the samples misrepresent the signal, producing false lower frequencies"
+   },
+   {
+    "id": "D",
+    "text": "Resolution doubles"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Nyquist: sample faster than twice the highest frequency, or the data lies smoothly.",
+    "topic": "Inputs, Outputs and Limitations: Living on the Border"
+   }
+  ],
+  "status": "draft",
+  "stem": "A signal containing 400 Hz components is sampled at 500 samples/s. What happens?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Inputs, Outputs and Limitations: Living on the Border",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.4",
+    "title": "Inputs, Outputs and Limitations: Living on the Border"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Steps cannot name points: ±½ step is the best conversion can promise.",
+   "whyOthersAreWrong": {
+    "A": "Quantisation error exists in a perfect converter — it is the price of steps.",
+    "B": "Drift grows; quantisation error is bounded by the step size.",
+    "C": "Two converters can agree exactly and both carry quantisation error."
+   }
+  },
+  "id": "FAM-EASA-M5-M03-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "A wiring fault in the converter"
+   },
+   {
+    "id": "B",
+    "text": "An error that grows with time"
+   },
+   {
+    "id": "C",
+    "text": "The difference between two converters"
+   },
+   {
+    "id": "D",
+    "text": "The inherent ±½ LSB uncertainty: the true analogue value lies somewhere within one step"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.3",
+    "note": "Steps cannot name points: ±½ step is the best conversion can promise.",
+    "topic": "Inputs, Outputs and Limitations: Living on the Border"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is quantisation error?",
+  "tags": [
+   "Module 5",
+   "5.3"
+  ],
+  "tcSectionCode": "03",
+  "tcSectionTitle": "EASA M5 - 5.3 Data Conversion",
+  "tcTopicCode": "3.4",
+  "tcTopicTitle": "Inputs, Outputs and Limitations: Living on the Border",
+  "topicPath": [
+   {
+    "code": "03",
+    "title": "EASA M5 - 5.3 Data Conversion"
+   },
+   {
+    "code": "3.4",
+    "title": "Inputs, Outputs and Limitations: Living on the Border"
+   }
+  ],
+  "version": 1
+ }
+]

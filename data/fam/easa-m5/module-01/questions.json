@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The architecture split into sense → process → display, with data shared between all three.",
+   "whyOthersAreWrong": {
+    "B": "Electronic displays are typically smaller and lighter than the panels they replaced.",
+    "C": "The opposite: sensors are shared through computers and buses.",
+    "D": "Warnings became computed functions — centralised in ECAM/EICAS."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sensing, processing and display were separated, so one sensor's data can serve many users"
+   },
+   {
+    "id": "B",
+    "text": "Instruments became larger"
+   },
+   {
+    "id": "C",
+    "text": "Each display got its own private sensor"
+   },
+   {
+    "id": "D",
+    "text": "Warnings were abolished"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "The architecture split into sense → process → display, with data shared between all three.",
+    "topic": "From Steam Gauges to Glass: Why Instruments Went Electronic"
+   }
+  ],
+  "status": "draft",
+  "stem": "What changed fundamentally when instruments went electronic?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "From Steam Gauges to Glass: Why Instruments Went Electronic",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.1",
+    "title": "From Steam Gauges to Glass: Why Instruments Went Electronic"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "BITE and cross-monitoring replace the old instrument's honest silence with active fault reporting.",
+   "whyOthersAreWrong": {
+    "A": "Electronic systems depend entirely on electrical power — hence essential buses and standby instruments.",
+    "C": "Shared elements make redundancy and cross-monitoring more necessary, not less.",
+    "D": "Displays fail; reversionary modes exist precisely for that case."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Immunity from power failures"
+   },
+   {
+    "id": "B",
+    "text": "Self-monitoring: the system tests itself and flags failures instead of failing silently"
+   },
+   {
+    "id": "C",
+    "text": "No need for redundancy"
+   },
+   {
+    "id": "D",
+    "text": "Displays never fail"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "BITE and cross-monitoring replace the old instrument's honest silence with active fault reporting.",
+    "topic": "From Steam Gauges to Glass: Why Instruments Went Electronic"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which is a genuine advantage of electronic instrument systems?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "From Steam Gauges to Glass: Why Instruments Went Electronic",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.1",
+    "title": "From Steam Gauges to Glass: Why Instruments Went Electronic"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "When a display or generator fails, the survivors re-present the essentials — that is reversion.",
+   "whyOthersAreWrong": {
+    "A": "Reversion here concerns display presentation, not control laws.",
+    "B": "Reversionary modes appear after failures, not in normal operation.",
+    "D": "Maintenance pages exist, but reversion is a flight-deck failure mode for the crew."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "A mode that reverses the aircraft's controls"
+   },
+   {
+    "id": "B",
+    "text": "The normal cruise display format"
+   },
+   {
+    "id": "C",
+    "text": "A degraded mode that re-presents essential information, typically combined on a surviving display"
+   },
+   {
+    "id": "D",
+    "text": "A maintenance-only test page"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "When a display or generator fails, the survivors re-present the essentials — that is reversion.",
+    "topic": "From Steam Gauges to Glass: Why Instruments Went Electronic"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is a reversionary mode?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.1",
+  "tcTopicTitle": "From Steam Gauges to Glass: Why Instruments Went Electronic",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.1",
+    "title": "From Steam Gauges to Glass: Why Instruments Went Electronic"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Sense, compute, transport, present: the four layers every glass cockpit is built from.",
+   "whyOthersAreWrong": {
+    "A": "That is the mechanical instrument the electronic system replaced.",
+    "B": "That is the electrical power system of Module 3.",
+    "C": "That is the communication installation, one user of the arrangement — not the arrangement itself."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Needles, dials, gears and springs"
+   },
+   {
+    "id": "B",
+    "text": "Generators, buses, contactors and loads"
+   },
+   {
+    "id": "C",
+    "text": "Radios, antennas, coax and headsets"
+   },
+   {
+    "id": "D",
+    "text": "Sensors, computers, data buses and displays"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "Sense, compute, transport, present: the four layers every glass cockpit is built from.",
+    "topic": "The Typical Arrangement: Sensors, Computers, Buses, Displays"
+   }
+  ],
+  "status": "draft",
+  "stem": "What are the four layers of the typical electronic instrument arrangement?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "The Typical Arrangement: Sensors, Computers, Buses, Displays",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.2",
+    "title": "The Typical Arrangement: Sensors, Computers, Buses, Displays"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Independent lanes give failure survival plus comparison monitoring.",
+   "whyOthersAreWrong": {
+    "B": "Weight is a cost of redundancy, not its purpose.",
+    "C": "Unit selection is a display option, not the reason for lanes.",
+    "D": "Buses cross freely; lanes exist for independence and comparison."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "So that one lane's failure cannot take both sides, and the lanes can be compared against each other"
+   },
+   {
+    "id": "B",
+    "text": "To double the weight for balance"
+   },
+   {
+    "id": "C",
+    "text": "So each pilot can choose different units"
+   },
+   {
+    "id": "D",
+    "text": "Because buses cannot cross the flight deck"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "Independent lanes give failure survival plus comparison monitoring.",
+    "topic": "The Typical Arrangement: Sensors, Computers, Buses, Displays"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are instrument systems arranged in independent lanes?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "The Typical Arrangement: Sensors, Computers, Buses, Displays",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.2",
+    "title": "The Typical Arrangement: Sensors, Computers, Buses, Displays"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "A lane disagreement is itself a fault message — the monitor's job is to catch it.",
+   "whyOthersAreWrong": {
+    "A": "That is an FMS function, not a comparison monitor.",
+    "C": "Brightness control is a display function, unrelated to lane comparison.",
+    "D": "Recording is the flight recorder's job; comparison monitoring is live fault detection."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Compares the aircraft's speed with the flight plan"
+   },
+   {
+    "id": "B",
+    "text": "Compares redundant lanes' outputs and alerts when they disagree beyond tolerance"
+   },
+   {
+    "id": "C",
+    "text": "Adjusts display brightness automatically"
+   },
+   {
+    "id": "D",
+    "text": "Records data for accident investigation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "A lane disagreement is itself a fault message — the monitor's job is to catch it.",
+    "topic": "The Typical Arrangement: Sensors, Computers, Buses, Displays"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a comparison monitor do?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.2",
+  "tcTopicTitle": "The Typical Arrangement: Sensors, Computers, Buses, Displays",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.2",
+    "title": "The Typical Arrangement: Sensors, Computers, Buses, Displays"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "PFD = the flight instruments; ND = navigation; ECAM/EICAS = engines, systems and warnings.",
+   "whyOthersAreWrong": {
+    "A": "Those live on the engine/warning displays (ECAM/EICAS).",
+    "B": "Those are the navigation display's formats.",
+    "D": "Synoptics are ECAM/EICAS territory; the PFD is for flying the aircraft."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Engine parameters and fuel quantity"
+   },
+   {
+    "id": "B",
+    "text": "The route map and weather radar"
+   },
+   {
+    "id": "C",
+    "text": "Attitude, airspeed, altitude, heading, vertical speed and flight-mode annunciations"
+   },
+   {
+    "id": "D",
+    "text": "System synoptics and checklists only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "PFD = the flight instruments; ND = navigation; ECAM/EICAS = engines, systems and warnings.",
+    "topic": "Cockpit Layout: Who Sees What, and Where"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the PFD present?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Cockpit Layout: Who Sees What, and Where",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.3",
+    "title": "Cockpit Layout: Who Sees What, and Where"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Normality is silent; an indication is an event. That is the dark cockpit.",
+   "whyOthersAreWrong": {
+    "A": "It is a display philosophy, not a lighting setting.",
+    "B": "Failures are flagged and reverted, never hidden.",
+    "C": "Warnings are prioritised, not hidden, in every phase."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "The flight deck lights are kept off at night"
+   },
+   {
+    "id": "B",
+    "text": "Failed displays go dark instead of flagging"
+   },
+   {
+    "id": "C",
+    "text": "Warnings are inhibited in cruise"
+   },
+   {
+    "id": "D",
+    "text": "In normal operation nothing unnecessary is shown, so any message that appears means something"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "Normality is silent; an indication is an event. That is the dark cockpit.",
+    "topic": "Cockpit Layout: Who Sees What, and Where"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the dark-cockpit philosophy mean?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Cockpit Layout: Who Sees What, and Where",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.3",
+    "title": "Cockpit Layout: Who Sees What, and Where"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Same place, same colours, same philosophy — transfer of training for crew and maintainer alike.",
+   "whyOthersAreWrong": {
+    "B": "Several manufacturers supply displays; the layout standard is operational, not commercial.",
+    "C": "Layout standardisation is about humans, not looms.",
+    "D": "Part numbers differ by type; the information layout is what is standardised."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "So crews find the same information in the same place on any fleet — and maintainers can reason from display to source chain"
+   },
+   {
+    "id": "B",
+    "text": "Because all displays are made by one manufacturer"
+   },
+   {
+    "id": "C",
+    "text": "To save wiring"
+   },
+   {
+    "id": "D",
+    "text": "Because regulators require identical part numbers"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "Same place, same colours, same philosophy — transfer of training for crew and maintainer alike.",
+    "topic": "Cockpit Layout: Who Sees What, and Where"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is cockpit layout standardised across types?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.3",
+  "tcTopicTitle": "Cockpit Layout: Who Sees What, and Where",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.3",
+    "title": "Cockpit Layout: Who Sees What, and Where"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Fail loudly, never plausibly: invalid data is flagged or removed, never dressed as good.",
+   "whyOthersAreWrong": {
+    "A": "Flagging is exactly what it must do.",
+    "C": "Reversion is a designed, correct response to failure.",
+    "D": "Recording faults for maintenance is part of the design."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Flag invalid data"
+   },
+   {
+    "id": "B",
+    "text": "Present wrong data as if it were valid"
+   },
+   {
+    "id": "C",
+    "text": "Revert to a combined display format"
+   },
+   {
+    "id": "D",
+    "text": "Record a BITE message"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "Fail loudly, never plausibly: invalid data is flagged or removed, never dressed as good.",
+    "topic": "Failure Philosophy: Flags, Reversions and the Standby Path"
+   }
+  ],
+  "status": "draft",
+  "stem": "What must an electronic instrument system never do?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Failure Philosophy: Flags, Reversions and the Standby Path",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.4",
+    "title": "Failure Philosophy: Flags, Reversions and the Standby Path"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The standby channel owes nothing to the main lanes — that independence is its whole value.",
+   "whyOthersAreWrong": {
+    "A": "Standby instruments are flight instruments, not cabin systems.",
+    "B": "The standby set serves the flying pilots when the main system is lost.",
+    "D": "Standby instruments are installed, powered and monitored — not stored spares."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Entertainment during long sectors"
+   },
+   {
+    "id": "B",
+    "text": "Training displays for observers"
+   },
+   {
+    "id": "C",
+    "text": "Independent attitude and air data that survive total failure of the main lanes"
+   },
+   {
+    "id": "D",
+    "text": "A spare parts store"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "The standby channel owes nothing to the main lanes — that independence is its whole value.",
+    "topic": "Failure Philosophy: Flags, Reversions and the Standby Path"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the standby path for?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Failure Philosophy: Flags, Reversions and the Standby Path",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.4",
+    "title": "Failure Philosophy: Flags, Reversions and the Standby Path"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Record first, clear second: the message localises the fault better than any guess.",
+   "whyOthersAreWrong": {
+    "A": "Clearing is routine — after recording.",
+    "B": "Many can, but conditions and snapshots at the time of failure are what get lost.",
+    "C": "The message is diagnostic evidence first, paperwork second."
+   }
+  },
+  "id": "FAM-EASA-M5-M01-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because clearing is prohibited"
+   },
+   {
+    "id": "B",
+    "text": "Because BITE messages cannot be retrieved"
+   },
+   {
+    "id": "C",
+    "text": "For warranty paperwork only"
+   },
+   {
+    "id": "D",
+    "text": "It is the system's own testimony about which unit, lane and condition failed — the starting point of troubleshooting"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.1",
+    "note": "Record first, clear second: the message localises the fault better than any guess.",
+    "topic": "Failure Philosophy: Flags, Reversions and the Standby Path"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why record a BITE message before clearing it?",
+  "tags": [
+   "Module 5",
+   "5.1"
+  ],
+  "tcSectionCode": "01",
+  "tcSectionTitle": "EASA M5 - 5.1 Electronic Instrument Systems",
+  "tcTopicCode": "1.4",
+  "tcTopicTitle": "Failure Philosophy: Flags, Reversions and the Standby Path",
+  "topicPath": [
+   {
+    "code": "01",
+    "title": "EASA M5 - 5.1 Electronic Instrument Systems"
+   },
+   {
+    "code": "1.4",
+    "title": "Failure Philosophy: Flags, Reversions and the Standby Path"
+   }
+  ],
+  "version": 1
+ }
+]

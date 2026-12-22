@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "No mark, delayed failure: ESD defeats inspection, so prevention carries the whole load.",
+   "whyOthersAreWrong": {
+    "B": "Instant destruction would be kinder — it could be detected. Latency is the cruelty.",
+    "C": "Modern fine-geometry devices are the most sensitive of all.",
+    "D": "The damage is microscopic and internal; boards look perfect."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "It is invisible, and often latent — the device works now and fails later from the weakened site"
+   },
+   {
+    "id": "B",
+    "text": "Because it always destroys the device instantly and obviously"
+   },
+   {
+    "id": "C",
+    "text": "Because it only affects old devices"
+   },
+   {
+    "id": "D",
+    "text": "Because it can be seen with a microscope"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "No mark, delayed failure: ESD defeats inspection, so prevention carries the whole load.",
+    "topic": "The Invisible Spark: How Static Is Born and What It Does"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is ESD damage so treacherous?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "The Invisible Spark: How Static Is Born and What It Does",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.1",
+    "title": "The Invisible Spark: How Static Is Born and What It Does"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Feeling is not an instrument: the spark you cannot feel can still kill the gate.",
+   "whyOthersAreWrong": {
+    "A": "Discharges of tens of volts damage gates and are entirely unfelt.",
+    "C": "Safety comes from bonding and procedure, not from sensation.",
+    "D": "Humidity helps but is never the control relied upon."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "That no discharge occurred"
+   },
+   {
+    "id": "B",
+    "text": "Nothing — damaging discharges are far below the threshold of human feeling (~3,000 V)"
+   },
+   {
+    "id": "C",
+    "text": "That the board is safe"
+   },
+   {
+    "id": "D",
+    "text": "That the air is humid enough"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Feeling is not an instrument: the spark you cannot feel can still kill the gate.",
+    "topic": "The Invisible Spark: How Static Is Born and What It Does"
+   }
+  ],
+  "status": "draft",
+  "stem": "A technician feels no spark when touching a board. What does that prove about ESD safety?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "The Invisible Spark: How Static Is Born and What It Does",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.1",
+    "title": "The Invisible Spark: How Static Is Born and What It Does"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Shoes, sleeves and seats charge the person; the person discharges into the part.",
+   "whyOthersAreWrong": {
+    "A": "Aircraft power is a separate, controlled system.",
+    "B": "Test equipment is bonded and designed; the human is the mobile generator.",
+    "D": "Lightning is 5.14's subject; workshop ESD is self-generated."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "The aircraft's generators"
+   },
+   {
+    "id": "B",
+    "text": "The multimeter"
+   },
+   {
+    "id": "C",
+    "text": "The maintainer's own body, charged triboelectrically by walking, clothing and handling materials"
+   },
+   {
+    "id": "D",
+    "text": "Lightning"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Shoes, sleeves and seats charge the person; the person discharges into the part.",
+    "topic": "The Invisible Spark: How Static Is Born and What It Does"
+   }
+  ],
+  "status": "draft",
+  "stem": "What generates the charge in most workshop ESD events?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.1",
+  "tcTopicTitle": "The Invisible Spark: How Static Is Born and What It Does",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.1",
+    "title": "The Invisible Spark: How Static Is Born and What It Does"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Bond the person, but through a resistor: equality without electrocution.",
+   "whyOthersAreWrong": {
+    "A": "The resistor protects the person, not the discharge rate of devices.",
+    "B": "Testability is a side benefit; current limiting is the design intent.",
+    "C": "Mechanical durability is not the resistor's role."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "To slow the discharge of the board"
+   },
+   {
+    "id": "B",
+    "text": "To make the strap testable"
+   },
+   {
+    "id": "C",
+    "text": "To increase the strap's resistance to wear"
+   },
+   {
+    "id": "D",
+    "text": "To limit current through the wearer if a live voltage is accidentally touched — personnel safety"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Bond the person, but through a resistor: equality without electrocution.",
+    "topic": "Protection: Bonding, Wrist Straps and the Equipotential Rule"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is there a 1 MΩ resistor in a wrist strap lead?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Protection: Bonding, Wrist Straps and the Equipotential Rule",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.2",
+    "title": "Protection: Bonding, Wrist Straps and the Equipotential Rule"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Equality, not emptiness: the bonded group can carry charge harmlessly together.",
+   "whyOthersAreWrong": {
+    "B": "Charge is inevitable; differences are manageable.",
+    "C": "Boards must be handled — at equal potential.",
+    "D": "Humidity is a marginal help, never the control."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "No potential difference, no discharge — bond everything at the work point to one potential"
+   },
+   {
+    "id": "B",
+    "text": "Remove all charge from the building"
+   },
+   {
+    "id": "C",
+    "text": "Never touch a board"
+   },
+   {
+    "id": "D",
+    "text": "Work only in humid weather"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Equality, not emptiness: the bonded group can carry charge harmlessly together.",
+    "topic": "Protection: Bonding, Wrist Straps and the Equipotential Rule"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the single rule beneath all ESD protection?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Protection: Bonding, Wrist Straps and the Equipotential Rule",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.2",
+    "title": "Protection: Bonding, Wrist Straps and the Equipotential Rule"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Bond before you break: the connector parting is the discharge opportunity.",
+   "whyOthersAreWrong": {
+    "A": "The strap is the protection; snagging is managed by routing, not removal.",
+    "C": "Water has no place in connector work.",
+    "D": "Line handling of ESDS LRUs follows the same physics as the bench."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Remove your wrist strap to avoid snagging"
+   },
+   {
+    "id": "B",
+    "text": "Bond yourself to the airframe first, so you and the aircraft are at one potential when the pins part"
+   },
+   {
+    "id": "C",
+    "text": "Spray the connector with water"
+   },
+   {
+    "id": "D",
+    "text": "Nothing — line work is exempt"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Bond before you break: the connector parting is the discharge opportunity.",
+    "topic": "Protection: Bonding, Wrist Straps and the Equipotential Rule"
+   }
+  ],
+  "status": "draft",
+  "stem": "Before breaking an LRU connector on the line, the ESD discipline is…",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.2",
+  "tcTopicTitle": "Protection: Bonding, Wrist Straps and the Equipotential Rule",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.2",
+    "title": "Protection: Bonding, Wrist Straps and the Equipotential Rule"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Antistatic ≠ shielding: the cage is what travels.",
+   "whyOthersAreWrong": {
+    "A": "Size is not the deficiency; shielding is.",
+    "B": "They are low-charging by design — but low-charging is not shielding.",
+    "D": "Material of the outer box is not the protection; the conductive shield is."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pink bags are the wrong size"
+   },
+   {
+    "id": "B",
+    "text": "Pink bags attract charge"
+   },
+   {
+    "id": "C",
+    "text": "Antistatic material only resists generating charge; it does not shield — transport needs a metallised shielding bag (Faraday cage)"
+   },
+   {
+    "id": "D",
+    "text": "Boards must travel in wooden boxes"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Antistatic ≠ shielding: the cage is what travels.",
+    "topic": "Packaging, Transport and the Life of a Board Outside the Aircraft"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is an antistatic pink bag alone insufficient for transporting a board?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Packaging, Transport and the Life of a Board Outside the Aircraft",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.3",
+    "title": "Packaging, Transport and the Life of a Board Outside the Aircraft"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Unprovable handling history is a finding. The package is the evidence.",
+   "whyOthersAreWrong": {
+    "A": "A passed test does not exclude latent damage — that is the trap of 5.12.",
+    "B": "Correct packaging now cannot erase the unprotected interval.",
+    "C": "The finding must be recorded for the reliability picture."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Test it and fit it if it passes"
+   },
+   {
+    "id": "B",
+    "text": "Repackage it correctly and release it"
+   },
+   {
+    "id": "C",
+    "text": "Return it without comment"
+   },
+   {
+    "id": "D",
+    "text": "Treat it as an item of unproven history — quarantine per procedure; ESD damage cannot be inspected out"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Unprovable handling history is a finding. The package is the evidence.",
+    "topic": "Packaging, Transport and the Life of a Board Outside the Aircraft"
+   }
+  ],
+  "status": "draft",
+  "stem": "Receiving finds a board in ordinary packaging, seal broken. The correct action?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Packaging, Transport and the Life of a Board Outside the Aircraft",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.3",
+    "title": "Packaging, Transport and the Life of a Board Outside the Aircraft"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Hand in triangle: sensitive — protected handling required, everywhere, always.",
+   "whyOthersAreWrong": {
+    "B": "Fragility has its own marks; this one is about static.",
+    "C": "ESDS items are not thereby dangerous goods.",
+    "D": "Opening authority is a company procedure matter; the symbol states the handling physics."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "That the contents are electrostatic-sensitive and must be handled under ESD protection"
+   },
+   {
+    "id": "B",
+    "text": "That the package is fragile glass"
+   },
+   {
+    "id": "C",
+    "text": "That the contents are dangerous goods"
+   },
+   {
+    "id": "D",
+    "text": "That it may only be opened by certifying staff"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Hand in triangle: sensitive — protected handling required, everywhere, always.",
+    "topic": "Packaging, Transport and the Life of a Board Outside the Aircraft"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the ESDS symbol on a package instruct?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.3",
+  "tcTopicTitle": "Packaging, Transport and the Life of a Board Outside the Aircraft",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.3",
+    "title": "Packaging, Transport and the Life of a Board Outside the Aircraft"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Insulators near the work are charged objects near the work.",
+   "whyOthersAreWrong": {
+    "A": "Tidiness is not the physics; charge generation is.",
+    "C": "Ordinary plastics are insulators — that is precisely the problem.",
+    "D": "Melting is not an ESD-bench concern."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because they are untidy"
+   },
+   {
+    "id": "B",
+    "text": "They are strong charge generators and insulators — they acquire charge and hold it next to the work"
+   },
+   {
+    "id": "C",
+    "text": "Because they conduct too well"
+   },
+   {
+    "id": "D",
+    "text": "Because they melt"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Insulators near the work are charged objects near the work.",
+    "topic": "People, Clothing and Habits: The Human Side of 5.12"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are ordinary plastics banished from an ESD bench?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "People, Clothing and Habits: The Human Side of 5.12",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.4",
+    "title": "People, Clothing and Habits: The Human Side of 5.12"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The 1 MΩ resistor: the bond that cannot kill its wearer.",
+   "whyOthersAreWrong": {
+    "A": "Static shocks are a nuisance, not the designed-for risk.",
+    "B": "Ergonomics is a different discipline.",
+    "D": "Hearing protection belongs to other procedures."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Static shocks to the wearer"
+   },
+   {
+    "id": "B",
+    "text": "Repetitive strain"
+   },
+   {
+    "id": "C",
+    "text": "The wrist strap's resistor protects the wearer from live-voltage contact — protection must not endanger the protected"
+   },
+   {
+    "id": "D",
+    "text": "Noise exposure"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "The 1 MΩ resistor: the bond that cannot kill its wearer.",
+    "topic": "People, Clothing and Habits: The Human Side of 5.12"
+   }
+  ],
+  "status": "draft",
+  "stem": "What personnel risk does ESD procedure itself manage?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "People, Clothing and Habits: The Human Side of 5.12",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.4",
+    "title": "People, Clothing and Habits: The Human Side of 5.12"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Invisible damage, invisible prevention: understanding is the only enforcement that scales.",
+   "whyOthersAreWrong": {
+    "A": "ESD damage cannot be inspected out — the first lesson's cruelty.",
+    "B": "Packaging without handling discipline is theatre.",
+    "C": "Audits sample; habits protect."
+   }
+  },
+  "id": "FAM-EASA-M5-M14-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inspection of boards after handling"
+   },
+   {
+    "id": "B",
+    "text": "Expensive packaging alone"
+   },
+   {
+    "id": "C",
+    "text": "Occasional audits"
+   },
+   {
+    "id": "D",
+    "text": "Trained people who understand the physics and keep the discipline unobserved — because damage is invisible, only prevention works"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.12",
+    "note": "Invisible damage, invisible prevention: understanding is the only enforcement that scales.",
+    "topic": "People, Clothing and Habits: The Human Side of 5.12"
+   }
+  ],
+  "status": "draft",
+  "stem": "What ultimately makes an ESD programme work?",
+  "tags": [
+   "Module 5",
+   "5.12"
+  ],
+  "tcSectionCode": "14",
+  "tcSectionTitle": "EASA M5 - 5.12 Electrostatic Sensitive Devices",
+  "tcTopicCode": "14.4",
+  "tcTopicTitle": "People, Clothing and Habits: The Human Side of 5.12",
+  "topicPath": [
+   {
+    "code": "14",
+    "title": "EASA M5 - 5.12 Electrostatic Sensitive Devices"
+   },
+   {
+    "code": "14.4",
+    "title": "People, Clothing and Habits: The Human Side of 5.12"
+   }
+  ],
+  "version": 1
+ }
+]

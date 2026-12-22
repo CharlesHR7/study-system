@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Powers of two again: 2, 4, 8, 16 for 1, 2, 3, 4 select lines.",
+   "whyOthersAreWrong": {
+    "B": "Select lines address in binary: n lines choose among 2ⁿ inputs.",
+    "C": "That is 3×2 — addressing is exponential, not multiplicative.",
+    "D": "16 needs 4 select lines."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 — 2³"
+   },
+   {
+    "id": "B",
+    "text": "3"
+   },
+   {
+    "id": "C",
+    "text": "6"
+   },
+   {
+    "id": "D",
+    "text": "16"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Powers of two again: 2, 4, 8, 16 for 1, 2, 3, 4 select lines.",
+    "topic": "Sharing One Path: The Multiplexing Idea"
+   }
+  ],
+  "status": "draft",
+  "stem": "How many inputs can a multiplexer with 3 select lines choose among?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Sharing One Path: The Multiplexing Idea",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.1",
+    "title": "Sharing One Path: The Multiplexing Idea"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "MUX gathers, DEMUX deals out — the pair must agree whose turn it is.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is a line function, not the DEMUX's role.",
+    "C": "Conversion is the ADC/DAC's work; the DEMUX routes.",
+    "D": "Parity checking belongs to the receiving logic, not to the distribution itself."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Amplifies the stream"
+   },
+   {
+    "id": "B",
+    "text": "Distributes the shared stream back to its separate destinations, in step with the multiplexer"
+   },
+   {
+    "id": "C",
+    "text": "Converts the data to analogue"
+   },
+   {
+    "id": "D",
+    "text": "Checks parity"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "MUX gathers, DEMUX deals out — the pair must agree whose turn it is.",
+    "topic": "Sharing One Path: The Multiplexing Idea"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the demultiplexer do at the receiving end?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Sharing One Path: The Multiplexing Idea",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.1",
+    "title": "Sharing One Path: The Multiplexing Idea"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Turns in time: the frame repeats, each signal owns its slot.",
+   "whyOthersAreWrong": {
+    "A": "Wire count is not the division method.",
+    "B": "TDM is a sharing method, not hardware.",
+    "D": "The initials stand for time-division multiplexing."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Transmission by two wires"
+   },
+   {
+    "id": "B",
+    "text": "A type of connector"
+   },
+   {
+    "id": "C",
+    "text": "Time-division multiplexing: signals share the path by taking turns in a repeating frame of slots"
+   },
+   {
+    "id": "D",
+    "text": "Total data management"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Turns in time: the frame repeats, each signal owns its slot.",
+    "topic": "Sharing One Path: The Multiplexing Idea"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is TDM?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.1",
+  "tcTopicTitle": "Sharing One Path: The Multiplexing Idea",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.1",
+    "title": "Sharing One Path: The Multiplexing Idea"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One converter, many sensors, in turn: multiplexing is the economics of acquisition.",
+   "whyOthersAreWrong": {
+    "A": "Reliability is not the reason; economy and wiring are.",
+    "B": "Rates are chosen per signal; slowness is not the goal.",
+    "C": "They can — at the cost of a converter per sensor and a loom per signal."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because ADCs are unreliable"
+   },
+   {
+    "id": "B",
+    "text": "To slow the data down"
+   },
+   {
+    "id": "C",
+    "text": "Because sensors cannot be wired directly"
+   },
+   {
+    "id": "D",
+    "text": "So one ADC can serve many sensors, each sampled in turn at its required rate"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "One converter, many sensors, in turn: multiplexing is the economics of acquisition.",
+    "topic": "Multiplexers in the Aircraft: Data Gathering"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does a data acquisition unit multiplex its analogue inputs?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Multiplexers in the Aircraft: Data Gathering",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.2",
+    "title": "Multiplexers in the Aircraft: Data Gathering"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Patterned channel faults are select-line faults: the pattern is the address of the lie.",
+   "whyOthersAreWrong": {
+    "B": "Four independent sensors failing in an arithmetic pattern is not credible; the shared selector is.",
+    "C": "A failed ADC corrupts all channels, not a patterned subset.",
+    "D": "Supply faults do not select channels by arithmetic."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "One select line (the bit distinguishing that every-fourth pattern) is faulty"
+   },
+   {
+    "id": "B",
+    "text": "Four sensors failed together"
+   },
+   {
+    "id": "C",
+    "text": "The ADC has failed"
+   },
+   {
+    "id": "D",
+    "text": "The power supply is low"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Patterned channel faults are select-line faults: the pattern is the address of the lie.",
+    "topic": "Multiplexers in the Aircraft: Data Gathering"
+   }
+  ],
+  "status": "draft",
+  "stem": "Channels 2, 6, 10 and 14 of a 16-channel multiplexer all read wrong; the rest are right. What does the pattern say?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Multiplexers in the Aircraft: Data Gathering",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.2",
+    "title": "Multiplexers in the Aircraft: Data Gathering"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Position in the frame is identity — until the label restores the name for the wider aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Identity is positional/labelled, not analogue.",
+    "C": "Size does not identify source.",
+    "D": "Synchronisation and labels exist precisely so that it knows."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Each value carries its sensor's resistance"
+   },
+   {
+    "id": "B",
+    "text": "By the value's position in the synchronised scan — and, once published, by its bus label"
+   },
+   {
+    "id": "C",
+    "text": "The values are different sizes"
+   },
+   {
+    "id": "D",
+    "text": "It cannot know"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Position in the frame is identity — until the label restores the name for the wider aircraft.",
+    "topic": "Multiplexers in the Aircraft: Data Gathering"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does the receiving system know which value in a multiplexed stream belongs to which sensor?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.2",
+  "tcTopicTitle": "Multiplexers in the Aircraft: Data Gathering",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.2",
+    "title": "Multiplexers in the Aircraft: Data Gathering"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Deal privately, publish together: the latch and strobe are distribution's good manners.",
+   "whyOthersAreWrong": {
+    "A": "Latches hold state; drivers raise power.",
+    "B": "Output latches hold output data, not programs.",
+    "D": "Latching serves output cleanliness, not processor pacing."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "To increase their voltage"
+   },
+   {
+    "id": "B",
+    "text": "To store the program"
+   },
+   {
+    "id": "C",
+    "text": "So all outputs update together on a strobe, never rippling through intermediate selections"
+   },
+   {
+    "id": "D",
+    "text": "To slow the processor"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Deal privately, publish together: the latch and strobe are distribution's good manners.",
+    "topic": "Demultiplexing and Distribution"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are demultiplexed outputs latched?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Demultiplexing and Distribution",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.3",
+    "title": "Demultiplexing and Distribution"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One-of-many selection: the name changes with what the input carries.",
+   "whyOthersAreWrong": {
+    "A": "Kinship is functional, not cosmetic.",
+    "B": "Neither amplifies by definition.",
+    "C": "Neither stores; latches and registers store."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "They share a package colour"
+   },
+   {
+    "id": "B",
+    "text": "Both amplify"
+   },
+   {
+    "id": "C",
+    "text": "Both store data"
+   },
+   {
+    "id": "D",
+    "text": "They are the same function: a coded selection of one output — data on the input makes it a DEMUX, a strobe makes it a decoder"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "One-of-many selection: the name changes with what the input carries.",
+    "topic": "Demultiplexing and Distribution"
+   }
+  ],
+  "status": "draft",
+  "stem": "A decoder and a demultiplexer are closely related because…",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Demultiplexing and Distribution",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.3",
+    "title": "Demultiplexing and Distribution"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Sequential chatter = the together-signal is missing: strobe or latch.",
+   "whyOthersAreWrong": {
+    "B": "Many relays chattering in sequence points at the shared update mechanism.",
+    "C": "Parity belongs to data words, not to discrete distribution timing.",
+    "D": "The symptom is on distribution, not gathering."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "The output latch or its strobe — distribution is happening unlatched, in public"
+   },
+   {
+    "id": "B",
+    "text": "All the relays"
+   },
+   {
+    "id": "C",
+    "text": "The bus parity"
+   },
+   {
+    "id": "D",
+    "text": "The multiplexer at the input side"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Sequential chatter = the together-signal is missing: strobe or latch.",
+    "topic": "Demultiplexing and Distribution"
+   }
+  ],
+  "status": "draft",
+  "stem": "Relays driven through a demultiplexer chatter in sequence at each update. Suspect?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.3",
+  "tcTopicTitle": "Demultiplexing and Distribution",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.3",
+    "title": "Demultiplexing and Distribution"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Select lines are an address in binary: 101 = 5.",
+   "whyOthersAreWrong": {
+    "A": "3 is 011 — a different address.",
+    "C": "A multiplexer connects one input at a time.",
+    "D": "Scanning happens when the select value changes; at 101, input 5 is the live one."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Input 3"
+   },
+   {
+    "id": "B",
+    "text": "Input 5 — the select lines are the channel's binary address"
+   },
+   {
+    "id": "C",
+    "text": "Inputs 1 and 5 together"
+   },
+   {
+    "id": "D",
+    "text": "All inputs in turn"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Select lines are an address in binary: 101 = 5.",
+    "topic": "Reading Multiplexers in Logic Diagrams"
+   }
+  ],
+  "status": "draft",
+  "stem": "A multiplexer's select lines read 101 (binary). Which input is live?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Reading Multiplexers in Logic Diagrams",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.4",
+    "title": "Reading Multiplexers in Logic Diagrams"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Too many rows for a table: the rule is the table.",
+   "whyOthersAreWrong": {
+    "A": "Every logic device has a defined behaviour; the MUX's is expressed compactly.",
+    "B": "Maps are a minimisation tool, not the datasheet's usual form for a MUX.",
+    "D": "Octal is a notation for labels, not for MUX behaviour."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "It has no truth table"
+   },
+   {
+    "id": "B",
+    "text": "As a Karnaugh map only"
+   },
+   {
+    "id": "C",
+    "text": "As a rule — output equals the input named by the select lines — rather than an exhaustive row per combination"
+   },
+   {
+    "id": "D",
+    "text": "In octal"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Too many rows for a table: the rule is the table.",
+    "topic": "Reading Multiplexers in Logic Diagrams"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is a multiplexer's truth table usually expressed?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Reading Multiplexers in Logic Diagrams",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.4",
+    "title": "Reading Multiplexers in Logic Diagrams"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Gather, convert, publish: the concentrator is 5.3 and 5.9 in one box.",
+   "whyOthersAreWrong": {
+    "A": "The block's economy is precisely that there are not.",
+    "B": "The sensors remain many; the path is shared.",
+    "C": "A connector does not select, convert or publish; a concentrator does all three."
+   }
+  },
+  "id": "FAM-EASA-M5-M11-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thirty-two separate buses"
+   },
+   {
+    "id": "B",
+    "text": "A single very fast sensor"
+   },
+   {
+    "id": "C",
+    "text": "Nothing — it is just a connector"
+   },
+   {
+    "id": "D",
+    "text": "Multiplexing (with conversion): many inputs selected in turn onto the shared output path"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.9",
+    "note": "Gather, convert, publish: the concentrator is 5.3 and 5.9 in one box.",
+    "topic": "Reading Multiplexers in Logic Diagrams"
+   }
+  ],
+  "status": "draft",
+  "stem": "A 'data concentrator' block gathers 32 sensor lines and outputs one bus connection. What is inside, conceptually?",
+  "tags": [
+   "Module 5",
+   "5.9"
+  ],
+  "tcSectionCode": "11",
+  "tcSectionTitle": "EASA M5 - 5.9 Multiplexing",
+  "tcTopicCode": "11.4",
+  "tcTopicTitle": "Reading Multiplexers in Logic Diagrams",
+  "topicPath": [
+   {
+    "code": "11",
+    "title": "EASA M5 - 5.9 Multiplexing"
+   },
+   {
+    "code": "11.4",
+    "title": "Reading Multiplexers in Logic Diagrams"
+   }
+  ],
+  "version": 1
+ }
+]

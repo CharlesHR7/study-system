@@ -1,0 +1,454 @@
+{
+ "accessModel": "paid",
+ "accessProducts": [
+  "easa-a",
+  "easa-b1",
+  "easa-b2",
+  "easa-b3"
+ ],
+ "aircraft": "Digital Techniques / Electronic Instrument Systems",
+ "category": "licence",
+ "foundingPrice": "C$47.20",
+ "freeModules": [],
+ "lessonCount": 72,
+ "line": "EASA One",
+ "moduleCount": 18,
+ "modules": [
+  {
+   "free": false,
+   "id": "00",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 0.1 — Digital Techniques: The Language of the Modern Aircraft",
+    "Lesson 0.2 — Sources and Limits: What This Course Is Built On",
+    "Lesson 0.3 — How This Course Works: Lessons, Quick Tests and the Module 5 Bank",
+    "Lesson 0.4 — The Examination Ahead: Four Papers, No Essays",
+    "Licence bridge",
+    "Module 0 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-00/lessons.md",
+   "num": 0,
+   "questionCount": 12,
+   "questionsFile": "module-00/questions.json",
+   "slug": "module-00",
+   "title": "Welcome: The Aircraft That Thinks in Numbers",
+   "titleByLang": {
+    "es": "Bienvenida: la aeronave que piensa en números",
+    "fr": "Bienvenue : l'aéronef qui pense en chiffres",
+    "pt": "Boas-vindas: a aeronave que pensa em números"
+   }
+  },
+  {
+   "free": false,
+   "id": "01",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 1.1 — From Steam Gauges to Glass: Why Instruments Went Electronic",
+    "Lesson 1.2 — The Typical Arrangement: Sensors, Computers, Buses, Displays",
+    "Lesson 1.3 — Cockpit Layout: Who Sees What, and Where",
+    "Lesson 1.4 — Failure Philosophy: Flags, Reversions and the Standby Path",
+    "Licence bridge",
+    "Module 1 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-01/lessons.md",
+   "num": 1,
+   "questionCount": 12,
+   "questionsFile": "module-01/questions.json",
+   "slug": "module-01",
+   "title": "5.1 Electronic Instrument Systems",
+   "titleByLang": {
+    "es": "5.1 Sistemas de instrumentos electrónicos",
+    "fr": "5.1 Systèmes d'instruments électroniques",
+    "pt": "5.1 Sistemas de instrumentos eletrónicos"
+   }
+  },
+  {
+   "free": false,
+   "id": "02",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 2.1 — Binary: Counting in Twos",
+    "Lesson 2.2 — Octal and Hexadecimal: Shorthand for Binary",
+    "Lesson 2.3 — Conversions, Demonstrated",
+    "Lesson 2.4 — Signed Numbers, BCD and Words in the Real Aircraft",
+    "Licence bridge",
+    "Module 2 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-02/lessons.md",
+   "num": 2,
+   "questionCount": 12,
+   "questionsFile": "module-02/questions.json",
+   "slug": "module-02",
+   "title": "5.2 Numbering Systems",
+   "titleByLang": {
+    "es": "5.2 Sistemas de numeración",
+    "fr": "5.2 Systèmes de numération",
+    "pt": "5.2 Sistemas de numeração"
+   }
+  },
+  {
+   "free": false,
+   "id": "03",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 3.1 — Analogue and Digital: Two Ways of Carrying the World",
+    "Lesson 3.2 — The Analogue-to-Digital Converter",
+    "Lesson 3.3 — The Digital-to-Analogue Converter",
+    "Lesson 3.4 — Inputs, Outputs and Limitations: Living on the Border",
+    "Licence bridge",
+    "Module 3 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-03/lessons.md",
+   "num": 3,
+   "questionCount": 12,
+   "questionsFile": "module-03/questions.json",
+   "slug": "module-03",
+   "title": "5.3 Data Conversion",
+   "titleByLang": {
+    "es": "5.3 Conversión de datos",
+    "fr": "5.3 Conversion de données",
+    "pt": "5.3 Conversão de dados"
+   }
+  },
+  {
+   "free": false,
+   "id": "04",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 4.1 — Why Buses: One Pair of Wires, a Thousand Conversations",
+    "Lesson 4.2 — ARINC 429: The Word That Labels Itself",
+    "Lesson 4.3 — Other Buses and Aircraft Networks",
+    "Lesson 4.4 — Bus Faults: Reading the Conversation",
+    "Licence bridge",
+    "Module 4 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-04/lessons.md",
+   "num": 4,
+   "questionCount": 12,
+   "questionsFile": "module-04/questions.json",
+   "slug": "module-04",
+   "title": "5.4 Data Buses",
+   "titleByLang": {
+    "es": "5.4 Buses de datos",
+    "fr": "5.4 Bus de données",
+    "pt": "5.4 Barramentos de dados"
+   }
+  },
+  {
+   "free": false,
+   "id": "05",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 5.1 — The Gates: AND, OR, NOT and Their Families",
+    "Lesson 5.2 — Truth Tables and Boolean Shorthand",
+    "Lesson 5.3 — Logic Families and Levels: TTL, CMOS and the Aircraft's Mix",
+    "Lesson 5.4 — Applications: Voting, Interlocks and Annunciation",
+    "Licence bridge",
+    "Module 5 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-05/lessons.md",
+   "num": 5,
+   "questionCount": 12,
+   "questionsFile": "module-05/questions.json",
+   "slug": "module-05",
+   "title": "5.5 Logic Circuits (a) — Identification and Applications",
+   "titleByLang": {
+    "es": "5.5 Circuitos lógicos (a) — Identificación y aplicaciones",
+    "fr": "5.5 Circuits logiques (a) — Identification et applications",
+    "pt": "5.5 Circuitos lógicos (a) — Identificação e aplicações"
+   }
+  },
+  {
+   "free": false,
+   "id": "06",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 6.1 — Reading a Logic Diagram: The Method",
+    "Lesson 6.2 — Worked Reading: An Inhibit Chain",
+    "Lesson 6.3 — Sequential Logic on the Page: Latches, Clocks and State",
+    "Lesson 6.4 — From Diagram to Aircraft: Pins, Pages and Proof",
+    "Licence bridge",
+    "Module 6 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-06/lessons.md",
+   "num": 6,
+   "questionCount": 12,
+   "questionsFile": "module-06/questions.json",
+   "slug": "module-06",
+   "title": "5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+   "titleByLang": {
+    "es": "5.5 Circuitos lógicos (b) — Interpretación de diagramas lógicos",
+    "fr": "5.5 Circuits logiques (b) — Interprétation des schémas logiques",
+    "pt": "5.5 Circuitos lógicos (b) — Interpretação de diagramas lógicos"
+   }
+  },
+  {
+   "free": false,
+   "id": "07",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 7.1 — The Vocabulary: Bit, Byte, Hardware, Software",
+    "Lesson 7.2 — The CPU and Its Companions: Layout of a Computer",
+    "Lesson 7.3 — Memory: RAM, ROM, PROM and Their Descendants",
+    "Lesson 7.4 — Interfaces: How the Computer Touches the Aircraft",
+    "Licence bridge",
+    "Module 7 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-07/lessons.md",
+   "num": 7,
+   "questionCount": 12,
+   "questionsFile": "module-07/questions.json",
+   "slug": "module-07",
+   "title": "5.6 Basic Computer Structure (a) — Terminology and Technology",
+   "titleByLang": {
+    "es": "5.6 Estructura básica del ordenador (a) — Terminología y tecnología",
+    "fr": "5.6 Structure de base de l'ordinateur (a) — Terminologie et technologie",
+    "pt": "5.6 Estrutura básica do computador (a) — Terminologia e tecnologia"
+   }
+  },
+  {
+   "free": false,
+   "id": "08",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 8.1 — Inside the CPU: Control, Registers and the ALU at Work",
+    "Lesson 8.2 — Instructions: Operation Codes, Operands and Programs",
+    "Lesson 8.3 — Memory at Work: Addresses, Locations and Data Flow",
+    "Lesson 8.4 — When Computers Misbehave: Resets, Watchdogs and Sanity",
+    "Licence bridge",
+    "Module 8 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-08/lessons.md",
+   "num": 8,
+   "questionCount": 12,
+   "questionsFile": "module-08/questions.json",
+   "slug": "module-08",
+   "title": "5.6 Basic Computer Structure (b) — Computer Operation",
+   "titleByLang": {
+    "es": "5.6 Estructura básica del ordenador (b) — Funcionamiento del ordenador",
+    "fr": "5.6 Structure de base de l'ordinateur (b) — Fonctionnement de l'ordinateur",
+    "pt": "5.6 Estrutura básica do computador (b) — Funcionamento do computador"
+   }
+  },
+  {
+   "free": false,
+   "id": "09",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 9.1 — The Microprocessor: A CPU on a Chip",
+    "Lesson 9.2 — How a Microprocessor Works: The Cycle in Detail",
+    "Lesson 9.3 — Instructions in Practice: Codes, Operands and Languages",
+    "Lesson 9.4 — Encoders, Decoders and Multiplexers: The Processor's Gatekeepers",
+    "Licence bridge",
+    "Module 9 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-09/lessons.md",
+   "num": 9,
+   "questionCount": 12,
+   "questionsFile": "module-09/questions.json",
+   "slug": "module-09",
+   "title": "5.7 Microprocessors",
+   "titleByLang": {
+    "es": "5.7 Microprocesadores",
+    "fr": "5.7 Microprocesseurs",
+    "pt": "5.7 Microprocessadores"
+   }
+  },
+  {
+   "free": false,
+   "id": "10",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 10.1 — Encoders and Decoders as Integrated Circuits",
+    "Lesson 10.2 — Flip-Flops, Multivibrators and Schmitt Triggers",
+    "Lesson 10.3 — Counters, Registers and Clock Circuits",
+    "Lesson 10.4 — Equalisers, Rectifiers and Power Amplifiers in IC Systems",
+    "Licence bridge",
+    "Module 10 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-10/lessons.md",
+   "num": 10,
+   "questionCount": 12,
+   "questionsFile": "module-10/questions.json",
+   "slug": "module-10",
+   "title": "5.8 Integrated Circuits",
+   "titleByLang": {
+    "es": "5.8 Circuitos integrados",
+    "fr": "5.8 Circuits intégrés",
+    "pt": "5.8 Circuitos integrados"
+   }
+  },
+  {
+   "free": false,
+   "id": "11",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 11.1 — Sharing One Path: The Multiplexing Idea",
+    "Lesson 11.2 — Multiplexers in the Aircraft: Data Gathering",
+    "Lesson 11.3 — Demultiplexing and Distribution",
+    "Lesson 11.4 — Reading Multiplexers in Logic Diagrams",
+    "Licence bridge",
+    "Module 11 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-11/lessons.md",
+   "num": 11,
+   "questionCount": 12,
+   "questionsFile": "module-11/questions.json",
+   "slug": "module-11",
+   "title": "5.9 Multiplexing",
+   "titleByLang": {
+    "es": "5.9 Multiplexación",
+    "fr": "5.9 Multiplexage",
+    "pt": "5.9 Multiplexagem"
+   }
+  },
+  {
+   "free": false,
+   "id": "12",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 12.1 — Light in a Thread of Glass: Total Internal Reflection",
+    "Lesson 12.2 — Advantages and Disadvantages: Fibre versus Copper",
+    "Lesson 12.3 — The Fibre-Optic Data Bus and Its Terminations",
+    "Lesson 12.4 — Couplers, Terminals and Aircraft Applications",
+    "Licence bridge",
+    "Module 12 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-12/lessons.md",
+   "num": 12,
+   "questionCount": 12,
+   "questionsFile": "module-12/questions.json",
+   "slug": "module-12",
+   "title": "5.10 Fibre Optics",
+   "titleByLang": {
+    "es": "5.10 Fibra óptica",
+    "fr": "5.10 Fibre optique",
+    "pt": "5.10 Fibra óptica"
+   }
+  },
+  {
+   "free": false,
+   "id": "13",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 13.1 — The Cathode Ray Tube: The First Glass",
+    "Lesson 13.2 — LED and LCD: The Flat Panel Family",
+    "Lesson 13.3 — Display Units in the System: Brightness, Dimming and Failure",
+    "Lesson 13.4 — Reading Displays as a Maintainer: Pages, Tests and BITE",
+    "Licence bridge",
+    "Module 13 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-13/lessons.md",
+   "num": 13,
+   "questionCount": 12,
+   "questionsFile": "module-13/questions.json",
+   "slug": "module-13",
+   "title": "5.11 Electronic Displays",
+   "titleByLang": {
+    "es": "5.11 Pantallas electrónicas",
+    "fr": "5.11 Afficheurs électroniques",
+    "pt": "5.11 Mostradores eletrónicos"
+   }
+  },
+  {
+   "free": false,
+   "id": "14",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 14.1 — The Invisible Spark: How Static Is Born and What It Does",
+    "Lesson 14.2 — Protection: Bonding, Wrist Straps and the Equipotential Rule",
+    "Lesson 14.3 — Packaging, Transport and the Life of a Board Outside the Aircraft",
+    "Lesson 14.4 — People, Clothing and Habits: The Human Side of 5.12",
+    "Licence bridge",
+    "Module 14 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-14/lessons.md",
+   "num": 14,
+   "questionCount": 12,
+   "questionsFile": "module-14/questions.json",
+   "slug": "module-14",
+   "title": "5.12 Electrostatic Sensitive Devices",
+   "titleByLang": {
+    "es": "5.12 Dispositivos sensibles a descargas electrostáticas",
+    "fr": "5.12 Dispositifs sensibles aux décharges électrostatiques",
+    "pt": "5.12 Dispositivos sensíveis a descargas eletrostáticas"
+   }
+  },
+  {
+   "free": false,
+   "id": "15",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 15.1 — Software Is a Part: Configuration and Why It Is Controlled",
+    "Lesson 15.2 — Loading: Data Loaders, Media and Verification",
+    "Lesson 15.3 — Databases: Navigation Data and the AIRAC Cycle",
+    "Lesson 15.4 — Unauthorised Change: The Prohibition and Its Reasons",
+    "Licence bridge",
+    "Module 15 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-15/lessons.md",
+   "num": 15,
+   "questionCount": 12,
+   "questionsFile": "module-15/questions.json",
+   "slug": "module-15",
+   "title": "5.13 Software Management Control",
+   "titleByLang": {
+    "es": "5.13 Control de gestión de software",
+    "fr": "5.13 Contrôle de gestion des logiciels",
+    "pt": "5.13 Controlo de gestão de software"
+   }
+  },
+  {
+   "free": false,
+   "id": "16",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 16.1 — HIRF and Lightning: The Sky's Electromagnetic Weather",
+    "Lesson 16.2 — How the Environment Gets In: Coupling Paths",
+    "Lesson 16.3 — Faults Following Lightning and HIRF: Inspection and Evidence",
+    "Lesson 16.4 — The Maintainer's EMC Duties: Preserving the Design",
+    "Licence bridge",
+    "Module 16 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-16/lessons.md",
+   "num": 16,
+   "questionCount": 12,
+   "questionsFile": "module-16/questions.json",
+   "slug": "module-16",
+   "title": "5.14 Electromagnetic Environment",
+   "titleByLang": {
+    "es": "5.14 Entorno electromagnético",
+    "fr": "5.14 Environnement électromagnétique",
+    "pt": "5.14 Ambiente eletromagnético"
+   }
+  },
+  {
+   "free": false,
+   "id": "17",
+   "lessonCount": 4,
+   "lessons": [
+    "Lesson 17.1 — The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS",
+    "Lesson 17.2 — Guidance and Protection: Fly-by-Wire, GPS and IRS",
+    "Lesson 17.3 — Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems",
+    "Lesson 17.4 — The Whole Machine: Thinking in Systems",
+    "Licence bridge",
+    "Module 17 Glossary (entry layer)"
+   ],
+   "lessonsFile": "module-17/lessons.md",
+   "num": 17,
+   "questionCount": 12,
+   "questionsFile": "module-17/questions.json",
+   "slug": "module-17",
+   "title": "5.15 Typical Electronic/Digital Aircraft Systems",
+   "titleByLang": {
+    "es": "5.15 Sistemas electrónicos/digitales típicos de aeronave",
+    "fr": "5.15 Systèmes électroniques/numériques typiques d'aéronef",
+    "pt": "5.15 Sistemas eletrónicos/digitais típicos de aeronave"
+   }
+  }
+ ],
+ "price": "C$47.20",
+ "product": "easa-m5",
+ "subtitle": "The complete Part-66 Module 5 course in the house format — designed lessons and a quick test for every lesson, written by Hangar 101 from the official sources (Appendix I and AMC1 to Part-66 in the EASA Easy Access Rules, and the public-domain workshop knowledge of the FAA handbooks): electronic instrument systems, numbering systems, data conversion, data buses (ARINC 429, AFDX and the other specifications), logic circuits and the interpretation of logic diagrams, basic computer structure and computer operation, microprocessors, integrated circuits, multiplexing, fibre optics, electronic displays, electrostatic sensitive devices, software management control, the electromagnetic environment, and the typical electronic/digital aircraft systems (EFIS, ECAM/EICAS, FMS, fly-by-wire, GPS/IRS, TCAS, IMA and ACARS). It follows the current syllabus — sub-modules 5.1 to 5.15 of Appendix I to Part-66, as replaced by Regulation (EU) 2023/989 (Regulation (EU) 2025/111 did not amend Module 5). A study and professional-development course for the EASA Part-66 licences: it is not approved training and grants no certification.",
+ "title": "Module 5 — Digital Techniques / Electronic Instrument Systems: The EASA Course"
+}

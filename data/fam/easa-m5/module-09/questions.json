@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Chip versus system: the processor is the centre, not the whole.",
+   "whyOthersAreWrong": {
+    "B": "The system around the chip is exactly the distinction.",
+    "C": "Without external memory and I/O, the chip alone computes nothing useful.",
+    "D": "It is a digital device through and through."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "The microprocessor is the CPU on a chip; the computer adds memory, I/O, clock and support circuits"
+   },
+   {
+    "id": "B",
+    "text": "Nothing — the words are interchangeable"
+   },
+   {
+    "id": "C",
+    "text": "A microprocessor needs no memory"
+   },
+   {
+    "id": "D",
+    "text": "A microprocessor is analogue"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Chip versus system: the processor is the centre, not the whole.",
+    "topic": "The Microprocessor: A CPU on a Chip"
+   }
+  ],
+  "status": "draft",
+  "stem": "What distinguishes a microprocessor from the computer around it?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Microprocessor: A CPU on a Chip",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.1",
+    "title": "The Microprocessor: A CPU on a Chip"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Knowable beats novel: the certified device is the fast-enough device.",
+   "whyOthersAreWrong": {
+    "A": "Power is not the constraint; certification and configuration are.",
+    "C": "Speed matters where it is needed — but a proven device beats a novel one.",
+    "D": "The freeze is a regulatory and safety choice, not a supply accident."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because aircraft cannot power modern processors"
+   },
+   {
+    "id": "B",
+    "text": "Because certification freezes designs: a processor change is a design change, so known, documented devices serve for decades"
+   },
+   {
+    "id": "C",
+    "text": "Because speed does not matter in aviation"
+   },
+   {
+    "id": "D",
+    "text": "Because manufacturers give aircraft their old stock"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Knowable beats novel: the certified device is the fast-enough device.",
+    "topic": "The Microprocessor: A CPU on a Chip"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do aircraft processors lag consumer generations?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Microprocessor: A CPU on a Chip",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.1",
+    "title": "The Microprocessor: A CPU on a Chip"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The doorbell of the CPU: stop, service, return to exactly where you were.",
+   "whyOthersAreWrong": {
+    "A": "Interrupts pause and resume; they do not halt the machine.",
+    "B": "Memory faults are errors, not interrupts.",
+    "D": "Labels identify data; interrupts are control signals to the processor."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "A permanent stop of the processor"
+   },
+   {
+    "id": "B",
+    "text": "A memory failure"
+   },
+   {
+    "id": "C",
+    "text": "A signal that suspends the current program so the processor can service an urgent event, then resume"
+   },
+   {
+    "id": "D",
+    "text": "A bus label"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "The doorbell of the CPU: stop, service, return to exactly where you were.",
+    "topic": "The Microprocessor: A CPU on a Chip"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is an interrupt?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "The Microprocessor: A CPU on a Chip",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.1",
+    "title": "The Microprocessor: A CPU on a Chip"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Address out on its bus, instruction back on the data bus: fetch in one exchange.",
+   "whyOthersAreWrong": {
+    "A": "Addresses travel on the address bus — the two buses have separate cargoes.",
+    "B": "The clock is its own line, not bus cargo.",
+    "C": "Results move inside the CPU or to memory on writes — fetch brings instructions in."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "The address"
+   },
+   {
+    "id": "B",
+    "text": "The clock signal"
+   },
+   {
+    "id": "C",
+    "text": "The ALU result"
+   },
+   {
+    "id": "D",
+    "text": "The instruction itself, returned by memory in response to the address on the address bus"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Address out on its bus, instruction back on the data bus: fetch in one exchange.",
+    "topic": "How a Microprocessor Works: The Cycle in Detail"
+   }
+  ],
+  "status": "draft",
+  "stem": "In the fetch step, what travels on the data bus?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "How a Microprocessor Works: The Cycle in Detail",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.2",
+    "title": "How a Microprocessor Works: The Cycle in Detail"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "An assembly line, not a faster worker: more completions per second.",
+   "whyOthersAreWrong": {
+    "B": "Pipelining is an architecture, not a faster clock.",
+    "C": "Capacity is set by memory and addressing, not by overlap.",
+    "D": "Pipelining is about throughput, not power."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "The rate at which instructions complete, by overlapping the stages of successive instructions"
+   },
+   {
+    "id": "B",
+    "text": "The clock frequency"
+   },
+   {
+    "id": "C",
+    "text": "The memory capacity"
+   },
+   {
+    "id": "D",
+    "text": "The supply current"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "An assembly line, not a faster worker: more completions per second.",
+    "topic": "How a Microprocessor Works: The Cycle in Detail"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does pipelining improve?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "How a Microprocessor Works: The Cycle in Detail",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.2",
+    "title": "How a Microprocessor Works: The Cycle in Detail"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Priority is the designed answer to simultaneous urgency.",
+   "whyOthersAreWrong": {
+    "A": "Simultaneous requests are resolved by priority, not arrival order on a bus.",
+    "C": "Data size does not rank urgency.",
+    "D": "Priorities are engineered, not alphabetical."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Their order on the data bus"
+   },
+   {
+    "id": "B",
+    "text": "Their assigned priorities"
+   },
+   {
+    "id": "C",
+    "text": "The size of their data"
+   },
+   {
+    "id": "D",
+    "text": "Alphabetical order of their names"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Priority is the designed answer to simultaneous urgency.",
+    "topic": "How a Microprocessor Works: The Cycle in Detail"
+   }
+  ],
+  "status": "draft",
+  "stem": "Two interrupts arrive together. What decides which is served first?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "How a Microprocessor Works: The Cycle in Detail",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.2",
+    "title": "How a Microprocessor Works: The Cycle in Detail"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Mnemonics for humans, machine code for the chip, the assembler between them.",
+   "whyOthersAreWrong": {
+    "A": "Ada stands further from the machine and is compiled; assembly names the opcodes directly.",
+    "B": "Labels are data identifiers, not a programming language.",
+    "D": "Machine code is the assembler's output — binary, not mnemonics."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "A high-level language like Ada"
+   },
+   {
+    "id": "B",
+    "text": "The language of bus labels"
+   },
+   {
+    "id": "C",
+    "text": "Programming in mnemonics for the processor's own opcodes, translated by an assembler"
+   },
+   {
+    "id": "D",
+    "text": "Machine code itself"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Mnemonics for humans, machine code for the chip, the assembler between them.",
+    "topic": "Instructions in Practice: Codes, Operands and Languages"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is assembly language?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Instructions in Practice: Codes, Operands and Languages",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.3",
+    "title": "Instructions in Practice: Codes, Operands and Languages"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Thousands of bytes, one verdict: intact, or not loaded.",
+   "whyOthersAreWrong": {
+    "A": "Checksums verify; they do not compress.",
+    "B": "Verification is not encryption.",
+    "C": "The checksum is checked at load time, not at run time."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "To compress the load"
+   },
+   {
+    "id": "B",
+    "text": "To encrypt the program"
+   },
+   {
+    "id": "C",
+    "text": "To speed up execution"
+   },
+   {
+    "id": "D",
+    "text": "So the receiving unit can verify that every byte of the instruction sequence arrived intact"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Thousands of bytes, one verdict: intact, or not loaded.",
+    "topic": "Instructions in Practice: Codes, Operands and Languages"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does a software load carry a checksum?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Instructions in Practice: Codes, Operands and Languages",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.3",
+    "title": "Instructions in Practice: Codes, Operands and Languages"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Key and lock: software version and hardware standard must be the matched pair.",
+   "whyOthersAreWrong": {
+    "B": "Labels are standardised; the mismatch is in the unit's I/O mapping.",
+    "C": "Clock differences do not remap sensors.",
+    "D": "Parity is fixed by the standard and checked per word."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "A software/hardware version mismatch: the new unit's software maps its ports differently from the aircraft's standard"
+   },
+   {
+    "id": "B",
+    "text": "The label dictionary changed"
+   },
+   {
+    "id": "C",
+    "text": "The clock is faster in the new box"
+   },
+   {
+    "id": "D",
+    "text": "The bus parity changed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Key and lock: software version and hardware standard must be the matched pair.",
+    "topic": "Instructions in Practice: Codes, Operands and Languages"
+   }
+  ],
+  "status": "draft",
+  "stem": "A replacement LRU 'works' but reads a sensor wrongly. A classic deep cause is…",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "Instructions in Practice: Codes, Operands and Languages",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.3",
+    "title": "Instructions in Practice: Codes, Operands and Languages"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Code in, one line out: the decoder is addressing made hardware.",
+   "whyOthersAreWrong": {
+    "A": "Decoders select; they do not compress.",
+    "C": "That is the ADC's function.",
+    "D": "Clock generation is a separate circuit."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Compresses the data"
+   },
+   {
+    "id": "B",
+    "text": "Converts the address code into the selection of one memory device or location"
+   },
+   {
+    "id": "C",
+    "text": "Converts analogue to digital"
+   },
+   {
+    "id": "D",
+    "text": "Generates the clock"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Code in, one line out: the decoder is addressing made hardware.",
+    "topic": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a decoder do in a memory system?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.4",
+    "title": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Many lines in, one code out, priority respected: the priority encoder.",
+   "whyOthersAreWrong": {
+    "A": "DACs convert digital to analogue — no naming of requests.",
+    "B": "A multiplexer connects a chosen source; choosing by priority and coding it is the encoder's work.",
+    "D": "Latches store; encoders identify."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "A DAC"
+   },
+   {
+    "id": "B",
+    "text": "A multiplexer alone"
+   },
+   {
+    "id": "C",
+    "text": "A priority encoder"
+   },
+   {
+    "id": "D",
+    "text": "A latch"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Many lines in, one code out, priority respected: the priority encoder.",
+    "topic": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers"
+   }
+  ],
+  "status": "draft",
+  "stem": "An interrupt controller receives three requests at once and must name one. Which device does that?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.4",
+    "title": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Identity faults belong to gatekeepers: encoder, decoder, multiplexer.",
+   "whyOthersAreWrong": {
+    "A": "Two sensors swapping values identically is not a credible first suspect.",
+    "B": "The display shows what it is given; the wrong gift came from the selection.",
+    "C": "Supply faults do not exchange channels neatly."
+   }
+  },
+  "id": "FAM-EASA-M5-M09-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Both sensors simultaneously"
+   },
+   {
+    "id": "B",
+    "text": "The display"
+   },
+   {
+    "id": "C",
+    "text": "The power supply"
+   },
+   {
+    "id": "D",
+    "text": "The multiplexer or its select lines — a fault of selection, not of sensing"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.7",
+    "note": "Identity faults belong to gatekeepers: encoder, decoder, multiplexer.",
+    "topic": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers"
+   }
+  ],
+  "status": "draft",
+  "stem": "A system reads the value of the adjacent channel instead of its own. Prime suspect?",
+  "tags": [
+   "Module 5",
+   "5.7"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M5 - 5.7 Microprocessors",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M5 - 5.7 Microprocessors"
+   },
+   {
+    "code": "9.4",
+    "title": "Encoders, Decoders and Multiplexers: The Processor's Gatekeepers"
+   }
+  ],
+  "version": 1
+ }
+]

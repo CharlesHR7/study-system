@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "From lamps that notice to computers that reason: that is the ECAM/EICAS step.",
+   "whyOthersAreWrong": {
+    "B": "Size is not the philosophy; computation is.",
+    "C": "Warnings are the system's heart — computed, prioritised, procedural.",
+    "D": "ECAM/EICAS fly on LCD fleets today; the philosophy is medium-independent."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Warnings are computed: monitored parameters are evaluated, prioritised and presented with their procedures, not merely sensed"
+   },
+   {
+    "id": "B",
+    "text": "The lamps are larger"
+   },
+   {
+    "id": "C",
+    "text": "There are no warnings, only pages"
+   },
+   {
+    "id": "D",
+    "text": "It uses CRTs only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "From lamps that notice to computers that reason: that is the ECAM/EICAS step.",
+    "topic": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS"
+   }
+  ],
+  "status": "draft",
+  "stem": "What distinguishes ECAM/EICAS alerting from a panel of warning lamps?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.1",
+    "title": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Shared sources make shared symptoms: hunt the ancestor.",
+   "whyOthersAreWrong": {
+    "A": "Air data feeds alerting and navigation too.",
+    "C": "The FMS is one of several customers of the same ancestor.",
+    "D": "Sharing sensors is the architecture of 5.1; common ancestors are its consequence."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only EFIS — displays are the ADC's only customer"
+   },
+   {
+    "id": "B",
+    "text": "EFIS, ECAM/EICAS and the FMS together — they share the air data source"
+   },
+   {
+    "id": "C",
+    "text": "Only the FMS"
+   },
+   {
+    "id": "D",
+    "text": "None — each system has private sensors for everything"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Shared sources make shared symptoms: hunt the ancestor.",
+    "topic": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS"
+   }
+  ],
+  "status": "draft",
+  "stem": "An ADC fails. Which systems feel it?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.1",
+    "title": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Sensors in, plan managed, guidance out: the FMS is the flight's clerk and navigator.",
+   "whyOthersAreWrong": {
+    "A": "The FMS uses receivers; it is the integrator above them.",
+    "B": "The FMS guides; servos execute.",
+    "D": "The database is one ingredient; the FMS is the computing system that uses it."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "A radio navigation receiver"
+   },
+   {
+    "id": "B",
+    "text": "The autopilot servo unit"
+   },
+   {
+    "id": "C",
+    "text": "The aircraft's navigation computer: position sensing, route and database, guidance and prediction in one system"
+   },
+   {
+    "id": "D",
+    "text": "A database on a disk"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Sensors in, plan managed, guidance out: the FMS is the flight's clerk and navigator.",
+    "topic": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the FMS, in one line?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.1",
+  "tcTopicTitle": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.1",
+    "title": "The Flight Deck Systems: EFIS, ECAM/EICAS and the FMS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Demand, law, surface: the computer is the middle term, always.",
+   "whyOthersAreWrong": {
+    "A": "The cable is what fly-by-wire replaced.",
+    "B": "FBW is the primary control path, with or without autopilot engaged.",
+    "C": "Computation is the system's essence: demand in, lawful command out."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "A direct cable, as before"
+   },
+   {
+    "id": "B",
+    "text": "The autopilot only"
+   },
+   {
+    "id": "C",
+    "text": "Nothing — the sidestick drives the actuator electrically without computation"
+   },
+   {
+    "id": "D",
+    "text": "Flight control computers applying control laws — including envelope protection — to the pilot's demand"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Demand, law, surface: the computer is the middle term, always.",
+    "topic": "Guidance and Protection: Fly-by-Wire, GPS and IRS"
+   }
+  ],
+  "status": "draft",
+  "stem": "What stands between the sidestick and the surface in a fly-by-wire aircraft?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Guidance and Protection: Fly-by-Wire, GPS and IRS",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.2",
+    "title": "Guidance and Protection: Fly-by-Wire, GPS and IRS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Four unknowns — latitude, longitude, altitude, clock — four satellites.",
+   "whyOthersAreWrong": {
+    "B": "Redundancy is a benefit, but the fourth satellite is mathematically required for the clock.",
+    "C": "Plane count is constellation design, not fix geometry.",
+    "D": "Altitude comes from the 3D geometry; the fourth signal's gift is time."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Three ranges give position; the fourth resolves the receiver's clock error — position and time together"
+   },
+   {
+    "id": "B",
+    "text": "For redundancy against one failing"
+   },
+   {
+    "id": "C",
+    "text": "Because the constellation has four planes"
+   },
+   {
+    "id": "D",
+    "text": "To measure altitude twice"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Four unknowns — latitude, longitude, altitude, clock — four satellites.",
+    "topic": "Guidance and Protection: Fly-by-Wire, GPS and IRS"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does GPS need four satellites for a full fix?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Guidance and Protection: Fly-by-Wire, GPS and IRS",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.2",
+    "title": "Guidance and Protection: Fly-by-Wire, GPS and IRS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Drift bounded, outages bridged: the hybrid is better than either parent.",
+   "whyOthersAreWrong": {
+    "A": "GPS is approved widely; hybridisation is about quality and integrity, not legality.",
+    "C": "The IRS is self-contained — that is its value in the marriage.",
+    "D": "Carrying both costs weight; integrity buys it."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because GPS alone is illegal"
+   },
+   {
+    "id": "B",
+    "text": "Each covers the other's weakness: GPS bounds the inertial's drift; the inertial rides through GPS's outages and jumps, self-contained"
+   },
+   {
+    "id": "C",
+    "text": "Because IRS needs satellite power"
+   },
+   {
+    "id": "D",
+    "text": "To save weight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Drift bounded, outages bridged: the hybrid is better than either parent.",
+    "topic": "Guidance and Protection: Fly-by-Wire, GPS and IRS"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why hybridise GPS with IRS?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.2",
+  "tcTopicTitle": "Guidance and Protection: Fly-by-Wire, GPS and IRS",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.2",
+    "title": "Guidance and Protection: Fly-by-Wire, GPS and IRS"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Two computers negotiate the escape in the seconds available: coordination is TCAS's genius.",
+   "whyOthersAreWrong": {
+    "A": "TCAS acts in seconds, directly — ATC is informed, not consulted.",
+    "B": "Uncoordinated identical manoeuvres could preserve the conflict; coordination is the point.",
+    "D": "Advisories are computed commands with coordination, not mere noise."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "It asks ATC to separate them"
+   },
+   {
+    "id": "B",
+    "text": "Both aircraft always climb"
+   },
+   {
+    "id": "C",
+    "text": "The two TCAS units coordinate their resolution advisories by data link, so one climbs and the other descends"
+   },
+   {
+    "id": "D",
+    "text": "It sounds a horn in both cockpits"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Two computers negotiate the escape in the seconds available: coordination is TCAS's genius.",
+    "topic": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does TCAS ensure two aircraft in conflict manoeuvre compatibly?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.3",
+    "title": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Functions become applications; boxes become cabinets; control becomes constitutional.",
+   "whyOthersAreWrong": {
+    "A": "IMA is redundant and partitioned by design; sharing is not singleness.",
+    "B": "IMA is software multiplied and hosted — under stricter control, not removed.",
+    "C": "IMA leans on networks (AFDX) more, not less."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "One giant computer with no redundancy"
+   },
+   {
+    "id": "B",
+    "text": "Removing software from the aircraft"
+   },
+   {
+    "id": "C",
+    "text": "Replacing buses with wiring"
+   },
+   {
+    "id": "D",
+    "text": "Many functions as software applications on shared computing cabinets and networks, instead of one dedicated box per function"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Functions become applications; boxes become cabinets; control becomes constitutional.",
+    "topic": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is IMA's architectural idea?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.3",
+    "title": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The aircraft's telegraph: it writes home, automatically, at the interesting moments.",
+   "whyOthersAreWrong": {
+    "B": "That is TCAS's role.",
+    "C": "Position comes from GPS/IRS and the FMS; ACARS reports, it does not fix.",
+    "D": "Engines are controlled by their FADECs, not by ACARS."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Data link messaging between the aircraft and the airline — operational reports, times, weather and maintenance data"
+   },
+   {
+    "id": "B",
+    "text": "Collision avoidance"
+   },
+   {
+    "id": "C",
+    "text": "Navigation position fixing"
+   },
+   {
+    "id": "D",
+    "text": "Engine control"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "The aircraft's telegraph: it writes home, automatically, at the interesting moments.",
+    "topic": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is ACARS used for?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.3",
+  "tcTopicTitle": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.3",
+    "title": "Safety Nets and the Integrated Cabin: TCAS, IMA, ACARS and Information Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Integration means shared ancestors — and shared symptoms. Think in systems, not in boxes.",
+   "whyOthersAreWrong": {
+    "A": "Simultaneous independent failures are not a credible first explanation for a common-cause pattern.",
+    "C": "The CMS is reporting faithfully; the pattern is the architecture's, not the reporter's fault.",
+    "D": "Aircraft systems do not catch viruses from sensors; shared data explains the pattern."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Four systems failed independently"
+   },
+   {
+    "id": "B",
+    "text": "System integration: shared sources feed many systems, so one ancestor fault flowers as many descendant messages"
+   },
+   {
+    "id": "C",
+    "text": "The central maintenance system is malfunctioning"
+   },
+   {
+    "id": "D",
+    "text": "A software virus"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Integration means shared ancestors — and shared symptoms. Think in systems, not in boxes.",
+    "topic": "The Whole Machine: Thinking in Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "A single sensor fault produces messages in four unrelated systems. The module's explanation?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "The Whole Machine: Thinking in Systems",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.4",
+    "title": "The Whole Machine: Thinking in Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One door, every system's testimony behind it: learn the index first.",
+   "whyOthersAreWrong": {
+    "A": "It starts troubleshooting; hands and meters still finish it.",
+    "B": "Reporting is not repairing — with rare reset exceptions, the CMS informs humans.",
+    "D": "Its audience is maintenance; the crew have ECAM/EICAS."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "It replaces all troubleshooting"
+   },
+   {
+    "id": "B",
+    "text": "It repairs faults automatically"
+   },
+   {
+    "id": "C",
+    "text": "It gathers every system's BITE into one interrogation point — the index to the digital aircraft's health"
+   },
+   {
+    "id": "D",
+    "text": "It is a crew system"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "One door, every system's testimony behind it: learn the index first.",
+    "topic": "The Whole Machine: Thinking in Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the central maintenance system's value to this whole module?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "The Whole Machine: Thinking in Systems",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.4",
+    "title": "The Whole Machine: Thinking in Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Fifteen sub-modules, one aircraft: the whole is the syllabus.",
+   "whyOthersAreWrong": {
+    "A": "Part numbers change; the architecture endures.",
+    "B": "Design is the manufacturer's art; the maintainer's is understanding, diagnosis and care.",
+    "C": "The examination is the licence's gate, not the module's purpose."
+   }
+  },
+  "id": "FAM-EASA-M5-M17-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Part numbers for the current fleet"
+   },
+   {
+    "id": "B",
+    "text": "How to design avionics"
+   },
+   {
+    "id": "C",
+    "text": "How to pass one examination"
+   },
+   {
+    "id": "D",
+    "text": "To see the digital aircraft whole — one architecture of sensing, conversion, transport, logic and display — and to reason about unfamiliar systems from it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.15",
+    "note": "Fifteen sub-modules, one aircraft: the whole is the syllabus.",
+    "topic": "The Whole Machine: Thinking in Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does Module 5 ultimately teach, beyond its fifteen topics?",
+  "tags": [
+   "Module 5",
+   "5.15"
+  ],
+  "tcSectionCode": "17",
+  "tcSectionTitle": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems",
+  "tcTopicCode": "17.4",
+  "tcTopicTitle": "The Whole Machine: Thinking in Systems",
+  "topicPath": [
+   {
+    "code": "17",
+    "title": "EASA M5 - 5.15 Typical Electronic/Digital Aircraft Systems"
+   },
+   {
+    "code": "17.4",
+    "title": "The Whole Machine: Thinking in Systems"
+   }
+  ],
+  "version": 1
+ }
+]

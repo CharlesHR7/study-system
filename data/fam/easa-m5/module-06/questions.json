@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One gate at a time, values written down: slow, and infallible.",
+   "whyOthersAreWrong": {
+    "B": "Names orient; they do not substitute for the gate-by-gate reading.",
+    "C": "The final gate's inputs come from the rest of the page — that is where the meaning is.",
+    "D": "Feedback paths break that assumption — pages with latches have memory."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Propagate values gate by gate, writing each intermediate value on the diagram, respecting bubbles and feedback"
+   },
+   {
+    "id": "B",
+    "text": "Guess the output from the system's name"
+   },
+   {
+    "id": "C",
+    "text": "Read only the final gate"
+   },
+   {
+    "id": "D",
+    "text": "Assume signals flow left to right only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "One gate at a time, values written down: slow, and infallible.",
+    "topic": "Reading a Logic Diagram: The Method"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the reliable method for interpreting an unfamiliar logic diagram?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Reading a Logic Diagram: The Method",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.1",
+    "title": "Reading a Logic Diagram: The Method"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Bubble = NOT applied at that pin. Miss it and the page reads backwards.",
+   "whyOthersAreWrong": {
+    "A": "Optionality is shown by other conventions; a bubble is inversion.",
+    "C": "Bubbles belong to logic notation.",
+    "D": "Test points have their own symbols and labels."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "The input is optional"
+   },
+   {
+    "id": "B",
+    "text": "That input is inverted — the gate acts on the opposite of the signal as delivered"
+   },
+   {
+    "id": "C",
+    "text": "The input is analogue"
+   },
+   {
+    "id": "D",
+    "text": "The pin is a test point"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "Bubble = NOT applied at that pin. Miss it and the page reads backwards.",
+    "topic": "Reading a Logic Diagram: The Method"
+   }
+  ],
+  "status": "draft",
+  "stem": "A small circle (bubble) appears at a gate's input. What does it mean?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Reading a Logic Diagram: The Method",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.1",
+    "title": "Reading a Logic Diagram: The Method"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "With feedback, ask 'what state is it in?' before 'what are the inputs?'",
+   "whyOthersAreWrong": {
+    "A": "Feedback is legitimate and ubiquitous — latches are built from it.",
+    "B": "Logic feedback is about state, not voltage.",
+    "D": "Ignoring feedback is precisely how latch behaviour gets misread."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Feedback makes diagrams invalid"
+   },
+   {
+    "id": "B",
+    "text": "Feedback doubles the voltage"
+   },
+   {
+    "id": "C",
+    "text": "Because the circuit then has memory: its output depends on history, not only on present inputs"
+   },
+   {
+    "id": "D",
+    "text": "It does not — feedback can be ignored"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "With feedback, ask 'what state is it in?' before 'what are the inputs?'",
+    "topic": "Reading a Logic Diagram: The Method"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does a feedback path change how a diagram must be read?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.1",
+  "tcTopicTitle": "Reading a Logic Diagram: The Method",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.1",
+    "title": "Reading a Logic Diagram: The Method"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One false input falsifies the AND; NOT of false is the warning: present.",
+   "whyOthersAreWrong": {
+    "A": "AND needs all three; two is not enough.",
+    "B": "This warning logic is phase-independent as drawn.",
+    "C": "Nothing in the expression produces flashing; that would need a clock input."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Out — two of three conditions are met"
+   },
+   {
+    "id": "B",
+    "text": "Out — warnings only appear in flight"
+   },
+   {
+    "id": "C",
+    "text": "Flashing"
+   },
+   {
+    "id": "D",
+    "text": "Present — the AND fails on the unsafe handle, and the NOT drives the warning"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "One false input falsifies the AND; NOT of false is the warning: present.",
+    "topic": "Worked Reading: An Inhibit Chain"
+   }
+  ],
+  "status": "draft",
+  "stem": "A door warning uses warning = NOT(closed AND latched AND safe). The door is closed and latched, handle unsafe. The warning is…",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Worked Reading: An Inhibit Chain",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.2",
+    "title": "Worked Reading: An Inhibit Chain"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The diagram divides the system: switches and wiring to the pin, or the unit from the pin in.",
+   "whyOthersAreWrong": {
+    "B": "The lamp is obeying its input; the logic says the input is wrong.",
+    "C": "Shotgun replacement ignores the diagram's localisation: prove at the pins first.",
+    "D": "Defeating an interlock destroys the safety case the diagram embodies."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Prove each input signal at the gate's pins — the fault is a signal not arriving, or the gate's unit itself"
+   },
+   {
+    "id": "B",
+    "text": "Replace the warning lamp"
+   },
+   {
+    "id": "C",
+    "text": "Replace all three switches"
+   },
+   {
+    "id": "D",
+    "text": "Jumper the AND output high"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "The diagram divides the system: switches and wiring to the pin, or the unit from the pin in.",
+    "topic": "Worked Reading: An Inhibit Chain"
+   }
+  ],
+  "status": "draft",
+  "stem": "Warning present, all conditions physically true. What is the diagram-driven first step?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Worked Reading: An Inhibit Chain",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.2",
+    "title": "Worked Reading: An Inhibit Chain"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Prove, halve, prove again: the diagram sets the proving points.",
+   "whyOthersAreWrong": {
+    "A": "Replacing parts until the symptom stops is the opposite of the method.",
+    "C": "Tracing is directed by the diagram, not by trial.",
+    "D": "This is corrective fault-finding, not scheduled prevention."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shotgun replacement"
+   },
+   {
+    "id": "B",
+    "text": "The half-split method — prove the midpoint, then corner the fault in the failing half"
+   },
+   {
+    "id": "C",
+    "text": "Trial and error"
+   },
+   {
+    "id": "D",
+    "text": "Preventive maintenance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "Prove, halve, prove again: the diagram sets the proving points.",
+    "topic": "Worked Reading: An Inhibit Chain"
+   }
+  ],
+  "status": "draft",
+  "stem": "What troubleshooting method does signal tracing at the pins exemplify?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.2",
+  "tcTopicTitle": "Worked Reading: An Inhibit Chain",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.2",
+    "title": "Worked Reading: An Inhibit Chain"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Memory plus clock: the two ingredients combinational logic lacks.",
+   "whyOthersAreWrong": {
+    "A": "Gate count is not the distinction; memory is.",
+    "B": "Both are digital; sequential adds state.",
+    "D": "Combinational logic has no clock — that is the point."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sequential logic uses more gates"
+   },
+   {
+    "id": "B",
+    "text": "Sequential logic is analogue"
+   },
+   {
+    "id": "C",
+    "text": "Sequential logic has state (memory) and changes on clock edges; combinational outputs follow inputs directly"
+   },
+   {
+    "id": "D",
+    "text": "Combinational logic needs a clock"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "Memory plus clock: the two ingredients combinational logic lacks.",
+    "topic": "Sequential Logic on the Page: Latches, Clocks and State"
+   }
+  ],
+  "status": "draft",
+  "stem": "What distinguishes sequential from combinational logic?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Sequential Logic on the Page: Latches, Clocks and State",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.3",
+    "title": "Sequential Logic on the Page: Latches, Clocks and State"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Clock, then advancing input, then preset/clear: in that order.",
+   "whyOthersAreWrong": {
+    "A": "The driver obeys the state; the state is what is stuck.",
+    "B": "Voltage is not the sequencing mechanism.",
+    "C": "The stuck machine is hardware logic; its clock, inputs and clears are the proofs."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Replace the output driver"
+   },
+   {
+    "id": "B",
+    "text": "Increase the supply voltage"
+   },
+   {
+    "id": "C",
+    "text": "Clear all faults in the FMS"
+   },
+   {
+    "id": "D",
+    "text": "That the clock is present — without clock edges, no state can advance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "Clock, then advancing input, then preset/clear: in that order.",
+    "topic": "Sequential Logic on the Page: Latches, Clocks and State"
+   }
+  ],
+  "status": "draft",
+  "stem": "A state machine is stuck in one state. What is the first proof?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Sequential Logic on the Page: Latches, Clocks and State",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.3",
+    "title": "Sequential Logic on the Page: Latches, Clocks and State"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "A bouncing contact tells several lies per actuation; debounce hears only the last, steady one.",
+   "whyOthersAreWrong": {
+    "B": "Debounce is about truth, not power.",
+    "C": "The delay is a filter for contact bounce, not a design goal in itself.",
+    "D": "The switch is a discrete; its bounce is the analogue misbehaviour being rejected."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because mechanical contacts bounce for milliseconds, and the logic must believe only the settled state"
+   },
+   {
+    "id": "B",
+    "text": "To save power"
+   },
+   {
+    "id": "C",
+    "text": "To slow the system down"
+   },
+   {
+    "id": "D",
+    "text": "Because switches are analogue"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "A bouncing contact tells several lies per actuation; debounce hears only the last, steady one.",
+    "topic": "Sequential Logic on the Page: Latches, Clocks and State"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do aircraft logic inputs debounce switch signals?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.3",
+  "tcTopicTitle": "Sequential Logic on the Page: Latches, Clocks and State",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.3",
+    "title": "Sequential Logic on the Page: Latches, Clocks and State"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Logic page says what; wiring page says where; the meter says what is.",
+   "whyOthersAreWrong": {
+    "A": "Line maintenance proves signals at connectors, not inside LRUs.",
+    "C": "BITE helps, but the pin measurement is the proof the diagram calls for.",
+    "D": "Replacement before proof is the shotgun, not the method."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measure at the gate — it is exposed on the board"
+   },
+   {
+    "id": "B",
+    "text": "Find the signal's pin via the reference designator and the wiring diagram, then measure at that pin"
+   },
+   {
+    "id": "C",
+    "text": "Trust the source unit's BITE alone"
+   },
+   {
+    "id": "D",
+    "text": "Replace U7's LRU first"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "Logic page says what; wiring page says where; the meter says what is.",
+    "topic": "From Diagram to Aircraft: Pins, Pages and Proof"
+   }
+  ],
+  "status": "draft",
+  "stem": "A logic page shows an input arriving at gate U7. How do you prove that signal on the aircraft?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "From Diagram to Aircraft: Pins, Pages and Proof",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.4",
+    "title": "From Diagram to Aircraft: Pins, Pages and Proof"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "The patterns survive the medium: drawn, described or programmed, logic is logic.",
+   "whyOthersAreWrong": {
+    "A": "They are troubleshot functionally, with BITE as the window.",
+    "B": "Source code is not a line-maintenance document.",
+    "D": "Another system's diagram describes another system."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — such systems cannot be troubleshot"
+   },
+   {
+    "id": "B",
+    "text": "The source code, supplied in the manual"
+   },
+   {
+    "id": "C",
+    "text": "The manual's functional description plus BITE — read for the same patterns: conditions, permissions, alarms, memory"
+   },
+   {
+    "id": "D",
+    "text": "A gate diagram of a similar system"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "The patterns survive the medium: drawn, described or programmed, logic is logic.",
+    "topic": "From Diagram to Aircraft: Pins, Pages and Proof"
+   }
+  ],
+  "status": "draft",
+  "stem": "A system's logic is executed inside a programmed device with no gate diagram. What replaces the diagram?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "From Diagram to Aircraft: Pins, Pages and Proof",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.4",
+    "title": "From Diagram to Aircraft: Pins, Pages and Proof"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "What should be true (logic) × where to measure it (wiring) = a localised fault.",
+   "whyOthersAreWrong": {
+    "A": "Each is valid; together they connect function to measurement points.",
+    "B": "The pairing is a diagnostic method, not a paperwork rule.",
+    "C": "They do not — that is the wiring diagram's content."
+   }
+  },
+  "id": "FAM-EASA-M5-M06-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because each is invalid alone"
+   },
+   {
+    "id": "B",
+    "text": "To satisfy the certifying staff"
+   },
+   {
+    "id": "C",
+    "text": "Because logic diagrams show wire colours"
+   },
+   {
+    "id": "D",
+    "text": "Because most faults are a signal that is correct in one document's terms and absent in the other's — the pair localises it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(b)",
+    "note": "What should be true (logic) × where to measure it (wiring) = a localised fault.",
+    "topic": "From Diagram to Aircraft: Pins, Pages and Proof"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why keep logic and wiring diagrams open together?",
+  "tags": [
+   "Module 5",
+   "5.5(b)"
+  ],
+  "tcSectionCode": "06",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams",
+  "tcTopicCode": "6.4",
+  "tcTopicTitle": "From Diagram to Aircraft: Pins, Pages and Proof",
+  "topicPath": [
+   {
+    "code": "06",
+    "title": "EASA M5 - 5.5 Logic Circuits (b) — Interpretation of Logic Diagrams"
+   },
+   {
+    "code": "6.4",
+    "title": "From Diagram to Aircraft: Pins, Pages and Proof"
+   }
+  ],
+  "version": 1
+ }
+]

@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "NAND = NOT AND: the only 0 comes from all inputs at 1.",
+   "whyOthersAreWrong": {
+    "B": "That describes when NAND output is 1.",
+    "C": "All-zero inputs give NAND output 1.",
+    "D": "NAND output is 0 for the all-ones input case."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only when all its inputs are 1"
+   },
+   {
+    "id": "B",
+    "text": "When any input is 0"
+   },
+   {
+    "id": "C",
+    "text": "When all inputs are 0"
+   },
+   {
+    "id": "D",
+    "text": "Never — NAND is always 1"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "NAND = NOT AND: the only 0 comes from all inputs at 1.",
+    "topic": "The Gates: AND, OR, NOT and Their Families"
+   }
+  ],
+  "status": "draft",
+  "stem": "When is a NAND gate's output 0?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "The Gates: AND, OR, NOT and Their Families",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.1",
+    "title": "The Gates: AND, OR, NOT and Their Families"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "XOR is the difference detector: same inputs, 0; different inputs, 1.",
+   "whyOthersAreWrong": {
+    "A": "OR gives 1 here; XOR is the exclusive version and gives 0.",
+    "C": "AND gives 1, but XOR is not AND.",
+    "D": "Logic functions are defined by their tables, not by supply levels."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 — like an OR gate"
+   },
+   {
+    "id": "B",
+    "text": "0 — its output is 1 only when the inputs differ"
+   },
+   {
+    "id": "C",
+    "text": "1 — like an AND gate"
+   },
+   {
+    "id": "D",
+    "text": "It depends on the supply voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "XOR is the difference detector: same inputs, 0; different inputs, 1.",
+    "topic": "The Gates: AND, OR, NOT and Their Families"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does an XOR gate output when its inputs are 1 and 1?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "The Gates: AND, OR, NOT and Their Families",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.1",
+    "title": "The Gates: AND, OR, NOT and Their Families"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "NOT, AND and OR can each be built from NANDs — hence everything can.",
+   "whyOthersAreWrong": {
+    "A": "Universality is about function construction, not geography.",
+    "B": "Gate input count varies; universality is a functional property.",
+    "D": "All gates need power; NAND's distinction is functional completeness."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because it is used in every country"
+   },
+   {
+    "id": "B",
+    "text": "Because it has the most inputs"
+   },
+   {
+    "id": "C",
+    "text": "Because any logic function can be constructed from NAND gates alone"
+   },
+   {
+    "id": "D",
+    "text": "Because it needs no power supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "NOT, AND and OR can each be built from NANDs — hence everything can.",
+    "topic": "The Gates: AND, OR, NOT and Their Families"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why is NAND called a universal gate?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.1",
+  "tcTopicTitle": "The Gates: AND, OR, NOT and Their Families",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.1",
+    "title": "The Gates: AND, OR, NOT and Their Families"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Rows = 2ⁿ for n inputs: 2, 4, 8, 16 …",
+   "whyOthersAreWrong": {
+    "A": "Three is the input count; rows are combinations: 2³.",
+    "B": "That would be 3×2 — combinations are powers, not products of that kind.",
+    "C": "9 is 3² — the exponent and base are the other way round."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "3"
+   },
+   {
+    "id": "B",
+    "text": "6"
+   },
+   {
+    "id": "C",
+    "text": "9"
+   },
+   {
+    "id": "D",
+    "text": "8 — 2³, one for every input combination"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Rows = 2ⁿ for n inputs: 2, 4, 8, 16 …",
+    "topic": "Truth Tables and Boolean Shorthand"
+   }
+  ],
+  "status": "draft",
+  "stem": "How many rows does the truth table of a 3-input gate have?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Truth Tables and Boolean Shorthand",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.2",
+    "title": "Truth Tables and Boolean Shorthand"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Break the bar, change the operator: NOT over AND becomes OR of NOTs.",
+   "whyOthersAreWrong": {
+    "B": "That is the equivalent of NOT(A OR B) — the two laws are a pair, not the same.",
+    "C": "The NOTs cannot simply be dropped.",
+    "D": "That equals (NOT A) AND (NOT B) — the other law."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "(NOT A) OR (NOT B)"
+   },
+   {
+    "id": "B",
+    "text": "(NOT A) AND (NOT B)"
+   },
+   {
+    "id": "C",
+    "text": "A OR B"
+   },
+   {
+    "id": "D",
+    "text": "NOT(A OR B)"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Break the bar, change the operator: NOT over AND becomes OR of NOTs.",
+    "topic": "Truth Tables and Boolean Shorthand"
+   }
+  ],
+  "status": "draft",
+  "stem": "By De Morgan, NOT(A AND B) equals…",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Truth Tables and Boolean Shorthand",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.2",
+    "title": "Truth Tables and Boolean Shorthand"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Bars and bubbles mean inversion: named action happens at 0.",
+   "whyOthersAreWrong": {
+    "A": "The bar is notation, not a fault mark.",
+    "C": "Analogue signals are not named in Boolean notation.",
+    "D": "Shielding is shown by its own schematic convention, not by a name bar."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "The signal is faulty"
+   },
+   {
+    "id": "B",
+    "text": "The signal is active-low: it performs its action at logic 0"
+   },
+   {
+    "id": "C",
+    "text": "The signal is analogue"
+   },
+   {
+    "id": "D",
+    "text": "The wire is shielded"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Bars and bubbles mean inversion: named action happens at 0.",
+    "topic": "Truth Tables and Boolean Shorthand"
+   }
+  ],
+  "status": "draft",
+  "stem": "A schematic line is labelled with a bar over its name. What does that tell you?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.2",
+  "tcTopicTitle": "Truth Tables and Boolean Shorthand",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.2",
+    "title": "Truth Tables and Boolean Shorthand"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Tie CMOS inputs to a defined level; a floating input is an intermittent fault by design.",
+   "whyOthersAreWrong": {
+    "A": "That is not guaranteed for any family; CMOS floats with stray charge.",
+    "B": "TTL floats high by its input structure; CMOS has no such bias.",
+    "D": "No logic family self-terminates its inputs."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "It safely reads as 0"
+   },
+   {
+    "id": "B",
+    "text": "It safely reads as 1, like TTL"
+   },
+   {
+    "id": "C",
+    "text": "It floats unpredictably and can make the circuit behave erratically — CMOS inputs must never be left unconnected"
+   },
+   {
+    "id": "D",
+    "text": "Nothing — CMOS inputs are self-terminating"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Tie CMOS inputs to a defined level; a floating input is an intermittent fault by design.",
+    "topic": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix"
+   }
+  ],
+  "status": "draft",
+  "stem": "What happens to an unconnected CMOS input?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.3",
+    "title": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Levels are bands with a safety gap — that gap is the noise margin.",
+   "whyOthersAreWrong": {
+    "A": "Spacing helps against crosstalk but is not the defined margin.",
+    "B": "Supply values are not the margin; logic level bands are.",
+    "C": "That is propagation delay, a different parameter."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "The physical spacing between wires"
+   },
+   {
+    "id": "B",
+    "text": "The difference between 28 V and 5 V supplies"
+   },
+   {
+    "id": "C",
+    "text": "The time a gate takes to switch"
+   },
+   {
+    "id": "D",
+    "text": "The gap between guaranteed output levels and accepted input levels — the disturbance a signal can absorb and stay correct"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Levels are bands with a safety gap — that gap is the noise margin.",
+    "topic": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the noise margin?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.3",
+    "title": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Two states, one condition: the discrete is the aircraft's simplest digital signal.",
+   "whyOthersAreWrong": {
+    "B": "Analogue varies continuously; ground/open has two states.",
+    "C": "Synchros carry angle as three AC voltages, not a single discrete.",
+    "D": "Bus data arrives as labelled words, not as a single wire state."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "A discrete — a two-state yes/no input"
+   },
+   {
+    "id": "B",
+    "text": "An analogue signal"
+   },
+   {
+    "id": "C",
+    "text": "A synchro signal"
+   },
+   {
+    "id": "D",
+    "text": "A bus word"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Two states, one condition: the discrete is the aircraft's simplest digital signal.",
+    "topic": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix"
+   }
+  ],
+  "status": "draft",
+  "stem": "A weight-on-wheels signal reaches an LRU as ground/open. What kind of signal is it?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.3",
+  "tcTopicTitle": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.3",
+    "title": "Logic Families and Levels: TTL, CMOS and the Aircraft's Mix"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "All conditions ANDed: one missing input, no deployment. That is the safety case in gates.",
+   "whyOthersAreWrong": {
+    "A": "OR acts on any input; deployment permission requires all of them.",
+    "C": "A latch remembers; this is a permission chain, not memory.",
+    "D": "Voting compares replicated channels of the same quantity — these are different conditions."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "An OR alarm"
+   },
+   {
+    "id": "B",
+    "text": "An AND interlock — permission requires all conditions together"
+   },
+   {
+    "id": "C",
+    "text": "A latch"
+   },
+   {
+    "id": "D",
+    "text": "A voter"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "All conditions ANDed: one missing input, no deployment. That is the safety case in gates.",
+    "topic": "Applications: Voting, Interlocks and Annunciation"
+   }
+  ],
+  "status": "draft",
+  "stem": "A thrust reverser requires radio altitude, weight-on-wheels and throttle position all correct before deploying. What logic pattern is this?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Applications: Voting, Interlocks and Annunciation",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.4",
+    "title": "Applications: Voting, Interlocks and Annunciation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Cross-coupled gates remember: fault lamps and BITE messages rest on latches.",
+   "whyOthersAreWrong": {
+    "A": "Latches are not about speed; they are about state.",
+    "B": "Gates do not provide analogue gain; latches store logic state.",
+    "D": "Immersion in memory is not noise immunity; levels provide that."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Speed"
+   },
+   {
+    "id": "B",
+    "text": "Voltage gain"
+   },
+   {
+    "id": "C",
+    "text": "Memory — it holds the event after the cause has disappeared"
+   },
+   {
+    "id": "D",
+    "text": "Noise immunity"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Cross-coupled gates remember: fault lamps and BITE messages rest on latches.",
+    "topic": "Applications: Voting, Interlocks and Annunciation"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a latch add to a logic system?",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Applications: Voting, Interlocks and Annunciation",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.4",
+    "title": "Applications: Voting, Interlocks and Annunciation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Two against one: the voter sides with the pair and flags the dissenter.",
+   "whyOthersAreWrong": {
+    "A": "Voting is not first-come; it is majority.",
+    "B": "Voting exists precisely so one dissenting channel cannot stop or mislead the system.",
+    "C": "Digital voting selects the majority value; it does not average."
+   }
+  },
+  "id": "FAM-EASA-M5-M05-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pitch up — the first channel wins"
+   },
+   {
+    "id": "B",
+    "text": "Nothing — disagreement stops the system"
+   },
+   {
+    "id": "C",
+    "text": "The average of the three"
+   },
+   {
+    "id": "D",
+    "text": "Hold — the output follows the majority of the channels"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.5(a)",
+    "note": "Two against one: the voter sides with the pair and flags the dissenter.",
+    "topic": "Applications: Voting, Interlocks and Annunciation"
+   }
+  ],
+  "status": "draft",
+  "stem": "Three flight-control channels disagree: one says pitch up, two say hold. A majority voter outputs…",
+  "tags": [
+   "Module 5",
+   "5.5(a)"
+  ],
+  "tcSectionCode": "05",
+  "tcSectionTitle": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications",
+  "tcTopicCode": "5.4",
+  "tcTopicTitle": "Applications: Voting, Interlocks and Annunciation",
+  "topicPath": [
+   {
+    "code": "05",
+    "title": "EASA M5 - 5.5 Logic Circuits (a) — Identification and Applications"
+   },
+   {
+    "code": "5.4",
+    "title": "Applications: Voting, Interlocks and Annunciation"
+   }
+  ],
+  "version": 1
+ }
+]

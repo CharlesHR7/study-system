@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Counter = pointer: it tells the control unit where the program goes next.",
+   "whyOthersAreWrong": {
+    "B": "Results live in the accumulator/registers; the counter points at instructions.",
+    "C": "Despite its name, it holds an address, not a count of history.",
+    "D": "Frequency is a property of the clock circuit, not a register content."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "The address of the next instruction to be executed"
+   },
+   {
+    "id": "B",
+    "text": "The result of the last calculation"
+   },
+   {
+    "id": "C",
+    "text": "The number of instructions executed"
+   },
+   {
+    "id": "D",
+    "text": "The clock frequency"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Counter = pointer: it tells the control unit where the program goes next.",
+    "topic": "Inside the CPU: Control, Registers and the ALU at Work"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the program counter hold?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Inside the CPU: Control, Registers and the ALU at Work",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.1",
+    "title": "Inside the CPU: Control, Registers and the ALU at Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Equal values subtract to zero — the zero flag is the comparison's verdict.",
+   "whyOthersAreWrong": {
+    "A": "Comparison is subtraction in disguise; division is not involved.",
+    "C": "Tables serve other purposes; comparison is ALU work.",
+    "D": "Comparisons happen inside the CPU, not on external buses."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "A division"
+   },
+   {
+    "id": "B",
+    "text": "A subtraction whose result is discarded but whose flags (zero, negative) are kept and tested"
+   },
+   {
+    "id": "C",
+    "text": "A table lookup in ROM"
+   },
+   {
+    "id": "D",
+    "text": "A bus transaction"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Equal values subtract to zero — the zero flag is the comparison's verdict.",
+    "topic": "Inside the CPU: Control, Registers and the ALU at Work"
+   }
+  ],
+  "status": "draft",
+  "stem": "A comparison of two values in the CPU is performed as…",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Inside the CPU: Control, Registers and the ALU at Work",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.1",
+    "title": "Inside the CPU: Control, Registers and the ALU at Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Megahertz is ticks per second: the metronome of fetch, decode, execute.",
+   "whyOthersAreWrong": {
+    "A": "Capacity is set by memory size and address lines.",
+    "B": "Voltage is a power-supply property.",
+    "D": "The set is fixed by design; the clock paces its execution."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "The memory capacity"
+   },
+   {
+    "id": "B",
+    "text": "The supply voltage"
+   },
+   {
+    "id": "C",
+    "text": "The rate at which the machine steps through its operations — its speed"
+   },
+   {
+    "id": "D",
+    "text": "The instruction set"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Megahertz is ticks per second: the metronome of fetch, decode, execute.",
+    "topic": "Inside the CPU: Control, Registers and the ALU at Work"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the clock determine in a CPU?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Inside the CPU: Control, Registers and the ALU at Work",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.1",
+    "title": "Inside the CPU: Control, Registers and the ALU at Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Opcode says what to do; operand says to what.",
+   "whyOthersAreWrong": {
+    "A": "Those are bus-word parts (5.4), not instruction parts.",
+    "B": "Buses carry instructions; they are not parts of them.",
+    "C": "That is message framing, not instruction structure."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "The label and the data"
+   },
+   {
+    "id": "B",
+    "text": "The address bus and the data bus"
+   },
+   {
+    "id": "C",
+    "text": "The header and the parity"
+   },
+   {
+    "id": "D",
+    "text": "The operation code and the operand"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Opcode says what to do; operand says to what.",
+    "topic": "Instructions: Operation Codes, Operands and Programs"
+   }
+  ],
+  "status": "draft",
+  "stem": "What are the two parts of a machine instruction?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Instructions: Operation Codes, Operands and Programs",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.2",
+    "title": "Instructions: Operation Codes, Operands and Programs"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Source → compiler → machine code: the chain every aircraft program travels.",
+   "whyOthersAreWrong": {
+    "B": "Execution is the CPU's job, running the compiled result.",
+    "C": "Loading is done by data loaders under 5.13 control.",
+    "D": "Hardware test is BITE and test equipment, not compilation."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Translates source code written in a high-level language into machine code"
+   },
+   {
+    "id": "B",
+    "text": "Executes the program"
+   },
+   {
+    "id": "C",
+    "text": "Loads software into the aircraft"
+   },
+   {
+    "id": "D",
+    "text": "Tests the hardware"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Source → compiler → machine code: the chain every aircraft program travels.",
+    "topic": "Instructions: Operation Codes, Operands and Programs"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a compiler do?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Instructions: Operation Codes, Operands and Programs",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.2",
+    "title": "Instructions: Operation Codes, Operands and Programs"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Addressing modes plus jumps give programs their loops and branches.",
+   "whyOthersAreWrong": {
+    "A": "Loops and branches are fundamental program structures.",
+    "C": "Repetition is a software structure, not duplicated hardware.",
+    "D": "Speed changes rate, not repetition logic."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "It cannot — programs run once, top to bottom"
+   },
+   {
+    "id": "B",
+    "text": "With loops: indirect addressing to step through the table and jump instructions to repeat the sequence"
+   },
+   {
+    "id": "C",
+    "text": "By duplicating the hardware"
+   },
+   {
+    "id": "D",
+    "text": "By increasing the clock speed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Addressing modes plus jumps give programs their loops and branches.",
+    "topic": "Instructions: Operation Codes, Operands and Programs"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does a program repeat an operation on a table of values?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Instructions: Operation Codes, Operands and Programs",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.2",
+    "title": "Instructions: Operation Codes, Operands and Programs"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Address out, read asserted, data in: the read cycle in one line.",
+   "whyOthersAreWrong": {
+    "A": "Data travels on the data bus; addresses on the address bus — never swapped.",
+    "B": "Reading does not alter the location's contents.",
+    "D": "Fetching is the control unit's choreography, not the ALU's."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Places the data on the address bus"
+   },
+   {
+    "id": "B",
+    "text": "Writes the address into the location"
+   },
+   {
+    "id": "C",
+    "text": "Places the address on the address bus, asserts read, and takes the data from the data bus"
+   },
+   {
+    "id": "D",
+    "text": "Asks the ALU to fetch it"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Address out, read asserted, data in: the read cycle in one line.",
+    "topic": "Memory at Work: Addresses, Locations and Data Flow"
+   }
+  ],
+  "status": "draft",
+  "stem": "To read a memory location, the CPU…",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Memory at Work: Addresses, Locations and Data Flow",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.3",
+    "title": "Memory at Work: Addresses, Locations and Data Flow"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Faults that follow address geography belong to the decoding, not the cells.",
+   "whyOthersAreWrong": {
+    "A": "A clock fault would disturb everything, not one range.",
+    "B": "Supply faults do not respect address boundaries.",
+    "C": "Simultaneous identical failure of many chips is not a credible first suspect."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "The clock"
+   },
+   {
+    "id": "B",
+    "text": "The power supply"
+   },
+   {
+    "id": "C",
+    "text": "Every memory chip at once"
+   },
+   {
+    "id": "D",
+    "text": "The address decoder for that range"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Faults that follow address geography belong to the decoding, not the cells.",
+    "topic": "Memory at Work: Addresses, Locations and Data Flow"
+   }
+  ],
+  "status": "draft",
+  "stem": "A memory fails its test in exactly one address range and is perfect elsewhere. Prime suspect?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Memory at Work: Addresses, Locations and Data Flow",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.3",
+    "title": "Memory at Work: Addresses, Locations and Data Flow"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One driver at a time: the internal echo of the external bus rules.",
+   "whyOthersAreWrong": {
+    "B": "Power is a side effect; data integrity and hardware protection are the reasons.",
+    "C": "The internal data bus is bidirectional — that is why discipline is needed.",
+    "D": "Synchronisation is the clock's own affair."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because two devices driving the bus simultaneously cause a bus conflict that corrupts data and can damage drivers"
+   },
+   {
+    "id": "B",
+    "text": "To save power"
+   },
+   {
+    "id": "C",
+    "text": "Because the bus is unidirectional"
+   },
+   {
+    "id": "D",
+    "text": "To keep the clock synchronised"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "One driver at a time: the internal echo of the external bus rules.",
+    "topic": "Memory at Work: Addresses, Locations and Data Flow"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why must enables on an internal data bus never be true together?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Memory at Work: Addresses, Locations and Data Flow",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.3",
+    "title": "Memory at Work: Addresses, Locations and Data Flow"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Fed regularly by healthy software; starved, it bites — and the bite is a reset.",
+   "whyOthersAreWrong": {
+    "A": "Timekeeping is not the watchdog's role; sanity is.",
+    "C": "Bus timing is set by the bus standards and interfaces.",
+    "D": "Maintenance scheduling is a human system, not a CPU circuit."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "To keep the aircraft's clocks synchronised"
+   },
+   {
+    "id": "B",
+    "text": "To detect software that has stopped executing sanely — if the periodic resets stop, the watchdog resets the processor"
+   },
+   {
+    "id": "C",
+    "text": "To time bus transmissions"
+   },
+   {
+    "id": "D",
+    "text": "To schedule maintenance"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Fed regularly by healthy software; starved, it bites — and the bite is a reset.",
+    "topic": "When Computers Misbehave: Resets, Watchdogs and Sanity"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is a watchdog timer for?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "When Computers Misbehave: Resets, Watchdogs and Sanity",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.4",
+    "title": "When Computers Misbehave: Resets, Watchdogs and Sanity"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Counters first: the unit has been keeping the very record you need.",
+   "whyOthersAreWrong": {
+    "A": "Replacement without the counters destroys the evidence and may condemn a healthy box.",
+    "B": "Occasional resets are events; climbing counters are a fault story.",
+    "D": "Reloading is a 5.13-controlled act and not a diagnostic first step."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Immediately pull and replace the unit"
+   },
+   {
+    "id": "B",
+    "text": "Ignore it — resets are normal in flight"
+   },
+   {
+    "id": "C",
+    "text": "Record the reset counters and stored reasons — they distinguish watchdog events from power dips and are erased by casual cycling"
+   },
+   {
+    "id": "D",
+    "text": "Reload the software as a first step"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Counters first: the unit has been keeping the very record you need.",
+    "topic": "When Computers Misbehave: Resets, Watchdogs and Sanity"
+   }
+  ],
+  "status": "draft",
+  "stem": "A unit resets repeatedly in flight, counters climbing. Before power-cycling on the ground, you should…",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "When Computers Misbehave: Resets, Watchdogs and Sanity",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.4",
+    "title": "When Computers Misbehave: Resets, Watchdogs and Sanity"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Parity notices; ECC repairs. Critical machines pay for the difference.",
+   "whyOthersAreWrong": {
+    "A": "ECC is not a speed feature.",
+    "B": "ECC costs extra bits; it does not add capacity.",
+    "C": "ECC applies to volatile RAM as readily as elsewhere; volatility is a different property."
+   }
+  },
+  "id": "FAM-EASA-M5-M08-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Speed"
+   },
+   {
+    "id": "B",
+    "text": "Capacity"
+   },
+   {
+    "id": "C",
+    "text": "Non-volatility"
+   },
+   {
+    "id": "D",
+    "text": "Correction: ECC fixes single-bit errors in stored data, where parity can only detect an error"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.6(b)",
+    "note": "Parity notices; ECC repairs. Critical machines pay for the difference.",
+    "topic": "When Computers Misbehave: Resets, Watchdogs and Sanity"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does ECC memory add over plain parity?",
+  "tags": [
+   "Module 5",
+   "5.6(b)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "When Computers Misbehave: Resets, Watchdogs and Sanity",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M5 - 5.6 Basic Computer Structure (b) — Computer Operation"
+   },
+   {
+    "code": "8.4",
+    "title": "When Computers Misbehave: Resets, Watchdogs and Sanity"
+   }
+  ],
+  "version": 1
+ }
+]

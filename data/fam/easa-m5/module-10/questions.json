@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Enable first: the cheapest check condemns the fewest chips.",
+   "whyOthersAreWrong": {
+    "B": "Outputs obey the selection; with no enable there is no selection.",
+    "C": "A combinational decoder has no clock to check.",
+    "D": "Decoder ICs do not carry parity; enables are their gatekeepers."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "The enable input — an un-enabled decoder selects nothing"
+   },
+   {
+    "id": "B",
+    "text": "The output LEDs"
+   },
+   {
+    "id": "C",
+    "text": "The clock"
+   },
+   {
+    "id": "D",
+    "text": "The parity bit"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Enable first: the cheapest check condemns the fewest chips.",
+    "topic": "Encoders and Decoders as Integrated Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "A decoder IC has correct inputs but no output responds. First check?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Encoders and Decoders as Integrated Circuits",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.1",
+    "title": "Encoders and Decoders as Integrated Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Inputs, enables, table: prove all three and the chip's verdict is its own.",
+   "whyOthersAreWrong": {
+    "A": "Colour carries no functional promise.",
+    "C": "Price is not a specification.",
+    "D": "The wiring shows connections; the truth table defines behaviour."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Its package colour"
+   },
+   {
+    "id": "B",
+    "text": "Its data sheet truth table: for each input code (with enables correct), exactly the specified output"
+   },
+   {
+    "id": "C",
+    "text": "Its price"
+   },
+   {
+    "id": "D",
+    "text": "The aircraft's wiring diagram alone"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Inputs, enables, table: prove all three and the chip's verdict is its own.",
+    "topic": "Encoders and Decoders as Integrated Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the contract of an encoder/decoder IC?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Encoders and Decoders as Integrated Circuits",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.1",
+    "title": "Encoders and Decoders as Integrated Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "One channel wrong, siblings right: the fault lives in that channel's own devices.",
+   "whyOthersAreWrong": {
+    "A": "A shared fault would corrupt all digits alike.",
+    "B": "The CPU feeds all digits; a single-digit error is downstream of the sharing point.",
+    "D": "Clock faults disturb the whole display, not one digit."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "The shared power supply"
+   },
+   {
+    "id": "B",
+    "text": "The CPU"
+   },
+   {
+    "id": "C",
+    "text": "That digit's decoder or its segment connections — an identity fault, local to one channel"
+   },
+   {
+    "id": "D",
+    "text": "The clock"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "One channel wrong, siblings right: the fault lives in that channel's own devices.",
+    "topic": "Encoders and Decoders as Integrated Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "One digit of a seven-segment display is wrong while the others are correct. Likely fault area?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.1",
+  "tcTopicTitle": "Encoders and Decoders as Integrated Circuits",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.1",
+    "title": "Encoders and Decoders as Integrated Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "D for data: the output becomes the input, on the edge, and remembers.",
+   "whyOthersAreWrong": {
+    "A": "That is the T (toggle) flip-flop.",
+    "B": "Permanent setting is not clocked behaviour; the D device re-samples each edge.",
+    "C": "Addition is the ALU's work, not a flip-flop's."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inverts its output every clock"
+   },
+   {
+    "id": "B",
+    "text": "Sets its output permanently"
+   },
+   {
+    "id": "C",
+    "text": "Adds its inputs"
+   },
+   {
+    "id": "D",
+    "text": "Copies its D input to its output, and holds it until the next edge"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "D for data: the output becomes the input, on the edge, and remembers.",
+    "topic": "Flip-Flops, Multivibrators and Schmitt Triggers"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a D flip-flop do at its clock edge?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Flip-Flops, Multivibrators and Schmitt Triggers",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.2",
+    "title": "Flip-Flops, Multivibrators and Schmitt Triggers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Up at the high threshold, down at the low one: the gap is the noise immunity.",
+   "whyOthersAreWrong": {
+    "B": "Thresholds are about decision points, not voltage gain.",
+    "C": "A Schmitt trigger is not a memory of two bits.",
+    "D": "Supply type is unrelated to the dual thresholds."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hysteresis: separating the switch-on and switch-off points prevents chatter from noisy or slow signals"
+   },
+   {
+    "id": "B",
+    "text": "To double the voltage"
+   },
+   {
+    "id": "C",
+    "text": "To store two bits"
+   },
+   {
+    "id": "D",
+    "text": "To work on AC and DC"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Up at the high threshold, down at the low one: the gap is the noise immunity.",
+    "topic": "Flip-Flops, Multivibrators and Schmitt Triggers"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why does a Schmitt trigger have two thresholds?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Flip-Flops, Multivibrators and Schmitt Triggers",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.2",
+    "title": "Flip-Flops, Multivibrators and Schmitt Triggers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Astable = clock, monostable = timer, bistable = memory. The family in one line.",
+   "whyOthersAreWrong": {
+    "A": "Astable oscillates continuously; it does not wait for triggers.",
+    "C": "Bistable is a flip-flop — it holds states, it does not time pulses.",
+    "D": "The Schmitt cleans edges; the monostable times pulses."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "The astable"
+   },
+   {
+    "id": "B",
+    "text": "The monostable — one stable state, one timed excursion"
+   },
+   {
+    "id": "C",
+    "text": "The bistable"
+   },
+   {
+    "id": "D",
+    "text": "The Schmitt trigger"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Astable = clock, monostable = timer, bistable = memory. The family in one line.",
+    "topic": "Flip-Flops, Multivibrators and Schmitt Triggers"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which multivibrator makes a fixed-length pulse from a trigger?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.2",
+  "tcTopicTitle": "Flip-Flops, Multivibrators and Schmitt Triggers",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.2",
+    "title": "Flip-Flops, Multivibrators and Schmitt Triggers"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Four stages: f/2, f/4, f/8, f/16 — the clock system's gearbox.",
+   "whyOthersAreWrong": {
+    "A": "Division, not multiplication, is the counter's gift.",
+    "B": "Each flip-flop toggles at half its input rate — the frequency falls by stages.",
+    "D": "Counters output square waves, not DC."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Doubles it"
+   },
+   {
+    "id": "B",
+    "text": "Leaves it unchanged"
+   },
+   {
+    "id": "C",
+    "text": "Halves it — counters are frequency dividers as well as counters"
+   },
+   {
+    "id": "D",
+    "text": "Converts it to DC"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Four stages: f/2, f/4, f/8, f/16 — the clock system's gearbox.",
+    "topic": "Counters, Registers and Clock Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does each stage of a binary counter do to frequency?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Counters, Registers and Clock Circuits",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.3",
+    "title": "Counters, Registers and Clock Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Serial in, parallel out (or the reverse): the shift register is the form-changer.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is a driver/receiver function.",
+    "B": "Programs live in memory; shift registers move data forms.",
+    "C": "Parity is computed by its own logic, not by shifting."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Amplifying the bus signal"
+   },
+   {
+    "id": "B",
+    "text": "Storing the program"
+   },
+   {
+    "id": "C",
+    "text": "Generating parity"
+   },
+   {
+    "id": "D",
+    "text": "Converting serial data to parallel (and back), one bit per clock"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Serial in, parallel out (or the reverse): the shift register is the form-changer.",
+    "topic": "Counters, Registers and Clock Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is a shift register used for between a bus and parallel logic?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Counters, Registers and Clock Circuits",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.3",
+    "title": "Counters, Registers and Clock Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Two perfect clocks still disagree eventually; the bus carries its own time with it.",
+   "whyOthersAreWrong": {
+    "B": "They can — but drift and skew make local synchronisation the robust design.",
+    "C": "Standards specify bus timing; the design choice is engineering, not prohibition.",
+    "D": "Crystals are the most stable sources available — the issue is agreement between separate ones."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because independent clocks drift; each interface locks to the bus's own timing, which is always present and exact"
+   },
+   {
+    "id": "B",
+    "text": "Because clocks cannot be wired over distance"
+   },
+   {
+    "id": "C",
+    "text": "Because the standards forbid clocks"
+   },
+   {
+    "id": "D",
+    "text": "Because crystal oscillators are unreliable"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Two perfect clocks still disagree eventually; the bus carries its own time with it.",
+    "topic": "Counters, Registers and Clock Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why do bus interfaces synchronise themselves instead of sharing one aircraft-wide clock?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.3",
+  "tcTopicTitle": "Counters, Registers and Clock Circuits",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.3",
+    "title": "Counters, Registers and Clock Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Stages die of loads. The third replacement is a measurement you skipped.",
+   "whyOthersAreWrong": {
+    "A": "Repeated identical failures indict the circuit conditions, not an endless bad batch.",
+    "C": "Speed does not burn output stages; load current does.",
+    "D": "They are not — they fail for causes."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "The chips are from a bad batch, indefinitely"
+   },
+   {
+    "id": "B",
+    "text": "The load is suspect: a shorted or excessive load destroys stages — measure the load before replacing again"
+   },
+   {
+    "id": "C",
+    "text": "The logic driving it is too fast"
+   },
+   {
+    "id": "D",
+    "text": "Output stages are consumables"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Stages die of loads. The third replacement is a measurement you skipped.",
+    "topic": "Equalisers, Rectifiers and Power Amplifiers in IC Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "A power amplifier stage fails repeatedly. The professional conclusion is…",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Equalisers, Rectifiers and Power Amplifiers in IC Systems",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.4",
+    "title": "Equalisers, Rectifiers and Power Amplifiers in IC Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Cables tilt the spectrum; the equaliser tilts it back.",
+   "whyOthersAreWrong": {
+    "A": "Supply regulation is a different function.",
+    "B": "Parity is data checking, not frequency response.",
+    "D": "Drift is a timing matter, not an equalisation target."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Voltage drops in the power supply"
+   },
+   {
+    "id": "B",
+    "text": "Parity errors"
+   },
+   {
+    "id": "C",
+    "text": "A channel's frequency response — the frequencies the path attenuates are boosted back to level"
+   },
+   {
+    "id": "D",
+    "text": "Clock drift"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Cables tilt the spectrum; the equaliser tilts it back.",
+    "topic": "Equalisers, Rectifiers and Power Amplifiers in IC Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does an equaliser compensate?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Equalisers, Rectifiers and Power Amplifiers in IC Systems",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.4",
+    "title": "Equalisers, Rectifiers and Power Amplifiers in IC Systems"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Margin is reliability: run a stage at half its rating and it outlives the aircraft.",
+   "whyOthersAreWrong": {
+    "A": "Derating often costs weight (heat sinks); reliability is the purchase.",
+    "B": "Full capability is sometimes needed — derating buys margin, not uselessness.",
+    "C": "Derating is about stress, not speed."
+   }
+  },
+  "id": "FAM-EASA-M5-M10-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "To save weight"
+   },
+   {
+    "id": "B",
+    "text": "Because full power is never needed"
+   },
+   {
+    "id": "C",
+    "text": "To slow the outputs down"
+   },
+   {
+    "id": "D",
+    "text": "To gain reliability and life by operating well inside maximum ratings"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.8",
+    "note": "Margin is reliability: run a stage at half its rating and it outlives the aircraft.",
+    "topic": "Equalisers, Rectifiers and Power Amplifiers in IC Systems"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are aircraft output stages derated?",
+  "tags": [
+   "Module 5",
+   "5.8"
+  ],
+  "tcSectionCode": "10",
+  "tcSectionTitle": "EASA M5 - 5.8 Integrated Circuits",
+  "tcTopicCode": "10.4",
+  "tcTopicTitle": "Equalisers, Rectifiers and Power Amplifiers in IC Systems",
+  "topicPath": [
+   {
+    "code": "10",
+    "title": "EASA M5 - 5.8 Integrated Circuits"
+   },
+   {
+    "code": "10.4",
+    "title": "Equalisers, Rectifiers and Power Amplifiers in IC Systems"
+   }
+  ],
+  "version": 1
+ }
+]

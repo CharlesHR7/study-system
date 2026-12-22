@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Weight falls too, but shared, labelled data is the revolution.",
+   "whyOthersAreWrong": {
+    "B": "Buses use modest, standardised levels — voltage is not the gain.",
+    "C": "Signals travel at the same physics; the gain is sharing, not speed of light.",
+    "D": "Buses still fail through wiring — they fail more informatively."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Architecture: new users can listen to existing data without new wiring"
+   },
+   {
+    "id": "B",
+    "text": "Higher voltages"
+   },
+   {
+    "id": "C",
+    "text": "Faster-than-light signalling"
+   },
+   {
+    "id": "D",
+    "text": "Immunity from wiring faults"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Weight falls too, but shared, labelled data is the revolution.",
+    "topic": "Why Buses: One Pair of Wires, a Thousand Conversations"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the deepest gain of the data bus over point-to-point wiring?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Why Buses: One Pair of Wires, a Thousand Conversations",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.1",
+    "title": "Why Buses: One Pair of Wires, a Thousand Conversations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "A bus is a language with an electrical accent — both are specified.",
+   "whyOthersAreWrong": {
+    "A": "Connectors are one small part; the standard is the whole conversation.",
+    "C": "Wire colours are an installation matter, not the bus standard.",
+    "D": "Part numbers are type design; the standard governs communication."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Only the connector type"
+   },
+   {
+    "id": "B",
+    "text": "Electrical levels, word format, timing, error checking and the rules of access"
+   },
+   {
+    "id": "C",
+    "text": "The colour of the wires"
+   },
+   {
+    "id": "D",
+    "text": "Which LRU part numbers may be used"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "A bus is a language with an electrical accent — both are specified.",
+    "topic": "Why Buses: One Pair of Wires, a Thousand Conversations"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a bus standard fix?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Why Buses: One Pair of Wires, a Thousand Conversations",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.1",
+    "title": "Why Buses: One Pair of Wires, a Thousand Conversations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "An unterminated line echoes; echoes corrupt words. Termination absorbs the signal cleanly.",
+   "whyOthersAreWrong": {
+    "A": "Lightning protection is a separate design discipline (see 5.14).",
+    "B": "Access rules and scheduling govern that; terminators govern signal integrity.",
+    "D": "ESD is controlled by handling discipline (5.12), not bus termination."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lightning strikes"
+   },
+   {
+    "id": "B",
+    "text": "Two talkers speaking at once"
+   },
+   {
+    "id": "C",
+    "text": "Reflections of the signal at the bus end that would corrupt the data"
+   },
+   {
+    "id": "D",
+    "text": "Electrostatic discharge"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "An unterminated line echoes; echoes corrupt words. Termination absorbs the signal cleanly.",
+    "topic": "Why Buses: One Pair of Wires, a Thousand Conversations"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a terminator prevent?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "Why Buses: One Pair of Wires, a Thousand Conversations",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.1",
+    "title": "Why Buses: One Pair of Wires, a Thousand Conversations"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Label first, value in the middle, status and parity to close: the self-describing word.",
+   "whyOthersAreWrong": {
+    "A": "A 429 word is 32 bits carrying one labelled value.",
+    "B": "The label leads the word — receivers decide early whether to listen.",
+    "C": "Bit 32 is odd parity — every word is checked."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 bits total, one per signal"
+   },
+   {
+    "id": "B",
+    "text": "Label last, after the data"
+   },
+   {
+    "id": "C",
+    "text": "No error checking"
+   },
+   {
+    "id": "D",
+    "text": "32 bits: label (8), SDI (2), data field, SSM (2) and odd parity"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Label first, value in the middle, status and parity to close: the self-describing word.",
+    "topic": "ARINC 429: The Word That Labels Itself"
+   }
+  ],
+  "status": "draft",
+  "stem": "How is an ARINC 429 word organised?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "ARINC 429: The Word That Labels Itself",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.2",
+    "title": "ARINC 429: The Word That Labels Itself"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "SSM is the word's honesty bit-pair: read it before the value.",
+   "whyOthersAreWrong": {
+    "B": "Identity is carried by the SDI and the label, not the SSM.",
+    "C": "Speed is a system configuration (100k or 12.5k), not a per-word field.",
+    "D": "429 has no sequencing field; words repeat cyclically."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "The state of the data — normal, failed, no computed data, or functional test — so it knows whether to trust the value"
+   },
+   {
+    "id": "B",
+    "text": "The transmitting unit's part number"
+   },
+   {
+    "id": "C",
+    "text": "The bus speed"
+   },
+   {
+    "id": "D",
+    "text": "The next label to expect"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "SSM is the word's honesty bit-pair: read it before the value.",
+    "topic": "ARINC 429: The Word That Labels Itself"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does the SSM tell a receiver?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "ARINC 429: The Word That Labels Itself",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.2",
+    "title": "ARINC 429: The Word That Labels Itself"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Odd parity: an even count means something flipped in transit — reject the word.",
+   "whyOthersAreWrong": {
+    "A": "Sign lives in the data format/SSM, not in parity.",
+    "C": "Test mode is declared by the SSM, not by parity.",
+    "D": "Labels are always octal; parity is about corruption, not base."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "The word is valid but negative"
+   },
+   {
+    "id": "B",
+    "text": "The word fails odd-parity checking and must be rejected as corrupt"
+   },
+   {
+    "id": "C",
+    "text": "The transmitter is in test mode"
+   },
+   {
+    "id": "D",
+    "text": "The label is octal"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Odd parity: an even count means something flipped in transit — reject the word.",
+    "topic": "ARINC 429: The Word That Labels Itself"
+   }
+  ],
+  "status": "draft",
+  "stem": "A receiver counts an even number of 1 bits in a 429 word. What does it conclude?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "ARINC 429: The Word That Labels Itself",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.2",
+    "title": "ARINC 429: The Word That Labels Itself"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Multi-transmitter access and bandwidth: 629, 1553 and AFDX each answer differently.",
+   "whyOthersAreWrong": {
+    "A": "Self-describing words are a virtue every successor kept.",
+    "B": "429 already minimised wiring; speed and multi-talker access were the limits.",
+    "D": "Labels are octal by convention in 429 and its successors alike."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "429's words were too honest"
+   },
+   {
+    "id": "B",
+    "text": "429 used too little wiring"
+   },
+   {
+    "id": "C",
+    "text": "One transmitter per bus and modest speed — later standards allow many talkers and far higher rates"
+   },
+   {
+    "id": "D",
+    "text": "429 labels were in decimal"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Multi-transmitter access and bandwidth: 629, 1553 and AFDX each answer differently.",
+    "topic": "Other Buses and Aircraft Networks"
+   }
+  ],
+  "status": "draft",
+  "stem": "What problem of ARINC 429 did later buses solve?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Other Buses and Aircraft Networks",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.3",
+    "title": "Other Buses and Aircraft Networks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Determinism by design: every flow's path and bandwidth are fixed before flight.",
+   "whyOthersAreWrong": {
+    "A": "AFDX is built on switches — their configuration is the engineering.",
+    "B": "AFDX runs at Ethernet speeds; determinism comes from the virtual links, not slowness.",
+    "C": "AFDX is fully digital Ethernet framing."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "It removes the switches"
+   },
+   {
+    "id": "B",
+    "text": "It slows Ethernet to 429 speed"
+   },
+   {
+    "id": "C",
+    "text": "It uses analogue signalling"
+   },
+   {
+    "id": "D",
+    "text": "Virtual links pre-engineer each data flow with guaranteed bandwidth and bounded latency over switched Ethernet"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Determinism by design: every flow's path and bandwidth are fixed before flight.",
+    "topic": "Other Buses and Aircraft Networks"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does AFDX make Ethernet acceptable for flight-critical data?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Other Buses and Aircraft Networks",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.3",
+    "title": "Other Buses and Aircraft Networks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "1553 is a commanded conversation: no command, no transmission.",
+   "whyOthersAreWrong": {
+    "B": "Termination is electrical; the controller is the traffic authority.",
+    "C": "Speed does not confer control; the controller role is assigned.",
+    "D": "Maintenance monitors listen; the installed controller runs the bus."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "The unit that commands each exchange — terminals transmit only when commanded"
+   },
+   {
+    "id": "B",
+    "text": "A passive terminator"
+   },
+   {
+    "id": "C",
+    "text": "The fastest terminal"
+   },
+   {
+    "id": "D",
+    "text": "A maintenance laptop"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "1553 is a commanded conversation: no command, no transmission.",
+    "topic": "Other Buses and Aircraft Networks"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the bus controller in a 1553 system?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Other Buses and Aircraft Networks",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.3",
+    "title": "Other Buses and Aircraft Networks"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Corrupt words = sick path; clean words with wrong values = sick source. The grammar decides the chapter.",
+   "whyOthersAreWrong": {
+    "A": "Calibration errors give clean words with wrong values, not parity failures.",
+    "C": "Labels do not cause parity errors.",
+    "D": "Software does not corrupt parity on the wire."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "The sensor calibration"
+   },
+   {
+    "id": "B",
+    "text": "The path — wiring, shielding, connectors or termination — not the data source"
+   },
+   {
+    "id": "C",
+    "text": "The label dictionary"
+   },
+   {
+    "id": "D",
+    "text": "The receiving display's software"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Corrupt words = sick path; clean words with wrong values = sick source. The grammar decides the chapter.",
+    "topic": "Bus Faults: Reading the Conversation"
+   }
+  ],
+  "status": "draft",
+  "stem": "A bus shows words with frequent parity errors, worse in vibration. First suspicion?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Bus Faults: Reading the Conversation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.4",
+    "title": "Bus Faults: Reading the Conversation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "When every listener hears the same wrong value, the talker — or its source — is wrong.",
+   "whyOthersAreWrong": {
+    "A": "Terminators affect signal integrity, which would show as corrupt words.",
+    "B": "Many displays agreeing on a wrong value points to the shared source.",
+    "D": "Parity passes — the words are exactly what the transmitter sent."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "In the bus terminators"
+   },
+   {
+    "id": "B",
+    "text": "In every display simultaneously"
+   },
+   {
+    "id": "C",
+    "text": "Upstream of the bus — the sensor, the ADC or its correction — since the conversation itself is healthy"
+   },
+   {
+    "id": "D",
+    "text": "In the parity bit"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "When every listener hears the same wrong value, the talker — or its source — is wrong.",
+    "topic": "Bus Faults: Reading the Conversation"
+   }
+  ],
+  "status": "draft",
+  "stem": "All labels are present and valid, but altitude reads 200 ft low everywhere. Where is the fault?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Bus Faults: Reading the Conversation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.4",
+    "title": "Bus Faults: Reading the Conversation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M5",
+  "explanation": {
+   "correct": "Treat the bus as RF wiring: length, load and termination are data integrity.",
+   "whyOthersAreWrong": {
+    "A": "Weight is a side benefit; signal integrity is the reason.",
+    "B": "Labels are assigned by the dictionary, not by wiring length.",
+    "C": "Cost is not the engineering limit; reflections and loading are."
+   }
+  },
+  "id": "FAM-EASA-M5-M04-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "To save cable weight only"
+   },
+   {
+    "id": "B",
+    "text": "To keep labels unique"
+   },
+   {
+    "id": "C",
+    "text": "Because connectors are expensive"
+   },
+   {
+    "id": "D",
+    "text": "Because the bus is a transmission line: excess stubs and loads degrade the signal and corrupt data"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 5: Digital Techniques / Electronic Instrument Systems",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 5, sub-module 5.4",
+    "note": "Treat the bus as RF wiring: length, load and termination are data integrity.",
+    "topic": "Bus Faults: Reading the Conversation"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are stub lengths and receiver counts limited by the bus standard?",
+  "tags": [
+   "Module 5",
+   "5.4"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M5 - 5.4 Data Buses",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Bus Faults: Reading the Conversation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M5 - 5.4 Data Buses"
+   },
+   {
+    "code": "4.4",
+    "title": "Bus Faults: Reading the Conversation"
+   }
+  ],
+  "version": 1
+ }
+]
