@@ -29,6 +29,7 @@ import bal1Meta from '../../../data/fam/bal1/metadata.json';
 import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
+import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -281,6 +282,21 @@ export const FAM_COURSES: FamCourse[] = [
   // trilhas na compra); não se vende avulso. Páginas desenhadas como
   // o HF1/Balões/REGS.
   toCourse('easa-m10', easaM10Meta),
+  // EASA Module 9 — Human Factors (21/dez/2026, ordem do dono:
+  // "Escreve o M9 a seguir", logo após a prova do M10): o SEGUNDO
+  // curso escrito pela casa para a EASA One, sobre este motor
+  // (category 'licence'). 11 módulos, 44 lições, 132 perguntas,
+  // espinha no syllabus ACTUAL do Appendix I ao Part-66 — sub-módulos
+  // 9.1–9.10 na redacção do Regulamento (UE) 2023/989, com UMA coluna
+  // de nível "ALL" (o Módulo 9 é idêntico para todas as categorias) —
+  // escrito das fontes oficiais (EUR-Lex, Easy Access Rules/AMC1,
+  // ICAO Doc 9824) e confrontado em cobertura com o mapa do notebook
+  // EASA (auditoria/cobertura-easa-m9-2026-12-21.md). O banco
+  // EASA-M9 (exame) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-EASA-M9). Acesso: incluído em QUALQUER passe de
+  // trilha EASA (accessProducts: easa-a/b1/b2/b3); não se vende
+  // avulso. Páginas desenhadas como o HF1/Balões/REGS/M10.
+  toCourse('easa-m9', easaM9Meta),
 ];
 
 /**
