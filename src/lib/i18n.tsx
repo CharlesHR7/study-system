@@ -452,7 +452,7 @@ const dict = {
     sqBadge: 'Free sample · No sign-up',
     sqTitle: 'Try the AME exam — right now',
     sqIntro:
-      'Ten real questions from the AME (Transport Canada) licence bank, with the same commented explanations our students study with. No account, no email — just answer.',
+      'Ten questions drawn at random from a dedicated sample set, in the style of the AME (Transport Canada) licence exams, with the same commented explanations our students study with. No account, no email — just answer.',
     sqStart: 'Start the sample',
     sqHeroCta: 'Try 10 free questions',
     sqQuestionOf: 'Question {n} of {total}',
@@ -3342,7 +3342,7 @@ const dict = {
     sqBadge: 'Amostra grátis · Sem registro',
     sqTitle: 'Experimenta o exame AME — agora mesmo',
     sqIntro:
-      'Dez questões reais do banco da licença AME (Transport Canada), com as mesmas explicações comentadas com que os nossos alunos estudam. Sem conta, sem e-mail — é só responder.',
+      'Dez questões sorteadas de um conjunto de amostra próprio, no estilo dos exames da licença AME (Transport Canada), com as mesmas explicações comentadas com que os nossos alunos estudam. Sem conta, sem e-mail — é só responder.',
     sqStart: 'Começar a amostra',
     sqHeroCta: 'Experimentar 10 questões grátis',
     sqQuestionOf: 'Questão {n} de {total}',
@@ -6232,7 +6232,7 @@ const dict = {
     sqBadge: 'Muestra gratis · Sin registro',
     sqTitle: 'Prueba el examen AME — ahora mismo',
     sqIntro:
-      'Diez preguntas reales del banco de la licencia AME (Transport Canada), con las mismas explicaciones comentadas con las que estudian nuestros alumnos. Sin cuenta, sin correo — solo responde.',
+      'Diez preguntas sorteadas de un conjunto de muestra propio, en el estilo de los exámenes de la licencia AME (Transport Canada), con las mismas explicaciones comentadas con las que estudian nuestros alumnos. Sin cuenta, sin correo — solo responde.',
     sqStart: 'Empezar la muestra',
     sqHeroCta: 'Probar 10 preguntas gratis',
     sqQuestionOf: 'Pregunta {n} de {total}',
@@ -9120,7 +9120,7 @@ const dict = {
     sqBadge: 'Échantillon gratuit · Sans inscription',
     sqTitle: 'Essayez l’examen AME — tout de suite',
     sqIntro:
-      'Dix vraies questions de la banque de licence AME (Transports Canada), avec les mêmes explications commentées que celles de nos élèves. Sans compte, sans courriel — répondez, tout simplement.',
+      'Dix questions tirées au sort d’un ensemble d’échantillon dédié, dans le style des examens de la licence AME (Transports Canada), avec les mêmes explications commentées que celles de nos élèves. Sans compte, sans courriel — répondez, tout simplement.',
     sqStart: 'Commencer l’échantillon',
     sqHeroCta: 'Essayer 10 questions gratuites',
     sqQuestionOf: 'Question {n} sur {total}',

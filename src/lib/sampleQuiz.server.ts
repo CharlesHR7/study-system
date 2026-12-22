@@ -1,25 +1,25 @@
 // src/lib/sampleQuiz.server.ts
 //
-// SERVER-ONLY: o quiz público de amostra AME (Transport Canada) —
-// item 1 do plano de ataque aprovado pelo dono em 16/dez/2026
-// (benchmark PART66Online: o concorrente abre com um demo quiz grátis
-// sem registo; a nossa porta de entrada equivalente, na família AME
-// por correcção do dono de 16/dez/2026 ~10:12).
+// SERVER-ONLY: o quiz público de amostra AME (Transport Canada).
 //
-// Desenho:
-//  - 10 questões REAIS do banco AME M, escolhidas a dedo (uma por área
-//    clássica do exame M: aerodinâmica, estruturas, hidráulica,
-//    combustível, eléctrica, motores alternativos, hélices, hardware,
-//    corrosão, factores humanos), todas com explicação completa e
-//    refutação de cada distractor no banco.
+// Desenho (decisão do dono, 22/dez/2026 — "banco só da amostra"):
+//  - A amostra tem um banco PRÓPRIO e fechado: 30 questões originais
+//    da casa escritas só para ela, em data/sample/sample-quiz.json.
+//    Os bancos reais NUNCA alimentam a amostra e a amostra nunca lê
+//    os bancos reais — quem abusar da amostra do lado de fora só faz
+//    circular estas 30 questões de sacrifício.
+//  - Cada tentativa sorteia 10 das 30, com a ordem das questões e a
+//    ordem das opções baralhadas (as opções mantêm os ids originais
+//    A–D para a verificação no servidor ser stateless; o cliente
+//    mostra as letras pela posição). Guarda permanente:
+//    scripts/test-sample-quiz-bank.mjs.
 //  - As respostas NUNCA viajam para o cliente: o GET serve as questões
 //    sem correctOptionId/explicação; a verificação é feita no servidor
 //    (POST /api/sample-quiz), uma resposta de cada vez, com feedback
-//    imediato — o mesmo padrão de verificação no servidor das
-//    medalhas de curso (o cliente nunca declara a nota).
+//    imediato — o cliente nunca declara a nota.
 //  - Sem registo, sem sessão, sem consumo de uso de estudo: é uma
-//    amostra pública de 10 itens fixos, por desenho. O banco completo
-//    continua atrás da porta de sempre (/api/study/deck).
+//    amostra pública, por desenho. O banco completo continua atrás
+//    da porta de sempre (/api/study/deck).
 
 import 'server-only';
 
@@ -28,41 +28,30 @@ import path from 'path';
 
 import type { RawQuestion } from '@/components/study/AdvancedEngine';
 
-/** As 10 questões da amostra, na ordem de apresentação. */
-export const SAMPLE_QUIZ_IDS: readonly string[] = [
-  'AF-110-002', // Basic Aerodynamics — as quatro forças em voo nivelado
-  'AF-120-001', // Aircraft Structures — brinelling
-  'AF-220-001', // Hydraulic Systems — Pascal: força = pressão × área
-  'AF-250-001', // Fuel Systems — peso de um galão de avgas
-  'AF-270-001', // Electrical Systems — carga da bateria de chumbo-ácido
-  'PP-310-002', // Reciprocating Engines — os cinco eventos do ciclo
-  'PP-420-002', // Propellers — a face da pá
-  'SP-030-002', // Aircraft Hardware — a marca do rebite AD
-  'SP-060-002', // Corrosion — pitting no alumínio
-  'SP-HF-002', // Human Factors — erro de comissão
-];
+/** Ficheiro ÚNICO da amostra — a única fonte que esta rota lê. */
+export const SAMPLE_BANK_FILE = path.join('data', 'sample', 'sample-quiz.json');
 
-const BANK_DIRS = ['airframe', 'powerplant', 'standard_practices'] as const;
+/** Questões sorteadas por tentativa. */
+export const SAMPLE_DRAW = 10;
 
-let cache: Map<string, RawQuestion> | null = null;
+let cache: RawQuestion[] | null = null;
 
-async function loadSampleBank(): Promise<Map<string, RawQuestion>> {
+async function loadSamplePool(): Promise<RawQuestion[]> {
   if (cache) return cache;
-  const byId = new Map<string, RawQuestion>();
-  const wanted = new Set(SAMPLE_QUIZ_IDS);
-  for (const dir of BANK_DIRS) {
-    const abs = path.join(process.cwd(), 'data', 'm', dir);
-    const files = (await fs.readdir(abs)).filter((f) => f.endsWith('.json'));
-    for (const file of files) {
-      const parsed: unknown = JSON.parse(await fs.readFile(path.join(abs, file), 'utf-8'));
-      if (!Array.isArray(parsed)) continue; // metadata.json não é banco
-      for (const q of parsed as RawQuestion[]) {
-        if (q && typeof q.id === 'string' && wanted.has(q.id)) byId.set(q.id, q);
-      }
-    }
+  const abs = path.join(process.cwd(), SAMPLE_BANK_FILE);
+  const parsed: unknown = JSON.parse(await fs.readFile(abs, 'utf-8'));
+  if (!Array.isArray(parsed)) throw new Error('sample bank is not an array');
+  cache = parsed as RawQuestion[];
+  return cache;
+}
+
+function shuffled<T>(arr: readonly T[]): T[] {
+  const out = [...arr];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
   }
-  cache = byId;
-  return byId;
+  return out;
 }
 
 export type SampleQuestion = {
@@ -73,22 +62,22 @@ export type SampleQuestion = {
   topicTitle: string;
 };
 
-/** As 10 questões públicas, SEM respostas nem explicações. */
+/**
+ * Uma tentativa da amostra: 10 questões sorteadas das 30 do banco da
+ * amostra, ordem das questões e das opções baralhada, SEM respostas
+ * nem explicações.
+ */
 export async function getSampleQuestions(): Promise<SampleQuestion[]> {
-  const byId = await loadSampleBank();
-  const out: SampleQuestion[] = [];
-  for (const id of SAMPLE_QUIZ_IDS) {
-    const q = byId.get(id);
-    if (!q) continue;
-    out.push({
+  const pool = await loadSamplePool();
+  return shuffled(pool)
+    .slice(0, SAMPLE_DRAW)
+    .map((q) => ({
       id: q.id,
       stem: q.stem,
-      options: q.options.map((o) => ({ id: o.id, text: o.text })),
+      options: shuffled(q.options).map((o) => ({ id: o.id, text: o.text })),
       sectionTitle: q.tcSectionTitle ?? '',
       topicTitle: q.tcTopicTitle ?? '',
-    });
-  }
-  return out;
+    }));
 }
 
 export type SampleCheck = {
@@ -103,21 +92,20 @@ export type SampleCheck = {
 
 /**
  * Verificação de UMA resposta no servidor. Devolve null quando o id
- * não pertence à amostra (o endpoint responde 404).
+ * não pertence ao banco da amostra (o endpoint responde 404).
  */
 export async function checkSampleAnswer(
   questionId: string,
   optionId: string,
 ): Promise<SampleCheck | null> {
-  if (!SAMPLE_QUIZ_IDS.includes(questionId)) return null;
-  const byId = await loadSampleBank();
-  const q = byId.get(questionId);
+  const pool = await loadSamplePool();
+  const q = pool.find((item) => item.id === questionId);
   if (!q) return null;
   const correct = q.correctOptionId === optionId;
   const correctOption = q.options.find((o) => o.id === q.correctOptionId);
   const ref = q.references?.[0];
-  // Alguns locators do banco já abrem com o nome do documento — nesse
-  // caso o locator sozinho é a citação; senão, documento + locator.
+  // Alguns locators já abrem com o nome do documento — nesse caso o
+  // locator sozinho é a citação; senão, documento + locator.
   const reference =
     ref?.locator && ref?.doc && ref.locator.includes(ref.doc)
       ? ref.locator

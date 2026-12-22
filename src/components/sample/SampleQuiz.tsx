@@ -133,12 +133,14 @@ export default function SampleQuiz() {
   }
 
   function restart() {
+    // Recomeçar = tentativa nova: volta a buscar (o servidor sorteia
+    // outras 10 das 30 do banco da amostra, com ordem nova).
     setIndex(0);
     setSelected(null);
     setFeedback(null);
     setCorrectCount(0);
     setIncorrectCount(0);
-    setPhase('intro');
+    void load();
   }
 
   if (phase === 'loading') {
@@ -231,7 +233,7 @@ export default function SampleQuiz() {
           </div>
 
           <div className="space-y-2">
-            {current.options.map((o) => {
+            {current.options.map((o, oi) => {
               const isChosen = selected === o.id;
               const isKey = feedback?.correctOptionId === o.id;
               let cls = 'border-[#d7dee8] bg-white hover:bg-[#f7f8fa]';
@@ -251,7 +253,7 @@ export default function SampleQuiz() {
                   className={`flex w-full items-start gap-3 rounded-[20px] border px-4 py-3 text-left text-sm text-[#0b1e3a] transition ${cls}`}
                 >
                   <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current text-xs font-bold">
-                    {o.id}
+                    {String.fromCharCode(65 + oi)}
                   </span>
                   <span className="leading-relaxed">{o.text}</span>
                 </button>
@@ -277,7 +279,10 @@ export default function SampleQuiz() {
               {!feedback.correct && (
                 <p className="text-[#334155]">
                   <span className="font-semibold">{t('sqCorrectAnswerWas')}</span>{' '}
-                  {feedback.correctOptionId}: {feedback.correctText}
+                  {String.fromCharCode(
+                    65 + Math.max(0, current.options.findIndex((o) => o.id === feedback.correctOptionId)),
+                  )}
+                  : {feedback.correctText}
                 </p>
               )}
               {feedback.chosenWhyWrong && (

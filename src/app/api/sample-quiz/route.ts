@@ -3,7 +3,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { checkSampleAnswer, getSampleQuestions } from '@/lib/sampleQuiz.server';
 
 // Quiz público de amostra AME (sem registo, sem sessão):
-//  - GET  → as 10 questões da amostra, SEM respostas nem explicações.
+//  - GET  → 10 questões sorteadas do banco próprio da amostra (30),
+//           SEM respostas nem explicações. Sem cache: cada tentativa
+//           é um sorteio novo.
 //  - POST → verifica UMA resposta no servidor e devolve o feedback
 //           (certo/errado + explicação + refutação da opção escolhida).
 // As respostas do banco nunca são servidas em bloco ao cliente.
@@ -12,7 +14,7 @@ export async function GET() {
   const questions = await getSampleQuestions();
   return NextResponse.json(
     { ok: true, questions },
-    { headers: { 'Cache-Control': 'public, max-age=300' } },
+    { headers: { 'Cache-Control': 'no-store' } },
   );
 }
 

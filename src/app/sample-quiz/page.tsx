@@ -16,9 +16,9 @@ import SampleQuiz from '@/components/sample/SampleQuiz';
 // as respostas são verificadas no servidor (/api/sample-quiz).
 
 export const metadata = {
-  title: 'Free AME Sample Quiz — 10 Real Exam Questions',
+  title: 'Free AME Sample Quiz — 10 Sample Questions',
   description:
-    'Try 10 real AME (Transport Canada) licence exam questions with commented explanations. Free, no sign-up: answer and see how the Hangar 101 study system works.',
+    'Try 10 sample questions in the style of the AME (Transport Canada) licence exams, drawn from a dedicated sample set, with commented explanations. Free, no sign-up: answer and see how the Hangar 101 study system works.',
   alternates: { canonical: '/sample-quiz' },
 };
 
