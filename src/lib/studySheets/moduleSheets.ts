@@ -199,6 +199,7 @@ export const MODULE_SHEETS: Record<string, ModuleSheetLink[]> = {
     { sheetId: "P10", titlePt: "Proteção contra fogo do motor", titleEn: "Engine Fire Protection", count: 16 },
     { sheetId: "D-FAA04", titlePt: "Valores e exemplos trabalhados FAA", titleEn: "FAA Handbook Values & Worked Examples", count: 97 },
     { sheetId: "R-FAA03", titlePt: "APU: o controlo de combustível que segura a queda constante", titleEn: "Auxiliary Power Units", count: 8 },
+    { sheetId: "R-FAA05", titlePt: "Motores light-sport: onde não há certificado de tipo, manda o livro do fabricante", titleEn: "Light-Sport Aircraft Engines", count: 44 },
   ],
   "m:airframe": [
     { sheetId: "C03", titlePt: "Materiais e metalurgia", titleEn: "Aircraft Materials & Metallurgy", count: 9 },

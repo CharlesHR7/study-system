@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 28189, `draft count is 28,189 (got ${draft})`); // 28,081 + 108 perguntas de curso do ancavi1 (curso ANAC Aviônicos, 22/dez/2026); antes: 27,895 + 186 questões do banco S (publicação dos rascunhos S1/S2/S3 após reequilíbrio de comprimento e auditoria independente de chaves, 22/dez/2026 — banco de exame, NÃO perguntas de curso; ver auditoria/banco-s-rascunhos-publicados-2026-12-22.md); antes: 27,763 + 132 do ancgmp1
+check(draft === 28233, `draft count is 28,233 (got ${draft})`); // 28,189 + 44 questões do banco FAA Powerplant cap. 11 (Light-Sport, secção AMP.XIII da casa, ficheiro 13_lightSport.json — fecha o zero da folha R-FAA05, ordem do dono 22/dez/2026 «faz banco pra treinar onde não existir um»; auditoria independente de chaves contra o FAA-H-8083-32B cap. 11; ver auditoria/bancos-em-falta-2026-12-22.md); antes: 28,081 + 108 perguntas de curso do ancavi1 (curso ANAC Aviônicos, 22/dez/2026); antes: 27,895 + 186 questões do banco S (publicação dos rascunhos S1/S2/S3 após reequilíbrio de comprimento e auditoria independente de chaves, 22/dez/2026 — banco de exame, NÃO perguntas de curso; ver auditoria/banco-s-rascunhos-publicados-2026-12-22.md); antes: 27,763 + 132 do ancgmp1
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

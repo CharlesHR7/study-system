@@ -201,7 +201,7 @@ export const FAMILIES: Family[] = [
       // Human Factors (FAA AMG.I.L, 6/dez/2026).
       { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
       { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      { id: 'faa-powerplant', questions: 544, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
       {
         id: 'faa-bundle',
         oneTime: { price: 'C$122.40' },
