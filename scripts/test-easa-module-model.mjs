@@ -141,6 +141,30 @@ check(
   card.includes('bare = false') && card.includes("bare ? 'w-full'"),
 );
 
+/* ---- 3. abertura total (22/dez/2026) ----
+   Decisão do proprietário ("Sobe os cursos todos que fizestes"):
+   com os cursos desenhados dos 17 módulos ao vivo, NENHUM módulo
+   EASA pode ficar coming_soon — todos 'active' nas 4 trilhas,
+   incluindo M12–M17 (ainda sem banco; estado vazio honesto). */
+console.log('abertura total EASA (22/dez/2026):');
+const flagsLib = require('/tmp/h101-easa-model-flags.cjs');
+for (const track of EASA_TRACKS) {
+  for (const m of track.modules) {
+    check(
+      `${track.licenceId}/${m.id}: flag 'active' (nenhum módulo com curso fica 'em breve')`,
+      flagsLib.getModuleFlag(track.licenceId, m.id).status === 'active',
+      `got ${flagsLib.getModuleFlag(track.licenceId, m.id).status}`,
+    );
+  }
+  check(
+    `${track.licenceId}: trackAvailability sem pendentes (available = total)`,
+    (() => {
+      const avail = easa.trackAvailability(track.licenceId);
+      return avail.pending.length === 0 && avail.available.length === avail.total;
+    })(),
+  );
+}
+
 console.log(
   failures === 0
     ? `\nALL EASA MODULE-MODEL CHECKS PASSED (${checks})`

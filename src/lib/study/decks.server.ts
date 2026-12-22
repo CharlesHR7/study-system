@@ -613,12 +613,15 @@ async function buildAnacAvi(): Promise<DeckPayload> {
 
 // --- EASA One · trilhas Part-66 A/B1/B2/B3 (estrutura, 12/dez/2026) --------
 // Os módulos Part-66 de cada trilha vêm da matriz em lib/easa.ts (fonte
-// única, com a configuração de exame do Appendix II). Os bancos ainda
-// NÃO existem: os construtores seguem o molde tolerante do FAA/ANAC —
-// metadata/sets em falta devolvem secções vazias, nunca erro — e os
-// módulos estão coming_soon em moduleFlags até o banco de cada um
-// passar o pipeline de qualidade. Dados: data/easa-<trilha>/<módulo>/
-// metadata.json (config de exame já preenchida; sets vazios).
+// única, com a configuração de exame do Appendix II). Alguns bancos
+// ainda NÃO existem (M12–M17): os construtores seguem o molde
+// tolerante do FAA/ANAC — metadata/sets em falta devolvem secções
+// vazias, nunca erro. Desde a abertura total de 22/dez/2026 os
+// módulos estão 'active' em moduleFlags mesmo sem banco; a
+// descrição do módulo declara "Question bank in production" e o
+// motor mostra o estado vazio honesto. Dados:
+// data/easa-<trilha>/<módulo>/metadata.json (config de exame já
+// preenchida; sets vazios onde o banco não existe).
 async function buildEasaDeck(
   dir: string,
   fallbackTitle: string,

@@ -5,9 +5,12 @@
    /api/study/* impõem desde o merge 37d0ee9.
 
    Este teste fixa:
-   (a) um path EASA coming_soon resolve para recusa de não-admin e
-       abertura de admin, pela MESMA regra das rotas de estudo
-       (getEffectiveFlag + flagAllowsOpen sobre flagScopeForRel);
+   (a) a regra de recusa para flags coming_soon (não-admin recusado,
+       admin abre), pela MESMA regra das rotas de estudo
+       (getEffectiveFlag + flagAllowsOpen sobre flagScopeForRel) —
+       desde a abertura total de 22/dez/2026 não há exemplares vivos
+       coming_soon, por isso a secção (a) fixa a semântica na matriz
+       pura e os antigos exemplares vivem na secção (b) como activos;
    (b) paths de módulos activos das outras famílias continuam
        permitidos a não-admins (não-regressão: todas estão active);
    (c) a derivação path→(licença, módulo) está correcta para as 4
@@ -83,19 +86,31 @@ check('família desconhecida → null', scope('compass-sheets/A01.json') === nul
 check('módulo inexistente na matriz (easa-a/m99) → só licença', scope('easa-a/m99/x/y.json')?.license === 'easa-a' && scope('easa-a/m99/x/y.json')?.module === undefined);
 check('pasta drafts (m) → só licença', scope('m/drafts/x.json')?.license === 'm' && scope('m/drafts/x.json')?.module === undefined);
 
-console.log('(a) EASA coming_soon: não-admin recusado, admin abre:');
+console.log('(a) EASA coming_soon: a regra de recusa continua de pé (sem exemplares vivos):');
 // Flip EASA (12/dez/2026 ~17:32): easa-a/m11 e easa-b1/m1 foram
 // ACTIVADOS no lançamento — os exemplares coming_soon desta secção
 // passaram a ser m12 (A e B1); m13 (B2) e m16 (B3) continuam
 // fechados. Os dois módulos activados mudaram-se para a secção (b).
-for (const rel of ['easa-a/m12/01_aerodinamica.json', 'easa-b1/m12/01_aerodinamica.json', 'easa-b2/m13/01_sistemas.json', 'easa-b3/m16/01_motor.json']) {
-  check(`${rel} → não-admin NEGADO`, routeFlagAllows(rel, false) === false);
-  check(`${rel} → admin permitido (preview)`, routeFlagAllows(rel, true) === true);
-}
+// ABERTURA TOTAL (22/dez/2026): o proprietário mandou subir todos
+// os cursos desenhados — m12 (A/B1), m13/m14 (B2) e m16 (B3) também
+// passaram a 'active' e mudaram-se para a secção (b). Já não existe
+// NENHUM módulo coming_soon no site, por isso esta secção fixa a
+// semântica da recusa na matriz pura (a mesma função que a rota
+// aplica sobre flagScopeForRel): se uma flag voltar a
+// coming_soon, o não-admin é recusado e o admin abre em preview.
+check('flag sintética coming_soon → não-admin NEGADO', flags.flagAllowsOpen({ status: 'coming_soon' }, false) === false);
+check('flag sintética coming_soon → admin permitido (preview)', flags.flagAllowsOpen({ status: 'coming_soon' }, true) === true);
+check('flag sintética maintenance → NEGADO para todos', flags.flagAllowsOpen({ status: 'maintenance' }, false) === false && flags.flagAllowsOpen({ status: 'maintenance' }, true) === false);
 
 console.log('(b) módulos activos das outras famílias: não-admin continua permitido (não-regressão):');
 for (const rel of [
   'easa-a/m11/01_aeronaves.json',
+  'easa-a/m12/01_aerodinamica.json',
+  'easa-b1/m12/01_aerodinamica.json',
+  'easa-b2/m13/01_sistemas.json',
+  'easa-b2/m14/01_propulsao.json',
+  'easa-b3/m16/01_motor.json',
+  'easa-b3/m17/01_helices.json',
   'easa-b1/m1/01_aritmetica.json',
   'm/standard_practices/01.json',
   'm/airframe/01.json',

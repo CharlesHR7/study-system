@@ -11,8 +11,9 @@ import type {
 // basic, nunca "sem acesso" (decisão do dono, 12/dez/2026, caso
 // Cleiton: "não aparece a versão gratuita").
 // EASA One (estrutura, 12/dez/2026): as quatro trilhas Part-66 entram
-// já na espinha de direitos — nascem basic como as outras; os módulos
-// ficam coming_soon (moduleFlags) até haver banco.
+// já na espinha de direitos — nascem basic como as outras. (Os
+// módulos estiveram coming_soon até à abertura total de 22/dez/2026;
+// ver moduleFlags.)
 export const ALL_LICENCE_IDS = [
   'm',
   'e',

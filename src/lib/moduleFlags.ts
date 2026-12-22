@@ -45,9 +45,9 @@ export const licenseFlags: Record<LicenseId, Flag> = {
   'anac-cel': { status: 'active' },
   'anac-gmp': { status: 'active' },
   'anac-avi': { status: 'active' },
-  // EASA One — ESTRUTURA (12/dez/2026): as licenças existem e as homes
-  // abrem; TODOS os módulos ficam coming_soon até o banco de cada um
-  // passar o pipeline de qualidade (lançamento 10/fev/2027).
+  // EASA One — as licenças existem e as homes abrem; desde a
+  // abertura total de 22/dez/2026 TODOS os módulos estão 'active'
+  // (ver o bloco de módulos abaixo).
   'easa-a': { status: 'active' },
   'easa-b1': { status: 'active' },
   'easa-b2': { status: 'active' },
@@ -134,9 +134,16 @@ export const moduleFlags: {
 
   // EASA One — LANÇAMENTO (12/dez/2026, flip aprovado pelo
   // proprietário): M1/M2/M3/M8/M9/M10 activos nas 4 trilhas + M11
-  // activo em A/B1/B3 (a B2 não tem M11). Os restantes módulos ficam
-  // coming_soon até o banco de cada um passar o pipeline de
-  // qualidade; abrem um a um, sem novo flip de família.
+  // activo em A/B1/B3 (a B2 não tem M11). Os restantes módulos
+  // ficaram coming_soon até o banco de cada um passar o pipeline
+  // de qualidade.
+  // ABERTURA TOTAL (22/dez/2026, decisão do proprietário: "Sobe os
+  // cursos todos que fizestes"): com os cursos desenhados dos 17
+  // módulos ao vivo, TODOS os módulos das 4 trilhas passam a
+  // 'active' — incluindo M12–M17, cujos bancos de perguntas ainda
+  // estão em produção (as páginas declaram isso; o motor mostra o
+  // estado vazio honesto, sem contadores falsos). Nenhum módulo
+  // EASA fica coming_soon.
   'easa-a': {
     m1: { status: 'active' },
     m2: { status: 'active' },
@@ -148,10 +155,10 @@ export const moduleFlags: {
     m9: { status: 'active' },
     m10: { status: 'active' },
     m11: { status: 'active' },
-    m12: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m15: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m16: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m17: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m12: { status: 'active' },
+    m15: { status: 'active' },
+    m16: { status: 'active' },
+    m17: { status: 'active' },
   },
   'easa-b1': {
     m1: { status: 'active' },
@@ -165,10 +172,10 @@ export const moduleFlags: {
     m9: { status: 'active' },
     m10: { status: 'active' },
     m11: { status: 'active' },
-    m12: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m15: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m16: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m17: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m12: { status: 'active' },
+    m15: { status: 'active' },
+    m16: { status: 'active' },
+    m17: { status: 'active' },
   },
   'easa-b2': {
     m1: { status: 'active' },
@@ -181,8 +188,8 @@ export const moduleFlags: {
     m8: { status: 'active' },
     m9: { status: 'active' },
     m10: { status: 'active' },
-    m13: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m14: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m13: { status: 'active' },
+    m14: { status: 'active' },
   },
   'easa-b3': {
     m1: { status: 'active' },
@@ -196,8 +203,8 @@ export const moduleFlags: {
     m9: { status: 'active' },
     m10: { status: 'active' },
     m11: { status: 'active' },
-    m16: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
-    m17: { status: 'coming_soon', message: 'EASA One is being built — this module opens at launch.' },
+    m16: { status: 'active' },
+    m17: { status: 'active' },
   },
 };
 

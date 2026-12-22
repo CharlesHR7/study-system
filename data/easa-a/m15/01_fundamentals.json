@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "EASA-M15-001",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In the Brayton cycle of a gas turbine engine, the four processes take place in the order:",
+    "options": [
+      {
+        "id": "A",
+        "text": "intake and compression, combustion at near-constant pressure, expansion through the turbine and exhaust, then discharge to atmosphere"
+      },
+      {
+        "id": "B",
+        "text": "combustion at constant volume, compression, expansion through the turbine and exhaust, then discharge to atmosphere"
+      },
+      {
+        "id": "C",
+        "text": "expansion through the turbine, combustion at constant pressure, compression, then discharge through the exhaust nozzle"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Brayton cycle: compression, constant-pressure heat addition, expansion."
+      }
+    ],
+    "explanation": {
+      "correct": "Air is compressed, heat is added at essentially constant pressure in the combustor, and the gas expands through the turbine and nozzle, part of the turbine work driving the compressor.",
+      "whyOthersAreWrong": {
+        "B": "Constant-volume combustion describes the Otto cycle of a piston engine, not the continuous-flow Brayton cycle.",
+        "C": "Expansion cannot precede compression and combustion; the cycle must first raise the pressure of the working fluid."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-002",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The useful propulsive effect of a jet engine comes mainly from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "pushing against the outside air with the pressure inside the exhaust nozzle casing"
+      },
+      {
+        "id": "B",
+        "text": "accelerating a mass of air rearward, the reaction to that acceleration producing thrust"
+      },
+      {
+        "id": "C",
+        "text": "the pressure of the exhaust gas acting on the front wall of the combustion chamber"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Newton's third law applied to the exhaust mass flow."
+      }
+    ],
+    "explanation": {
+      "correct": "By Newton's third law, accelerating air and fuel rearward produces an equal and opposite forward reaction on the engine — thrust.",
+      "whyOthersAreWrong": {
+        "A": "The engine does not push on the external air; thrust is a reaction to accelerating the mass flow through it.",
+        "C": "Thrust is the net result of pressure and momentum forces over the whole engine, not of gas pressure on one internal wall."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-003",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turbofan engine differs from a turbojet mainly in that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the compressor is driven by an electric motor instead of by the turbine stages of the core engine"
+      },
+      {
+        "id": "B",
+        "text": "the combustion chamber is placed ahead of the fan so the bypass air is heated before discharge"
+      },
+      {
+        "id": "C",
+        "text": "a large fan driven by the turbine accelerates a bypass stream around the core, producing much of the thrust"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Constructional arrangement of turbojet and turbofan engines."
+      }
+    ],
+    "explanation": {
+      "correct": "In a turbofan, the fan moves a large mass of air around the core; in a high-bypass engine most thrust comes from this cold stream, improving propulsive efficiency and reducing noise.",
+      "whyOthersAreWrong": {
+        "A": "The fan is mechanically driven by the turbine through a shaft, not by an electric motor.",
+        "B": "The combustor sits in the core, downstream of the compressor; bypass air is not heated."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-004",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a turboshaft engine, the power output is taken primarily as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "shaft power from a free power turbine driving a gearbox and the rotor or load"
+      },
+      {
+        "id": "B",
+        "text": "jet thrust from a convergent exhaust nozzle at the rear of the engine casing"
+      },
+      {
+        "id": "C",
+        "text": "electrical power from a generator mounted inside the exhaust gas stream duct"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Constructional arrangement and operation of turboshaft engines."
+      }
+    ],
+    "explanation": {
+      "correct": "A turboshaft extracts nearly all gas energy in the turbines to produce shaft power; residual exhaust thrust is small and not the useful output.",
+      "whyOthersAreWrong": {
+        "B": "Exhaust thrust is deliberately minimised in a turboshaft; the output is mechanical shaft power.",
+        "C": "Generators are accessories driven from the gearbox; they are not the primary output of the engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-005",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Potential energy of the air entering a gas turbine becomes significant in the compressor because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the air is heated by friction until its molecules store energy as chemical potential"
+      },
+      {
+        "id": "B",
+        "text": "compression raises the pressure of the air, storing energy that is released during expansion"
+      },
+      {
+        "id": "C",
+        "text": "the inlet slows the air to rest so all of its energy becomes gravitational potential"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Potential and kinetic energy in the engine cycle."
+      }
+    ],
+    "explanation": {
+      "correct": "Raising pressure increases the air's capacity to do work when it expands through the turbine and nozzle; this stored pressure energy is the 'potential' side of the cycle bookkeeping.",
+      "whyOthersAreWrong": {
+        "A": "Frictional heating is a loss, not the mechanism that stores useful energy in the compressor.",
+        "C": "The air is not brought to rest, and gravitational potential is negligible in engine energy accounting."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-006",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If the mass flow through an engine doubles while the exhaust velocity increase stays the same, the thrust will approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "stay the same, because thrust depends only on the exhaust velocity achieved"
+      },
+      {
+        "id": "B",
+        "text": "halve, because a larger mass flow reduces the velocity change proportionally"
+      },
+      {
+        "id": "C",
+        "text": "double, because thrust is the product of mass flow and the change in velocity"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Relationship between force, mass flow and velocity change."
+      }
+    ],
+    "explanation": {
+      "correct": "Thrust = mass flow × (exhaust velocity − inlet velocity); with the velocity change fixed, doubling the mass flow doubles the thrust.",
+      "whyOthersAreWrong": {
+        "A": "Mass flow is one of the two factors in the thrust equation; ignoring it understates thrust.",
+        "B": "Nothing in the stated conditions forces the velocity change to fall; with it held constant, thrust rises."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-007",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Work done on the air by the compressor of a gas turbine is supplied by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the turbine, connected to the compressor by a shaft, using part of the energy of the hot gas stream"
+      },
+      {
+        "id": "B",
+        "text": "the forward speed of the aircraft ramming air into the intake at high pressure"
+      },
+      {
+        "id": "C",
+        "text": "the combustion process directly pushing the compressor blades around their axis"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Energy flow through the engine: turbine drives compressor."
+      }
+    ],
+    "explanation": {
+      "correct": "The turbine extracts energy from the expanding gas and transmits it by shaft to drive the compressor (and fan); the remainder produces thrust or shaft output.",
+      "whyOthersAreWrong": {
+        "B": "Ram effect assists compression in flight but does not mechanically drive the compressor rotor.",
+        "C": "Combustion raises gas energy but does not act directly on the compressor; the turbine is the link."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-008",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A turboprop engine produces most of its thrust by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the exhaust jet alone, the propeller serving only to stir the air ahead of the intake duct"
+      },
+      {
+        "id": "B",
+        "text": "the propeller, driven through a reduction gearbox by the turbine, with the exhaust contributing only a small share"
+      },
+      {
+        "id": "C",
+        "text": "a fan inside a long duct, the propeller blades being locked in the feathered position"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Constructional arrangement and operation of turboprop engines."
+      }
+    ],
+    "explanation": {
+      "correct": "The turbine drives the propeller via a reduction gear; the propeller accelerates a large air mass and provides the great majority of thrust, the jet pipe adding a small remainder.",
+      "whyOthersAreWrong": {
+        "A": "The propeller is the main thrust producer; the jet contribution is minor in a turboprop.",
+        "C": "A ducted fan describes a turbofan; a turboprop's propeller is open and working, not feathered and locked."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-009",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Newton's second law, applied to the gas flow through a jet engine, is the basis of the statement that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "every action produces an equal and opposite reaction on the engine structure alone"
+      },
+      {
+        "id": "B",
+        "text": "a body remains at rest unless acted upon by an external unbalanced force applied"
+      },
+      {
+        "id": "C",
+        "text": "force equals the rate of change of momentum of the gas passing through the engine"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Newton's laws of motion applied to propulsion."
+      }
+    ],
+    "explanation": {
+      "correct": "Force = mass flow × velocity change is Newton's second law in momentum form, and it is the working equation behind jet thrust calculations.",
+      "whyOthersAreWrong": {
+        "A": "That wording is Newton's third law, not the second.",
+        "B": "That wording is Newton's first law, the law of inertia."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-010",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Compared with a pure turbojet of similar core size, a high-bypass turbofan at take-off generally has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "lower specific fuel consumption and lower jet noise for the same total thrust"
+      },
+      {
+        "id": "B",
+        "text": "higher exhaust velocity and higher specific fuel consumption at take-off"
+      },
+      {
+        "id": "C",
+        "text": "the same fuel consumption but a much higher exhaust gas temperature rise"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Turbofan versus turbojet: propulsive efficiency."
+      }
+    ],
+    "explanation": {
+      "correct": "Moving a larger air mass with a smaller velocity increase is more efficient (Froude efficiency) and quieter, so the turbofan burns less fuel per unit of thrust.",
+      "whyOthersAreWrong": {
+        "B": "A turbofan's mixed exhaust velocity is lower, and its SFC is better, not worse.",
+        "C": "Bypass does not raise EGT for the same thrust; the core works less hard per unit of total thrust."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-011",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In a twin-spool turbofan, the low-pressure compressor and fan are normally driven by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the high-pressure turbine, through the outer (high-pressure) shaft"
+      },
+      {
+        "id": "B",
+        "text": "the low-pressure turbine, through the inner (low-pressure) shaft"
+      },
+      {
+        "id": "C",
+        "text": "an accessory gearbox driven from the high-pressure compressor rotor"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Spool arrangement: LP and HP systems."
+      }
+    ],
+    "explanation": {
+      "correct": "Each spool is a matched set: the LP turbine drives the fan and LP compressor on the LP shaft, while the HP turbine drives the HP compressor on the concentric HP shaft.",
+      "whyOthersAreWrong": {
+        "A": "The HP turbine drives the HP compressor; the two spools are mechanically independent.",
+        "C": "The accessory gearbox is driven by a spool to power accessories; it does not drive the fan."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-012",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The kinetic energy of the exhaust jet that is thrown away behind the engine represents:",
+    "options": [
+      {
+        "id": "A",
+        "text": "useful thrust power, which increases in direct proportion to the square of the exhaust velocity"
+      },
+      {
+        "id": "B",
+        "text": "an internal loss inside the turbine, recovered later by the propelling nozzle at the exhaust"
+      },
+      {
+        "id": "C",
+        "text": "a propulsive loss, which is reduced by accelerating a larger mass flow through a smaller velocity change"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Propulsive efficiency and the wasted kinetic energy of the jet."
+      }
+    ],
+    "explanation": {
+      "correct": "Energy left in the jet wake does no work on the aircraft; turbofans and propellers reduce this loss by moving more air with less velocity increase.",
+      "whyOthersAreWrong": {
+        "A": "Thrust power is thrust × flight speed; wake kinetic energy is the loss term, not the useful term.",
+        "B": "The nozzle cannot recover wake energy once the jet has left the engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-013",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During the compression process in the engine, the air's temperature rises because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "work done on the air by the compressor raises its internal energy as its pressure increases"
+      },
+      {
+        "id": "B",
+        "text": "heat flows into the air from the hot combustion gases surrounding the compressor casing"
+      },
+      {
+        "id": "C",
+        "text": "the air absorbs heat radiated from the turbine at the rear of the engine core section"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Compression: work input raises pressure and temperature."
+      }
+    ],
+    "explanation": {
+      "correct": "Compression is a work input: squeezing the air raises both pressure and temperature, before any fuel is burned.",
+      "whyOthersAreWrong": {
+        "B": "The compressor casing is not heated by combustion gases in a way that drives the temperature rise; the rise is from work input.",
+        "C": "Radiation from the turbine is negligible for the compressor delivery temperature; the mechanism is mechanical work."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-014",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A geared turbofan engine fits a reduction gearbox between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the high-pressure compressor and the turbine, so the compressor can turn faster than the turbine"
+      },
+      {
+        "id": "B",
+        "text": "the low-pressure turbine/fan drive and the fan, so the fan can turn slower than the LP turbine"
+      },
+      {
+        "id": "C",
+        "text": "the accessory drive shaft and the fuel pump, so the pump can turn at a constant set speed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Geared turbofan constructional arrangement."
+      }
+    ],
+    "explanation": {
+      "correct": "The GTF gearbox lets the LP turbine run fast (efficient) while the large fan runs slower, avoiding excessive tip speeds and improving efficiency.",
+      "whyOthersAreWrong": {
+        "A": "Compressor and its driving turbine are on the same shaft and turn together; no gearbox sits between them.",
+        "C": "Accessory drives use gearing, but the defining GTF gearbox is in the fan drive."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-015",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The term 'spool up' when an engine accelerates refers to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the winding of the fuel control cable onto its drum as the thrust lever is advanced"
+      },
+      {
+        "id": "B",
+        "text": "the build-up of oil pressure in the bearing chambers as the engine begins to rotate"
+      },
+      {
+        "id": "C",
+        "text": "the rise in rotational speed of the compressor–turbine rotors toward the demanded speed"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Engine operation terminology: spooling."
+      }
+    ],
+    "explanation": {
+      "correct": "Rotor assemblies are called spools; spooling up is their acceleration in RPM following a thrust increase demand.",
+      "whyOthersAreWrong": {
+        "A": "Modern controls are not cable drums; the term refers to rotor speed, not control runs.",
+        "B": "Oil pressure does rise during start, but that is not what 'spool up' means."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-016",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "If an aircraft's velocity increases while engine mass flow and exhaust velocity remain unchanged, the net thrust will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decrease, because the velocity increase given to the air becomes smaller"
+      },
+      {
+        "id": "B",
+        "text": "increase, because the faster flight speed raises the ram pressure at intake"
+      },
+      {
+        "id": "C",
+        "text": "remain unchanged, because thrust depends only on conditions inside the engine"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Force, velocity and acceleration relationships in flight."
+      }
+    ],
+    "explanation": {
+      "correct": "Net thrust = m × (Vj − V0); as flight velocity V0 rises toward jet velocity Vj, the difference — and therefore the thrust — falls.",
+      "whyOthersAreWrong": {
+        "B": "Ram pressure may change engine operating conditions in practice, but on the stated fixed conditions the momentum difference shrinks.",
+        "C": "Thrust depends on the velocity change relative to the air, which flight speed directly affects."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-017",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The Brayton cycle is also called the constant-pressure cycle because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the pressure is constant throughout all four processes of the complete cycle"
+      },
+      {
+        "id": "B",
+        "text": "heat is added in the combustor while the pressure remains approximately constant"
+      },
+      {
+        "id": "C",
+        "text": "the turbine inlet pressure is held constant by the fuel control at all ratings"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Brayton cycle characteristics."
+      }
+    ],
+    "explanation": {
+      "correct": "Combustion in a continuous-flow engine occurs at roughly constant pressure (with a small pressure loss), which names the cycle.",
+      "whyOthersAreWrong": {
+        "A": "Compression and expansion change the pressure by design; the cycle is not isobaric throughout.",
+        "C": "Turbine inlet pressure varies with rating; constancy of the control is not the origin of the name."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-018",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "In energy terms, the function of the propelling nozzle is to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "convert kinetic energy of the gas into pressure energy before it leaves the engine"
+      },
+      {
+        "id": "B",
+        "text": "add heat energy to the gas so that its velocity rises in the exhaust duct section"
+      },
+      {
+        "id": "C",
+        "text": "convert the remaining pressure energy of the gas into kinetic energy in the jet"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Nozzle function in the energy balance."
+      }
+    ],
+    "explanation": {
+      "correct": "The nozzle expands the gas, trading pressure for velocity, producing the high-speed jet whose momentum change is the thrust.",
+      "whyOthersAreWrong": {
+        "A": "That conversion (velocity to pressure) is what a diffuser or compressor does, not the exhaust nozzle.",
+        "B": "No heat is added in the nozzle; reheating would require a separate burner system."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-019",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "A free-turbine (free power turbine) arrangement is one in which:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the power turbine is mechanically independent of the gas-generator spool and drives the output shaft"
+      },
+      {
+        "id": "B",
+        "text": "the turbine is not connected to any load and simply spins freely in the gas stream exhaust"
+      },
+      {
+        "id": "C",
+        "text": "the gas generator has no turbine at all and the compressor is driven by the free turbine only"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Free turbine arrangement in turboshaft/turboprop engines."
+      }
+    ],
+    "explanation": {
+      "correct": "In a free-turbine engine the power turbine that drives the propeller or rotor is on its own shaft, aerodynamically coupled only, letting each spool run at its best speed.",
+      "whyOthersAreWrong": {
+        "B": "The power turbine is connected to the load through the output shaft and gearbox; it is far from unloaded.",
+        "C": "The gas generator always has its own turbine driving its compressor; the free turbine is additional."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-020",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The relationship power = force × velocity means that, for an aircraft in level flight at constant thrust, the propulsive power:",
+    "options": [
+      {
+        "id": "A",
+        "text": "decreases as flight speed increases, because the engine works against greater drag"
+      },
+      {
+        "id": "B",
+        "text": "increases as the flight speed increases, even though the thrust itself stays the same"
+      },
+      {
+        "id": "C",
+        "text": "is zero until the aircraft accelerates, because power requires a change in speed"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Work, power and velocity relationship."
+      }
+    ],
+    "explanation": {
+      "correct": "Thrust power = thrust × true airspeed; at constant thrust, flying faster means the thrust does more work per second.",
+      "whyOthersAreWrong": {
+        "A": "Power follows the product of force and velocity; it rises with speed at constant thrust.",
+        "C": "Steady flight at speed still involves work against drag; power is not zero in unaccelerated flight."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-021",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "Which engine type would normally be chosen for a helicopter requiring high shaft power at low forward speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A pure turbojet, because its high exhaust velocity gives the best low-speed performance overall"
+      },
+      {
+        "id": "B",
+        "text": "A ramjet, because it produces high thrust at the low speeds typical of helicopter flight regimes"
+      },
+      {
+        "id": "C",
+        "text": "A turboshaft engine, because its output is shaft power suited to driving a rotor through a gearbox"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Engine type selection by application."
+      }
+    ],
+    "explanation": {
+      "correct": "Helicopters need torque at a rotor shaft, which the turboshaft delivers efficiently; the free turbine also suits the variable rotor load.",
+      "whyOthersAreWrong": {
+        "A": "A turbojet produces thrust, not shaft power, and is inefficient at low speed.",
+        "B": "A ramjet cannot even start from rest; it needs high forward speed to compress its air."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-022",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "During one complete working cycle of the gas in a turbine engine, the greatest temperature is reached:",
+    "options": [
+      {
+        "id": "A",
+        "text": "at the entry to the turbine, immediately after combustion has heated the gas"
+      },
+      {
+        "id": "B",
+        "text": "at the exit of the compressor, where the work of compression is completed"
+      },
+      {
+        "id": "C",
+        "text": "inside the propelling nozzle, where the gas reaches its highest velocity"
+      }
+    ],
+    "correctOptionId": "A",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Temperature distribution through the Brayton cycle."
+      }
+    ],
+    "explanation": {
+      "correct": "Combustion adds a large amount of heat, so turbine entry temperature is the peak of the cycle and the limiting parameter for materials and cooling.",
+      "whyOthersAreWrong": {
+        "B": "Compressor delivery temperature is far below turbine entry temperature.",
+        "C": "The nozzle converts energy to velocity; temperature falls during expansion there."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-023",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "The acceleration of the gas through the propelling nozzle is produced by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the rotation of the turbine wheel throwing the gas rearward by centrifugal force alone"
+      },
+      {
+        "id": "B",
+        "text": "a pressure gradient, the gas expanding from high pressure at entry to lower pressure at exit"
+      },
+      {
+        "id": "C",
+        "text": "the fuel control unit scheduling extra fuel as the gas passes through the nozzle duct"
+      }
+    ],
+    "correctOptionId": "B",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Acceleration of the gas stream: pressure forces."
+      }
+    ],
+    "explanation": {
+      "correct": "Pressure forces accelerate the flow: gas moves from the high-pressure turbine exit toward ambient pressure, gaining velocity through the nozzle.",
+      "whyOthersAreWrong": {
+        "A": "The turbine extracts energy from the gas; it does not fling the gas out to produce the jet.",
+        "C": "No fuel is scheduled into the nozzle in a normal (non-reheat) engine."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  },
+  {
+    "id": "EASA-M15-024",
+    "examCode": "EASA-M15",
+    "topicPath": [
+      {
+        "code": "15.1",
+        "title": "Fundamentals"
+      }
+    ],
+    "questionType": "single_choice",
+    "stem": "An engine with a bypass ratio of 5:1 passes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "five units of air mass through the core for every one unit through the bypass duct"
+      },
+      {
+        "id": "B",
+        "text": "the whole intake mass flow through the core five times before it reaches the exhaust"
+      },
+      {
+        "id": "C",
+        "text": "five units of air mass through the bypass duct for every one unit through the core"
+      }
+    ],
+    "correctOptionId": "C",
+    "references": [
+      {
+        "doc": "Regulation (EU) No 1321/2014, Annex III (Part-66)",
+        "area": "Appendix I — Module 15: Gas Turbine Engine",
+        "topic": "15.1 Fundamentals",
+        "locator": "Appendix I, 15.1",
+        "note": "Bypass ratio definition at fundamentals level."
+      }
+    ],
+    "explanation": {
+      "correct": "Bypass ratio = bypass mass flow / core mass flow; 5:1 means the fan sends five times as much air around the core as through it.",
+      "whyOthersAreWrong": {
+        "A": "The ratio is stated bypass-to-core, not core-to-bypass.",
+        "B": "Air passes through the engine once; there is no recirculation of the flow through the core."
+      }
+    },
+    "difficulty": 2,
+    "tags": [
+      "A:1",
+      "B1:2"
+    ],
+    "status": "draft",
+    "version": 1
+  }
+]

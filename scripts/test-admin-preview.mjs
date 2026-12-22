@@ -18,6 +18,13 @@
    no lançamento; o pin do estado coming_soon passou para o
    easa-b1.m12 (continua fechado) e o m11 passou a ser verificado
    como activo — a matriz flagAllowsOpen não mudou.
+   ACTUALIZAÇÃO (abertura total EASA, 22/dez/2026): o proprietário
+   mandou subir todos os cursos desenhados ("Sobe os cursos todos
+   que fizestes") — o easa-b1.m12 e TODOS os restantes módulos
+   EASA passaram a 'active'; já não existe nenhum módulo
+   coming_soon no site. O m12 passou a ser verificado como activo
+   e a semântica coming_soon fica fixada só pela matriz pura com
+   flags sintéticas — a matriz flagAllowsOpen não mudou.
    Run from the repo root:  node scripts/test-admin-preview.mjs
 */
 import fs from 'node:fs';
@@ -49,8 +56,7 @@ console.log('flagAllowsOpen matrix:');
   check('coming_soon abre SÓ para admin', lib.flagAllowsOpen({ status: 'coming_soon' }, true) === true && lib.flagAllowsOpen({ status: 'coming_soon' }, false) === false);
   check('maintenance fecha para todos', lib.flagAllowsOpen({ status: 'maintenance' }, true) === false && lib.flagAllowsOpen({ status: 'maintenance' }, false) === false);
   const m12 = lib.getEffectiveFlag('easa-b1', 'm12');
-  check('easa-b1.m12 está coming_soon', m12.status === 'coming_soon');
-  check('easa-b1.m12 fechado p/ aluno, aberto p/ admin', lib.flagAllowsOpen(m12, false) === false && lib.flagAllowsOpen(m12, true) === true);
+  check('easa-b1.m12 activo desde a abertura total (22/dez/2026)', m12.status === 'active' && lib.flagAllowsOpen(m12, false) === true);
   const m11 = lib.getEffectiveFlag('easa-b1', 'm11');
   check('easa-b1.m11 activo desde o flip (12/dez/2026)', m11.status === 'active' && lib.flagAllowsOpen(m11, false) === true);
 }

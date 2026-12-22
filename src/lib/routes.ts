@@ -21,7 +21,8 @@ export type LicenseId =
   | 'anac-gmp'
   | 'anac-avi'
   // EASA One — ESTRUTURA (12/dez/2026): quatro trilhas Part-66 (A, B1,
-  // B2, B3), módulos coming_soon até haver banco; desenho em
+  // B2, B3), módulos 'active' desde a abertura total de 22/dez/2026
+  // (M12–M17 ainda sem banco — ver moduleFlags); desenho em
   // ~/workspace/hangar101/auditoria/desenho-easa-one-2026-12-12.md.
   // A matriz de módulos vive em lib/easa.ts.
   | 'easa-a'
