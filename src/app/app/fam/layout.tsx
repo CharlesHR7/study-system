@@ -53,7 +53,11 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   // não colide com nenhum outro slug (não existe easa-m30+), ao
   // contrário do easa-m1, que precisou da guarda exacta acima.
   const easaM3 = pathname?.startsWith('/app/fam/easa-m3') ?? false;
-  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6 || easaM11 || easaM1 || easaM2 || easaM3;
+  // Curso EASA M4 (21/dez/2026): mesma casca EASA, aviso próprio
+  // de fundamentos de electrónica. O prefixo '/app/fam/easa-m4'
+  // não colide com nenhum outro slug (não existe easa-m40+).
+  const easaM4 = pathname?.startsWith('/app/fam/easa-m4') ?? false;
+  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6 || easaM11 || easaM1 || easaM2 || easaM3 || easaM4;
   return (
     <AppShell
       title={training ? t('trChip') : easaCourse ? 'EASA One' : licence ? 'AME One' : 'FAM One'}
@@ -85,6 +89,8 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
                   ? t('easaM2NotCertShort')
                 : easaM3
                   ? t('easaM3NotCertShort')
+                : easaM4
+                  ? t('easaM4NotCertShort')
                 : licence
                   ? t('lcNotCertShort')
                   : t('fmNotCertShort')}

@@ -36,6 +36,7 @@ import easaM11Meta from '../../../data/fam/easa-m11/metadata.json';
 import easaM1Meta from '../../../data/fam/easa-m1/metadata.json';
 import easaM2Meta from '../../../data/fam/easa-m2/metadata.json';
 import easaM3Meta from '../../../data/fam/easa-m3/metadata.json';
+import easaM4Meta from '../../../data/fam/easa-m4/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -408,6 +409,24 @@ export const FAM_COURSES: FamCourse[] = [
   // trilha EASA (accessProducts: easa-a/b1/b2/b3); não se vende
   // avulso. Páginas desenhadas como o HF1/Balões/REGS/M10/M9/M7/M6/M11/M1/M2.
   toCourse('easa-m3', easaM3Meta),
+  // EASA Module 4 — Electronic Fundamentals (21/dez/2026, ordem do
+  // dono: "Pode fazer até finalizar todos" — cadeia de fecho EASA):
+  // o NONO curso escrito pela casa para a EASA One, sobre este
+  // motor (category 'licence'). 10 módulos, 40 lições, 120
+  // perguntas, espinha no syllabus ACTUAL do Appendix I ao Part-66
+  // — sub-módulos 4.1–4.3 (com os desdobramentos (a)/(b) de 4.1.1,
+  // 4.1.2, 4.1.3 e 4.3) na redacção do Regulamento (UE) 2023/989
+  // (o Regulamento (UE) 2025/111 não tocou no Módulo 4) — escrito
+  // das fontes oficiais (EUR-Lex, Easy Access Rules/AMC1) e do
+  // conhecimento de domínio público (FAA-H-8083-30B), e confrontado
+  // em cobertura com o mapa do notebook EASA
+  // (auditoria/cobertura-easa-m4-2026-12-21.md). O banco EASA-M4
+  // (exame) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-EASA-M4). Acesso: incluído nos passes das trilhas
+  // B1/B2/B3 (accessProducts: easa-b1/b2/b3) — o Módulo 4 NÃO
+  // existe na trilha A; não se vende avulso. Páginas desenhadas
+  // como o HF1/Balões/REGS/M10/M9/M7/M6/M11/M1/M2/M3.
+  toCourse('easa-m4', easaM4Meta),
 ];
 
 /**

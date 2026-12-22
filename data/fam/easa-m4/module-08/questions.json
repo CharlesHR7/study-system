@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Feedback and correction are the closed loop's definition.",
+   "whyOthersAreWrong": {
+    "B": "Feedback requires a sensor by definition.",
+    "C": "Speed depends on design, not on the loop's existence.",
+    "D": "Servos are powered systems like any other."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measures its output and corrects it against the demand"
+   },
+   {
+    "id": "B",
+    "text": "Uses no sensors"
+   },
+   {
+    "id": "C",
+    "text": "Always works faster"
+   },
+   {
+    "id": "D",
+    "text": "Needs no power supply"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Feedback and correction are the closed loop's definition.",
+    "topic": "Open Loop and Closed Loop: The Servo Idea"
+   }
+  ],
+  "status": "draft",
+  "stem": "A closed-loop system differs from an open-loop system in that it:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Open Loop and Closed Loop: The Servo Idea",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.1",
+    "title": "Open Loop and Closed Loop: The Servo Idea"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Error = demand minus measurement; the loop exists to drive it to zero.",
+   "whyOthersAreWrong": {
+    "A": "Supply noise is interference, not the error signal.",
+    "C": "Fault codes belong to monitoring systems, not the servo principle.",
+    "D": "Back-EMF is a motor property, not the comparison result."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "The noise on the supply line"
+   },
+   {
+    "id": "B",
+    "text": "The difference between demanded and actual output"
+   },
+   {
+    "id": "C",
+    "text": "A fault code stored in memory"
+   },
+   {
+    "id": "D",
+    "text": "The motor's back-EMF"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Error = demand minus measurement; the loop exists to drive it to zero.",
+    "topic": "Open Loop and Closed Loop: The Servo Idea"
+   }
+  ],
+  "status": "draft",
+  "stem": "The error signal in a servomechanism is:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Open Loop and Closed Loop: The Servo Idea",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.1",
+    "title": "Open Loop and Closed Loop: The Servo Idea"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "A loop that corrects too late or too strongly overshoots repeatedly — it hunts, a failure of feedback itself.",
+   "whyOthersAreWrong": {
+    "A": "Open loops can also lose output.",
+    "B": "Wiring faults afflict both kinds of system.",
+    "D": "Sensors drift in open-loop instruments too."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Total loss of output"
+   },
+   {
+    "id": "B",
+    "text": "Burnt wiring"
+   },
+   {
+    "id": "C",
+    "text": "Oscillation (hunting) caused by its own corrections"
+   },
+   {
+    "id": "D",
+    "text": "Sensor drift"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "A loop that corrects too late or too strongly overshoots repeatedly — it hunts, a failure of feedback itself.",
+    "topic": "Open Loop and Closed Loop: The Servo Idea"
+   }
+  ],
+  "status": "draft",
+  "stem": "A closed loop's characteristic failure, impossible in an open loop, is:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Open Loop and Closed Loop: The Servo Idea",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.1",
+    "title": "Open Loop and Closed Loop: The Servo Idea"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Negative feedback is the servo's settling principle; reversed feedback causes runaway.",
+   "whyOthersAreWrong": {
+    "A": "Aiding the demand is positive feedback — runaway to the stops.",
+    "B": "The feedback comes FROM the sensor; it does not bypass it.",
+    "C": "Feedback is a signal path, not the drive stage."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aids the demand, driving the output to its stop"
+   },
+   {
+    "id": "B",
+    "text": "Bypasses the sensor"
+   },
+   {
+    "id": "C",
+    "text": "Replaces the power amplifier"
+   },
+   {
+    "id": "D",
+    "text": "Opposes the demand, the loop settling when the two cancel"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Negative feedback is the servo's settling principle; reversed feedback causes runaway.",
+    "topic": "Feedback, Follow-Up and the Analogue Transducer"
+   }
+  ],
+  "status": "draft",
+  "stem": "Servo feedback is connected so that it:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Feedback, Follow-Up and the Analogue Transducer",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.2",
+    "title": "Feedback, Follow-Up and the Analogue Transducer"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Follow-up re-centres the comparison as the output moves, so the drive eases off as the target arrives.",
+   "whyOthersAreWrong": {
+    "B": "Speed is set by the drive, not the follow-up.",
+    "C": "Filtering is a power-supply function.",
+    "D": "Memory belongs to digital systems, not the follow-up principle."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reduce the error signal as the output approaches the demanded position"
+   },
+   {
+    "id": "B",
+    "text": "Increase the motor's maximum speed"
+   },
+   {
+    "id": "C",
+    "text": "Filter the supply voltage"
+   },
+   {
+    "id": "D",
+    "text": "Store the demand in memory"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Follow-up re-centres the comparison as the output moves, so the drive eases off as the target arrives.",
+    "topic": "Feedback, Follow-Up and the Analogue Transducer"
+   }
+  ],
+  "status": "draft",
+  "stem": "The follow-up's function is to:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Feedback, Follow-Up and the Analogue Transducer",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.2",
+    "title": "Feedback, Follow-Up and the Analogue Transducer"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The loop trusts its measurement absolutely; a lying transducer produces a confidently wrong output.",
+   "whyOthersAreWrong": {
+    "A": "The loop has no reason to stop — its error reads zero.",
+    "C": "The loop cannot know the measurement is false.",
+    "D": "Monitoring may catch some cases, but the loop itself cannot."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Stop working entirely"
+   },
+   {
+    "id": "B",
+    "text": "Drive the output faithfully to the wrong position the transducer reports"
+   },
+   {
+    "id": "C",
+    "text": "Correct the transducer's error automatically"
+   },
+   {
+    "id": "D",
+    "text": "Signal a fault in all cases"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "The loop trusts its measurement absolutely; a lying transducer produces a confidently wrong output.",
+    "topic": "Feedback, Follow-Up and the Analogue Transducer"
+   }
+  ],
+  "status": "draft",
+  "stem": "If a position transducer reports a false position, the servo will:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Feedback, Follow-Up and the Analogue Transducer",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.2",
+    "title": "Feedback, Follow-Up and the Analogue Transducer"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The three stator voltages, 120 degrees apart in placement, carry the angle information to the receiver.",
+   "whyOthersAreWrong": {
+    "A": "Pulse counting is the encoder's (digital) method.",
+    "B": "The rotor is the excited winding; resistance is not the signal.",
+    "D": "Synchro signals are AC patterns, not a single DC level."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "A digital pulse count"
+   },
+   {
+    "id": "B",
+    "text": "The resistance of its rotor"
+   },
+   {
+    "id": "C",
+    "text": "The voltages induced in its three stator windings"
+   },
+   {
+    "id": "D",
+    "text": "A DC voltage proportional to angle"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "The three stator voltages, 120 degrees apart in placement, carry the angle information to the receiver.",
+    "topic": "Synchro Systems: Components and Principles"
+   }
+  ],
+  "status": "draft",
+  "stem": "A synchro transmitter encodes shaft angle in:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Synchro Systems: Components and Principles",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.3",
+    "title": "Synchro Systems: Components and Principles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The receiver reproduces the angle — torque synchros move only light loads directly.",
+   "whyOthersAreWrong": {
+    "A": "Information flows from transmitter to receiver.",
+    "B": "Excitation is supplied to the rotors from the AC source.",
+    "C": "Synchros encode absolute angle, not revolution counts."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Drives the transmitter"
+   },
+   {
+    "id": "B",
+    "text": "Generates the system excitation"
+   },
+   {
+    "id": "C",
+    "text": "Counts revolutions"
+   },
+   {
+    "id": "D",
+    "text": "Aligns itself with the transmitter's angle, moving a pointer or light load"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "The receiver reproduces the angle — torque synchros move only light loads directly.",
+    "topic": "Synchro Systems: Components and Principles"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a torque synchro system, the receiver's rotor:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Synchro Systems: Components and Principles",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.3",
+    "title": "Synchro Systems: Components and Principles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The control synchro is a transducer: its rotor voltage is the loop's error signal.",
+   "whyOthersAreWrong": {
+    "B": "It has a rotor — its output is taken from it.",
+    "C": "Synchros are AC devices.",
+    "D": "Moving load is the torque receiver's job, and only light loads."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Outputs an error voltage for a servo amplifier instead of moving a load"
+   },
+   {
+    "id": "B",
+    "text": "Has no rotor"
+   },
+   {
+    "id": "C",
+    "text": "Works on DC"
+   },
+   {
+    "id": "D",
+    "text": "Moves heavier loads"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "The control synchro is a transducer: its rotor voltage is the loop's error signal.",
+    "topic": "Synchro Systems: Components and Principles"
+   }
+  ],
+  "status": "draft",
+  "stem": "A control transformer differs from a torque receiver in that it:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Synchro Systems: Components and Principles",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.3",
+    "title": "Synchro Systems: Components and Principles"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Hunting is feedback misbehaving: corrections arrive too strong or too late, and the output oscillates.",
+   "whyOthersAreWrong": {
+    "A": "Total feedback loss causes runaway or stop, not rhythmic hunting.",
+    "C": "Open loops cannot hunt — they never correct.",
+    "D": "Low voltage weakens a servo; it does not create the classic oscillation."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "A complete loss of feedback"
+   },
+   {
+    "id": "B",
+    "text": "The loop's own corrections overshooting — excessive gain or lag"
+   },
+   {
+    "id": "C",
+    "text": "An open-loop configuration"
+   },
+   {
+    "id": "D",
+    "text": "Too little power supply voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Hunting is feedback misbehaving: corrections arrive too strong or too late, and the output oscillates.",
+    "topic": "Servo Defects: Hunting, Deadband and Their Consequences"
+   }
+  ],
+  "status": "draft",
+  "stem": "Hunting is caused by:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Servo Defects: Hunting, Deadband and Their Consequences",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.4",
+    "title": "Servo Defects: Hunting, Deadband and Their Consequences"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Friction, backlash or design create a zone of tolerated error.",
+   "whyOthersAreWrong": {
+    "A": "A deadband servo is powered and working — within its band.",
+    "B": "A cut feedback line causes runaway or gross error, not a tidy dead zone.",
+    "D": "Maximum speed is a drive condition, not deadband."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "The servo is switched off"
+   },
+   {
+    "id": "B",
+    "text": "The feedback line is cut"
+   },
+   {
+    "id": "C",
+    "text": "Small errors produce no response — the output rests slightly off the demand"
+   },
+   {
+    "id": "D",
+    "text": "The motor turns at maximum speed"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Friction, backlash or design create a zone of tolerated error.",
+    "topic": "Servo Defects: Hunting, Deadband and Their Consequences"
+   }
+  ],
+  "status": "draft",
+  "stem": "Deadband in a servo means:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Servo Defects: Hunting, Deadband and Their Consequences",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.4",
+    "title": "Servo Defects: Hunting, Deadband and Their Consequences"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Oscillation in a flight-control loop is a safety finding; more gain would worsen it.",
+   "whyOthersAreWrong": {
+    "A": "Settled holding is normal; hunting is a defect.",
+    "B": "In flight controls it is a structural/handling emergency, not comfort.",
+    "C": "Gain is usually the problem, not the cure."
+   }
+  },
+  "id": "FAM-EASA-M4-M08-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Normal behaviour for all servos"
+   },
+   {
+    "id": "B",
+    "text": "Only a comfort issue"
+   },
+   {
+    "id": "C",
+    "text": "Cured by increasing loop gain"
+   },
+   {
+    "id": "D",
+    "text": "A grounding defect — it wears the actuator and structure and disturbs control"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(a)",
+    "note": "Oscillation in a flight-control loop is a safety finding; more gain would worsen it.",
+    "topic": "Servo Defects: Hunting, Deadband and Their Consequences"
+   }
+  ],
+  "status": "draft",
+  "stem": "A hunting flight-control servo is:",
+  "tags": [
+   "B1:1",
+   "4.3(a)"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (a) — Principles",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Servo Defects: Hunting, Deadband and Their Consequences",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "EASA M4 - 4.3 Servomechanisms (a) — Principles"
+   },
+   {
+    "code": "8.4",
+    "title": "Servo Defects: Hunting, Deadband and Their Consequences"
+   }
+  ],
+  "version": 1
+ }
+]

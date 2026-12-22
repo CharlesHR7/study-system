@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Opposed secondaries subtract; at null they are equal and cancel, displacement unbalancing them proportionally.",
+   "whyOthersAreWrong": {
+    "B": "Maximum output occurs at full displacement, not at null.",
+    "C": "The output is a difference signal, not the excitation itself.",
+    "D": "The LVDT is an analogue device; digitising happens later."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "(Near) zero — the two secondary voltages cancel"
+   },
+   {
+    "id": "B",
+    "text": "Maximum positive"
+   },
+   {
+    "id": "C",
+    "text": "Equal to the excitation voltage"
+   },
+   {
+    "id": "D",
+    "text": "A digital code"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Opposed secondaries subtract; at null they are equal and cancel, displacement unbalancing them proportionally.",
+    "topic": "Position Transducers: Synchros, Resolvers, LVDT and RVDT"
+   }
+  ],
+  "status": "draft",
+  "stem": "In an LVDT, the output at the centred (null) position is:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Position Transducers: Synchros, Resolvers, LVDT and RVDT",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.1",
+    "title": "Position Transducers: Synchros, Resolvers, LVDT and RVDT"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Contactless construction means wear-free, absolute position feedback — vital in a critical loop.",
+   "whyOthersAreWrong": {
+    "A": "Cost is not their selling point; reliability is.",
+    "C": "They require AC excitation like their LVDT parent.",
+    "D": "They are analogue, not pulse-counting devices."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Are the cheapest possible sensor"
+   },
+   {
+    "id": "B",
+    "text": "Have no contacting parts to wear and give an absolute, proportional signal"
+   },
+   {
+    "id": "C",
+    "text": "Work without any excitation"
+   },
+   {
+    "id": "D",
+    "text": "Count pulses digitally"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Contactless construction means wear-free, absolute position feedback — vital in a critical loop.",
+    "topic": "Position Transducers: Synchros, Resolvers, LVDT and RVDT"
+   }
+  ],
+  "status": "draft",
+  "stem": "RVDTs are favoured as flight-control actuator feedback because they:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Position Transducers: Synchros, Resolvers, LVDT and RVDT",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.1",
+    "title": "Position Transducers: Synchros, Resolvers, LVDT and RVDT"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Inserted in the stator lines, it offsets the transmitted angle by its own rotor position.",
+   "whyOthersAreWrong": {
+    "A": "Conversion is a rectifier's work.",
+    "B": "Amplification belongs to the servo amplifier.",
+    "D": "The motor is the loop's muscle, a different component entirely."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Convert AC to DC"
+   },
+   {
+    "id": "B",
+    "text": "Amplify the error signal"
+   },
+   {
+    "id": "C",
+    "text": "Add or subtract an angle within a synchro transmission"
+   },
+   {
+    "id": "D",
+    "text": "Replace the servo motor"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Inserted in the stator lines, it offsets the transmitted angle by its own rotor position.",
+    "topic": "Position Transducers: Synchros, Resolvers, LVDT and RVDT"
+   }
+  ],
+  "status": "draft",
+  "stem": "A differential synchro is used to:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.1",
+  "tcTopicTitle": "Position Transducers: Synchros, Resolvers, LVDT and RVDT",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.1",
+    "title": "Position Transducers: Synchros, Resolvers, LVDT and RVDT"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Speed feedback brakes the loop as it nears the target — designed-in stability.",
+   "whyOthersAreWrong": {
+    "A": "Position comes from the position transducer (synchro, RVDT).",
+    "B": "It supplements the position feedback; it does not replace it.",
+    "C": "Its purpose is control quality, not top speed."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Measure the output's absolute position"
+   },
+   {
+    "id": "B",
+    "text": "Replace the position transducer"
+   },
+   {
+    "id": "C",
+    "text": "Increase the motor's top speed"
+   },
+   {
+    "id": "D",
+    "text": "Damp the approach to the demand, preventing overshoot and hunting"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Speed feedback brakes the loop as it nears the target — designed-in stability.",
+    "topic": "Tachogenerators and Servo Motors"
+   }
+  ],
+  "status": "draft",
+  "stem": "Rate (tachogenerator) feedback is used in a servo to:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "Tachogenerators and Servo Motors",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.2",
+    "title": "Tachogenerators and Servo Motors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Reversing the control phase's sense reverses the rotating field and the motor.",
+   "whyOthersAreWrong": {
+    "B": "Lead colours identify connections, not direction logic.",
+    "C": "Load affects torque demand, not direction.",
+    "D": "Frequency sets speed scale, not direction."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "The phase of the control-phase voltage relative to the reference phase"
+   },
+   {
+    "id": "B",
+    "text": "The colour of the motor leads"
+   },
+   {
+    "id": "C",
+    "text": "The load's weight"
+   },
+   {
+    "id": "D",
+    "text": "The supply frequency alone"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Reversing the control phase's sense reverses the rotating field and the motor.",
+    "topic": "Tachogenerators and Servo Motors"
+   }
+  ],
+  "status": "draft",
+  "stem": "In a two-phase AC servo motor, direction of rotation is decided by:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "Tachogenerators and Servo Motors",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.2",
+    "title": "Tachogenerators and Servo Motors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "A servo motor's life is obedience: constant correction duty, not steady running.",
+   "whyOthersAreWrong": {
+    "A": "That describes an ordinary industrial motor's duty.",
+    "C": "Power density matters, but response is the servo design driver.",
+    "D": "Noise is secondary to response in servo design."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Continuous running at fixed speed"
+   },
+   {
+    "id": "B",
+    "text": "Fast response — low inertia, rapid starting, stopping and reversing"
+   },
+   {
+    "id": "C",
+    "text": "Maximum power per kilogram in steady state"
+   },
+   {
+    "id": "D",
+    "text": "Silent operation"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "A servo motor's life is obedience: constant correction duty, not steady running.",
+    "topic": "Tachogenerators and Servo Motors"
+   }
+  ],
+  "status": "draft",
+  "stem": "Servo motors are designed above all for:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.2",
+  "tcTopicTitle": "Tachogenerators and Servo Motors",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.2",
+    "title": "Tachogenerators and Servo Motors"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Error phase (relative to the reference) reverses with the error's sign — direction information the drive obeys.",
+   "whyOthersAreWrong": {
+    "A": "Temperature is monitored by other means.",
+    "B": "A present error signal indicates a live supply.",
+    "D": "Weight influences torque, not the error's phase."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "The temperature of the motor"
+   },
+   {
+    "id": "B",
+    "text": "That the supply has failed"
+   },
+   {
+    "id": "C",
+    "text": "The direction in which the output must move"
+   },
+   {
+    "id": "D",
+    "text": "The load's weight"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Error phase (relative to the reference) reverses with the error's sign — direction information the drive obeys.",
+    "topic": "The Servo Loop Assembled: Error, Amplification and Drive"
+   }
+  ],
+  "status": "draft",
+  "stem": "The phase of an AC error signal tells the servo amplifier:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "The Servo Loop Assembled: Error, Amplification and Drive",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.3",
+    "title": "The Servo Loop Assembled: Error, Amplification and Drive"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Null is the resting state the whole loop exists to reach and hold.",
+   "whyOthersAreWrong": {
+    "A": "Maximum error occurs at the greatest mismatch.",
+    "B": "Reversal happens only as the output passes the demand.",
+    "C": "Nothing is stored; the loop is a continuous analogue balance."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "At maximum"
+   },
+   {
+    "id": "B",
+    "text": "Reversed"
+   },
+   {
+    "id": "C",
+    "text": "Stored for later"
+   },
+   {
+    "id": "D",
+    "text": "Zero — output equals demand, and drive ceases"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Null is the resting state the whole loop exists to reach and hold.",
+    "topic": "The Servo Loop Assembled: Error, Amplification and Drive"
+   }
+  ],
+  "status": "draft",
+  "stem": "At the loop's null, the error signal is:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "The Servo Loop Assembled: Error, Amplification and Drive",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.3",
+    "title": "The Servo Loop Assembled: Error, Amplification and Drive"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The four questions quarter the loop; parts-swapping asks none of them.",
+   "whyOthersAreWrong": {
+    "B": "Swapping parts is the undisciplined alternative this method replaces.",
+    "C": "Raising gain worsens stability and finds nothing.",
+    "D": "Open-loop running removes the very behaviour under test."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Check in order: error present, amplified, drive responding, follow-up reporting"
+   },
+   {
+    "id": "B",
+    "text": "Replace the amplifier, motor and transducer in turn"
+   },
+   {
+    "id": "C",
+    "text": "Increase the loop gain until it works"
+   },
+   {
+    "id": "D",
+    "text": "Disconnect the feedback and run the motor"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "The four questions quarter the loop; parts-swapping asks none of them.",
+    "topic": "The Servo Loop Assembled: Error, Amplification and Drive"
+   }
+  ],
+  "status": "draft",
+  "stem": "The systematic way to fault-find an assembled servo is to:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.3",
+  "tcTopicTitle": "The Servo Loop Assembled: Error, Amplification and Drive",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.3",
+    "title": "The Servo Loop Assembled: Error, Amplification and Drive"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Selection versus sensor, difference driving the mixing valve — the standard servo pattern.",
+   "whyOthersAreWrong": {
+    "A": "Fan speed may be separately controlled; it is not this loop's demand.",
+    "C": "Maximum output is a limit, not a demand.",
+    "D": "Outside temperature is a disturbance the loop corrects for, not its reference."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "The fan speed"
+   },
+   {
+    "id": "B",
+    "text": "The selected temperature, compared with the sensed duct temperature"
+   },
+   {
+    "id": "C",
+    "text": "The pack's maximum output"
+   },
+   {
+    "id": "D",
+    "text": "The outside air temperature"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Selection versus sensor, difference driving the mixing valve — the standard servo pattern.",
+    "topic": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls"
+   }
+  ],
+  "status": "draft",
+  "stem": "In an air-conditioning temperature control, the servo loop's demand is:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.4",
+    "title": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Loop within loop: the outer loop's output is the inner loop's demand.",
+   "whyOthersAreWrong": {
+    "A": "Motors in parallel are a drive arrangement, not nested loops.",
+    "B": "Redundancy is duplication, not nesting.",
+    "D": "The loops have different variables and demands."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Two motors on one shaft"
+   },
+   {
+    "id": "B",
+    "text": "A spare amplifier in parallel"
+   },
+   {
+    "id": "C",
+    "text": "An inner loop holds actuator position while an outer loop commands it to hold the flight path"
+   },
+   {
+    "id": "D",
+    "text": "The same loop drawn twice"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Loop within loop: the outer loop's output is the inner loop's demand.",
+    "topic": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls"
+   }
+  ],
+  "status": "draft",
+  "stem": "Nested loops in fly-by-wire mean:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.4",
+    "title": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Demand–measurement–comparison–drive–follow-up is the universal servo anatomy.",
+   "whyOthersAreWrong": {
+    "A": "Provenance questions do not explain operation.",
+    "B": "Electrical quantities are measurements, not the loop's structure.",
+    "C": "Terminal lists describe a component, not a system."
+   }
+  },
+  "id": "FAM-EASA-M4-M09-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Who made it, when, at what cost, in what colour, with what manual"
+   },
+   {
+    "id": "B",
+    "text": "Voltage, current, resistance, power, energy"
+   },
+   {
+    "id": "C",
+    "text": "Input, output, ground, supply, case"
+   },
+   {
+    "id": "D",
+    "text": "What is demanded, measured, where compared, what drives, what follows up"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.3(b)",
+    "note": "Demand–measurement–comparison–drive–follow-up is the universal servo anatomy.",
+    "topic": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls"
+   }
+  ],
+  "status": "draft",
+  "stem": "The five servo questions that unlock an unfamiliar system are:",
+  "tags": [
+   "B2:2",
+   "4.3(b)"
+  ],
+  "tcSectionCode": "09",
+  "tcSectionTitle": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use",
+  "tcTopicCode": "9.4",
+  "tcTopicTitle": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls",
+  "topicPath": [
+   {
+    "code": "09",
+    "title": "EASA M4 - 4.3 Servomechanisms (b) — Construction, Operation and Use"
+   },
+   {
+    "code": "9.4",
+    "title": "Servomechanisms in Use: Autopilot, Air Conditioning and Flight Controls"
+   }
+  ],
+  "version": 1
+ }
+]

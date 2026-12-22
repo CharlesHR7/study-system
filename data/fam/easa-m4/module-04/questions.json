@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Amplifying operation needs emission at the first junction and collection by the reverse-biased second junction's field.",
+   "whyOthersAreWrong": {
+    "B": "Both forward is saturation territory, not linear operation.",
+    "C": "Both reverse is cut-off.",
+    "D": "That biasing describes no amplifying state."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Base-emitter forward, base-collector reverse"
+   },
+   {
+    "id": "B",
+    "text": "Both forward"
+   },
+   {
+    "id": "C",
+    "text": "Both reverse"
+   },
+   {
+    "id": "D",
+    "text": "Base-emitter reverse, base-collector forward"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Amplifying operation needs emission at the first junction and collection by the reverse-biased second junction's field.",
+    "topic": "PNP and NPN: Construction and Operation"
+   }
+  ],
+  "status": "draft",
+  "stem": "In an operating NPN transistor, the junctions are biased:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "PNP and NPN: Construction and Operation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.1",
+    "title": "PNP and NPN: Construction and Operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The thin base lets almost all emitted carriers reach the collector; IE = IC + IB with IB small.",
+   "whyOthersAreWrong": {
+    "A": "Half the carriers are not lost in the base of a working transistor.",
+    "C": "1 percent is closer to the base current's share.",
+    "D": "Exactly 100 percent would leave no base current at all."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "About 50 percent"
+   },
+   {
+    "id": "B",
+    "text": "About 99 percent — base current is the small remainder"
+   },
+   {
+    "id": "C",
+    "text": "About 1 percent"
+   },
+   {
+    "id": "D",
+    "text": "Exactly 100 percent"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "The thin base lets almost all emitted carriers reach the collector; IE = IC + IB with IB small.",
+    "topic": "PNP and NPN: Construction and Operation"
+   }
+  ],
+  "status": "draft",
+  "stem": "Collector current is typically what fraction of emitter current?",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "PNP and NPN: Construction and Operation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.1",
+    "title": "PNP and NPN: Construction and Operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "The transistor is two junctions back to back at the base; that is exactly what the meter should find.",
+   "whyOthersAreWrong": {
+    "A": "Shorts everywhere mean a destroyed device.",
+    "B": "Junction behaviour is diode-like, not resistive.",
+    "D": "The meter test reveals junctions, not a capacitor."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "A short circuit between all three terminals"
+   },
+   {
+    "id": "B",
+    "text": "Two resistors of equal value"
+   },
+   {
+    "id": "C",
+    "text": "Two junctions sharing the base, each conducting one way only, with collector-emitter open both ways"
+   },
+   {
+    "id": "D",
+    "text": "A capacitor between base and collector"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "The transistor is two junctions back to back at the base; that is exactly what the meter should find.",
+    "topic": "PNP and NPN: Construction and Operation"
+   }
+  ],
+  "status": "draft",
+  "stem": "On a diode-range test, a good bipolar transistor behaves as:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.1",
+  "tcTopicTitle": "PNP and NPN: Construction and Operation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.1",
+    "title": "PNP and NPN: Construction and Operation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Bias parks the device mid-characteristic so signals can swing both ways without clipping.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is what the biased stage then does; bias itself is the DC setting.",
+    "B": "Bias is precisely the DC condition of the stage.",
+    "C": "Surge protection belongs to devices like varistors."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Amplify the input signal"
+   },
+   {
+    "id": "B",
+    "text": "Remove all DC from the circuit"
+   },
+   {
+    "id": "C",
+    "text": "Protect the supply from surges"
+   },
+   {
+    "id": "D",
+    "text": "Set the transistor's steady working point in the active region"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Bias parks the device mid-characteristic so signals can swing both ways without clipping.",
+    "topic": "Working Points: Bias, Decoupling, Feedback and Stabilisation"
+   }
+  ],
+  "status": "draft",
+  "stem": "The purpose of bias is to:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Working Points: Bias, Decoupling, Feedback and Stabilisation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.2",
+    "title": "Working Points: Bias, Decoupling, Feedback and Stabilisation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "It is DC negative feedback: the output (emitter voltage) opposes the change that produced it.",
+   "whyOthersAreWrong": {
+    "B": "Heat absorption alone would not correct the working point.",
+    "C": "The supply stays fixed; the correction is internal.",
+    "D": "Base current is reduced via the falling base-emitter voltage, not shorted."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Emitter voltage rises, base-emitter voltage falls, and the transistor throttles back"
+   },
+   {
+    "id": "B",
+    "text": "The resistor absorbs the extra current as heat only"
+   },
+   {
+    "id": "C",
+    "text": "The supply voltage automatically increases"
+   },
+   {
+    "id": "D",
+    "text": "The base current is shorted to earth"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "It is DC negative feedback: the output (emitter voltage) opposes the change that produced it.",
+    "topic": "Working Points: Bias, Decoupling, Feedback and Stabilisation"
+   }
+  ],
+  "status": "draft",
+  "stem": "If collector current rises due to heating, an emitter resistor stabilises the stage because:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Working Points: Bias, Decoupling, Feedback and Stabilisation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.2",
+    "title": "Working Points: Bias, Decoupling, Feedback and Stabilisation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Without the bypass, the signal sees the emitter resistor's feedback and stage gain falls — DC conditions stay correct.",
+   "whyOthersAreWrong": {
+    "A": "DC bias is unaffected by the bypass capacitor.",
+    "C": "A capacitor failure does not short the transistor.",
+    "D": "The supply is unchanged; only AC behaviour alters."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Total loss of DC bias"
+   },
+   {
+    "id": "B",
+    "text": "Loss of gain, because AC negative feedback returns"
+   },
+   {
+    "id": "C",
+    "text": "A shorted transistor"
+   },
+   {
+    "id": "D",
+    "text": "Increased supply voltage"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Without the bypass, the signal sees the emitter resistor's feedback and stage gain falls — DC conditions stay correct.",
+    "topic": "Working Points: Bias, Decoupling, Feedback and Stabilisation"
+   }
+  ],
+  "status": "draft",
+  "stem": "A failed (open or dried-out) bypass capacitor across the emitter resistor typically causes:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.2",
+  "tcTopicTitle": "Working Points: Bias, Decoupling, Feedback and Stabilisation",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.2",
+    "title": "Working Points: Bias, Decoupling, Feedback and Stabilisation"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Class A trades efficiency for fidelity: the device never switches off.",
+   "whyOthersAreWrong": {
+    "A": "Half-cycle conduction is Class B.",
+    "B": "Short pulses are Class C.",
+    "D": "Class A draws current continuously — that is its inefficiency."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Conduction for exactly half the cycle"
+   },
+   {
+    "id": "B",
+    "text": "Conduction in short pulses only"
+   },
+   {
+    "id": "C",
+    "text": "Conduction for the whole cycle and relatively poor efficiency"
+   },
+   {
+    "id": "D",
+    "text": "Zero current at all times"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Class A trades efficiency for fidelity: the device never switches off.",
+    "topic": "Amplifiers: Classes, Coupling and Multistage Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "Class A operation is characterised by:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Amplifiers: Classes, Coupling and Multistage Circuits",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.3",
+    "title": "Amplifiers: Classes, Coupling and Multistage Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "A transformer transfers signal while transforming impedance — e.g. matching a low-impedance load to a transistor stage.",
+   "whyOthersAreWrong": {
+    "A": "Transformers pass AC signals; they block only DC.",
+    "B": "Bias is still required on each side.",
+    "C": "Tuned (LC) coupling is the frequency-selective choice."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Block all signals"
+   },
+   {
+    "id": "B",
+    "text": "Remove the need for bias"
+   },
+   {
+    "id": "C",
+    "text": "Tune the circuit to one frequency only"
+   },
+   {
+    "id": "D",
+    "text": "Match impedances between stages"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "A transformer transfers signal while transforming impedance — e.g. matching a low-impedance load to a transistor stage.",
+    "topic": "Amplifiers: Classes, Coupling and Multistage Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "Transformer coupling between stages is chosen mainly to:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Amplifiers: Classes, Coupling and Multistage Circuits",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.3",
+    "title": "Amplifiers: Classes, Coupling and Multistage Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Common-mode rejection is the differential pair's defining virtue — interference common to both inputs cancels.",
+   "whyOthersAreWrong": {
+    "B": "Its band is a design matter, not a 1 MHz rule.",
+    "C": "Summing is a different op-amp connection.",
+    "D": "It is a signal amplifier, the op-amp's input stage."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "The difference between its two inputs, rejecting what is common to both"
+   },
+   {
+    "id": "B",
+    "text": "Only signals above 1 MHz"
+   },
+   {
+    "id": "C",
+    "text": "The sum of its inputs, always"
+   },
+   {
+    "id": "D",
+    "text": "Nothing — it is a power supply circuit"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Common-mode rejection is the differential pair's defining virtue — interference common to both inputs cancels.",
+    "topic": "Amplifiers: Classes, Coupling and Multistage Circuits"
+   }
+  ],
+  "status": "draft",
+  "stem": "A differential amplifier amplifies:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.3",
+  "tcTopicTitle": "Amplifiers: Classes, Coupling and Multistage Circuits",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.3",
+    "title": "Amplifiers: Classes, Coupling and Multistage Circuits"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Astable means never stable — it switches back and forth unaided, the classic clock/flash circuit.",
+   "whyOthersAreWrong": {
+    "A": "One timed pulse per trigger is the monostable.",
+    "C": "Sine waves come from sinusoidal (tuned or RC) oscillators.",
+    "D": "A steady level is no oscillation at all."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "One pulse per trigger, then rest"
+   },
+   {
+    "id": "B",
+    "text": "A continuous square wave, having no stable state"
+   },
+   {
+    "id": "C",
+    "text": "A pure sine wave"
+   },
+   {
+    "id": "D",
+    "text": "A steady DC level"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Astable means never stable — it switches back and forth unaided, the classic clock/flash circuit.",
+    "topic": "Oscillators, Multivibrators and Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "An astable multivibrator produces:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Oscillators, Multivibrators and Filters",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.4",
+    "title": "Oscillators, Multivibrators and Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Two stable states, set and reset on command, store exactly one binary digit.",
+   "whyOthersAreWrong": {
+    "A": "Amplification is a linear-stage function.",
+    "B": "Regulation belongs to regulator circuits and Zeners.",
+    "D": "Tuning uses variable capacitance/inductance, not flip-flops."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "Audio power amplification"
+   },
+   {
+    "id": "B",
+    "text": "Voltage regulation"
+   },
+   {
+    "id": "C",
+    "text": "Digital memory — one bit per circuit"
+   },
+   {
+    "id": "D",
+    "text": "Antenna tuning"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Two stable states, set and reset on command, store exactly one binary digit.",
+    "topic": "Oscillators, Multivibrators and Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "A bistable multivibrator (flip-flop) is the basis of:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Oscillators, Multivibrators and Filters",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.4",
+    "title": "Oscillators, Multivibrators and Filters"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-EASA-M4",
+  "explanation": {
+   "correct": "Band-stop (notch) is the mirror of band-pass: the band is removed, the remainder passes.",
+   "whyOthersAreWrong": {
+    "A": "That is the low-pass response.",
+    "B": "That is the high-pass response.",
+    "C": "That is the band-pass response — the opposite."
+   }
+  },
+  "id": "FAM-EASA-M4-M04-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Passes only frequencies below its cut-off"
+   },
+   {
+    "id": "B",
+    "text": "Passes only frequencies above its cut-off"
+   },
+   {
+    "id": "C",
+    "text": "Passes a chosen band and rejects the rest"
+   },
+   {
+    "id": "D",
+    "text": "Rejects a chosen band of frequencies and passes the rest"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Appendix I — Module 4: Electronic Fundamentals",
+    "doc": "Regulation (EU) No 1321/2014 — Part-66",
+    "locator": "Appendix I — Module 4, sub-module 4.1.2(b)",
+    "note": "Band-stop (notch) is the mirror of band-pass: the band is removed, the remainder passes.",
+    "topic": "Oscillators, Multivibrators and Filters"
+   }
+  ],
+  "status": "draft",
+  "stem": "A band-stop filter:",
+  "tags": [
+   "B2:2",
+   "4.1.2(b)"
+  ],
+  "tcSectionCode": "04",
+  "tcSectionTitle": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation",
+  "tcTopicCode": "4.4",
+  "tcTopicTitle": "Oscillators, Multivibrators and Filters",
+  "topicPath": [
+   {
+    "code": "04",
+    "title": "EASA M4 - 4.1.2 Transistors (b) — Construction and Operation"
+   },
+   {
+    "code": "4.4",
+    "title": "Oscillators, Multivibrators and Filters"
+   }
+  ],
+  "version": 1
+ }
+]
