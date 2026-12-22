@@ -204,10 +204,8 @@ export const ROUTES = {
   s: '/app/s',
   balloons: '/app/balloons',
 
-  // Hubs
-  mHub: '/app/m/hub',
-  eHub: '/app/e/hub',
-  sHub: '/app/s/hub',
+  // Hubs — os choosers /app/{m,e,s}/hub foram aposentados (21/dez/2026);
+  // o middleware redireciona-os (308) para a home do espaço em #subjects.
   balloonsHub: '/app/balloons/hub',
 
   // Logbooks

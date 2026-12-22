@@ -82,17 +82,6 @@ export default async function EMenuPage() {
           { moduleId: 'rating-avionics', href: ROUTES.eRatingAvionics },
         ],
         regsFrom: 'e',
-        hub: {
-          href: ROUTES.eHub,
-          title: 'E Hub (Module chooser)',
-          description: 'Choose between Standard Practices and Avionics Systems.',
-          bullets: [
-            'Standard Practices – Avionics',
-            'E Rating – Avionics Systems & Theory',
-            'Flashcards, Practice, and Test mode',
-          ],
-          cta: 'Open E Hub',
-        },
       }}
     />
   );

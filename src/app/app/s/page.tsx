@@ -82,17 +82,6 @@ export default async function SMenuPage() {
           { moduleId: 'rating-structures', href: ROUTES.sRatingStructures },
         ],
         regsFrom: 's',
-        hub: {
-          href: ROUTES.sHub,
-          title: 'S Hub (Module chooser)',
-          description: 'TC-like navigation: Standard Practices, S Rating, Logbook.',
-          bullets: [
-            'Choose Standard Practices or S Rating',
-            'Open modules instantly when unlocked',
-            'Use Unlock flow from Student Area',
-          ],
-          cta: 'Open S Hub',
-        },
       }}
     />
   );

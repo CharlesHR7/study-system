@@ -186,6 +186,21 @@ export async function middleware(req: NextRequest) {
     }
   }
 
+  // 🔀 Choosers antigos aposentados (observação do dono, 21/dez/2026):
+  // /app/m/hub, /app/e/hub e /app/s/hub eram as páginas de escolha de
+  // módulo do estilo antigo. A escolha de módulo vive hoje no separador
+  // Matérias da home do espaço (cartões com arte e estado visual), por
+  // isso os URLs antigos caem, em 308 com a query preservada, na home
+  // do espaço já aberta nesse separador (#subjects). Corre ANTES da
+  // porta de autenticação, como os redirects acima.
+  const legacyHub = pathname.match(/^\/app\/([mes])\/hub$/);
+  if (legacyHub) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/app/${legacyHub[1]}`;
+    url.hash = 'subjects';
+    return NextResponse.redirect(url, 308);
+  }
+
   // Segment match, not prefix: '/apple-icon.png' must stay public.
   const isPrivate =
     pathname === '/app' || pathname.startsWith('/app/') ||

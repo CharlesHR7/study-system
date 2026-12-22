@@ -26,7 +26,6 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { BookOpen } from 'lucide-react';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
@@ -57,8 +56,6 @@ export type LicenceSpaceConfig = {
   subjects: { moduleId: string; href: string }[];
   /** Origem do REGS transversal: 'e' | 's' (porta ?from=). */
   regsFrom: string;
-  /** Cartão do Hub — destino e textos das páginas antigas. */
-  hub: { href: string; title: string; description: string; bullets: string[]; cta: string };
 };
 
 type Tab = 'overview' | 'subjects' | 'practice' | 'tests' | 'progress';
@@ -207,30 +204,6 @@ export default function LicenceSpaceHome({
               })}
             </ul>
           </section>
-
-          {/* HUB — o cartão das páginas antigas (destino único: o
-              chooser do mundo, com módulos e logbook). */}
-          <Link href={config.hub.href} className="block">
-            <div className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm transition hover:bg-[#f7f8fa]">
-              <div className="flex items-center gap-2 font-display text-base font-extrabold text-[#0d213f]">
-                <span className="flex h-8 w-8 items-center justify-center rounded-2xl border border-[#d7dee8] bg-[#f7f8fa]">
-                  <BookOpen className="h-4 w-4 text-[#0d213f]" />
-                </span>
-                {config.hub.title}
-              </div>
-              <p className="mt-2 text-sm text-[#475569]">{config.hub.description}</p>
-              <ul className="mt-2 list-disc space-y-1 pl-4 text-xs text-[#475569]">
-                {config.hub.bullets.map((b) => (
-                  <li key={b}>{b}</li>
-                ))}
-              </ul>
-              {/* Rótulo visual apenas — o cartão inteiro é o Link
-                  (um controlo por destino). */}
-              <div className="mt-4 rounded-xl border border-[#d7dee8] bg-[#f7f8fa] py-2 text-center text-sm text-[#0d213f]">
-                {config.hub.cta}
-              </div>
-            </div>
-          </Link>
 
           {/* Acesso: desbloqueio/estado + cartão do espaço. */}
           <UnlockCard productId={config.productId} />

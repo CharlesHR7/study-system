@@ -30,9 +30,6 @@ type AppShellHeaderProps = {
  * back link — exactly one heading and one back control per page.
  */
 const HIDE_TITLE_PATHS = new Set([
-  '/app/m/hub',
-  '/app/e/hub',
-  '/app/s/hub',
   '/app/balloons', // balloons hub redirects here
   '/app/fam',
 ]);
