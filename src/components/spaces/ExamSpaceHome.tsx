@@ -77,6 +77,7 @@ export default function ExamSpaceHome({
   sessions,
   intro,
   note,
+  courseSlot,
   subjectsNote,
 }: {
   space: UserSpace;
@@ -88,6 +89,7 @@ export default function ExamSpaceHome({
   sessions: ExamSpaceSession[];
   intro: React.ReactNode;
   note: React.ReactNode;
+  courseSlot?: React.ReactNode;
   subjectsNote?: React.ReactNode;
 }) {
   const { t, lang } = useLang();
@@ -183,6 +185,9 @@ export default function ExamSpaceHome({
           <section className="rounded-[26px] border border-[#d7dee8] bg-white p-5 shadow-sm">
             <div className="text-sm leading-relaxed text-[#334155]">{intro}</div>
           </section>
+
+          {/* Cartão do curso desenhado da prova (quando existe). */}
+          {courseSlot}
 
           {/* RESUMO CURTO DO ESPAÇO — o módulo e o tamanho do
               baralho, em texto (a entrada vive no separador Matéria). */}

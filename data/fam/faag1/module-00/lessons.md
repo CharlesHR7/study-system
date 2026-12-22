@@ -1,0 +1,62 @@
+# FAA One · FAA General (AMG) — Module 0: Welcome: The FAA General Examination
+*Module 0 of the FAA General course. This module covers its ground in four lessons, in the house pattern: each lesson ends with an On the ramp paragraph and its Key terms, the last lesson carries the Certificate bridge, and the module closes with its glossary. The writing is original Hangar 101 teaching, organized on the FAA Airman Certification Standards (FAA-S-ACS-1) area Welcome and written from the FAA Aviation Maintenance Technician Handbook — General (FAA-H-8083-30B); it is not approved training and it never replaces approved data.*
+
+---
+
+## Lesson 0.1 — Why General Comes First
+The General examination is the common foundation of the FAA mechanic certificate: every applicant for the airframe or powerplant rating writes it, because regulations, physics, materials and electricity underlie both ratings.
+The first idea to fix is **Mechanic certificate**: the FAA certificate, issued under 14 CFR Part 65, that authorizes its holder to perform and approve aircraft maintenance within the privileges of the ratings held. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **Airman Certification Standards (ACS)**: the FAA standards document (FAA-S-ACS-1) that defines the knowledge, risk management and skill standards for the mechanic certificate. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **General examination (AMG)**: the FAA written knowledge test on the General subjects — regulations, physics, mathematics, drawings, weight and balance, materials, corrosion, ground operations, inspection and basic electricity — 60 questions in 2.0 hours, pass mark 70 percent. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** walk the hangar and count how much of the work is General before it is airframe or powerplant: the paperwork, the torque wrench, the scale, the multimeter — the foundation is everywhere.
+**Key terms:** *Mechanic certificate* — the FAA certificate, issued under 14 CFR Part 65, that authorizes its holder to perform and approve aircraft maintenance within the privileges of the ratings held. *Airman Certification Standards (ACS)* — the FAA standards document (FAA-S-ACS-1) that defines the knowledge, risk management and skill standards for the mechanic certificate. *General examination (AMG)* — the FAA written knowledge test on the General subjects — regulations, physics, mathematics, drawings, weight and balance, materials, corrosion, ground operations, inspection and basic electricity — 60 questions in 2.0 hours, pass mark 70 percent. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+---
+
+## Lesson 0.2 — Sources and Limits: What This Course Is Built On
+This course is organized on the FAA Airman Certification Standards for mechanics (FAA-S-ACS-1) and written from the official FAA handbook for the General subjects, the Aviation Maintenance Technician Handbook — General (FAA-H-8083-30B).
+The first idea to fix is **FAA-S-ACS-1**: the Airman Certification Standards for the mechanic certificate: the document that fixes the General subject areas and the elements the examination may test. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **FAA-H-8083-30B**: the FAA Aviation Maintenance Technician Handbook — General: the official study reference for the General subjects. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Approved data**: data approved for a specific aircraft type — manuals, service instructions and engineering data — on which maintenance must be performed and approved for return to service. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** keep the hierarchy in front of you from day one: the course teaches, the ACS fixes the examination, and approved data governs the work.
+**Key terms:** *FAA-S-ACS-1* — the Airman Certification Standards for the mechanic certificate: the document that fixes the General subject areas and the elements the examination may test. *FAA-H-8083-30B* — the FAA Aviation Maintenance Technician Handbook — General: the official study reference for the General subjects. *Approved data* — data approved for a specific aircraft type — manuals, service instructions and engineering data — on which maintenance must be performed and approved for return to service. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+---
+
+## Lesson 0.3 — How This Course Works: Lessons, Quick Tests and the FAA Bank
+The course follows the house pattern: designed lessons first, three course questions at the end of each lesson, and — kept in a separate box — the FAA General question bank that rehearses the real examination.
+The first idea to fix is **Quick test**: the three course questions attached to each lesson, checking comprehension of that lesson only. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **FAA General bank**: the house's separate exam-style practice set for the AMG written examination, untouched by this course. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Certificate bridge**: the closing paragraph of each module's last lesson, tying the module to the certificate and its examination. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** study the way you would troubleshoot: from the finding back to the data, never guessing forward — read first, test second, bank third.
+**Key terms:** *Quick test* — the three course questions attached to each lesson, checking comprehension of that lesson only. *FAA General bank* — the house's separate exam-style practice set for the AMG written examination, untouched by this course. *Certificate bridge* — the closing paragraph of each module's last lesson, tying the module to the certificate and its examination. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+---
+
+## Lesson 0.4 — The Examination Ahead: AMG in the Testing Room
+The AMG knowledge test is taken at an FAA-authorized testing center: 60 multiple-choice questions, 2.0 hours allowed, and a pass mark of 70 percent. The result is reported on an Airman Knowledge Test Report, which the practical examiner will review.
+The first idea to fix is **Airman Knowledge Test Report (AKTR)**: the official report of a written examination result, listing the ACS codes of the questions answered incorrectly. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **Testing center**: an FAA-authorized facility where airman knowledge tests are administered under secure conditions. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Pass mark (AMG)**: 70 percent: the minimum score to pass an FAA mechanic knowledge test. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** read the ACS the way you read a task card's reference block: it tells you what the job actually covers before you start.
+**Key terms:** *Airman Knowledge Test Report (AKTR)* — the official report of a written examination result, listing the ACS codes of the questions answered incorrectly. *Testing center* — an FAA-authorized facility where airman knowledge tests are administered under secure conditions. *Pass mark (AMG)* — 70 percent: the minimum score to pass an FAA mechanic knowledge test. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+**Certificate bridge:** this module belongs to the **General (AMG)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **60 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+---
+
+## Module 0 Glossary
+
+| Term | Meaning |
+|---|---|
+| Mechanic certificate | The FAA certificate, issued under 14 CFR Part 65, that authorizes its holder to perform and approve aircraft maintenance within the privileges of the ratings held |
+| Airman Certification Standards (ACS) | The FAA standards document (FAA-S-ACS-1) that defines the knowledge, risk management and skill standards for the mechanic certificate |
+| General examination (AMG) | The FAA written knowledge test on the General subjects — regulations, physics, mathematics, drawings, weight and balance, materials, corrosion, ground operations, inspection and basic electricity — 60 questions in 2.0 hours, pass mark 70 percent |
+| FAA-S-ACS-1 | The Airman Certification Standards for the mechanic certificate: the document that fixes the General subject areas and the elements the examination may test |
+| FAA-H-8083-30B | The FAA Aviation Maintenance Technician Handbook — General: the official study reference for the General subjects |
+| Approved data | Data approved for a specific aircraft type — manuals, service instructions and engineering data — on which maintenance must be performed and approved for return to service |
+| Quick test | The three course questions attached to each lesson, checking comprehension of that lesson only |
+| FAA General bank | The house's separate exam-style practice set for the AMG written examination, untouched by this course |
+| Certificate bridge | The closing paragraph of each module's last lesson, tying the module to the certificate and its examination |
+| Airman Knowledge Test Report (AKTR) | The official report of a written examination result, listing the ACS codes of the questions answered incorrectly |
+| Testing center | An FAA-authorized facility where airman knowledge tests are administered under secure conditions |
+| Pass mark (AMG) | 70 percent: the minimum score to pass an FAA mechanic knowledge test |

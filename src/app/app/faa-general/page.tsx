@@ -1,6 +1,7 @@
 import { redirect } from 'next/navigation';
 
 import ExamSpaceHome from '@/components/spaces/ExamSpaceHome';
+import Faag1CourseCard from '@/components/spaces/Faag1CourseCard';
 import { FaaExamNote } from '@/components/spaces/ExamNotes';
 import { getExamSpace, getExamWorldData } from '@/lib/examSpaceServer';
 import { getHubUser } from '@/lib/hub/server';
@@ -56,6 +57,7 @@ export default async function FaaGeneralSpacePage() {
         </p>
       }
       note={<FaaExamNote realQuestions={60} />}
+      courseSlot={<Faag1CourseCard licenceId="faa-general" />}
     />
   );
 }

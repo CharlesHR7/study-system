@@ -29,6 +29,7 @@ import bal1Meta from '../../../data/fam/bal1/metadata.json';
 import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
 import tcm1Meta from '../../../data/fam/tcm1/metadata.json';
+import faag1Meta from '../../../data/fam/faag1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -291,6 +292,15 @@ export const FAM_COURSES: FamCourse[] = [
   // Practices (§2.0), como na S, NÃO no mapeamento da M — e AV.
   // O banco E (exame TC) NÃO é tocado — examCode próprio (FAM-TCE1).
   toCourse('tce1', tce1Meta),
+  // FAA General — The AMG Course (faag1, 22/dez/2026): curso de
+  // LICENÇA sobre este motor (category 'licence'). Produto = o passe
+  // da prova 'faa-general': quem tem o passe AMG tem o curso
+  // (accessProducts ['faa-general']) — não se vende avulso. 11
+  // módulos, 44 lições, 132 perguntas, espinha no ACS do AMT
+  // (FAA-S-ACS-1) e no handbook oficial FAA-H-8083-30B. O banco FAA
+  // General (data/faa-general) NÃO é tocado — examCode próprio
+  // (FAM-FAAG1). Páginas desenhadas como o HF1/tcm1.
+  toCourse('faag1', faag1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do

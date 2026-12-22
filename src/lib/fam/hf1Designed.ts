@@ -32,6 +32,7 @@ import { BAL1_MEDIA } from './bal1Media';
 import { REG1_MEDIA } from './reg1Media';
 import { STR1_MEDIA } from './str1Media';
 import { TCM1_MEDIA } from './tcm1Media';
+import { FAAG1_MEDIA } from './faag1Media';
 import { TCE1_MEDIA } from './tce1Media';
 import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
@@ -229,6 +230,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'reg1') return loadDesignedModule('reg1', moduleNum, REG1_MEDIA);
   if (courseSlug === 'str1') return loadDesignedModule('str1', moduleNum, STR1_MEDIA);
   if (courseSlug === 'tcm1') return loadDesignedModule('tcm1', moduleNum, TCM1_MEDIA);
+  if (courseSlug === 'faag1') return loadDesignedModule('faag1', moduleNum, FAAG1_MEDIA);
   if (courseSlug === 'tce1') return loadDesignedModule('tce1', moduleNum, TCE1_MEDIA);
   if (courseSlug === 'dgr1') return loadDesignedModule('dgr1', moduleNum, DGR1_MEDIA);
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);
