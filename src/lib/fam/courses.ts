@@ -38,6 +38,7 @@ import easaM2Meta from '../../../data/fam/easa-m2/metadata.json';
 import easaM3Meta from '../../../data/fam/easa-m3/metadata.json';
 import easaM4Meta from '../../../data/fam/easa-m4/metadata.json';
 import easaM5Meta from '../../../data/fam/easa-m5/metadata.json';
+import easaM8Meta from '../../../data/fam/easa-m8/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -447,6 +448,24 @@ export const FAM_COURSES: FamCourse[] = [
   // Páginas desenhadas como o HF1/Balões/REGS/M10/M9/M7/M6/M11/
   // M1/M2/M3/M4.
   toCourse('easa-m5', easaM5Meta),
+  // EASA Module 8 — Basic Aerodynamics (21/dez/2026, ordem do
+  // dono: "Pode fazer até finalizar todos" — cadeia de fecho
+  // EASA): o UNDÉCIMO curso escrito pela casa para a EASA One,
+  // sobre este motor (category 'licence'). 6 módulos, 24 lições,
+  // 72 perguntas, espinha no syllabus ACTUAL do Appendix I ao
+  // Part-66 — sub-módulos 8.1–8.5 na redacção do Regulamento
+  // (UE) 2023/989 (o Regulamento (UE) 2025/111 não tocou no
+  // Módulo 8) — escrito das fontes oficiais (EUR-Lex, Easy
+  // Access Rules/AMC1) e do conhecimento de domínio público
+  // (FAA-H-8083-25/31), e confrontado em cobertura com o mapa
+  // do notebook EASA (auditoria/cobertura-easa-m8-2026-12-21.md).
+  // O banco EASA-M8 (exame) NÃO é tocado — as perguntas do
+  // curso têm examCode próprio (FAM-EASA-M8). Acesso: incluído
+  // nos passes das QUATRO trilhas (accessProducts:
+  // easa-a/b1/b2/b3) — o Módulo 8 existe nas quatro trilhas;
+  // não se vende avulso. Páginas desenhadas como o HF1/Balões/
+  // REGS/M10/M9/M7/M6/M11/M1/M2/M3/M4/M5.
+  toCourse('easa-m8', easaM8Meta),
 ];
 
 /**

@@ -61,7 +61,11 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   // de técnicas digitais. O prefixo '/app/fam/easa-m5'
   // não colide com nenhum outro slug (não existe easa-m50+).
   const easaM5 = pathname?.startsWith('/app/fam/easa-m5') ?? false;
-  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6 || easaM11 || easaM1 || easaM2 || easaM3 || easaM4 || easaM5;
+  // Curso EASA M8 (21/dez/2026): mesma casca EASA, aviso próprio
+  // de aerodinâmica básica. Guarda por IGUALDADE EXACTA de slug
+  // (padrão actual dos avisos NotCert).
+  const easaM8 = (pathname === '/app/fam/easa-m8' || (pathname?.startsWith('/app/fam/easa-m8/') ?? false));
+  const easaCourse = easaM10 || easaM9 || easaM7 || easaM6 || easaM11 || easaM1 || easaM2 || easaM3 || easaM4 || easaM5 || easaM8;
   return (
     <AppShell
       title={training ? t('trChip') : easaCourse ? 'EASA One' : licence ? 'AME One' : 'FAM One'}
@@ -97,6 +101,8 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
                   ? t('easaM4NotCertShort')
                 : easaM5
                   ? t('easaM5NotCertShort')
+                : easaM8
+                  ? t('easaM8NotCertShort')
                 : licence
                   ? t('lcNotCertShort')
                   : t('fmNotCertShort')}

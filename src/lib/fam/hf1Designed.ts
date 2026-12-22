@@ -47,6 +47,7 @@ import { EASA_M2_MEDIA } from './easaM2Media';
 import { EASA_M3_MEDIA } from './easaM3Media';
 import { EASA_M4_MEDIA } from './easaM4Media';
 import { EASA_M5_MEDIA } from './easaM5Media';
+import { EASA_M8_MEDIA } from './easaM8Media';
 
 function slugify(text: string): string {
   return text
@@ -235,6 +236,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'easa-m3') return loadDesignedModule('easa-m3', moduleNum, EASA_M3_MEDIA);
   if (courseSlug === 'easa-m4') return loadDesignedModule('easa-m4', moduleNum, EASA_M4_MEDIA);
   if (courseSlug === 'easa-m5') return loadDesignedModule('easa-m5', moduleNum, EASA_M5_MEDIA);
+  if (courseSlug === 'easa-m8') return loadDesignedModule('easa-m8', moduleNum, EASA_M8_MEDIA);
   return null;
 }
 
