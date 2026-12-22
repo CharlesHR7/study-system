@@ -3,11 +3,14 @@
 // Media das lições dos Módulos 0 e 1 do curso EWIS One (ewis1), no
 // formato de página desenhada (molde do HF1/Balões/REGS): cada lição
 // tem UM diagrama exacto desenhado pela casa a partir dos Key terms e
-// do texto da própria lição. Em dúvida sobre direitos, a imagem não
-// entra (regra da casa) — aqui são só diagramas de texto da casa, sem
-// fontes externas.
+// do texto da própria lição, ou — desde 21/dez/2026 — uma fotografia
+// verificada (domínio público / CC com crédito, fonte registada) nas
+// lições centrais do tema. Em dúvida sobre direitos, a imagem não
+// entra (regra da casa).
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_A: Record<string, Hf1MediaEntry> = {
   // ——— Module 0 ———
@@ -63,33 +66,24 @@ export const PART_A: Record<string, Hf1MediaEntry> = {
     },
   },
   '0.5': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Look before', sub: 'Thirty seconds on the wiring in any zone you open' },
-        { title: 'Protect', sub: 'Bundles covered before you drill, grind or clean' },
-        { title: 'Support', sub: 'Anything you disconnect stays supported' },
-        { title: 'Report', sub: 'Damage you find — even when it is not your task' },
-        { title: 'Look again after', sub: 'Clamps, sleeving and separation restored' },
-      ],
-      footer: 'Maintenance-induced damage — damage caused by maintenance activity, not by operation or environment.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/f16-wiring-replacement.jpg',
+    caption:
+      'The mechanic\'s daily contact: an electrical-environmental technician replacing wiring inside an F-16 bay, technical data open beside her. On a modern jet, almost every job touches EWIS — whether the task card says so or not.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Jovante Johnson',
+    license: 'Public domain',
+    page: CC + '52nd MXS readies F-16 (4934438).jpg',
   },
 
   // ——— Module 1 ———
   '1.1': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'Gauge (AWG)', lines: ['Lower number =', 'larger conductor,', 'more current capacity'] },
-        { title: 'Stranding', lines: ['Many fine strands twisted', 'for flexibility and', 'fatigue resistance'] },
-        { title: 'Voltage drop', lines: ['Lost along the run:', 'grows with current,', 'length and small size'] },
-        { title: 'Ampacity', lines: ['Current carried within', 'temperature limits,', 'as installed — bundle,', 'ambient, altitude, rating'] },
-      ],
-      footer: 'The SWPM and the AC 43.13-1B Chapter 11 tables decide — not memory or habit.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/radar-wires-bay.jpg',
+    caption:
+      'Conductors in the hand: a technician works individual wires beneath a radar unit. Strip length, strand condition and gauge stop being abstractions when the wire is between your fingers.',
+    credit: 'U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Brian Read Castillo',
+    license: 'Public domain',
+    page: CC + 'US Navy 110919-N-XE109-179 Aviation Electronics Technician Airman Christina N. Mace strips aircraft radar wires aboard the aircraft carrier USS Geo.jpg',
   },
   '1.2': {
     kind: 'diagram',
@@ -131,16 +125,12 @@ export const PART_A: Record<string, Hf1MediaEntry> = {
     },
   },
   '1.5': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'grid',
-      items: [
-        { n: 1, title: 'Pins straight and fully seated', here: true },
-        { n: 2, title: 'Sockets gripping', here: true },
-        { n: 3, title: 'Seals present and supple', here: true },
-        { n: 4, title: 'Backshell strain relief gripping the bundle', here: true },
-      ],
-      footer: 'Data buses: controlled impedance, stub lengths and termination. Fibre optics carry light — bend and end-face contamination are their failure modes.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/control-stick-wiring-test.jpg',
+    caption:
+      'Testing the internal wiring of an F/A-18 control stick adapter in the avionics shop: connectors and backshells are where circuits begin and end — and where a large share of wiring faults live.',
+    credit: 'U.S. Navy photo by Photographer\'s Mate Airman Dominique V. Brown',
+    license: 'Public domain',
+    page: CC + 'US Navy 050814-N-4843B-053 Aviation Electrician\'s Mate Airman Victoria Benson, and Aviation Electrician\'s Mate 3rd Class Brian McCraven, test the internal wiring of a control stick adapter for an F-A-18E Super Hornet.jpg',
   },
 };

@@ -3,11 +3,14 @@
 // Media das lições dos Módulos 4 e 5 do curso Fuel Tank Safety One
 // (fts1), no formato de página desenhada (molde do HF1/Balões/REGS):
 // cada lição tem UM diagrama exacto desenhado pela casa a partir do
-// texto e dos Key terms da própria lição. Em dúvida sobre direitos, a
-// imagem não entra (regra da casa) — aqui são só diagramas de texto
-// da casa, sem fontes externas.
+// texto e dos Key terms da própria lição, ou — desde 21/dez/2026 —
+// uma fotografia verificada (domínio público, fonte registada) nas
+// lições centrais do tema. Em dúvida sobre direitos, a imagem não
+// entra (regra da casa).
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_C: Record<string, Hf1MediaEntry> = {
   // ——— Module 4 ———
@@ -79,66 +82,48 @@ export const PART_C: Record<string, Hf1MediaEntry> = {
 
   // ——— Module 5 ———
   '5.1': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Plan the job', sub: 'Task data, aircraft state, people, permits, fuel plan' },
-        { title: 'Defuel', sub: 'Bonded, controlled, to the quantity the task requires' },
-        { title: 'Set the electrical state', sub: 'Exactly as the task directs — isolation is deliberate, never improvised' },
-        { title: 'Control the zone', sub: 'Vapour, equipment, access and fire equipment managed for the whole job' },
-        { title: 'Brief it', sub: 'Every element has an owner — or the tank stays closed' },
-      ],
-    },
+    kind: 'photo',
+    src: '/figures/fts1/r11-sump-drain.jpg',
+    caption:
+      'Draining water from the sump of an R-11 refuelling unit into a sample jar: draining and defuelling are fuel movements like any other — done slowly, with the sample looked at, not just emptied away.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Destinee Sweeney',
+    license: 'Public domain',
+    page: CC + 'POL personnel fuel mission success 160603-F-IW330-005.jpg',
   },
   '5.2': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'Entrant', lines: ['Does the work inside', 'Enters only under the permit, with the specified equipment'] },
-        { title: 'Attendant', lines: ['Stationed outside; maintains communication and control', 'Never enters — raises the alarm and works the rescue from outside'] },
-        { title: 'Supervisor', lines: ['Responsible for the permit conditions'] },
-        { title: 'Retrieval system', lines: ['Recovers the entrant from outside', 'Rigged before the first person goes in'] },
-      ],
-      footer: 'The would-be rescuer becoming the second casualty is the recurring tragedy of confined spaces — the plan exists to forbid it.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/kc135-tank-entrant.jpg',
+    caption:
+      'The entrant at the access opening of a KC-135 tank, mask on, lit from inside the cell. Everything this module asks for — permit, attendant, ventilation, rescue plan — exists for the person in this opening.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Derrick Bole',
+    license: 'Public domain',
+    page: CC + '379th EMXS Fuel Cell respond to the call (8560602).jpg',
   },
   '5.3': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Ventilate', sub: 'Purge the tank by the specified method; keep ventilation running during entry' },
-        { title: 'Test', sub: 'Oxygen · flammable vapour as % of the lower flammable limit · toxics where required' },
-        { title: 'Enter within limits', sub: 'Readings inside the permitted limits are a gate, not a guideline' },
-        { title: 'Keep testing', sub: 'Before each entry, after breaks, and whenever conditions change' },
-      ],
-      footer: 'Your senses are not instruments — fuel vapour deadens the sense of smell, and oxygen deficiency gives little warning.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/gas-detector-pid.jpg',
+    caption:
+      'Measured, not guessed: a multi-gas detector reads the air at the job — oxygen at 20.9, fuel vapour at zero. Entry decisions are made on numbers like these, taken with a calibrated instrument at the points the procedure names.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Joseph Barron',
+    license: 'Public domain',
+    page: CC + '100th MXS Fuel Systems shop keeps aircraft flying high (6226781).jpg',
   },
   '5.4': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'PPE', lines: ['The last barrier, chosen for the tank', 'Specified, inspected, fitted — and worn for the whole exposure'] },
-        { title: 'Rescue readiness', lines: ['Equipment plus people plus a plan', 'Re-confirmed after breaks and shift changes'] },
-        { title: 'Tool control', lines: ['Only approved tools and lighting go in', 'Counted in, counted out — a failed count means the tank does not close'] },
-      ],
-      footer: 'Personal items stay outside: phones, lighters, personal torches, loose jewellery. The entry point is the checkpoint.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/fuel-cell-extraction-exercise.jpg',
+    caption:
+      'Rescue is rehearsed, not improvised: an extraction exercise at RAF Mildenhall, the mask coming off an Airman simulating collapse inside a fuel cell. The attendant, the equipment and the plan are part of the entry — not an afterthought.',
+    credit: 'U.S. Air Force photo by Airman Alvaro Villagomez',
+    license: 'Public domain',
+    page: CC + '100th Maintenance Squadron fuels systems shop fuel cell extraction exercise (6892692).jpg',
   },
   '5.5': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'Cleanliness', lines: ['Contain what the task generates', 'Finish with a deliberate inspection of the whole worked area, with light'] },
-        { title: 'Blanking', lines: ['Caps and blanks stay on until the moment of fitting', 'Openings blanked whenever work pauses'] },
-        { title: 'Bonding', lines: ['Every fuel movement restarts the static story', 'The sample jar and the drained residual included — the physics does not scale down'] },
-        { title: 'Spills', lines: ['Stop the source, control ignition, contain, report', 'The job restarts when the area is safe and the cause understood'] },
-      ],
-    },
+    kind: 'photo',
+    src: '/figures/fts1/f16-grounding-cable.jpg',
+    caption:
+      'Bond first, then flow: a crew chief carries the grounding cable to an F-16 about to hot-pit refuel. The lead goes on before fuel moves and comes off only after the flow has stopped and settled.',
+    credit: 'U.S. Air Force photo by Staff Sgt. Devin Nothstine',
+    license: 'Public domain',
+    page: CC + 'Agile Wolf 20-04; Comin\' In Hot (6225946).jpg',
   },
 };

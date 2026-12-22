@@ -3,11 +3,14 @@
 // Media das lições dos Módulos 2 e 3 do curso Fuel Tank Safety One
 // (fts1), no formato de página desenhada (molde do HF1/Balões/REGS):
 // cada lição tem UM diagrama exacto desenhado pela casa a partir do
-// texto e dos Key terms da própria lição. Em dúvida sobre direitos, a
-// imagem não entra (regra da casa) — aqui são só diagramas de texto
-// da casa, sem fontes externas.
+// texto e dos Key terms da própria lição, ou — desde 21/dez/2026 —
+// uma fotografia verificada (domínio público, fonte registada) nas
+// lições centrais do tema. Em dúvida sobre direitos, a imagem não
+// entra (regra da casa).
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_B: Record<string, Hf1MediaEntry> = {
   // ——— Module 2 ———
@@ -35,17 +38,13 @@ export const PART_B: Record<string, Hf1MediaEntry> = {
     },
   },
   '2.3': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Bond first', sub: 'Equipment and aircraft at equal potential before fuel moves' },
-        { title: 'Connect and flow', sub: 'Charge drains continuously instead of accumulating' },
-        { title: 'Stop and settle', sub: 'Charge relaxes over time after flow stops' },
-        { title: 'Disconnect last', sub: 'In the order the approved procedure specifies' },
-      ],
-      footer: 'Flow electrification: fuel in motion makes static. A bonding lead clipped on after fuelling starts is a decoration, not a defence.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/grounding-point-apron.jpg',
+    caption:
+      'The far end of the bonding story: the cable clipped onto the marked grounding point in the apron, the rest of the lead still on its reel. Charge needs a path home before fuel moves — this is where the path ends.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Taylor Slater',
+    license: 'Public domain',
+    page: CC + 'Maintaining readiness during Operation Stolen Cerberus VII (6355498).jpg',
   },
   '2.4': {
     kind: 'diagram',

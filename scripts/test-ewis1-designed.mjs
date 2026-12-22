@@ -4,7 +4,8 @@
    (3 por lição), cada lição com "On the ramp", "Key terms", ponte
    para a licença na última lição de cada módulo, glossário por
    módulo em tabela, e media registada para TODAS as lições
-   (diagrama da casa; nenhuma fotografia neste curso).
+   (diagrama da casa; 9 fotografias verificadas nas lições
+   centrais desde 21/dez/2026).
    Run from the repo root:  node scripts/test-ewis1-designed.mjs
 */
 import fs from 'node:fs';

@@ -3,9 +3,12 @@
 // Media das lições dos Módulos 2 e 3 do curso EWIS One (ewis1), no
 // formato de página desenhada (molde do HF1/Balões/REGS): cada lição
 // tem UM diagrama exacto desenhado pela casa a partir dos Key terms e
-// do texto da própria lição. Só diagramas de texto da casa.
+// do texto da própria lição, ou — desde 21/dez/2026 — uma
+// fotografia verificada (fonte registada) nas lições centrais.
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_B: Record<string, Hf1MediaEntry> = {
   // ——— Module 2 ———
@@ -102,35 +105,22 @@ export const PART_B: Record<string, Hf1MediaEntry> = {
     },
   },
   '3.3': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'grid',
-      items: [
-        { n: 1, title: 'Chafing at contact points', here: true },
-        { n: 2, title: 'Clamps missing, broken, loose or cutting in', here: true },
-        { n: 3, title: 'Contamination — fluid, dust, debris, swarf', here: true },
-        { n: 4, title: 'Insulation cracking on aged runs and bends', here: true },
-        { n: 5, title: 'Heat discoloration and stiffness' },
-        { n: 6, title: 'Corrosion at terminations and bonding points' },
-        { n: 7, title: 'Connector seals, contacts, loose backshells' },
-        { n: 8, title: 'Sleeving and protection displaced or perished' },
-        { n: 9, title: 'Past repairs below the standard' },
-      ],
-      footer: 'Judge against the standard, not against yesterday: the SWPM limit, not “it flew in like that.”',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/avionics-cables-examined.jpg',
+    caption:
+      'The good look, up close: avionics technicians examining cables and harnesses at the rack — hands and eyes on the bundle, hunting the chafe, the loose clamp and the repair that aged badly.',
+    credit: 'U.S. Air Force photo by Senior Airman Sarah Williams',
+    license: 'Public domain',
+    page: CC + 'Avionics Airmen- back shop behind the scenes keeping Aircraft mission capable (8228714).jpg',
   },
   '3.4': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Set up', sub: 'Light charged, mirror in pocket, access as the task specifies' },
-        { title: 'Read first', sub: 'Dirt and fluid trails are evidence — note the source' },
-        { title: 'Clean', sub: 'By the approved method for the area' },
-        { title: 'Judge', sub: 'Only after cleaning does the detailed judgement happen' },
-      ],
-      footer: 'A limitation is recorded through the approved process — never a full signature on partial sight.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/night-panel-flashlight.jpg',
+    caption:
+      'Light before judgement: an avionics technician works an electrical panel by flashlight on a snowy night line. What the light never reaches, the inspection never covered — arrange both before you sign.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Cayla Hunt',
+    license: 'Public domain',
+    page: CC + '374 AMXS conducts nighttime maintenance (8900701).jpg',
   },
   '3.5': {
     kind: 'diagram',

@@ -5,7 +5,8 @@
    para a licença na última lição de cada módulo, glossário por
    módulo em TABELA (parser desenhado lê | Term | Meaning |), e media
    registada para TODAS as lições (diagrama da casa desenhado a
-   partir do texto da própria lição; 0 fotografias nesta conversão).
+   partir do texto da própria lição; 11 fotografias verificadas
+   nas lições centrais desde 21/dez/2026).
    Run from the repo root:  node scripts/test-fts1-designed.mjs
 */
 import fs from 'node:fs';

@@ -3,25 +3,25 @@
 // Media das lições dos Módulos 0 e 1 do curso Fuel Tank Safety One
 // (fts1), no formato de página desenhada (molde do HF1/Balões/REGS):
 // cada lição tem UM diagrama exacto desenhado pela casa a partir do
-// texto e dos Key terms da própria lição. Em dúvida sobre direitos, a
-// imagem não entra (regra da casa) — aqui são só diagramas de texto
-// da casa, sem fontes externas.
+// texto e dos Key terms da própria lição, ou — desde 21/dez/2026 —
+// uma fotografia verificada (domínio público, fonte registada) nas
+// lições centrais do tema. Em dúvida sobre direitos, a imagem não
+// entra (regra da casa).
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_A: Record<string, Hf1MediaEntry> = {
   // ——— Module 0 ———
   '0.1': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'The liquid fuel', lines: ['What the tank is described by', 'Hard to ignite in itself'] },
-        { title: 'The ullage', lines: ['The space above the liquid', 'Fuel vapour mixed with air — the real concern'] },
-        { title: 'Prevention philosophy', lines: ['Stop ignition and control flammability', 'Not containment of an explosion'] },
-      ],
-      footer: 'Ask two questions every time: what is in the ullage, and what ignition sources could reach it?',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/inside-c17-tank.jpg',
+    caption:
+      'Inside the tank, the job is personal: a fuel systems Airman in a full-face respirator, seen through the access opening of a C-17 tank during an extraction exercise. The tank is a workplace — and a confined space that can kill quietly.',
+    credit: 'U.S. Air Force photo',
+    license: 'Public domain',
+    page: CC + 'Inside a fuel tank (13151954573).jpg',
   },
   '0.2': {
     kind: 'diagram',
@@ -86,16 +86,13 @@ export const PART_A: Record<string, Hf1MediaEntry> = {
     },
   },
   '1.2': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'Kerosene-type fuel', lines: ['Relatively high flash point', 'Produces vapour slowly at ordinary temperatures'] },
-        { title: 'Wide-cut fuel', lines: ['Blended with lighter fractions', 'Flammable mixtures at far lower temperatures'] },
-        { title: 'Piston-engine gasoline', lines: ['More volatile still'] },
-      ],
-      footer: 'Flash point is a guide, not a guarantee — sloshing, misting and warm surfaces can ignite around and below it.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/gats-jar-drain-sample.jpg',
+    caption:
+      'A sample drawn from the under-wing drain into a sampler jar: the cheapest instrument in fuel safety. Water, sediment and the wrong fuel announce themselves at the drain first — if somebody bothers to look.',
+    credit: 'Photo by Ahunt',
+    license: 'Public domain',
+    page: CC + 'GATS jar 03.JPG',
   },
   '1.3': {
     kind: 'diagram',

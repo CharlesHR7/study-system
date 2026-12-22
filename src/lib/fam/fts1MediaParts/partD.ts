@@ -3,11 +3,14 @@
 // Media das lições dos Módulos 6 e 7 do curso Fuel Tank Safety One
 // (fts1), no formato de página desenhada (molde do HF1/Balões/REGS):
 // cada lição tem UM diagrama exacto desenhado pela casa a partir do
-// texto e dos Key terms da própria lição. Em dúvida sobre direitos, a
-// imagem não entra (regra da casa) — aqui são só diagramas de texto
-// da casa, sem fontes externas.
+// texto e dos Key terms da própria lição, ou — desde 21/dez/2026 —
+// uma fotografia verificada (domínio público, fonte registada) nas
+// lições centrais do tema. Em dúvida sobre direitos, a imagem não
+// entra (regra da casa).
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_D: Record<string, Hf1MediaEntry> = {
   // ——— Module 6 ———
@@ -25,29 +28,22 @@ export const PART_D: Record<string, Hf1MediaEntry> = {
     },
   },
   '6.2': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'Pumps', lines: ['Inspected as ignition candidates', 'Electrical condition, overheating evidence, dry-running history'] },
-        { title: 'Valves', lines: ['Tested by their behaviour, not the handle position', 'A valve can look perfect and fail its intention completely'] },
-        { title: 'Filters', lines: ['The system’s diary: water, rust, sealant, microbial matter, metal', 'A filter changed without a look is a page torn out'] },
-      ],
-      footer: 'Replacement discipline: specified parts, seals renewed, bonding restored and verified, leak check and function test.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/filter-separator-sample.jpg',
+    caption:
+      'Draining the filter separator into a sample jar and reading what comes out: water, rust or metal in this jar is the fuel system confessing. The filter caught it — the finding is reported, not just emptied.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Colby Hardin',
+    license: 'Public domain',
+    page: CC + 'Fuel filtering 140423-F-NG595-010.jpg',
   },
   '6.3': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Find the source', sub: 'Fuel migrates — trace upward and inward until the source is proven, not guessed' },
-        { title: 'Measure the rate', sub: 'As the approved data directs' },
-        { title: 'Classify by the book', sub: 'Stain · seep · running leak — each class carries its specified action' },
-        { title: 'Act as the book directs', sub: 'The decision does not depend on the optimism of the person who found it' },
-      ],
-      footer: 'Never hide a leak to pass an inspection — a leak minimised is an accident being drafted.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/leak-detection-cup.jpg',
+    caption:
+      'A pressurised leak-detection cup sealed against the underside of a KC-135 wing, beside a tank access panel: leak hunting is method — clean, dry, pressurise, observe — until the source is proven, not guessed.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Joseph Barron',
+    license: 'Public domain',
+    page: CC + '100th MXS Airman innovates leak detection technology (6098711).jpg',
   },
   '6.4': {
     kind: 'diagram',
@@ -75,18 +71,13 @@ export const PART_D: Record<string, Hf1MediaEntry> = {
 
   // ——— Module 7 ———
   '7.1': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Read the whole package', sub: 'Task data with its CDCCL notes, access and entry requirements' },
-        { title: 'Prepare in order', sub: 'Position, defuel bonded, electrical state set, ventilation rigged' },
-        { title: 'Enter under permit', sub: 'Named entrant and attendant, rescue confirmed, readings recorded' },
-        { title: 'Work as planned', sub: 'Findings called out and recorded as they are found' },
-        { title: 'Prove it at closure', sub: 'Sweep, counts, bonding measured, independent inspection, full record' },
-      ],
-      footer: 'A good tank job is almost boring to watch. That boredom is the sound of the system working.',
-    },
+    kind: 'photo',
+    src: '/figures/fts1/ventilation-duct-tank.jpg',
+    caption:
+      'The planned job, rigged: the ventilation duct connected at the tank opening, the entrant masked and gloved, before the work inside begins. Preparation, defuel, purge, test, enter — in that order, every time.',
+    credit: 'U.S. Air Force photo by Airman 1st Class Joseph Barron',
+    license: 'Public domain',
+    page: CC + '100th MXS Fuel Systems shop keeps aircraft flying high (6226780).jpg',
   },
   '7.2': {
     kind: 'diagram',

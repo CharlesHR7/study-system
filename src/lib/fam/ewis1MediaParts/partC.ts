@@ -3,9 +3,12 @@
 // Media das lições dos Módulos 4 e 5 do curso EWIS One (ewis1), no
 // formato de página desenhada (molde do HF1/Balões/REGS): cada lição
 // tem UM diagrama exacto desenhado pela casa a partir dos Key terms e
-// do texto da própria lição. Só diagramas de texto da casa.
+// do texto da própria lição, ou — desde 21/dez/2026 — uma
+// fotografia verificada (fonte registada) nas lições centrais.
 
 import type { Hf1MediaEntry } from '../hf1Media';
+
+const CC = 'https://commons.wikimedia.org/wiki/File:';
 
 export const PART_C: Record<string, Hf1MediaEntry> = {
   // ——— Module 4 ———
@@ -62,60 +65,42 @@ export const PART_C: Record<string, Hf1MediaEntry> = {
     },
   },
   '4.5': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'cols',
-      cols: [
-        { title: 'Raceway', lines: ['Enclosed channel or tray', 'carrying and protecting', 'the run'] },
-        { title: 'Conduit', lines: ['A tube enclosing wiring', 'for mechanical and', 'environmental protection'] },
-        { title: 'Sleeving', lines: ['Against abrasion, fluid or', 'heat — specified material,', 'secured against migration'] },
-        { title: 'High-risk zones', lines: ['Wheel wells · galley and', 'lavatory · cargo · engine', 'and APU zones'] },
-      ],
-      footer: 'Protection hardware is never ballast: remove it properly, refit it to standard.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/a320-wire-raceways.jpg',
+    caption:
+      'Raceways done right: laced bundles carried in open raceways behind an A320 cockpit during a heavy check — supported, separated and inspectable along the whole run. This is what Module 4 is asking for.',
+    credit: 'Photo by Ikiwaner',
+    license: 'CC BY-SA 3.0',
+    page: CC + 'Kabelbaum A320.jpeg',
   },
 
   // ——— Module 5 ———
   '5.1': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Open the data', sub: 'SWPM first — supplemented by the WDM, the AMM, approved schemes' },
-        { title: 'Find your exact case', sub: 'Damage type, wire type, location, method, materials' },
-        { title: 'Inside standard limits?', sub: 'A standard repair covers standard damage only' },
-        { title: 'Beyond the book', sub: 'Approved engineering disposition before work — a phone call, not a crimp' },
-      ],
-      footer: 'Substantiation — the evidence that a material or method meets its required performance.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/wire-repair-data-laptop.jpg',
+    caption:
+      'Approved data at the aircraft: a technician reads out the wire-repair instructions on a rugged laptop at the jet. The repair she makes is the one the data describes — not the one that merely fits.',
+    credit: 'U.S. Navy photo by Mass Communication Specialist 3rd Class Nichelle Noelle Whitfield',
+    license: 'Public domain',
+    page: CC + 'US Navy 091224-N-7939W-003 viation Electronics Technician 3rd Class Marlana Keller, assigned to the Tophatters of Strike Fighter Squadron (VFA) 14, reads out instructions for wire repair on an F-A-18E Super Hornet.jpg',
   },
   '5.2': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'steps',
-      steps: [
-        { title: 'Prepare', sub: 'Strip to length without nicking strands' },
-        { title: 'Insert fully', sub: 'Conductor fully into the specified splice or terminal' },
-        { title: 'Crimp', sub: 'Specified tool and die, calibrated setting — formed and inspected' },
-        { title: 'Seal', sub: 'Environmental seal set or shrunk as specified' },
-        { title: 'Record', sub: 'Damage, work, materials and data reference' },
-      ],
-      footer: 'Splice limits live in the data: count, spacing, and never at flex points or inside clamps.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/connector-termination-bay.jpg',
+    caption:
+      'Termination work in the bay: a technician repairs a wire at its connector, sleeved and identified bundles all around him. Splices and terminations are made to the standard wiring practices — or they are findings waiting for vibration.',
+    credit: 'U.S. Navy photo by Mass Communication Specialist 3rd Class John Suits',
+    license: 'Public domain',
+    page: CC + 'US Navy 081024-N-2456S-143 Aviation Electronics Technician 3rd Class Jason Franks repairs a wire on an electrical unit.jpg',
   },
   '5.3': {
-    kind: 'diagram',
-    diagram: {
-      kind: 'grid',
-      items: [
-        { n: 1, title: 'Pins straight, none recessed or pushed back', here: true },
-        { n: 2, title: 'Sockets clean, undamaged, gripping', here: true },
-        { n: 3, title: 'Inserts undamaged', here: true },
-        { n: 4, title: 'Seals present', here: true },
-        { n: 5, title: 'Keying correct', here: true },
-      ],
-      footer: 'Mate and unmate by the shell, bundle supported. Socket spread — a socket permanently enlarged by oversized probing — passes today and fails intermittently for life.',
-    },
+    kind: 'photo',
+    src: '/figures/ewis1/esd-strap-lru.jpg',
+    caption:
+      'Care you can see: an avionics technician wearing an ESD wrist strap, working inside a line-replaceable unit. Connector care starts before the first pin — ground yourself, handle the shell, never the contacts.',
+    credit: 'U.S. Air Force photo by Senior Airman Sarah Williams',
+    license: 'Public domain',
+    page: CC + 'Avionics Airmen- back shop behind the scenes keeping Aircraft mission capable (8228712).jpg',
   },
   '5.4': {
     kind: 'diagram',

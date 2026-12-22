@@ -6,9 +6,11 @@
 // que está a ser explicado — fotografia de domínio público / CC com a
 // fonte registada, ou diagrama exacto desenhado pela casa a partir do
 // texto e dos Key terms da própria lição (fts1MediaParts/partA–D).
-// Nesta conversão entraram apenas diagramas da casa (39 lições, 39
-// diagramas, 0 fotografias): em dúvida sobre direitos, a imagem não
-// entra (regra da casa). Registo espelhado em
+// Na conversão entraram diagramas da casa; a 21/dez/2026 as lições
+// centrais ganharam fotografias reais verificadas (11 fotografias de
+// domínio público, fontes registadas entrada a entrada): 28 diagramas
+// e 11 fotografias em 39 lições. Em dúvida sobre direitos, a imagem
+// não entra (regra da casa). Registo espelhado em
 // ~/workspace/hangar101/auditoria/fts1-media-registry-2026-12-21.md.
 
 import type { Hf1MediaEntry } from './hf1Media';
