@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 
 import ForcePtBr from '@/components/anac/ForcePtBr';
 import ExamSpaceHome from '@/components/spaces/ExamSpaceHome';
+import Anccel1CourseCard from '@/components/spaces/Anccel1CourseCard';
 import { AnacExamNote } from '@/components/spaces/ExamNotes';
 import { getExamSpace, getExamWorldData } from '@/lib/examSpaceServer';
 import { getHubUser } from '@/lib/hub/server';
@@ -65,6 +66,7 @@ export default async function AnacCelSpacePage() {
           </p>
         }
         note={<AnacExamNote />}
+        courseSlot={<Anccel1CourseCard licenceId="anac-cel" />}
       />
     </>
   );

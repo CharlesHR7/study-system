@@ -36,6 +36,7 @@ import { FAAG1_MEDIA } from './faag1Media';
 import { FAAA1_MEDIA } from './faaa1Media';
 import { FAAP1_MEDIA } from './faap1Media';
 import { ANCBAS1_MEDIA } from './ancbas1Media';
+import { ANCCEL1_MEDIA } from './anccel1Media';
 import { TCE1_MEDIA } from './tce1Media';
 import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
@@ -237,6 +238,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'faaa1') return loadDesignedModule('faaa1', moduleNum, FAAA1_MEDIA);
   if (courseSlug === 'faap1') return loadDesignedModule('faap1', moduleNum, FAAP1_MEDIA);
   if (courseSlug === 'ancbas1') return loadDesignedModule('ancbas1', moduleNum, ANCBAS1_MEDIA);
+  if (courseSlug === 'anccel1') return loadDesignedModule('anccel1', moduleNum, ANCCEL1_MEDIA);
   if (courseSlug === 'tce1') return loadDesignedModule('tce1', moduleNum, TCE1_MEDIA);
   if (courseSlug === 'dgr1') return loadDesignedModule('dgr1', moduleNum, DGR1_MEDIA);
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);

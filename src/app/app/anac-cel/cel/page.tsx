@@ -5,6 +5,7 @@ import EntitlementGuard from '@/components/EntitlementGuard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
+import Anccel1CourseCard from '@/components/spaces/Anccel1CourseCard';
 
 type Deck = { title: string; description: string; sections: DeckSection[] };
 
@@ -48,6 +49,7 @@ export default function AnacStudyPage() {
           moduleDescription={deck.description}
           sections={deck.sections}
           defaultTestQuestionCount={20}
+          courseSlot={<Anccel1CourseCard licenceId="anac-cel" bare />}
         />
       ) : locked ? (
         <DeckLocked licenseId="anac-cel" title={title} />

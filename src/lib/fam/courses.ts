@@ -33,6 +33,7 @@ import faag1Meta from '../../../data/fam/faag1/metadata.json';
 import faaa1Meta from '../../../data/fam/faaa1/metadata.json';
 import faap1Meta from '../../../data/fam/faap1/metadata.json';
 import ancbas1Meta from '../../../data/fam/ancbas1/metadata.json';
+import anccel1Meta from '../../../data/fam/anccel1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -337,6 +338,19 @@ export const FAM_COURSES: FamCourse[] = [
   // como o HF1/faag1; marcadores do molde em inglês (chaves do
   // parser), corpo em PT-BR.
   toCourse('ancbas1', ancbas1Meta),
+  // ANAC Célula — O Curso da Habilitação Célula (MMA) (anccel1,
+  // 22/dez/2026): curso de LICENÇA sobre este motor (category
+  // 'licence'). Produto = o passe 'anac-cel': accessProducts lista
+  // só 'anac-cel' — o pacote MMA ('anac-bundle') concede a linha
+  // 'anac-cel' em purchaseRules e abre o curso por ela; passes
+  // avulsos de GMP/AVI NÃO abrem a Célula. 15 módulos, 60 lições,
+  // 180 perguntas, espinha na ementa oficial da Célula (RBAC 65 /
+  // IS 00-003 / IS 65-001; exame CEL = BAS + CEL1 + CEL2, 20
+  // questões/30 min por prova, 70%). O banco ANAC Célula
+  // (data/anac-cel) NÃO é tocado — examCode próprio (FAM-ANCCEL).
+  // Páginas desenhadas como o ancbas1; marcadores do molde em
+  // inglês (chaves do parser), corpo em PT-BR.
+  toCourse('anccel1', anccel1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do
