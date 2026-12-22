@@ -25,7 +25,7 @@ import {
   getReviewerGrantScope,
 } from '@/lib/grants';
 import { ALL_LICENCE_IDS, effectiveEntitlement } from '@/lib/planEntitlements';
-import { FAM_COURSES, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
+import { FAM_COURSES, courseAccessProducts, isFamModuleFree, type FamCourse } from '@/lib/fam/courses';
 import { isDemoFamProduct } from '@/lib/fam/foundingAccess';
 
 export type SessionUser = { id: string; email: string };
@@ -214,8 +214,16 @@ export async function getUserAccess(user: SessionUser): Promise<UserAccess> {
 
   const famTiers: Record<string, 'basic' | 'premium'> = {};
   for (const course of FAM_COURSES) {
-    famTiers[course.product] =
-      licenseEntitlements[course.product]?.plan === 'premium' ? 'premium' : 'basic';
+    // Cursos incluídos em vários passes (accessProducts — EASA M10,
+    // 21/dez/2026): premium de QUALQUER produto da lista abre o curso.
+    // Sem accessProducts, a lista é [product] e a régua é a de sempre.
+    // Todas as portas que lêem famTiers[course.product] (lições,
+    // perguntas, progresso, final, revisão) herdam esta derivação.
+    famTiers[course.product] = courseAccessProducts(course).some(
+      (p) => licenseEntitlements[p]?.plan === 'premium',
+    )
+      ? 'premium'
+      : 'basic';
   }
 
   return { user, isAdmin, hasOverride, licenseEntitlements, famTiers };

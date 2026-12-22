@@ -10,7 +10,7 @@ import {
   getReviewerGrantScope,
 } from '@/lib/grants';
 import { ALL_LICENCE_IDS, effectiveEntitlement, experienceForPlan } from '@/lib/planEntitlements';
-import { FAM_COURSES } from '@/lib/fam/courses';
+import { FAM_COURSES, courseAccessProducts } from '@/lib/fam/courses';
 import { isDemoFamProduct } from '@/lib/fam/foundingAccess';
 
 function norm(s: string) {
@@ -311,8 +311,12 @@ export async function GET() {
   // premium, gravado pelo webhook do Stripe) OU validador ativo OU admin.
   const products: Record<string, 'basic' | 'premium'> = {};
   for (const course of FAM_COURSES) {
+    // Espelho de serverAuth.getUserAccess: cursos com accessProducts
+    // (EASA M10) abrem com o premium de qualquer produto da lista.
     products[course.product] =
-      licenseEntitlements[course.product]?.plan === 'premium' || hasOverride
+      courseAccessProducts(course).some(
+        (p) => licenseEntitlements[p]?.plan === 'premium',
+      ) || hasOverride
         ? 'premium'
         : 'basic';
   }

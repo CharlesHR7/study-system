@@ -28,6 +28,7 @@ import fts1Meta from '../../../data/fam/fts1/metadata.json';
 import bal1Meta from '../../../data/fam/bal1/metadata.json';
 import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
+import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -51,6 +52,16 @@ export type FamCourse = {
   slug: string;
   /** Entitlement / checkout product key — "fam-a220", ... */
   product: string;
+  /**
+   * Multi-pass access (21/dez/2026, curso EASA M10): quando o metadata
+   * traz `accessProducts`, o curso NÃO se vende pelo `product` (que é
+   * uma chave lógica, sem preço nem checkout) — abre com o premium de
+   * QUALQUER um dos produtos listados. É o caso do Módulo 10 EASA:
+   * o mesmo módulo existe nas 4 trilhas e qualquer passe de trilha
+   * (easa-a/b1/b2/b3, ou o bundle que os expande) inclui o curso.
+   * Ausente = a régua de sempre (o próprio `product`).
+   */
+  accessProducts?: string[];
   line: string;
   aircraft: string;
   title: string;
@@ -91,6 +102,9 @@ function toCourse(slug: string, meta: any): FamCourse {
   return {
     slug,
     product: meta.product as string,
+    accessProducts: Array.isArray(meta.accessProducts)
+      ? (meta.accessProducts as string[])
+      : undefined,
     line: meta.line as string,
     aircraft: meta.aircraft as string,
     title: meta.title as string,
@@ -251,7 +265,35 @@ export const FAM_COURSES: FamCourse[] = [
   // questões) NÃO é tocado — as perguntas do curso têm examCode
   // próprio (FAM-REG1). Páginas desenhadas como o HF1/Balões.
   toCourse('reg1', reg1Meta),
+  // EASA Module 10 — Aviation Legislation (21/dez/2026, ordem do dono:
+  // módulo de prova EASA — "seríamos capazes de escrever o nosso
+  // próprio material EASA?", começando pelo M10 por ser o mais
+  // específico da EASA): o PRIMEIRO curso escrito pela casa para a
+  // EASA One, sobre este motor (category 'licence'). 11 módulos,
+  // 44 lições, 132 perguntas, espinha no syllabus ACTUAL do Appendix I
+  // ao Part-66 — sub-módulos 10.1–10.10 na redacção do Regulamento
+  // (UE) 2023/989 — escrito das fontes oficiais (EUR-Lex, Easy Access
+  // Rules) e confrontado em cobertura com o mapa do notebook EASA
+  // (auditoria/cobertura-easa-m10-2026-12-21.md). O banco EASA-M10
+  // (exame) NÃO é tocado — as perguntas do curso têm examCode próprio
+  // (FAM-EASA-M10). Acesso: incluído em QUALQUER passe de trilha EASA
+  // (accessProducts: easa-a/b1/b2/b3 — o bundle expande-se nas 4
+  // trilhas na compra); não se vende avulso. Páginas desenhadas como
+  // o HF1/Balões/REGS.
+  toCourse('easa-m10', easaM10Meta),
 ];
+
+/**
+ * Os produtos cujo premium abre este curso: `accessProducts` quando o
+ * metadata o declara (cursos incluídos em vários passes, ex.: EASA
+ * M10), senão o próprio `product`. Fonte única — servidor
+ * (serverAuth), /api/me/student e o cliente lêem daqui.
+ */
+export function courseAccessProducts(course: FamCourse): string[] {
+  return course.accessProducts && course.accessProducts.length > 0
+    ? course.accessProducts
+    : [course.product];
+}
 
 export function getFamCourse(slug: string): FamCourse | undefined {
   return FAM_COURSES.find((c) => c.slug === slug);

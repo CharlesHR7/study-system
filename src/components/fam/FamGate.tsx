@@ -10,7 +10,7 @@ import {
   hasProductPremium,
   type StudentState,
 } from '@/lib/entitlementsClient';
-import { isDemoCourse, isFamModuleFree, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
+import { isDemoCourse, isFamModuleFree, isLicenceCourse, isTrainingCourse, type FamCourse } from '@/lib/fam/courses';
 import { monthlyPriceOf, oneTimePriceOf } from '@/lib/checkoutClient';
 import { useLang } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
@@ -60,6 +60,28 @@ export function FamBuyButton({ course }: { course: FamCourse }) {
   const { t } = useLang();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
+
+  // Curso incluído em passes de licença (accessProducts — EASA M10,
+  // 21/dez/2026): não há checkout do próprio curso; o botão leva à
+  // casa onde os passes vivem, com a nota de inclusão.
+  if (course.accessProducts && course.accessProducts.length > 0) {
+    return (
+      <div className="space-y-2">
+        <div className="rounded-2xl border border-[#f59e0b] bg-[#fef3c7] p-3 text-xs text-[#92400e]">
+          {t('easaM10IncludedNote')}
+        </div>
+        <Button
+          asChild
+          className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400"
+        >
+          <Link href={ROUTES.easa}>
+            <Unlock className="h-4 w-4 mr-2" />
+            {t('easaM10PassesBtn')}
+          </Link>
+        </Button>
+      </div>
+    );
+  }
 
   async function buy() {
     setBusy(true);
@@ -135,11 +157,16 @@ function LockedCard({
         <CardContent className="space-y-3 text-sm text-[#334155]">
           <p>
             {t('fmModule')} {moduleNum} {t('fmGateBodyA')}{' '}
-            <strong>{isTrainingCourse(course) ? `${t('trChip')} — ${course.title}` : `FAM One — ${course.title}`}</strong>
+            <strong>{isTrainingCourse(course) ? `${t('trChip')} — ${course.title}` : isLicenceCourse(course) ? `${course.line} — ${course.title}` : `FAM One — ${course.title}`}</strong>
             {t('fmGateBodyB')}
           </p>
 
           <div className="rounded-2xl border border-[#d7dee8] bg-[#f7f8fa] p-3 space-y-1">
+            {course.accessProducts && course.accessProducts.length > 0 ? (
+              <div className="text-sm text-[#0b1e3a]">
+                <strong>{t('easaM10IncludedNote')}</strong>
+              </div>
+            ) : (
             <div className="text-sm text-[#0b1e3a]">
               <strong>{price}</strong> ·{' '}
               {training ? t('plOneTimeLabel') : `${t('fmOneTime')} · ${t('fmSixMonths')}`}
@@ -150,6 +177,7 @@ function LockedCard({
                 </>
               ) : null}
             </div>
+            )}
             <div className="text-xs text-[#64748b]">
               {course.moduleCount} {t('fmModules')} · {course.lessonCount}{' '}
               {t('fmLessons')} · {course.questionCount} {t('fmQuestions')}

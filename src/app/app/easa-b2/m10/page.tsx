@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
+import EasaM10CourseCard from '@/components/spaces/EasaM10CourseCard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
@@ -38,6 +39,10 @@ export default function EasaStudyPage() {
   const title = deck?.title ?? 'Module 10 – Aviation Legislation (Category B2)';
 
   return (
+    <>
+      {/* O Curso do Módulo 10 (21/dez/2026): curso desenhado da casa
+          incluído no passe da trilha — cartão de entrada sobre o motor. */}
+      <EasaM10CourseCard licenceId="easa-b2" />
     <EntitlementGuard moduleKey="easa-b2.m10" title={title}>
       {deck ? (
         <AdvancedEngine
@@ -68,5 +73,6 @@ export default function EasaStudyPage() {
         <div className="p-4 md:p-8 text-sm text-[#334155]">Loading…</div>
       )}
     </EntitlementGuard>
+    </>
   );
 }

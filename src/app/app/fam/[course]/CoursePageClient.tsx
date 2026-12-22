@@ -97,7 +97,7 @@ export default function CoursePageClient({ slug }: { slug: string }) {
             {isTrainingCourse(course)
               ? t('trChip')
               : isLicenceCourse(course)
-                ? `AME One · ${course.aircraft}`
+                ? `${course.line} · ${course.aircraft}`
                 : `FAM One · ${course.aircraft}`}
           </div>
 
@@ -189,9 +189,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
             ? t('rgcNotCertFull')
             : course.slug === 'str1'
               ? t('strNotCertFull')
-              : isLicenceCourse(course)
-                ? t('lcNotCertFull')
-                : t('fmNotCertFull')}
+              : course.slug === 'easa-m10'
+                ? t('easaM10NotCertFull')
+                : isLicenceCourse(course)
+                  ? t('lcNotCertFull')
+                  : t('fmNotCertFull')}
       </div>
 
       {showTabs && (

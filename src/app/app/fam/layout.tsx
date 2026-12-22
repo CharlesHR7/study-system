@@ -29,9 +29,12 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   // Curso Structures (21/dez/2026): aviso próprio — nomeia as fontes
   // de estruturas (TP 12881, FAA-H-8083-31B, AC 43.13).
   const strc = pathname?.startsWith('/app/fam/str1') ?? false;
+  // Curso EASA M10 (21/dez/2026): casca da casa EASA — título EASA One
+  // e aviso próprio (fontes EUR-Lex/EASA), nunca os da casa AME.
+  const easaM10 = pathname?.startsWith('/app/fam/easa-m10') ?? false;
   return (
     <AppShell
-      title={training ? t('trChip') : licence ? 'AME One' : 'FAM One'}
+      title={training ? t('trChip') : easaM10 ? 'EASA One' : licence ? 'AME One' : 'FAM One'}
       subtitle={training ? t('trShellSubtitle') : t('fmShellSubtitle')}
       backHref={ROUTES.appHome}
       backLabel={t('libBack')}
@@ -44,9 +47,11 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
             ? t('rgcNotCertShort')
             : strc
               ? t('strNotCertShort')
-              : licence
-                ? t('lcNotCertShort')
-                : t('fmNotCertShort')}
+              : easaM10
+                ? t('easaM10NotCertShort')
+                : licence
+                  ? t('lcNotCertShort')
+                  : t('fmNotCertShort')}
       </p>
       {children}
     </AppShell>
