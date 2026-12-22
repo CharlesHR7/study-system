@@ -1,6 +1,6 @@
 import { prisma } from '@/lib/prisma';
 import { NextRequest, NextResponse } from 'next/server';
-import { getStripe, ALL_LICENCES } from '@/lib/stripe';
+import { getStripe, ALL_LICENCES, ALL_EASA_LICENCES } from '@/lib/stripe';
 import {
   classifyRefund,
   revokedEntitlementUpdate,
@@ -491,9 +491,13 @@ async function processEvent(event: any, stripe: any): Promise<NextResponse> {
           // Plano avulso do logbook (assinatura anual): liga o logbook em
           // todas as licenças, sem mudar o plano de estudos de nenhuma, e
           // grava o fim do período vigente no relógio próprio do logbook.
+          // Desde 22/dez/2026 a lista inclui as trilhas EASA: o logbook
+          // de experiência prática Part-66 existe e o avulso destrava-o
+          // como destrava os logbooks AME. (FAA/ANAC não têm logbook —
+          // decisão do dono do mesmo dia — e não entram.)
           const logbookExpiresAt = logbookPeriodEnd;
           purchaseExpiresAt = logbookExpiresAt;
-          for (const licenseId of ALL_LICENCES) {
+          for (const licenseId of [...ALL_LICENCES, ...ALL_EASA_LICENCES]) {
             await tx.licenseEntitlement.upsert({
               where: { userId_licenseId: { userId, licenseId } },
               update: { logbook: true, ...(logbookExpiresAt ? { logbookExpiresAt } : {}) },

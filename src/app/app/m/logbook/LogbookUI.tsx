@@ -181,6 +181,15 @@ const LOGO_SRC = '/logo.png'; // logótipo da casa (Hangar 101), em /public
 
 const signatoryRows = Array.from({ length: 15 }, (_, i) => i);
 
+/** A licença/categoria impressa na capa de um logbook: TC (M/E/S/B)
+    ou a categoria Part-66 do logbook EASA (A/B1/B2/B3). É SEMPRE
+    derivada da licenceKey da rota — nunca uma escolha livre. */
+type CoverLicenceType = 'M' | 'E' | 'S' | 'B' | 'A' | 'B1' | 'B2' | 'B3';
+
+const COVER_LICENCE_TYPES: readonly string[] = [
+  'M', 'E', 'S', 'B', 'A', 'B1', 'B2', 'B3',
+];
+
 function storageKey(logbookId: string, suffix: string) {
   return `ameone_logbook_${logbookId}_${suffix}`;
 }
@@ -192,15 +201,19 @@ export default function LogbookUI({
   logbookId: string;
   licenceKey?: string;
 }) {
-  // The task list belongs to the logbook's route (M/E/S/Balloons), not
-  // to the cover-letter selector: TC AWM 566 Appendix B – Part 1 gives
-  // M and E the same 386-task ATA pool, S adds its 104 specific tasks
-  // (490 total), and Balloons keeps the legacy list until the official
-  // Part 2 text is retrieved. Data + IDs: src/lib/logbookTasks.ts.
+  // The task list belongs to the logbook's route (M/E/S/Balloons, or
+  // the EASA Part-66 category), not to the cover-letter selector:
+  // TC AWM 566 Appendix B – Part 1 gives M and E the same 386-task
+  // ATA pool, S adds its 104 specific tasks (490 total), and Balloons
+  // keeps the legacy list until the official Part 2 text is
+  // retrieved. The EASA logbooks (easa-a/b1/b2/b3) share the single
+  // Appendix II to AMC to Part-66 Section A pool (486 tasks).
+  // Data + IDs: src/lib/logbookTasks.ts / logbookTasksEasa.ts.
   const TASK_GROUPS = useMemo(
     () => getLogbookTaskGroups(licenceKey),
     [licenceKey],
   );
+  const isEasa = licenceKey.startsWith('easa-');
   const GROUP_RANGES = useMemo(() => groupRanges(TASK_GROUPS), [TASK_GROUPS]);
   const TOTAL_ROWS = useMemo(() => countTasks(TASK_GROUPS), [TASK_GROUPS]);
   // Flat stable task IDs in row order (rowIndex -> taskId).
@@ -287,21 +300,30 @@ export default function LogbookUI({
   const [fileNumber, setFileNumber] = useState('');
 
   // A licença da capa é a DESTE logbook — a da rota que o abre
-  // (m/e/s/balloons) — nunca uma escolha livre: cada página de
-  // logbook é de uma licença só. O selector livre antigo, com
-  // default 'M', punha "Licence: M — Airplane & Helicopter" na
-  // capa do logbook de Balloons (verificação autenticada como
-  // Compra Teste, 22/dez/2026). Valores guardados que divirjam
-  // são corrigidos para a licença própria nos carregamentos.
-  const ownLicenceType: 'M' | 'E' | 'S' | 'B' =
+  // (m/e/s/balloons, ou a categoria Part-66 das rotas easa-*) —
+  // nunca uma escolha livre: cada página de logbook é de uma
+  // licença só. O selector livre antigo, com default 'M', punha
+  // "Licence: M — Airplane & Helicopter" na capa do logbook de
+  // Balloons (verificação autenticada como Compra Teste,
+  // 22/dez/2026). Valores guardados que divirjam são corrigidos
+  // para a licença própria nos carregamentos.
+  const ownLicenceType: CoverLicenceType =
     licenceKey === 'e'
       ? 'E'
       : licenceKey === 's'
         ? 'S'
         : licenceKey === 'balloons'
           ? 'B'
-          : 'M';
-  const [licenceType, setLicenceType] = useState<'M' | 'E' | 'S' | 'B'>(
+          : licenceKey === 'easa-a'
+            ? 'A'
+            : licenceKey === 'easa-b1'
+              ? 'B1'
+              : licenceKey === 'easa-b2'
+                ? 'B2'
+                : licenceKey === 'easa-b3'
+                  ? 'B3'
+                  : 'M';
+  const [licenceType, setLicenceType] = useState<CoverLicenceType>(
     ownLicenceType,
   );
 
@@ -339,6 +361,15 @@ export default function LogbookUI({
   const [initialsField, setInitialsField] = useState<string[]>(() =>
     Array(TOTAL_ROWS).fill(''),
   );
+  // EASA-only per-entry fields (organização + referência AMM/IPC/
+  // SRM). Existem em todos os logbooks por uniformidade do estado —
+  // nos TC ficam sempre '' e nenhuma coluna os mostra.
+  const [organisation, setOrganisation] = useState<string[]>(() =>
+    Array(TOTAL_ROWS).fill(''),
+  );
+  const [reference, setReference] = useState<string[]>(() =>
+    Array(TOTAL_ROWS).fill(''),
+  );
 
   const [selectedSignatoryIndex, setSelectedSignatoryIndex] = useState<
     number[]
@@ -355,13 +386,15 @@ export default function LogbookUI({
   const latestMirrorStateRef = useRef({
     applicantName: '',
     fileNumber: '',
-    licenceType: 'M' as 'M' | 'E' | 'S' | 'B',
+    licenceType: 'M' as CoverLicenceType,
     signatories: [] as Signatory[],
     taskStatus: [] as TaskStatus[],
     dateCompleted: [] as string[],
     aircraftOrComponent: [] as string[],
     regOrSerial: [] as string[],
     initialsField: [] as string[],
+    organisation: [] as string[],
+    reference: [] as string[],
     selectedSignatoryIndex: [] as number[],
     signedBySignatoryIndex: [] as number[],
   });
@@ -375,6 +408,8 @@ export default function LogbookUI({
     aircraftOrComponent,
     regOrSerial,
     initialsField,
+    organisation,
+    reference,
     selectedSignatoryIndex,
     signedBySignatoryIndex,
   };
@@ -391,6 +426,8 @@ export default function LogbookUI({
         aircraftOrComponent: latest.aircraftOrComponent,
         regOrSerial: latest.regOrSerial,
         initialsField: latest.initialsField,
+        organisation: latest.organisation,
+        reference: latest.reference,
         selectedSignatoryIndex: latest.selectedSignatoryIndex,
         signedBySignatoryIndex: latest.signedBySignatoryIndex,
       },
@@ -487,7 +524,7 @@ export default function LogbookUI({
         // sempre a licença deste logbook (ownLicenceType).
         if (parsed?.licenceType) {
           const t = String(parsed.licenceType).toUpperCase();
-          if (t === 'M' || t === 'E' || t === 'S' || t === 'B') {
+          if (COVER_LICENCE_TYPES.includes(t)) {
             setLicenceType(ownLicenceType);
           } else if (t === 'M1/M2' || t === 'M1M2') {
             setLicenceType(ownLicenceType); // previous value -> own licence
@@ -536,6 +573,8 @@ export default function LogbookUI({
           setAircraftOrComponent(arr.aircraftOrComponent);
           setRegOrSerial(arr.regOrSerial);
           setInitialsField(arr.initialsField);
+          setOrganisation(arr.organisation);
+          setReference(arr.reference);
           setSelectedSignatoryIndex(arr.selectedSignatoryIndex);
           setSignedBySignatoryIndex(arr.signedBySignatoryIndex);
         }
@@ -582,6 +621,8 @@ export default function LogbookUI({
             aircraftOrComponent,
             regOrSerial,
             initialsField,
+            organisation,
+            reference,
             selectedSignatoryIndex,
             signedBySignatoryIndex,
           },
@@ -629,6 +670,8 @@ export default function LogbookUI({
               aircraftOrComponent,
               regOrSerial,
               initialsField,
+              organisation,
+              reference,
               selectedSignatoryIndex,
               signedBySignatoryIndex,
             },
@@ -663,6 +706,8 @@ export default function LogbookUI({
     aircraftOrComponent,
     regOrSerial,
     initialsField,
+    organisation,
+    reference,
     selectedSignatoryIndex,
     signedBySignatoryIndex,
     expandedGroups,
@@ -831,7 +876,7 @@ export default function LogbookUI({
             setApplicantName(payload.cover.applicantName);
             setFileNumber(payload.cover.fileNumber);
             const t = String(payload.cover.licenceType).toUpperCase();
-            if (t === 'M' || t === 'E' || t === 'S' || t === 'B') {
+            if (COVER_LICENCE_TYPES.includes(t)) {
               // A capa é sempre a licença deste logbook.
               setLicenceType(ownLicenceType);
             }
@@ -840,6 +885,8 @@ export default function LogbookUI({
             setAircraftOrComponent(arr.aircraftOrComponent);
             setRegOrSerial(arr.regOrSerial);
             setInitialsField(arr.initialsField);
+            setOrganisation(arr.organisation);
+            setReference(arr.reference);
             setSelectedSignatoryIndex(arr.selectedSignatoryIndex);
             setSignedBySignatoryIndex(arr.signedBySignatoryIndex);
             lastMirroredHashRef.current = snapshot.contentHash;
@@ -920,6 +967,26 @@ export default function LogbookUI({
     totalApplicable === 0
       ? 0
       : Math.round((signedCount / totalApplicable) * 100);
+
+  // EASA coverage (vista de orientação): tarefas do Appendix II com
+  // experiência registada (data preenchida) ou assinadas, sobre as
+  // aplicáveis. A referência do AMC 66.A.30 é uma amostra
+  // representativa de ~50% das tarefas relevantes para a categoria —
+  // o medidor NÃO promete aceitação: quem confirma é a autoridade
+  // competente do Estado-Membro.
+  const easaCoveredCount = useMemo(
+    () =>
+      taskStatus.filter(
+        (s, i) =>
+          s !== 'na' &&
+          (dateCompleted[i] !== '' || auditedSigned.has(TASK_IDS[i])),
+      ).length,
+    [taskStatus, dateCompleted, auditedSigned],
+  );
+  const easaCoveragePercent =
+    totalApplicable === 0
+      ? 0
+      : Math.round((easaCoveredCount / totalApplicable) * 100);
 
   const isRowLocked = (status: TaskStatus) => status === 'signed' || status === 'na';
 
@@ -1147,7 +1214,15 @@ export default function LogbookUI({
         ? 'Avionics'
         : licenceType === 'S'
           ? 'Structures'
-          : 'Balloon';
+          : licenceType === 'B'
+            ? 'Balloon'
+            : licenceType === 'A'
+              ? 'Line Maintenance Mechanic'
+              : licenceType === 'B1'
+                ? 'Mechanical'
+                : licenceType === 'B2'
+                  ? 'Avionics'
+                  : 'Piston Aeroplanes — non-pressurised, up to 2 000 kg MTOM';
 
   // Header for content pages (not shown on covers)
   const PrintContentHeader = () => (
@@ -1341,29 +1416,68 @@ export default function LogbookUI({
 
           {/* Progress bar (screen-only) */}
           <div className="px-3 pb-2">
-            <div className="flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
-              <div>
-                Progress: <strong>{signedCount}</strong> signed off
-                (verified)
-                {localSignedCount > 0 && (
-                  <>
-                    {' '}
-                    · <strong>{localSignedCount}</strong> local — not
-                    verified
-                  </>
-                )}{' '}
-                · of <strong>{totalApplicable}</strong> applicable
-              </div>
-              <div>
-                <strong>{progressPercent}%</strong>
-              </div>
-            </div>
-            <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-white/20">
-              <div
-                className="h-full rounded-full bg-amber-500"
-                style={{ width: `${progressPercent}%` }}
-              />
-            </div>
+            {isEasa ? (
+              <>
+                <div className="flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
+                  <div>
+                    Appendix II coverage: <strong>{easaCoveredCount}</strong>{' '}
+                    tasks recorded · of <strong>{totalApplicable}</strong>{' '}
+                    applicable
+                  </div>
+                  <div>
+                    <strong>{easaCoveragePercent}%</strong>
+                  </div>
+                </div>
+                <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-white/20">
+                  <div
+                    className="h-full rounded-full bg-amber-500"
+                    style={{ width: `${easaCoveragePercent}%` }}
+                  />
+                </div>
+                <p className="mt-1.5 text-[11px] font-normal normal-case tracking-normal text-slate-300">
+                  Guidance only: AMC 66.A.30 looks for a representative
+                  cross-section of the Appendix II tasks relevant to your
+                  category — a 50% cross-section is the reference in the
+                  AMC. Countersigned: <strong>{signedCount}</strong>{' '}
+                  (verified)
+                  {localSignedCount > 0 && (
+                    <>
+                      {' '}
+                      · <strong>{localSignedCount}</strong> local — not
+                      verified
+                    </>
+                  )}
+                  . Your competent authority confirms what counts — this
+                  meter does not promise acceptance.
+                </p>
+              </>
+            ) : (
+              <>
+                <div className="flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-300">
+                  <div>
+                    Progress: <strong>{signedCount}</strong> signed off
+                    (verified)
+                    {localSignedCount > 0 && (
+                      <>
+                        {' '}
+                        · <strong>{localSignedCount}</strong> local — not
+                        verified
+                      </>
+                    )}{' '}
+                    · of <strong>{totalApplicable}</strong> applicable
+                  </div>
+                  <div>
+                    <strong>{progressPercent}%</strong>
+                  </div>
+                </div>
+                <div className="mt-1 h-2 w-full overflow-hidden rounded-full bg-white/20">
+                  <div
+                    className="h-full rounded-full bg-amber-500"
+                    style={{ width: `${progressPercent}%` }}
+                  />
+                </div>
+              </>
+            )}
           </div>
         </div>
 
@@ -1406,13 +1520,16 @@ export default function LogbookUI({
 
             <div className="relative flex-1 flex flex-col items-center justify-center px-10 text-center">
               <div className="text-[14px] font-semibold">
-                Transport Canada – Maintenance Task Log
+                {isEasa
+                  ? 'EASA Part-66 — Practical Experience Logbook'
+                  : 'Transport Canada – Maintenance Task Log'}
               </div>
 
               <div className="text-[46px] font-black mt-3">LOGBOOK</div>
 
               <div className="mt-3 text-[16px]">
-                Licence: <span className="font-semibold">{licenceType}</span>{' '}
+                {isEasa ? 'Category' : 'Licence'}:{' '}
+                <span className="font-semibold">{licenceType}</span>{' '}
                 <span className="text-gray-700">— {licenceSubtitle}</span>
               </div>
 
@@ -1474,43 +1591,102 @@ export default function LogbookUI({
         {/* Instructions */}
         <div className="px-2 py-2 border-b border-black">
           <div className="font-semibold mb-1">Instructions</div>
-          <p>
-            The Maintenance Task List below is based on paragraph 566.03(4)(e) and
-            Appendix B of Chapter 566 of the Airworthiness. Applicants utilizing
-            this document, including persons authorized to certify the completion
-            of tasks, should be familiar with these requirements to properly
-            complete this document as a means for an applicant to establish proof
-            of skill.
-          </p>
-          <p className="mt-1">
-            Applicants cannot sign for their own maintenance tasks regardless of
-            whether they hold a rating, foreign licence, or authority within an
-            organization to sign a maintenance release or equivalent release.
-          </p>
-          <p className="mt-1">
-            Only tasks completed which have been subject to a maintenance release
-            or equivalent are acceptable. Tasks completed are to be initialled by
-            the holder of an AME licence or equivalent person attesting to its
-            completion by the applicant, and that the person has observed the work
-            to the extent necessary and confirm that the applicant has completed
-            the tasks in accordance with the standards of airworthiness.
-          </p>
-          <p className="mt-1">
-            The applicant is responsible to ensure that the tasks performed are
-            applicable to the rating sought and to the aircraft, systems or
-            components for which the experience is being claimed.
-          </p>
-          <p className="mt-1">
-            Where a maintenance task has been initialled by a foreign AME licence
-            holder or by an equivalent person holding an authority such as a Shop
-            Certification Authority (SCA), the applicant is to provide certified
-            true copies of the person’s foreign licence or authority along with
-            this document for review.
-          </p>
-          <p className="mt-1">
-            Each signatory is required to complete the information below (limit of
-            15 signatories):
-          </p>
+          {isEasa ? (
+            <>
+              <p>
+                This logbook records practical maintenance experience for an
+                EASA Part-66 aircraft maintenance licence (point 66.A.30 of
+                Part-66). The task list below is Appendix II to AMC to
+                Part-66 — “Aircraft Type Practical Experience and
+                On-the-Job Training — List of Tasks”, Section A (aeroplanes
+                and helicopters), the list the Acceptable Means of
+                Compliance point to for demonstrating basic practical
+                experience. The task-type letters shown next to each task
+                (LOC, INS, FOT, SGH, R/I, MEL, TS) are a study aid added by
+                Hangar 101 from the task wording, using the Appendix II/III
+                glossary — they are not part of the official list.
+              </p>
+              <p className="mt-1">
+                Experience must be gained on aircraft in operation, under
+                the supervision of certifying staff. Each task you record
+                should be countersigned by the supervisor who oversaw the
+                work — enter their details in the Signatory Information
+                below and ask them to sign. Only record tasks you actually
+                performed yourself; applicants cannot countersign their own
+                tasks.
+              </p>
+              <p className="mt-1">
+                The experience required by 66.A.30 depends on your category
+                and background. Category A, B1.2, B1.4 and B3: 3 years of
+                practical maintenance experience on operating aircraft (2
+                years for a skilled worker in another technical trade; 1
+                year after completing a basic training course approved under
+                Part-147). Category B1.1, B1.3 and B2: 5 years (3 years for
+                a skilled worker; 2 years after an approved Part-147 basic
+                course). In every case at least 1 year must be recent
+                experience, and the experience must have been gained within
+                the 10 years before the application. AMC 66.A.30 looks for
+                a representative cross-section of the Appendix II tasks
+                relevant to the category — a 50% cross-section is the
+                reference given in the AMC.
+              </p>
+              <p className="mt-1">
+                There is no single European logbook format: Part-66 licences
+                are issued by the competent authority of an EU Member State,
+                and that authority confirms the format it accepts. This
+                logbook carries the data items the authorities commonly ask
+                for — date, organisation, aircraft type and registration,
+                task, maintenance-data reference and the supervisor’s
+                countersignature — so confirm with your authority before
+                you submit it. The coverage meter in the app is guidance
+                only; it does not promise acceptance.
+              </p>
+              <p className="mt-1">
+                Each signatory is required to complete the information below
+                (limit of 15 signatories):
+              </p>
+            </>
+          ) : (
+            <>
+              <p>
+                The Maintenance Task List below is based on paragraph 566.03(4)(e) and
+                Appendix B of Chapter 566 of the Airworthiness. Applicants utilizing
+                this document, including persons authorized to certify the completion
+                of tasks, should be familiar with these requirements to properly
+                complete this document as a means for an applicant to establish proof
+                of skill.
+              </p>
+              <p className="mt-1">
+                Applicants cannot sign for their own maintenance tasks regardless of
+                whether they hold a rating, foreign licence, or authority within an
+                organization to sign a maintenance release or equivalent release.
+              </p>
+              <p className="mt-1">
+                Only tasks completed which have been subject to a maintenance release
+                or equivalent are acceptable. Tasks completed are to be initialled by
+                the holder of an AME licence or equivalent person attesting to its
+                completion by the applicant, and that the person has observed the work
+                to the extent necessary and confirm that the applicant has completed
+                the tasks in accordance with the standards of airworthiness.
+              </p>
+              <p className="mt-1">
+                The applicant is responsible to ensure that the tasks performed are
+                applicable to the rating sought and to the aircraft, systems or
+                components for which the experience is being claimed.
+              </p>
+              <p className="mt-1">
+                Where a maintenance task has been initialled by a foreign AME licence
+                holder or by an equivalent person holding an authority such as a Shop
+                Certification Authority (SCA), the applicant is to provide certified
+                true copies of the person’s foreign licence or authority along with
+                this document for review.
+              </p>
+              <p className="mt-1">
+                Each signatory is required to complete the information below (limit of
+                15 signatories):
+              </p>
+            </>
+          )}
         </div>
 
         {/* Signatory title — accordion header (house pattern:
@@ -1851,34 +2027,73 @@ export default function LogbookUI({
           <div className="font-semibold mb-1">
             Instructions to complete the maintenance task list:
           </div>
-          <ul className="list-disc pl-5">
-            <li>
-              <strong>Date completed</strong> – year, month, day, e.g., YYYY-MM-DD.
-            </li>
-            <li>
-              <strong>Aircraft type</strong> – model based on aircraft Type Certificate
-              Data Sheet (TCDS).
-            </li>
-            <li>
-              <strong>Component</strong> – e.g., starter generator.
-            </li>
-            <li>
-              <strong>Aircraft registration</strong> – aircraft marks e.g., C-GCFJ.
-            </li>
-            <li>
-              <strong>Component serial number</strong> – serial number from the
-              component data plate.
-            </li>
-            <li>
-              <strong>Initials of AME or equivalent person</strong> – initials of a
-              person listed in signatory table.
-            </li>
-          </ul>
+          {isEasa ? (
+            <ul className="list-disc pl-5">
+              <li>
+                <strong>Date completed</strong> – year, month, day, e.g., YYYY-MM-DD.
+              </li>
+              <li>
+                <strong>Organisation</strong> – the approved maintenance
+                organisation (Part-145 / Part-147) where the task was
+                performed.
+              </li>
+              <li>
+                <strong>Aircraft type</strong> – model based on aircraft Type Certificate
+                Data Sheet (TCDS).
+              </li>
+              <li>
+                <strong>Component</strong> – e.g., starter generator.
+              </li>
+              <li>
+                <strong>Aircraft registration</strong> – aircraft marks e.g., D-ABCD.
+              </li>
+              <li>
+                <strong>Component serial number</strong> – serial number from the
+                component data plate.
+              </li>
+              <li>
+                <strong>Reference</strong> – the maintenance data used for the
+                task (AMM / IPC / SRM chapter or task number, work order…).
+              </li>
+              <li>
+                <strong>Initials of supervising certifying staff</strong> –
+                initials of a person listed in the signatory table.
+              </li>
+            </ul>
+          ) : (
+            <ul className="list-disc pl-5">
+              <li>
+                <strong>Date completed</strong> – year, month, day, e.g., YYYY-MM-DD.
+              </li>
+              <li>
+                <strong>Aircraft type</strong> – model based on aircraft Type Certificate
+                Data Sheet (TCDS).
+              </li>
+              <li>
+                <strong>Component</strong> – e.g., starter generator.
+              </li>
+              <li>
+                <strong>Aircraft registration</strong> – aircraft marks e.g., C-GCFJ.
+              </li>
+              <li>
+                <strong>Component serial number</strong> – serial number from the
+                component data plate.
+              </li>
+              <li>
+                <strong>Initials of AME or equivalent person</strong> – initials of a
+                person listed in signatory table.
+              </li>
+            </ul>
+          )}
         </div>
 
         {/* Maintenance Task Log */}
         <div className="px-2 pt-2">
-          <div className="font-semibold mb-1">MAINTENANCE TASK LIST</div>
+          <div className="font-semibold mb-1">
+            {isEasa
+              ? 'PRACTICAL EXPERIENCE TASK LIST — APPENDIX II TO AMC TO PART-66'
+              : 'MAINTENANCE TASK LIST'}
+          </div>
         </div>
 
         <table className="w-full border-t border-black border-collapse">
@@ -1897,8 +2112,20 @@ export default function LogbookUI({
               <th className="border-b border-l border-black px-2 py-1 w-[22%]">
                 Aircraft Registration or Component Serial Number
               </th>
+              {isEasa && (
+                <>
+                  <th className="border-b border-l border-black px-2 py-1 w-[13%]">
+                    Organisation
+                  </th>
+                  <th className="border-b border-l border-black px-2 py-1 w-[13%]">
+                    Reference (AMM/IPC/SRM)
+                  </th>
+                </>
+              )}
               <th className="border-b border-l border-black px-2 py-1 w-[16%]">
-                Initials of AME or equivalent person
+                {isEasa
+                  ? 'Initials of supervising certifying staff'
+                  : 'Initials of AME or equivalent person'}
               </th>
             </tr>
           </thead>
@@ -1919,7 +2146,7 @@ export default function LogbookUI({
                   {isFirstSGroup && (
                     <tr>
                       <td
-                        colSpan={6}
+                        colSpan={isEasa ? 8 : 6}
                         className="border-t border-black bg-[#e7e2d4] px-2 py-1 font-semibold"
                       >
                         SPECIFIC TASKS ASSOCIATED WITH THE S RATING
@@ -2014,6 +2241,22 @@ export default function LogbookUI({
                         isExpanded ? 'py-2' : 'py-1',
                       )}
                     />
+                    {isEasa && (
+                      <>
+                        <td
+                          className={cx(
+                            'border-t border-l border-black px-2',
+                            isExpanded ? 'py-2' : 'py-1',
+                          )}
+                        />
+                        <td
+                          className={cx(
+                            'border-t border-l border-black px-2',
+                            isExpanded ? 'py-2' : 'py-1',
+                          )}
+                        />
+                      </>
+                    )}
                   </tr>
 
                   {isExpanded &&
@@ -2067,7 +2310,14 @@ export default function LogbookUI({
 
                           <td className="border-t border-l border-black px-2 py-1">
                             <div className="flex items-start justify-between gap-2">
-                              <span>• {task.text}</span>
+                              <span>
+                                • {task.text}
+                                {task.types && task.types.length > 0 && (
+                                  <span className="ml-2 text-[9px] font-semibold uppercase tracking-wide text-gray-500">
+                                    {task.types.join(' · ')}
+                                  </span>
+                                )}
+                              </span>
                               <span className="screen-only text-[10px] text-gray-500">
                                 {getRowStatusLabel(rowIndex)}
                               </span>
@@ -2130,6 +2380,48 @@ export default function LogbookUI({
                               )}
                             />
                           </td>
+
+                          {isEasa && (
+                            <>
+                              <td className="border-t border-l border-black px-1 py-1">
+                                <input
+                                  type="text"
+                                  value={organisation[rowIndex]}
+                                  onChange={(e) =>
+                                    setOrganisation((prev) => {
+                                      const next = [...prev];
+                                      next[rowIndex] = e.target.value;
+                                      return next;
+                                    })
+                                  }
+                                  readOnly={locked}
+                                  className={cx(
+                                    'w-full h-6 border border-gray-300 bg-[#f7f8fa]',
+                                    locked && 'bg-gray-200 text-gray-700',
+                                  )}
+                                />
+                              </td>
+
+                              <td className="border-t border-l border-black px-1 py-1">
+                                <input
+                                  type="text"
+                                  value={reference[rowIndex]}
+                                  onChange={(e) =>
+                                    setReference((prev) => {
+                                      const next = [...prev];
+                                      next[rowIndex] = e.target.value;
+                                      return next;
+                                    })
+                                  }
+                                  readOnly={locked}
+                                  className={cx(
+                                    'w-full h-6 border border-gray-300 bg-[#f7f8fa]',
+                                    locked && 'bg-gray-200 text-gray-700',
+                                  )}
+                                />
+                              </td>
+                            </>
+                          )}
 
                           {/* Initials + signature preview when signed */}
                           <td className="border-t border-l border-black px-1 py-1">

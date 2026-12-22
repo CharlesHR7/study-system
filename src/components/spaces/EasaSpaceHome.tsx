@@ -100,6 +100,19 @@ export default function EasaSpaceHome({ space, licenceId }: { space: UserSpace; 
           icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
         />
       ))}
+      {/* Logbook de experiência prática Part-66 (22/dez/2026): a
+          página e os registos são gratuitos, como nos logbooks AME;
+          imprimir/signatários/pedidos destravam com a flag `logbook`
+          do passe desta trilha ou com o plano avulso. Texto em
+          inglês, como a própria página do logbook. */}
+      <ModuleShortcutCard
+        title="Part-66 Experience Logbook"
+        description="Record your practical experience against the Appendix II to AMC to Part-66 task list. Recording is free; printing and signatories unlock with the track pass or the standalone Logbook plan."
+        href={ROUTES.licenseLogbook(licenceId)}
+        moduleKey={`${licenceId}.logbook`}
+        badgeText={t('pvLive')}
+        icon={<BookOpen className="h-4 w-4 text-[#0d213f]" />}
+      />
     </div>
   );
 
