@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 27031, `draft count is 27,031 (got ${draft})`); // 26,899 + 132 perguntas de curso do faag1 (FAA General, 22/dez/2026 — perguntas de curso FAM-FAAG1, NÃO banco de exame)
+check(draft === 27223, `draft count is 27,223 (got ${draft})`); // 27,031 + 192 perguntas de curso do faaa1 (FAA Airframe, 22/dez/2026 — perguntas de curso FAM-FAAA1, NÃO banco de exame)
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

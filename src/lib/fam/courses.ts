@@ -30,6 +30,7 @@ import reg1Meta from '../../../data/fam/reg1/metadata.json';
 import str1Meta from '../../../data/fam/str1/metadata.json';
 import tcm1Meta from '../../../data/fam/tcm1/metadata.json';
 import faag1Meta from '../../../data/fam/faag1/metadata.json';
+import faaa1Meta from '../../../data/fam/faaa1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -301,6 +302,16 @@ export const FAM_COURSES: FamCourse[] = [
   // General (data/faa-general) NÃO é tocado — examCode próprio
   // (FAM-FAAG1). Páginas desenhadas como o HF1/tcm1.
   toCourse('faag1', faag1Meta),
+  // FAA Airframe — The AMA Course (faaa1, 22/dez/2026): curso de
+  // LICENÇA sobre este motor (category 'licence'). Produto = o passe
+  // da prova 'faa-airframe': quem tem o passe AMA tem o curso
+  // (accessProducts ['faa-airframe']) — não se vende avulso. 16
+  // módulos, 64 lições, 192 perguntas, espinha no ACS do AMT
+  // (FAA-S-ACS-1, áreas AMA.I–AMA.XV) e no handbook oficial
+  // FAA-H-8083-31B. O banco FAA Airframe (data/faa-airframe) NÃO é
+  // tocado — examCode próprio (FAM-FAAA1). Páginas desenhadas como
+  // o HF1/faag1.
+  toCourse('faaa1', faaa1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do

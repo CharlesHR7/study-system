@@ -5,6 +5,7 @@ import EntitlementGuard from '@/components/EntitlementGuard';
 
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
+import Faaa1CourseCard from '@/components/spaces/Faaa1CourseCard';
 
 type Deck = { title: string; description: string; sections: DeckSection[] };
 
@@ -47,6 +48,7 @@ export default function FaaStudyPage() {
           moduleDescription={deck.description}
           sections={deck.sections}
           defaultTestQuestionCount={100}
+          courseSlot={<Faaa1CourseCard licenceId="faa-airframe" bare />}
         />
       ) : locked ? (
         <DeckLocked licenseId="faa-airframe" title={title} />
