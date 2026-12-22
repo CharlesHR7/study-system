@@ -77,7 +77,7 @@ The duty is also personal in a way worth stating plainly: **not reporting is its
 
 **Key terms:** *Service Difficulty Report (SDR)* — a report to Transport Canada of a failure, malfunction or defect with safety implications, made within the prescribed time. *Reportable service difficulty* — a failure, malfunction or defect of the kind the regulations prescribe for reporting under Subpart 521. *Three-day rule* — the prescribed reporting window: within three days after discovery of the service difficulty. *Continuing airworthiness* — the ongoing process, fed by service experience, of keeping a design safe throughout its life.
 
-**Licence bridge:** this module's framework is CAR Part V, *Airworthiness*. Subpart 521 — *Approval of the Design of Aeronautical Products* — is made under the design-approval provisions of the part, and TP 12881, the design-approval procedures material, supports it in practice. CAR 605.84, although it sits in Part VI, states the operating rule for Airworthiness Directives that Lesson 7.3 teaches: no take-off without compliance with the applicable directives. As always, the regulation itself governs — this module is the map, not the territory.
+**Licence bridge:** this module's framework is CAR Part V, *Airworthiness*. Subpart 521 — *Approval of the Design of Aeronautical Products* — is made under the design-approval provisions of the part, and the design-approval chapters of the Airworthiness Manual support it in practice. CAR 605.84, although it sits in Part VI, states the operating rule for Airworthiness Directives that Lesson 7.3 teaches: no take-off without compliance with the applicable directives. As always, the regulation itself governs — this module is the map, not the territory.
 
 ## Module 7 Glossary
 

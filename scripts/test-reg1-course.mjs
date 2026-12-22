@@ -1,6 +1,6 @@
 /* Curso REGS (reg1) — guarda estrutural (21/dez/2026).
    O curso segue o molde do Human Factors One / Balões (páginas
-   desenhadas): 12 módulos, 48 lições, 144 perguntas de curso
+   desenhadas): 13 módulos, 52 lições, 156 perguntas de curso
    (3 por lição), cada lição com "On the ramp", "Key terms", ponte
    para a licença na última lição de cada módulo, glossário por
    módulo, e media registada para TODAS as lições (fotografia de
@@ -18,12 +18,14 @@ function check(label, cond, extra = '') {
 
 const base = 'data/fam/reg1';
 const meta = JSON.parse(fs.readFileSync(`${base}/metadata.json`, 'utf8'));
-check('metadata: 12 módulos', meta.modules.length === 12, `=${meta.modules.length}`);
+check('metadata: 13 módulos', meta.modules.length === 13, `=${meta.modules.length}`);
 check('metadata: produto regs (passe da licença)', meta.product === 'regs');
+check('metadata: accessProducts [regs]', JSON.stringify(meta.accessProducts) === JSON.stringify(['regs']));
+check('metadata: âncora TP 14038 (guia vigente do exame REGS)', (meta.subtitle || '').includes('TP 14038') && !JSON.stringify(meta).includes('12881'));
 check('metadata: categoria licence', meta.category === 'licence');
 
 const mediaTs = fs.readFileSync('src/lib/fam/reg1Media.ts', 'utf8')
-  + ['partA', 'partB', 'partC', 'partD']
+  + ['partA', 'partB', 'partC', 'partD', 'partE']
     .map((p) => fs.readFileSync(`src/lib/fam/reg1MediaParts/${p}.ts`, 'utf8'))
     .join('\n');
 const mediaCodes = new Set([...mediaTs.matchAll(/^ {2}'(\d+\.\d+)':/gm)].map((m) => m[1]));
@@ -72,8 +74,8 @@ for (const mod of meta.modules) {
   totalQuestions += qs.length;
 }
 
-check('total: 48 lições', totalLessons === 48, `=${totalLessons}`);
-check('total: 144 perguntas', totalQuestions === 144, `=${totalQuestions}`);
+check('total: 52 lições', totalLessons === 52, `=${totalLessons}`);
+check('total: 156 perguntas', totalQuestions === 156, `=${totalQuestions}`);
 
 // Fotografias referenciadas têm de existir em public/figures/reg1/
 for (const m of mediaTs.matchAll(/src: '\/figures\/reg1\/([^']+)'/g)) {
