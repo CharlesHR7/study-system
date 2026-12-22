@@ -483,6 +483,29 @@
   text-decoration: underline;
 }
 
+/* Licence bridge (barra navy dos cursos desenhados, Hf1DesignedLesson):
+   os valores da bridge são <strong>/<em> dentro de HTML de prosa, mas a
+   barra é azul-marinho — as regras genéricas para fundos claros acima
+   (.lesson-prose strong { color:#0d213f }) e o prose-slate da página
+   demo pública pintavam esses valores da cor do fundo: o texto estava
+   no HTML mas INVISÍVEL (apanhado ao vivo pelo dono, 21/dez/2026,
+   EASA M7, lição de abnormal events — os níveis, o formato do exame
+   e a nota de corte desapareciam). Dentro de .h101-bridge, strong/em/
+   links usam cores claras; o !important vence qualquer wrapper de
+   prosa, presente ou futuro. Guarda: scripts/test-designed-bridges.mjs */
+.h101-bridge strong {
+  color: #ffffff !important;
+}
+
+.h101-bridge em {
+  color: #e2e8f0 !important;
+}
+
+.h101-bridge a {
+  color: #fbbf24 !important;
+  text-decoration: underline;
+}
+
 .lesson-prose blockquote {
   border-left: 3px solid #f59e0b;
   background: #fef3c7;

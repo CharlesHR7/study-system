@@ -99,7 +99,7 @@ function RenderBlock({ block }: { block: DesignedBlock }) {
       );
     case 'bridge':
       return (
-        <section className="rounded-[14px] bg-[#0b1e3a] px-4 py-3 text-white">
+        <section className="h101-bridge rounded-[14px] bg-[#0b1e3a] px-4 py-3 text-white">
           <div className="flex items-center gap-2">
             <Compass className="h-4 w-4 shrink-0 text-amber-400" />
             <h3 className="font-display text-[12px] font-extrabold uppercase tracking-[0.14em] text-amber-400">
