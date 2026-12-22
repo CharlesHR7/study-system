@@ -1152,13 +1152,7 @@ export default function LogbookUI({
       {featuresLocked && (
         <>
           {/* Sem passe, nem o Ctrl+P imprime o logbook: a folha
-              inteira some na media print e só o aviso aparece.
-              NOTA: <style> simples, NÃO <style jsx global> — um
-              segundo styled-jsx no mesmo componente (o bloco
-              principal dentro de .logbook-root) faz o compilador
-              falhar com "Detected nested styled-jsx tag" e o
-              deploy da Vercel caiu com isso a 22/dez/2026. O CSS
-              é global na mesma: o efeito é idêntico. */}
+              inteira some na media print e só o aviso aparece. */}
           <style>{`
             @media print {
               .logbook-root {
@@ -1166,6 +1160,13 @@ export default function LogbookUI({
               }
             }
           `}</style>
+          {/* NOTA (22/dez/2026): este bloco usa <style> simples, NÃO
+              <style jsx global> — um segundo styled-jsx no mesmo
+              componente (o bloco principal dentro de .logbook-root)
+              faz o compilador falhar com "Detected nested
+              styled-jsx tag"; foi isso que derrubou o deploy da
+              Vercel do commit dc89c7d. O CSS é global na mesma:
+              efeito idêntico, sem styled-jsx. */}
           <div className="print-only border border-black px-3 py-2 text-[11px]">
             Printing is included with a pass (or the standalone Logbook
             plan). On the free tier, your entries stay recorded in the
