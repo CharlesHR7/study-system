@@ -2,6 +2,7 @@ import { redirect } from 'next/navigation';
 
 import ForcePtBr from '@/components/anac/ForcePtBr';
 import ExamSpaceHome from '@/components/spaces/ExamSpaceHome';
+import Ancbas1CourseCard from '@/components/spaces/Ancbas1CourseCard';
 import { AnacExamNote } from '@/components/spaces/ExamNotes';
 import { getExamSpace, getExamWorldData } from '@/lib/examSpaceServer';
 import { getHubUser } from '@/lib/hub/server';
@@ -47,6 +48,7 @@ export default async function AnacBasicoSpacePage() {
           </p>
         }
         note={<AnacExamNote />}
+        courseSlot={<Ancbas1CourseCard licenceId="anac-basico" />}
       />
     </>
   );

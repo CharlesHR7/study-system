@@ -32,6 +32,7 @@ import tcm1Meta from '../../../data/fam/tcm1/metadata.json';
 import faag1Meta from '../../../data/fam/faag1/metadata.json';
 import faaa1Meta from '../../../data/fam/faaa1/metadata.json';
 import faap1Meta from '../../../data/fam/faap1/metadata.json';
+import ancbas1Meta from '../../../data/fam/ancbas1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -323,6 +324,19 @@ export const FAM_COURSES: FamCourse[] = [
   // é tocado — examCode próprio (FAM-FAAP1). Páginas desenhadas como
   // o HF1/faaa1.
   toCourse('faap1', faap1Meta),
+  // ANAC Básico — O Curso do Módulo Básico (MMA) (ancbas1,
+  // 22/dez/2026): curso de LICENÇA sobre este motor (category
+  // 'licence'). Produto = o passe 'anac-basico': o Básico é o módulo
+  // COMUM — quem compra CEL, GMP ou AVI recebe a linha 'anac-basico'
+  // no webhook (purchaseRules), e accessProducts lista os quatro
+  // passes ANAC para que qualquer passe ANAC abra o curso como abre
+  // o banco. Não se vende avulso. 17 módulos, 68 lições, 204
+  // perguntas, espinha na ementa oficial do Básico (RBAC 65 /
+  // IS 00-003 / IS 65-001). O banco ANAC Básico (data/anac-basico)
+  // NÃO é tocado — examCode próprio (FAM-ANCBAS). Páginas desenhadas
+  // como o HF1/faag1; marcadores do molde em inglês (chaves do
+  // parser), corpo em PT-BR.
+  toCourse('ancbas1', ancbas1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do
