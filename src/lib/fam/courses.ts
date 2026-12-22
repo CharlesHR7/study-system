@@ -31,6 +31,7 @@ import str1Meta from '../../../data/fam/str1/metadata.json';
 import tcm1Meta from '../../../data/fam/tcm1/metadata.json';
 import faag1Meta from '../../../data/fam/faag1/metadata.json';
 import faaa1Meta from '../../../data/fam/faaa1/metadata.json';
+import faap1Meta from '../../../data/fam/faap1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -312,6 +313,16 @@ export const FAM_COURSES: FamCourse[] = [
   // tocado — examCode próprio (FAM-FAAA1). Páginas desenhadas como
   // o HF1/faag1.
   toCourse('faaa1', faaa1Meta),
+  // FAA Powerplant — The AMP Course (faap1, 22/dez/2026): curso de
+  // LICENÇA sobre este motor (category 'licence'). Produto = o passe
+  // da prova 'faa-powerplant': quem tem o passe AMP tem o curso
+  // (accessProducts ['faa-powerplant']) — não se vende avulso. 13
+  // módulos, 52 lições, 156 perguntas, espinha no ACS do AMT
+  // (FAA-S-ACS-1, áreas AMP.I–AMP.XII) e no handbook oficial
+  // FAA-H-8083-32B. O banco FAA Powerplant (data/faa-powerplant) NÃO
+  // é tocado — examCode próprio (FAM-FAAP1). Páginas desenhadas como
+  // o HF1/faaa1.
+  toCourse('faap1', faap1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do

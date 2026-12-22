@@ -1,0 +1,62 @@
+# FAA One · FAA Powerplant (AMP) — Module 1: Reciprocating Engines
+*Module 1 of the FAA Powerplant course. This module covers its ground in four lessons, in the house pattern: each lesson ends with an On the ramp paragraph and its Key terms, the last lesson carries the Certificate bridge, and the module closes with its glossary. The writing is original Hangar 101 teaching, organized on the FAA Airman Certification Standards (FAA-S-ACS-1) area AMP.I and written from the FAA Aviation Maintenance Technician Handbook — Powerplant (FAA-H-8083-32B); it is not approved training and it never replaces approved data.*
+
+---
+
+## Lesson 1.1 — Engine Types and Construction
+The reciprocating engine converts the straight-line motion of pistons into the rotation of a crankshaft, and its layout — radial, opposed, V or inline — is chosen for the airframe it must pull or push through the air.
+The first idea to fix is **Reciprocating engine**: an engine in which pistons move back and forth in cylinders, driving a crankshaft through connecting rods to produce rotating power. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **Opposed engine**: an engine with cylinders arranged in two banks opposite each other on either side of the crankcase, the common layout of light-aircraft engines. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Radial engine**: an engine with cylinders arranged in a circle around the crankcase, in one or two rows, with a single crank throw. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** name the layout before you open the cowl: the arrangement of the cylinders tells you where the accessories, the intake and the exhaust will be found.
+**Key terms:** *Reciprocating engine* — an engine in which pistons move back and forth in cylinders, driving a crankshaft through connecting rods to produce rotating power. *Opposed engine* — an engine with cylinders arranged in two banks opposite each other on either side of the crankcase, the common layout of light-aircraft engines. *Radial engine* — an engine with cylinders arranged in a circle around the crankcase, in one or two rows, with a single crank throw. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+---
+
+## Lesson 1.2 — The Four-Stroke Cycle and Valve Timing
+Power comes in strokes: the piston draws in the charge, compresses it, receives the power stroke and pushes the exhaust out, while the valves — driven at half crankshaft speed — decide when each event may happen.
+The first idea to fix is **Four-stroke cycle**: the operating cycle of intake, compression, power and exhaust strokes, completed in two revolutions of the crankshaft. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **Valve timing**: the opening and closing of the intake and exhaust valves in relation to piston position, fixed by the camshaft and its drive. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Valve overlap**: the period near top center when both the intake and the exhaust valves are open together, aiding the scavenging of the cylinder. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** turn the propeller through a cycle by hand on a training engine: feel where compression resists — that resistance is the cycle made physical.
+**Key terms:** *Four-stroke cycle* — the operating cycle of intake, compression, power and exhaust strokes, completed in two revolutions of the crankshaft. *Valve timing* — the opening and closing of the intake and exhaust valves in relation to piston position, fixed by the camshaft and its drive. *Valve overlap* — the period near top center when both the intake and the exhaust valves are open together, aiding the scavenging of the cylinder. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+---
+
+## Lesson 1.3 — Crankshaft, Bearings and the Case
+Every power stroke lands on the crankshaft: its journals ride in bearings carried by the crankcase, and the whole assembly must stay aligned while it absorbs the firing loads of every cylinder.
+The first idea to fix is **Crankshaft**: the engine's main rotating shaft, converting the reciprocating motion of the pistons into rotary motion through its throws and journals. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **Main bearing**: a bearing that supports the crankshaft in the crankcase and carries the loads transmitted from the pistons. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Crankcase**: the engine's central structure, housing the crankshaft and bearings and carrying the cylinders and accessory drives. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** a bearing that shows through its overlay is not worn politely — it is reporting distress upstream: find the cause before the case is closed again.
+**Key terms:** *Crankshaft* — the engine's main rotating shaft, converting the reciprocating motion of the pistons into rotary motion through its throws and journals. *Main bearing* — a bearing that supports the crankshaft in the crankcase and carries the loads transmitted from the pistons. *Crankcase* — the engine's central structure, housing the crankshaft and bearings and carrying the cylinders and accessory drives. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+---
+
+## Lesson 1.4 — Cylinder Assembly and Overhaul Principles
+The cylinder is where combustion happens and where wear concentrates: barrel, head, valves, springs, piston and rings are inspected, measured and judged at overhaul against the manufacturer's limits.
+The first idea to fix is **Cylinder barrel**: the machined tube in which the piston travels, forming the combustion chamber together with the head and the piston crown. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
+Next, **Piston rings**: the spring seals fitted in grooves on the piston that seal combustion pressure and control the oil film on the cylinder wall. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Engine overhaul**: the complete disassembly, inspection, repair and reassembly of an engine in accordance with the manufacturer's overhaul data and limits. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** measure, do not admire: a cylinder that looks fine and measures out of limits is out of limits — the micrometer, not the eye, signs the overhaul.
+**Key terms:** *Cylinder barrel* — the machined tube in which the piston travels, forming the combustion chamber together with the head and the piston crown. *Piston rings* — the spring seals fitted in grooves on the piston that seal combustion pressure and control the oil film on the cylinder wall. *Engine overhaul* — the complete disassembly, inspection, repair and reassembly of an engine in accordance with the manufacturer's overhaul data and limits. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+**Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+---
+
+## Module 1 Glossary
+
+| Term | Meaning |
+|---|---|
+| Reciprocating engine | An engine in which pistons move back and forth in cylinders, driving a crankshaft through connecting rods to produce rotating power |
+| Opposed engine | An engine with cylinders arranged in two banks opposite each other on either side of the crankcase, the common layout of light-aircraft engines |
+| Radial engine | An engine with cylinders arranged in a circle around the crankcase, in one or two rows, with a single crank throw |
+| Four-stroke cycle | The operating cycle of intake, compression, power and exhaust strokes, completed in two revolutions of the crankshaft |
+| Valve timing | The opening and closing of the intake and exhaust valves in relation to piston position, fixed by the camshaft and its drive |
+| Valve overlap | The period near top center when both the intake and the exhaust valves are open together, aiding the scavenging of the cylinder |
+| Crankshaft | The engine's main rotating shaft, converting the reciprocating motion of the pistons into rotary motion through its throws and journals |
+| Main bearing | A bearing that supports the crankshaft in the crankcase and carries the loads transmitted from the pistons |
+| Crankcase | The engine's central structure, housing the crankshaft and bearings and carrying the cylinders and accessory drives |
+| Cylinder barrel | The machined tube in which the piston travels, forming the combustion chamber together with the head and the piston crown |
+| Piston rings | The spring seals fitted in grooves on the piston that seal combustion pressure and control the oil film on the cylinder wall |
+| Engine overhaul | The complete disassembly, inspection, repair and reassembly of an engine in accordance with the manufacturer's overhaul data and limits |
