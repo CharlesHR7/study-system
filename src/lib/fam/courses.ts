@@ -33,6 +33,7 @@ import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
 import easaM7Meta from '../../../data/fam/easa-m7/metadata.json';
 import easaM6Meta from '../../../data/fam/easa-m6/metadata.json';
 import easaM11Meta from '../../../data/fam/easa-m11/metadata.json';
+import easaM1Meta from '../../../data/fam/easa-m1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -356,6 +357,23 @@ export const FAM_COURSES: FamCourse[] = [
   // Módulo 11); não se vende avulso. Páginas desenhadas como o
   // HF1/Balões/REGS/M10/M9/M7/M6.
   toCourse('easa-m11', easaM11Meta),
+  // EASA Module 1 — Mathematics (21/dez/2026, ordem do dono:
+  // "Pode fazer até finalizar todos" — cadeia de fecho EASA): o
+  // SEXTO curso escrito pela casa para a EASA One, sobre este motor
+  // (category 'licence'). 8 módulos, 32 lições, 96 perguntas,
+  // espinha no syllabus ACTUAL do Appendix I ao Part-66 —
+  // sub-módulos 1.1–1.3 na redacção do Regulamento (UE) 2023/989
+  // (o Regulamento (UE) 2025/111 não tocou no Módulo 1) — escrito
+  // das fontes oficiais (EUR-Lex, Easy Access Rules/AMC1) e do
+  // conhecimento de domínio público (FAA-H-8083-30B/31; o curso de
+  // Matemática da casa como referência de domínio, nunca de texto),
+  // e confrontado em cobertura com o mapa do notebook EASA
+  // (auditoria/cobertura-easa-m1-2026-12-21.md). O banco EASA-M1
+  // (exame) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-EASA-M1). Acesso: incluído em QUALQUER passe de
+  // trilha EASA (accessProducts: easa-a/b1/b2/b3); não se vende
+  // avulso. Páginas desenhadas como o HF1/Balões/REGS/M10/M9/M7/M6/M11.
+  toCourse('easa-m1', easaM1Meta),
 ];
 
 /**
