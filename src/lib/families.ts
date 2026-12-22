@@ -206,7 +206,7 @@ export const FAMILIES: Family[] = [
       // que não existe.
       { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
       { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
-      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
+      { id: 'faa-powerplant', questions: 544, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
       {
         id: 'faa-bundle',
         oneTime: { price: 'C$122.40' },

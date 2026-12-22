@@ -459,8 +459,8 @@ async function buildBregs(): Promise<DeckPayload> {
 
 // --- FAA One · General / Airframe / Powerplant (data/faa-*) -----------------
 // LIVE (30/nov/2026): one deck per written exam, ACS areas as sections via
-// metadata.json. The phase-1 bank (1,500 questions: General 400, Airframe
-// 600, Powerplant 500) is published as set files in each folder — the same
+// metadata.json. The phase-1 bank (1,544 questions: General 400, Airframe
+// 600, Powerplant 544) is published as set files in each folder — the same
 // house format as the AME banks. The /api/study/deck entitlement guard runs
 // BEFORE these builders with guard keys in the standard licence-first shape
 // ('faa-general.general' etc.), resolving to the FAA licence entitlements.
