@@ -35,6 +35,7 @@ import faap1Meta from '../../../data/fam/faap1/metadata.json';
 import ancbas1Meta from '../../../data/fam/ancbas1/metadata.json';
 import anccel1Meta from '../../../data/fam/anccel1/metadata.json';
 import ancgmp1Meta from '../../../data/fam/ancgmp1/metadata.json';
+import ancavi1Meta from '../../../data/fam/ancavi1/metadata.json';
 import tce1Meta from '../../../data/fam/tce1/metadata.json';
 import easaM10Meta from '../../../data/fam/easa-m10/metadata.json';
 import easaM9Meta from '../../../data/fam/easa-m9/metadata.json';
@@ -367,6 +368,21 @@ export const FAM_COURSES: FamCourse[] = [
   // Páginas desenhadas como o anccel1; marcadores do molde em
   // inglês (chaves do parser), corpo em PT-BR.
   toCourse('ancgmp1', ancgmp1Meta),
+  // ANAC Aviônicos — O Curso da Habilitação AVI (MMA)
+  // (ancavi1, 22/dez/2026): curso de LICENÇA sobre este motor
+  // (category 'licence'). Produto = o passe 'anac-avi':
+  // accessProducts lista só 'anac-avi' — o pacote MMA
+  // ('anac-bundle') concede a linha 'anac-avi' em purchaseRules e
+  // abre o curso por ela; passes avulsos de CEL/GMP NÃO abrem o
+  // AVI. 9 módulos, 36 lições, 108 perguntas, espinha na ementa
+  // oficial do AVI (RBAC 65 / IS 00-003 / IS 65-001; exame AVI =
+  // BAS + AVI1 + AVI2, 20 questões/30 min por prova, 70%). O
+  // banco ANAC Aviônicos (data/anac-avi) NÃO é tocado — examCode
+  // próprio (FAM-ANCAVI). Nascido com o bloco Exam traps em todos
+  // os módulos (padrão da casa, 22/dez/2026). Páginas desenhadas
+  // como o ancgmp1; marcadores do molde em inglês (chaves do
+  // parser), corpo em PT-BR.
+  toCourse('ancavi1', ancavi1Meta),
   toCourse('tcm1', tcm1Meta),
   toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do

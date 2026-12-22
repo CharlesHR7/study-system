@@ -38,6 +38,7 @@ import { FAAP1_MEDIA } from './faap1Media';
 import { ANCBAS1_MEDIA } from './ancbas1Media';
 import { ANCCEL1_MEDIA } from './anccel1Media';
 import { ANCGMP1_MEDIA } from './ancgmp1Media';
+import { ANCAVI1_MEDIA } from './ancavi1Media';
 import { TCE1_MEDIA } from './tce1Media';
 import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
@@ -254,6 +255,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'ancbas1') return loadDesignedModule('ancbas1', moduleNum, ANCBAS1_MEDIA);
   if (courseSlug === 'anccel1') return loadDesignedModule('anccel1', moduleNum, ANCCEL1_MEDIA);
   if (courseSlug === 'ancgmp1') return loadDesignedModule('ancgmp1', moduleNum, ANCGMP1_MEDIA);
+  if (courseSlug === 'ancavi1') return loadDesignedModule('ancavi1', moduleNum, ANCAVI1_MEDIA);
   if (courseSlug === 'tce1') return loadDesignedModule('tce1', moduleNum, TCE1_MEDIA);
   if (courseSlug === 'dgr1') return loadDesignedModule('dgr1', moduleNum, DGR1_MEDIA);
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);
