@@ -1,0 +1,770 @@
+[
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "In the AN code the first number is the shank diameter in sixteenths of an inch and the number after the dash is the length in eighths: AN4 is 1/4 in diameter and the -7 length is 7/8 in.",
+      "whyOthersAreWrong": {
+        "B": "The diameter is measured in sixteenths and the length in eighths, not the fractions stated.",
+        "C": "Thread form is given by the thread designation, not by these code numbers.",
+        "D": "AN hardware is coded in inch fractions, not in millimetres."
+      }
+    },
+    "id": "FAM-STR1-M03-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diameter in sixteenths of an inch (4/16 in) and length in eighths of an inch (7/8 in)"
+      },
+      {
+        "id": "B",
+        "text": "Diameter of 4/8 in and length of 7/16 in"
+      },
+      {
+        "id": "C",
+        "text": "Thread size 4 and grip of 7 threads"
+      },
+      {
+        "id": "D",
+        "text": "Diameter of 4 mm and length of 7 mm"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Threaded fasteners — AN bolt identification",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Aircraft bolt designation system",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "In the bolt designation AN4-7A, what do the numbers 4 and 7 indicate?",
+    "tags": [
+      "an-bolt",
+      "identification"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "Threaded Fasteners: Bolts, Screws and Their Grades",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.1",
+        "title": "Threaded Fasteners: Bolts, Screws and Their Grades"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "The unthreaded grip should fill the joined material so the smooth shank bears in the hole. Threads in bearing concentrate stress, cut effective shear area and wear the hole.",
+      "whyOthersAreWrong": {
+        "A": "A nut can be torqued with threads in the hole; the objection is structural, not about torquing.",
+        "B": "Washers can still be fitted; they do not cure threads bearing in the hole.",
+        "D": "Corrosion behaviour is not the reason; stress concentration and reduced shear area are."
+      }
+    },
+    "id": "FAM-STR1-M03-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Threads would make the nut impossible to torque"
+      },
+      {
+        "id": "B",
+        "text": "Threads in the hole prevent the use of a washer"
+      },
+      {
+        "id": "C",
+        "text": "Threads concentrate stress, reduce the effective shear area and wear the hole; the smooth grip should fill the material"
+      },
+      {
+        "id": "D",
+        "text": "Threads corrode faster than the shank"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Threaded fasteners — grip length",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Bolt installation, grip and bearing",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must the threads of a bolt not bear against the sides of the hole in a structural joint?",
+    "tags": [
+      "grip-length",
+      "bolts"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "Threaded Fasteners: Bolts, Screws and Their Grades",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.1",
+        "title": "Threaded Fasteners: Bolts, Screws and Their Grades"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "The AN320 is a thin shear nut designed for shear-loaded joints locked with a cotter pin. It must never be used in a tension application.",
+      "whyOthersAreWrong": {
+        "B": "Saving weight never authorizes using a shear nut in tension.",
+        "C": "The AN320 is not a self-locking high-temperature nut; it is locked by a cotter pin.",
+        "D": "Shear nuts are not restricted to aluminium bolts."
+      }
+    },
+    "id": "FAM-STR1-M03-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is designed for shear-loaded, cotter-locked joints and must never be used where the joint is in tension"
+      },
+      {
+        "id": "B",
+        "text": "It may replace a tension nut wherever weight must be saved"
+      },
+      {
+        "id": "C",
+        "text": "It is a self-locking nut for high-temperature use"
+      },
+      {
+        "id": "D",
+        "text": "It is used only on aluminium alloy bolts"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Threaded fasteners — nuts",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Shear and tension nuts",
+        "note": "",
+        "topic": "3.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement about the thin AN320 shear nut is correct?",
+    "tags": [
+      "shear-nut",
+      "locking"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.1",
+    "tcTopicTitle": "Threaded Fasteners: Bolts, Screws and Their Grades",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.1",
+        "title": "Threaded Fasteners: Bolts, Screws and Their Grades"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "2117-T4 (AD) is strong enough for most airframe structure and is driven as received. The D and DD rivets are icebox rivets requiring refrigeration and timely driving.",
+      "whyOthersAreWrong": {
+        "A": "2024-T (DD) is an icebox rivet, kept refrigerated and driven within a limited time.",
+        "B": "2017-T (D) is also an icebox rivet, not a drive-as-received alloy.",
+        "C": "1100 (A) is a soft, non-structural rivet alloy."
+      }
+    },
+    "id": "FAM-STR1-M03-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "2024-T, coded DD"
+      },
+      {
+        "id": "B",
+        "text": "2017-T, coded D"
+      },
+      {
+        "id": "C",
+        "text": "1100, coded A"
+      },
+      {
+        "id": "D",
+        "text": "2117-T4, coded AD"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Rivets — alloys and identification",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Rivet alloy codes AD, D, DD, A",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which rivet alloy is the general airframe workhorse that can be driven as received, with no field heat treatment?",
+    "tags": [
+      "rivet-alloys",
+      "ad-rivet"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "Solid Rivets and Special Pin Fasteners",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.2",
+        "title": "Solid Rivets and Special Pin Fasteners"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "The standard driven head is about one and a half times the shank diameter in width and about half the shank diameter in height.",
+      "whyOthersAreWrong": {
+        "A": "That shape is too tall and narrow for a properly formed driven head.",
+        "C": "That shape indicates an overdriven rivet and probable sheet damage.",
+        "D": "The driven head is formed to its own standard dimensions, not to the manufactured head's shape."
+      }
+    },
+    "id": "FAM-STR1-M03-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 diameter wide and 1 diameter high"
+      },
+      {
+        "id": "B",
+        "text": "1.5 diameters wide and 0.5 diameter high"
+      },
+      {
+        "id": "C",
+        "text": "2 diameters wide and 0.25 diameter high"
+      },
+      {
+        "id": "D",
+        "text": "The same dimensions as the manufactured head"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Riveting — driven head dimensions",
+        "doc": "AC 43.13-1B",
+        "locator": "Driven (shop) head standards",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "A correctly driven solid rivet should have a driven head of approximately:",
+    "tags": [
+      "driven-head",
+      "riveting"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "Solid Rivets and Special Pin Fasteners",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.2",
+        "title": "Solid Rivets and Special Pin Fasteners"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "The normal shop minimums are an edge distance of not less than two rivet diameters and a pitch of not less than three diameters, with the SRM governing any specific repair.",
+      "whyOthersAreWrong": {
+        "A": "One diameter of edge distance risks the rivet tearing out of the edge.",
+        "B": "The values are reversed: edge distance is the smaller minimum.",
+        "D": "Four diameters is more than the normal minimum and is not the standard rule."
+      }
+    },
+    "id": "FAM-STR1-M03-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Edge distance 1 diameter; pitch 2 diameters"
+      },
+      {
+        "id": "B",
+        "text": "Edge distance 3 diameters; pitch 2 diameters"
+      },
+      {
+        "id": "C",
+        "text": "Edge distance 2 diameters; pitch 3 diameters"
+      },
+      {
+        "id": "D",
+        "text": "Edge distance 4 diameters; pitch 4 diameters"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Riveting — spacing",
+        "doc": "AC 43.13-1B",
+        "locator": "Edge distance and pitch minimums",
+        "note": "",
+        "topic": "3.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "What is the normal minimum edge distance and minimum pitch for rivets in a row?",
+    "tags": [
+      "edge-distance",
+      "pitch"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.2",
+    "tcTopicTitle": "Solid Rivets and Special Pin Fasteners",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.2",
+        "title": "Solid Rivets and Special Pin Fasteners"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Aviation snips are colour-coded: red cuts left, green cuts right and yellow cuts straight.",
+      "whyOthersAreWrong": {
+        "A": "Straight-cutting snips carry yellow handles.",
+        "B": "Left-cutting snips carry red handles.",
+        "C": "Snips are sheet-cutting tools; the colour codes the cutting direction, not wire use."
+      }
+    },
+    "id": "FAM-STR1-M03-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "Straight"
+      },
+      {
+        "id": "B",
+        "text": "Left"
+      },
+      {
+        "id": "C",
+        "text": "They are for cutting wire only"
+      },
+      {
+        "id": "D",
+        "text": "Right"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Hand tools — aviation snips",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Snip handle colour code",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Aviation snips with green handles cut in which direction?",
+    "tags": [
+      "aviation-snips",
+      "hand-tools"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "The Structures Tool Kit: Hand and Power Tools",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.3",
+        "title": "The Structures Tool Kit: Hand and Power Tools"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "A click-type torque wrench is stored at the lowest setting on its scale so the spring is not left compressed, and it is used only within its calibration date.",
+      "whyOthersAreWrong": {
+        "A": "Mid-scale storage leaves the spring compressed; the lowest setting is specified.",
+        "C": "Maximum setting is the worst storage condition for the spring.",
+        "D": "Storage and calibration both matter; an out-of-calibration wrench cannot support a joint."
+      }
+    },
+    "id": "FAM-STR1-M03-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "At mid-scale, with no checks needed"
+      },
+      {
+        "id": "B",
+        "text": "At the lowest setting on its scale, and its calibration must be current"
+      },
+      {
+        "id": "C",
+        "text": "At its maximum setting, to keep the spring exercised"
+      },
+      {
+        "id": "D",
+        "text": "Storage setting does not matter; only the reading matters"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Tools — torque wrenches",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Torque wrench storage and calibration",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "How should a click-type torque wrench be stored, and what must be checked before use?",
+    "tags": [
+      "torque-wrench",
+      "calibration"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "The Structures Tool Kit: Hand and Power Tools",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.3",
+        "title": "The Structures Tool Kit: Hand and Power Tools"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "An unaccounted tool is FOD until found: tools left inside structure have caused control restrictions and worse, so the repair is not finished while a tool is missing.",
+      "whyOthersAreWrong": {
+        "A": "A missing tool inside structure is a safety issue, not housekeeping.",
+        "C": "Ownership is irrelevant; the risk is the tool remaining in the aircraft.",
+        "D": "A future inspection does not make a missing tool acceptable now."
+      }
+    },
+    "id": "FAM-STR1-M03-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a minor housekeeping issue to note next shift"
+      },
+      {
+        "id": "B",
+        "text": "As foreign object debris (FOD) until it is found"
+      },
+      {
+        "id": "C",
+        "text": "As the property of the technician, not the aircraft"
+      },
+      {
+        "id": "D",
+        "text": "As acceptable if the aircraft will be inspected next month"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Tools — tool control and FOD",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Tool accountability after maintenance",
+        "note": "",
+        "topic": "3.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "At the end of a structural job, one tool from the kit cannot be accounted for. How is it treated?",
+    "tags": [
+      "tool-control",
+      "fod"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.3",
+    "tcTopicTitle": "The Structures Tool Kit: Hand and Power Tools",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.3",
+        "title": "The Structures Tool Kit: Hand and Power Tools"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "One full turn of the thimble on a common inch micrometer moves the spindle 0.025 in; the sleeve and thimble scales combine to read to 0.001 in, and to 0.0001 in with a vernier.",
+      "whyOthersAreWrong": {
+        "A": "0.001 in is the direct reading resolution, not the advance per turn.",
+        "B": "0.010 in is not the spindle advance per turn.",
+        "C": "0.100 in would be four turns of advance, not one."
+      }
+    },
+    "id": "FAM-STR1-M03-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.001 in"
+      },
+      {
+        "id": "B",
+        "text": "0.010 in"
+      },
+      {
+        "id": "C",
+        "text": "0.100 in"
+      },
+      {
+        "id": "D",
+        "text": "0.025 in"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Measuring instruments — micrometer",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Micrometer principle and reading",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "On a common inch micrometer, one full turn of the thimble advances the spindle by:",
+    "tags": [
+      "micrometer",
+      "measurement"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Measuring and Inspection Instruments",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.4",
+        "title": "Measuring and Inspection Instruments"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "A 10-power magnifier is the classic inspection aid for suspected cracks, rivet heads and corroded areas, and inspection instructions often assume its use.",
+      "whyOthersAreWrong": {
+        "B": "A rule measures length; it does not reveal fine cracking.",
+        "C": "A feeler gauge measures gaps, not surface cracking.",
+        "D": "A torque wrench measures applied torque, not surface condition."
+      }
+    },
+    "id": "FAM-STR1-M03-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "A 10-power magnifier"
+      },
+      {
+        "id": "B",
+        "text": "A steel rule"
+      },
+      {
+        "id": "C",
+        "text": "A feeler gauge"
+      },
+      {
+        "id": "D",
+        "text": "A torque wrench"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Inspection instruments",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Visual inspection aids, magnification",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which instrument is the classic aid for examining a suspected crack or a corroded area, and is often assumed by inspection instructions?",
+    "tags": [
+      "magnifier",
+      "inspection"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Measuring and Inspection Instruments",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.4",
+        "title": "Measuring and Inspection Instruments"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Calibration confirms an instrument's readings can be relied on. An out-of-calibration instrument cannot support a maintenance release and must be recalibrated before precision use.",
+      "whyOthersAreWrong": {
+        "A": "Approximate readings cannot support limits stated in the manual.",
+        "B": "Calibration applies to precision measurement generally, not only to structural work.",
+        "D": "Reading zero does not prove accuracy across the instrument's range."
+      }
+    },
+    "id": "FAM-STR1-M03-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use it, but record readings as approximate"
+      },
+      {
+        "id": "B",
+        "text": "Use it only for non-structural measurements"
+      },
+      {
+        "id": "C",
+        "text": "Do not rely on its readings to support a release; remove it from precision use until recalibrated"
+      },
+      {
+        "id": "D",
+        "text": "Use it if it still reads zero"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Measuring instruments — calibration",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Calibration status and traceability",
+        "note": "",
+        "topic": "3.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "A precision instrument is found to be past its calibration due date. What is the correct action?",
+    "tags": [
+      "calibration",
+      "instruments"
+    ],
+    "tcSectionCode": "03",
+    "tcSectionTitle": "S - Hardware, Tools and Measurement",
+    "tcTopicCode": "3.4",
+    "tcTopicTitle": "Measuring and Inspection Instruments",
+    "topicPath": [
+      {
+        "code": "03",
+        "title": "S - Hardware, Tools and Measurement"
+      },
+      {
+        "code": "3.4",
+        "title": "Measuring and Inspection Instruments"
+      }
+    ],
+    "version": 1
+  }
+]

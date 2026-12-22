@@ -1,0 +1,770 @@
+[
+  {
+    "id": "FAM-STR1-M10-001",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Which species is the reference standard for aircraft wood, against which substitutes are measured?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Balsa"
+      },
+      {
+        "id": "B",
+        "text": "Sitka spruce"
+      },
+      {
+        "id": "C",
+        "text": "Construction-grade pine"
+      },
+      {
+        "id": "D",
+        "text": "Oak"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Sitka spruce is the reference aircraft species; accepted substitutes carry the strength reductions given in the reference tables.",
+      "whyOthersAreWrong": {
+        "A": "Balsa is a core material, not the reference structural aircraft wood.",
+        "C": "Construction lumber is not aircraft-grade material and carries no such reference status.",
+        "D": "Oak is heavy and is not the reference species."
+      }
+    },
+    "references": [
+      {
+        "area": "Reference wood species",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Aircraft wood — species and substitutes",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "tags": [
+      "sitka-spruce",
+      "aircraft-wood"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "Aircraft Wood: Species, Grain and Defects",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.1",
+        "title": "Aircraft Wood: Species, Grain and Defects"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-002",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why do the references limit grain slope in aircraft wood?",
+    "options": [
+      {
+        "id": "A",
+        "text": "For appearance only"
+      },
+      {
+        "id": "B",
+        "text": "Because grain slope changes the wood's colour"
+      },
+      {
+        "id": "C",
+        "text": "Because sloped grain is harder to varnish"
+      },
+      {
+        "id": "D",
+        "text": "Because strength runs along the grain; grain running steeply out of the piece leaves fibres cut across and the member greatly weakened"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Wood is strong along its grain. Excessive grain slope means the load path runs out through the face of the piece, drastically reducing strength, so slope is limited by ratio.",
+      "whyOthersAreWrong": {
+        "A": "Grain slope is a strength limit, not a cosmetic one.",
+        "B": "Colour is not a structural criterion.",
+        "C": "Finishing difficulty is not the reason for the limit."
+      }
+    },
+    "references": [
+      {
+        "area": "Grain slope limits",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — wood inspection, grain requirements",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "tags": [
+      "grain-slope",
+      "wood-defects"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "Aircraft Wood: Species, Grain and Defects",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.1",
+        "title": "Aircraft Wood: Species, Grain and Defects"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-003",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "What is the disposition of aircraft wood in which decay is found?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It may be used in secondary structure"
+      },
+      {
+        "id": "B",
+        "text": "It may be repaired with filler"
+      },
+      {
+        "id": "C",
+        "text": "The piece is rejected outright; decay is never repaired over"
+      },
+      {
+        "id": "D",
+        "text": "It is acceptable if the decay is dry"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Any decay rejects the piece. Decayed wood has lost strength before it loses appearance, and there is no repair for rot.",
+      "whyOthersAreWrong": {
+        "A": "Decayed wood is unfit for any aircraft structural use.",
+        "B": "Filler does not restore decayed fibres.",
+        "D": "Dry rot is still decay and still rejects the piece."
+      }
+    },
+    "references": [
+      {
+        "area": "Decay rejection",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — wood defects, decay",
+        "note": "",
+        "topic": "10.1"
+      }
+    ],
+    "tags": [
+      "decay",
+      "wood-defects"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.1",
+    "tcTopicTitle": "Aircraft Wood: Species, Grain and Defects",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.1",
+        "title": "Aircraft Wood: Species, Grain and Defects"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-004",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why is a scarf joint in a highly stressed wood member cut at a shallow slope, classically on the order of 1 in 12 or shallower as the data specifies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To save glue"
+      },
+      {
+        "id": "B",
+        "text": "A shallow slope gives a long glue line that transfers load gradually and develops full strength; a steep scarf concentrates the transfer and fails early"
+      },
+      {
+        "id": "C",
+        "text": "To make the joint invisible"
+      },
+      {
+        "id": "D",
+        "text": "To allow the joint to bend"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Scarf strength comes from bonded length: the shallow slope spreads load transfer over a long glue line. The exact slope comes from the approved data for the member.",
+      "whyOthersAreWrong": {
+        "A": "A shallow scarf uses more glue area, not less; strength is the reason.",
+        "C": "Visibility is irrelevant to structural performance.",
+        "D": "The joint must be rigid and full-strength, not flexible."
+      }
+    },
+    "references": [
+      {
+        "area": "Scarf joint slope",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — scarf joints and spar splices",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "tags": [
+      "scarf-joint",
+      "spar-splice"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Wood Repair: Scarf Joints, Splices and Plywood",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.2",
+        "title": "Wood Repair: Scarf Joints, Splices and Plywood"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-005",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In a spar splice, what is the role of the glued plywood reinforcing plates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decoration over the joint"
+      },
+      {
+        "id": "B",
+        "text": "They replace the need for glue in the scarf"
+      },
+      {
+        "id": "C",
+        "text": "They reinforce the scarfed joints on the faces the data specifies, restoring the spar's strength across the splice"
+      },
+      {
+        "id": "D",
+        "text": "They are temporary clamps removed after curing"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Plywood reinforcing plates are glued over the scarf joints as the data specifies, forming part of the permanent strength restoration of the spliced spar.",
+      "whyOthersAreWrong": {
+        "A": "The plates are structural, not decorative.",
+        "B": "The scarf itself is glued; the plates supplement, not replace, the glued scarf.",
+        "D": "The plates remain permanently as part of the repair."
+      }
+    },
+    "references": [
+      {
+        "area": "Spar splice reinforcement",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — spar splice reinforcing plates",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "tags": [
+      "spar-splice",
+      "plywood"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Wood Repair: Scarf Joints, Splices and Plywood",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.2",
+        "title": "Wood Repair: Scarf Joints, Splices and Plywood"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-006",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Which statement about glue in aircraft wood repair is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any wood glue from a hardware store is acceptable"
+      },
+      {
+        "id": "B",
+        "text": "Excess clamping pressure improves every joint"
+      },
+      {
+        "id": "C",
+        "text": "The adhesive must be an approved type, mixed, applied, clamped and cured exactly to its maker's instructions; a starved, thick or cold-cured joint is a built-in defect"
+      },
+      {
+        "id": "D",
+        "text": "Assembly time limits do not apply to slow workers"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Aircraft wood joints depend entirely on the adhesive used correctly: approved glue, correct assembly times, even clamping without starving the joint, and full cure at the specified temperature.",
+      "whyOthersAreWrong": {
+        "A": "Only adhesives accepted by the references for aircraft wood may be used.",
+        "B": "Over-clamping starves the joint of glue and weakens it.",
+        "D": "Open and closed assembly times are part of the glue's specification and bind every user."
+      }
+    },
+    "references": [
+      {
+        "area": "Glue discipline in wood repair",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Adhesives for aircraft wood",
+        "note": "",
+        "topic": "10.2"
+      }
+    ],
+    "tags": [
+      "adhesives",
+      "glue-joints"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.2",
+    "tcTopicTitle": "Wood Repair: Scarf Joints, Splices and Plywood",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.2",
+        "title": "Wood Repair: Scarf Joints, Splices and Plywood"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-007",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the dominant modern covering fabric, and how is it shrunk taut?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polyester fabric, shrunk by controlled heat applied in the staged steps its system manual prescribes"
+      },
+      {
+        "id": "B",
+        "text": "Cotton, shrunk with water"
+      },
+      {
+        "id": "C",
+        "text": "Linen, shrunk with dope alone"
+      },
+      {
+        "id": "D",
+        "text": "Fibreglass cloth, shrunk by resin cure"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Polyester fabric dominates modern covering; it is heat-shrunk with calibrated heat in staged temperature steps per the covering system manual.",
+      "whyOthersAreWrong": {
+        "B": "Cotton is the classic fabric, tautened by water and dope, not the modern standard described.",
+        "C": "Linen is a historic fabric; dope tautening belongs to the classic process.",
+        "D": "Fibreglass cloth is not an aircraft covering fabric shrunk by cure."
+      }
+    },
+    "references": [
+      {
+        "area": "Polyester fabric shrinking",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Fabric covering — polyester materials and shrinking",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "tags": [
+      "polyester-fabric",
+      "covering-process"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Fabric Covering: Materials and the Covering Process",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.3",
+        "title": "Fabric Covering: Materials and the Covering Process"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-008",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What does rib lacing do in a fabric covering installation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It attaches the fabric to the structure at each rib with specified cord, knots and spacing, making the covering work with the structure"
+      },
+      {
+        "id": "B",
+        "text": "It decorates the wing surface"
+      },
+      {
+        "id": "C",
+        "text": "It is only used on metal wings"
+      },
+      {
+        "id": "D",
+        "text": "It replaces the need for surface tape"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Rib lacing ties fabric to each rib so air loads transfer into the structure; unattached fabric balloons and frets in flight. Method, knots and spacing come from the system data.",
+      "whyOthersAreWrong": {
+        "B": "Lacing is structural attachment, not decoration.",
+        "C": "Rib lacing belongs to fabric-covered structures.",
+        "D": "Surface tape protects and fairs the lacing; it does not replace it."
+      }
+    },
+    "references": [
+      {
+        "area": "Rib lacing function",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 2 — fabric attachment, rib lacing",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "tags": [
+      "rib-lacing",
+      "fabric-attachment"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Fabric Covering: Materials and the Covering Process",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.3",
+        "title": "Fabric Covering: Materials and the Covering Process"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-009",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Why must the structure be fully inspected and repaired before covering begins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because paint will not stick otherwise"
+      },
+      {
+        "id": "B",
+        "text": "Because the covering process repairs wood automatically"
+      },
+      {
+        "id": "C",
+        "text": "Because fabric adds strength to defective structure"
+      },
+      {
+        "id": "D",
+        "text": "Because covering hides the structure for years; defects covered over cannot be inspected or repaired without removing the covering"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Covering conceals structure for the life of the covering. All structural inspection and repair is completed first, while it can still be seen and reached.",
+      "whyOthersAreWrong": {
+        "A": "Adhesion is a coating concern; concealment of structure is the governing reason.",
+        "B": "Covering performs no structural repair.",
+        "C": "Fabric adds no strength that excuses defective structure."
+      }
+    },
+    "references": [
+      {
+        "area": "Inspection before covering",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 2 — preparation for covering",
+        "note": "",
+        "topic": "10.3"
+      }
+    ],
+    "tags": [
+      "covering-process",
+      "inspection"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.3",
+    "tcTopicTitle": "Fabric Covering: Materials and the Covering Process",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.3",
+        "title": "Fabric Covering: Materials and the Covering Process"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-010",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the most important protective job of the coating system over fabric?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Colour matching"
+      },
+      {
+        "id": "B",
+        "text": "Shielding the fabric from ultraviolet light, which destroys fabric strength, as well as sealing the weave against weather"
+      },
+      {
+        "id": "C",
+        "text": "Making the surface glossy"
+      },
+      {
+        "id": "D",
+        "text": "Adding structural strength to the wing"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Coatings seal the weave and, critically, protect the fabric from ultraviolet radiation — classically with aluminized UV coats in the system. Failed UV protection means the fabric's life is running out.",
+      "whyOthersAreWrong": {
+        "A": "Colour is the finish coat's visible job, not its protective one.",
+        "C": "Gloss is cosmetic; protection is the function.",
+        "D": "Coatings do not add meaningful structural strength."
+      }
+    },
+    "references": [
+      {
+        "area": "Coating function on fabric",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Fabric finishing — UV protection",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "tags": [
+      "uv-protection",
+      "dope"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Finishing, Testing and Repairing Fabric",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.4",
+        "title": "Finishing, Testing and Repairing Fabric"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-011",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "How is in-service fabric strength properly checked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By judging the shine of the finish"
+      },
+      {
+        "id": "B",
+        "text": "By the age of the aircraft alone"
+      },
+      {
+        "id": "C",
+        "text": "By pressing with a thumb only, with no standard"
+      },
+      {
+        "id": "D",
+        "text": "With a fabric tester of the type described in the references, comparing the measured strength against the specified minimum for that fabric"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Fabric testers measure penetration or deflection force against a specified minimum. A tester result, recorded, decides between repair and recovering — not appearance.",
+      "whyOthersAreWrong": {
+        "A": "Shine says nothing about remaining fabric strength.",
+        "B": "Age alone does not condemn or clear fabric; tested strength does.",
+        "C": "Thumb pressure is an informal screen, not a measurement against a standard."
+      }
+    },
+    "references": [
+      {
+        "area": "Fabric strength testing",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 2 — fabric testing",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "tags": [
+      "fabric-tester",
+      "fabric-testing"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Finishing, Testing and Repairing Fabric",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.4",
+        "title": "Finishing, Testing and Repairing Fabric"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M10-012",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Which fabric damage is NOT a suitable case for a simple patch repair?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Damage larger than the patch limits in the references, or fabric that fails its strength test over wide areas"
+      },
+      {
+        "id": "B",
+        "text": "A small clean cut in an open bay of sound, tested fabric"
+      },
+      {
+        "id": "C",
+        "text": "A small puncture away from ribs and edges"
+      },
+      {
+        "id": "D",
+        "text": "Minor damage with the patch margins and attachment the data specifies"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Oversize damage and generally weakened fabric are recovering cases, not patch cases. A strong patch on weak fabric restores nothing.",
+      "whyOthersAreWrong": {
+        "B": "Small damage in sound fabric is the classic patch case.",
+        "C": "That is within normal patch repair scope.",
+        "D": "A patch made to the data's margins and attachment is the correct repair for minor damage."
+      }
+    },
+    "references": [
+      {
+        "area": "Patch repair limits",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 2 — fabric patch repairs and limits",
+        "note": "",
+        "topic": "10.4"
+      }
+    ],
+    "tags": [
+      "fabric-patch",
+      "repair-limits"
+    ],
+    "tcSectionCode": "10",
+    "tcSectionTitle": "S - Wood and Fabric",
+    "tcTopicCode": "10.4",
+    "tcTopicTitle": "Finishing, Testing and Repairing Fabric",
+    "topicPath": [
+      {
+        "code": "10",
+        "title": "S - Wood and Fabric"
+      },
+      {
+        "code": "10.4",
+        "title": "Finishing, Testing and Repairing Fabric"
+      }
+    ]
+  }
+]

@@ -26,6 +26,9 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
   // Curso REGS (21/dez/2026): aviso próprio — o de Balões nomeia o
   // handbook de balões e não pode servir a outro curso de licença.
   const regs = pathname?.startsWith('/app/fam/reg1') ?? false;
+  // Curso Structures (21/dez/2026): aviso próprio — nomeia as fontes
+  // de estruturas (TP 12881, FAA-H-8083-31B, AC 43.13).
+  const strc = pathname?.startsWith('/app/fam/str1') ?? false;
   return (
     <AppShell
       title={training ? t('trChip') : licence ? 'AME One' : 'FAM One'}
@@ -39,9 +42,11 @@ export default function FamLayout({ children }: { children: React.ReactNode }) {
           ? t('trNotCertShort')
           : regs
             ? t('rgcNotCertShort')
-            : licence
-              ? t('lcNotCertShort')
-              : t('fmNotCertShort')}
+            : strc
+              ? t('strNotCertShort')
+              : licence
+                ? t('lcNotCertShort')
+                : t('fmNotCertShort')}
       </p>
       {children}
     </AppShell>

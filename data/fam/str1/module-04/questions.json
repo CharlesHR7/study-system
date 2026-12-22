@@ -1,0 +1,770 @@
+[
+  {
+    "correctOptionId": "A",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "The revision block records what changed and when. Working from a superseded revision is a recurring cause of rework, so the revision is checked before the drawing is used.",
+      "whyOthersAreWrong": {
+        "B": "The revision block records design changes, not commercial information.",
+        "C": "It records drawing changes, not the drawing's users.",
+        "D": "It is of direct practical importance: it confirms the drawing is current."
+      }
+    },
+    "id": "FAM-STR1-M04-001",
+    "options": [
+      {
+        "id": "A",
+        "text": "What changed on the drawing and when — so work is done to the current revision"
+      },
+      {
+        "id": "B",
+        "text": "The price history of the part"
+      },
+      {
+        "id": "C",
+        "text": "The names of all technicians who used the drawing"
+      },
+      {
+        "id": "D",
+        "text": "Nothing of practical importance"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Drawings — title and revision blocks",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Drawing revision control",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "What does the revision block on an aircraft drawing tell the technician?",
+    "tags": [
+      "revision-block",
+      "drawings"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Reading Structural Drawings and the SRM",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.1",
+        "title": "Reading Structural Drawings and the SRM"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "The SRM is approved data only within its stated limits. Damage beyond them, with no SRM repair, requires a specific repair design from the manufacturer or another approved source.",
+      "whyOthersAreWrong": {
+        "A": "A look-alike repair is a departure from approved data, not a use of it.",
+        "B": "Blending beyond limits and misrecording it falsifies both the repair and the record.",
+        "D": "Unrepaired damage beyond limits cannot be monitored in service."
+      }
+    },
+    "id": "FAM-STR1-M04-002",
+    "options": [
+      {
+        "id": "A",
+        "text": "Design a repair that looks like an SRM repair"
+      },
+      {
+        "id": "B",
+        "text": "Blend the damage out anyway and record it as within limits"
+      },
+      {
+        "id": "C",
+        "text": "Obtain a specific approved repair design from the manufacturer or another approved source"
+      },
+      {
+        "id": "D",
+        "text": "Return the aircraft to service and monitor the damage"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "SRM use — allowable damage and repairs",
+        "doc": "TP 12881",
+        "locator": "Structural repair manual, limits and escalation",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "Damage is found beyond the allowable damage limits in the SRM, and the SRM contains no repair for it. What is the correct course?",
+    "tags": [
+      "srm",
+      "approved-data"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Reading Structural Drawings and the SRM",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.1",
+        "title": "Reading Structural Drawings and the SRM"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Fuselage stations measure distance from a datum, waterlines measure height and butt lines measure distance left or right of the centreline; together they locate a point on the aircraft.",
+      "whyOthersAreWrong": {
+        "A": "Weight, arm and moment are weight and balance quantities, not coordinates.",
+        "C": "Those are drawing administration items, not a location system.",
+        "D": "Those are fastener layout dimensions, not the aircraft coordinate system."
+      }
+    },
+    "id": "FAM-STR1-M04-003",
+    "options": [
+      {
+        "id": "A",
+        "text": "The weight, arm and moment of a part"
+      },
+      {
+        "id": "B",
+        "text": "The longitudinal position, height and lateral offset of a point on the structure"
+      },
+      {
+        "id": "C",
+        "text": "The drawing number, revision and effectivity"
+      },
+      {
+        "id": "D",
+        "text": "The rivet pitch, edge distance and spacing"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Drawings — station numbering",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Fuselage station, waterline, butt line",
+        "note": "",
+        "topic": "4.1"
+      }
+    ],
+    "status": "draft",
+    "stem": "In the aircraft coordinate system, a fuselage station, a waterline and a butt line together define:",
+    "tags": [
+      "stations",
+      "coordinates"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.1",
+    "tcTopicTitle": "Reading Structural Drawings and the SRM",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.1",
+        "title": "Reading Structural Drawings and the SRM"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Moment is weight multiplied by arm. Total moment divided by total weight gives the centre of gravity.",
+      "whyOthersAreWrong": {
+        "A": "Division of weight by arm is not the definition of moment.",
+        "B": "Arm divided by weight is not a balance quantity.",
+        "C": "Moment applies to any item at its own arm, not only at the datum."
+      }
+    },
+    "id": "FAM-STR1-M04-004",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weight divided by arm"
+      },
+      {
+        "id": "B",
+        "text": "Arm divided by weight"
+      },
+      {
+        "id": "C",
+        "text": "Total weight multiplied by total arm only at the datum"
+      },
+      {
+        "id": "D",
+        "text": "Weight multiplied by arm"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Weight and balance — definitions",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Weight, arm, moment, CG",
+        "note": "",
+        "topic": "4.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Moment, in weight and balance work, is defined as:",
+    "tags": [
+      "moment",
+      "weight-balance"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Weight and Balance After a Structural Repair",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.2",
+        "title": "Weight and Balance After a Structural Repair"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Above the negligible threshold, the change is calculated — weight at its arm — and the empty weight, CG and associated weight and balance records are amended by an authorized person.",
+      "whyOthersAreWrong": {
+        "B": "An approved repair does not excuse an unrecorded weight change.",
+        "C": "A log note alone does not amend the weight and balance record.",
+        "D": "Balance records are living documents; deferring the change breaks the record the operator relies on."
+      }
+    },
+    "id": "FAM-STR1-M04-005",
+    "options": [
+      {
+        "id": "A",
+        "text": "The weight and balance records must be amended with the weight change at its arm before the aircraft flies"
+      },
+      {
+        "id": "B",
+        "text": "Nothing, provided the repair itself was approved"
+      },
+      {
+        "id": "C",
+        "text": "Only the journey log needs a note"
+      },
+      {
+        "id": "D",
+        "text": "The change is carried informally until the next annual inspection"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Weight and balance records after repair",
+        "doc": "CARs",
+        "locator": "Weight changes, negligible threshold, record amendment",
+        "note": "",
+        "topic": "4.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "A structural repair adds weight above the negligible-change threshold defined in the aircraft's documentation. What must happen?",
+    "tags": [
+      "weight-change",
+      "records"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Weight and Balance After a Structural Repair",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.2",
+        "title": "Weight and Balance After a Structural Repair"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "An item's effect on balance is its moment — weight times arm. A small weight at a long arm can move the CG more than a larger weight close to the datum.",
+      "whyOthersAreWrong": {
+        "A": "Material choice is not the reason; arm is.",
+        "C": "The datum is normally at or ahead of the nose, not in the tail.",
+        "D": "No location makes a repair automatically negligible; the threshold decides."
+      }
+    },
+    "id": "FAM-STR1-M04-006",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tail repairs always use heavier materials"
+      },
+      {
+        "id": "B",
+        "text": "Because moment depends on arm as well as weight, and the tail repair is far from the datum"
+      },
+      {
+        "id": "C",
+        "text": "Because the datum is located in the tail"
+      },
+      {
+        "id": "D",
+        "text": "Because wing box repairs are always negligible"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Weight and balance — moment and arm",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Effect of arm on CG",
+        "note": "",
+        "topic": "4.2"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why can a small repair in a tail cone affect balance more than a larger repair near the wing box?",
+    "tags": [
+      "cg",
+      "arm"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.2",
+    "tcTopicTitle": "Weight and Balance After a Structural Repair",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.2",
+        "title": "Weight and Balance After a Structural Repair"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "C",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Major repairs stand on approved data. Acceptable data such as AC 43.13 is general practice material; it supports work only where allowed and never overrides the manufacturer's data for a specific aircraft.",
+      "whyOthersAreWrong": {
+        "A": "The distinction is real and decides what a repair may stand on.",
+        "B": "AC 43.13 does not override manufacturer data.",
+        "D": "Approved data is required precisely for significant work such as major repairs."
+      }
+    },
+    "id": "FAM-STR1-M04-007",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are the same thing under different names"
+      },
+      {
+        "id": "B",
+        "text": "Acceptable data, such as AC 43.13, overrides manufacturer data for a specific aircraft"
+      },
+      {
+        "id": "C",
+        "text": "Approved data has been accepted through the regulatory process for that repair; acceptable data is general practice material usable only where the system allows"
+      },
+      {
+        "id": "D",
+        "text": "Approved data is only needed for cosmetic work"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Maintenance data — approved versus acceptable",
+        "doc": "CARs",
+        "locator": "Standard 571 and data hierarchy",
+        "note": "",
+        "topic": "4.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "Which statement correctly distinguishes approved data from acceptable data?",
+    "tags": [
+      "approved-data",
+      "ac-43-13"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "Procedures: Recording Work, Releases and Structural Documentation",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.3",
+        "title": "Procedures: Recording Work, Releases and Structural Documentation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Hidden stages must be inspected when they are accessible, as the data and procedures require. A stage passed without inspection cannot be verified afterwards without reopening the work.",
+      "whyOthersAreWrong": {
+        "A": "An assumed inspection is not an inspection.",
+        "B": "Schedule pressure does not waive a required inspection.",
+        "C": "Recording from memory later is not a measurement or an inspection."
+      }
+    },
+    "id": "FAM-STR1-M04-008",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inspection may be assumed, since the work was done carefully"
+      },
+      {
+        "id": "B",
+        "text": "The inspection is waived if the schedule is tight"
+      },
+      {
+        "id": "C",
+        "text": "The inspection is recorded at the end of the job from memory"
+      },
+      {
+        "id": "D",
+        "text": "The stage must be inspected at that point; once closed, it cannot be inspected without opening the work again"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Maintenance procedures — inspection stages",
+        "doc": "Standard 566",
+        "locator": "Hidden work and inspection points",
+        "note": "",
+        "topic": "4.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "During a repair, a stage that will be hidden when the doubler is closed has a required inspection. What must happen?",
+    "tags": [
+      "inspection",
+      "hidden-work"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "Procedures: Recording Work, Releases and Structural Documentation",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.3",
+        "title": "Procedures: Recording Work, Releases and Structural Documentation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "A complete entry states the work, its location, the governing data with revision, the parts used and consequential actions such as weight and balance amendment, NDT and checks of disturbed systems.",
+      "whyOthersAreWrong": {
+        "A": "A bare serviceability statement does not document a repair.",
+        "C": "Value opinions have no place in a technical record.",
+        "D": "Parts alone omit the data, location and consequential actions the record must carry."
+      }
+    },
+    "id": "FAM-STR1-M04-009",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only that the aircraft is serviceable"
+      },
+      {
+        "id": "B",
+        "text": "What was done, where, to what data (document, chapter, figure and revision), with what parts, and what consequential actions were taken"
+      },
+      {
+        "id": "C",
+        "text": "The technician's opinion of the aircraft's value"
+      },
+      {
+        "id": "D",
+        "text": "Only the part numbers used"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Technical records — content of entries",
+        "doc": "Standard 566",
+        "locator": "Maintenance record entries for structural repairs",
+        "note": "",
+        "topic": "4.3"
+      }
+    ],
+    "status": "draft",
+    "stem": "A complete technical record entry for a structural repair should state, among other things:",
+    "tags": [
+      "tech-record",
+      "entries"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.3",
+    "tcTopicTitle": "Procedures: Recording Work, Releases and Structural Documentation",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.3",
+        "title": "Procedures: Recording Work, Releases and Structural Documentation"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "A",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "No one works under a load carried only by jack hydraulics. Shoring — stands, trestles or cribbing at designated points — supports and steadies the aircraft independently, snug without lifting or distorting it.",
+      "whyOthersAreWrong": {
+        "B": "Shoring is a safety support, not a comfort measure.",
+        "C": "Shoring supplements the jacks; the manual's jacking sequence still governs.",
+        "D": "Shoring is required wherever an aircraft is jacked, indoors or out."
+      }
+    },
+    "id": "FAM-STR1-M04-010",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydraulics alone are not a safe support: seals can weep and valves can be knocked, so the structure must also rest on independent supports"
+      },
+      {
+        "id": "B",
+        "text": "Shoring is only for the comfort of the crew"
+      },
+      {
+        "id": "C",
+        "text": "Shoring replaces the need to follow the jacking sequence"
+      },
+      {
+        "id": "D",
+        "text": "Shoring is used only outdoors"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Servicing — jacking and shoring",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Shoring after jacking, safety",
+        "note": "",
+        "topic": "4.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "Why must shoring be installed under a jacked aircraft instead of leaving the load on the jacks alone?",
+    "tags": [
+      "jacking",
+      "shoring"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "Servicing and General Practices: Jacking, Shoring and Alignment",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.4",
+        "title": "Servicing and General Practices: Jacking, Shoring and Alignment"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "B",
+    "difficulty": 1,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Raising unevenly can twist the airframe: a wing lifted well ahead of the fuselage loads structure in a way it was not designed to carry. One person directs the lift and the aircraft is kept level.",
+      "whyOthersAreWrong": {
+        "A": "Fluid saving is not the reason for an even lift.",
+        "C": "Wheel alignment is unrelated to the structural risk.",
+        "D": "Appearance is irrelevant; structural twisting is the hazard."
+      }
+    },
+    "id": "FAM-STR1-M04-011",
+    "options": [
+      {
+        "id": "A",
+        "text": "To save hydraulic fluid"
+      },
+      {
+        "id": "B",
+        "text": "Because lifting one area well ahead of another twists structure never designed to carry its weight that way"
+      },
+      {
+        "id": "C",
+        "text": "To keep the jacks' wheels aligned"
+      },
+      {
+        "id": "D",
+        "text": "Even raising is only a matter of appearance"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Servicing — jacking procedure",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Even lifting, one person in command",
+        "note": "",
+        "topic": "4.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "During jacking, why are the jacks raised evenly, in the sequence and increments the manual gives?",
+    "tags": [
+      "jacking",
+      "procedure"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "Servicing and General Practices: Jacking, Shoring and Alignment",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.4",
+        "title": "Servicing and General Practices: Jacking, Shoring and Alignment"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "correctOptionId": "D",
+    "difficulty": 2,
+    "examCode": "FAM-STR1",
+    "explanation": {
+      "correct": "Alignment is measured, not judged by eye: the aircraft is levelled at its levelling points and symmetry and diagonal measurements between fixed points are compared with the stated limits.",
+      "whyOthersAreWrong": {
+        "A": "Visual opinion does not replace measurement against limits.",
+        "B": "Doors closing is at best a rough symptom, not a measurement.",
+        "C": "A test flight is not an alignment check and would risk a damaged aircraft."
+      }
+    },
+    "id": "FAM-STR1-M04-012",
+    "options": [
+      {
+        "id": "A",
+        "text": "By a careful visual opinion from an experienced technician"
+      },
+      {
+        "id": "B",
+        "text": "By checking that all doors close"
+      },
+      {
+        "id": "C",
+        "text": "By a test flight"
+      },
+      {
+        "id": "D",
+        "text": "By alignment checks: levelling by the manual's points and symmetry measurements between defined datum points, compared with the manufacturer's limits"
+      }
+    ],
+    "questionType": "single_choice",
+    "ratingCode": "FAM",
+    "references": [
+      {
+        "area": "Servicing — alignment and symmetry",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Levelling and symmetry checks",
+        "note": "",
+        "topic": "4.4"
+      }
+    ],
+    "status": "draft",
+    "stem": "After a heavy landing, how is the question 'is the airframe still true?' properly answered?",
+    "tags": [
+      "alignment",
+      "symmetry"
+    ],
+    "tcSectionCode": "04",
+    "tcSectionTitle": "S - Drawings, Weight and Balance, Procedures",
+    "tcTopicCode": "4.4",
+    "tcTopicTitle": "Servicing and General Practices: Jacking, Shoring and Alignment",
+    "topicPath": [
+      {
+        "code": "04",
+        "title": "S - Drawings, Weight and Balance, Procedures"
+      },
+      {
+        "code": "4.4",
+        "title": "Servicing and General Practices: Jacking, Shoring and Alignment"
+      }
+    ],
+    "version": 1
+  }
+]

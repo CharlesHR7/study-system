@@ -30,6 +30,7 @@ import {
 } from './figureSets';
 import { BAL1_MEDIA } from './bal1Media';
 import { REG1_MEDIA } from './reg1Media';
+import { STR1_MEDIA } from './str1Media';
 import { DGR1_MEDIA } from './dgr1Media';
 import { CS1_MEDIA } from './cs1Media';
 import { INSP1_MEDIA } from './insp1Media';
@@ -207,6 +208,7 @@ export async function loadCourseDesignedModule(
   if (courseSlug === 'hf1') return loadDesignedModule('hf1', moduleNum, HF1_MEDIA);
   if (courseSlug === 'bal1') return loadDesignedModule('bal1', moduleNum, BAL1_MEDIA);
   if (courseSlug === 'reg1') return loadDesignedModule('reg1', moduleNum, REG1_MEDIA);
+  if (courseSlug === 'str1') return loadDesignedModule('str1', moduleNum, STR1_MEDIA);
   if (courseSlug === 'dgr1') return loadDesignedModule('dgr1', moduleNum, DGR1_MEDIA);
   if (courseSlug === 'cs1') return loadDesignedModule('cs1', moduleNum, CS1_MEDIA);
   if (courseSlug === 'insp1') return loadDesignedModule('insp1', moduleNum, INSP1_MEDIA);

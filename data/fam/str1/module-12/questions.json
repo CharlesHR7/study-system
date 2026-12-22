@@ -1,0 +1,770 @@
+[
+  {
+    "id": "FAM-STR1-M12-001",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why has copper tubing largely been replaced in aircraft fluid lines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is too strong"
+      },
+      {
+        "id": "B",
+        "text": "It is magnetic"
+      },
+      {
+        "id": "C",
+        "text": "It cannot be flared"
+      },
+      {
+        "id": "D",
+        "text": "Copper work-hardens with vibration and age, becomes brittle and cracks"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Copper's known weakness is work hardening: vibration and age embrittle it until it cracks, which is why the references direct suspicion, annealing or replacement, and why aluminium largely replaced it.",
+      "whyOthersAreWrong": {
+        "A": "Strength is not copper's problem; embrittlement is.",
+        "B": "Magnetism is irrelevant to this material change.",
+        "C": "Copper flares readily — when new and soft."
+      }
+    },
+    "references": [
+      {
+        "area": "Copper work hardening",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Fluid line materials — copper",
+        "note": "",
+        "topic": "12.1"
+      }
+    ],
+    "tags": [
+      "copper-tubing",
+      "work-hardening"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Rigid Lines: Tube Materials, Bending and Flaring",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "Rigid Lines: Tube Materials, Bending and Flaring"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-002",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What happens to a tube bent below its minimum bend radius?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The tube flattens, wrinkles inside the bend and thins outside it, building in a future crack; a kinked tube is scrap"
+      },
+      {
+        "id": "B",
+        "text": "Nothing measurable"
+      },
+      {
+        "id": "C",
+        "text": "It becomes stronger by work hardening"
+      },
+      {
+        "id": "D",
+        "text": "It seals itself"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Bending past the minimum radius distorts the section — flattening, wrinkling and wall thinning — and destroys fatigue life. A kinked tube is rejected, not straightened.",
+      "whyOthersAreWrong": {
+        "B": "The distortion is measurable and is exactly what the radius limit prevents.",
+        "C": "Work hardening in a bend is damage, not strengthening.",
+        "D": "A distorted tube does not repair itself."
+      }
+    },
+    "references": [
+      {
+        "area": "Minimum bend radius",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 9 — tube bending limits",
+        "note": "",
+        "topic": "12.1"
+      }
+    ],
+    "tags": [
+      "bend-radius",
+      "rigid-lines"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Rigid Lines: Tube Materials, Bending and Flaring",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "Rigid Lines: Tube Materials, Bending and Flaring"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-003",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "What is the advantage of a double flare over a single flare for softer, thinner tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is faster to make"
+      },
+      {
+        "id": "B",
+        "text": "It allows a smaller tube to be used"
+      },
+      {
+        "id": "C",
+        "text": "It needs no fitting"
+      },
+      {
+        "id": "D",
+        "text": "The wall is folded back on itself, giving a double thickness at the sealing face with greater strength and sealing reliability"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The double flare folds the tube wall back, doubling the material at the flare face — the form the data specifies where single-flare strength and sealing are insufficient.",
+      "whyOthersAreWrong": {
+        "A": "It takes more work, not less; strength is the reason.",
+        "B": "Flare form does not change the tube size the system requires.",
+        "C": "Both flare forms mate with fittings."
+      }
+    },
+    "references": [
+      {
+        "area": "Double flare purpose",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Tube flaring — single and double flares",
+        "note": "",
+        "topic": "12.1"
+      }
+    ],
+    "tags": [
+      "flaring",
+      "double-flare"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.1",
+    "tcTopicTitle": "Rigid Lines: Tube Materials, Bending and Flaring",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.1",
+        "title": "Rigid Lines: Tube Materials, Bending and Flaring"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-004",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What does a spiralling lay line on an installed hose indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The hose is installed twisted, which greatly reduces its pressure life; it must be slackened, straightened and re-torqued"
+      },
+      {
+        "id": "B",
+        "text": "Correct installation"
+      },
+      {
+        "id": "C",
+        "text": "The hose is a Teflon type"
+      },
+      {
+        "id": "D",
+        "text": "The hose is due for painting"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "The printed lay line is straight on an untwisted hose. A spiral means twist was installed into the hose, consuming much of its service life before it ever flies.",
+      "whyOthersAreWrong": {
+        "B": "A straight lay line indicates correct installation; a spiral is the defect.",
+        "C": "Lay lines appear on hoses generally; the spiral, not the line, is the finding.",
+        "D": "Painting is not an action a lay line calls for."
+      }
+    },
+    "references": [
+      {
+        "area": "Hose twist detection",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Hose installation — twist and lay line",
+        "note": "",
+        "topic": "12.2"
+      }
+    ],
+    "tags": [
+      "lay-line",
+      "hose-installation"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "Flexible Hoses and Fittings",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "Flexible Hoses and Fittings"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-005",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "How must a replacement hose assembly be identified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By length alone, from any available stock"
+      },
+      {
+        "id": "B",
+        "text": "By colour"
+      },
+      {
+        "id": "C",
+        "text": "By inside diameter, pressure rating, fluid and temperature compatibility and construction, matching the part the manual specifies"
+      },
+      {
+        "id": "D",
+        "text": "By the fitting type only"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "A hose is specified as an assembly: diameter, pressure rating, compatibility and construction. Any mismatch — fuel hose in oil service, underrated hose on pressure — is a failure installed deliberately.",
+      "whyOthersAreWrong": {
+        "A": "Length is the least of the specification and stock is not authority.",
+        "B": "Colour is not a specification.",
+        "D": "Fittings are only one part of the assembly specification."
+      }
+    },
+    "references": [
+      {
+        "area": "Hose assembly identification",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 9 — hose identification and selection",
+        "note": "",
+        "topic": "12.2"
+      }
+    ],
+    "tags": [
+      "hose-identification",
+      "fittings"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "Flexible Hoses and Fittings",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "Flexible Hoses and Fittings"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-006",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Under proof testing, a hose is seen to creep in its end fitting. What is the disposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acceptable if it stops moving"
+      },
+      {
+        "id": "B",
+        "text": "Retest at higher pressure"
+      },
+      {
+        "id": "C",
+        "text": "The assembly has failed; movement of hose in its fitting under proof pressure is a rejection, whatever its appearance at rest"
+      },
+      {
+        "id": "D",
+        "text": "Mark it and return it to service"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Creep in the fitting under proof pressure shows the attachment is not holding; the assembly is rejected. Marking and monitoring do not make a slipping hose airworthy.",
+      "whyOthersAreWrong": {
+        "A": "Any creep is failure; there is no acceptable amount.",
+        "B": "Higher pressure worsens a failing attachment and risks burst.",
+        "D": "A known failing assembly is never returned to service on a mark."
+      }
+    },
+    "references": [
+      {
+        "area": "Hose proof test failure",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 9 — hose proof testing",
+        "note": "",
+        "topic": "12.2"
+      }
+    ],
+    "tags": [
+      "proof-test",
+      "hose-fittings"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.2",
+    "tcTopicTitle": "Flexible Hoses and Fittings",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.2",
+        "title": "Flexible Hoses and Fittings"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-007",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why are cushioned clamps used to support fluid lines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The cushion prevents metal-to-metal contact and chafing while the clamp carries the line's weight and vibration to the structure"
+      },
+      {
+        "id": "B",
+        "text": "They are cheaper than plain clamps"
+      },
+      {
+        "id": "C",
+        "text": "They make the line removable without tools"
+      },
+      {
+        "id": "D",
+        "text": "They increase the line's pressure rating"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Support clamps carry weight and vibration; the cushion isolates tube from clamp and structure so support does not become a chafe source. Clamp spacing and size follow the data.",
+      "whyOthersAreWrong": {
+        "B": "Cost is not the engineering reason.",
+        "C": "Cushioned clamps are still fastened hardware requiring tools.",
+        "D": "Clamps do not change a line's pressure rating."
+      }
+    },
+    "references": [
+      {
+        "area": "Cushioned clamps",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 9 — line support and clamping",
+        "note": "",
+        "topic": "12.3"
+      }
+    ],
+    "tags": [
+      "cushioned-clamps",
+      "support"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Installation: Support, Separation, Chafing and Bonding",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Installation: Support, Separation, Chafing and Bonding"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-008",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "When is separation between a fluid line and a control run properly verified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "With the controls centred on the ground only"
+      },
+      {
+        "id": "B",
+        "text": "After the first flight"
+      },
+      {
+        "id": "C",
+        "text": "Through the full travel of the controls and the full range of structural movement, since clearance present at centre may vanish at full deflection"
+      },
+      {
+        "id": "D",
+        "text": "Separation from controls is not required"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Clearances are dynamic: control travel, gear compression and structural flex all consume them. Separation is verified through full travel, not at one static position.",
+      "whyOthersAreWrong": {
+        "A": "A centred, static check misses the positions where contact actually occurs.",
+        "B": "First flight is a test no clearance should wait for.",
+        "D": "Separation from moving controls is a basic installation requirement."
+      }
+    },
+    "references": [
+      {
+        "area": "Dynamic separation checks",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Fluid line installation — separation",
+        "note": "",
+        "topic": "12.3"
+      }
+    ],
+    "tags": [
+      "separation",
+      "installation"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Installation: Support, Separation, Chafing and Bonding",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Installation: Support, Separation, Chafing and Bonding"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-009",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the correct response to a bright, polished wear spot found where a line contacts structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paint over it"
+      },
+      {
+        "id": "B",
+        "text": "Correct the cause — reroute, clamp apart, sleeve or protect as the data directs — not merely cover the same geometry that produced the wear"
+      },
+      {
+        "id": "C",
+        "text": "Ignore it if no leak exists yet"
+      },
+      {
+        "id": "D",
+        "text": "Tighten the nearest fitting"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "A wear spot is chafing in progress and a leak or failure on schedule. The geometry causing it is corrected; re-covering the same contact point only hides the countdown.",
+      "whyOthersAreWrong": {
+        "A": "Paint conceals wear without stopping it.",
+        "C": "Chafe through a pressure line begins exactly as a polished spot.",
+        "D": "Fitting torque has no relation to a contact wear point."
+      }
+    },
+    "references": [
+      {
+        "area": "Chafing correction",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 9 — chafing prevention and correction",
+        "note": "",
+        "topic": "12.3"
+      }
+    ],
+    "tags": [
+      "chafing",
+      "installation"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.3",
+    "tcTopicTitle": "Installation: Support, Separation, Chafing and Bonding",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.3",
+        "title": "Installation: Support, Separation, Chafing and Bonding"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-010",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "In the capstone case, a fuel line chafed through where its clamp cushion was missing. Why is replacing the line alone an incomplete repair?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the records would be too short"
+      },
+      {
+        "id": "B",
+        "text": "Because the cause — missing cushion and geometry that let the line chafe — remains, scheduling the same failure in the new line; the repair must correct the cause"
+      },
+      {
+        "id": "C",
+        "text": "Because a new line is always weaker"
+      },
+      {
+        "id": "D",
+        "text": "Because clamps may never be reused under any circumstances"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Assessment includes cause. A repair that restores the part into the conditions that destroyed it is a scheduled repeat failure; correcting clamp, cushion, spacing and routing is part of the repair.",
+      "whyOthersAreWrong": {
+        "A": "Record length is not the issue; causal correction is.",
+        "C": "A correctly made new line to specification is fully serviceable.",
+        "D": "The issue is the missing cushion and geometry, not a universal ban on clamp reuse."
+      }
+    },
+    "references": [
+      {
+        "area": "Cause correction in repair",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 9 — chafing; repair assessment principles",
+        "note": "",
+        "topic": "12.4"
+      }
+    ],
+    "tags": [
+      "assessment",
+      "capstone"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Capstone: One Repair, From Assessment to Release",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Capstone: One Repair, From Assessment to Release"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-011",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the correct order of the complete repair chain taught in the capstone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Release, execute, assess, test, record"
+      },
+      {
+        "id": "B",
+        "text": "Assess, plan, execute, test, record, release"
+      },
+      {
+        "id": "C",
+        "text": "Execute first, then assess what was done"
+      },
+      {
+        "id": "D",
+        "text": "Test, release, then plan"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "The chain runs assessment, planning, execution, testing, recording and release — in that order, with no link skipped. The signature comes last, over work already proved.",
+      "whyOthersAreWrong": {
+        "A": "Release before the work exists is meaningless and unlawful as a certification.",
+        "C": "Execution without prior assessment and planning is improvisation.",
+        "D": "Planning after release reverses the logic of the whole chain."
+      }
+    },
+    "references": [
+      {
+        "area": "Complete repair sequence",
+        "doc": "TP 12881",
+        "locator": "Study and Reference Guide — Structures (S); course capstone",
+        "note": "",
+        "topic": "12.4"
+      }
+    ],
+    "tags": [
+      "repair-chain",
+      "capstone"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Capstone: One Repair, From Assessment to Release",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Capstone: One Repair, From Assessment to Release"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M12-012",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Which statement correctly states the division of authority at the end of this course?",
+    "options": [
+      {
+        "id": "A",
+        "text": "This course authorizes repairs it describes"
+      },
+      {
+        "id": "B",
+        "text": "AC 43.13 overrides a manufacturer's structural repair manual"
+      },
+      {
+        "id": "C",
+        "text": "The examination pass mark replaces approved data on the hangar floor"
+      },
+      {
+        "id": "D",
+        "text": "The course teaches the whole subject; TP 12881 fixes what the S examination tests; real work is governed by the manufacturer's approved data, with AC 43.13-1B/2B supplying accepted methods where specific data does not exist"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "That is the course's standing rule: study material teaches, TP 12881 scopes the examination (pass mark 70 percent), and approved manufacturer data governs real work, with the ACs as accepted methods in its absence — never above it.",
+      "whyOthersAreWrong": {
+        "A": "A study course authorizes nothing; authority comes from licence and approved data.",
+        "B": "The ACs step aside where manufacturer data exists; they do not override it.",
+        "C": "Examination results grant no authority over a specific repair."
+      }
+    },
+    "references": [
+      {
+        "area": "Division of authority",
+        "doc": "TP 12881",
+        "locator": "Study and Reference Guide — AME licence examinations",
+        "note": "",
+        "topic": "12.4"
+      }
+    ],
+    "tags": [
+      "approved-data",
+      "licence-bridge"
+    ],
+    "tcSectionCode": "12",
+    "tcSectionTitle": "S - Fluid Lines and Capstone",
+    "tcTopicCode": "12.4",
+    "tcTopicTitle": "Capstone: One Repair, From Assessment to Release",
+    "topicPath": [
+      {
+        "code": "12",
+        "title": "S - Fluid Lines and Capstone"
+      },
+      {
+        "code": "12.4",
+        "title": "Capstone: One Repair, From Assessment to Release"
+      }
+    ]
+  }
+]

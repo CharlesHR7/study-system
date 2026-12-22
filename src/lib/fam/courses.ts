@@ -27,6 +27,7 @@ import ewis1Meta from '../../../data/fam/ewis1/metadata.json';
 import fts1Meta from '../../../data/fam/fts1/metadata.json';
 import bal1Meta from '../../../data/fam/bal1/metadata.json';
 import reg1Meta from '../../../data/fam/reg1/metadata.json';
+import str1Meta from '../../../data/fam/str1/metadata.json';
 
 export type FamModuleMeta = {
   num: number;
@@ -225,6 +226,19 @@ export const FAM_COURSES: FamCourse[] = [
   // o exame BREGS continua a cobrar só o programa da TC (banco de 40
   // questões intocado). Páginas desenhadas como o HF1 (bal1Designed).
   toCourse('bal1', bal1Meta),
+  // Structures — The S Licence Course (21/dez/2026, ordem do dono
+  // "Constrói o curso da licença S no mesmo molde"): o terceiro curso
+  // de LICENÇA sobre este motor (category 'licence'). Produto = a
+  // própria licença 's': quem tem o passe S (C$128.20 / C$11.20
+  // mensal) tem o curso — famTiers deriva do entitlement da licença
+  // sem código novo de acesso. 13 módulos, 52 lições, 156 perguntas,
+  // espinha no guia TC da habilitação S (TP 12881), no FAA Airframe
+  // Handbook (FAA-H-8083-31B) e no AC 43.13: o Standard Practices da S
+  // (13 secções) entra com o MESMO peso do Rating Structures (8
+  // tópicos) — nenhum dos dois módulos fica órfão. O banco S (313
+  // questões) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-STR1). Páginas desenhadas como o HF1/Balões/REGS.
+  toCourse('str1', str1Meta),
   // REGS — The Canadian Regulations Course (21/dez/2026, pedido do
   // dono "Fazer um curso regs para ame transporte Canada"): o segundo
   // curso de LICENÇA sobre este motor (category 'licence'). Produto =

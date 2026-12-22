@@ -1,0 +1,770 @@
+[
+  {
+    "id": "FAM-STR1-M09-001",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In a pure truss fuselage, what carries the primary structural loads?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The fabric or sheet covering"
+      },
+      {
+        "id": "B",
+        "text": "The control cables routed through the bays"
+      },
+      {
+        "id": "C",
+        "text": "The fairings and fillets"
+      },
+      {
+        "id": "D",
+        "text": "The longerons, uprights and diagonals of the welded tube truss"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "In a pure truss the covering is non-structural; the welded tube framework of longerons, uprights and diagonals carries the primary loads, each member mainly in tension or compression.",
+      "whyOthersAreWrong": {
+        "A": "The covering keeps out weather and airflow; in a pure truss it carries little or none of the primary load.",
+        "B": "Control cables transmit control forces only; they are not fuselage structure.",
+        "C": "Fairings are aerodynamic shaping, not primary structure."
+      }
+    },
+    "references": [
+      {
+        "area": "Truss fuselage load path",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Tubular steel fuselage structures",
+        "note": "",
+        "topic": "9.1"
+      }
+    ],
+    "tags": [
+      "truss-fuselage",
+      "load-path"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Where Tube Structures Live: Fuselages, Mounts and Gear",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.1",
+        "title": "Where Tube Structures Live: Fuselages, Mounts and Gear"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-002",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Which steel is most commonly specified for welded aircraft tube structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure copper"
+      },
+      {
+        "id": "B",
+        "text": "Chromium-molybdenum steel, alloy 4130"
+      },
+      {
+        "id": "C",
+        "text": "Cast iron"
+      },
+      {
+        "id": "D",
+        "text": "High-carbon tool steel"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Chromoly 4130 is the standard aircraft tube steel: high strength at light weight and good weldability in the thin walls a truss needs.",
+      "whyOthersAreWrong": {
+        "A": "Copper is not a structural tube material for airframes.",
+        "C": "Cast iron cannot be drawn into thin-wall aircraft tube and is not used for trusses.",
+        "D": "Tool steel is not the specified airframe tube material and does not offer 4130's weldability in this application."
+      }
+    },
+    "references": [
+      {
+        "area": "Tube structure materials",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Steel tube materials — 4130 chromoly",
+        "note": "",
+        "topic": "9.1"
+      }
+    ],
+    "tags": [
+      "chromoly-4130",
+      "materials"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Where Tube Structures Live: Fuselages, Mounts and Gear",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.1",
+        "title": "Where Tube Structures Live: Fuselages, Mounts and Gear"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-003",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Why is a cracked engine-mount tube treated as a serious defect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the mount is decorative and cracks spoil its appearance"
+      },
+      {
+        "id": "B",
+        "text": "Because any crack anywhere is automatically minor"
+      },
+      {
+        "id": "C",
+        "text": "Because the mount is a compact, highly loaded truss carrying thrust, torque and the engine's weight to the airframe"
+      },
+      {
+        "id": "D",
+        "text": "Because mounts are made of wood"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "The engine mount is a highly loaded welded truss and a primary load path for thrust, torque, gyroscopic loads and engine weight; a crack there attacks a critical structure.",
+      "whyOthersAreWrong": {
+        "A": "The mount is primary structure, not decoration.",
+        "B": "Cracks in primary load paths are major defects, not minor ones.",
+        "D": "Engine mounts are welded steel tube structures."
+      }
+    },
+    "references": [
+      {
+        "area": "Engine mount criticality",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — engine mount inspection and repair",
+        "note": "",
+        "topic": "9.1"
+      }
+    ],
+    "tags": [
+      "engine-mount",
+      "cracks"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.1",
+    "tcTopicTitle": "Where Tube Structures Live: Fuselages, Mounts and Gear",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.1",
+        "title": "Where Tube Structures Live: Fuselages, Mounts and Gear"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-004",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is undercut in a weld on steel tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A groove melted into the parent metal at the toe of the bead, acting as a stress raiser"
+      },
+      {
+        "id": "B",
+        "text": "Paint removed too far from the joint"
+      },
+      {
+        "id": "C",
+        "text": "A bead that is wider than specified"
+      },
+      {
+        "id": "D",
+        "text": "A weld cooled too slowly"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Undercut is a groove melted into the parent metal beside the bead. It reduces section and concentrates stress, making it a crack starter and a rejectable defect.",
+      "whyOthersAreWrong": {
+        "B": "Paint removal is preparation, not a weld defect of this kind.",
+        "C": "Bead width alone is not undercut; undercut is loss of parent metal at the toe.",
+        "D": "Cooling rate concerns stress and cracking, not undercut."
+      }
+    },
+    "references": [
+      {
+        "area": "Weld defects — undercut",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 4 — welding, weld defects",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "tags": [
+      "welding",
+      "undercut"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Welding Steel Tube: Methods, Skill and Inspection",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.2",
+        "title": "Welding Steel Tube: Methods, Skill and Inspection"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-005",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why is TIG welding generally preferred for modern work on thin-wall 4130 tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It needs no skill or inspection"
+      },
+      {
+        "id": "B",
+        "text": "It gives a concentrated arc, inert-gas shielding and a narrow heat-affected zone with precise control on thin walls"
+      },
+      {
+        "id": "C",
+        "text": "It is the only process that works outdoors in wind"
+      },
+      {
+        "id": "D",
+        "text": "It eliminates the need for joint preparation"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "TIG (gas tungsten arc) welding gives precise control, clean shielded beads and a narrow heat-affected zone, suiting thin-wall chromoly tube.",
+      "whyOthersAreWrong": {
+        "A": "TIG demands high skill, and every structural weld is inspected before it is covered.",
+        "C": "Gas shielding is disturbed by wind; that is not an advantage of TIG.",
+        "D": "Fit-up and cleaning remain essential to a sound TIG weld."
+      }
+    },
+    "references": [
+      {
+        "area": "TIG welding of 4130",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Welding processes for steel tube",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "tags": [
+      "tig-welding",
+      "chromoly-4130"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Welding Steel Tube: Methods, Skill and Inspection",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.2",
+        "title": "Welding Steel Tube: Methods, Skill and Inspection"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-006",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "When must a structural weld on a tube cluster be inspected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only if it will remain visible in service"
+      },
+      {
+        "id": "B",
+        "text": "After the covering is installed"
+      },
+      {
+        "id": "C",
+        "text": "Before it is covered by another tube, gusset or the covering, while every side can still be seen"
+      },
+      {
+        "id": "D",
+        "text": "Only after the first flight following repair"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Welds are inspected before they are covered, with light and access to all sides of the joint; once covered, the weld cannot be properly examined.",
+      "whyOthersAreWrong": {
+        "A": "Hidden welds need inspection most, before they become hidden.",
+        "B": "Covering prevents proper weld inspection.",
+        "D": "Waiting until after flight defeats the purpose of inspection."
+      }
+    },
+    "references": [
+      {
+        "area": "Weld inspection timing",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 4 — weld inspection",
+        "note": "",
+        "topic": "9.2"
+      }
+    ],
+    "tags": [
+      "weld-inspection",
+      "clusters"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.2",
+    "tcTopicTitle": "Welding Steel Tube: Methods, Skill and Inspection",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.2",
+        "title": "Welding Steel Tube: Methods, Skill and Inspection"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-007",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "As general accepted practice in AC 43.13-1B for aircraft without specific manufacturer data, which dent description points toward splice or replacement rather than acceptance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A smooth, shallow dent away from any cluster, with no crease or crack"
+      },
+      {
+        "id": "B",
+        "text": "Any dent that cannot be seen without magnification"
+      },
+      {
+        "id": "C",
+        "text": "A dent within the general depth guideline, uncracked, in a secondary brace"
+      },
+      {
+        "id": "D",
+        "text": "A sharp, creased dent at a cluster"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Sharp, creased or cracked dents, and dents at clusters or in highly stressed members, exceed accepted-practice acceptance and point to splice or replacement. Specific manufacturer limits govern where they exist.",
+      "whyOthersAreWrong": {
+        "A": "A smooth shallow dent away from clusters, within the general guideline and uncracked, may be acceptable under the AC guidance.",
+        "B": "Visibility is not the criterion; depth, shape, cracking and location are.",
+        "C": "That description falls within the general accepted-practice case described in the lesson."
+      }
+    },
+    "references": [
+      {
+        "area": "Dent assessment in tube",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — dent limits in steel tube",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "tags": [
+      "dent-limits",
+      "tube-repair"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Tube Repair: Dents, Splices and Sleeves",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.3",
+        "title": "Tube Repair: Dents, Splices and Sleeves"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-008",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "What is the purpose of the fishmouth form in a tube splice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the splice lighter by removing metal"
+      },
+      {
+        "id": "B",
+        "text": "To hide the repair under the covering"
+      },
+      {
+        "id": "C",
+        "text": "To allow the splice to flex in service"
+      },
+      {
+        "id": "D",
+        "text": "To spread the weld around the tube so the joint develops the member's strength without one straight circumferential weld carrying everything at one station"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The matching fishmouth cuts spread the weld around the tube circumference, developing the member's strength across a distributed joint rather than a single straight weld line.",
+      "whyOthersAreWrong": {
+        "A": "The fishmouth is a strength geometry, not a weight-saving cut.",
+        "B": "Concealment is never the purpose of a repair form.",
+        "C": "A splice must restore rigidity and strength, not flex."
+      }
+    },
+    "references": [
+      {
+        "area": "Fishmouth splice geometry",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — fishmouth splice for round tube",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "tags": [
+      "fishmouth-splice",
+      "splices"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Tube Repair: Dents, Splices and Sleeves",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.3",
+        "title": "Tube Repair: Dents, Splices and Sleeves"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-009",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Before a sleeve or splice is fitted over corrosion-damaged tube, what must be done?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cut back to sound, full-wall metal"
+      },
+      {
+        "id": "B",
+        "text": "Paint over the corrosion to seal it"
+      },
+      {
+        "id": "C",
+        "text": "Fill the thinned area with weld metal only"
+      },
+      {
+        "id": "D",
+        "text": "Cover it with a loose sleeve welded at its edges"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Corroded tube is cut back to sound, full-wall metal before splicing or sleeving; welding new material over thinned metal preserves the defect inside the repair.",
+      "whyOthersAreWrong": {
+        "B": "Paint does not restore wall thickness or strength.",
+        "C": "Building up thinned tube with weld alone is not the accepted repair described.",
+        "D": "A loose sleeve welded only at its edges does not restore strength; sleeves must fit closely and be attached as specified."
+      }
+    },
+    "references": [
+      {
+        "area": "Corrosion cut-back before repair",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — corrosion damage in tube structure",
+        "note": "",
+        "topic": "9.3"
+      }
+    ],
+    "tags": [
+      "corrosion",
+      "sleeves"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.3",
+    "tcTopicTitle": "Tube Repair: Dents, Splices and Sleeves",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.3",
+        "title": "Tube Repair: Dents, Splices and Sleeves"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-010",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why are alignment measurements taken before any damaged tube is cut out?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because after the cut, the evidence of the original geometry is gone; pre-repair measurements are the reference for verifying the repaired structure"
+      },
+      {
+        "id": "B",
+        "text": "To satisfy a paperwork formality only"
+      },
+      {
+        "id": "C",
+        "text": "Because cutting changes the aircraft's registration"
+      },
+      {
+        "id": "D",
+        "text": "Because measurements cannot be taken after welding"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Reference measurements from the undamaged structure — stations and diagonals between defined points — must be recorded before cutting, so the repaired geometry can be verified against them.",
+      "whyOthersAreWrong": {
+        "B": "The measurements are the working reference for the repair, not a formality.",
+        "C": "Cutting a tube has no effect on registration.",
+        "D": "Measurements are taken again after welding and compared; that comparison is the point."
+      }
+    },
+    "references": [
+      {
+        "area": "Alignment measurement practice",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 — alignment of tube structures",
+        "note": "",
+        "topic": "9.4"
+      }
+    ],
+    "tags": [
+      "alignment",
+      "measurement"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Alignment and Stress Relief After Repair",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.4",
+        "title": "Alignment and Stress Relief After Repair"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-011",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "What is stress relief of a welded tube cluster?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quenching the hot weld in water to harden it"
+      },
+      {
+        "id": "B",
+        "text": "Controlled reheating of the completed joint area as the approved data specifies, followed by slow cooling, to relax residual stress"
+      },
+      {
+        "id": "C",
+        "text": "Removing the weld and starting again"
+      },
+      {
+        "id": "D",
+        "text": "Painting the joint to seal in the stress"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Stress relief reheats the completed cluster evenly by the specified method and lets it cool slowly in still air, relaxing the stresses locked in by restrained contraction during welding. Quenching is prohibited.",
+      "whyOthersAreWrong": {
+        "A": "Quenching is the opposite of the specified slow cooling and can crack or harden the joint.",
+        "C": "Stress relief applies to sound completed welds; defective welds are a different problem.",
+        "D": "Paint is corrosion protection applied after inspection, not stress relief."
+      }
+    },
+    "references": [
+      {
+        "area": "Stress relief principles",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 1 / Chapter 4 — stress relieving welded joints",
+        "note": "",
+        "topic": "9.4"
+      }
+    ],
+    "tags": [
+      "stress-relief",
+      "welding"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Alignment and Stress Relief After Repair",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.4",
+        "title": "Alignment and Stress Relief After Repair"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M09-012",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What does a diagonal measurement across a truss bay reveal that a straightedge along one longeron may miss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paint thickness"
+      },
+      {
+        "id": "B",
+        "text": "Tube wall thickness"
+      },
+      {
+        "id": "C",
+        "text": "Twist in the structure"
+      },
+      {
+        "id": "D",
+        "text": "Weld penetration"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Comparing diagonals between defined stations exposes twist and racking of the bay that a check along a single member cannot show.",
+      "whyOthersAreWrong": {
+        "A": "Paint thickness is measured with coating gauges, not diagonals.",
+        "B": "Wall thickness is verified by other inspection means.",
+        "D": "Penetration is judged from the weld itself and inspection methods, not geometry checks."
+      }
+    },
+    "references": [
+      {
+        "area": "Detecting twist by diagonals",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Alignment checks — diagonal measurements",
+        "note": "",
+        "topic": "9.4"
+      }
+    ],
+    "tags": [
+      "alignment",
+      "twist"
+    ],
+    "tcSectionCode": "09",
+    "tcSectionTitle": "S - Tubular Structures",
+    "tcTopicCode": "9.4",
+    "tcTopicTitle": "Alignment and Stress Relief After Repair",
+    "topicPath": [
+      {
+        "code": "09",
+        "title": "S - Tubular Structures"
+      },
+      {
+        "code": "9.4",
+        "title": "Alignment and Stress Relief After Repair"
+      }
+    ]
+  }
+]

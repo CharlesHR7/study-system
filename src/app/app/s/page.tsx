@@ -82,6 +82,17 @@ export default async function SMenuPage() {
           { moduleId: 'rating-structures', href: ROUTES.sRatingStructures },
         ],
         regsFrom: 's',
+        // O Curso de Estruturas (str1, 21/dez/2026): a S ganha o
+        // cartão do curso na Visão geral — a licença E não passa
+        // este campo e não mostra cartão nenhum.
+        courseCard: {
+          href: ROUTES.famCourse('str1'),
+          artKey: 'ame-s',
+          titleKey: 'strCourseT',
+          descKey: 'strCourseD',
+          lineKeys: ['strCourseL1', 'strCourseL2', 'strCourseL3'],
+          openKey: 'strCourseOpen',
+        },
       }}
     />
   );

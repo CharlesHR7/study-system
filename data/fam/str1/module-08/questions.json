@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "The alloy number identifies the metal family and composition — for example 2024 or 7075 aluminium — while the temper suffix states the heat treatment and work hardening the sheet has received, fixing both its strength and how it may be formed.",
+   "whyOthersAreWrong": {
+    "A": "Thickness is a separate measurement, verified by gauge, not part of the alloy designation.",
+    "C": "The designation carries material properties, not maker or date.",
+    "D": "Corrosion protection describes cladding; grain direction comes from rolling, not the temper."
+   }
+  },
+  "id": "FAM-STR1-M08-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "Alloy states the thickness; temper states the surface finish"
+   },
+   {
+    "id": "B",
+    "text": "Alloy states the metal's family and composition; temper states its heat-treatment and work-hardening condition, which fixes strength and formability"
+   },
+   {
+    "id": "C",
+    "text": "Alloy states the manufacturer; temper states the year of production"
+   },
+   {
+    "id": "D",
+    "text": "Alloy states the corrosion protection; temper states the grain direction"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — materials",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Airframe Handbook — aircraft sheet metal materials, alloy and temper",
+    "note": "",
+    "topic": "8.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What do the two halves of a sheet metal designation — alloy and temper — each state?",
+  "tags": [
+   "alloy",
+   "temper"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Sheet Metal: Materials, Forming and Layout",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Sheet Metal: Materials, Forming and Layout"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Cladding is a thin layer of pure aluminium rolled onto a strong alloy core; it sacrifices itself to corrosion and protects the core. Cutting through it with deep scratches or heavy sanding exposes the core it exists to guard.",
+   "whyOthersAreWrong": {
+    "A": "The layer is pure aluminium, not paint, and it is thin enough to be sanded through.",
+    "B": "Cladding is a corrosion-protection layer, not a structural laminate, and bend limits still apply.",
+    "D": "Clad aircraft sheet is aluminium throughout; no magnetization is involved."
+   }
+  },
+  "id": "FAM-STR1-M08-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sheet coated with paint at the factory; it may be sanded freely"
+   },
+   {
+    "id": "B",
+    "text": "Sheet laminated from two structural alloys; it may be bent to any radius"
+   },
+   {
+    "id": "C",
+    "text": "Sheet with a strong alloy core and a thin pure-aluminium surface layer that protects the core against corrosion; deep scratches and aggressive sanding cut through the protection and must be avoided"
+   },
+   {
+    "id": "D",
+    "text": "Sheet with a steel core for strength; it must be magnetized before use"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — materials",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter on sheet metal — clad aluminium alloys",
+    "note": "",
+    "topic": "8.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is clad sheet, and what care does it demand?",
+  "tags": [
+   "clad",
+   "corrosion-protection"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Sheet Metal: Materials, Forming and Layout",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Sheet Metal: Materials, Forming and Layout"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Rolled sheet has a grain direction and bends more kindly across it. Layout therefore plans bends across the grain wherever the part allows; tight bends along the grain concentrate the risk of cracking on the outer fibres.",
+   "whyOthersAreWrong": {
+    "A": "The relationship is the reverse: across the grain is the kinder bending direction.",
+    "B": "Grain direction is a forming and cracking concern, not a cosmetic one.",
+    "C": "Brakes form bends in either direction; the limit is the material, not the machine."
+   }
+  },
+  "id": "FAM-STR1-M08-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because sheet is stronger along the grain and bends crack more readily across it"
+   },
+   {
+    "id": "B",
+    "text": "Because grain direction affects only the sheet's appearance"
+   },
+   {
+    "id": "C",
+    "text": "Because the brake can only form bends across the grain"
+   },
+   {
+    "id": "D",
+    "text": "Because sheet bends more kindly across the grain; tight bends made along the grain are where cracking is most likely"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — forming",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Airframe Handbook — forming and grain direction",
+    "note": "",
+    "topic": "8.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why should bends in sheet metal be planned, where the part allows, so the bend line crosses the grain?",
+  "tags": [
+   "grain-direction",
+   "forming"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.1",
+  "tcTopicTitle": "Sheet Metal: Materials, Forming and Layout",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.1",
+    "title": "Sheet Metal: Materials, Forming and Layout"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Bend allowance is the length of material the curved portion of the bend consumes, measured along the neutral axis — the layer that neither stretches nor compresses. Flat pattern length is the flat legs plus the bend allowance for each bend.",
+   "whyOthersAreWrong": {
+    "B": "Trim allowance is not bend allowance; the allowance is consumed by the bend itself.",
+    "C": "That distance is the setback.",
+    "D": "That opening is springback."
+   }
+  },
+  "id": "FAM-STR1-M08-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "The length of material consumed by the bend itself, measured along the neutral axis"
+   },
+   {
+    "id": "B",
+    "text": "The extra material added to a flange for trimming after bending"
+   },
+   {
+    "id": "C",
+    "text": "The distance from the mold point to the bend tangent line"
+   },
+   {
+    "id": "D",
+    "text": "The amount a bend opens after forming pressure is released"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — bending",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Airframe Handbook — bend allowance",
+    "note": "",
+    "topic": "8.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is bend allowance?",
+  "tags": [
+   "bend-allowance",
+   "bending"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Bending: Bend Allowance, Setback and Radius",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Bending: Bend Allowance, Setback and Radius"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Setback is the correction between the drawing's mold point and reality: the bend begins at the tangent line, not at the imaginary sharp corner, and setback is the distance from the mold point to that tangent line — for a right-angle bend, radius plus thickness.",
+   "whyOthersAreWrong": {
+    "A": "The sight line is aligned to the brake nose; setback is a layout dimension, not a machine setting.",
+    "B": "Springback is a forming behaviour, not the setback dimension.",
+    "D": "Setback has nothing to do with joint gaps."
+   }
+  },
+  "id": "FAM-STR1-M08-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "The distance the brake's nose is set behind the sight line"
+   },
+   {
+    "id": "B",
+    "text": "The amount of springback expected in a given temper"
+   },
+   {
+    "id": "C",
+    "text": "The distance from the mold point — the imaginary sharp corner where extended mold lines meet — back to the bend tangent line where the bend actually begins"
+   },
+   {
+    "id": "D",
+    "text": "The gap left between two sheets at a joint"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — bending",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter on sheet metal — setback and flat pattern layout",
+    "note": "",
+    "topic": "8.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is setback in flat pattern layout?",
+  "tags": [
+   "setback",
+   "flat-pattern"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Bending: Bend Allowance, Setback and Radius",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Bending: Bend Allowance, Setback and Radius"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Minimum bend radius is an airworthiness limit, not a guideline. Bending tighter cracks the outer fibres — sometimes openly, sometimes latently. The answers are a material or temper whose minimum radius fits the design, or escalation to the approved data.",
+   "whyOthersAreWrong": {
+    "A": "Extra pressure does not change the metallurgy; it produces the crack the table warns of.",
+    "B": "Bending along the grain increases, not decreases, the cracking risk.",
+    "C": "Heat treatment after the fact does not heal cracks and is not an approved substitute for correct forming."
+   }
+  },
+  "id": "FAM-STR1-M08-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Form the bend anyway with greater brake pressure; the table carries a safety margin"
+   },
+   {
+    "id": "B",
+    "text": "Bend the part in the softer direction along the grain to compensate"
+   },
+   {
+    "id": "C",
+    "text": "Anneal the finished part after bending to remove any cracks"
+   },
+   {
+    "id": "D",
+    "text": "Use a different temper or material, or escalate to the data — never force the bend, because the outer fibres may crack, visibly or as a latent defect"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — bending limits",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Airframe Handbook — minimum bend radius",
+    "note": "",
+    "topic": "8.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "The design radius for a part is tighter than the minimum bend radius tabulated for the sheet's alloy, temper and thickness. What is the correct action?",
+  "tags": [
+   "minimum-bend-radius",
+   "bending"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.2",
+  "tcTopicTitle": "Bending: Bend Allowance, Setback and Radius",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.2",
+    "title": "Bending: Bend Allowance, Setback and Radius"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Standard practice judges the formed shop head at roughly 1.5 diameters wide and 0.5 diameter high, centred on the shank, with no gap under either head and the sheets clamped tightly. The shank protrusion before driving — about 1.5 diameters — is what makes that head possible.",
+   "whyOthersAreWrong": {
+    "B": "One diameter wide and high describes an under-formed, narrow head.",
+    "C": "Two diameters wide and a quarter high describes an over-driven, flattened head that dishes the sheet.",
+    "D": "Rivet quality has dimensional criteria; smoothness alone is not a standard."
+   }
+  },
+  "id": "FAM-STR1-M08-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "About one and a half diameters wide and half a diameter high, centred on the shank, with the sheets drawn tightly together"
+   },
+   {
+    "id": "B",
+    "text": "About one diameter wide and one diameter high"
+   },
+   {
+    "id": "C",
+    "text": "About two diameters wide and a quarter diameter high"
+   },
+   {
+    "id": "D",
+    "text": "Any dimensions are acceptable provided the head is smooth"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — riveting",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter on riveting — driven rivet head dimensions",
+    "note": "",
+    "topic": "8.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "By what standard-practice dimensions is a properly driven shop head judged?",
+  "tags": [
+   "riveting",
+   "shop-head"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Riveting Practice: Driving, Squeezing and Inspecting",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.3",
+    "title": "Riveting Practice: Driving, Squeezing and Inspecting"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "A defective rivet is removed, not negotiated with: drilled out on centre so the hole is not enlarged or elongated, then replaced. Careless removal converts a bad rivet into a damaged hole — a structural defect of a higher order — and damaged holes are dispositioned by the data.",
+   "whyOthersAreWrong": {
+    "A": "A defective rivet does not meet the acceptance criteria regardless of the joint's feel.",
+    "C": "Re-driving work-hardens the rivet and worsens head and sheet damage.",
+    "D": "Sealant hides a defect; it does not correct one."
+   }
+  },
+  "id": "FAM-STR1-M08-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "Leave it if the joint still feels tight; rivets share load"
+   },
+   {
+    "id": "B",
+    "text": "Drill it out carefully on centre without enlarging or elongating the hole, and replace it; if the hole is damaged, the approved data decides the next step"
+   },
+   {
+    "id": "C",
+    "text": "Drive it again with the gun until it looks right"
+   },
+   {
+    "id": "D",
+    "text": "Cover it with sealant and record the joint as inspected"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — riveting",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter on riveting — defective rivets and removal",
+    "note": "",
+    "topic": "8.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the correct disposition of a defective rivet — for example a cut head or an over-driven head dishing the sheet?",
+  "tags": [
+   "riveting",
+   "rivet-removal"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Riveting Practice: Driving, Squeezing and Inspecting",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.3",
+    "title": "Riveting Practice: Driving, Squeezing and Inspecting"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Standard practice places a rivet about two diameters from the sheet edge and pitches rivets about three diameters apart at minimum — closer invites tear-out or a weakened sheet. On an actual repair, the SRM drawing specifies the pattern and governs.",
+   "whyOthersAreWrong": {
+    "A": "One diameter of edge distance invites tear-out; two diameters is the convention.",
+    "B": "Convention never governs over the approved drawing.",
+    "C": "Conventional values exist and are widely taught as standard practice."
+   }
+  },
+  "id": "FAM-STR1-M08-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "Edge distance about one diameter; pitch about two diameters; the technician's judgement governs"
+   },
+   {
+    "id": "B",
+    "text": "Edge distance about four diameters; pitch about six diameters; convention governs over the drawing"
+   },
+   {
+    "id": "C",
+    "text": "There are no conventional values; spacing is entirely arbitrary"
+   },
+   {
+    "id": "D",
+    "text": "Edge distance about two diameters; pitch about three diameters minimum — but on a real repair the SRM drawing's figures govern, with convention serving only as a sanity check"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — riveting",
+    "doc": "AC 43.13-2B",
+    "locator": "Chapter on repairs — rivet spacing and edge distance",
+    "note": "",
+    "topic": "8.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What conventional values guide edge distance and rivet pitch, and what governs them on a real repair?",
+  "tags": [
+   "edge-distance",
+   "pitch"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.3",
+  "tcTopicTitle": "Riveting Practice: Driving, Squeezing and Inspecting",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.3",
+    "title": "Riveting Practice: Driving, Squeezing and Inspecting"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "The SRM's allowable damage limits and published repair schemes are the classification system for structural damage. Damage beyond the manual is not the technician's to design a repair for; it is escalated for an approved repair design.",
+   "whyOthersAreWrong": {
+    "B": "Classification against the SRM is mandatory, not advisory.",
+    "C": "Skin is structure; the SRM covers it.",
+    "D": "The SRM governs the assessment and repair before the work, not only the write-up."
+   }
+  },
+  "id": "FAM-STR1-M08-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "It classifies the damage: within allowable limits, repairable under a published scheme, or beyond the manual — in which case the repair design must come from the manufacturer or an approved engineering authority, not from the shop"
+   },
+   {
+    "id": "B",
+    "text": "It is advisory background; an experienced technician may classify damage from his own judgement"
+   },
+   {
+    "id": "C",
+    "text": "It applies only to primary structure; skin damage is at the technician's discretion"
+   },
+   {
+    "id": "D",
+    "text": "It is used only after the repair, to write up the records"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — damage assessment and repair",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Airframe Handbook — structural repair and the SRM",
+    "note": "",
+    "topic": "8.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What is the role of the structural repair manual (SRM) when damage is found?",
+  "tags": [
+   "srm",
+   "damage-assessment"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Sheet Metal Repair: Damage Assessment and the Doubler",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.4",
+    "title": "Sheet Metal Repair: Damage Assessment and the Doubler"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Stop-drilling blunts the sharp crack tip where stress concentrates, arresting growth temporarily. It is not a repair and restores no strength; the tips must first be verified, since a hole short of the true end leaves the crack alive, and continued operation is governed by the SRM.",
+   "whyOthersAreWrong": {
+    "A": "Stop-drilling removes no cracked material and completes no repair.",
+    "C": "The holes mark and arrest the crack; they do not hide it, and inspection continues.",
+    "D": "No strength is restored by stop-drilling."
+   }
+  },
+  "id": "FAM-STR1-M08-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "It repairs the crack permanently by removing the cracked material"
+   },
+   {
+    "id": "B",
+    "text": "A hole at each true tip of the crack blunts the stress concentration and temporarily arrests growth; it is first aid that buys time for the proper repair, and any flight with it is as the SRM permits"
+   },
+   {
+    "id": "C",
+    "text": "It hides the crack from further inspection"
+   },
+   {
+    "id": "D",
+    "text": "It restores the full strength of the part"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — crack repair",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter on sheet metal repairs — stop-drilling cracks",
+    "note": "",
+    "topic": "8.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does stop-drilling a crack accomplish, and what is its status as a repair?",
+  "tags": [
+   "stop-drilling",
+   "cracks"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Sheet Metal Repair: Damage Assessment and the Doubler",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.4",
+    "title": "Sheet Metal Repair: Damage Assessment and the Doubler"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "A doubler restores the load path: compatible alloy and temper, thickness per the repair scheme (commonly equal to or greater than the skin), generous extension beyond the damage, and a rivet pattern of enough rivets at proper pitch and edge distance to move the load into the patch and back out. Sealing, corrosion protection and recording complete the repair.",
+   "whyOthersAreWrong": {
+    "A": "Material, thickness, extension and rivet pattern are all specified by the scheme; scrap and improvisation do not restore strength.",
+    "B": "Thickness is set by the scheme's load requirements, not by weight saving.",
+    "D": "Flush repairs are used where the scheme requires a smooth surface; an external patch is acceptable where the scheme permits."
+   }
+  },
+  "id": "FAM-STR1-M08-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Any scrap sheet riveted over the damage restores the structure"
+   },
+   {
+    "id": "B",
+    "text": "The doubler should be as thin as possible so it adds no weight"
+   },
+   {
+    "id": "C",
+    "text": "The doubler is of compatible material and the thickness the scheme specifies, extends well beyond the damage in every direction, and its rivet pattern transfers the load gradually into the patch and back into sound structure; the finished repair is corrosion-protected and recorded"
+   },
+   {
+    "id": "D",
+    "text": "The doubler must always be installed flush, whatever the scheme says"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Sheet metal — doubler repairs",
+    "doc": "AC 43.13-2B",
+    "locator": "Chapter on repairs — patch and doubler repairs",
+    "note": "",
+    "topic": "8.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which statement describes a properly designed doubler repair?",
+  "tags": [
+   "doubler",
+   "repair"
+  ],
+  "tcSectionCode": "08",
+  "tcSectionTitle": "S - Sheet Metal Structures",
+  "tcTopicCode": "8.4",
+  "tcTopicTitle": "Sheet Metal Repair: Damage Assessment and the Doubler",
+  "topicPath": [
+   {
+    "code": "08",
+    "title": "S - Sheet Metal Structures"
+   },
+   {
+    "code": "8.4",
+    "title": "Sheet Metal Repair: Damage Assessment and the Doubler"
+   }
+  ],
+  "version": 1
+ }
+]

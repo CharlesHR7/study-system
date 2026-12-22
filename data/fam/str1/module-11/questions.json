@@ -1,0 +1,770 @@
+[
+  {
+    "id": "FAM-STR1-M11-001",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the fundamental strength characteristic of a composite laminate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is strong along its fibres and markedly weaker across them and between its layers"
+      },
+      {
+        "id": "B",
+        "text": "It is equally strong in all directions"
+      },
+      {
+        "id": "C",
+        "text": "It is strong only in compression"
+      },
+      {
+        "id": "D",
+        "text": "Its strength does not depend on fibre direction"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Composites are anisotropic: the fibres carry the load, so strength follows fibre direction. Inspection, drilling and repair must all respect ply orientation.",
+      "whyOthersAreWrong": {
+        "B": "Equal strength in all directions describes an isotropic material such as metal, not a laminate.",
+        "C": "Laminates are typically weakest in interlaminar and transverse loading, not strongest in compression alone.",
+        "D": "Fibre direction is the primary determinant of laminate strength."
+      }
+    },
+    "references": [
+      {
+        "area": "Composite anisotropy",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Composite materials — fibre and matrix",
+        "note": "",
+        "topic": "11.1"
+      }
+    ],
+    "tags": [
+      "composites",
+      "fibre-direction"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Composite Materials: Fibres, Matrices and Sandwich",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.1",
+        "title": "Composite Materials: Fibres, Matrices and Sandwich"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-002",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "Why is prepreg material stored frozen and its out-time tracked?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To keep it flexible for cutting"
+      },
+      {
+        "id": "B",
+        "text": "For inventory convenience only"
+      },
+      {
+        "id": "C",
+        "text": "Freezing holds its resin chemistry still; shelf life and room-temperature out-time are part of the material's strength, and expired material is scrap"
+      },
+      {
+        "id": "D",
+        "text": "Because frozen material is cheaper"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Prepreg resin advances toward cure at room temperature. Frozen storage and tracked out-time preserve its specified properties; material beyond its limits must not be used structurally.",
+      "whyOthersAreWrong": {
+        "A": "Handling qualities are incidental; chemical life is the reason.",
+        "B": "The tracking is a material-integrity requirement, not bookkeeping.",
+        "D": "Cost has nothing to do with the storage requirement."
+      }
+    },
+    "references": [
+      {
+        "area": "Prepreg life control",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Prepreg storage and handling",
+        "note": "",
+        "topic": "11.1"
+      }
+    ],
+    "tags": [
+      "prepreg",
+      "material-control"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Composite Materials: Fibres, Matrices and Sandwich",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.1",
+        "title": "Composite Materials: Fibres, Matrices and Sandwich"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-003",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "In sandwich construction, what gives the panel its high bending stiffness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The thickness of the paint"
+      },
+      {
+        "id": "B",
+        "text": "Two strong face sheets held apart by a light core; stiffness grows with the distance between the faces"
+      },
+      {
+        "id": "C",
+        "text": "The core alone, which carries all bending load"
+      },
+      {
+        "id": "D",
+        "text": "Solid filling of the panel with resin"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Sandwich stiffness comes from separating strong faces with a light core that carries shear and holds them apart — great stiffness at low weight, provided the faces stay bonded and the core is uncrushed.",
+      "whyOthersAreWrong": {
+        "A": "Paint contributes nothing structural.",
+        "C": "The core carries shear and separation, not the bending load itself.",
+        "D": "A solid resin panel would lose the weight advantage and is not sandwich construction."
+      }
+    },
+    "references": [
+      {
+        "area": "Sandwich stiffness",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Sandwich construction principles",
+        "note": "",
+        "topic": "11.1"
+      }
+    ],
+    "tags": [
+      "sandwich",
+      "honeycomb-core"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.1",
+    "tcTopicTitle": "Composite Materials: Fibres, Matrices and Sandwich",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.1",
+        "title": "Composite Materials: Fibres, Matrices and Sandwich"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-004",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is barely visible impact damage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A scratch in the paint only"
+      },
+      {
+        "id": "B",
+        "text": "Damage that is legally not reportable"
+      },
+      {
+        "id": "C",
+        "text": "Impact damage with little surface evidence but serious internal fibre breakage, delamination and possible core damage"
+      },
+      {
+        "id": "D",
+        "text": "A dent deeper than the panel thickness"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "BVID is the central hazard of composite inspection: a blow that barely marks the surface can shatter the laminate inside, leaving the part at a fraction of its strength until inspection proves otherwise.",
+      "whyOthersAreWrong": {
+        "A": "A paint scratch is cosmetic; BVID is structural damage hiding under a near-clean surface.",
+        "B": "Impact events on composites must be investigated and recorded, not dismissed.",
+        "D": "Depth of a visible dent is not the definition; the hidden internal damage is."
+      }
+    },
+    "references": [
+      {
+        "area": "Barely visible impact damage",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Composite impact damage",
+        "note": "",
+        "topic": "11.2"
+      }
+    ],
+    "tags": [
+      "bvid",
+      "impact-damage"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Composite Damage: Finding What Eyes Miss",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.2",
+        "title": "Composite Damage: Finding What Eyes Miss"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-005",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What is the difference between delamination and disbond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is none"
+      },
+      {
+        "id": "B",
+        "text": "Delamination occurs only on the surface"
+      },
+      {
+        "id": "C",
+        "text": "Disbond occurs only in metal"
+      },
+      {
+        "id": "D",
+        "text": "Delamination is separation between plies within a laminate; disbond is separation at a bonded joint, such as face sheet from core"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "The terms name different separations: delamination splits the laminate internally between plies; disbond separates parts at a bond line — skin to core, doubler to skin, fitting to laminate.",
+      "whyOthersAreWrong": {
+        "A": "The two terms describe different failure locations and are used distinctly in repair data.",
+        "B": "Delamination is internal, between plies, and often invisible at the surface.",
+        "C": "Disbond is a bonded-joint failure in composites as in other bonded structure."
+      }
+    },
+    "references": [
+      {
+        "area": "Delamination versus disbond",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 3 — composite damage terminology",
+        "note": "",
+        "topic": "11.2"
+      }
+    ],
+    "tags": [
+      "delamination",
+      "disbond"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Composite Damage: Finding What Eyes Miss",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.2",
+        "title": "Composite Damage: Finding What Eyes Miss"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-006",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "What is the proper status of the tap test in composite inspection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a complete structural clearance by itself"
+      },
+      {
+        "id": "B",
+        "text": "It is a useful screening method on thin laminates and sandwich that must be followed, where indicated, by the instrumented inspection the manual assigns"
+      },
+      {
+        "id": "C",
+        "text": "It is prohibited on composites"
+      },
+      {
+        "id": "D",
+        "text": "It measures remaining cure life"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Tap testing screens for delamination and disbond by sound, within stated limits. Findings and suspect areas are mapped and confirmed by the manual's assigned methods, such as ultrasonic inspection.",
+      "whyOthersAreWrong": {
+        "A": "A tap test cannot by itself clear structure; it is a screening tool.",
+        "C": "Tap testing is an accepted screening method when used within its limits.",
+        "D": "It detects separations by acoustic response; it says nothing about cure life."
+      }
+    },
+    "references": [
+      {
+        "area": "Tap test limitations",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 3 — tap test inspection",
+        "note": "",
+        "topic": "11.2"
+      }
+    ],
+    "tags": [
+      "tap-test",
+      "ndt"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.2",
+    "tcTopicTitle": "Composite Damage: Finding What Eyes Miss",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.2",
+        "title": "Composite Damage: Finding What Eyes Miss"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-007",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Who or what governs a structural composite repair on a specific aircraft?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The technician's experience"
+      },
+      {
+        "id": "B",
+        "text": "General internet guidance"
+      },
+      {
+        "id": "C",
+        "text": "The manufacturer's structural repair manual for that aircraft — its materials, ply schedules, scarf geometry and cure cycle"
+      },
+      {
+        "id": "D",
+        "text": "The oldest mechanic in the hangar"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanation": {
+      "correct": "Composite strength is engineered into ply schedules and cure cycles known only to the design data. The SRM governs; general guidance explains principles and never authorizes the repair.",
+      "whyOthersAreWrong": {
+        "A": "Experience guides workmanship but cannot substitute for the design data.",
+        "B": "Unofficial sources carry no approval.",
+        "D": "Seniority is not approved data."
+      }
+    },
+    "references": [
+      {
+        "area": "SRM authority for composite repair",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Composite repair — approved data",
+        "note": "",
+        "topic": "11.3"
+      }
+    ],
+    "tags": [
+      "srm",
+      "approved-data"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Composite Repair: Scarf, Layup and Cure",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.3",
+        "title": "Composite Repair: Scarf, Layup and Cure"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-008",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "During a scarf repair layup, what must be verified about every replacement ply before the next ply covers it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its material and fibre orientation against the manual's ply map, laid in the original order and direction"
+      },
+      {
+        "id": "B",
+        "text": "Its colour"
+      },
+      {
+        "id": "C",
+        "text": "That it was cut from the largest available sheet"
+      },
+      {
+        "id": "D",
+        "text": "That it overlaps the next frame"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "A ply laid at the wrong angle builds strength in an undesigned direction and weakness in the designed one. Each ply's material, orientation and order are verified against the ply schedule before it is covered.",
+      "whyOthersAreWrong": {
+        "B": "Colour identifies nothing structural.",
+        "C": "Sheet size is a cutting economy question, not a strength verification.",
+        "D": "Overlap beyond the repair scheme is not authorized by convenience."
+      }
+    },
+    "references": [
+      {
+        "area": "Ply orientation verification",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 3 — scarf repair layup",
+        "note": "",
+        "topic": "11.3"
+      }
+    ],
+    "tags": [
+      "layup",
+      "ply-orientation"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Composite Repair: Scarf, Layup and Cure",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.3",
+        "title": "Composite Repair: Scarf, Layup and Cure"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-009",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "Why is the cure record — temperatures, times and vacuum — kept as part of a composite repair's evidence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because a repair cured cool or short is at partial strength that later surface inspection cannot detect; the record proves the cycle was met"
+      },
+      {
+        "id": "B",
+        "text": "For the resin manufacturer's marketing"
+      },
+      {
+        "id": "C",
+        "text": "Because cure records replace inspection"
+      },
+      {
+        "id": "D",
+        "text": "Because the bag materials must be reused"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanation": {
+      "correct": "Cure is chemistry on a schedule: full strength exists only if the specified cycle was achieved, and that fact is invisible afterwards. The cure record is the evidence, alongside post-cure inspection.",
+      "whyOthersAreWrong": {
+        "B": "The record serves airworthiness evidence, not marketing.",
+        "C": "Records complement inspection; they never replace it.",
+        "D": "Bagging materials are consumables, not the reason for records."
+      }
+    },
+    "references": [
+      {
+        "area": "Cure record evidence",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Cure cycles and documentation",
+        "note": "",
+        "topic": "11.3"
+      }
+    ],
+    "tags": [
+      "cure",
+      "documentation"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.3",
+    "tcTopicTitle": "Composite Repair: Scarf, Layup and Cure",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.3",
+        "title": "Composite Repair: Scarf, Layup and Cure"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-010",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What distinguishes a thermoplastic from a thermoset resin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thermoplastics are always transparent"
+      },
+      {
+        "id": "B",
+        "text": "A thermoplastic softens with heat and hardens on cooling repeatedly; a thermoset cures once, permanently"
+      },
+      {
+        "id": "C",
+        "text": "Thermosets melt at low temperature"
+      },
+      {
+        "id": "D",
+        "text": "There is no practical difference"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanation": {
+      "correct": "Reversible softening defines thermoplastics and decides how they are formed, joined and repaired; thermoset resins cross-link once and cannot be re-softened.",
+      "whyOthersAreWrong": {
+        "A": "Many thermoplastics are opaque; transparency is a use, not the definition.",
+        "C": "Thermosets do not melt; they degrade with heat after curing.",
+        "D": "The difference governs forming and repair methods throughout this lesson."
+      }
+    },
+    "references": [
+      {
+        "area": "Thermoplastic definition",
+        "doc": "FAA-H-8083-31B",
+        "locator": "Thermoplastics versus thermosets",
+        "note": "",
+        "topic": "11.4"
+      }
+    ],
+    "tags": [
+      "thermoplastics",
+      "materials"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Thermoplastics and Transparencies: Care and Repair",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.4",
+        "title": "Thermoplastics and Transparencies: Care and Repair"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-011",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 1,
+    "stem": "What causes crazing in an acrylic transparency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ultraviolet light alone"
+      },
+      {
+        "id": "B",
+        "text": "Polishing with approved materials"
+      },
+      {
+        "id": "C",
+        "text": "Low altitude operation"
+      },
+      {
+        "id": "D",
+        "text": "Stress in the material combined with chemical attack — solvents, fuels or unapproved cleaners acting on a stressed panel"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Crazing is the fine crack network produced when chemicals attack plastic under stress — from installation strain, over-torqued fasteners or a poor-fitting frame meeting the wrong fluid.",
+      "whyOthersAreWrong": {
+        "A": "UV degrades plastics, but the classic crazing mechanism is stress plus chemical attack.",
+        "B": "Approved polishing within limits does not cause crazing.",
+        "C": "Altitude is not the cause of crazing."
+      }
+    },
+    "references": [
+      {
+        "area": "Crazing causes",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 3 — transparencies, crazing",
+        "note": "",
+        "topic": "11.4"
+      }
+    ],
+    "tags": [
+      "crazing",
+      "transparencies"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Thermoplastics and Transparencies: Care and Repair",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.4",
+        "title": "Thermoplastics and Transparencies: Care and Repair"
+      }
+    ]
+  },
+  {
+    "id": "FAM-STR1-M11-012",
+    "examCode": "FAM-STR1",
+    "ratingCode": "FAM",
+    "questionType": "single_choice",
+    "status": "draft",
+    "version": 1,
+    "difficulty": 2,
+    "stem": "What is stop-drilling a crack in a transparency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A permanent structural repair"
+      },
+      {
+        "id": "B",
+        "text": "A substitute for replacing a pressurized windscreen"
+      },
+      {
+        "id": "C",
+        "text": "A method of enlarging the crack for inspection"
+      },
+      {
+        "id": "D",
+        "text": "A temporary containment, where the data permits, that relieves stress concentration at the crack tip until proper repair or replacement"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanation": {
+      "correct": "Stop-drilling pauses crack growth by removing the stress concentration at its tip. It is temporary, permitted only where data allows, and recorded as such — never a final repair.",
+      "whyOthersAreWrong": {
+        "A": "It contains; it does not restore the panel.",
+        "B": "Pressurized windscreens are structural and follow the manual's procedures; a stop-drill does not substitute for them.",
+        "C": "The hole is placed at the crack tip to stop propagation, not to enlarge damage."
+      }
+    },
+    "references": [
+      {
+        "area": "Stop-drilling purpose",
+        "doc": "AC 43.13-1B",
+        "locator": "Chapter 3 — crack stop-drilling in plastics",
+        "note": "",
+        "topic": "11.4"
+      }
+    ],
+    "tags": [
+      "stop-drilling",
+      "transparencies"
+    ],
+    "tcSectionCode": "11",
+    "tcSectionTitle": "S - Composites and Thermoplastics",
+    "tcTopicCode": "11.4",
+    "tcTopicTitle": "Thermoplastics and Transparencies: Care and Repair",
+    "topicPath": [
+      {
+        "code": "11",
+        "title": "S - Composites and Thermoplastics"
+      },
+      {
+        "code": "11.4",
+        "title": "Thermoplastics and Transparencies: Care and Repair"
+      }
+    ]
+  }
+]

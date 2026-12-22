@@ -8,6 +8,7 @@
 // derivar de src/lib/studySheets/sheets.json (campo bankLinks).
 
 import { COMPASS_SHEETS } from '@/lib/compassSheetsIndex';
+import { progressModule } from '@/lib/progress';
 
 export type ModuleSheetLink = {
   sheetId: string;
@@ -17,7 +18,20 @@ export type ModuleSheetLink = {
   count: number;
 };
 
-/** Chave: `${licenseId}:${moduleId}` do AdvancedEngine. */
+/** Chave: `${deckLicense}:${deckModule}` — a chave do DECK no servidor
+ * (a mesma de /api/study/deck), NÃO o par cru (licenseId, moduleId)
+ * que a página do módulo passa ao AdvancedEngine. Os dois pares só
+ * coincidem em parte das licenças: a página E de Standard Practices
+ * passa moduleId "standard-practices-avionics" mas o deck é
+ * "standard-practices"; a página REGS passa "regs"/"regs" mas o deck
+ * é "regs"/"core"; Balloons passa "balloons"/"balloons" mas o deck é
+ * "balloons"/"bregs". A tradução página → deck é a de
+ * progressModule (lib/progress.ts) — a mesma que o motor já usa para
+ * a chave do deck — e acontece em sheetIndexKey() abaixo, dentro de
+ * sheetsForModule/ownSheetsForModule. Sem ela, a aba Curso destas
+ * páginas mostrava "sem folhas" tendo-as registadas (auditoria de
+ * cobertura, 21/dez/2026: E-SP 26 folhas, S-SP 16, REGS 5, BREGS 1
+ * invisíveis). Guarda: scripts/test-module-sheets-keys.mjs. */
 export const MODULE_SHEETS: Record<string, ModuleSheetLink[]> = {
   "anac-avi:avi": [
     { sheetId: "C10", titlePt: "Eletricidade básica", titleEn: "Basic Electricity", count: 2 },
@@ -302,9 +316,23 @@ export const MODULE_SHEETS: Record<string, ModuleSheetLink[]> = {
   ],
 };
 
+/**
+ * Chave do índice para o par (licenseId, moduleId) que a página do
+ * módulo passa: traduz para a chave do deck via progressModule (o
+ * mapa que já ligava a página ao deck de /api/study/deck) e cai no
+ * par cru quando o módulo não está no registo de progresso (ex.:
+ * módulos EASA, que não têm folhas ligadas).
+ */
+export function sheetIndexKey(licenseId?: string, moduleId?: string): string | null {
+  if (!licenseId || !moduleId) return null;
+  const pm = progressModule(licenseId, moduleId);
+  return pm ? `${pm.deckLicense}:${pm.deckModule}` : `${licenseId}:${moduleId}`;
+}
+
 export function sheetsForModule(licenseId?: string, moduleId?: string): ModuleSheetLink[] {
-  if (!licenseId || !moduleId) return [];
-  return MODULE_SHEETS[`${licenseId}:${moduleId}`] ?? [];
+  const key = sheetIndexKey(licenseId, moduleId);
+  if (!key) return [];
+  return MODULE_SHEETS[key] ?? [];
 }
 
 // ---------------------------------------------------------------------------
@@ -336,7 +364,8 @@ export function sheetGroupOf(sheetId: string): string | null {
   return SHEET_GROUP.get(sheetId.trim().toUpperCase()) ?? null;
 }
 
-/** Grupos próprios de cada módulo `${licenseId}:${moduleId}`. */
+/** Grupos próprios de cada módulo, na mesma chave de deck do índice
+ * (`${deckLicense}:${deckModule}` — ver MODULE_SHEETS). */
 export const MODULE_SHEET_GROUPS: Record<string, readonly string[]> = {
   'm:standard-practices': ['general'],
   'm:airframe': ['airframe'],
@@ -366,8 +395,9 @@ export function ownSheetsForModule(
   moduleId?: string,
 ): ModuleSheetLink[] {
   const all = sheetsForModule(licenseId, moduleId);
-  if (!licenseId || !moduleId) return all;
-  const groups = MODULE_SHEET_GROUPS[`${licenseId}:${moduleId}`];
+  const key = sheetIndexKey(licenseId, moduleId);
+  if (!key) return all;
+  const groups = MODULE_SHEET_GROUPS[key];
   if (!groups) return all;
   return all.filter((ms) => {
     const g = sheetGroupOf(ms.sheetId);

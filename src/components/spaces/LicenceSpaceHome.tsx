@@ -26,15 +26,17 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { GraduationCap } from 'lucide-react';
 
 import LicenceStudyNote from '@/components/LicenceStudyNote';
 import UnlockCard from '@/components/student/UnlockCard';
 import MSpaceProgress from '@/components/spaces/MSpaceProgress';
 import { SubjectCards, subjectArt } from '@/components/spaces/SubjectCards';
 import { SpaceAccessCard, SpaceBreadcrumb, SpaceHeader, SpaceTabs, useSpaceTab } from '@/components/spaces/SpaceChrome';
-import { ContentLine } from '@/components/student-home/SpaceBits';
+import { CardArtBand, ContentLine } from '@/components/student-home/SpaceBits';
+import { cardArtFor } from '@/lib/cardArt';
 import { ROUTES } from '@/lib/routes';
-import { useLang } from '@/lib/i18n';
+import { useLang, type DictKey } from '@/lib/i18n';
 import { progressModule, type ProgressModuleSummary, type ProgressSessionRow } from '@/lib/progress';
 import { classifyMasteryBand } from '@/lib/masteryBand';
 import ExamEvolutionChart from '@/components/study/ExamEvolutionChart';
@@ -56,6 +58,22 @@ export type LicenceSpaceConfig = {
   subjects: { moduleId: string; href: string }[];
   /** Origem do REGS transversal: 'e' | 's' (porta ?from=). */
   regsFrom: string;
+  /**
+   * Cartão do curso desenhado da licença (molde Balloons/REGS,
+   * 21/dez/2026): presente só onde a licença TEM curso próprio —
+   * a S estreia com o str1. Renderiza na Visão geral, a seguir ao
+   * UnlockCard, com a arte do cartão da licença e o tratamento de
+   * estado da casa (passe activo = a cores; sem passe = preto e
+   * branco + cadeado, pela leitura do estado do espaço).
+   */
+  courseCard?: {
+    href: string;
+    artKey: string;
+    titleKey: DictKey;
+    descKey: DictKey;
+    lineKeys: [DictKey, DictKey, DictKey];
+    openKey: DictKey;
+  };
 };
 
 type Tab = 'overview' | 'subjects' | 'practice' | 'tests' | 'progress';
@@ -207,6 +225,48 @@ export default function LicenceSpaceHome({
 
           {/* Acesso: desbloqueio/estado + cartão do espaço. */}
           <UnlockCard productId={config.productId} />
+
+          {/* O curso desenhado da licença (str1 na S, 21/dez/2026):
+              cartão de entrada no modelo novo, como o da home
+              Balloons e o da página REGS — arte da licença e estado
+              visual (a cores com passe; preto e branco + cadeado
+              sem passe, pela mesma leitura do estado do espaço). */}
+          {config.courseCard && (
+            <Link
+              href={config.courseCard.href}
+              className="card-link-focus block transition hover:-translate-y-0.5"
+            >
+              <div className="flex flex-col overflow-hidden rounded-[26px] border border-[#d7dee8] bg-white shadow-sm">
+                <CardArtBand
+                  art={cardArtFor(config.courseCard.artKey)}
+                  emblem="/emblems/ame.png"
+                  label=""
+                  locked={space.state !== 'active'}
+                />
+                <div className="flex flex-col p-5">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-2xl border border-[#d7dee8] bg-[#f7f8fa]">
+                      <GraduationCap className="h-4 w-4 text-[#0d213f]" />
+                    </span>
+                    <div className="font-display text-base font-extrabold tracking-tight text-[#0d213f] md:text-lg">
+                      {t(config.courseCard.titleKey)}
+                    </div>
+                  </div>
+                  <p className="mt-2 text-xs text-[#64748b] md:text-sm">{t(config.courseCard.descKey)}</p>
+                  <ul className="mt-3 list-disc space-y-1 pl-4 text-xs text-[#334155]">
+                    {config.courseCard.lineKeys.map((k) => (
+                      <li key={k}>{t(k)}</li>
+                    ))}
+                  </ul>
+                  <div className="pt-4">
+                    <span className="inline-flex h-10 items-center rounded-xl bg-[#f59e0b] px-4 text-sm font-bold text-[#0d213f]">
+                      {t(config.courseCard.openKey)}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </Link>
+          )}
           <SpaceAccessCard
             body={space.state === 'active' ? t('spAccessActive') : space.state === 'expired' ? t('spAccessExpired') : t('spAccessFree')}
           />

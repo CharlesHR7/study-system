@@ -182,7 +182,7 @@ walk("data");
 // 51 para 60 lições (8 lições Key Points de fim de módulo + 1 lição
 // Final Review, 3 questões cada) — horas medidas 8,1 h → 9,4 h,
 // certificado H101-INSP1-v3.
-check(draft === 19319, `draft count is 19,319 (got ${draft})`); // 19,175 + 144 do curso reg1 (21/dez/2026)
+check(draft === 19475, `draft count is 19,475 (got ${draft})`); // 19,319 + 156 do curso str1 — Structures, Licença S (21/dez/2026)
 check(approved === 80, `approved count is 80 (got ${approved})`);
 check(other === 0, `no other status values (got ${other})`);
 

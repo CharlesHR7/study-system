@@ -187,9 +187,11 @@ export default function CoursePageClient({ slug }: { slug: string }) {
           ? t('trNotCertFull')
           : course.slug === 'reg1'
             ? t('rgcNotCertFull')
-            : isLicenceCourse(course)
-              ? t('lcNotCertFull')
-              : t('fmNotCertFull')}
+            : course.slug === 'str1'
+              ? t('strNotCertFull')
+              : isLicenceCourse(course)
+                ? t('lcNotCertFull')
+                : t('fmNotCertFull')}
       </div>
 
       {showTabs && (

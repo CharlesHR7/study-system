@@ -1,0 +1,770 @@
+[
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "PEAR organizes a maintenance task into People (who do and manage the work), Environment (physical and organizational), Actions (the job as performed) and Resources (data, tools, parts, time and help).",
+   "whyOthersAreWrong": {
+    "A": "Equipment and Records are not PEAR elements; the elements are People, Environment, Actions and Resources.",
+    "C": "Procedures and Attitude are not the model's terms.",
+    "D": "Aircraft and Regulations are not PEAR elements."
+   }
+  },
+  "id": "FAM-STR1-M07-001",
+  "options": [
+   {
+    "id": "A",
+    "text": "People, Equipment, Actions, Records"
+   },
+   {
+    "id": "B",
+    "text": "People, Environment, Actions, Resources"
+   },
+   {
+    "id": "C",
+    "text": "Procedures, Environment, Attitude, Resources"
+   },
+   {
+    "id": "D",
+    "text": "People, Environment, Aircraft, Regulations"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — error models",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — PEAR model",
+    "note": "",
+    "topic": "7.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "In the PEAR model, what do the four letters stand for?",
+  "tags": [
+   "pear",
+   "error-models"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Error Models: PEAR, SHEL, Swiss Cheese and MEDA",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.1",
+    "title": "Error Models: PEAR, SHEL, Swiss Cheese and MEDA"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "SHEL places the human (Liveware) at the centre and examines the fit at each interface: Liveware–Software, Liveware–Hardware, Liveware–Environment and Liveware–Liveware. Errors breed where an interface does not fit.",
+   "whyOthersAreWrong": {
+    "A": "Hardware is one of the surrounding blocks, not the centre.",
+    "B": "Software surrounds the human; it is not the centre of the model.",
+    "D": "Environment is one surrounding block, and the model covers all interfaces, not conditions alone."
+   }
+  },
+  "id": "FAM-STR1-M07-002",
+  "options": [
+   {
+    "id": "A",
+    "text": "The Hardware sits at the centre, and the model examines tool condition"
+   },
+   {
+    "id": "B",
+    "text": "The Software sits at the centre, and the model examines manual quality"
+   },
+   {
+    "id": "C",
+    "text": "The Liveware — the human — sits at the centre, and the model examines the fit between the human and the Software, Hardware, Environment and other Liveware around him"
+   },
+   {
+    "id": "D",
+    "text": "The Environment sits at the centre, and the model examines workplace conditions only"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — error models",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — SHEL model",
+    "note": "",
+    "topic": "7.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "In the SHEL model, what sits at the centre, and what does the model examine?",
+  "tags": [
+   "shel",
+   "error-models"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Error Models: PEAR, SHEL, Swiss Cheese and MEDA",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.1",
+    "title": "Error Models: PEAR, SHEL, Swiss Cheese and MEDA"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Latent failures are dormant conditions created long before by decisions remote from the task — staffing, training, procedures, normalized pressure — that lie waiting and load the dice. Active failures are the unsafe acts of the people at the sharp end.",
+   "whyOthersAreWrong": {
+    "A": "The distinction is not by rank: latent failures are system conditions, active failures are operational acts.",
+    "B": "Latent failures are dangerous precisely because they enable future events.",
+    "C": "Neither category is defined by intention."
+   }
+  },
+  "id": "FAM-STR1-M07-003",
+  "options": [
+   {
+    "id": "A",
+    "text": "A latent failure is committed by a manager; an active failure is committed by a technician"
+   },
+   {
+    "id": "B",
+    "text": "A latent failure causes no harm; an active failure always causes an accident"
+   },
+   {
+    "id": "C",
+    "text": "A latent failure is intentional; an active failure is accidental"
+   },
+   {
+    "id": "D",
+    "text": "A latent failure is a dormant condition built into the system by earlier decisions — such as understaffing or an unusable procedure — while an active failure is an unsafe act by a person at the operational end"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — error models",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — Swiss cheese model, latent and active failures",
+    "note": "",
+    "topic": "7.1"
+   }
+  ],
+  "status": "draft",
+  "stem": "In the Swiss cheese model, what distinguishes a latent failure from an active failure?",
+  "tags": [
+   "swiss-cheese",
+   "latent-failure"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.1",
+  "tcTopicTitle": "Error Models: PEAR, SHEL, Swiss Cheese and MEDA",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.1",
+    "title": "Error Models: PEAR, SHEL, Swiss Cheese and MEDA"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "The Dirty Dozen are human preconditions of error: lack of communication, complacency, lack of knowledge, distraction, lack of teamwork, fatigue, lack of resources, pressure, lack of assertiveness, stress, lack of awareness and norms.",
+   "whyOthersAreWrong": {
+    "B": "Those are environmental and equipment conditions, not the Dirty Dozen.",
+    "C": "Those are circumstances of working life, not the twelve named preconditions.",
+    "D": "That list is not the Dirty Dozen."
+   }
+  },
+  "id": "FAM-STR1-M07-004",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lack of communication, complacency, lack of knowledge, distraction, lack of teamwork, fatigue"
+   },
+   {
+    "id": "B",
+    "text": "Poor lighting, worn tools, cold hangar, noisy bay, old manuals, missing parts"
+   },
+   {
+    "id": "C",
+    "text": "Bad weather, low pay, long commute, old aircraft, new supervisor, night shift"
+   },
+   {
+    "id": "D",
+    "text": "Haste, anger, pride, envy, greed, sloth"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — the Dirty Dozen",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — the Dirty Dozen",
+    "note": "",
+    "topic": "7.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which set contains only members of the Dirty Dozen?",
+  "tags": [
+   "dirty-dozen",
+   "preconditions"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "The Dirty Dozen in Structural Work",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.2",
+    "title": "The Dirty Dozen in Structural Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Distraction is the interrupted task resumed at the wrong place. The defence is discipline: mark the stopping point before leaving the task, and on return back up several steps so the sequence is re-established rather than assumed.",
+   "whyOthersAreWrong": {
+    "A": "Complacency is loss of vigilance through repetition; working faster worsens the risk rather than defending against it.",
+    "B": "The technician's knowledge was not the failure; the interruption broke the sequence.",
+    "D": "Norms concern unwritten practices diverging from procedures, not this interruption."
+   }
+  },
+  "id": "FAM-STR1-M07-005",
+  "options": [
+   {
+    "id": "A",
+    "text": "Complacency; the defence is to work faster to finish before the next interruption"
+   },
+   {
+    "id": "B",
+    "text": "Lack of knowledge; the defence is additional type training"
+   },
+   {
+    "id": "C",
+    "text": "Distraction; the defence is to mark where the work stopped and back up several steps when resuming an interrupted task"
+   },
+   {
+    "id": "D",
+    "text": "Norms; the defence is to change the shop's unwritten rules"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — the Dirty Dozen",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — distraction",
+    "note": "",
+    "topic": "7.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "A technician returning to a rivet pattern after a phone call resumes one row too far along, skipping part of the pattern. Which Dirty Dozen member is most directly at work, and what is the standard defence?",
+  "tags": [
+   "distraction",
+   "dirty-dozen"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "The Dirty Dozen in Structural Work",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.2",
+    "title": "The Dirty Dozen in Structural Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Norms are the unwritten rules of a workplace. They are safe only while they match the written procedures; a norm that contradicts the procedure is a latent failure with a friendly face, handed on to each new technician.",
+   "whyOthersAreWrong": {
+    "A": "Procedures govern; a norm is not safer because it is customary.",
+    "B": "Norms are by definition unwritten, the opposite of regulations.",
+    "C": "No regulation requires following unwritten practices."
+   }
+  },
+  "id": "FAM-STR1-M07-006",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because written procedures are always wrong and the shop's way is safer"
+   },
+   {
+    "id": "B",
+    "text": "Because norms are another word for regulations"
+   },
+   {
+    "id": "C",
+    "text": "Because following norms is a regulatory requirement"
+   },
+   {
+    "id": "D",
+    "text": "Because unwritten shop practices — 'the way we do it here' — can diverge from approved procedures, becoming a latent failure passed to every new technician as local wisdom"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — the Dirty Dozen",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — norms",
+    "note": "",
+    "topic": "7.2"
+   }
+  ],
+  "status": "draft",
+  "stem": "Why are 'norms' included in the Dirty Dozen?",
+  "tags": [
+   "norms",
+   "dirty-dozen"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.2",
+  "tcTopicTitle": "The Dirty Dozen in Structural Work",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.2",
+    "title": "The Dirty Dozen in Structural Work"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Fatigue narrows attention, slows reaction, breaks memory for sequence and shortens mood — and it impairs self-assessment, so a tired inspector cannot be trusted to know how tired he is. Declaring unfitness from fatigue is a professional, technical statement.",
+   "whyOthersAreWrong": {
+    "B": "Fatigue's most dangerous effects are cognitive: attention, memory and judgement.",
+    "C": "Impaired self-judgement is one of fatigue's defining dangers.",
+    "D": "Caffeine masks sleepiness briefly; it does not restore performance for a shift."
+   }
+  },
+  "id": "FAM-STR1-M07-007",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fatigue degrades attention, sequence memory and judgement, and the fatigued person is a poor judge of his own impairment — which makes fatigue statements a matter of fitness for duty"
+   },
+   {
+    "id": "B",
+    "text": "Fatigue affects only physical strength, not inspection judgement"
+   },
+   {
+    "id": "C",
+    "text": "A fatigued technician can reliably judge his own level of impairment"
+   },
+   {
+    "id": "D",
+    "text": "Fatigue is cured by caffeine for the duration of a shift"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — fatigue",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — fatigue",
+    "note": "",
+    "topic": "7.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "Which statement about fatigue in maintenance is correct?",
+  "tags": [
+   "fatigue",
+   "fitness-for-duty"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Fatigue, Time Pressure and Communication",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.3",
+    "title": "Fatigue, Time Pressure and Communication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Pressure rarely commands bad work outright. It silently renegotiates standards: the detailed inspection becomes a look, the independent check is skipped 'just this once,' and the correct material is not waited for. The professional response is to escalate the time-versus-task conflict to supervision.",
+   "whyOthersAreWrong": {
+    "A": "Falsification is misconduct, not the usual mechanism of pressure.",
+    "C": "Pressure's effect on quality is well established in human factors teaching.",
+    "D": "Pressure acts on experienced technicians as well — often through self-imposed pressure not to delay departure."
+   }
+  },
+  "id": "FAM-STR1-M07-008",
+  "options": [
+   {
+    "id": "A",
+    "text": "It orders technicians directly to falsify records"
+   },
+   {
+    "id": "B",
+    "text": "It makes the thorough way feel unaffordable one small economy at a time — a shortened inspection, a skipped second check — until the economies become the defect"
+   },
+   {
+    "id": "C",
+    "text": "It has no measurable effect on maintenance quality"
+   },
+   {
+    "id": "D",
+    "text": "It affects only junior technicians"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — pressure",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — pressure",
+    "note": "",
+    "topic": "7.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "How does time pressure most commonly produce defective work?",
+  "tags": [
+   "pressure",
+   "dirty-dozen"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Fatigue, Time Pressure and Communication",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.3",
+    "title": "Fatigue, Time Pressure and Communication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "D",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Structural repairs span shifts, and anything not transferred is effectively undone or dangerously assumed. Effective handover combines written records — work done, work remaining, findings, assumptions to avoid — with face-to-face confirmation of understanding.",
+   "whyOthersAreWrong": {
+    "A": "Experience does not substitute for a written, confirmed transfer.",
+    "B": "Full re-inspection is not the system; the handover exists so work transfers reliably.",
+    "C": "Handover is a core maintenance communication task."
+   }
+  },
+  "id": "FAM-STR1-M07-009",
+  "options": [
+   {
+    "id": "A",
+    "text": "A verbal summary across the bay is sufficient if both technicians are experienced"
+   },
+   {
+    "id": "B",
+    "text": "The incoming crew should re-inspect everything, so handover content does not matter"
+   },
+   {
+    "id": "C",
+    "text": "Handover applies only to flight crew, not to maintenance"
+   },
+   {
+    "id": "D",
+    "text": "The handover is written as well as spoken: records state what was done, what remains, what was found and what must not be assumed, and understanding is confirmed between outgoing and incoming technicians"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — communication and handover",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — communication and shift handover",
+    "note": "",
+    "topic": "7.3"
+   }
+  ],
+  "status": "draft",
+  "stem": "What makes a shift handover effective for a structural repair that spans shifts?",
+  "tags": [
+   "handover",
+   "communication"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.3",
+  "tcTopicTitle": "Fatigue, Time Pressure and Communication",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.3",
+    "title": "Fatigue, Time Pressure and Communication"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "A",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "The CARs build the independent-inspection defence into the system for work disturbing aircraft control systems: a second qualified person examines the work with fresh eyes and no stake in having done it, precisely because self-inspection repeats the performer's assumptions.",
+   "whyOthersAreWrong": {
+    "B": "The regulatory requirement named in this lesson concerns control systems.",
+    "C": "The requirement cited is for control systems, not fuel.",
+    "D": "The requirement cited is for control systems, not hydraulics."
+   }
+  },
+  "id": "FAM-STR1-M07-010",
+  "options": [
+   {
+    "id": "A",
+    "text": "The control system — because the person who performed the work is the worst placed to see his own error, having already seen it once as correct"
+   },
+   {
+    "id": "B",
+    "text": "The electrical system, because wiring errors are invisible"
+   },
+   {
+    "id": "C",
+    "text": "The fuel system, because leaks develop slowly"
+   },
+   {
+    "id": "D",
+    "text": "The hydraulic system, because pressures are high"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — independent inspection",
+    "doc": "CARs",
+    "locator": "Part V, Subpart 571 — independent check of control systems",
+    "note": "",
+    "topic": "7.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "Canadian regulations require an independent check of work that disturbs which aircraft system, and why?",
+  "tags": [
+   "independent-inspection",
+   "controls"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Defences: Procedures, Independent Inspection and Speaking Up",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.4",
+    "title": "Defences: Procedures, Independent Inspection and Speaking Up"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "B",
+  "difficulty": 1,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "A just culture makes speaking up and reporting safe: honest errors and good-faith reports are met with investigation of contributing factors, while recklessness stays accountable. Where people fear blame, they hide errors — and hidden errors are the ones that fly.",
+   "whyOthersAreWrong": {
+    "A": "Treating honest error and recklessness alike destroys reporting and drives errors underground.",
+    "C": "Just culture investigates and corrects factors; it does not ignore errors.",
+    "D": "Routine regulatory reporting of individuals is not what just culture means."
+   }
+  },
+  "id": "FAM-STR1-M07-011",
+  "options": [
+   {
+    "id": "A",
+    "text": "It punishes it the same as reckless conduct, to deter both"
+   },
+   {
+    "id": "B",
+    "text": "It investigates the error for its contributing factors, in the spirit of MEDA, while reckless conduct remains accountable"
+   },
+   {
+    "id": "C",
+    "text": "It ignores it, because errors are inevitable"
+   },
+   {
+    "id": "D",
+    "text": "It reports the technician to Transport Canada in every case"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — safety and just culture",
+    "doc": "FAA-H-8083-30B",
+    "locator": "Chapter 14, Human Factors — safety culture and error reporting",
+    "note": "",
+    "topic": "7.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "What does a just culture do with an honest maintenance error?",
+  "tags": [
+   "just-culture",
+   "meda"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Defences: Procedures, Independent Inspection and Speaking Up",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.4",
+    "title": "Defences: Procedures, Independent Inspection and Speaking Up"
+   }
+  ],
+  "version": 1
+ },
+ {
+  "correctOptionId": "C",
+  "difficulty": 2,
+  "examCode": "FAM-STR1",
+  "explanation": {
+   "correct": "Procedures are a defence layer. Where one is wrong, unusable or impossible to follow, the defence is feedback through organizational channels so it is fixed for everyone — not quiet improvisation, which converts one bad procedure into many private methods.",
+   "whyOthersAreWrong": {
+    "A": "Recording work as done per a procedure that was not followed falsifies the record and bypasses the defence.",
+    "B": "A norm that contradicts the procedure is itself a Dirty Dozen hazard.",
+    "D": "Skipping a step silently defeats the procedure and the record alike."
+   }
+  },
+  "id": "FAM-STR1-M07-012",
+  "options": [
+   {
+    "id": "A",
+    "text": "Improvise a workable method quietly and record the task as completed per the procedure"
+   },
+   {
+    "id": "B",
+    "text": "Follow the shop norm, which exists for exactly this situation"
+   },
+   {
+    "id": "C",
+    "text": "Stop, and feed the problem back through the organization's channels so the procedure is corrected — rather than privately bypassing it"
+   },
+   {
+    "id": "D",
+    "text": "Skip the step and note nothing, since the intent of the procedure was met"
+   }
+  ],
+  "questionType": "single_choice",
+  "ratingCode": "FAM",
+  "references": [
+   {
+    "area": "Human factors — procedures as defences",
+    "doc": "Standard 566",
+    "locator": "Approved training and human factors context — use of approved data and procedures",
+    "note": "",
+    "topic": "7.4"
+   }
+  ],
+  "status": "draft",
+  "stem": "A procedure in the repair data cannot be followed as written on a particular job. What is the professionally correct response?",
+  "tags": [
+   "procedures",
+   "defences"
+  ],
+  "tcSectionCode": "07",
+  "tcSectionTitle": "S - Human Factors in the Structures Shop",
+  "tcTopicCode": "7.4",
+  "tcTopicTitle": "Defences: Procedures, Independent Inspection and Speaking Up",
+  "topicPath": [
+   {
+    "code": "07",
+    "title": "S - Human Factors in the Structures Shop"
+   },
+   {
+    "code": "7.4",
+    "title": "Defences: Procedures, Independent Inspection and Speaking Up"
+   }
+  ],
+  "version": 1
+ }
+]
