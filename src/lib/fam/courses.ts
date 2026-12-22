@@ -262,12 +262,14 @@ export const FAM_COURSES: FamCourse[] = [
   // "Constrói o curso da licença S no mesmo molde"): o terceiro curso
   // de LICENÇA sobre este motor (category 'licence'). Produto = a
   // própria licença 's': quem tem o passe S (C$128.20 / C$11.20
-  // mensal) tem o curso — famTiers deriva do entitlement da licença
-  // sem código novo de acesso. 13 módulos, 52 lições, 156 perguntas,
-  // espinha no guia TC da habilitação S (TP 12881), no FAA Airframe
+  // mensal) tem o curso (accessProducts ['s'], paridade tcm1/tce1 —
+  // auditoria 22/dez/2026). 14 módulos, 56 lições, 168 perguntas,
+  // espinha no guia TC da habilitação S (TP 14038), no FAA Airframe
   // Handbook (FAA-H-8083-31B) e no AC 43.13: o Standard Practices da S
-  // (13 secções) entra com o MESMO peso do Rating Structures (8
-  // tópicos) — nenhum dos dois módulos fica órfão. O banco S (313
+  // (SPS §§1–12) entra com o MESMO peso do Rating Structures (ST
+  // §§13–20) — nenhum dos dois módulos fica órfão. O módulo 13
+  // (22/dez/2026, auditoria de cobertura) fecha os subtópicos SPS
+  // §4.5/§1.11/§1.8/§4.7/§12.5. O banco S (313
   // questões) NÃO é tocado — as perguntas do curso têm examCode
   // próprio (FAM-STR1). Páginas desenhadas como o HF1/Balões/REGS.
   // Licence M — The M Licence Course (tcm1, 22/dez/2026): o quarto

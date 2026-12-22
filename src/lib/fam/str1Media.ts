@@ -20,6 +20,7 @@ import { PART_A } from './str1MediaParts/partA';
 import { PART_B } from './str1MediaParts/partB';
 import { PART_C } from './str1MediaParts/partC';
 import { PART_D } from './str1MediaParts/partD';
+import { PART_E } from './str1MediaParts/partE';
 
 const CC = 'https://commons.wikimedia.org/wiki/File:';
 
@@ -144,4 +145,4 @@ export const STR1_MEDIA: Record<string, Hf1MediaEntry> = {
   },
 };
 
-Object.assign(STR1_MEDIA, PART_A, PART_B, PART_C, PART_D);
+Object.assign(STR1_MEDIA, PART_A, PART_B, PART_C, PART_D, PART_E);

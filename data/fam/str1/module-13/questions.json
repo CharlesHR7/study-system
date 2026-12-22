@@ -1,0 +1,770 @@
+[
+ {
+  "id": "FAM-STR1-M13-001",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "How is a swaged cable terminal verified after the press work is done?",
+  "options": [
+   {
+    "id": "A",
+    "text": "By pulling the cable by hand as hard as possible"
+   },
+   {
+    "id": "B",
+    "text": "By checking the finished terminal diameter with the go/no-go gauge for that terminal"
+   },
+   {
+    "id": "C",
+    "text": "By measuring the cable's overall length"
+   },
+   {
+    "id": "D",
+    "text": "By painting the terminal so the next inspector can see it was done"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The gauge check is the evidence the swage is correct: the finished diameter, checked with the go/no-go gauge for that terminal, shows the compression is within the specified limits.",
+   "whyOthersAreWrong": {
+    "A": "A hand pull proves nothing measurable and can damage a marginal joint without revealing it.",
+    "C": "Length says nothing about the quality of the swaged joint.",
+    "D": "Paint identifies nothing about the joint's compression; the gauge does."
+   }
+  },
+  "references": [
+   {
+    "area": "Swaged terminals",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 7 — cable terminals, swaging and gauge check",
+    "note": "",
+    "topic": "13.1"
+   }
+  ],
+  "tags": [
+   "swaging",
+   "go-no-go-gauge"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Control Cables, Terminals and Turnbuckles",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.1",
+    "title": "Control Cables, Terminals and Turnbuckles"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-002",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Why does a turnbuckle use a right-hand thread at one end and a left-hand thread at the other?",
+  "options": [
+   {
+    "id": "A",
+    "text": "So it can be safetied with wire in either direction"
+   },
+   {
+    "id": "B",
+    "text": "So one barrel fits every cable size"
+   },
+   {
+    "id": "C",
+    "text": "So turning the barrel draws both cable ends together or apart without twisting the cables"
+   },
+   {
+    "id": "D",
+    "text": "So the barrel can be installed in either orientation"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Opposite threads mean one turn of the barrel moves both ends the same way — together or apart — adjusting tension without rotating, and so without twisting, the cables.",
+   "whyOthersAreWrong": {
+    "A": "Safetying locks the barrel after adjustment; it is not why the threads oppose.",
+    "B": "Turnbuckles are sized to the cable; thread handedness has nothing to do with size range.",
+    "D": "Orientation is not the purpose; the opposed threads exist to move both ends together."
+   }
+  },
+  "references": [
+   {
+    "area": "Turnbuckles",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Control cables — turnbuckle operation",
+    "note": "",
+    "topic": "13.1"
+   }
+  ],
+  "tags": [
+   "turnbuckle",
+   "cable-tension"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Control Cables, Terminals and Turnbuckles",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.1",
+    "title": "Control Cables, Terminals and Turnbuckles"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-003",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Why is cable tension checked against a temperature-corrected value?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because the tensiometer only works at one temperature"
+   },
+   {
+    "id": "B",
+    "text": "Because cable tension changes with temperature, so the data's tension values are given against the temperature at rigging"
+   },
+   {
+    "id": "C",
+    "text": "Because cables are replaced when the temperature changes"
+   },
+   {
+    "id": "D",
+    "text": "Because turnbuckles expand more than cables"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A cable rigged to a given tension when cold does not hold that tension when hot; the approved data therefore gives tension against temperature, and rigging uses the value for the actual condition.",
+   "whyOthersAreWrong": {
+    "A": "The instrument reads tension at any temperature; the correction belongs to the value, not the tool.",
+    "C": "Temperature changes tension; it is not, by itself, a replacement criterion.",
+    "D": "The correction exists because the cable's tension varies with temperature, not because of turnbuckle expansion."
+   }
+  },
+  "references": [
+   {
+    "area": "Cable tension and temperature",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 7 — cable tension, temperature correction",
+    "note": "",
+    "topic": "13.1"
+   }
+  ],
+  "tags": [
+   "tensiometer",
+   "temperature"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.1",
+  "tcTopicTitle": "Control Cables, Terminals and Turnbuckles",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.1",
+    "title": "Control Cables, Terminals and Turnbuckles"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-004",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Why does the approved data control the weight and location of a control-surface repair so tightly?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Because heavier surfaces are harder for the pilot to move"
+   },
+   {
+    "id": "B",
+    "text": "Because added or moved weight changes the surface's mass balance about its hinge line, which protects it against flutter"
+   },
+   {
+    "id": "C",
+    "text": "Because the paint shop needs to know the final weight"
+   },
+   {
+    "id": "D",
+    "text": "Because the aircraft's total weight and balance is recalculated after every repair"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "A repair changes the distribution of weight about the hinge line. That mass balance is a designed protection against flutter, so the data limits repair weight and location and may require the surface to be re-balanced and checked before flight.",
+   "whyOthersAreWrong": {
+    "A": "Pilot effort is a rigging and design matter; the tight control exists because of flutter, not feel.",
+    "C": "Finishing records are not the reason for the limit.",
+    "D": "A surface repair is controlled for its own balance about the hinge line, a different question from aircraft weight and balance."
+   }
+  },
+  "references": [
+   {
+    "area": "Control surface balance",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Flight controls — mass balance and flutter",
+    "note": "",
+    "topic": "13.2"
+   }
+  ],
+  "tags": [
+   "mass-balance",
+   "flutter"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Flight Control Systems: The Structures View",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.2",
+    "title": "Flight Control Systems: The Structures View"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-005",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "What does rigging a control system verify?",
+  "options": [
+   {
+    "id": "A",
+    "text": "That the surfaces look symmetrical from behind the aircraft"
+   },
+   {
+    "id": "B",
+    "text": "That the pilot's seat position matches the control column"
+   },
+   {
+    "id": "C",
+    "text": "That surfaces sit at neutral with controls at neutral, travel reaches the specified stops in each direction, and cable tensions are as specified"
+   },
+   {
+    "id": "D",
+    "text": "That the control locks are fitted correctly"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Rigging is measurement against the data: neutral against neutral, travel to the stated stops both ways, and tensions as rigged — done with pins, templates and protractors in the aircraft condition the manual states.",
+   "whyOthersAreWrong": {
+    "A": "Appearance is not rigging; travels and tensions are measured, not judged by eye.",
+    "B": "Seat position is not part of control-system rigging.",
+    "D": "Control locks are ground equipment, removed for rigging checks of travel."
+   }
+  },
+  "references": [
+   {
+    "area": "Rigging",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 7 — rigging of control systems",
+    "note": "",
+    "topic": "13.2"
+   }
+  ],
+  "tags": [
+   "rigging",
+   "control-travel"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Flight Control Systems: The Structures View",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.2",
+    "title": "Flight Control Systems: The Structures View"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-006",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "A bellcrank bracket is found with an elongated bolt hole. How is this finding treated?",
+  "options": [
+   {
+    "id": "A",
+    "text": "As a cosmetic defect, recorded for the next annual inspection"
+   },
+   {
+    "id": "B",
+    "text": "As a structural defect in a primary load path, judged against the approved data's limits"
+   },
+   {
+    "id": "C",
+    "text": "As a rigging error, corrected by adjusting cable tension"
+   },
+   {
+    "id": "D",
+    "text": "As normal wear that never requires action"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The bellcrank bracket carries control loads into the structure; an elongated hole is primary-structure damage, assessed against the data's limits and repaired or replaced as the data directs.",
+   "whyOthersAreWrong": {
+    "A": "Load-path damage in a control bracket is never cosmetic.",
+    "C": "Tension adjustment cannot restore a worn hole, and rigging does not repair structure.",
+    "D": "Wear beyond the data's limits requires action; 'normal wear' ends where the limits say it ends."
+   }
+  },
+  "references": [
+   {
+    "area": "Bellcrank inspection",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Flight controls — brackets, wear and play limits",
+    "note": "",
+    "topic": "13.2"
+   }
+  ],
+  "tags": [
+   "bellcrank",
+   "wear-limits"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.2",
+  "tcTopicTitle": "Flight Control Systems: The Structures View",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.2",
+    "title": "Flight Control Systems: The Structures View"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-007",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Why is a grommet or chafe protection required where a wire harness passes through a bulkhead?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To make the hole watertight"
+   },
+   {
+    "id": "B",
+    "text": "To guarantee the metal edge of the hole can never saw through the wire insulation under vibration"
+   },
+   {
+    "id": "C",
+    "text": "To identify the harness for the next inspection"
+   },
+   {
+    "id": "D",
+    "text": "To strengthen the bulkhead around the hole"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "The pass-through edge is a classic chafe point: unprotected, vibration saws the edge through the insulation toward a short circuit or fire. The grommet or chafe strip guarantees the edge never reaches the insulation.",
+   "whyOthersAreWrong": {
+    "A": "Sealing a pass-through is a different provision; the grommet's job is chafe protection.",
+    "C": "Identification is done by marking and documentation, not by the grommet.",
+    "D": "Hole reinforcement is a structural provision decided by the data; the grommet protects the wire, not the bulkhead."
+   }
+  },
+  "references": [
+   {
+    "area": "Wiring through structure",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 11 — wiring installation, grommets and chafe protection",
+    "note": "",
+    "topic": "13.3"
+   }
+  ],
+  "tags": [
+   "grommet",
+   "chafing"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Electrical Wiring Through Structure: Bonding, Support and Protection",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.3",
+    "title": "Electrical Wiring Through Structure: Bonding, Support and Protection"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-008",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "A structural repair paints over the bare-metal land where a bonding strap attaches, and the strap is refitted over the paint. What is wrong?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nothing — paint protects the connection"
+   },
+   {
+    "id": "B",
+    "text": "The paint insulates the joint, breaking the bonding path the structure must provide"
+   },
+   {
+    "id": "C",
+    "text": "The strap will be too short"
+   },
+   {
+    "id": "D",
+    "text": "The paint adds too much weight at that station"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Bonding connections are made to clean, bare metal: the airframe is the common electrical path, and an insulated joint silently breaks it while looking mechanically sound.",
+   "whyOthersAreWrong": {
+    "A": "Paint over a bonding land is an insulator, not protection; the connection must be to bare metal and protected after it is made.",
+    "C": "Length is unaffected; conductivity is the casualty.",
+    "D": "The defect is electrical, not a weight question."
+   }
+  },
+  "references": [
+   {
+    "area": "Bonding",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Electrical bonding — bare metal connections",
+    "note": "",
+    "topic": "13.3"
+   }
+  ],
+  "tags": [
+   "bonding",
+   "bare-metal"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Electrical Wiring Through Structure: Bonding, Support and Protection",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.3",
+    "title": "Electrical Wiring Through Structure: Bonding, Support and Protection"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-009",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Where must wiring be kept in relation to control cables and moving structure?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Clamped directly to the control cables so they move together"
+   },
+   {
+    "id": "B",
+    "text": "Clear of them through their full travel, so no contact or chafing can occur at any position"
+   },
+   {
+    "id": "C",
+    "text": "Below them at all times, regardless of travel"
+   },
+   {
+    "id": "D",
+    "text": "In contact, provided both are insulated"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Separation is judged through full travel: a clearance that exists with controls centred may vanish at full deflection, so wiring is routed and supported clear of control runs and moving structure in every position.",
+   "whyOthersAreWrong": {
+    "A": "Clamping wiring to a moving control cable guarantees chafing and interference.",
+    "C": "Position alone is not the rule; clearance through full travel is.",
+    "D": "Contact is exactly what separation exists to prevent; insulation does not license it."
+   }
+  },
+  "references": [
+   {
+    "area": "Wiring separation",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 11 — separation from controls and moving structure",
+    "note": "",
+    "topic": "13.3"
+   }
+  ],
+  "tags": [
+   "separation",
+   "ewis"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.3",
+  "tcTopicTitle": "Electrical Wiring Through Structure: Bonding, Support and Protection",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.3",
+    "title": "Electrical Wiring Through Structure: Bonding, Support and Protection"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-010",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Sealant mixed two hours ago has passed its stated working life, but looks usable. What is the correct action?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Use it quickly before it hardens further"
+   },
+   {
+    "id": "B",
+    "text": "Thin it with solvent to restore workability"
+   },
+   {
+    "id": "C",
+    "text": "Discard it — material past its working life is not applied"
+   },
+   {
+    "id": "D",
+    "text": "Use it only on non-structural joints"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Working life is a limit, not a guide: sealant past it will not perform as specified, however usable it looks, and it is discarded.",
+   "whyOthersAreWrong": {
+    "A": "Speed does not restore the material's specified properties.",
+    "B": "Thinning sealant with solvent is never an approved way to extend its life.",
+    "D": "The limit applies to the material, not to the importance of the joint."
+   }
+  },
+  "references": [
+   {
+    "area": "Sealant working life",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 5 — sealing, application life and cure",
+    "note": "",
+    "topic": "13.4"
+   }
+  ],
+  "tags": [
+   "sealant",
+   "working-life"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.4",
+  "tcTopicTitle": "Sealants, Sealing and Rivet Layout Patterns",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.4",
+    "title": "Sealants, Sealing and Rivet Layout Patterns"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-011",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "What does edge distance protect a riveted joint against?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Corrosion of the rivet heads"
+   },
+   {
+    "id": "B",
+    "text": "The metal between the hole and the sheet edge tearing out under load"
+   },
+   {
+    "id": "C",
+    "text": "The rivets working loose in service"
+   },
+   {
+    "id": "D",
+    "text": "Paint cracking along the row"
+   }
+  ],
+  "correctOptionId": "B",
+  "explanation": {
+   "correct": "Edge distance is the metal standing between the hole and the edge; too little of it and the joint fails by tear-out — the sheet gives way, not the rivet.",
+   "whyOthersAreWrong": {
+    "A": "Corrosion protection comes from materials, finishes and sealing, not from edge distance.",
+    "C": "Loosening is a matter of rivet formation and joint design, not edge distance.",
+    "D": "Finish cracking is not the structural failure edge distance exists to prevent."
+   }
+  },
+  "references": [
+   {
+    "area": "Edge distance",
+    "doc": "FAA-H-8083-31B",
+    "locator": "Metal structural repair — rivet layout, edge distance",
+    "note": "",
+    "topic": "13.4"
+   }
+  ],
+  "tags": [
+   "edge-distance",
+   "rivet-layout"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.4",
+  "tcTopicTitle": "Sealants, Sealing and Rivet Layout Patterns",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.4",
+    "title": "Sealants, Sealing and Rivet Layout Patterns"
+   }
+  ]
+ },
+ {
+  "id": "FAM-STR1-M13-012",
+  "examCode": "FAM-STR1",
+  "ratingCode": "FAM",
+  "questionType": "single_choice",
+  "status": "draft",
+  "version": 1,
+  "difficulty": 1,
+  "stem": "Why are parallel rivet rows in a multi-row joint often staggered?",
+  "options": [
+   {
+    "id": "A",
+    "text": "To make the joint easier to drill"
+   },
+   {
+    "id": "B",
+    "text": "To use fewer rivets for the same strength"
+   },
+   {
+    "id": "C",
+    "text": "So that no single cross-section of the sheet carries every hole at once, weakening it along one line"
+   },
+   {
+    "id": "D",
+    "text": "To allow the sealant to flow between the rows"
+   }
+  ],
+  "correctOptionId": "C",
+  "explanation": {
+   "correct": "Staggering offsets the holes so the sheet's weakest cross-section never contains all of them; a straight line of holes is a perforated tear line.",
+   "whyOthersAreWrong": {
+    "A": "Staggering complicates, not simplifies, the layout work — it is done for strength.",
+    "B": "Staggering is about where the holes sit, not about reducing their number.",
+    "D": "Sealant placement is a separate provision; staggering is a strength decision."
+   }
+  },
+  "references": [
+   {
+    "area": "Staggered rivet rows",
+    "doc": "AC 43.13-1B",
+    "locator": "Chapter 4 — rivet layout patterns",
+    "note": "",
+    "topic": "13.4"
+   }
+  ],
+  "tags": [
+   "staggering",
+   "pitch"
+  ],
+  "tcSectionCode": "13",
+  "tcSectionTitle": "S - Cables, Controls, Wiring and Sealing",
+  "tcTopicCode": "13.4",
+  "tcTopicTitle": "Sealants, Sealing and Rivet Layout Patterns",
+  "topicPath": [
+   {
+    "code": "13",
+    "title": "S - Cables, Controls, Wiring and Sealing"
+   },
+   {
+    "code": "13.4",
+    "title": "Sealants, Sealing and Rivet Layout Patterns"
+   }
+  ]
+ }
+]

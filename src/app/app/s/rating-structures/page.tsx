@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import EntitlementGuard from '@/components/EntitlementGuard';
 
+import Str1CourseCard from '@/components/spaces/Str1CourseCard';
 import AdvancedEngine, { DeckSection } from '@/components/study/AdvancedEngine';
 import DeckLocked from '@/components/study/DeckLocked';
 
@@ -44,6 +45,7 @@ export default function SRatingStructuresPage() {
           moduleTitle={title}
           moduleDescription={deck.description}
           sections={deck.sections}
+          courseSlot={<Str1CourseCard licenceId="s" bare />}
           defaultTestQuestionCount={90}
         />
       ) : locked ? (

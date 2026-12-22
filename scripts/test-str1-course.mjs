@@ -1,13 +1,15 @@
-/* Curso Structures (str1) — guarda estrutural (21/dez/2026).
+/* Curso Structures (str1) — guarda estrutural (21/dez/2026;
+   actualizada 22/dez/2026 na auditoria de paridade com tcm1/tce1).
    O curso segue o molde do Human Factors One / Balões / REGS
-   (páginas desenhadas): 13 módulos, 52 lições, 156 perguntas de
+   (páginas desenhadas): 14 módulos, 56 lições, 168 perguntas de
    curso (3 por lição), cada lição com "On the ramp", "Key terms",
    ponte para a licença na última lição de cada módulo, glossário
    por módulo, e media registada para TODAS as lições (fotografia de
-   domínio público ou diagrama da casa). A espinha cobre o Standard
-   Practices da S (13 secções) com o mesmo peso do Rating Structures
-   (8 tópicos). O banco S (exame TC, 313 questões) NÃO faz parte
-   deste curso e não é tocado.
+   domínio público ou diagrama da casa). A espinha cobre o TP 14038
+   da S: SPS §§1–12 com o mesmo peso do ST §§13–20; o módulo 13
+   (22/dez/2026) fecha os subtópicos SPS §4.5/§1.11/§1.8/§4.7/§12.5
+   e o metadata declara accessProducts ['s']. O banco S (exame TC,
+   313 questões) NÃO faz parte deste curso e não é tocado.
    Run from the repo root:  node scripts/test-str1-course.mjs
 */
 import fs from 'node:fs';
@@ -20,12 +22,13 @@ function check(label, cond, extra = '') {
 
 const base = 'data/fam/str1';
 const meta = JSON.parse(fs.readFileSync(`${base}/metadata.json`, 'utf8'));
-check('metadata: 13 módulos', meta.modules.length === 13, `=${meta.modules.length}`);
+check('metadata: 14 módulos', meta.modules.length === 14, `=${meta.modules.length}`);
+check('metadata: accessProducts [s] (paridade tcm1/tce1)', JSON.stringify(meta.accessProducts) === JSON.stringify(['s']), `=${JSON.stringify(meta.accessProducts)}`);
 check('metadata: produto s (passe da licença)', meta.product === 's');
 check('metadata: categoria licence', meta.category === 'licence');
 
 const mediaTs = fs.readFileSync('src/lib/fam/str1Media.ts', 'utf8')
-  + ['partA', 'partB', 'partC', 'partD']
+  + ['partA', 'partB', 'partC', 'partD', 'partE']
     .map((p) => fs.readFileSync(`src/lib/fam/str1MediaParts/${p}.ts`, 'utf8'))
     .join('\n');
 const mediaCodes = new Set([...mediaTs.matchAll(/^ {2}'(\d+\.\d+)':/gm)].map((m) => m[1]));
@@ -74,8 +77,8 @@ for (const mod of meta.modules) {
   totalQuestions += qs.length;
 }
 
-check('total: 52 lições', totalLessons === 52, `=${totalLessons}`);
-check('total: 156 perguntas', totalQuestions === 156, `=${totalQuestions}`);
+check('total: 56 lições', totalLessons === 56, `=${totalLessons}`);
+check('total: 168 perguntas', totalQuestions === 168, `=${totalQuestions}`);
 
 // Fotografias referenciadas têm de existir em public/figures/str1/
 for (const m of mediaTs.matchAll(/src: '\/figures\/str1\/([^']+)'/g)) {
