@@ -1149,74 +1149,17 @@ export default function LogbookUI({
 
   return (
     <div className="logbook-print-outer p-4 md:p-8 flex justify-center">
-      {/* IMPRESSÃO = DOCUMENTO, NÃO A PÁGINA (dono, 22/dez/2026):
-          ao imprimir o logbook sai só o documento (folha de rosto +
-          folhas do logbook) — a moldura da app (header global, zona
-          da barra lateral, separadores) fica fora, os contentores da
-          app perdem largura máxima e enchimento, nenhuma linha ou
-          secção é cortada a meio, os cabeçalhos das tabelas repetem
-          em cada página e os campos viram linhas de documento. As
-          regras com :has(.logbook-root) só valem com o logbook na
-          página. */}
-      <style jsx global>{`
-        @media print {
-          body:has(.logbook-root) header,
-          body:has(.logbook-root) [data-slot="separator-root"] {
-            display: none !important;
-          }
-          body:has(.logbook-root) div:has(> div > main .logbook-root) {
-            max-width: none !important;
-            margin: 0 !important;
-            padding: 0 !important;
-          }
-          body:has(.logbook-root) div:has(> main .logbook-root) > div {
-            display: none !important;
-          }
-          body:has(.logbook-root) main {
-            margin: 0 !important;
-            padding: 0 !important;
-          }
-          .logbook-print-outer {
-            display: block !important;
-            padding: 0 !important;
-          }
-          .logbook-root {
-            max-width: none !important;
-            width: 100% !important;
-          }
-          .logbook-root tr {
-            break-inside: avoid;
-            page-break-inside: avoid;
-          }
-          .logbook-root thead {
-            display: table-header-group;
-          }
-          .logbook-root tfoot {
-            display: table-footer-group;
-          }
-          .logbook-root input:not([type="checkbox"]):not([type="radio"]),
-          .logbook-root textarea,
-          .logbook-root select {
-            border: none !important;
-            border-bottom: 1px solid #000 !important;
-            background: transparent !important;
-            -webkit-appearance: none;
-            appearance: none;
-          }
-          .logbook-cover-band {
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
-          }
-          @page {
-            margin: 10mm;
-          }
-        }
-      `}</style>
       {featuresLocked && (
         <>
           {/* Sem passe, nem o Ctrl+P imprime o logbook: a folha
-              inteira some na media print e só o aviso aparece. */}
-          <style jsx global>{`
+              inteira some na media print e só o aviso aparece.
+              NOTA: <style> simples, NÃO <style jsx global> — um
+              segundo styled-jsx no mesmo componente (o bloco
+              principal dentro de .logbook-root) faz o compilador
+              falhar com "Detected nested styled-jsx tag" e o
+              deploy da Vercel caiu com isso a 22/dez/2026. O CSS
+              é global na mesma: o efeito é idêntico. */}
+          <style>{`
             @media print {
               .logbook-root {
                 display: none !important;
@@ -1246,6 +1189,66 @@ export default function LogbookUI({
             body {
               -webkit-print-color-adjust: exact;
               print-color-adjust: exact;
+            }
+            /* IMPRESSÃO = DOCUMENTO, NÃO A PÁGINA (dono,
+               22/dez/2026): ao imprimir o logbook sai só o
+               documento (folha de rosto + folhas do logbook) — a
+               moldura da app (header global, zona da barra
+               lateral, separadores) fica fora, os contentores da
+               app perdem largura máxima e enchimento, nenhuma
+               linha é cortada a meio, os cabeçalhos das tabelas
+               repetem em cada página e os campos viram linhas de
+               documento. As regras com :has(.logbook-root) só
+               valem com o logbook na página. */
+            body:has(.logbook-root) header,
+            body:has(.logbook-root) [data-slot="separator-root"] {
+              display: none !important;
+            }
+            body:has(.logbook-root) div:has(> div > main .logbook-root) {
+              max-width: none !important;
+              margin: 0 !important;
+              padding: 0 !important;
+            }
+            body:has(.logbook-root) div:has(> main .logbook-root) > div {
+              display: none !important;
+            }
+            body:has(.logbook-root) main {
+              margin: 0 !important;
+              padding: 0 !important;
+            }
+            .logbook-print-outer {
+              display: block !important;
+              padding: 0 !important;
+            }
+            .logbook-root {
+              max-width: none !important;
+              width: 100% !important;
+            }
+            .logbook-root tr {
+              break-inside: avoid;
+              page-break-inside: avoid;
+            }
+            .logbook-root thead {
+              display: table-header-group;
+            }
+            .logbook-root tfoot {
+              display: table-footer-group;
+            }
+            .logbook-root input:not([type="checkbox"]):not([type="radio"]),
+            .logbook-root textarea,
+            .logbook-root select {
+              border: none !important;
+              border-bottom: 1px solid #000 !important;
+              background: transparent !important;
+              -webkit-appearance: none;
+              appearance: none;
+            }
+            .logbook-cover-band {
+              -webkit-print-color-adjust: exact;
+              print-color-adjust: exact;
+            }
+            @page {
+              margin: 10mm;
             }
           }
           @media screen {
