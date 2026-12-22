@@ -46,6 +46,10 @@ export type MirrorTaskEntry = {
   aircraftOrComponent: string;
   regOrSerial: string;
   initials: string;
+  /** EASA logbooks only (organisation + maintenance-data reference
+      per entry); '' on TC entries and on pre-EASA payloads. */
+  organisation: string;
+  reference: string;
   selectedSignatoryId: string | null;
   signedBySignatoryId: string | null;
 };
@@ -91,6 +95,8 @@ function asString(v: unknown): string {
 function normalizeLicenceType(v: unknown): string {
   const t = asString(v).toUpperCase();
   if (t === 'M' || t === 'E' || t === 'S' || t === 'B') return t;
+  // EASA Part-66 categories (cover of the EASA logbooks).
+  if (t === 'A' || t === 'B1' || t === 'B2' || t === 'B3') return t;
   if (t === 'M1/M2' || t === 'M1M2') return 'M'; // previous blob value
   return 'M';
 }
@@ -109,6 +115,8 @@ function normalizeEntry(raw: unknown): TaskEntryState | null {
     aircraftOrComponent: asString(e.aircraftOrComponent),
     regOrSerial: asString(e.regOrSerial),
     initials: asString(e.initials),
+    organisation: asString(e.organisation),
+    reference: asString(e.reference),
     selectedSignatoryIndex: idx(e.selectedSignatoryIndex ?? -1),
     signedBySignatoryIndex: idx(e.signedBySignatoryIndex ?? -1),
   };
@@ -235,6 +243,8 @@ export function buildMirrorPayload(args: {
       aircraftOrComponent: e.aircraftOrComponent,
       regOrSerial: e.regOrSerial,
       initials: e.initials,
+      organisation: e.organisation ?? '',
+      reference: e.reference ?? '',
       selectedSignatoryId: convert(taskId, e.selectedSignatoryIndex),
       signedBySignatoryId: convert(taskId, e.signedBySignatoryIndex),
     };
@@ -322,6 +332,8 @@ export function normalizeMirrorPayload(raw: unknown): MirrorPayload | null {
         aircraftOrComponent: asString(e.aircraftOrComponent),
         regOrSerial: asString(e.regOrSerial),
         initials: asString(e.initials),
+        organisation: asString(e.organisation),
+        reference: asString(e.reference),
         selectedSignatoryId: idOrNull(e.selectedSignatoryId),
         signedBySignatoryId: idOrNull(e.signedBySignatoryId),
       };
@@ -386,6 +398,8 @@ export function payloadToTaskStateById(
       aircraftOrComponent: e.aircraftOrComponent,
       regOrSerial: e.regOrSerial,
       initials: e.initials,
+      organisation: e.organisation ?? '',
+      reference: e.reference ?? '',
       selectedSignatoryIndex: idx(e.selectedSignatoryId),
       signedBySignatoryIndex: idx(e.signedBySignatoryId),
     };

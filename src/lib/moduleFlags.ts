@@ -159,6 +159,10 @@ export const moduleFlags: {
     m15: { status: 'active' },
     m16: { status: 'active' },
     m17: { status: 'active' },
+    // Logbook de experiência prática Part-66 (22/dez/2026): a página
+    // e os registos são do gratuito, como nos logbooks AME — a flag
+    // `logbook` do passe destrava imprimir/signatários/pedidos.
+    logbook: { status: 'active' },
   },
   'easa-b1': {
     m1: { status: 'active' },
@@ -176,6 +180,7 @@ export const moduleFlags: {
     m15: { status: 'active' },
     m16: { status: 'active' },
     m17: { status: 'active' },
+    logbook: { status: 'active' },
   },
   'easa-b2': {
     m1: { status: 'active' },
@@ -190,6 +195,7 @@ export const moduleFlags: {
     m10: { status: 'active' },
     m13: { status: 'active' },
     m14: { status: 'active' },
+    logbook: { status: 'active' },
   },
   'easa-b3': {
     m1: { status: 'active' },
@@ -205,6 +211,7 @@ export const moduleFlags: {
     m11: { status: 'active' },
     m16: { status: 'active' },
     m17: { status: 'active' },
+    logbook: { status: 'active' },
   },
 };
 

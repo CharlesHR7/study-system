@@ -33,9 +33,15 @@
    within their chapters, so legacy index i === LEGACY_TASK_IDS[i].
    ===================================================================== */
 
+import { EASA_TASK_GROUPS } from './logbookTasksEasa';
+
 export type LogbookTask = {
   id: string;
   text: string;
+  /** EASA lists only: house type classification (LOC/INS/FOT/SGH/
+      R-I/MEL/TS) derived from the task wording — see the header of
+      logbookTasksEasa.ts. TC tasks carry no types. */
+  types?: string[];
 };
 
 export type LogbookTaskGroup = {
@@ -758,6 +764,7 @@ export function getLogbookTaskGroups(
   let groups: LogbookTaskGroup[];
   if (k === 's') groups = [...ATA_TASK_GROUPS, ...S_TASK_GROUPS];
   else if (k === 'balloons' || k === 'b') groups = LEGACY_TASK_GROUPS;
+  else if (k.startsWith('easa-')) groups = EASA_TASK_GROUPS;
   else groups = ATA_TASK_GROUPS; // 'm', 'e' and any default
   groupsCache.set(k, groups);
   return groups;
@@ -797,6 +804,11 @@ export type TaskEntryState = {
   aircraftOrComponent: string;
   regOrSerial: string;
   initials: string;
+  /** EASA logbooks only (Part-66 experience records): the approved
+      organisation the task was performed in, and the maintenance
+      data reference (AMM/IPC/SRM…). TC entries keep them ''. */
+  organisation: string;
+  reference: string;
   selectedSignatoryIndex: number;
   signedBySignatoryIndex: number;
 };
@@ -808,6 +820,8 @@ export function emptyTaskEntry(): TaskEntryState {
     aircraftOrComponent: '',
     regOrSerial: '',
     initials: '',
+    organisation: '',
+    reference: '',
     selectedSignatoryIndex: -1,
     signedBySignatoryIndex: -1,
   };
@@ -820,6 +834,8 @@ function isDefaultEntry(e: TaskEntryState): boolean {
     e.aircraftOrComponent === '' &&
     e.regOrSerial === '' &&
     e.initials === '' &&
+    e.organisation === '' &&
+    e.reference === '' &&
     e.selectedSignatoryIndex === -1 &&
     e.signedBySignatoryIndex === -1
   );
@@ -831,6 +847,8 @@ export type TaskArrays = {
   aircraftOrComponent: string[];
   regOrSerial: string[];
   initialsField: string[];
+  organisation: string[];
+  reference: string[];
   selectedSignatoryIndex: number[];
   signedBySignatoryIndex: number[];
 };
@@ -842,6 +860,8 @@ export function emptyTaskArrays(total: number): TaskArrays {
     aircraftOrComponent: Array(total).fill(''),
     regOrSerial: Array(total).fill(''),
     initialsField: Array(total).fill(''),
+    organisation: Array(total).fill(''),
+    reference: Array(total).fill(''),
     selectedSignatoryIndex: Array(total).fill(-1),
     signedBySignatoryIndex: Array(total).fill(-1),
   };
@@ -855,6 +875,8 @@ function entryFromArrays(arrays: Partial<TaskArrays>, i: number): TaskEntryState
     aircraftOrComponent: String(arrays.aircraftOrComponent?.[i] ?? ''),
     regOrSerial: String(arrays.regOrSerial?.[i] ?? ''),
     initials: String(arrays.initialsField?.[i] ?? ''),
+    organisation: String(arrays.organisation?.[i] ?? ''),
+    reference: String(arrays.reference?.[i] ?? ''),
     selectedSignatoryIndex: Number(arrays.selectedSignatoryIndex?.[i] ?? -1),
     signedBySignatoryIndex: Number(arrays.signedBySignatoryIndex?.[i] ?? -1),
   };
@@ -896,6 +918,8 @@ export function taskStateByIdToArrays(
         arrays.aircraftOrComponent[i] = e.aircraftOrComponent;
         arrays.regOrSerial[i] = e.regOrSerial;
         arrays.initialsField[i] = e.initials;
+        arrays.organisation[i] = e.organisation ?? '';
+        arrays.reference[i] = e.reference ?? '';
         arrays.selectedSignatoryIndex[i] = e.selectedSignatoryIndex;
         arrays.signedBySignatoryIndex[i] = e.signedBySignatoryIndex;
       }

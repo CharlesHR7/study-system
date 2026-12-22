@@ -199,15 +199,20 @@ export const FAMILIES: Family[] = [
     products: [
       // 445 auditado a 14/dez/2026 (walk de data/): 400 + 45 da produção
       // Human Factors (FAA AMG.I.L, 6/dez/2026).
-      { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
-      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: true },
+      // includesLogbook: false — a FAA não prescreve logbook e a
+      // casa não constrói um para esta família (decisão do dono,
+      // 22/dez/2026: logbook só onde a agência o exige — EASA). A
+      // flag fica explícita em falso para o registo não prometer o
+      // que não existe.
+      { id: 'faa-general', questions: 445, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
+      { id: 'faa-airframe', questions: 600, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
+      { id: 'faa-powerplant', questions: 500, oneTime: FAA_EXAM, monthly: FAA_EXAM_MONTHLY, validityMonths: 12, includesLogbook: false },
       {
         id: 'faa-bundle',
         oneTime: { price: 'C$122.40' },
         monthly: { price: 'C$17.20' },
         validityMonths: 12,
-        includesLogbook: true,
+        includesLogbook: false,
         bundleOf: ['faa-general', 'faa-airframe', 'faa-powerplant'],
       },
     ],
@@ -232,16 +237,20 @@ export const FAMILIES: Family[] = [
     products: [
       // 415 auditado a 14/dez/2026 (walk de data/): 400 + 15 da produção
       // Human Factors (ANAC BAS.15, 6/dez/2026).
-      { id: 'anac-basico', questions: 415, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
-      { id: 'anac-cel', questions: 500, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
-      { id: 'anac-gmp', questions: 500, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
-      { id: 'anac-avi', questions: 400, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: true },
+      // includesLogbook: false — a ANAC não tem caderneta de tarefas
+      // (a prova é a Declaração de Experiência da empresa) e a casa
+      // não constrói logbook para esta família (decisão do dono,
+      // 22/dez/2026: logbook só onde a agência o exige — EASA).
+      { id: 'anac-basico', questions: 415, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: false },
+      { id: 'anac-cel', questions: 500, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: false },
+      { id: 'anac-gmp', questions: 500, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: false },
+      { id: 'anac-avi', questions: 400, oneTime: { price: 'C$17.20' }, monthly: { price: 'C$4.90' }, validityMonths: 12, includesLogbook: false },
       {
         id: 'anac-bundle',
         oneTime: { price: 'C$47.20' },
         monthly: { price: 'C$7.20' },
         validityMonths: 12,
-        includesLogbook: true,
+        includesLogbook: false,
         bundleOf: ['anac-basico', 'anac-cel', 'anac-gmp', 'anac-avi'],
       },
     ],
