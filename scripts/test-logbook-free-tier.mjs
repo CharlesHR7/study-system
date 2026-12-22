@@ -126,7 +126,16 @@ console.log('LogbookUI — source:');
 const ui = fs.readFileSync('src/app/app/m/logbook/LogbookUI.tsx', 'utf8');
 check('UI resolves features from the student state', /hasLogbookFeaturesFromState\(s, licenceKey\)/.test(ui));
 check('UI print button only fires window.print() when NOT locked', /featuresLocked \? \([\s\S]{0,300}licenceUnlockHref\(licenceKey\)[\s\S]{0,300}\) : \([\s\S]{0,200}window\.print\(\)/.test(ui));
-check('UI blocks print media when locked (.logbook-root display none)', /featuresLocked && \([\s\S]{0,300}\.logbook-root/.test(ui));
+/* The locked print block: assert the RULE inside the featuresLocked
+   fragment, not text proximity. The old form pinned `.logbook-root`
+   within 300 chars of `featuresLocked && (` — a long comment inside
+   the block (the styled-jsx note, 22/dez/2026) pushed the selector
+   past the window and the guard failed while the behaviour was
+   correct. Slice the fragment and test the @media print rule itself. */
+const lockedFragStart = ui.indexOf('{featuresLocked && (');
+const lockedFrag = lockedFragStart >= 0 ? ui.slice(lockedFragStart, ui.indexOf('</>', lockedFragStart)) : '';
+check('UI blocks print media when locked (.logbook-root display none)',
+  /@media print/.test(lockedFrag) && /\.logbook-root\s*\{\s*display:\s*none/.test(lockedFrag));
 check('UI signatory notice carries the pass link', /Signatories are included with a pass/.test(ui) && /See the pass that unlocks this module/.test(ui));
 check('UI signatory inputs disabled when locked', (ui.match(/disabled=\{featuresLocked\}/g) ?? []).length >= 5);
 check('UI hides the signatory select + request button when locked', (ui.match(/\{!featuresLocked && \(/g) ?? []).length >= 3);
