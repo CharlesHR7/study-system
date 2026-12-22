@@ -19,6 +19,19 @@ const out = ts.transpileModule(src, {
   },
 }).outputText;
 fs.writeFileSync('/tmp/logbookTasks.cjs', out);
+// logbookTasks.ts importa a lista EASA (logbookTasksEasa.ts) desde
+// 22/dez/2026 — transpila-a para junto do .cjs para o require
+// './logbookTasksEasa' resolver.
+const easaOut = ts.transpileModule(
+  fs.readFileSync('src/lib/logbookTasksEasa.ts', 'utf8'),
+  {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2020,
+    },
+  },
+).outputText;
+fs.writeFileSync('/tmp/logbookTasksEasa.js', easaOut);
 const lib = require('/tmp/logbookTasks.cjs');
 
 let failures = 0;

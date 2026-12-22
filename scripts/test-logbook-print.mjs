@@ -84,7 +84,7 @@ console.log('6. defeitos da verificação autenticada (Compra Teste, 22/dez/2026
   check('regra :has(.logbook-root) esconde o cabeçalho da secção', ui.includes('body:has(.logbook-root) .app-shell-header'));
   check('folha de rosto cabe numa página (250mm, não 1050px)', ui.includes('min-h-[250mm]') && !ui.includes('min-h-[1050px]'));
   check('capa deriva a licença do próprio logbook (licenceKey)', ui.includes("licenceKey === 'balloons'") && ui.includes('ownLicenceType'));
-  check('estado da capa nasce na licença própria', /useState<'M' \| 'E' \| 'S' \| 'B'>\(\s*ownLicenceType,?\s*\)/.test(ui));
+  check('estado da capa nasce na licença própria', /useState<CoverLicenceType>\(\s*ownLicenceType,?\s*\)/.test(ui) && /type CoverLicenceType = 'M' \| 'E' \| 'S' \| 'B' \| 'A' \| 'B1' \| 'B2' \| 'B3'/.test(ui));
   check('sem selector livre da licença da capa', !ui.includes('setLicenceType(e.target.value'));
   check('carregamentos corrigem valores divergentes', (ui.match(/setLicenceType\(ownLicenceType\)/g) ?? []).length >= 2);
 }

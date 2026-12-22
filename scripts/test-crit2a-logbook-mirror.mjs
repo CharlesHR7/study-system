@@ -35,7 +35,7 @@ const require = createRequire(import.meta.url);
 const ts = require('typescript');
 
 const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'crit2a-'));
-for (const name of ['logbookMirror', 'logbookTasks']) {
+for (const name of ['logbookMirror', 'logbookTasks', 'logbookTasksEasa']) {
   const src = fs.readFileSync(`src/lib/${name}.ts`, 'utf8');
   const out = ts.transpileModule(src, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
@@ -97,11 +97,13 @@ const blobV2 = {
     'ata05-01': {
       status: 'signed', dateCompleted: '2026-02-01', aircraftOrComponent: 'Cessna 172',
       regOrSerial: 'C-FABC', initials: 'CA',
+      organisation: '', reference: '',
       selectedSignatoryIndex: 1, signedBySignatoryIndex: 1,
     },
     'ata12-03': {
       status: 'na', dateCompleted: '', aircraftOrComponent: '',
       regOrSerial: '', initials: '',
+      organisation: '', reference: '',
       selectedSignatoryIndex: -1, signedBySignatoryIndex: -1,
     },
   },
@@ -219,6 +221,7 @@ console.log('logbookMirror — content hash:');
     taskStateById: Object.fromEntries(
       Object.entries(p1.taskStateById).map(([k, e]) => [k, {
         signedBySignatoryId: e.signedBySignatoryId, selectedSignatoryId: e.selectedSignatoryId,
+        reference: e.reference, organisation: e.organisation,
         initials: e.initials, regOrSerial: e.regOrSerial,
         aircraftOrComponent: e.aircraftOrComponent, dateCompleted: e.dateCompleted,
         status: e.status,

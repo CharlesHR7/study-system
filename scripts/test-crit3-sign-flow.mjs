@@ -49,7 +49,7 @@ const require = createRequire(import.meta.url);
 const ts = require('typescript');
 
 const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'crit3-'));
-for (const name of ['auditedSignatures', 'logbookTasks']) {
+for (const name of ['auditedSignatures', 'logbookTasks', 'logbookTasksEasa']) {
   const src = fs.readFileSync(`src/lib/${name}.ts`, 'utf8');
   const out = ts.transpileModule(src, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
