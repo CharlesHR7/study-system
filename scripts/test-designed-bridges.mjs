@@ -63,7 +63,7 @@ check(
 const DESIGNED = [
   'hf1', 'bal1', 'reg1', 'str1',
   'dgr1', 'cs1', 'insp1', 'fts1', 'ewis1', 'wops1',
-  'easa-m10', 'easa-m9', 'easa-m7', 'easa-m6', 'easa-m11', 'easa-m1',
+  'easa-m10', 'easa-m9', 'easa-m7', 'easa-m6', 'easa-m11', 'easa-m1', 'easa-m2',
 ];
 
 const norm = (s) =>
