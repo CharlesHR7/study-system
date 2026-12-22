@@ -215,6 +215,8 @@ export default function CoursePageClient({ slug }: { slug: string }) {
                   ? t('easaM12NotCertFull')
                 : course.slug === 'easa-m13'
                   ? t('easaM13NotCertFull')
+                : course.slug === 'easa-m14'
+                  ? t('easaM14NotCertFull')
                 : isLicenceCourse(course)
                   ? t('lcNotCertFull')
                   : t('fmNotCertFull')}

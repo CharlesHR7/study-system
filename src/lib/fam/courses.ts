@@ -35,6 +35,7 @@ import easaM6Meta from '../../../data/fam/easa-m6/metadata.json';
 import easaM11Meta from '../../../data/fam/easa-m11/metadata.json';
 import easaM12Meta from '../../../data/fam/easa-m12/metadata.json';
 import easaM13Meta from '../../../data/fam/easa-m13/metadata.json';
+import easaM14Meta from '../../../data/fam/easa-m14/metadata.json';
 import easaM1Meta from '../../../data/fam/easa-m1/metadata.json';
 import easaM2Meta from '../../../data/fam/easa-m2/metadata.json';
 import easaM3Meta from '../../../data/fam/easa-m3/metadata.json';
@@ -400,6 +401,24 @@ export const FAM_COURSES: FamCourse[] = [
   // nas trilhas A, B1 nem B3); não se vende avulso. Páginas
   // desenhadas como o HF1/Balões/REGS/M10/M9/M7/M6/M11/M12.
   toCourse('easa-m13', easaM13Meta),
+  // EASA Module 14 — Propulsion (21/dez/2026, ordem do dono:
+  // "Pode fazer até finalizar todos" — cadeia de fecho EASA): curso
+  // escrito pela casa sobre este motor (category 'licence').
+  // 9 módulos, 36 lições, 108 perguntas, espinha no syllabus ACTUAL
+  // do Appendix I ao Part-66 — sub-módulos 14.1–14.4 na redacção do
+  // Regulamento (UE) 2023/989, com o 14.1 na redacção do
+  // Regulamento (UE) 2025/111 (14.1(d) renomeado: electric and
+  // hybrid power plants and auxiliary systems) — escrito das fontes
+  // oficiais (EUR-Lex, Easy Access Rules/AMC1) e do conhecimento
+  // de domínio público (FAA-H-8083-32), e confrontado em cobertura
+  // com o mapa do notebook EASA
+  // (auditoria/cobertura-easa-m14-2026-12-21.md). O banco EASA-M14
+  // (exame) NÃO é tocado — as perguntas do curso têm examCode
+  // próprio (FAM-EASA-M14). Acesso: incluído no passe da ÚNICA
+  // trilha que TEM M14 (accessProducts: easa-b2 — o M14 NÃO existe
+  // nas trilhas A, B1 nem B3); não se vende avulso. Páginas
+  // desenhadas como o HF1/Balões/REGS/M10/M9/M7/M6/M11/M12/M13.
+  toCourse('easa-m14', easaM14Meta),
   // EASA Module 1 — Mathematics (21/dez/2026, ordem do dono:
   // "Pode fazer até finalizar todos" — cadeia de fecho EASA): o
   // SEXTO curso escrito pela casa para a EASA One, sobre este motor
