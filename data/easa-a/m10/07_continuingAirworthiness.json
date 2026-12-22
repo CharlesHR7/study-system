@@ -381,7 +381,7 @@
       },
       {
         "id": "B",
-        "text": "12 months, extendable under the conditions of M.A.901"
+        "text": "12 months, extendable under the conditions of M.A.902"
       },
       {
         "id": "C",
@@ -394,12 +394,12 @@
         "doc": "Regulation (EU) No 1321/2014, Annex I (Part-M)",
         "area": "Appendix I — Module 10: Aviation Legislation",
         "topic": "10.7 Continuing Airworthiness",
-        "locator": "M.A.901",
-        "note": "The ARC is valid for 12 months and may be extended."
+        "locator": "M.A.902",
+        "note": "M.A.902: the ARC is valid for 1 year and may be extended for another year at a time, up to two consecutive extensions."
       }
     ],
     "explanation": {
-      "correct": "An ARC is valid for 12 months; a CAMO/CAO managing the aircraft in a controlled environment may extend it, each time by 12 months, up to two consecutive extensions if the conditions are met.",
+      "correct": "An ARC is valid for 1 year; under M.A.902 it may be extended only by the organisation managing the aircraft's continuing airworthiness, each time by 1 year and up to two consecutive extensions, where the conditions of M.A.902(b) are met — continuous management by that organisation since the ARC was issued, maintenance by Part-145 or Part-CAO approved organisations, and no evidence or reason to believe the aircraft is not airworthy.",
       "whyOthersAreWrong": {
         "A": "15 months is not the ARC validity.",
         "C": "5 years is the Part-66 licence validity, not the ARC."
@@ -413,7 +413,7 @@
       "B3:2"
     ],
     "status": "draft",
-    "version": 1
+    "version": 2
   },
   {
     "id": "EASA-M10-133",
@@ -1049,19 +1049,19 @@
       }
     ],
     "questionType": "single_choice",
-    "stem": "The controlled environment for ARC extension means the aircraft:",
+    "stem": "Under M.A.902, the validity of an ARC may be extended only by:",
     "options": [
       {
         "id": "A",
-        "text": "Is stored in a hangar with controlled temperature and humidity, in accordance with the applicable approved procedures for storage"
+        "text": "The organisation that issued the ARC, provided the aircraft has remained in a controlled environment"
       },
       {
         "id": "B",
-        "text": "Has not flown at all during the preceding 12 months"
+        "text": "The competent authority of the Member State of registry, upon application by the owner"
       },
       {
         "id": "C",
-        "text": "Has been managed by the same CAMO/CAO and maintained by approved organisations, with records available, for 12 months"
+        "text": "The organisation managing the continuing airworthiness of the aircraft, where the conditions of M.A.902(b) are met"
       }
     ],
     "correctOptionId": "C",
@@ -1070,15 +1070,15 @@
         "doc": "Regulation (EU) No 1321/2014, Annex I (Part-M)",
         "area": "Appendix I — Module 10: Aviation Legislation",
         "topic": "10.7 Continuing Airworthiness",
-        "locator": "M.A.901",
-        "note": "Controlled environment is defined in M.A.901 in management/maintenance terms."
+        "locator": "M.A.902",
+        "note": "ARC validity and extension are governed by M.A.902; extension is reserved to the organisation managing the aircraft's continuing airworthiness."
       }
     ],
     "explanation": {
-      "correct": "Extension of the ARC requires that during the previous 12 months the aircraft remained in a controlled environment: managed by one CAMO/CAO, maintained by approved organisations, with a satisfactory review of records.",
+      "correct": "M.A.902(b) reserves extension to the organisation managing the aircraft's continuing airworthiness, and only where: (1) that organisation has continuously managed the aircraft since the ARC was issued; (2) the aircraft has been maintained since the issue of the ARC by a maintenance organisation approved under Part-145 or Part-CAO; and (3) the organisation has no evidence or reason to believe that the aircraft is not airworthy. Each extension adds 1 year, up to a maximum of two consecutive extensions (M.A.902(a)).",
       "whyOthersAreWrong": {
-        "A": "The term concerns management control, not hangar climate.",
-        "B": "Flying normally is compatible with a controlled environment."
+        "A": "The 'controlled environment' concept was abolished by Regulation (EU) 2026/100 and no longer exists in Part-M; and the power to extend belongs to the organisation managing the aircraft, not to whoever issued the ARC.",
+        "B": "The competent authority issues ARCs following an airworthiness review; it does not extend ARC validity under M.A.902."
       }
     },
     "difficulty": 2,
@@ -1089,7 +1089,7 @@
       "B3:2"
     ],
     "status": "draft",
-    "version": 1
+    "version": 2
   },
   {
     "id": "EASA-M10-146",
