@@ -59,9 +59,11 @@ const progress = loadTs('src/lib/progress.ts', '/tmp/h101-progress.cjs', {
   '@/lib/easa': '/tmp/h101-easa.cjs',
 });
 const compass = loadTs('src/lib/compassSheetsIndex.ts', '/tmp/h101-compass-index.cjs');
+loadTs('src/lib/stitching/easaModuleSheets.ts', '/tmp/h101-easa-module-sheets.cjs');
 const ms = loadTs('src/lib/studySheets/moduleSheets.ts', '/tmp/h101-module-sheets.cjs', {
   "@/lib/compassSheetsIndex": '/tmp/h101-compass-index.cjs',
   "@/lib/progress": '/tmp/h101-progress.cjs',
+  "@/lib/stitching/easaModuleSheets": '/tmp/h101-easa-module-sheets.cjs',
 });
 const { MODULE_SHEETS, sheetsForModule, ownSheetsForModule, sheetIndexKey } = ms;
 check('módulo de ligação carrega (MODULE_SHEETS, sheetsForModule, ownSheetsForModule, sheetIndexKey)',
@@ -124,7 +126,18 @@ for (const [pair, file] of pagePairs) {
   }
 }
 console.log('cobertura do índice:');
+// Costura F0 (23/dez/2026): três chaves EASA m14 (a/b1/b3) NÃO têm
+// página — o M14 só existe na trilha B2. Existem como portadoras da
+// ligação de licença da R-FAA03 (decisão D6 do dono: a folha abre
+// para qualquer passe EASA), não como índice de página. Declaradas
+// aqui; qualquer OUTRA chave sem página continua a falhar.
+const D6_CARRIER_KEYS = new Set(['easa-a:m14', 'easa-b1:m14', 'easa-b3:m14']);
 for (const key of Object.keys(MODULE_SHEETS)) {
+  if (D6_CARRIER_KEYS.has(key)) {
+    check(`índice ${key} é portadora D6 declarada (sem página, por desenho)`,
+      MODULE_SHEETS[key].some((l) => l.sheetId === 'R-FAA03'));
+    continue;
+  }
   check(`índice ${key} (${MODULE_SHEETS[key].length} folhas) é alcançável por uma página real`,
     reachedKeys.has(key), reachedKeys.has(key) ? '' : '— NENHUMA página resolve para esta chave');
 }
@@ -144,7 +157,9 @@ for (const [lic, mod, key] of [
     sheetIndexKey(lic, mod) === key && sheetsForModule(lic, mod).length === MODULE_SHEETS[key].length);
 }
 check('par vazio continua vazio', sheetsForModule(undefined, undefined).length === 0 && sheetIndexKey('e', undefined) === null);
-check('índice continua com 16 chaves', Object.keys(MODULE_SHEETS).length === 16,
+check('índice: 16 chaves clássicas + chaves EASA da costura F0',
+  Object.keys(MODULE_SHEETS).filter((k) => !k.startsWith('easa-')).length === 16 &&
+  Object.keys(MODULE_SHEETS).filter((k) => k.startsWith('easa-')).length === 57,
   `got ${Object.keys(MODULE_SHEETS).length}`);
 check('folhas do índice existem no índice Compass',
   Object.values(MODULE_SHEETS).flat().every((l) => compass.compassSheetMeta(l.sheetId) !== null));

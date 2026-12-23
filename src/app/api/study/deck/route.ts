@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 
 import { getSessionUser, getUserAccess, canAccessModule } from '@/lib/serverAuth';
 import { getDeckBuilder } from '@/lib/study/decks.server';
+import { attachLessonRefs } from '@/lib/stitching/lessonRef.server';
 import { getEffectiveFlag, flagAllowsOpen } from '@/lib/moduleFlags';
 import { anyUsageAvailable, capForMode, STUDY_MODES } from '@/lib/studyUsage';
 import { getUsageCounts } from '@/lib/studyUsageServer';
@@ -81,7 +82,12 @@ export async function GET(req: Request) {
     }
   }
 
-  const deck = await entry.build();
+  const builtDeck = await entry.build();
+  // Costura P1 (23/dez/2026): anexar o ponteiro questão → lição do
+  // curso, resolvido aqui com o acesso deste aluno (ver
+  // lib/stitching/lessonRef.server.ts). Fora das licenças do piloto
+  // devolve o deck intacto.
+  const deck = attachLessonRefs(builtDeck, license, access);
   // Missão 4 · F11 (peça segura): SEM cache HTTP positivo nesta rota,
   // nem mesmo privado. A resposta é POR UTILIZADOR e traz as respostas
   // do banco: o gate de entitlement e o gate de uso do F1 (lote 1)

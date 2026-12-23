@@ -17,6 +17,15 @@ import { getSessionUser, getUserAccess, canAccessFamModule } from '@/lib/serverA
 import { isOwnerEmail } from '@/lib/siteAdmin';
 import { T } from '@/lib/i18n';
 import { ROUTES } from '@/lib/routes';
+import { LESSON_SHEETS } from '@/lib/stitching/lessonSheetMap';
+import { STITCHING_PILOT_COURSES } from '@/lib/stitching/pilot';
+import { openSheetIdsForUser } from '@/lib/studySheetsAccess';
+import {
+  sheetLicences,
+  studySheetLight,
+  studySheetMeta,
+} from '@/lib/studySheets/data';
+import type { DeepDiveLink } from '@/components/fam/FamLessonFlow';
 import FamGate from '@/components/fam/FamGate';
 import FamLessonFlow, { type FlowSection } from '@/components/fam/FamLessonFlow';
 import FamLessonTracker from '@/components/fam/FamLessonTracker';
@@ -67,6 +76,33 @@ export default async function FamLessonsPage({
   }
 
   const sections = await loadLessonSections(course.slug, num);
+
+  // Costura P2 (F1 piloto AME/TC, 23/dez/2026): os deep dives de cada
+  // lição deste módulo, resolvidos no servidor — título, rota e se a
+  // folha abre com o passe DESTE aluno (openSheetIdsForUser). Fora
+  // dos cursos do piloto, nenhum bloco é calculado nem renderizado.
+  const openSheets = STITCHING_PILOT_COURSES.has(course.slug)
+    ? await openSheetIdsForUser()
+    : null;
+  const deepDiveFor = (topicCode: string): DeepDiveLink[] | undefined => {
+    if (!openSheets) return undefined;
+    const ids = LESSON_SHEETS[`${course.slug}:${mod.id}:${topicCode}`] ?? [];
+    const out: DeepDiveLink[] = [];
+    for (const id of ids.slice(0, 3)) {
+      const light = studySheetLight(id);
+      const meta = studySheetMeta(id);
+      if (!light || !meta) continue;
+      out.push({
+        sheetId: id,
+        titlePt: light.title,
+        titleEn: light.en,
+        href: `/app/sheets/${meta.slug}`,
+        open: openSheets === 'all' || openSheets.has(id),
+        passLabel: (sheetLicences(id)[0] ?? '').toUpperCase(),
+      });
+    }
+    return out.length > 0 ? out : undefined;
+  };
 
   // Página desenhada (HF1, 21/dez/2026; generalizada ao bal1 no
   // mesmo dia): blocos estruturados + media registada por lição,
@@ -237,6 +273,9 @@ export default async function FamLessonsPage({
                 title: s.title,
                 html: s.html,
                 topicCode: m ? `${Number(m[1])}.${Number(m[2])}` : null,
+                deepDive: m
+                  ? deepDiveFor(`${Number(m[1])}.${Number(m[2])}`)
+                  : undefined,
                 designed: hf1ById.get(s.id) ?? null,
                 glossary:
                   hf1Designed && hf1Designed.glossaryId === s.id

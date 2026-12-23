@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Lock } from 'lucide-react';
+import { BookOpen, Lock } from 'lucide-react';
 
 import { useLang } from '@/lib/i18n';
 import {
@@ -17,12 +17,27 @@ import FamLessonQuickTest from './FamLessonQuickTest';
 import Hf1DesignedLesson, { Hf1GlossaryCard } from './Hf1DesignedLesson';
 import type { DesignedGlossaryRow, DesignedLesson } from '@/lib/fam/hf1Media';
 
+/** Ponte P2 da costura (23/dez/2026): o deep dive de uma lição —
+ * a folha emparelhada, resolvida no SERVIDOR pela página de lições
+ * (título, rota e se abre com o passe deste aluno). */
+export type DeepDiveLink = {
+  sheetId: string;
+  titlePt: string;
+  titleEn: string;
+  href: string;
+  open: boolean;
+  /** Casa da folha para a linha de bloqueio ("Abre com o passe X"). */
+  passLabel: string;
+};
+
 export type FlowSection = {
   id: string;
   title: string | null;
   html: string;
   /** Código do tópico da lição ("3.1"); null = seção que não é lição. */
   topicCode: string | null;
+  /** Deep dives da lição (costura P2) — resolvidos no servidor. */
+  deepDive?: DeepDiveLink[];
   /** Página desenhada (HF1, 21/dez/2026): quando presente, o corpo da
    *  lição renderiza no modelo das Study Sheets em vez do HTML corrido. */
   designed?: DesignedLesson | null;
@@ -77,7 +92,7 @@ export default function FamLessonFlow({
    *  abre todas as lições para leitura, sem escrever progresso. */
   ownerPreview?: boolean;
 }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const router = useRouter();
   const [ready, setReady] = useState(false);
   const [passedMap, setPassedMap] = useState<Record<string, boolean>>({});
@@ -237,6 +252,33 @@ export default function FamLessonFlow({
                   setActiveTopic(a ? s.topicCode : null)
                 }
               />
+            )}
+            {/* Costura P2 (23/dez/2026): depois do teste rápido, a
+                porta de saída da lição — o DEEP DIVE (termo fixo nas
+                4 línguas, decisão D1). Folha fechada ao passe: o
+                bloco mostra o cadeado e leva à capa bloqueada da
+                folha — nunca a um beco. */}
+            {isLesson && s.deepDive && s.deepDive.length > 0 && (
+              <div className="mt-5 space-y-2">
+                {s.deepDive.map((d) => (
+                  <a
+                    key={d.sheetId}
+                    href={d.href}
+                    className="block rounded-[14px] border border-[#0b1e3a] bg-[#0b1e3a] p-4 text-white transition-colors hover:bg-[#122e56]"
+                  >
+                    <span className="flex items-center gap-2 font-display text-[11px] font-extrabold uppercase tracking-[0.18em] text-amber-400">
+                      <BookOpen className="h-4 w-4" /> Deep dive
+                      {!d.open && <Lock className="h-3.5 w-3.5 text-slate-300" />}
+                    </span>
+                    <span className="mt-1 block text-sm font-semibold">
+                      {d.sheetId} · {lang === 'pt' ? d.titlePt : d.titleEn}
+                    </span>
+                    <span className="mt-0.5 block text-[13px] text-slate-300">
+                      {d.open ? t('ddSub') : t('ddLocked').replace('{pass}', d.passLabel)}
+                    </span>
+                  </a>
+                ))}
+              </div>
             )}
           </section>
         );

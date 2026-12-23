@@ -73,6 +73,24 @@ export interface QuestionFigure {
   caption?: string;
 }
 
+/** Ponteiro P1 da costura curso↔folhas (dono, 23/dez/2026): a questão
+ * aponta para a LIÇÃO do curso do seu tópico — nunca para a folha
+ * (sem atalhos; a cadeia é questão → curso → deep dive → fontes).
+ * Resolvido NO SERVIDOR pela rota do deck (mapa questionLessonMap +
+ * verificação de direitos): o cliente recebe o destino já derivado,
+ * com `locked` quando o passe não abre aquela lição (rede residual —
+ * por construção os mapas vivem dentro da fronteira do passe). */
+export type LessonRefPayload = {
+  course: string;
+  courseTitle: string;
+  moduleId: string;
+  moduleTitle: string;
+  topicCode: string | null;
+  lessonTitle: string | null;
+  href: string;
+  locked?: boolean;
+};
+
 export interface RawQuestion {
   id: string;
   ratingCode?: string;
@@ -115,6 +133,8 @@ export interface RawQuestion {
   tags?: string[];
   status?: 'draft' | 'validated' | 'published';
   version?: number;
+  /** Ponteiro P1 (costura, 23/dez/2026) — ver LessonRefPayload. */
+  lessonRef?: LessonRefPayload;
 }
 
 export interface DeckSection {
@@ -169,6 +189,7 @@ interface Question {
   difficulty?: number;
   sheetIds?: string[];
   tags?: string[];
+  lessonRef?: LessonRefPayload;
 }
 
 interface UserAnswer {
@@ -331,6 +352,60 @@ function VerifyInBlock({
   );
 }
 
+// Ponte P1 da costura (dono, 23/dez/2026): "Rever no curso" — a
+// questão manda o aluno para a LIÇÃO do tópico no curso desenhado
+// (a autoridade de remediação), nunca directamente para a folha.
+// Só em contextos pós-resposta (feedback da prática, flashcard
+// virado, revisão pós-submissão) — durante a tentativa `test` este
+// bloco NUNCA é renderizado (guarda G4). Sem lessonRef (banco fora
+// do mapa, ex.: amostra) não renderiza nada — ausência silenciosa,
+// nunca placeholder. Alvo fechado ao passe (residual): mostra o
+// estado bloqueado da casa em vez de fingir que a cadeia não existe.
+function LessonPointerBlock({
+  lessonRef,
+  compact,
+}: {
+  lessonRef?: LessonRefPayload;
+  compact?: boolean;
+}) {
+  const { t } = useLang();
+  if (!lessonRef) return null;
+  const line = lessonRef.topicCode
+    ? `${lessonRef.topicCode} — ${lessonRef.lessonTitle ?? ''} · ${lessonRef.courseTitle}`
+    : `${lessonRef.moduleTitle} · ${lessonRef.courseTitle}`;
+  const inner = (
+    <>
+      <p
+        className={`flex items-center gap-1.5 font-semibold text-[#0d213f] ${
+          compact ? 'text-xs' : 'text-sm'
+        }`}
+      >
+        {lessonRef.locked ? (
+          <Lock className={compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} />
+        ) : (
+          <GraduationCap className={compact ? 'h-3.5 w-3.5' : 'h-4 w-4'} />
+        )}
+        {t('stReviewInCourse')}
+      </p>
+      <p className={`mt-0.5 text-[#334155] ${compact ? 'text-xs' : 'text-sm'}`}>
+        {line}
+        {!lessonRef.locked && ' →'}
+      </p>
+    </>
+  );
+  const cls = `block rounded-[14px] border border-[#bfdbfe] bg-[#eff6ff] ${
+    compact ? 'p-2.5' : 'p-3'
+  }`;
+  if (lessonRef.locked) {
+    return <div className={cls}>{inner}</div>;
+  }
+  return (
+    <a href={lessonRef.href} target="_blank" rel="noreferrer" className={cls}>
+      {inner}
+    </a>
+  );
+}
+
 // "Why the other options are incorrect" list — shared by the flashcard
 // explanation block, the Practice feedback panel and the end-of-session
 // wrong-answer review, so the rendering stays identical everywhere.
@@ -435,6 +510,9 @@ function MissedQuestionsReview({
                 </div>
               )}
               <VerifyInBlock references={question.references} compact />
+              <div className="mt-2">
+                <LessonPointerBlock lessonRef={question.lessonRef} compact />
+              </div>
             </div>
           ))}
         </div>
@@ -1141,6 +1219,7 @@ function AdvancedEngine({
           difficulty: q.difficulty,
           sheetIds: q.sheetIds,
           tags: q.tags,
+          lessonRef: q.lessonRef,
         };
 
         result.push(shuffleQuestionOptions(baseQuestion));
@@ -3199,6 +3278,13 @@ function AdvancedEngine({
 
                   <VerifyInBlock references={currentQuestion.references} />
 
+                  {/* Costura P1 antes do excerto da folha (D2,
+                      23/dez/2026): no flashcard a remediação segue a
+                      cadeia — primeiro a lição do curso; o excerto da
+                      folha (deep dive) vem depois e só para quem tem o
+                      passe da folha (a rota sheet-teach filtra). */}
+                  <LessonPointerBlock lessonRef={currentQuestion.lessonRef} />
+
                   <SheetTeachBlock sheetIds={currentQuestion.sheetIds} />
 
                   <div className="text-right">
@@ -3307,6 +3393,10 @@ function AdvancedEngine({
 
                         <div className="mt-2">
                           <VerifyInBlock references={currentQuestion.references} />
+                        </div>
+
+                        <div className="mt-2">
+                          <LessonPointerBlock lessonRef={currentQuestion.lessonRef} />
                         </div>
                       </div>
                     </div>

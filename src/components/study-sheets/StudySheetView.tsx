@@ -19,6 +19,7 @@ import {
 
 import { useLang } from '@/lib/i18n';
 import { SHEET_COURSES, sheetLicences, type StudySheet } from '@/lib/studySheets/data';
+import { SHEET_SOURCES } from '@/lib/stitching/sheetSources';
 import {
   fixationQualifies,
   isMastered,
@@ -51,10 +52,10 @@ import {
 // em 2 dias diferentes.
 
 const LABELS = {
-  en: { caseTag: 'The real case', idea: 'The idea', covers: 'What it covers', lesson: 'The takeaway', readOriginal: 'Read the full case in the magazine', trainingRef: 'Reference card in Training', note: 'The note — what matters', legacyNote: 'The full summary — the complete course text', legacyNoteSub: 'This sheet presents the full course summary — every unit of the original is here, word for word.', concepts: 'Key concepts', formulas: 'Formulas & relations', traps: 'Exam trap!', numbers: 'Numbers to memorize', fixation: 'Fixation — answer and see why, right away', whyRight: 'Why it is right', whyTrap: 'The trap behind this question', backToSheet: 'Review on page 1', done: 'Fixation complete', mastered: 'Sheet mastered', qualifyDay: 'Qualifying day recorded — one more day like this and the sheet is mastered', notYet: 'Not a qualifying day yet — the cards below bring the weak points back', review: 'Review cards', flip: 'Flip card', gotIt: 'I knew it', missed: 'I missed it', next: 'Next sheet', source: 'Source', bank: 'The bank trains — this topic’s questions', bankPractice: 'Practice this topic', bankTest: 'Topic mini-test', bankQuestions: 'questions linked to this sheet', bankNone: 'No bank questions are linked directly to this sheet yet — it still teaches the topic; the linked practice arrives with the bank mapping.', bankOfficial: 'Official pass rate', legacyTraps: 'From the original sheet', legacySheet: 'Full original sheet', doneHere: 'questions done on this sheet', accuracyHere: 'accuracy', photoSee: 'What you see', photoWhy: 'Why it happened', photoExam: 'What the exam tests', page: 'Page', of: 'of', back: 'Back', index: 'Index', searchVolume: 'Search this volume…', allPages: 'All pages', read: 'read', prevPage: 'Previous page', nextPage: 'Next page', page2Title: 'Go deeper — the full summary, the fixation and the review' },
-  pt: { caseTag: 'O caso real', idea: 'A ideia', covers: 'O que abrange', lesson: 'Para levar daqui', readOriginal: 'Ler o caso completo na revista', trainingRef: 'Cartão de referência no Training', note: 'A nota — o que importa', legacyNote: 'O resumão completo — o texto completo do curso', legacyNoteSub: 'Esta folha apresenta o resumão completo do curso. Todas as unidades do original estão aqui, palavra por palavra.', concepts: 'Conceitos-chave', formulas: 'Fórmulas e relações', traps: 'Armadilha de prova!', numbers: 'Números para decorar', fixation: 'Fixação — responda e veja o porquê na hora', whyRight: 'Por que está certa', whyTrap: 'A armadilha por trás desta questão', backToSheet: 'Rever na página 1', done: 'Fixação completa', mastered: 'Folha dominada', qualifyDay: 'Dia válido registrado — mais um dia assim e a folha está dominada', notYet: 'Ainda não foi um dia válido — os cartões abaixo trazem os pontos fracos de volta', review: 'Cartões de revisão', flip: 'Virar cartão', gotIt: 'Eu sabia', missed: 'Errei', next: 'Próxima folha', source: 'Fonte', bank: 'O banco treina — questões deste tópico', bankPractice: 'Praticar este tópico', bankTest: 'Mini-simulado do tópico', bankQuestions: 'questões ligadas a esta folha', bankNone: 'Ainda não há questões do banco ligadas diretamente a esta folha — ela ensina o tópico do mesmo jeito; a prática ligada chega com o mapeamento do banco.', bankOfficial: 'Aprovação oficial', legacyTraps: 'Da folha original', legacySheet: 'Folha original completa', doneHere: 'questões feitas nesta folha', accuracyHere: 'precisão', photoSee: 'O que você vê', photoWhy: 'Por que aconteceu', photoExam: 'O que a prova cobra', page: 'Página', of: 'de', back: 'Voltar', index: 'Índice', searchVolume: 'Pesquisar neste volume…', allPages: 'Todas as páginas', read: 'lida', prevPage: 'Página anterior', nextPage: 'Próxima página', page2Title: 'Aprofundar — o resumão completo, a fixação e a revisão' },
-  es: { caseTag: 'El caso real', idea: 'La idea', covers: 'Qué abarca', lesson: 'Para llevarte', readOriginal: 'Leer el caso completo en la revista', trainingRef: 'Tarjeta de referencia en Training', note: 'La nota — lo que importa', legacyNote: 'El resumen completo — el texto completo del curso', legacyNoteSub: 'Esta ficha presenta el resumen completo del curso. Todas las unidades del original están aquí, palabra por palabra.', concepts: 'Conceptos clave', formulas: 'Fórmulas y relaciones', traps: '¡Trampa de examen!', numbers: 'Números para memorizar', fixation: 'Fijación — responde y ve el porqué al momento', whyRight: 'Por qué es correcta', whyTrap: 'La trampa detrás de esta pregunta', backToSheet: 'Repasar en la página 1', done: 'Fijación completa', mastered: 'Ficha dominada', qualifyDay: 'Día válido registrado — un día más así y la ficha está dominada', notYet: 'Todavía no fue un día válido — las tarjetas de abajo traen los puntos débiles de vuelta', review: 'Tarjetas de repaso', flip: 'Girar tarjeta', gotIt: 'Lo sabía', missed: 'Fallé', next: 'Ficha siguiente', source: 'Fuente', bank: 'El banco entrena — preguntas de este tema', bankPractice: 'Practicar este tema', bankTest: 'Mini-simulacro del tema', bankQuestions: 'preguntas vinculadas a esta ficha', bankNone: 'Todavía no hay preguntas del banco vinculadas directamente a esta ficha — igual enseña el tema; la práctica vinculada llega con el mapeo del banco.', bankOfficial: 'Aprobación oficial', legacyTraps: 'De la ficha original', legacySheet: 'Ficha original completa', doneHere: 'preguntas hechas en esta ficha', accuracyHere: 'precisión', photoSee: 'Lo que ves', photoWhy: 'Por qué pasó', photoExam: 'Lo que pide el examen', page: 'Página', of: 'de', back: 'Volver', index: 'Índice', searchVolume: 'Buscar en este volumen…', allPages: 'Todas las páginas', read: 'leída', prevPage: 'Página anterior', nextPage: 'Página siguiente', page2Title: 'Profundizar — el resumen completo, la fijación y el repaso' },
-  fr: { caseTag: 'Le cas réel', idea: 'L’idée', covers: 'Ce que ça couvre', lesson: 'À retenir', readOriginal: 'Lire le cas complet dans le magazine', trainingRef: 'Carte de référence dans Training', note: 'La note — ce qui compte', legacyNote: 'Le résumé complet — le texte complet du cours', legacyNoteSub: 'Cette fiche présente le résumé complet du cours. Toutes les unités de l’original sont ici, mot pour mot.', concepts: 'Concepts clés', formulas: 'Formules et relations', traps: 'Piège d’examen !', numbers: 'Nombres à mémoriser', fixation: 'Fixation — réponds et vois pourquoi, tout de suite', whyRight: 'Pourquoi c’est juste', whyTrap: 'Le piège derrière cette question', backToSheet: 'Revoir à la page 1', done: 'Fixation terminée', mastered: 'Fiche maîtrisée', qualifyDay: 'Journée valide enregistrée — encore un jour comme ça et la fiche est maîtrisée', notYet: 'Pas encore une journée valide — les cartes ci-dessous ramènent les points faibles', review: 'Cartes de révision', flip: 'Retourner la carte', gotIt: 'Je savais', missed: 'Raté', next: 'Fiche suivante', source: 'Source', bank: 'La banque entraîne — les questions de ce sujet', bankPractice: 'Pratiquer ce sujet', bankTest: 'Mini-test du sujet', bankQuestions: 'questions liées à cette fiche', bankNone: 'Aucune question de la banque n’est encore liée directement à cette fiche — elle enseigne le sujet quand même ; la pratique liée arrive avec le mapping de la banque.', bankOfficial: 'Réussite officielle', legacyTraps: 'De la fiche originale', legacySheet: 'Fiche originale complète', doneHere: 'questions faites sur cette fiche', accuracyHere: 'précision', photoSee: 'Ce que tu vois', photoWhy: "Pourquoi c'est arrivé", photoExam: "Ce que l'examen demande", page: 'Page', of: 'sur', back: 'Retour', index: 'Index', searchVolume: 'Rechercher dans ce volume…', allPages: 'Toutes les pages', read: 'lue', prevPage: 'Page précédente', nextPage: 'Page suivante', page2Title: 'Approfondir — le résumé complet, la fixation et la révision' },
+  en: { caseTag: 'The real case', idea: 'The idea', covers: 'What it covers', lesson: 'The takeaway', readOriginal: 'Read the full case in the magazine', trainingRef: 'Reference card in Training', note: 'The note — what matters', legacyNote: 'The full summary — the complete course text', legacyNoteSub: 'This sheet presents the full course summary — every unit of the original is here, word for word.', concepts: 'Key concepts', formulas: 'Formulas & relations', traps: 'Exam trap!', numbers: 'Numbers to memorize', fixation: 'Fixation — answer and see why, right away', whyRight: 'Why it is right', whyTrap: 'The trap behind this question', backToSheet: 'Review on page 1', done: 'Fixation complete', mastered: 'Sheet mastered', qualifyDay: 'Qualifying day recorded — one more day like this and the sheet is mastered', notYet: 'Not a qualifying day yet — the cards below bring the weak points back', review: 'Review cards', flip: 'Flip card', gotIt: 'I knew it', missed: 'I missed it', next: 'Next sheet', source: 'Source', bank: 'The bank trains — this topic’s questions', bankPractice: 'Practice this topic', bankTest: 'Topic mini-test', bankQuestions: 'questions linked to this sheet', bankNone: 'No bank questions are linked directly to this sheet yet — it still teaches the topic; the linked practice arrives with the bank mapping.', bankOfficial: 'Official pass rate', legacyTraps: 'From the original sheet', legacySheet: 'Full original sheet', doneHere: 'questions done on this sheet', accuracyHere: 'accuracy', photoSee: 'What you see', photoWhy: 'Why it happened', photoExam: 'What the exam tests', page: 'Page', of: 'of', back: 'Back', index: 'Index', searchVolume: 'Search this volume…', allPages: 'All pages', read: 'read', prevPage: 'Previous page', nextPage: 'Next page', page2Title: 'Go deeper — the full summary, the fixation and the review', fromCourse: 'From the course', moreCourses: 'more in other courses', sourcesTitle: 'Primary sources', sourcesRule: 'This sheet is the deep dive — it is not the bottom of the well. For anything beyond it, go to the primary sources:' },
+  pt: { caseTag: 'O caso real', idea: 'A ideia', covers: 'O que abrange', lesson: 'Para levar daqui', readOriginal: 'Ler o caso completo na revista', trainingRef: 'Cartão de referência no Training', note: 'A nota — o que importa', legacyNote: 'O resumão completo — o texto completo do curso', legacyNoteSub: 'Esta folha apresenta o resumão completo do curso. Todas as unidades do original estão aqui, palavra por palavra.', concepts: 'Conceitos-chave', formulas: 'Fórmulas e relações', traps: 'Armadilha de prova!', numbers: 'Números para decorar', fixation: 'Fixação — responda e veja o porquê na hora', whyRight: 'Por que está certa', whyTrap: 'A armadilha por trás desta questão', backToSheet: 'Rever na página 1', done: 'Fixação completa', mastered: 'Folha dominada', qualifyDay: 'Dia válido registrado — mais um dia assim e a folha está dominada', notYet: 'Ainda não foi um dia válido — os cartões abaixo trazem os pontos fracos de volta', review: 'Cartões de revisão', flip: 'Virar cartão', gotIt: 'Eu sabia', missed: 'Errei', next: 'Próxima folha', source: 'Fonte', bank: 'O banco treina — questões deste tópico', bankPractice: 'Praticar este tópico', bankTest: 'Mini-simulado do tópico', bankQuestions: 'questões ligadas a esta folha', bankNone: 'Ainda não há questões do banco ligadas diretamente a esta folha — ela ensina o tópico do mesmo jeito; a prática ligada chega com o mapeamento do banco.', bankOfficial: 'Aprovação oficial', legacyTraps: 'Da folha original', legacySheet: 'Folha original completa', doneHere: 'questões feitas nesta folha', accuracyHere: 'precisão', photoSee: 'O que você vê', photoWhy: 'Por que aconteceu', photoExam: 'O que a prova cobra', page: 'Página', of: 'de', back: 'Voltar', index: 'Índice', searchVolume: 'Pesquisar neste volume…', allPages: 'Todas as páginas', read: 'lida', prevPage: 'Página anterior', nextPage: 'Próxima página', page2Title: 'Aprofundar — o resumão completo, a fixação e a revisão', fromCourse: 'Do curso', moreCourses: 'mais noutros cursos', sourcesTitle: 'Fontes primárias', sourcesRule: 'Esta folha é o deep dive — não é o fundo do poço. Para ir além dela, consulta as fontes primárias:' },
+  es: { caseTag: 'El caso real', idea: 'La idea', covers: 'Qué abarca', lesson: 'Para llevarte', readOriginal: 'Leer el caso completo en la revista', trainingRef: 'Tarjeta de referencia en Training', note: 'La nota — lo que importa', legacyNote: 'El resumen completo — el texto completo del curso', legacyNoteSub: 'Esta ficha presenta el resumen completo del curso. Todas las unidades del original están aquí, palabra por palabra.', concepts: 'Conceptos clave', formulas: 'Fórmulas y relaciones', traps: '¡Trampa de examen!', numbers: 'Números para memorizar', fixation: 'Fijación — responde y ve el porqué al momento', whyRight: 'Por qué es correcta', whyTrap: 'La trampa detrás de esta pregunta', backToSheet: 'Repasar en la página 1', done: 'Fijación completa', mastered: 'Ficha dominada', qualifyDay: 'Día válido registrado — un día más así y la ficha está dominada', notYet: 'Todavía no fue un día válido — las tarjetas de abajo traen los puntos débiles de vuelta', review: 'Tarjetas de repaso', flip: 'Girar tarjeta', gotIt: 'Lo sabía', missed: 'Fallé', next: 'Ficha siguiente', source: 'Fuente', bank: 'El banco entrena — preguntas de este tema', bankPractice: 'Practicar este tema', bankTest: 'Mini-simulacro del tema', bankQuestions: 'preguntas vinculadas a esta ficha', bankNone: 'Todavía no hay preguntas del banco vinculadas directamente a esta ficha — igual enseña el tema; la práctica vinculada llega con el mapeo del banco.', bankOfficial: 'Aprobación oficial', legacyTraps: 'De la ficha original', legacySheet: 'Ficha original completa', doneHere: 'preguntas hechas en esta ficha', accuracyHere: 'precisión', photoSee: 'Lo que ves', photoWhy: 'Por qué pasó', photoExam: 'Lo que pide el examen', page: 'Página', of: 'de', back: 'Volver', index: 'Índice', searchVolume: 'Buscar en este volumen…', allPages: 'Todas las páginas', read: 'leída', prevPage: 'Página anterior', nextPage: 'Página siguiente', page2Title: 'Profundizar — el resumen completo, la fijación y el repaso', fromCourse: 'Desde el curso', moreCourses: 'más en otros cursos', sourcesTitle: 'Fuentes primarias', sourcesRule: 'Esta hoja es el deep dive, no el fondo del pozo. Para ir más allá, consulta las fuentes primarias:' },
+  fr: { caseTag: 'Le cas réel', idea: 'L’idée', covers: 'Ce que ça couvre', lesson: 'À retenir', readOriginal: 'Lire le cas complet dans le magazine', trainingRef: 'Carte de référence dans Training', note: 'La note — ce qui compte', legacyNote: 'Le résumé complet — le texte complet du cours', legacyNoteSub: 'Cette fiche présente le résumé complet du cours. Toutes les unités de l’original sont ici, mot pour mot.', concepts: 'Concepts clés', formulas: 'Formules et relations', traps: 'Piège d’examen !', numbers: 'Nombres à mémoriser', fixation: 'Fixation — réponds et vois pourquoi, tout de suite', whyRight: 'Pourquoi c’est juste', whyTrap: 'Le piège derrière cette question', backToSheet: 'Revoir à la page 1', done: 'Fixation terminée', mastered: 'Fiche maîtrisée', qualifyDay: 'Journée valide enregistrée — encore un jour comme ça et la fiche est maîtrisée', notYet: 'Pas encore une journée valide — les cartes ci-dessous ramènent les points faibles', review: 'Cartes de révision', flip: 'Retourner la carte', gotIt: 'Je savais', missed: 'Raté', next: 'Fiche suivante', source: 'Source', bank: 'La banque entraîne — les questions de ce sujet', bankPractice: 'Pratiquer ce sujet', bankTest: 'Mini-test du sujet', bankQuestions: 'questions liées à cette fiche', bankNone: 'Aucune question de la banque n’est encore liée directement à cette fiche — elle enseigne le sujet quand même ; la pratique liée arrive avec le mapping de la banque.', bankOfficial: 'Réussite officielle', legacyTraps: 'De la fiche originale', legacySheet: 'Fiche originale complète', doneHere: 'questions faites sur cette fiche', accuracyHere: 'précision', photoSee: 'Ce que tu vois', photoWhy: "Pourquoi c'est arrivé", photoExam: "Ce que l'examen demande", page: 'Page', of: 'sur', back: 'Retour', index: 'Index', searchVolume: 'Rechercher dans ce volume…', allPages: 'Toutes les pages', read: 'lue', prevPage: 'Page précédente', nextPage: 'Page suivante', page2Title: 'Approfondir — le résumé complet, la fixation et la révision', fromCourse: 'Depuis le cours', moreCourses: 'de plus dans d’autres cours', sourcesTitle: 'Sources primaires', sourcesRule: 'Cette fiche est le deep dive — pas le fond du puits. Pour aller plus loin, consultez les sources primaires :' },
 } as const;
 
 /** Cartão da página desenhada: cabeçalho navy com filete âmbar. */
@@ -111,12 +112,20 @@ export default function StudySheetView({
   nextHref,
   legacyHref,
   reader,
+  courseRefs,
+  otherCourseCount,
 }: {
   sheet: StudySheet;
   nextHref?: string;
   /** Rota da folha Compass original completa (legado como reserva). */
   legacyHref?: string;
   reader?: ReaderContext;
+  /** Costura P2-retorno (23/dez/2026): lições do curso emparelhadas
+   * com esta folha que o aluno pode abrir (resolvido no servidor). */
+  courseRefs?: { label: string; href: string }[];
+  /** Lições emparelhadas em cursos que o aluno NÃO abre — contadas,
+   * nunca nomeadas nem ligadas (a faixa é ponte de regresso). */
+  otherCourseCount?: number;
 }) {
   const { lang } = useLang();
   const L = LABELS[lang] || LABELS.en;
@@ -371,6 +380,30 @@ export default function StudySheetView({
               </header>
 
               {/* Grelha de 3 colunas da página desenhada */}
+              {/* Costura P2-retorno (23/dez/2026): as lições do curso
+                  que levam a esta folha — só as que o aluno abre,
+                  ligadas; as de outros cursos contam-se sem nomear. */}
+              {courseRefs && courseRefs.length > 0 ? (
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 border-b border-[#e3ddcb] bg-[#f7f5ef] px-4 py-2.5 text-[13px] md:px-5">
+                  <span className="inline-flex items-center gap-1.5 font-display text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#0b1e3a]">
+                    <GraduationCap className="h-4 w-4" /> {L.fromCourse}
+                  </span>
+                  {courseRefs.slice(0, 4).map((r, i) => (
+                    <span key={i} className="text-slate-600">
+                      {i > 0 ? '· ' : ''}
+                      <Link href={r.href} className="font-medium text-[#0b1e3a] underline decoration-amber-400 decoration-2 underline-offset-2 hover:text-[#92400e]">
+                        {r.label}
+                      </Link>
+                    </span>
+                  ))}
+                  {courseRefs.length > 4 || (otherCourseCount ?? 0) > 0 ? (
+                    <span className="text-slate-400">
+                      · +{Math.max(0, courseRefs.length - 4) + (otherCourseCount ?? 0)} {L.moreCourses}
+                    </span>
+                  ) : null}
+                </div>
+              ) : null}
+
               <div className="grid items-start gap-4 p-4 md:p-5 lg:grid-cols-12">
                 {/* Coluna 1 — a ideia + o caso real */}
                 <div className="space-y-4 lg:col-span-4">
@@ -557,6 +590,33 @@ export default function StudySheetView({
                   </section>
                 </div>
               </div>
+
+              {/* Costura P3 (23/dez/2026): Fontes primárias — a porta
+                  de saída da folha. A folha é o deep dive, não o fundo
+                  do poço: além dela, o aluno vai às fontes oficiais.
+                  Folha sem citação (dívida declarada, ex.: P05) não
+                  renderiza o bloco — nunca se inventa uma fonte. */}
+              {(SHEET_SOURCES[sheet.id] ?? []).length > 0 ? (
+                <div className="mx-4 mb-4 rounded-[12px] border border-[#d9d3c3] bg-white px-4 py-3 md:mx-5">
+                  <h3 className="font-display text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#0b1e3a]">
+                    {L.sourcesTitle}
+                  </h3>
+                  <p className="mt-1 text-[13px] leading-relaxed text-slate-600">
+                    {L.sourcesRule}
+                  </p>
+                  <ul className="mt-2 space-y-1">
+                    {(SHEET_SOURCES[sheet.id] ?? []).map((s, i) => (
+                      <li key={i} className="flex gap-2 text-[13.5px] leading-relaxed text-slate-700">
+                        <span className="mt-[8px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#0b1e3a]" />
+                        <span>
+                          <strong className="font-bold text-[#0b1e3a]">{s.doc}</strong>
+                          {s.locator ? <> — {s.locator}</> : null}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
 
               {/* Barra de takeaway navy — a lição da folha */}
               <div className="mx-4 mb-4 flex flex-col gap-1 rounded-[12px] bg-[#0b1e3a] px-4 py-3 md:mx-5 md:flex-row md:items-center md:gap-4">

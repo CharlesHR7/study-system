@@ -9,6 +9,7 @@
 
 import { COMPASS_SHEETS } from '@/lib/compassSheetsIndex';
 import { progressModule } from '@/lib/progress';
+import { EASA_MODULE_SHEETS } from '@/lib/stitching/easaModuleSheets';
 
 export type ModuleSheetLink = {
   sheetId: string;
@@ -315,6 +316,14 @@ export const MODULE_SHEETS: Record<string, ModuleSheetLink[]> = {
     { sheetId: "A09", titlePt: "Hidráulica e pneumática", titleEn: "Hydraulics & Pneumatics", count: 17 },
     { sheetId: "D-TC03", titlePt: "Estruturas em profundidade S", titleEn: "TC-S Structures Depth", count: 18 },
   ],
+  // Costura F0 (23/dez/2026): as ligações EASA nascem do crosswalk
+  // D-EASA01 (desenho §2.8) — geradas de easaModuleSheets.ts a
+  // partir dos sheetIds retro-preenchidos nos bancos EASA. É este
+  // espalhar que cria as chaves `easa-<trilha>:m<n>` e, por
+  // SHEET_LICENCE_LINKS, a granularidade EASA das folhas (incl.
+  // R-FAA03↔EASA, decisão D6). Os ponteiros P1/P2 da EASA acendem
+  // na Fase 3; as ligações de acesso valem desde já.
+  ...EASA_MODULE_SHEETS,
 };
 
 /**

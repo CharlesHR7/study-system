@@ -13,8 +13,22 @@ import {
 import { getStudySheet } from '@/lib/studySheets/data.server';
 import { volumeOfSheet } from '@/lib/studySheets/volumes';
 import { hasStudySheetAccess } from '@/lib/studySheetsAccess';
+import { SHEET_LESSONS } from '@/lib/stitching/lessonSheetMap';
+import { STITCHING_PILOT_COURSES } from '@/lib/stitching/pilot';
+import { getFamCourse } from '@/lib/fam/courses';
+import { canAccessFamModule, getSessionUser, getUserAccess } from '@/lib/serverAuth';
+import { ROUTES } from '@/lib/routes';
 import StudySheetView from '@/components/study-sheets/StudySheetView';
 import CompassSheetClient from './CompassSheetClient';
+
+/** Âncora da secção da lição — a mesma slugify de lib/fam/lessons.ts. */
+function lessonAnchor(heading: string): string {
+  return heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 80);
+}
 
 // Folha individual (20/dez/2026): se a folha Compass foi promovida a
 // Study Sheet v2, serve o leitor novo (caso → nota → painel →
@@ -122,6 +136,33 @@ export default async function CompassSheetPage({
           practiseHref: `${base}/casa/${primary}/pratica`,
         }
       : undefined;
+    // Costura P2-retorno (F1 piloto AME/TC, 23/dez/2026): as lições
+    // emparelhadas com esta folha nos cursos do piloto — ligadas só
+    // as que ESTE aluno abre (canAccessFamModule no servidor); as dos
+    // cursos do piloto que ele não abre contam-se sem nomear. Pares
+    // de outras casas entram nas fases delas (F2/F3).
+    const sessionUser = await getSessionUser();
+    const sheetAccess = sessionUser ? await getUserAccess(sessionUser) : null;
+    const courseRefs: { label: string; href: string }[] = [];
+    let otherCourseCount = 0;
+    for (const ref of SHEET_LESSONS[study.id] ?? []) {
+      if (!STITCHING_PILOT_COURSES.has(ref.course)) continue;
+      const c = getFamCourse(ref.course);
+      if (!c) continue;
+      const modNum = Number(ref.moduleId);
+      const mod = c.modules.find((mm) => mm.num === modNum);
+      const heading = mod?.lessons.find((l) => l.startsWith(`Lesson ${ref.topicCode} `) || l.startsWith(`Lesson ${ref.topicCode} —`));
+      if (!mod || !heading) continue;
+      const lessonName = heading.replace(/^Lesson\s+\d+\.\d+\s+—\s+/, '');
+      if (sheetAccess && canAccessFamModule(sheetAccess, c, modNum)) {
+        courseRefs.push({
+          label: `${c.title} · Lesson ${ref.topicCode} — ${lessonName}`,
+          href: `${ROUTES.famCourseSub(c.slug, `${ref.moduleId}/lessons`)}#${lessonAnchor(heading)}`,
+        });
+      } else {
+        otherCourseCount += 1;
+      }
+    }
     return (
       <div className="mx-auto max-w-6xl space-y-5">
         <div>
@@ -137,6 +178,8 @@ export default async function CompassSheetPage({
           sheet={study}
           legacyHref={`/app/sheets/${sheet}?legacy=1`}
           reader={reader}
+          courseRefs={courseRefs}
+          otherCourseCount={otherCourseCount}
           nextHref={
             nextInVolume && nextInVolumeMeta
               ? `/app/sheets/${nextInVolumeMeta.slug}`

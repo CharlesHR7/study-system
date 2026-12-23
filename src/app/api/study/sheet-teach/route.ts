@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 
 import { getSessionUser } from '@/lib/serverAuth';
 import { loadCompassTeach } from '@/lib/compassTeach.server';
+import { hasStudySheetAccess } from '@/lib/studySheetsAccess';
 
 // GET /api/study/sheet-teach?ids=P08,C01
 //
@@ -12,6 +13,14 @@ import { loadCompassTeach } from '@/lib/compassTeach.server';
 // "Verify in" reference. Logged-in users only, like the deck route;
 // unknown or excerpt-less sheets are simply absent from the response, and
 // the card renders no block for them.
+//
+// PORTA DO PASSE (costura D2, dono 23/dez/2026): até aqui a rota só
+// verificava a sessão — qualquer conta logada lia excertos de folhas
+// de licenças que não tinha, um atalho que furava a cadeia
+// questão → curso → deep dive. Agora o excerto de cada folha só é
+// servido a quem abre essa folha (hasStudySheetAccess: passe da
+// licença, pack, dono/admin/validador); as restantes ficam ausentes
+// da resposta, como as desconhecidas — sem erro, sem placeholder.
 export async function GET(req: Request) {
   const user = await getSessionUser();
   if (!user) {
@@ -28,6 +37,7 @@ export async function GET(req: Request) {
   const sheets: Record<string, Awaited<ReturnType<typeof loadCompassTeach>>> = {};
   await Promise.all(
     ids.map(async (id) => {
+      if (!(await hasStudySheetAccess(id))) return;
       const teach = await loadCompassTeach(id);
       if (teach) sheets[teach.id] = teach;
     }),
