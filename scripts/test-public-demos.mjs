@@ -9,7 +9,13 @@
    questões REAIS do banco FAA Powerplant (folha P05 · Ignição),
    escritas no componente nas 4 línguas, e o leque da hero
    (SheetFan) reproduzia legível o corpo inteiro das folhas P05 e
-   M2.3. Esta guarda prova:
+   M2.3. Na noite de 22/dez o dono trocou o leque por uma VITRINE
+   DE PRINTS ("É só vitrine · Fazer isso como uma imagem · Sem
+   link com o conteúdo · Não precisa tá amarrado"): o SheetFan
+   saiu e a secção "Dentro do curso" mostra três imagens estáticas
+   (PagePrints → /public/showcase/*.webp, prints de páginas reais
+   desenhadas), sem link nas imagens e sem ligação a dados de
+   folhas/cursos. Esta guarda prova:
 
    1. HeroDemo só fala com /api/sample-quiz (GET sorteia do banco da
       amostra; POST verifica no servidor) e NÃO contém texto de
@@ -88,12 +94,24 @@ const pathServer = read('src/lib/studySheets/pathServer.ts');
 check('quiz público das folhas usa publicCanOpen (âmbito = só grátis = vazio)', pathServer.includes('export const publicCanOpen') && pathServer.includes('=> free'));
 const publicQuiz = read('src/app/study-sheets/casa/[licence]/quiz/page.tsx');
 check('página do quiz público passa publicCanOpen', publicQuiz.includes('canOpen: publicCanOpen'));
-const fan = read('src/components/home/SheetFan.tsx');
-check(
-  'SheetFan (leque da hero) já não serve o corpo das folhas (P05/M2.3)',
-  !/Master the spark path|E-gap|Camas|WPR10LA091|250 mL|Broken P-lead|queda no cheque/.test(fan),
-);
-check('SheetFan mostra capas com cadeado (sfp-lock)', fan.includes('sfp-lock') && fan.includes('abre com o passe'));
+check('SheetFan saiu (ficheiro removido)', !exists('src/components/home/SheetFan.tsx'));
+check('homepage monta <PagePrints /> e já não referencia o SheetFan',
+  home.includes('<PagePrints />') && !home.includes('SheetFan'));
+const prints = read('src/components/home/PagePrints.tsx');
+check('vitrine = 3 prints estáticos de /showcase (folha P05 · aula HF1 · folha C06)',
+  prints.includes('PRINTS.map') && prints.includes('<Image') &&
+  prints.includes("'/showcase/folha-p05.webp'") &&
+  prints.includes("'/showcase/aula-hf1.webp'") &&
+  prints.includes("'/showcase/folha-c06.webp'"));
+check('assets da vitrine existem em public/showcase',
+  exists('public/showcase/folha-p05.webp') && exists('public/showcase/aula-hf1.webp') && exists('public/showcase/folha-c06.webp'));
+check('PagePrints não lê dados de folhas/cursos (vitrine desamarrada)',
+  !/getStudySheet|studySheets|getFamCourse|loadLessonSections|hf1Designed/.test(prints));
+check('PagePrints não serve corpo de ensino em HTML (P05/M2.3)',
+  !/Master the spark path|E-gap|Camas|WPR10LA091|250 mL|Broken P-lead|queda no cheque/.test(prints));
+check('imagens da vitrine sem link para conteúdo (âncoras só os CTA /pricing e /sample-quiz)',
+  [...prints.matchAll(/href="([^"]+)"/g)].every((m) => m[1] === '/pricing' || m[1] === '/sample-quiz') &&
+  prints.includes('href="/pricing"') && prints.includes('href="/sample-quiz"'));
 
 // ---------- 3. Nenhuma questão real por rota pública ----------
 console.log('== Bancos reais: nenhuma rota anónima ==');

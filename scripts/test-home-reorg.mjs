@@ -1,7 +1,7 @@
 /* Landing nova — construída do zero a 21/dez/2026 (ordem do
    Charles, mock aprovado no molde Lockwire): hero de ação única
-   (a demo) + seletor de casas + faixa de números UMA vez + leque
-   + tabela Sem/Com + demo jogável + preços da TABELA FINAL de
+   (a demo) + seletor de casas + faixa de números UMA vez + vitrine
+   de prints + tabela Sem/Com + demo jogável + preços da TABELA FINAL de
    21/dez/2026 (preço único, sem fundador, mensal em tudo) + FAQ
    + CTA final. A home-distribuidora anterior (zonas/prateleiras/
    revista) saiu — cada prateleira vive na sua página e no chrome.
@@ -23,7 +23,10 @@ check('números honestos computados (total único, sem número à mão)',
   !home.includes('12,077') && !home.includes('12077'));
 check('faixa de números uma vez (sem CommunityStats, sem mini-stats da hero)',
   !home.includes('CommunityStats') && !home.includes('hcMiniQ'));
-check('leque de folhas reais (SheetFan)', home.includes('<SheetFan />'));
+check('vitrine de prints das páginas (PagePrints)', home.includes('<PagePrints />'));
+check('mascote da casa na hero (coluna desktop + fluxo mobile)',
+  home.includes('/mascot-hero.webp') && home.includes("t('hmMascotAlt')") &&
+  home.includes('lg:grid-cols-[minmax(0,820px)_minmax(0,1fr)]'));
 check('tabela Sem/Com o Hangar 101 nas 4 línguas',
   home.includes('Sem o Hangar 101') && home.includes('Without Hangar 101') &&
   home.includes('Sin Hangar 101') && home.includes('Sans Hangar 101'));
@@ -45,8 +48,8 @@ check('idiomas só listados, nas 4 línguas',
   home.includes('English, French, Portuguese and Spanish.') &&
   home.includes('Inglés, Francés, Portugués y Español.') &&
   home.includes('Anglais, français, portugais et espagnol.'));
-check('ordem aprovada: leque < demo < preços < FAQ',
-  home.indexOf('<SheetFan />') < home.indexOf('<HeroDemo />') &&
+check('ordem aprovada: vitrine < demo < preços < FAQ',
+  home.indexOf('<PagePrints />') < home.indexOf('<HeroDemo />') &&
   home.indexOf('<HeroDemo />') < home.indexOf('id="precos"') &&
   home.indexOf('id="precos"') < home.indexOf('id="faq"'));
 check('sem secções da home antiga (zonas/prateleiras/revista)',
