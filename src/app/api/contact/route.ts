@@ -14,7 +14,7 @@ import {
 } from '@/lib/feedbackAdmin';
 import { normalizeMailLang } from '@/lib/supportMailText';
 import { sendCaseConfirmationMail, sendOwnerCaseAlertMail } from '@/lib/supportMail';
-import { setCaseMeta } from '@/lib/supportCases';
+import { bindCaseBySenderEmail, setCaseMeta } from '@/lib/supportCases';
 
 // Endpoint público (sem login) dos formulários de contacto:
 //  - /help     → kind 'support'
@@ -151,6 +151,15 @@ export async function POST(req: NextRequest) {
   // idioma) — fail-soft enquanto o SQL de produção não corre.
   const ref = caseRef(fb.id);
   await setCaseMeta(fb.id, { category, email: email || null, lang });
+
+  // Ligação à conta (dono, 23/dez/2026): SEM sessão, se o e-mail do
+  // formulário coincide com uma conta existente, o caso nasce ligado
+  // a essa conta — aparece em /app/support do cliente em vez de
+  // ficar órfão no e-mail ("(no account)"). COM sessão, a conta da
+  // sessão já é o dono (userId gravado na criação) e manda ela.
+  if (!user && email) {
+    await bindCaseBySenderEmail(fb.id, email);
+  }
 
   // Camada 2 — alerta por e-mail ao dono (não bloqueia o sucesso: a
   // mensagem já está na caixa). Assunto com a referência e a

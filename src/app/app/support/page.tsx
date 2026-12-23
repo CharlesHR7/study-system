@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { getSessionUser } from '@/lib/serverAuth';
 import { prisma } from '@/lib/prisma';
 import { caseRef, normalizeCaseStatus, type CaseStatus } from '@/lib/feedbackAdmin';
-import { getCaseMetaMap } from '@/lib/supportCases';
+import { claimUnboundCasesForUser, getCaseMetaMap } from '@/lib/supportCases';
 
 export const dynamic = 'force-dynamic';
 
@@ -41,6 +41,13 @@ const STATUS_CLS: Record<CaseStatus, string> = {
 export default async function MySupportCasesPage() {
   const user = await getSessionUser();
   if (!user) redirect(ROUTES.login);
+
+  // Reclamação ao entrar (dono, 23/dez/2026): casos antigos enviados
+  // pelos formulários públicos sem sessão, cujo e-mail gravado é o
+  // desta conta, ligam-se a ela antes da lista — passam a aparecer
+  // aqui (antes ficavam invisíveis, ligados só ao e-mail). Um único
+  // UPDATE idempotente e fail-soft (lib/supportCases).
+  await claimUnboundCasesForUser(user);
 
   const rows = await prisma.feedback.findMany({
     where: { userId: user.id },

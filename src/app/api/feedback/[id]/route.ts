@@ -4,6 +4,7 @@ import { getSessionUser } from '@/lib/serverAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
 import {
   addCaseMessage,
+  claimUnboundCasesForUser,
   listCaseMessages,
   loadCase,
   setCaseStatus,
@@ -26,6 +27,11 @@ async function canSee(user: { id: string; email: string } | null, caseUserId: st
 export async function GET(_req: NextRequest, ctx: { params: Promise<{ id: string }> }) {
   const { id } = await ctx.params;
   const user = await getSessionUser().catch(() => null);
+  // Reclamação (23/dez/2026): uma ligação directa ao caso (do e-mail
+  // de confirmação, p.ex.) também reclama os casos sem dono com o
+  // e-mail desta conta ANTES da verificação de propriedade — um caso
+  // público antigo do próprio cliente abre em vez de dar 403.
+  if (user) await claimUnboundCasesForUser(user);
   const kase = await loadCase(id).catch(() => null);
   if (!kase) {
     return NextResponse.json({ ok: false, error: 'Case not found' }, { status: 404 });
@@ -72,6 +78,10 @@ export async function POST(req: NextRequest, ctx: { params: Promise<{ id: string
   if (text.length < 1) {
     return NextResponse.json({ ok: false, error: 'Message is required' }, { status: 400 });
   }
+  // Reclamação (23/dez/2026): como no GET — responder a um caso
+  // público antigo com o e-mail desta conta liga-o primeiro, e a
+  // verificação de propriedade abaixo já o vê como do cliente.
+  await claimUnboundCasesForUser(user);
   const existing = await prisma.feedback.findUnique({
     where: { id },
     select: { id: true, userId: true },

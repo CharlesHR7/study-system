@@ -1,0 +1,14 @@
+-- Hangar 101 — Ligação dos casos de suporte à conta (dono,
+-- 23/dez/2026: "Corrigir a ligação dos casos à conta").
+-- Apply in the PROD Neon SQL Editor, same flow as the previous
+-- prod SQL files. Idempotent: safe to run twice.
+--
+-- O que cria: UM índice de desempenho em "Feedback" ("email").
+-- A reclamação ao entrar (claim) liga os casos sem dono cujo
+-- e-mail coincide com o da conta num único UPDATE por essa coluna;
+-- o índice mantém esse UPDATE barato à medida que a caixa cresce.
+--
+-- OPCIONAL: o código novo NÃO depende deste índice para funcionar
+-- (a tabela de casos é pequena e o UPDATE é uma só instrução) —
+-- isto é só desempenho. Sem ele, tudo corre na mesma.
+CREATE INDEX IF NOT EXISTS "Feedback_email_idx" ON "Feedback" ("email");

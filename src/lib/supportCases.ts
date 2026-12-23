@@ -218,6 +218,108 @@ export async function setCaseStatus(feedbackId: string, status: CaseStatus): Pro
   await prisma.feedback.update({ where: { id: feedbackId }, data: { status } });
 }
 
+// ─── Ligação caso ↔ conta (dono, 23/dez/2026) ────────────────────
+// Defeito confirmado ao vivo com o caso H101-TWEIQX: um caso enviado
+// pelos formulários PÚBLICOS sem sessão ficava ligado só ao E-MAIL
+// do remetente ("(no account)" no admin) — nunca aparecia em
+// /app/support do cliente (a lista é por conta), o cliente só o
+// seguia por e-mail e o fecho não lhe mandava a nota na caixa.
+//
+// A correcção liga o caso à CONTA sempre que o e-mail do remetente
+// coincide EXACTAMENTE com o e-mail de uma conta existente:
+//   (a) à nascença — nos envios sem sessão (com sessão, a conta da
+//       sessão já é o dono e manda ela);
+//   (b) à entrada — reclamação (claim) dos casos antigos ainda sem
+//       dono quando o titular abre /app/support ou um caso seu.
+// Segurança da ligação por e-mail: as contas guardam o e-mail
+// normalizado (registo/login fazem trim+minúsculas, como os envios
+// públicos), a comparação é por igualdade exacta do endereço
+// normalizado, e a ligação NUNCA rouba um caso já ligado a outra
+// conta (só linhas com userId NULL). Quem ganha visibilidade é
+// apenas o titular da conta com esse e-mail — o mesmo pressuposto
+// de identidade que o fluxo de recuperação de senha já faz (o
+// controlo da conta resolve-se, em última instância, pela caixa de
+// correio). Casos cujo e-mail não coincide com conta nenhuma ficam
+// exactamente como hoje: só e-mail, "(no account)", sem nota.
+
+const CASE_EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/** Normaliza um e-mail para comparação/ligação (trim + minúsculas).
+ *  null quando vazio ou inválido. */
+export function normalizeCaseEmail(email: string | null | undefined): string | null {
+  const e = String(email ?? '').trim().toLowerCase();
+  return CASE_EMAIL_RE.test(e) ? e : null;
+}
+
+/** Id da conta cujo e-mail é exactamente este — ou null (sem conta
+ *  com esse e-mail, e-mail inválido, ou erro de leitura: fail-soft,
+ *  o caso fica sem dono como hoje). */
+export async function findAccountIdByEmail(
+  email: string | null | undefined,
+): Promise<string | null> {
+  const e = normalizeCaseEmail(email);
+  if (!e) return null;
+  try {
+    const u = await prisma.user.findUnique({ where: { email: e }, select: { id: true } });
+    return u?.id ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** Liga UM caso a uma conta — só se o caso ainda estiver sem dono
+ *  (o `userId: null` no WHERE torna a operação idempotente e imune
+ *  a corridas: um caso já ligado nunca muda de dono por aqui).
+ *  Devolve true quando ligou agora. */
+export async function bindCaseToAccount(feedbackId: string, userId: string): Promise<boolean> {
+  try {
+    const r = await prisma.feedback.updateMany({
+      where: { id: feedbackId, userId: null },
+      data: { userId },
+    });
+    return r.count > 0;
+  } catch {
+    return false;
+  }
+}
+
+/** Ligação à nascença: se o e-mail do remetente coincide com uma
+ *  conta existente, o caso nasce ligado a essa conta. Devolve o
+ *  userId ligado — ou null quando não há conta com esse e-mail. */
+export async function bindCaseBySenderEmail(
+  feedbackId: string,
+  email: string | null | undefined,
+): Promise<string | null> {
+  const accountId = await findAccountIdByEmail(email);
+  if (!accountId) return null;
+  const bound = await bindCaseToAccount(feedbackId, accountId);
+  return bound ? accountId : null;
+}
+
+/** Reclamação ao entrar: liga à conta TODOS os casos ainda sem dono
+ *  cujo e-mail gravado coincide com o e-mail da conta, num único
+ *  UPDATE — é assim que os casos antigos dos formulários públicos
+ *  passam a aparecer em /app/support do titular. Idempotente (a
+ *  segunda chamada encontra 0 por ligar) e fail-soft: enquanto a
+ *  coluna `email` não existir (SQL pendente), devolve 0 e nada
+ *  parte. Devolve quantos casos ligou. */
+export async function claimUnboundCasesForUser(user: {
+  id: string;
+  email: string;
+}): Promise<number> {
+  const e = normalizeCaseEmail(user.email);
+  if (!e) return 0;
+  try {
+    const n = await prisma.$executeRaw`
+      UPDATE "Feedback" SET "userId" = ${user.id}
+      WHERE "userId" IS NULL AND "email" IS NOT NULL AND lower("email") = ${e}
+    `;
+    return typeof n === 'number' ? n : 0;
+  } catch {
+    return 0;
+  }
+}
+
 // ─── Resposta do dono → cliente, pelos dois caminhos ─────────────
 // (1) nota na caixa do cliente dentro da app (kind support_reply,
 // com a resposta e a referência — a nota liga à vista do caso);

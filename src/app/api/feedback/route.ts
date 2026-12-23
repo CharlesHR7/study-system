@@ -11,7 +11,7 @@ import {
 } from '@/lib/feedbackAdmin';
 import { normalizeMailLang } from '@/lib/supportMailText';
 import { sendCaseConfirmationMail, sendOwnerCaseAlertMail } from '@/lib/supportMail';
-import { getCaseMetaMap, setCaseMeta } from '@/lib/supportCases';
+import { bindCaseBySenderEmail, getCaseMetaMap, setCaseMeta } from '@/lib/supportCases';
 
 const TYPES = ['QUESTION_REPORT', 'EXAM_REPORT', 'GENERAL'];
 
@@ -60,7 +60,18 @@ export async function POST(req: NextRequest) {
   const category =
     supportCategoryOrNull(body?.category) ??
     defaultCategoryForFeedbackType(type, !!fb.questionId);
-  await setCaseMeta(fb.id, { category, email: user?.email ?? null, lang });
+  // Remetente: a conta da sessão quando existe; sem sessão, o e-mail
+  // que o corpo traga (chamadores públicos desta rota). Ligação à
+  // conta (23/dez/2026): sem sessão, um e-mail que coincida com uma
+  // conta existente liga o caso a essa conta à nascença — com
+  // sessão, a conta da sessão já é o dono e manda ela.
+  const bodyEmail =
+    typeof body?.email === 'string' ? body.email.trim().toLowerCase() : '';
+  const senderEmail = user?.email ?? (bodyEmail || null);
+  await setCaseMeta(fb.id, { category, email: senderEmail, lang });
+  if (!user && senderEmail) {
+    await bindCaseBySenderEmail(fb.id, senderEmail);
+  }
   if (user) {
     const confirm = await sendCaseConfirmationMail({
       to: user.email,
