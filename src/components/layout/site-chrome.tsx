@@ -216,7 +216,14 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
       {/* D6: ouvinte delegado dos cliques nas prateleiras
           (data-funnel-shelf) — não renderiza nada. */}
       <FunnelClickTracker />
-      <div className="mx-auto max-w-6xl px-4 py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3">
+      {/* Correção M1 (varredura QA 22/dez/2026): a linha logótipo +
+          5 prateleiras + acções não cabe abaixo de ~1280 px — o CTA
+          «Create account» ficava cortado na borda em TODAS as páginas
+          públicas (overflow até +88 px). Contentor alargado para
+          max-w-7xl e, entre lg e xl, vale o padrão do painel móvel
+          (hambúrguer): as prateleiras só entram em linha a partir
+          de xl, onde a linha cabe inteira sem transbordar. */}
+      <div className="mx-auto max-w-7xl px-4 py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-2 xl:gap-3">
         <Link href={ROUTES.landing} className="flex items-center gap-3 shrink-0">
           <div className="h-10 w-10 rounded-2xl border border-white/14 bg-white/10 flex items-center justify-center overflow-hidden">
             <Image src="/logo.png" alt="HANGAR 101" width={26} height={26} priority />
@@ -232,7 +239,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
 
         {/* Prateleiras — desktop: o nome da prateleira é um link para
             a sua secção da landing; o painel abre em hover/focus. */}
-        <nav className="hidden lg:flex items-center gap-1 text-sm text-white/80">
+        <nav className="hidden xl:flex items-center gap-0.5 text-[13px] text-white/80 2xl:text-sm">
           {/* Catálogo no menu do topo (§8 do levantamento,
               20/dez/2026): só se chegava ao /catalog pela home e
               pelo pricing — agora é destino de primeira classe
@@ -241,22 +248,26 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
             href={ROUTES.catalog}
             data-funnel-shelf="house"
             data-funnel-target="catalog-menu"
-            className="flex items-center gap-1 rounded-full px-3 py-2 font-semibold text-[#fbbf24] hover:bg-white/10 hover:text-[#fde68a]"
+            className="flex items-center gap-1 rounded-full px-2 py-2 font-semibold text-[#fbbf24] hover:bg-white/10 hover:text-[#fde68a]"
           >
             {t('nvCatalog')}
           </Link>
-          {shelves.map((shelf) => (
+          {shelves.map((shelf, shelfIdx) => (
             <div key={shelf.id} className="group relative">
               <Link
                 href={shelf.href}
                 data-funnel-shelf={shelf.id}
                 data-funnel-target="menu"
-                className="flex items-center gap-1 rounded-full px-3 py-2 font-medium hover:bg-white/10 hover:text-white"
+                className="flex items-center gap-1 rounded-full px-2 py-2 font-medium hover:bg-white/10 hover:text-white"
               >
                 {t(shelf.labelKey)}
-                <ChevronDown className="h-3.5 w-3.5 opacity-70 transition-transform group-hover:rotate-180" />
+                <ChevronDown className="hidden h-3.5 w-3.5 shrink-0 opacity-70 transition-transform group-hover:rotate-180 2xl:block" />
               </Link>
-              <div className="invisible absolute left-0 top-full z-40 w-80 pt-1 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+              <div
+                className={`invisible absolute top-full z-40 w-80 pt-1 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${
+                  shelfIdx >= shelves.length - 2 ? 'right-0' : 'left-0'
+                }`}
+              >
                 <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d2547] shadow-2xl">
                   {shelf.items.map((item) => (
                     <Link
@@ -275,7 +286,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <LanguageSwitcher />
           {signedIn ? (
             <>
@@ -316,7 +327,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
             onClick={() => setMobileOpen((v) => !v)}
             aria-expanded={mobileOpen}
             aria-label={t('shMenu')}
-            className="flex h-10 w-10 items-center justify-center rounded-full text-white/80 hover:bg-white/10 hover:text-white lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-full text-white/80 hover:bg-white/10 hover:text-white xl:hidden"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -330,7 +341,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
           visível sob o cabeçalho em todas as páginas públicas,
           sem tocar nos CTAs de venda. */}
       <div className="border-t border-white/10 bg-[#08172e]">
-        <div className="mx-auto flex max-w-6xl items-center gap-3 overflow-x-auto whitespace-nowrap px-4 py-2 text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="mx-auto flex max-w-7xl items-center gap-3 overflow-x-auto whitespace-nowrap px-4 py-2 text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           <span className="relative flex h-2 w-2 shrink-0">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#f59e0b] opacity-70" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-[#f59e0b]" />
@@ -376,7 +387,7 @@ export function SiteHeader({ signedIn: signedInProp }: { signedIn?: boolean }) {
 
       {/* Prateleiras — mobile: painel com as 5 prateleiras agrupadas. */}
       {mobileOpen && (
-        <nav className="border-t border-white/10 px-4 py-4 lg:hidden">
+        <nav className="border-t border-white/10 px-4 py-4 xl:hidden">
           {/* Ações de conta — em ecrãs <sm os botões de texto do
               cabeçalho escondem-se (não cabiam ao lado do logótipo,
               do dropdown de idioma e do hambúrguer) e vivem aqui,
@@ -467,7 +478,7 @@ export function SiteFooter() {
   const shelves = useShelves();
   return (
     <footer className="bg-[#0b1e3a]">
-      <div className="mx-auto max-w-6xl px-4 py-10">
+      <div className="mx-auto max-w-7xl px-4 py-10">
         {/* Fase 1: o rodapé ganha as colunas das prateleiras; as
             páginas institucionais (Instructions/About/Help) que saem
             do cabeçalho vivem na linha de baixo, com Terms/Privacy. */}

@@ -186,7 +186,7 @@ const PT: Dict = {
   housesLabelSub: '— cada passe abre só a sua área',
   houseSub: {
     faa: 'Estados Unidos',
-    easa: 'Europa · Part-66 · a abrir por fases',
+    easa: 'Europa · Part-66 · os 17 módulos abertos',
     anac: 'Brasil',
     ame: 'Transport Canada',
   },
@@ -198,8 +198,8 @@ const PT: Dict = {
     },
     easa: {
       title: 'Casa EASA — Europa · Part-66',
-      body: 'Quatro trilhas Part-66, com os **módulos 1, 2, 3, 8, 9 e 10 abertos** e o 11 a caminho nas trilhas A, B1 e B3.',
-      honest: 'Nota honesta: a casa EASA ainda está a abrir por fases — os restantes módulos não estão à venda como se existissem.',
+      body: 'Quatro trilhas Part-66, com os **17 módulos todos abertos** — cada um com o seu curso desenhado e o seu banco de questões.',
+      honest: 'Nota honesta: a casa EASA está completa — os 17 módulos estão abertos, cada um com curso desenhado e banco de questões.',
     },
     anac: {
       title: 'Casa ANAC — Brasil',
@@ -298,7 +298,7 @@ const PT: Dict = {
   anacBundleName: 'Pacote MMA — os 4 módulos',
   easaBundleName: 'Pacote — as 4 trilhas',
   anacNote: 'O Básico vem incluído em cada habilitação.',
-  easaNote: 'Módulos 1, 2, 3, 8, 9 e 10 abertos; o 11 a caminho em A, B1 e B3 — os restantes abrem por fases.',
+  easaNote: 'Os 17 módulos Part-66 estão abertos — cada um com o seu curso desenhado e o seu banco de questões.',
   openCard: {
     ame: 'Abrir a casa AME',
     faa: 'Abrir a casa FAA',
@@ -422,7 +422,7 @@ const EN: Dict = {
   housesLabelSub: '— each pass opens only its own area',
   houseSub: {
     faa: 'United States',
-    easa: 'Europe · Part-66 · opening in phases',
+    easa: 'Europe · Part-66 · all 17 modules open',
     anac: 'Brazil',
     ame: 'Transport Canada',
   },
@@ -434,8 +434,8 @@ const EN: Dict = {
     },
     easa: {
       title: 'EASA House — Europe · Part-66',
-      body: 'Four Part-66 tracks, with **modules 1, 2, 3, 8, 9 and 10 open** and module 11 on its way in tracks A, B1 and B3.',
-      honest: 'Honest note: the EASA house is still opening in phases — the remaining modules are not sold as if they existed.',
+      body: 'Four Part-66 tracks, with **all 17 modules open** — each with its own designed course and question bank.',
+      honest: 'Honest note: the EASA house is complete — all 17 modules are open, each with a designed course and a question bank.',
     },
     anac: {
       title: 'ANAC House — Brazil',
@@ -534,7 +534,7 @@ const EN: Dict = {
   anacBundleName: 'MMA Package — all 4 modules',
   easaBundleName: 'Package — all 4 tracks',
   anacNote: 'Básico is included in every rating.',
-  easaNote: 'Modules 1, 2, 3, 8, 9 and 10 open; module 11 on its way in A, B1 and B3 — the rest open in phases.',
+  easaNote: 'All 17 Part-66 modules are open — each with a designed course and a question bank.',
   openCard: {
     ame: 'Open the AME house',
     faa: 'Open the FAA house',
@@ -658,7 +658,7 @@ const ES: Dict = {
   housesLabelSub: '— cada pase abre solo su área',
   houseSub: {
     faa: 'Estados Unidos',
-    easa: 'Europa · Part-66 · abriéndose por fases',
+    easa: 'Europa · Part-66 · los 17 módulos abiertos',
     anac: 'Brasil',
     ame: 'Transport Canada',
   },
@@ -670,8 +670,8 @@ const ES: Dict = {
     },
     easa: {
       title: 'Casa EASA — Europa · Part-66',
-      body: 'Cuatro rutas Part-66, con los **módulos 1, 2, 3, 8, 9 y 10 abiertos** y el 11 en camino en las rutas A, B1 y B3.',
-      honest: 'Nota honesta: la casa EASA todavía se está abriendo por fases — los demás módulos no se venden como si existieran.',
+      body: 'Cuatro rutas Part-66, con los **17 módulos todos abiertos** — cada uno con su curso diseñado y su banco de preguntas.',
+      honest: 'Nota honesta: la casa EASA está completa — los 17 módulos están abiertos, cada uno con curso diseñado y banco de preguntas.',
     },
     anac: {
       title: 'Casa ANAC — Brasil',
@@ -770,7 +770,7 @@ const ES: Dict = {
   anacBundleName: 'Paquete MMA — los 4 módulos',
   easaBundleName: 'Paquete — las 4 rutas',
   anacNote: 'El Básico viene incluido en cada habilitación.',
-  easaNote: 'Módulos 1, 2, 3, 8, 9 y 10 abiertos; el 11 en camino en A, B1 y B3 — los demás se abren por fases.',
+  easaNote: 'Los 17 módulos Part-66 están abiertos — cada uno con su curso diseñado y su banco de preguntas.',
   openCard: {
     ame: 'Abrir la casa AME',
     faa: 'Abrir la casa FAA',
@@ -894,7 +894,7 @@ const FR: Dict = {
   housesLabelSub: '— chaque pass ouvre uniquement sa zone',
   houseSub: {
     faa: 'États-Unis',
-    easa: 'Europe · Part-66 · ouverture par phases',
+    easa: 'Europe · Part-66 · les 17 modules ouverts',
     anac: 'Brésil',
     ame: 'Transports Canada',
   },
@@ -906,8 +906,8 @@ const FR: Dict = {
     },
     easa: {
       title: 'Maison EASA — Europe · Part-66',
-      body: 'Quatre parcours Part-66, avec les **modules 1, 2, 3, 8, 9 et 10 ouverts** et le 11 en route dans les parcours A, B1 et B3.',
-      honest: 'Note honnête : la maison EASA ouvre encore par phases — les autres modules ne sont pas vendus comme s’ils existaient.',
+      body: 'Quatre parcours Part-66, avec les **17 modules tous ouverts** — chacun avec son cours conçu et sa banque de questions.',
+      honest: 'Note honnête : la maison EASA est complète — les 17 modules sont ouverts, chacun avec un cours conçu et une banque de questions.',
     },
     anac: {
       title: 'Maison ANAC — Brésil',
@@ -1006,7 +1006,7 @@ const FR: Dict = {
   anacBundleName: 'Pack MMA — les 4 modules',
   easaBundleName: 'Pack — les 4 parcours',
   anacNote: 'Le Básico est inclus dans chaque habilitation.',
-  easaNote: 'Modules 1, 2, 3, 8, 9 et 10 ouverts ; le 11 en route en A, B1 et B3 — les autres ouvrent par phases.',
+  easaNote: 'Les 17 modules Part-66 sont ouverts — chacun avec un cours conçu et une banque de questions.',
   openCard: {
     ame: 'Ouvrir la maison AME',
     faa: 'Ouvrir la maison FAA',
