@@ -57,6 +57,7 @@ export type NotificationParams =
     }
   | { tpl: 'forum_new'; board: string; title: string; topicId: string }
   | { tpl: 'feedback_handled'; questionId?: string; resolution?: string }
+  | { tpl: 'support_reply'; ref: string; body: string }
   | { tpl: 'dispute_opened' }
   | { tpl: 'dispute_won' }
   | { tpl: 'dispute_lost' }
@@ -118,6 +119,12 @@ export function parseNotificationParams(raw: string | null | undefined): Notific
         resolution:
           typeof v.resolution === 'string' && v.resolution ? v.resolution.slice(0, 300) : undefined,
       };
+    }
+    if (v.tpl === 'support_reply' && typeof v.ref === 'string' && typeof v.body === 'string') {
+      // Resposta do dono num caso da caixa de suporte (22/dez/2026):
+      // a moldura lê-se na língua do cliente; o corpo é o texto do
+      // dono, tal e qual. O destino (o caso) viaja no postId da linha.
+      return { tpl: 'support_reply', ref: v.ref.slice(0, 20), body: v.body.slice(0, 5000) };
     }
     if (v.tpl === 'dispute_opened') return { tpl: 'dispute_opened' };
     if (v.tpl === 'dispute_won') return { tpl: 'dispute_won' };
@@ -409,6 +416,9 @@ export function notificationTarget(n: {
   // botão neste kind; este alvo é só o fallback inofensivo de quem
   // consome a rota de leitura.
   if (n.kind === 'feedback_handled') return '/app/notifications';
+  // Resposta num caso de suporte: postId guarda o id do CASO e o
+  // destino é a vista da conversa, onde o cliente pode responder.
+  if (n.kind === 'support_reply' && n.postId) return `/app/support/${n.postId}`;
   // Disputas bancárias (política de 4/dez/2026): aberta e ganha
   // voltam ao Lobby; perdida aponta aos passes (o aluno pode comprar
   // de novo quando quiser — é o destino que o texto da nota promete).

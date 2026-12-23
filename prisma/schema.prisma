@@ -676,6 +676,37 @@ model Feedback {
   topicsSeen    String?
   missingTopics String?
   message       String
+
+  messages FeedbackMessage[]
+
+  // Caixa de suporte unificada (dono, 22/dez/2026): categoria do caso,
+  // e-mail do remetente (anónimo) e idioma do envio vivem em colunas
+  // próprias (category / email / lang) criadas por
+  // ~/workspace/hangar101/caixa-suporte-prod.sql — o acesso é RAW SQL
+  // fail-soft (lib/supportCases.ts), como o fullName da Fase 1 FAA:
+  // as colunas NÃO entram neste modelo para nenhuma query existente
+  // de Feedback partir enquanto o SQL não corre em produção.
+  // Estados do caso: NEW (novo) · ANSWERED (respondido) · CLOSED
+  // (fechado); o DONE antigo lê-se como CLOSED.
+}
+
+// Fio de conversa de um caso da caixa de suporte (22/dez/2026): a
+// mensagem original continua em Feedback.message; as respostas — do
+// dono (author "admin") e do cliente (author "customer") — vivem
+// aqui, por ordem. Tabela criada por caixa-suporte-prod.sql; todo o
+// acesso é RAW SQL fail-soft em lib/supportCases.ts (sem a tabela, o
+// fio mostra só a mensagem original e as respostas entregam-se na
+// mesma por caixa + e-mail). O modelo fica declarado para
+// documentação e para o cliente gerado o conhecer.
+model FeedbackMessage {
+  id         String   @id @default(cuid())
+  feedbackId String
+  feedback   Feedback @relation(fields: [feedbackId], references: [id], onDelete: Cascade)
+  author     String // "customer" | "admin"
+  body       String
+  createdAt  DateTime @default(now())
+
+  @@index([feedbackId, createdAt])
 }
 
 // Acesso temporário de validador: colegas de confiança do dono recebem

@@ -3,6 +3,15 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getSessionUser } from '@/lib/serverAuth';
 import { isSiteAdmin } from '@/lib/siteAdmin';
 import { notifyFeedbackHandled } from '@/lib/notifications';
+import {
+  caseRef,
+  defaultCategoryForFeedbackType,
+  normalizeCaseStatus,
+  supportCategoryOrNull,
+} from '@/lib/feedbackAdmin';
+import { normalizeMailLang } from '@/lib/supportMailText';
+import { sendCaseConfirmationMail, sendOwnerCaseAlertMail } from '@/lib/supportMail';
+import { getCaseMetaMap, setCaseMeta } from '@/lib/supportCases';
 
 const TYPES = ['QUESTION_REPORT', 'EXAM_REPORT', 'GENERAL'];
 
@@ -40,7 +49,39 @@ export async function POST(req: NextRequest) {
     },
   });
 
-  return NextResponse.json({ ok: true, id: fb.id });
+  // Caixa de suporte (22/dez/2026): o envio interno também é um
+  // CASO — categoria (a do formulário; sem ela, a da natureza do
+  // envio: report de questão nasce 'conteudo'), meta gravada
+  // fail-soft, confirmação escrita ao cliente e alerta ao dono,
+  // como nos formulários públicos. Tudo fail-soft depois da
+  // gravação: o envio nunca parte por causa dos e-mails.
+  const ref = caseRef(fb.id);
+  const lang = normalizeMailLang(body?.lang);
+  const category =
+    supportCategoryOrNull(body?.category) ??
+    defaultCategoryForFeedbackType(type, !!fb.questionId);
+  await setCaseMeta(fb.id, { category, email: user?.email ?? null, lang });
+  if (user) {
+    const confirm = await sendCaseConfirmationMail({
+      to: user.email,
+      ref,
+      category,
+      message: fb.message,
+      lang,
+    });
+    if (!confirm.ok) console.error('[api/feedback] confirmation mail failed:', confirm.error);
+    const base = process.env.NEXT_PUBLIC_APP_URL || 'https://hangar101.app';
+    const alert = await sendOwnerCaseAlertMail({
+      ref,
+      category,
+      fromEmail: user.email,
+      message: fb.message,
+      caseUrl: `${base}/app/admin/feedback`,
+    });
+    if (!alert.ok) console.error('[api/feedback] owner alert failed:', alert.error);
+  }
+
+  return NextResponse.json({ ok: true, id: fb.id, ref });
 }
 
 export async function GET() {
@@ -51,10 +92,24 @@ export async function GET() {
   // NF-01: a página /app/admin/feedback consome esta lista — inclui o
   // autor (email/username da conta, quando o envio foi feito logado)
   // para o admin saber quem reportou sem cruzar userId à mão.
-  const items = await prisma.feedback.findMany({
+  // Caixa de suporte: cada item leva também a referência humana e a
+  // meta do caso (categoria/e-mail/idioma; default 'outro' enquanto
+  // o SQL de produção não corre).
+  const rows = await prisma.feedback.findMany({
     orderBy: { createdAt: 'desc' },
     take: 100,
     include: { user: { select: { email: true, username: true } } },
+  });
+  const meta = await getCaseMetaMap(rows.map((r) => r.id));
+  const items = rows.map((r) => {
+    const m = meta.get(r.id);
+    return {
+      ...r,
+      ref: caseRef(r.id),
+      category: m?.category ?? 'outro',
+      contactEmail: m?.email ?? r.user?.email ?? null,
+      lang: m?.lang ?? 'en',
+    };
   });
   return NextResponse.json({ ok: true, items });
 }
@@ -77,15 +132,23 @@ export async function PATCH(req: NextRequest) {
   }
   const body = await req.json().catch(() => ({} as any));
   const id = String(body?.id ?? '').trim();
-  const status = String(body?.status ?? '');
+  const requested = String(body?.status ?? '');
   const resolution =
     typeof body?.resolution === 'string' ? body.resolution.trim().slice(0, 300) : '';
   if (!id) {
     return NextResponse.json({ ok: false, error: 'id is required' }, { status: 400 });
   }
-  if (status !== 'NEW' && status !== 'DONE') {
-    return NextResponse.json({ ok: false, error: 'status must be NEW or DONE' }, { status: 400 });
+  // Estados da caixa: NEW (novo) / ANSWERED (respondido) / CLOSED
+  // (fechado). 'DONE' continua aceite como o nome antigo de fechar e
+  // grava-se CLOSED daqui em diante; linhas antigas DONE lêem-se
+  // como CLOSED (normalizeCaseStatus).
+  if (requested !== 'NEW' && requested !== 'ANSWERED' && requested !== 'CLOSED' && requested !== 'DONE') {
+    return NextResponse.json(
+      { ok: false, error: 'status must be NEW, ANSWERED, CLOSED or DONE' },
+      { status: 400 },
+    );
   }
+  const status = requested === 'DONE' ? 'CLOSED' : requested;
   const existing = await prisma.feedback.findUnique({ where: { id } });
   if (!existing) {
     return NextResponse.json({ ok: false, error: 'Feedback not found' }, { status: 404 });
@@ -95,7 +158,14 @@ export async function PATCH(req: NextRequest) {
     data: { status },
     include: { user: { select: { email: true, username: true } } },
   });
-  if (status === 'DONE' && existing.status !== 'DONE' && existing.userId) {
+  // Fechar mantém o aviso histórico ao autor (nota feedback_handled
+  // com a resolução opcional) — uma só vez por caso (id determinístico
+  // na nota) e só na transição para fechado.
+  if (
+    status === 'CLOSED' &&
+    normalizeCaseStatus(existing.status) !== 'CLOSED' &&
+    existing.userId
+  ) {
     await notifyFeedbackHandled({
       id: existing.id,
       userId: existing.userId,

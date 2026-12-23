@@ -142,6 +142,11 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
       }
       return s;
     }
+    if (p.tpl === 'support_reply') {
+      // Resposta do dono num caso de suporte (22/dez/2026): moldura
+      // na língua do cliente + a resposta tal e qual, nunca traduzida.
+      return t('ntSupportReply').replace('{ref}', p.ref) + ' ' + p.body;
+    }
     // Disputas bancárias: moldura da casa no idioma do leitor, sem
     // nenhum texto livre — os três corpos são os textos aprovados no
     // desenho da política (ntDispute*Body).
@@ -198,6 +203,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         if (n.url === '/instructions') return t('ntLinkInstructions');
         if (n.url === '/' || n.url === '') return t('ntLinkHome');
         return t('ntLinkHub');
+      case 'support_reply':
+        return t('ntLinkCase');
       case 'forum_reply':
         return t('ntLinkDiscussion');
       case 'forum_new_topic':
@@ -224,6 +231,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return <MessageCircle className={cls} />;
       case 'feedback_handled':
         return <ClipboardCheck className={cls} />;
+      case 'support_reply':
+        return <Mail className={cls} />;
       case 'dispute_opened':
         return <Scale className={cls} />;
       case 'dispute_won':
@@ -249,6 +258,8 @@ export function NotificationList({ items }: { items: NotificationRow[] }) {
         return `${n.aircraftLabel} · ${t('ntForumModKind')} · ${fmtDate(n.dateIso)}`;
       case 'feedback_handled':
         return `${n.aircraftLabel} · ${t('ntFeedbackKind')} · ${fmtDate(n.dateIso)}`;
+      case 'support_reply':
+        return `${n.aircraftLabel} · ${t('ntSupportKind')} · ${fmtDate(n.dateIso)}`;
       case 'dispute_opened':
         return `${n.aircraftLabel} · ${t('ntDisputeKind')} · ${fmtDate(n.dateIso)}`;
       case 'dispute_won':

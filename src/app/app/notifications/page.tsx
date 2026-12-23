@@ -46,7 +46,8 @@ export default async function NotificationsPage() {
       n.kind === 'release' ||
       n.kind === 'forum_reply' ||
       n.kind === 'forum_new_topic' ||
-      n.kind === 'feedback_handled'
+      n.kind === 'feedback_handled' ||
+      n.kind === 'support_reply'
         ? 'Hangar 101'
         : n.aircraft
           ? (labels[n.aircraft] ?? n.aircraft)

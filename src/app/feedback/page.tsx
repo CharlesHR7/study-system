@@ -26,17 +26,19 @@ import {
 } from '@/components/ui/card';
 
 const CATEGORIES: { value: string; labelKey: DictKey }[] = [
-  { value: 'general', labelKey: 'pfCatGeneral' },
-  { value: 'exam', labelKey: 'pfCatExam' },
-  { value: 'question', labelKey: 'pfCatQuestion' },
-  { value: 'idea', labelKey: 'pfCatIdea' },
+  { value: 'suporte', labelKey: 'scCatSuporte' },
+  { value: 'pagamento', labelKey: 'scCatPagamento' },
+  { value: 'conteudo', labelKey: 'scCatConteudo' },
+  { value: 'sugestao', labelKey: 'scCatSugestao' },
+  { value: 'reclamacao', labelKey: 'scCatReclamacao' },
+  { value: 'outro', labelKey: 'scCatOutro' },
 ];
 
 export default function PublicFeedbackPage() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const { href: backHref, toLobby } = useSessionBack();
 
-  const [category, setCategory] = useState('general');
+  const [category, setCategory] = useState('outro');
   const [exam, setExam] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
@@ -44,6 +46,7 @@ export default function PublicFeedbackPage() {
 
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
+  const [sentRef, setSentRef] = useState('');
   const [error, setError] = useState(false);
 
   const canSend = useMemo(() => {
@@ -68,6 +71,7 @@ export default function PublicFeedbackPage() {
         body: JSON.stringify({
           kind: 'feedback',
           category,
+          lang,
           exam: exam.trim(),
           email: email.trim(),
           message: message.trim(),
@@ -76,6 +80,7 @@ export default function PublicFeedbackPage() {
       });
       const j = await res.json().catch(() => ({}));
       if (!res.ok || !j?.ok) throw new Error('send failed');
+      setSentRef(typeof j?.ref === 'string' ? j.ref : '');
       setSent(true);
     } catch {
       setError(true);
@@ -222,7 +227,10 @@ export default function PublicFeedbackPage() {
                 {sent && (
                   <div className="callout-green text-sm text-[#0b1e3a] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
-                    {t('pfSent')}
+                    <span>
+                      {t('pfSent')}
+                      {sentRef ? <> {t('scSentRef').replace('{ref}', sentRef)}</> : null}
+                    </span>
                   </div>
                 )}
 

@@ -46,18 +46,29 @@ const MODULES: { value: string; labelKey: DictKey }[] = [
   { value: 'Billing / Credits', labelKey: 'hpModBilling' },
 ];
 
+const CASE_CATEGORIES: { value: string; labelKey: DictKey }[] = [
+  { value: 'suporte', labelKey: 'scCatSuporte' },
+  { value: 'pagamento', labelKey: 'scCatPagamento' },
+  { value: 'conteudo', labelKey: 'scCatConteudo' },
+  { value: 'sugestao', labelKey: 'scCatSugestao' },
+  { value: 'reclamacao', labelKey: 'scCatReclamacao' },
+  { value: 'outro', labelKey: 'scCatOutro' },
+];
+
 export default function HelpPage() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const { href: backHref, toLobby } = useSessionBack();
 
   const [subject, setSubject] = useState('');
   const [desc, setDesc] = useState('');
   const [module, setModule] = useState('General');
+  const [category, setCategory] = useState('suporte');
   const [userEmail, setUserEmail] = useState('');
   const [website, setWebsite] = useState(''); // honeypot anti-spam
 
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
+  const [sentRef, setSentRef] = useState('');
   const [error, setError] = useState(false);
 
   const canSend = useMemo(() => {
@@ -84,6 +95,8 @@ export default function HelpPage() {
           kind: 'support',
           subject: subject.trim(),
           module,
+          category,
+          lang,
           email: userEmail.trim(),
           message: desc.trim(),
           website,
@@ -91,6 +104,7 @@ export default function HelpPage() {
       });
       const j = await res.json().catch(() => ({}));
       if (!res.ok || !j?.ok) throw new Error('send failed');
+      setSentRef(typeof j?.ref === 'string' ? j.ref : '');
       setSent(true);
     } catch {
       setError(true);
@@ -257,6 +271,21 @@ export default function HelpPage() {
                   />
                 </div>
 
+                <div className="space-y-1">
+                  <div className="text-xs text-[#64748b]">{t('scCatLabel')}</div>
+                  <select
+                    value={category}
+                    onChange={(e) => setCategory(e.target.value)}
+                    className="w-full rounded-2xl bg-[#f7f8fa] border border-[#d7dee8] text-[#0b1e3a] p-2 text-sm outline-none"
+                  >
+                    {CASE_CATEGORIES.map((c) => (
+                      <option key={c.value} value={c.value} className="bg-white">
+                        {t(c.labelKey)}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <div className="space-y-1">
                     <div className="text-xs text-[#64748b]">{t('hpModule')}</div>
@@ -306,7 +335,10 @@ export default function HelpPage() {
                 {sent && (
                   <div className="callout-green text-sm text-[#0b1e3a] flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#334155]" />
-                    {t('hpSent')}
+                    <span>
+                      {t('hpSent')}
+                      {sentRef ? <> {t('scSentRef').replace('{ref}', sentRef)}</> : null}
+                    </span>
                   </div>
                 )}
 

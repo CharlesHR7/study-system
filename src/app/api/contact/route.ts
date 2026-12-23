@@ -6,7 +6,15 @@ import {
   recordThrottleFailure,
   throttleLockMinutes,
 } from '@/lib/loginThrottle';
-import { sendSiteMessageMail } from '@/lib/contactMail';
+import {
+  caseRef,
+  legacyPublicCategory,
+  supportCategoryOrNull,
+  type SupportCategory,
+} from '@/lib/feedbackAdmin';
+import { normalizeMailLang } from '@/lib/supportMailText';
+import { sendCaseConfirmationMail, sendOwnerCaseAlertMail } from '@/lib/supportMail';
+import { setCaseMeta } from '@/lib/supportCases';
 
 // Endpoint público (sem login) dos formulários de contacto:
 //  - /help     → kind 'support'
@@ -50,6 +58,15 @@ export async function POST(req: NextRequest) {
   const email = clean(body?.email, 200).toLowerCase();
   const name = clean(body?.name, 120);
   const message = clean(body?.message, 5000);
+  // Caixa de suporte (22/dez/2026): categoria escolhida por quem
+  // envia (os valores novos passam; os antigos do /feedback mapeiam;
+  // sem valor, suporte nasce 'suporte' e feedback 'outro') + idioma
+  // do envio, para a confirmação e as respostas saírem nessa língua.
+  const lang = normalizeMailLang(body?.lang);
+  const category: SupportCategory =
+    supportCategoryOrNull(body?.category) ??
+    legacyPublicCategory(body?.category) ??
+    (kind === 'support' ? 'suporte' : 'outro');
 
   if (!message || message.length < 10) {
     return NextResponse.json(
@@ -97,13 +114,13 @@ export async function POST(req: NextRequest) {
     if (subject) lines.push(`Subject: ${subject}`);
     if (module) lines.push(`Module: ${module}`);
   } else {
-    const category = clean(body?.category, 40);
     const exam = clean(body?.exam, 200);
-    if (category === 'exam') type = 'EXAM_REPORT';
-    if (category === 'question') type = 'QUESTION_REPORT';
+    // Tipos antigos a partir da categoria da caixa: um erro de
+    // questão/conteúdo é um QUESTION_REPORT; o resto é GENERAL.
+    if (category === 'conteudo') type = 'QUESTION_REPORT';
     subjectLine = `[Hangar 101 feedback] ${exam || 'Public feedback form'}`;
     lines.push(`Public feedback via /feedback`);
-    if (category) lines.push(`Category: ${category}`);
+    lines.push(`Category: ${category}`);
     if (exam) lines.push(`Exam / module: ${exam}`);
   }
 
@@ -130,16 +147,43 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // Camada 2 — notificação por e-mail ao dono (não bloqueia o sucesso:
-  // a mensagem já está na caixa que o formulário interno também usa).
-  const mail = await sendSiteMessageMail({
-    subject: subjectLine,
-    replyTo: email || undefined,
-    text: fullText,
+  // Caixa de suporte: grava a meta do caso (categoria / e-mail /
+  // idioma) — fail-soft enquanto o SQL de produção não corre.
+  const ref = caseRef(fb.id);
+  await setCaseMeta(fb.id, { category, email: email || null, lang });
+
+  // Camada 2 — alerta por e-mail ao dono (não bloqueia o sucesso: a
+  // mensagem já está na caixa). Assunto com a referência e a
+  // categoria, e ligação directa para o caso no painel.
+  const base = process.env.NEXT_PUBLIC_APP_URL || 'https://hangar101.app';
+  const mail = await sendOwnerCaseAlertMail({
+    ref,
+    category,
+    fromEmail: email || null,
+    fromName: name || null,
+    message: `${subjectLine}\n\n${fullText}`,
+    caseUrl: `${base}/app/admin/feedback`,
   });
   if (!mail.ok) {
     console.error('[api/contact] mail notification failed:', mail.error);
   }
 
-  return NextResponse.json({ ok: true, id: fb.id });
+  // Camada 3 — confirmação escrita ao cliente (referência, categoria
+  // e a própria mensagem, no idioma do envio). Fail-soft como as
+  // outras camadas de e-mail. Sem e-mail (feedback anónimo), não há
+  // confirmação possível — a referência vai na resposta à página.
+  if (email) {
+    const confirm = await sendCaseConfirmationMail({
+      to: email,
+      ref,
+      category,
+      message,
+      lang,
+    });
+    if (!confirm.ok) {
+      console.error('[api/contact] confirmation mail failed:', confirm.error);
+    }
+  }
+
+  return NextResponse.json({ ok: true, id: fb.id, ref });
 }

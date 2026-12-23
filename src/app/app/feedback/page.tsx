@@ -16,13 +16,47 @@ const TAB_TYPE: Record<Tab, string> = {
   general: 'GENERAL',
 };
 
+// Categoria da caixa de suporte por natureza do separador — o
+// report junto a uma questão nasce 'conteudo' pré-seleccionado;
+// quem envia pode sempre mudar antes de enviar.
+const TAB_CATEGORY: Record<Tab, string> = {
+  question: 'conteudo',
+  exam: 'outro',
+  general: 'suporte',
+};
+
+const CASE_CATEGORIES = [
+  'suporte',
+  'pagamento',
+  'conteudo',
+  'sugestao',
+  'reclamacao',
+  'outro',
+] as const;
+
+const CATEGORY_LABEL_KEY = {
+  suporte: 'scCatSuporte',
+  pagamento: 'scCatPagamento',
+  conteudo: 'scCatConteudo',
+  sugestao: 'scCatSugestao',
+  reclamacao: 'scCatReclamacao',
+  outro: 'scCatOutro',
+} as const;
+
 function FeedbackForm() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const params = useSearchParams();
   const initialTab = (params.get('type') as Tab) || 'general';
-  const [tab, setTab] = useState<Tab>(
+  const [tab, setTabState] = useState<Tab>(
     ['question', 'exam', 'general'].includes(initialTab) ? initialTab : 'general',
   );
+  const [category, setCategory] = useState<string>(TAB_CATEGORY[initialTab] ?? 'suporte');
+  const [categoryTouched, setCategoryTouched] = useState(false);
+
+  function setTab(next: Tab) {
+    setTabState(next);
+    if (!categoryTouched) setCategory(TAB_CATEGORY[next]);
+  }
   const [questionId, setQuestionId] = useState(params.get('qid') ?? '');
   const [licence, setLicence] = useState('M');
   const [examDate, setExamDate] = useState('');
@@ -32,6 +66,8 @@ function FeedbackForm() {
   const [missingTopics, setMissingTopics] = useState('');
   const [message, setMessage] = useState('');
   const [sent, setSent] = useState(false);
+  const [sentRef, setSentRef] = useState('');
+  const [sentId, setSentId] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
 
@@ -45,6 +81,8 @@ function FeedbackForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           type: TAB_TYPE[tab],
+          category,
+          lang,
           questionId: tab === 'question' ? questionId : undefined,
           licence: tab === 'exam' ? licence : undefined,
           examDate: tab === 'exam' ? examDate : undefined,
@@ -57,6 +95,8 @@ function FeedbackForm() {
       });
       const j = await res.json().catch(() => ({}));
       if (!res.ok || !j?.ok) throw new Error(j?.error ?? 'Could not send. Try again.');
+      setSentRef(typeof j?.ref === 'string' ? j.ref : '');
+      setSentId(typeof j?.id === 'string' ? j.id : '');
       setSent(true);
     } catch (err: any) {
       setError(err?.message ?? 'Could not send. Try again.');
@@ -73,12 +113,24 @@ function FeedbackForm() {
           <p className="text-sm text-[#64748b]">
             {t('fbThanksBody')}
           </p>
-          <Button asChild variant="outline" className="btn-outline-light">
-            <Link href={ROUTES.appHome}>
-              <ArrowLeft className="h-4 w-4" />
-              {t('libBack')}
-            </Link>
-          </Button>
+          {sentRef && (
+            <p className="text-sm font-semibold text-[#0b1e3a]">
+              {t('scSentRef').replace('{ref}', sentRef)}
+            </p>
+          )}
+          <div className="flex flex-wrap gap-2">
+            {sentId && (
+              <Button asChild className="rounded-full bg-amber-500 font-bold text-[#0b1e3a] hover:bg-amber-400">
+                <Link href={`/app/support/${sentId}`}>{t('scViewCase')}</Link>
+              </Button>
+            )}
+            <Button asChild variant="outline" className="btn-outline-light">
+              <Link href={ROUTES.appHome}>
+                <ArrowLeft className="h-4 w-4" />
+                {t('libBack')}
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
     );
@@ -132,6 +184,24 @@ function FeedbackForm() {
       </div>
 
       <form onSubmit={submit} className="space-y-4">
+        <div>
+          <label className={labelCls}>{t('scCatLabel')}</label>
+          <select
+            className={inputCls}
+            value={category}
+            onChange={(e) => {
+              setCategory(e.target.value);
+              setCategoryTouched(true);
+            }}
+          >
+            {CASE_CATEGORIES.map((c) => (
+              <option key={c} value={c}>
+                {t(CATEGORY_LABEL_KEY[c])}
+              </option>
+            ))}
+          </select>
+        </div>
+
         {tab === 'question' && (
           <div>
             <label className="block text-xs font-semibold uppercase tracking-wide opacity-70 mb-1">
