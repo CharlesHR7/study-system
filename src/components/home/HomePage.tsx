@@ -324,7 +324,7 @@ const PT: Dict = {
   logBody: 'O diário de bordo profissional da casa: **{one} por ano** ou **{mo}/mês** avulso — e **incluído nos passes de licença AME e EASA**.',
   logCta: 'Ver o logbook',
   factsTitle: 'Os factos, sem enfeite',
-  factsLine: '**3** clientes pagantes · **53** contas registadas · **4** sistemas de licença',
+  factsLine: '**4** clientes pagantes · **53** contas registadas · **4** sistemas de licença',
   factsNote:
     'Só factos contáveis. Depoimentos e avaliações com estrelas **só entram quando houver reais e autorizados** — enquanto não houver, não se inventam.',
   garTitle: 'Sem surpresas',
@@ -560,7 +560,7 @@ const EN: Dict = {
   logBody: 'The house’s professional logbook: **{one} per year** or **{mo}/month** on its own — and **included in AME and EASA licence passes**.',
   logCta: 'See the logbook',
   factsTitle: 'The facts, unvarnished',
-  factsLine: '**3** paying customers · **53** registered accounts · **4** licence systems',
+  factsLine: '**4** paying customers · **53** registered accounts · **4** licence systems',
   factsNote:
     'Countable facts only. Testimonials and star ratings **only go in when there are real, authorized ones** — until then, none are invented.',
   garTitle: 'No surprises',
@@ -796,7 +796,7 @@ const ES: Dict = {
   logBody: 'El diario de vuelo profesional de la casa: **{one} por año** o **{mo}/mes** suelto — e **incluido en los pases de licencia AME y EASA**.',
   logCta: 'Ver el logbook',
   factsTitle: 'Los hechos, sin adornos',
-  factsLine: '**3** clientes que pagan · **53** cuentas registradas · **4** sistemas de licencia',
+  factsLine: '**4** clientes que pagan · **53** cuentas registradas · **4** sistemas de licencia',
   factsNote:
     'Solo hechos contables. Testimonios y evaluaciones con estrellas **solo entran cuando haya reales y autorizados** — mientras no haya, no se inventan.',
   garTitle: 'Sin sorpresas',
@@ -1032,7 +1032,7 @@ const FR: Dict = {
   logBody: 'Le carnet professionnel de la maison : **{one} par an** ou **{mo}/mois** seul — et **inclus dans les pass de licence AME et EASA**.',
   logCta: 'Voir le logbook',
   factsTitle: 'Les faits, sans fard',
-  factsLine: '**3** clients payants · **53** comptes inscrits · **4** systèmes de licence',
+  factsLine: '**4** clients payants · **53** comptes inscrits · **4** systèmes de licence',
   factsNote:
     'Des faits comptables seulement. Les témoignages et les notes en étoiles **n’entrent que lorsqu’il y en aura de vrais et d’autorisés** — en attendant, on n’en invente pas.',
   garTitle: 'Sans surprises',
@@ -1373,7 +1373,7 @@ export default function HomePage({
             [fmtNum(sheetStats?.fixation ?? 474), d.numCaps[2]],
             ['4', d.numCaps[3]],
             ['53', d.numCaps[4]],
-            ['3', d.numCaps[5]],
+            ['4', d.numCaps[5]],
           ].map(([num, cap]) => (
             <div key={cap}>
               <div className="font-display text-[30px] font-black leading-none text-white">{num}</div>
