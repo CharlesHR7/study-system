@@ -7,7 +7,9 @@
 
    Antes desta frente, a hero da homepage (HeroDemo) servia 3
    questões REAIS do banco FAA Powerplant (folha P05 · Ignição),
-   escritas no componente nas 4 línguas. Esta guarda prova:
+   escritas no componente nas 4 línguas, e o leque da hero
+   (SheetFan) reproduzia legível o corpo inteiro das folhas P05 e
+   M2.3. Esta guarda prova:
 
    1. HeroDemo só fala com /api/sample-quiz (GET sorteia do banco da
       amostra; POST verifica no servidor) e NÃO contém texto de
@@ -86,6 +88,12 @@ const pathServer = read('src/lib/studySheets/pathServer.ts');
 check('quiz público das folhas usa publicCanOpen (âmbito = só grátis = vazio)', pathServer.includes('export const publicCanOpen') && pathServer.includes('=> free'));
 const publicQuiz = read('src/app/study-sheets/casa/[licence]/quiz/page.tsx');
 check('página do quiz público passa publicCanOpen', publicQuiz.includes('canOpen: publicCanOpen'));
+const fan = read('src/components/home/SheetFan.tsx');
+check(
+  'SheetFan (leque da hero) já não serve o corpo das folhas (P05/M2.3)',
+  !/Master the spark path|E-gap|Camas|WPR10LA091|250 mL|Broken P-lead|queda no cheque/.test(fan),
+);
+check('SheetFan mostra capas com cadeado (sfp-lock)', fan.includes('sfp-lock') && fan.includes('abre com o passe'));
 
 // ---------- 3. Nenhuma questão real por rota pública ----------
 console.log('== Bancos reais: nenhuma rota anónima ==');
