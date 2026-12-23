@@ -24,9 +24,9 @@ check('números honestos computados (total único, sem número à mão)',
 check('faixa de números uma vez (sem CommunityStats, sem mini-stats da hero)',
   !home.includes('CommunityStats') && !home.includes('hcMiniQ'));
 check('vitrine de prints das páginas (PagePrints)', home.includes('<PagePrints />'));
-check('mascote da casa na hero (coluna desktop + fluxo mobile)',
-  home.includes('/mascot-hero.webp') && home.includes("t('hmMascotAlt')") &&
-  home.includes('lg:grid-cols-[minmax(0,820px)_minmax(0,1fr)]'));
+check('hero sem mascote (decisão final do dono 22/dez noite: coluna única, largura toda)',
+  !home.includes('/mascot-hero.webp') && !home.includes('MascotCard') &&
+  !home.includes('lg:grid-cols-[minmax(0,820px)_minmax(0,1fr)]'));
 check('tabela Sem/Com o Hangar 101 nas 4 línguas',
   home.includes('Sem o Hangar 101') && home.includes('Without Hangar 101') &&
   home.includes('Sin Hangar 101') && home.includes('Sans Hangar 101'));

@@ -25,7 +25,6 @@
  */
 import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { ArrowRight, Check } from 'lucide-react';
 
 import { ROUTES } from '@/lib/routes';
@@ -1194,36 +1193,6 @@ function BundleRow({
   );
 }
 
-/**
- * O mascote da casa (o suricata mecânico) no cartão emoldurado da
- * hero original — restaurado a 22/dez/2026 por instrução do dono
- * ("Ou volta o mascote da casa ou usa o espaço todo da tela, ficou
- * recuado para a esquerda..."): a coluna de conteúdo da hero é
- * estreita (820px) e deixava um vazio navy à direita; o mascote
- * volta a ocupar esse espaço no desktop e entra no fluxo, sob a
- * ação, no mobile. Asset: /mascot-hero.webp (variante 880px do
- * /mascot.webp da marca).
- */
-function MascotCard({ alt, priority = false }: { alt: string; priority?: boolean }) {
-  return (
-    <div className="relative">
-      <div className="overflow-hidden rounded-[28px] border border-white/15 bg-white/5 shadow-2xl">
-        <Image
-          src="/mascot-hero.webp"
-          alt={alt}
-          width={880}
-          height={880}
-          className="h-auto w-full object-cover"
-          priority={priority}
-        />
-      </div>
-      <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#f59e0b] px-4 py-1.5 text-xs font-bold text-[#111827] shadow-lg">
-        HANGAR 101
-      </div>
-    </div>
-  );
-}
-
 export default function HomePage({
   sheetStats,
 }: {
@@ -1314,8 +1283,8 @@ export default function HomePage({
 
       {/* ============ 1. HERO — ação única: a demo ============ */}
       <header className="bg-[#0b1e3a] text-[#eaf1fb]">
-        <div className="mx-auto max-w-6xl px-4 pb-14 pt-10 md:pt-16 lg:grid lg:grid-cols-[minmax(0,820px)_minmax(0,1fr)] lg:items-center lg:gap-12">
-          <div className="max-w-[820px]">
+        <div className="mx-auto max-w-6xl px-4 pb-14 pt-10 md:pt-16">
+          <div>
             <h1 className="font-display text-[40px] font-black leading-[1.05] tracking-tight text-white md:text-[64px]">
               A house for aircraft <span className="text-[#f59e0b]">mechanics.</span>
             </h1>
@@ -1391,15 +1360,6 @@ export default function HomePage({
               </p>
             </div>
 
-            {/* Mascote da casa — mobile/tablet: no fluxo, sob a ação */}
-            <div className="mx-auto mt-12 w-full max-w-sm lg:hidden">
-              <MascotCard alt={t('hmMascotAlt')} />
-            </div>
-          </div>
-
-          {/* Mascote da casa — desktop: a coluna direita da hero */}
-          <div className="hidden lg:block">
-            <MascotCard alt={t('hmMascotAlt')} priority />
           </div>
         </div>
       </header>

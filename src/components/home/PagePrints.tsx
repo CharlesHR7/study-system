@@ -113,9 +113,9 @@ const CHROME: Record<Lang, Chrome> = {
 };
 
 const PRINTS = [
-  { src: '/showcase/folha-p05.webp', width: 1040, height: 2771, badge: 'P05 · Powerplant FAA' },
+  { src: '/showcase/folha-p05.webp', width: 1024, height: 2811, badge: 'P05 · Powerplant FAA' },
   { src: '/showcase/aula-hf1.webp', width: 1040, height: 1993, badge: 'HF1 · Human Factors One' },
-  { src: '/showcase/folha-c06.webp', width: 1040, height: 2607, badge: 'C06 · AME Transport Canada' },
+  { src: '/showcase/folha-c06.webp', width: 1024, height: 2648, badge: 'C06 · AME Transport Canada' },
 ] as const;
 
 export default function PagePrints() {
