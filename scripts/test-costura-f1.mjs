@@ -9,13 +9,17 @@
  *  G2 cobertura P1 — piso DURO do dono (D7 reformulada): ≥95% das
  *     questões de cada deck do piloto apontam pelo menos ao ASSUNTO
  *     (módulo). A precisão à lição é medida e reportada, sem piso.
- *     Deck E: o piso não é atingível sem ponteiros desonestos — 118
- *     questões de Práticas Padrão (estruturas, chapa, powerplant…)
- *     estão fora do âmbito do curso tce1; ficam SEM ponteiro e os
- *     seus ids são a DÍVIDA DECLARADA desta guarda: a guarda exige
- *     que o conjunto sem ponteiro do deck E seja exactamente esse
- *     (qualquer questão nova sem ponteiro faz falhar) e reporta a
- *     cobertura real (88,2% assunto · 78,8% lição);
+ *     Deck E: a dívida das 118 questões de Práticas Padrão foi
+ *     FECHADA pela ponte (dono, 23/dez/2026, "Construir a ponte no
+ *     curso E"): os módulos 12–14 do tce1 ensinam os tópicos SPE de
+ *     célula e sistemas de TP 14038 (verificado no guia oficial —
+ *     todos os 9 conjuntos dentro do programa E) e a Rota 1.5 do
+ *     gerador encaminha as 118 para as lições da ponte. A guarda
+ *     exige: piso de assunto ≥95% também no E; conjunto sem ponteiro
+ *     == registo de dívida (agora vazio — qualquer questão nova ao
+ *     nível do curso faz falhar); e cada uma das 118 aponta
+ *     exactamente para a lição fixada em costura-e-ponte.json.
+ *     Cobertura medida após a ponte: 100% assunto · 90,7% lição;
  *  G3 fronteira de direitos (D3 reformulada) — nenhum par do piloto
  *     cruza a fronteira do passe: a lição-alvo de P1 pertence ao
  *     curso da própria licença do deck; as folhas de P2 abrem-se
@@ -169,23 +173,37 @@ check('P1 do piloto: toda a questão aponta para o curso da sua licença', cross
 
 /* ---- G2: cobertura P1 (D7) ---- */
 console.log('G2 — cobertura P1 por deck do piloto (piso duro: assunto ≥95%):');
-for (const lic of ['m', 's', 'regs']) {
+for (const lic of ['m', 's', 'regs', 'e']) {
   const st = QUESTION_LESSON_STATS[lic];
   check(`${lic}: assunto ${st.subjectPct}% ≥ 95%`, st.subjectPct >= 95);
   console.log(`      ${lic}: lição ${st.lessonPct}% (métrica reportada, sem piso)`);
 }
 {
-  const st = QUESTION_LESSON_STATS.e;
-  console.log(`      e: assunto ${st.subjectPct}% · lição ${st.lessonPct}% — dívida declarada (ver guarda)`);
+  // Ponte E (23/dez/2026): dívida fechada e encaminhamentos fixados.
   const unrouted = Object.entries(QUESTION_LESSON)
     .filter(([k, e]) => k.startsWith('e:') && e.level === 'course')
     .map(([k]) => k.slice(2))
     .sort();
   const declared = JSON.parse(read('scripts/costura-e-unrouted.json'));
-  check('e: conjunto sem ponteiro == dívida declarada (118 ids)',
+  check('e: conjunto sem ponteiro == registo de dívida (vazio após a ponte)',
     JSON.stringify(unrouted) === JSON.stringify(declared),
     `sem ponteiro=${unrouted.length} declarados=${declared.length}`);
-  check('e: cobertura de assunto ≥ 85% mesmo com a dívida', st.subjectPct >= 85);
+  const pin = JSON.parse(read('scripts/costura-e-ponte.json'));
+  const pinIds = Object.keys(pin);
+  let badPin = 0;
+  for (const [qid, topicCode] of Object.entries(pin)) {
+    const e = QUESTION_LESSON[`e:${qid}`];
+    if (!e || e.level !== 'lesson' || e.course !== 'tce1' || e.topicCode !== topicCode) badPin += 1;
+  }
+  check(`e: as ${pinIds.length} questões da antiga dívida apontam para as lições da ponte fixadas`,
+    pinIds.length === 118 && badPin === 0, `${badPin} desviadas`);
+  const bridgeLessons = new Set(Object.values(pin));
+  let missingLesson = 0;
+  for (const code of bridgeLessons) {
+    const [modId] = code.split('.');
+    if (!lessonExists('tce1', modId.padStart(2, '0'), code)) missingLesson += 1;
+  }
+  check('e: todas as lições da ponte existem no tce1', missingLesson === 0, `${missingLesson}`);
 }
 
 /* ---- G5: fontes primárias ---- */

@@ -1,14 +1,17 @@
-/* Curso Licence M (tce1) — guarda estrutural (22/dez/2026).
+/* Curso Licence E (tce1) — guarda estrutural (22/dez/2026;
+   ponte de Práticas Padrão 23/dez/2026).
    O curso segue o molde do Human Factors One / Balões / REGS
-   (páginas desenhadas): 13 módulos, 52 lições, 156 perguntas de
+   (páginas desenhadas): 15 módulos, 60 lições, 180 perguntas de
    curso (3 por lição), cada lição com "On the ramp", "Key terms",
    ponte para a licença na última lição de cada módulo, glossário
-   por módulo, e media registada para TODAS as lições (fotografia de
-   domínio público ou diagrama da casa). A espinha cobre o Standard
-   Practices da S (13 secções) com o mesmo peso do Rating Structures
-   (8 tópicos). O banco S (exame TC, 313 questões) NÃO faz parte
-   deste curso e não é tocado.
-   Run from the repo root:  node scripts/test-str1-course.mjs
+   por módulo, e media registada para TODAS as lições (diagrama da
+   casa; na ponte — partE — também figuras oficiais da FAA em
+   domínio público com crédito). Os módulos 12–14 são a ponte que
+   ensina os tópicos SPE de célula e sistemas (TP 14038 secções 8,
+   9, 13, 14, 16, 17, 19, 20, 22) que o banco E testa. O banco E
+   (exame TC, 996 questões) NÃO faz parte deste curso e não é
+   tocado.
+   Run from the repo root:  node scripts/test-tce1-course.mjs
 */
 import fs from 'node:fs';
 
@@ -20,7 +23,7 @@ function check(label, cond, extra = '') {
 
 const base = 'data/fam/tce1';
 const meta = JSON.parse(fs.readFileSync(`${base}/metadata.json`, 'utf8'));
-check('metadata: 14 módulos', meta.modules.length === 12, `=${meta.modules.length}`);
+check('metadata: 15 módulos', meta.modules.length === 15, `=${meta.modules.length}`);
 check('metadata: accessProducts = passe M', JSON.stringify(meta.accessProducts) === JSON.stringify(['e']), `=${JSON.stringify(meta.accessProducts)}`);
 check('metadata: produto m (passe da licença)', meta.product === 'e');
 check('metadata: categoria licence', meta.category === 'licence');
@@ -35,7 +38,7 @@ for (const pg of ['standard-practices', 'rating-avionics']) {
 }
 check('home E: cartão na home E', fs.readFileSync('src/app/app/e/page.tsx', 'utf8').includes("titleKey: 'tce1CourseT'"));
 const mediaTs = fs.readFileSync('src/lib/fam/tce1Media.ts', 'utf8')
-  + ['partA', 'partB', 'partC', 'partD']
+  + ['partA', 'partB', 'partC', 'partD', 'partE']
     .map((p) => fs.readFileSync(`src/lib/fam/tce1MediaParts/${p}.ts`, 'utf8'))
     .join('\n');
 const mediaCodes = new Set([...mediaTs.matchAll(/^ {2}'(\d+\.\d+)':/gm)].map((m) => m[1]));
@@ -84,8 +87,8 @@ for (const mod of meta.modules) {
   totalQuestions += qs.length;
 }
 
-check('total: 48 lições', totalLessons === 48, `=${totalLessons}`);
-check('total: 144 perguntas', totalQuestions === 144, `=${totalQuestions}`);
+check('total: 60 lições', totalLessons === 60, `=${totalLessons}`);
+check('total: 180 perguntas', totalQuestions === 180, `=${totalQuestions}`);
 
 // Sem stems duplicados dentro do curso nem contra o banco de exame M.
 const courseStems = new Set();
@@ -110,8 +113,18 @@ for (const sub of ['standardpractices', 'e-rating']) {
 }
 const clash = [...courseStems].filter((k) => bankStems.has(k));
 check('sem stems do curso no banco E', clash.length === 0, `=${clash.length}`);
-// Media: só diagramas da casa (nenhuma fotografia entra neste curso)
-check('media: nenhuma fotografia (só diagramas da casa)', !mediaTs.includes("kind: 'photo'"));
+// Media: diagramas da casa nas parts A–D; na ponte (partE) entram
+// apenas figuras oficiais da FAA em domínio público, com crédito e
+// página oficial registados (decisão do dono, 23/dez/2026: ilustração
+// de procedimento só de fonte oficial/domínio público).
+const mediaPartsAD = ['partA', 'partB', 'partC', 'partD']
+  .map((p) => fs.readFileSync(`src/lib/fam/tce1MediaParts/${p}.ts`, 'utf8')).join('\n');
+check('media A–D: nenhuma fotografia (só diagramas da casa)', !mediaPartsAD.includes("kind: 'photo'"));
+const partE = fs.readFileSync('src/lib/fam/tce1MediaParts/partE.ts', 'utf8');
+check('media ponte: exatamente 3 figuras oficiais', (partE.match(/kind: 'photo'/g) ?? []).length === 3);
+check('media ponte: 3 licenças Public domain', (partE.match(/license: 'Public domain'/g) ?? []).length === 3);
+check('media ponte: 3 créditos FAA', (partE.match(/credit: 'FAA — /g) ?? []).length === 3);
+check('media ponte: 3 páginas oficiais faa.gov', (partE.match(/page: 'https:\/\/www\.faa\.gov\//g) ?? []).length === 3);
 
 console.log(failures === 0 ? '\nTCE1 COURSE GUARD: ALL OK' : `\nTCE1 COURSE GUARD: ${failures} FAILURES`);
 process.exit(failures === 0 ? 0 : 1);

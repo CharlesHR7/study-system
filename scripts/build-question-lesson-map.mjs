@@ -158,6 +158,38 @@ for (const [license, { course, dir }] of Object.entries(DECKS)) {
     pending.push(q);
   }
 
+  // Rota 1.5 — ponte de Práticas Padrão do E (dono, 23/dez/2026,
+  // "Construir a ponte no curso E"): os tópicos SPE de célula e
+  // sistemas de TP 14038 (secções 8, 9, 13, 14, 16, 17, 19, 20, 22)
+  // ganharam lições próprias nos módulos 12–14 do tce1. Tabela
+  // explícita código-de-tópico TP 14038 → lição da ponte; aplica-se
+  // apenas a questões ainda sem destino à lição (as 118 da dívida
+  // declarada da F1 e futuras questões dos mesmos tópicos).
+  const BRIDGE_E = {
+    '8.1': '12.1', '8.2': '12.2', '9.1': '12.2',
+    '13.1': '12.3', '13.2': '12.4', '13.3': '12.4', '13.4': '12.4',
+    '14.1': '13.1', '14.2': '13.2',
+    '16.1': '13.3', '16.2': '13.3', '16.3': '13.3', '16.4': '13.3',
+    '17.1': '13.4',
+    '19.1': '14.1', '19.2': '14.1', '19.3': '14.2', '19.4': '14.2',
+    '20.1': '14.3', '20.2': '14.3', '20.3': '14.3', '20.4': '14.3', '20.5': '14.3',
+    '22.1': '14.4', '22.2': '14.4', '22.3': '14.4', '22.4': '14.4',
+  };
+  if (license === 'e') {
+    const rest = [];
+    for (const q of pending) {
+      const t = topicOf(q);
+      const dest = t.code ? BRIDGE_E[t.code] : undefined;
+      const lesson = dest ? byTopicCode.get(dest) : undefined;
+      if (lesson) {
+        map[`${license}:${q.id}`] = entry(course, model, lesson, 'lesson');
+        st.lesson += 1; st.routeBridge = (st.routeBridge ?? 0) + 1;
+      } else rest.push(q);
+    }
+    pending.length = 0;
+    pending.push(...rest);
+  }
+
   // Rota 2a — maioria por tópico (código; depois título).
   const majority = new Map();
   for (const [key, e] of Object.entries(map)) {
@@ -194,11 +226,25 @@ for (const [license, { course, dir }] of Object.entries(DECKS)) {
   // precisão à lição ganha ao fallback de módulo quando o título do
   // tópico casa com o da lição com contenção ≥ 0,5).
   const afterTitle = [];
+  // Ponte E: o casamento por título NÃO pode entrar nas lições da
+  // ponte a partir de questões de outras secções TP 14038 — os
+  // títulos da ponte repetem vocabulário de hardware ("Special
+  // fasteners" é a secção 3.4 e também vive no título da lição
+  // 12.4, da secção 13). Sem esta guarda, AV-SP-03-009 (Dzus,
+  // secção 3.0) era desviada para a 12.4, que não ensina Dzus:
+  // precisão falsa. As questões das secções da ponte (8, 9, 13,
+  // 14, 16, 17, 19, 20, 22) já vão pela Rota 1.5.
+  const BRIDGE_E_SECTIONS = new Set(['8', '9', '13', '14', '16', '17', '19', '20', '22']);
+  const BRIDGE_E_LESSONS = new Set(Object.values(BRIDGE_E));
   for (const q of stillPending) {
     const t = topicOf(q);
     const tt = tokens(t.title);
     let best = null; let bestScore = 0;
     for (const l of model.lessons) {
+      if (license === 'e' && BRIDGE_E_LESSONS.has(l.topicCode)) {
+        const sec = String(q.tcSectionCode ?? '').split('.')[0];
+        if (!BRIDGE_E_SECTIONS.has(sec)) continue;
+      }
       const s = Math.max(containment(tt, tokens(l.name)), containment(tokens(l.name), tt) * 0.9);
       if (s > bestScore) { bestScore = s; best = l; }
     }

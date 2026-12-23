@@ -4,7 +4,7 @@
 // level: 'lesson' (lição exacta) · 'module' (fallback de módulo) ·
 // 'course' (último recurso). Estatísticas medidas na geração:
 // m: assunto 100% · lição 99.5% (n=1655)
-// e: assunto 88.2% · lição 78.8% (n=996)
+// e: assunto 100% · lição 90.7% (n=996)
 // s: assunto 100% · lição 96.6% (n=499)
 // regs: assunto 100% · lição 100% (n=538)
 // balloons: assunto 100% · lição 75% (n=40)
@@ -21818,6 +21818,1186 @@ export const QUESTION_LESSON: Record<string, QuestionLessonEntry> = {
   "courseTitle": "Licence E — The E Licence Course",
   "level": "lesson"
  },
+ "e:AV-SP-080-001": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-002": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-003": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-004": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-005": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-006": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-007": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-008": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-009": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-010": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-011": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.1",
+  "lessonTitle": "Aircraft Structures: Fixed-Wing Construction",
+  "lessonHeading": "Lesson 12.1 — Aircraft Structures: Fixed-Wing Construction",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-012": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-013": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-014": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-015": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-080-016": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-001": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-002": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-004": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-005": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-006": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-007": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-008": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-009": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-010": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-011": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-012": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-013": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-014": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-015": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-090-016": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.2",
+  "lessonTitle": "Rotary-Wing Structures and Flight Control Systems",
+  "lessonHeading": "Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-001": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.3",
+  "lessonTitle": "Sheet Metal Repairs: Classification and Repair Mathematics",
+  "lessonHeading": "Lesson 12.3 — Sheet Metal Repairs: Classification and Repair Mathematics",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-002": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.3",
+  "lessonTitle": "Sheet Metal Repairs: Classification and Repair Mathematics",
+  "lessonHeading": "Lesson 12.3 — Sheet Metal Repairs: Classification and Repair Mathematics",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-003": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.3",
+  "lessonTitle": "Sheet Metal Repairs: Classification and Repair Mathematics",
+  "lessonHeading": "Lesson 12.3 — Sheet Metal Repairs: Classification and Repair Mathematics",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-004": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.3",
+  "lessonTitle": "Sheet Metal Repairs: Classification and Repair Mathematics",
+  "lessonHeading": "Lesson 12.3 — Sheet Metal Repairs: Classification and Repair Mathematics",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-005": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.3",
+  "lessonTitle": "Sheet Metal Repairs: Classification and Repair Mathematics",
+  "lessonHeading": "Lesson 12.3 — Sheet Metal Repairs: Classification and Repair Mathematics",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-006": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.3",
+  "lessonTitle": "Sheet Metal Repairs: Classification and Repair Mathematics",
+  "lessonHeading": "Lesson 12.3 — Sheet Metal Repairs: Classification and Repair Mathematics",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-007": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-008": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-009": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-010": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-011": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-012": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-013": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-014": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-015": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-130-016": {
+  "course": "tce1",
+  "moduleId": "12",
+  "topicCode": "12.4",
+  "lessonTitle": "Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "lessonHeading": "Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant",
+  "moduleTitle": "Standard Practices VI: Structures, Flight Controls and Sheet Metal",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-001": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-002": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-003": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-004": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-005": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-006": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-007": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-008": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.1",
+  "lessonTitle": "Piston Engines: Cycles, Construction and Balance",
+  "lessonHeading": "Lesson 13.1 — Piston Engines: Cycles, Construction and Balance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-009": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-010": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-011": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-012": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-013": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-014": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-015": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-140-016": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.2",
+  "lessonTitle": "Turbine Engines: Cycles, Compressors and Performance",
+  "lessonHeading": "Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-001": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-003": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-004": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-005": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-006": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-007": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-008": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-009": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-010": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-011": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-012": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-013": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-014": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-015": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-220-016": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.4",
+  "lessonTitle": "Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "lessonHeading": "Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-05-003": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-05-004": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-05-006": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-05-007": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.2",
+  "lessonTitle": "Ventilation and Oxygen Systems",
+  "lessonHeading": "Lesson 14.2 — Ventilation and Oxygen Systems",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-05-008": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-05-009": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.1",
+  "lessonTitle": "Pressurization and Air Conditioning",
+  "lessonHeading": "Lesson 14.1 — Pressurization and Air Conditioning",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-001": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-002": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-003": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-004": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-005": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-006": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-007": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-160-008": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.3",
+  "lessonTitle": "Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "lessonHeading": "Lesson 13.3 — Hydraulic and Pneumatic Systems: Power, Components and Servicing",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-001": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-002": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-003": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-004": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-005": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-006": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-007": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-008": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-170-009": {
+  "course": "tce1",
+  "moduleId": "13",
+  "topicCode": "13.4",
+  "lessonTitle": "Fire Protection: Detection and Suppression",
+  "lessonHeading": "Lesson 13.4 — Fire Protection: Detection and Suppression",
+  "moduleTitle": "Standard Practices VII: Powerplant, Hydraulics and Fire Protection",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-001": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.1",
+  "lessonTitle": "Pressurization and Air Conditioning",
+  "lessonHeading": "Lesson 14.1 — Pressurization and Air Conditioning",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-002": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.1",
+  "lessonTitle": "Pressurization and Air Conditioning",
+  "lessonHeading": "Lesson 14.1 — Pressurization and Air Conditioning",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-003": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.1",
+  "lessonTitle": "Pressurization and Air Conditioning",
+  "lessonHeading": "Lesson 14.1 — Pressurization and Air Conditioning",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-004": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.1",
+  "lessonTitle": "Pressurization and Air Conditioning",
+  "lessonHeading": "Lesson 14.1 — Pressurization and Air Conditioning",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-005": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.2",
+  "lessonTitle": "Ventilation and Oxygen Systems",
+  "lessonHeading": "Lesson 14.2 — Ventilation and Oxygen Systems",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-006": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.2",
+  "lessonTitle": "Ventilation and Oxygen Systems",
+  "lessonHeading": "Lesson 14.2 — Ventilation and Oxygen Systems",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-007": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.2",
+  "lessonTitle": "Ventilation and Oxygen Systems",
+  "lessonHeading": "Lesson 14.2 — Ventilation and Oxygen Systems",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-190-008": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.2",
+  "lessonTitle": "Ventilation and Oxygen Systems",
+  "lessonHeading": "Lesson 14.2 — Ventilation and Oxygen Systems",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-001": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-002": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-003": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-004": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-005": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-006": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-007": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-008": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
+ "e:AV-SP-200-009": {
+  "course": "tce1",
+  "moduleId": "14",
+  "topicCode": "14.3",
+  "lessonTitle": "Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "lessonHeading": "Lesson 14.3 — Landing Gear: Assemblies, Indication, Wheels and Steering",
+  "moduleTitle": "Standard Practices VIII: Environmental Control, Landing Gear and Ice and Rain",
+  "courseTitle": "Licence E — The E Licence Course",
+  "level": "lesson"
+ },
  "e:AV-241-012": {
   "course": "tce1",
   "moduleId": "08",
@@ -24658,636 +25838,6 @@ export const QUESTION_LESSON: Record<string, QuestionLessonEntry> = {
   "courseTitle": "Licence E — The E Licence Course",
   "level": "module"
  },
- "e:AV-SP-080-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-010": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-011": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-012": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-013": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-014": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-015": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-080-016": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-010": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-011": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-012": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-013": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-014": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-015": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-090-016": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-010": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-011": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-012": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-013": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-014": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-015": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-130-016": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-010": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-011": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-012": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-013": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-014": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-015": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-140-016": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
  "e:AV-SP-180-001": {
   "course": "tce1",
   "moduleId": "03",
@@ -25588,156 +26138,6 @@ export const QUESTION_LESSON: Record<string, QuestionLessonEntry> = {
   "courseTitle": "Licence E — The E Licence Course",
   "level": "module"
  },
- "e:AV-SP-220-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-010": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-011": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-012": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-013": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-014": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-015": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-220-016": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
  "e:AV-HF-001": {
   "course": "tce1",
   "moduleId": "05",
@@ -25938,26 +26338,6 @@ export const QUESTION_LESSON: Record<string, QuestionLessonEntry> = {
   "courseTitle": "Licence E — The E Licence Course",
   "level": "module"
  },
- "e:AV-SP-05-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-05-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
  "e:AV-SP-05-005": {
   "course": "tce1",
   "moduleId": "03",
@@ -25967,46 +26347,6 @@ export const QUESTION_LESSON: Record<string, QuestionLessonEntry> = {
   "moduleTitle": "Standard Practices III: Electronics and Digital Systems",
   "courseTitle": "Licence E — The E Licence Course",
   "level": "module"
- },
- "e:AV-SP-05-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-05-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-05-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-05-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
  },
  "e:AV-SP-150-001": {
   "course": "tce1",
@@ -26097,346 +26437,6 @@ export const QUESTION_LESSON: Record<string, QuestionLessonEntry> = {
   "moduleTitle": "Standard Practices III: Electronics and Digital Systems",
   "courseTitle": "Licence E — The E Licence Course",
   "level": "module"
- },
- "e:AV-SP-160-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-160-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-170-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-190-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-001": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-002": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-003": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-004": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-005": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-006": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-007": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-008": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
- },
- "e:AV-SP-200-009": {
-  "course": "tce1",
-  "moduleId": null,
-  "topicCode": null,
-  "lessonTitle": null,
-  "lessonHeading": null,
-  "moduleTitle": null,
-  "courseTitle": "Licence E — The E Licence Course",
-  "level": "course"
  },
  "e:AV-SP-09-001": {
   "course": "tce1",
@@ -71365,15 +71365,16 @@ export const QUESTION_LESSON_STATS = {
  },
  "e": {
   "total": 996,
-  "lesson": 785,
+  "lesson": 903,
   "module": 93,
-  "course": 118,
+  "course": 0,
   "route1": 524,
   "route2topic": 255,
   "route2title": 6,
+  "routeBridge": 118,
   "route2section": 23,
-  "subjectPct": 88.2,
-  "lessonPct": 78.8
+  "subjectPct": 100,
+  "lessonPct": 90.7
  },
  "s": {
   "total": 499,
