@@ -301,6 +301,27 @@ model LoginThrottle {
   updatedAt   DateTime  @updatedAt
 }
 
+// Eventos de auditoria de autenticação (recuperação de acesso,
+// 23/dez/2026): um registo por pedido de reset, reset concluído,
+// senha alterada, disparo pelo admin (caixa de suporte) e falha de
+// envio do e-mail. O acesso em código é RAW SQL fail-soft
+// (src/lib/authEvent.ts, padrão LoginThrottle) — sem a tabela, os
+// eventos são simplesmente ignorados e a auth não muda. A tabela é
+// criada em produção por auth-event-prod.sql (passo do dono no
+// Neon). Nunca guarda token nem senha — só o hash do e-mail.
+model AuthEvent {
+  id        String   @id
+  userId    String?
+  emailHash String?
+  kind      String // reset_requested | reset_completed | password_changed | reset_admin_triggered | reset_mail_failed
+  ip        String?
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([emailHash])
+  @@index([createdAt])
+}
+
 // Ranking por licença (Charles, 29/nov/2026; construído 30/nov/2026):
 // evento de MÉRITO de um usuário num mundo/licença. kind:
 // 'exam' (nota >90% num exame do app; refKey = o exame/módulo — o

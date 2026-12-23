@@ -122,6 +122,12 @@ function LoginPageForm() {
               />
             </div>
 
+            {searchParams?.get('reset') === '1' && (
+              <p className="rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
+                {t('auResetDoneNotice')}
+              </p>
+            )}
+
             {searchParams?.get('reason') === 'session' && (
               <p className="rounded-xl border border-[#f59e0b] bg-[#fef3c7] px-3 py-2 text-sm text-[#92400e]">
                 {t('auSessionReplaced')}

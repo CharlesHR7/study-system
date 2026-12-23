@@ -94,6 +94,7 @@ function FeedbackAdmin() {
   const [replyText, setReplyText] = useState('');
   const [closingId, setClosingId] = useState<string | null>(null);
   const [resolutionText, setResolutionText] = useState('');
+  const [recoveryNote, setRecoveryNote] = useState('');
   const [msg, setMsg] = useState('');
 
   const load = useCallback(async () => {
@@ -125,6 +126,7 @@ function FeedbackAdmin() {
     if (openId === item.id) { setOpenId(null); return; }
     setOpenId(item.id);
     setReplyText('');
+    setRecoveryNote('');
     setMsg('');
     if (!threads[item.id]) {
       try {
@@ -162,6 +164,41 @@ function FeedbackAdmin() {
       if (j.threadStored === false) {
         setMsg('Reply delivered (mailbox + email). Note: the thread table is not in production yet (caixa-suporte-prod.sql pending), so this reply is not stored in the thread.');
       }
+    } finally {
+      setBusyId(null);
+    }
+  }
+
+  // Disparo de recuperação (23/dez/2026): envia o link de
+  // redefinição de senha para o e-mail do remetente do caso — o
+  // admin nunca vê nem define a senha. A rota deixa a nota no fio
+  // (no idioma do caso) e marca o caso como respondido.
+  async function sendRecoveryLink(item: FeedbackRow) {
+    setBusyId(item.id); setMsg(''); setRecoveryNote('');
+    try {
+      const r = await fetch(`/api/feedback/${encodeURIComponent(item.id)}/reset-link`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({}),
+      });
+      if (r.status === 403) { setForbidden(true); return; }
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) { setMsg(j.error ?? 'Could not send the recovery link.'); return; }
+      setItems((prev) => prev.map((p) => (p.id === item.id ? { ...p, status: 'ANSWERED' } : p)));
+      if (j.note) {
+        setThreads((prev) => ({
+          ...prev,
+          [item.id]: [
+            ...(prev[item.id] ?? []),
+            { id: `local-${Date.now()}`, author: 'admin' as const, body: j.note as string, createdAt: new Date().toISOString() },
+          ],
+        }));
+      }
+      setRecoveryNote(
+        j.threadStored === false
+          ? `Recovery link sent to ${j.email}. Note: the thread table is not in production yet, so the note in the thread was not stored (the email went out).`
+          : `Recovery link sent to ${j.email}.`,
+      );
     } finally {
       setBusyId(null);
     }
@@ -219,6 +256,9 @@ function FeedbackAdmin() {
           and reply: your reply reaches the customer in their in-app mailbox AND by
           email, and the case becomes Answered. Closing a case keeps the historic
           “report handled” mailbox note (write what was done in the box that appears).
+          For a customer locked out of their account, “Send recovery link” emails them
+          the password-reset link for their account email — you never see or set
+          their password.
         </p>
       </div>
 
@@ -371,6 +411,19 @@ function FeedbackAdmin() {
                         >
                           {busyId === item.id ? 'Sending…' : 'Send reply'}
                         </button>
+                        {(item.user?.email || item.contactEmail) ? (
+                          <button
+                            onClick={() => void sendRecoveryLink(item)}
+                            disabled={busyId === item.id}
+                            className="rounded-lg border border-[#d7dee8] bg-white px-3 py-1.5 text-xs text-[#334155] hover:bg-[#f7f8fa] disabled:opacity-50"
+                          >
+                            {busyId === item.id ? 'Sending…' : 'Send recovery link'}
+                          </button>
+                        ) : (
+                          <span className="self-center text-xs text-[#94a3b8]">
+                            No sender email on this case — a recovery link cannot be sent.
+                          </span>
+                        )}
                         {status !== 'CLOSED' && closingId !== item.id && (
                           <button
                             onClick={() => { setClosingId(item.id); setResolutionText(''); setMsg(''); }}
@@ -390,6 +443,9 @@ function FeedbackAdmin() {
                           </button>
                         )}
                       </div>
+                      {recoveryNote && (
+                        <p className="text-xs font-semibold text-emerald-700">{recoveryNote}</p>
+                      )}
                     </div>
 
                     {closingId === item.id && (
