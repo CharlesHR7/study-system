@@ -1,7 +1,9 @@
 import { getPublishedNews } from '@/lib/editorial';
 import { newsCategory, newsExcerpt, newsPath } from '@/lib/news-public';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): o polling dos
+// leitores de feeds deixa de correr função+BD a cada pedido.
+export const revalidate = 300;
 
 const BASE = 'https://hangar101.app';
 

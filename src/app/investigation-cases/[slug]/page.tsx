@@ -7,7 +7,9 @@ import { CASES, getCase } from '@/lib/cases';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { EditorialCta } from '@/components/editorial/EditorialCta';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): caso público do
+// registo em memória — regenera no máximo 1×/hora.
+export const revalidate = 3600;
 
 const BASE = 'https://hangar101.app';
 

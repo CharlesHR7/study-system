@@ -9,7 +9,9 @@ import { HISTORY_CATEGORY_LABEL, HISTORY_LINE_LABEL, HISTORY_ROLE_LABEL, roleFor
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { EditorialCta } from '@/components/editorial/EditorialCta';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): entrada pública —
+// gerada a pedido e guardada; regenera no máximo 1×/hora.
+export const revalidate = 3600;
 
 const BASE = 'https://hangar101.app';
 

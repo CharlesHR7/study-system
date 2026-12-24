@@ -6,7 +6,9 @@ import { getHistoryTimeline } from '@/lib/editorial';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import HistoryTimeline from '@/components/history/HistoryTimeline';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): listagem pública de
+// conteúdo quase estático — regenera no máximo 1×/hora.
+export const revalidate = 3600;
 
 const TITLE = 'History of Aviation';
 const DESCRIPTION =

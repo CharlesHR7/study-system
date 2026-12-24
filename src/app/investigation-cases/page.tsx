@@ -6,7 +6,9 @@ import { CASES, caseAgencies } from '@/lib/cases';
 import { CasesExplorer } from '@/components/cases/CasesExplorer';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): os casos vêm do
+// registo em memória — regenera no máximo 1×/hora.
+export const revalidate = 3600;
 
 const TITLE = 'Investigation Cases';
 const DESCRIPTION =

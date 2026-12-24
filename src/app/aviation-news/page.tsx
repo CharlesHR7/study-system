@@ -6,7 +6,9 @@ import { getPublishedNews, formatEditorialDate } from '@/lib/editorial';
 import { newsCategory, newsExcerpt, newsImage, newsPath } from '@/lib/news-public';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): listagem pública —
+// regenera no máximo de 5 em 5 min; notícias novas atrasam ≤ TTL.
+export const revalidate = 300;
 
 const TITLE = 'Aviation News';
 const DESCRIPTION =

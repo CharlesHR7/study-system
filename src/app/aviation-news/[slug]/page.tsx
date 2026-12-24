@@ -16,7 +16,9 @@ import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { EditorialCta } from '@/components/editorial/EditorialCta';
 import { NewsArticleBody } from '@/components/news/NewsArticleBody';
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): artigo público —
+// gerado a pedido e guardado; regenera no máximo de 5 em 5 min.
+export const revalidate = 300;
 
 const BASE = 'https://hangar101.app';
 

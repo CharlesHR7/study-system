@@ -18,7 +18,10 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
 };
 
-export const dynamic = 'force-dynamic';
+// ISR (23/dez/2026, auditoria de CPU da Vercel): a landing só lê o
+// registo em memória das folhas — nada por pedido nem por utilizador.
+// Gerada uma vez e servida da CDN; regenera no máximo 1×/hora.
+export const revalidate = 3600;
 
 export default async function Page() {
   // Study Sheets nos números da landing: contagens computadas AQUI
