@@ -18,6 +18,31 @@
 
 **Key terms:** *Separation* — the breakdown of smooth airflow over a surface, destroying lift; *Stall* — the loss of lift when airflow separates at a high angle of attack; *Leading edge* — the forward part of the wing, most sensitive to contamination; *Angle of attack* — the angle between the wing and the oncoming airflow.
 
+<img 
+
+<img src="/figures/originals/leading-edge-fig1-65-wops1-2-1.jpg" alt="Leading edge flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Leading edge flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-65 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/felt-padding-fig3-17-wops1-2-1.jpg" alt="The use of specified felt or padding over the wing leading edges before the fabric is installed results in a smooth regular surface" width="720" loading="lazy" decoding="async">
+
+*Figure — The use of specified felt or padding over the wing leading edges before the fabric is installed results in a smooth regular surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-17 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/tailwheel-datum-fig3-12-wops1-2-1.jpg" alt="The datum of this tailwheel airplane is the wing root leading edge" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum of this tailwheel airplane is the wing root leading edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/datum-100-fig3-8-wops1-2-1.jpg" alt="The datum is 100 inches forward of the wing root leading edge" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum is 100 inches forward of the wing root leading edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-8 (U.S. Government work, public domain).*
+src="/figures/originals/slat-anti-fig15-9-wops1-2-1.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
+
+*Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.2 — Critical Surfaces
@@ -33,6 +58,31 @@
 **On the ramp:** Know your type's critical surface list cold — literally. If you cannot recite which surfaces must be clean on the aircraft in front of you, you are not ready to clear it for a winter departure.
 
 **Key terms:** *Critical surfaces* — surfaces that must be free of contamination for safe flight; *Representative surface* — an approved area checked as a proxy for a critical surface; *Downwash* — the downward deflection of air by the wing, affecting the tail; *Balance bay* — the area ahead of a control surface hinge affecting its balance.
+
+<img 
+
+<img src="/figures/originals/balance-tab-fig1-71-wops1-2-2.jpg" alt="Balance tabs assist with forces needed to position control surfaces" width="720" loading="lazy" decoding="async">
+
+*Figure — Balance tabs assist with forces needed to position control surfaces — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-71 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/secondary-control-fig1-61-wops1-2-2.jpg" alt="Secondary or auxiliary control surfaces and respective locations for larger aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Secondary or auxiliary control surfaces and respective locations for larger aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-61 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/transport-flight-fig1-56-wops1-2-2.jpg" alt="Typical flight control surfaces on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical flight control surfaces on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-56 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/flight-control-fig1-49-wops1-2-2.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
+src="/figures/originals/servo-tab-fig1-72-wops1-2-2.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
+
+*Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -65,6 +115,31 @@
 **On the ramp:** For every departure, ask yourself one question per wing: how do I actually know? If the honest answer for any critical surface is 'I assumed', stop and convert the assumption into a check before the aircraft moves.
 
 **Key terms:** *Foreshortening* — the visual compression of a surface viewed at a shallow angle; *Leading edge wrap* — the curved transition from upper to lower wing surface; *Flat light* — diffuse light that removes shadows and hides surface detail.
+
+<img 
+
+<img src="/figures/originals/heated-wing-fig15-8-wops1-2-4.jpg" alt="Heated wing leading edge" width="720" loading="lazy" decoding="async">
+
+*Figure — Heated wing leading edge — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/felt-padding-fig3-17-wops1-2-4.jpg" alt="The use of specified felt or padding over the wing leading edges before the fabric is installed results in a smooth regular surface" width="720" loading="lazy" decoding="async">
+
+*Figure — The use of specified felt or padding over the wing leading edges before the fabric is installed results in a smooth regular surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-17 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/tailwheel-datum-fig3-12-wops1-2-4.jpg" alt="The datum of this tailwheel airplane is the wing root leading edge" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum of this tailwheel airplane is the wing root leading edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/datum-100-fig3-8-wops1-2-4.jpg" alt="The datum is 100 inches forward of the wing root leading edge" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum is 100 inches forward of the wing root leading edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-8 (U.S. Government work, public domain).*
+src="/figures/originals/slat-anti-fig15-9-wops1-2-4.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
+
+*Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
+
 
 ---
 

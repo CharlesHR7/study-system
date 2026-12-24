@@ -20,6 +20,11 @@ This module takes the first four, in order. They are grouped deliberately: commu
 
 **Key terms:** *Dirty Dozen* — Transport Canada's twelve factors (list above). *Symptom* — the observable sign a factor is present. *Countermeasure* — the printed "mitigating the risk" practice paired with each factor (Figs. 14-18 to 14-31).
 
+<img src="/figures/originals/dirty-dozen-fig14-18-hf1-3-1.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Lack of Communication: The Turnover Discipline

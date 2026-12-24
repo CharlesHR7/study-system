@@ -18,6 +18,11 @@ The meteorologist's working quantity is the **pressure gradient**: the pressure 
 
 **Key terms:** *Atmosphere* — the envelope of air surrounding the Earth; half its weight lies below 18,000 feet. *Troposphere* — the lowest atmospheric layer, where nearly all weather occurs. *International Standard Atmosphere* — the averaged reference atmosphere: 59 °F (15 °C) and 29.92 "Hg at sea level. *Isobar* — a line of equal pressure on a weather map, drawn at 4-millibar intervals in North America. *Pressure gradient* — the change of pressure per unit of horizontal distance.
 
+<img src="/figures/originals/diaphragm-aneroid-fig10-11-bal1-5-1.jpg" alt="A diaphragm used for measuring pressure. An evacuated sealed diaphragm is called an aneroid" width="720" loading="lazy" decoding="async">
+
+*Figure — A diaphragm used for measuring pressure. An evacuated sealed diaphragm is called an aneroid — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-11 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Temperature: Scales, Lapse Rates and Heat Transfer
@@ -37,6 +42,11 @@ Heat moves through the atmosphere three ways. **Radiation** transfers heat by el
 **On the ramp:** temperature is a materials and fuel fact as much as a flying fact. The same diurnal swing that builds the morning inversion is what drops propane vapor pressure overnight (Module 4), what the nomograph's ambient-temperature entry assumes you measured honestly, and what makes the first flight of the day the performance benchmark for the rest. Record the actual temperature at the launch site; the forecast's number belongs to a region, not to your field.
 
 **Key terms:** *Insolation* — incoming solar radiation that heats the Earth's surface. *Terrestrial radiation* — heat radiated outward by the Earth; the cause of nighttime cooling. *Lapse rate* — the decrease of temperature with increasing altitude. *Inversion* — an increase of temperature with altitude, often forming near the ground on clear, calm nights. *Advection* — the horizontal transport of heat by wind. *Adiabatic process* — temperature change in air caused by expansion or compression, with no heat added or removed.
+
+<img src="/figures/originals/comparison-of-fig5-31-bal1-5-2.jpg" alt="Comparison of temperature scales" width="720" loading="lazy" decoding="async">
+
+*Figure — Comparison of temperature scales — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-31 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -80,6 +90,26 @@ Frontal passage — **FROPA** — brings precipitation, wind shifts, sharp tempe
 **On the ramp:** a front is a scheduling fact before it is a flying fact. The 18-to-24-hour no-fly habit around frontal passage means inspections, repairs and envelope work can be planned into the grounded window instead of competing with it — and the gusty, turbulent air behind a fast cold front is exactly the wrong environment for a test inflation. When the chart shows FROPA, the hangar gains a day; use it deliberately.
 
 **Key terms:** *Front* — the boundary between two air masses, named for the air mass that is advancing. *Cold front* — the leading edge of advancing cold air undercutting warmer air; typically moves at 25 to 30 mph. *Warm front* — the leading edge of advancing warm air overrunning colder air; typically moves at 10 to 25 mph. *Stationary front* — a front whose surface position is neither advancing nor retreating. *Occluded front* — a front formed when a fast-moving cold front overtakes a slow-moving warm front. *Squall line* — a continuous line of intense thunderstorms, sometimes forming ahead of a fast-moving cold front.
+
+<img 
+
+<img src="/figures/originals/blade-regions-fig2-47-bal1-5-4.jpg" alt="Blade regions during autorotational descent" width="720" loading="lazy" decoding="async">
+
+*Figure — Blade regions during autorotational descent — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 2-47 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/forces-in-fig2-7-bal1-5-4.jpg" alt="Forces in action during flight" width="720" loading="lazy" decoding="async">
+
+*Figure — Forces in action during flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-7 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/blanket-method-fig3-12-bal1-5-4.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
+
+*Figure — Laying out fabric during a blanket method re-covering job — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-12 (U.S. Government work, public domain).*
+src="/figures/originals/thrust-reversal-fig3-48-bal1-5-4.jpg" alt="Exhaust gases blocked and diverted during thrust reversal" width="720" loading="lazy" decoding="async">
+
+*Figure — Exhaust gases blocked and diverted during thrust reversal — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-48 (U.S. Government work, public domain).*
+
 
 ---
 

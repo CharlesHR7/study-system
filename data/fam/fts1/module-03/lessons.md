@@ -34,6 +34,11 @@
 
 **Key terms:** *Energy limitation* — designing electrical systems so fault energy stays below ignition thresholds. *Fail-safe* — a design property by which a failure does not create an unsafe condition. *Single failure* — one fault, which alone must not be able to create an ignition source in the tank. *Certification basis* — the set of rules and analyses against which a design was approved.
 
+<img src="/figures/originals/fail-safe-fig1-30-fts1-3-2.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.3 — Flame Arrestors and Venting
@@ -83,6 +88,11 @@
 **Key terms:** *Bonding jumper* — a conductive lead bridging a joint to maintain the electrical path. *Bonding resistance* — the measured electrical resistance of a bonding path, checked against a specified limit. *Electrical path* — the intended route for charge or current through structure and bonding connections. *Surface preparation* — cleaning and treatment of a contact area so a bonding connection actually conducts.
 
 **Licence bridge:** The design defences in this module are not a standalone subject of the TC AME written examinations, and this course claims none. Their regulated home is twofold: the certification rule the course has already named, 14 CFR 25.981, on the design side, and the recurrent fuel tank safety and CDCCL training of approved maintenance organisations on the maintenance side. That training exists because these defences only protect the aircraft while maintenance keeps them exactly as designed — which is your part of the design case.
+
+<img src="/figures/originals/bonding-jumpers-fig9-145-fts1-3-5.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -61,6 +61,11 @@ Do not expand the list from memory. If an item matters and is not on the task, r
 
 **Key terms:** *Daily check* — a line inspection at a defined daily interval under the approved programme, broader in scope than a transit check. *Trend* — a pattern in recorded values over time that shows change even when each value is within limits. *Repeat inspection* — a further inspection required at a set interval while a deferred or monitored condition remains open. *Servicing* — replenishment and preparation tasks such as fluids and gases, performed to approved instructions.
 
+<img src="/figures/originals/servicing-shock-fig13-25-insp1-1-2.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.3 — Weekly and Service Checks

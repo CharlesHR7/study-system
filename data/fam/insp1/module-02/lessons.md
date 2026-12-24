@@ -107,6 +107,21 @@ Some programme families organise inspection by theme rather than by single item.
 
 **Key terms:** *Zone* — a defined, bounded area of the aircraft used to organise inspection tasks. *CPCP* — Corrosion Prevention and Control Programme; recurring inspection, treatment and reporting that keeps corrosion within controlled levels. *EWIS* — Electrical Wiring Interconnection System; the wires, connectors, supports and protection treated as a system in their own right.
 
+<img src="/figures/originals/finger-strainers-fig14-58-insp1-2-5.jpg" alt="Fuel tank outlet finger strainers are used in light aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel tank outlet finger strainers are used in light aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-58 (U.S. Government work, public domain).*
+<img src="/figures/originals/wet-wing-fig1-36-insp1-2-5.jpg" alt="Fuel is often carried in the wings" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel is often carried in the wings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-36 (U.S. Government work, public domain).*
+<img src="/figures/originals/boeing-777-fig14-19-insp1-2-5.jpg" alt="Boeing 777 fuel tank locations and capacities" width="720" loading="lazy" decoding="async">
+
+*Figure — Boeing 777 fuel tank locations and capacities — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-19 (U.S. Government work, public domain).*
+<img src="/figures/originals/rigid-removable-fig14-27-insp1-2-5.jpg" alt="A typical rigid removable aircraft fuel tank and its parts" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical rigid removable aircraft fuel tank and its parts — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-27 (U.S. Government work, public domain).*
+<img src="/figures/originals/ejector-pump-fig14-51-insp1-2-5.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+
+*Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
 ## Lesson 2.6 — The NDT Toolbox I: Surface Methods
 
 **When the eye is not enough.** A Special Detailed Inspection earns its name when it uses a technique that extends the senses. Nondestructive testing — NDT, also called NDI — is the family of methods that finds defects without cutting the part open. The methods divide by reach. This lesson covers the three that work at and near the surface: penetrant, magnetic particle, and eddy current. Each is a procedure, not a gadget: surface preparation, application, development or interpretation, and acceptance criteria all come from approved data, and each is performed by personnel qualified for that method. Your job as an inspector is to know what each method can and cannot see, so you can judge whether the SDI in front of you was the right tool and whether its result deserves trust.
@@ -138,6 +153,16 @@ Some programme families organise inspection by theme rather than by single item.
 **On the ramp:** Before you accept an NDT result, ask: was the method right for the material and the defect, was the surface fit for it, and was the equipment proven on a standard before and after? An indication is data. An absence of indications is data too — but only if the method was given a fair chance to find something.
 
 **Key terms:** *Penetrant inspection (PT)* — A surface method using capillary action and a developer to reveal defects open to the surface. *Magnetic particle inspection (MT)* — A method for ferromagnetic materials in which flux leakage at a flaw collects magnetic particles into a visible indication. *Eddy current inspection (ET)* — A method that induces currents in a conductive part and reads their disturbance to find cracks, thickness change, or material-condition change. *Indication* — The visible or instrument response that marks a possible discontinuity and must be interpreted against criteria.
+
+<img 
+
+<img src="/figures/originals/detecting-eddy-fig10-12-insp1-2-6.jpg" alt="Detecting an eddy current" width="720" loading="lazy" decoding="async">
+
+*Figure — Detecting an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-12 (U.S. Government work, public domain).*
+src="/figures/originals/generating-eddy-fig10-11-insp1-2-6.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
+
+*Figure — Generating an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-11 (U.S. Government work, public domain).*
+
 
 ---
 

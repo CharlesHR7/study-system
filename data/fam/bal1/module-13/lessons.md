@@ -87,6 +87,28 @@ Left alone, the gas balloon seeks its **equilibrium altitude** and flies level �
 
 **Licence bridge:** this module, and with it the course, closes where it began — with the whole handbook read as professional depth behind the Canadian Balloon licence. The BREGS written examination tests the Transport Canada study and reference guide syllabus, and nothing in this course promises a different coverage; the FAA regulations quoted in this lesson are the handbook's own framework, presented so the candidate understands the practice they describe, not as a substitute for the Canadian regulatory texts that govern flying in Canada. What the course has built, module by module, is the AME's and the licence holder's complete picture: how the balloon is built, serviced, inspected, flown and judged. Hold that depth, sit the TC examination on its own syllabus, and the licence rests on understanding rather than on cramming — which is the only foundation that survives contact with a real balloon, a real wind and a real landing field.
 
+<img src="/figures/originals/servicing-shock-fig13-25-bal1-13-4.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/spoilers-deployed-fig1-68-bal1-13-4.jpg" alt="Spoilers deployed upon landing on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Spoilers deployed upon landing on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-68 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/determining-cg-fig3-9-bal1-13-4.jpg" alt="Determining the CG with datum forward of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum forward of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-9 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/determining-cg-fig3-11-bal1-13-4.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public
+
+<img src="/figures/originals/landing-gear-fig8-20-bal1-13-4.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
+
+*Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
+ domain).*
+
+
 ---
 
 ## Module 13 Glossary

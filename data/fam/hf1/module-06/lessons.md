@@ -97,3 +97,7 @@ Module 7 is the capstone: real events, read with every tool you now hold.
 | Participative management | The style that followed the crackdowns; improved maintenance safety performance where adopted |
 | Safety culture | A shared value and attitude toward safety; each person's role understood as contributing to mission safety |
 | hf.faa.gov | The FAA's human-factors website — the chapter's standing resource pointer |
+
+<img src="/figures/originals/list-of-fig14-5-hf1-6-5.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
+
+*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*

@@ -66,6 +66,11 @@
 
 **Key terms:** *Shield* — a conductive braid or foil around a conductor or bundle, grounded by design to control interference. *Twisted pair* — two wires twisted together so interference cancels and the signal remains. *Coaxial cable* — a cable whose conductor geometry sets a controlled impedance for radio-frequency signals. *Pigtail* — a short length of conductor used to terminate a shield to its ground point.
 
+<img src="/figures/originals/coaxial-cable-fig11-94-ewis1-1-4.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+
+*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.5 — Data Buses, Fibre Optics, Connectors and Backshells

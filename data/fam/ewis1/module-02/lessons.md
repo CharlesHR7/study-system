@@ -18,6 +18,11 @@
 
 **Key terms:** *Chafing* — wear of insulation by repeated rubbing against another surface. *Fretting* — small-amplitude rubbing wear at a contact or termination. *Contact point* — any place a bundle touches structure, lines or other wiring. *Edge protection* — material fitted to a structural edge to prevent it cutting into wiring.
 
+<img src="/figures/originals/fretting-corrosion-fig8-17-ewis1-2-1.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.2 — Contamination: Fluids, Dust and Debris
@@ -49,6 +54,31 @@
 **On the ramp:** Any termination you open in a wet zone gets a corrosion look before it gets reconnected: contact faces, the back of the insert, the shield termination and the first centimetres of wire under the sleeving, where moisture hides longest.
 
 **Key terms:** *Corrosion* — chemical or electrochemical attack on metal, degrading conductivity and strength. *Dissimilar-metal (galvanic) corrosion* — accelerated attack where different metals meet in the presence of moisture. *Bonding* — the deliberate electrical connection of parts to keep them at the same potential. *Pitting* — localised corrosion producing small deep holes in a metal surface.
+
+<img 
+
+<img src="/figures/originals/pitting-corrosion-fig6-5-ewis1-2-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/types-of-fig8-9-ewis1-2-3.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/dissimilar-metal-fig8-10-ewis1-2-3.jpg" alt="Dissimilar metal corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Dissimilar metal corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig6-11-ewis1-2-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+src="/figures/originals/galvanic-corrosion-fig8-18-ewis1-2-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
 
 ---
 

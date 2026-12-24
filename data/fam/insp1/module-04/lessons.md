@@ -38,6 +38,16 @@
 
 **Key terms:** *Oleo / shock strut* — the energy-absorbing leg element whose condition shows in extension, leakage and smooth travel. *Fretting* — wear at a contacting interface under small relative movement, often first visible as fine debris or dust at the joint — a warning sign of looseness. *Tie bolts* — bolts that join wheel halves and whose security is critical to wheel integrity.
 
+<img 
+
+<img src="/figures/originals/blending-corrosion-fig8-23-insp1-4-1.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*
+src="/figures/originals/servicing-shock-fig13-25-insp1-4-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.2 — Engines, Intakes and Exhausts
@@ -131,6 +141,16 @@ Distinguish damage from design: doublers, joints and repairs are supposed to hav
 
 **Key terms:** *Pillowing* — skin bulging between fasteners, a classic sign of corrosion product building up in a joint. *Doubler* — an added layer of material that reinforces a local area of structure. *Striker plate* — the fixed fitting a latch engages, whose wear shows how a door is seating.
 
+<img 
+
+<img src="/figures/originals/stop-drilling-fig4-170-insp1-4-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
+src="/figures/originals/stop-drilling-fig7-93-insp1-4-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+
+*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.5 — Antennas, Probes, Lightning and FOD-Prone Areas
@@ -158,6 +178,21 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Key terms:** *Static port* — a flush opening that senses ambient air pressure and must stay clean, smooth and unobstructed. *Static wick* — a discharge point that bleeds static electricity into the air and forms part of lightning and static protection. *Bonding jumper* — a conductive strap that keeps an electrical path between parts that move relative to each other.
 
+<img src="/figures/originals/typical-extinguisher-fig1-7-insp1-4-5.jpg" alt="Typical extinguisher markings" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical extinguisher markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-7 (U.S. Government work, public domain).*
+<img src="/figures/originals/wire-markings-fig9-124-insp1-4-5.jpg" alt="Wire markings for single wire without sleeve" width="720" loading="lazy" decoding="async">
+
+*Figure — Wire markings for single wire without sleeve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-124 (U.S. Government work, public domain).*
+<img src="/figures/originals/hose-identification-fig9-33-insp1-4-5.jpg" alt="Hose identification markings" width="720" loading="lazy" decoding="async">
+
+*Figure — Hose identification markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-33 (U.S. Government work, public domain).*
+<img src="/figures/originals/typical-aircraft-fig7-1-insp1-4-5.jpg" alt="typical aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — typical aircraft — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-1 (U.S. Government work, public domain).*
+<img src="/figures/originals/bonding-jumpers-fig9-145-insp1-4-5.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 ## Lesson 4.6 — Corrosion: Reading the Attack
 
 **The damage that eats in the dark.** Corrosion deserves two lessons of its own because it is the most common serious finding in the fleet and the most commonly under-judged. It is an electrochemical attack: metal returns toward its natural state, helped by moisture, salts, dissimilar metals, and time. It rarely announces itself dramatically. It works under paint, inside lap joints, beneath floorboards and around fasteners — which is why Module 3 taught you to read the dirt and the surface before cleaning, and why this lesson teaches you to name what you find. The name matters: each form of corrosion has its own speed, its own depth, and its own consequence.
@@ -186,6 +221,31 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Key terms:** *Pitting* — Localised corrosion producing deep, narrow cavities beneath small surface openings. *Intergranular corrosion* — Attack along the grain boundaries within a metal, weakening it with little surface evidence. *Exfoliation* — Advanced intergranular attack that forces metal layers apart, lifting and swelling the surface. *Galvanic corrosion* — Accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Faying surface* — A surface that is in contact with another surface, as inside a lap joint.
 
+<img 
+
+<img src="/figures/originals/types-of-fig8-9-insp1-4-6.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig6-11-insp1-4-6.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig8-18-insp1-4-6.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/intergranular-corrosion-fig6-9-insp1-4-6.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
+src="/figures/originals/intergranular-corrosion-fig8-14-insp1-4-6.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.7 — Corrosion: Control, Treatment and the CPCP
@@ -209,6 +269,11 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 **Key terms:** *Corrosion Prevention and Control Programme (CPCP)* — The operator's recurring system of inspection, treatment, protection, and reporting that keeps corrosion at controlled levels. *Blend out* — To remove corrosion or damage by smooth, gradual material removal that leaves a fair, stress-free surface within stated limits. *Corrosion-inhibiting compound* — A protective material applied to structure and joints to displace moisture and slow corrosion. *Faying surface protection* — Sealant or compound applied between joined surfaces to exclude moisture from the joint.
 
 ---
+
+<img src="/figures/originals/blend-multiple-fig8-25-insp1-4-7.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
+
+*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -238,6 +303,11 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 **Key terms:** *Pillowing* — skin bulging between fasteners, signalling corrosion product in the joint. *Faying surface* — a surface in contact with another, as inside a lap joint. *Blend out* — smooth, gradual removal of corrosion or damage to a fair surface within stated limits. *Free play* — movement at a joint before the system responds, measured against the data's limit.
 
 **Licence bridge:** Where defects hide is knowledge every licensing system expects the practising AME to build: gear, engines, flight controls and structure are examined subjects in their own right, and this module teaches the inspection half of that knowledge — the search pattern proper to each zone. The corrosion discipline in particular, judged from sound metal against the limits in approved data, is the daily form of the structural judgement the licence certifies.
+
+<img src="/figures/originals/blend-multiple-fig8-25-insp1-4-8.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
+
+*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
 
 ---
 

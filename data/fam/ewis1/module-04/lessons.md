@@ -96,6 +96,11 @@
 
 **Licence bridge:** Separation, support, bend radius and drainage are design facts before they are maintenance habits: 14 CFR Part 25 Subpart H requires them to be designed in, and the ICA and the SWPM carry them to the hangar floor. EWIS is not a standalone subject of the TC AME written examinations and this module claims no such coverage; its regulated home remains the EWIS training target groups inside approved maintenance organisations. Restoring an installation to its designed separation is licence-level work, judged against approved data — not against how the run looked when you found it.
 
+<img src="/figures/originals/identification-sleeving-fig9-128-ewis1-4-5.jpg" alt="Recommended size of identification sleeving" width="720" loading="lazy" decoding="async">
+
+*Figure — Recommended size of identification sleeving — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-128 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 4 Glossary (entry layer)

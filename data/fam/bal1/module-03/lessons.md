@@ -57,6 +57,11 @@ Flight also depends on **support equipment** that never leaves the ground — an
 
 **Key terms:** *Variometer* — the rate of climb indicator (vertical speed indicator). *Pyrometer* — the instrument that measures the air temperature inside the top of the envelope. *Instrument pod* — the package grouping altimeter, variometer and envelope temperature gauge. *Quick release* — a safety restraint used to hold the balloon during inflation in breezy or windy conditions. *Pibal* — a pilot balloon, used to check winds, tracked with a compass.
 
+<img src="/figures/originals/inflation-fan-fig2-12-bal1-3-2.jpg" alt="Balloon inflation using a typical inflation fan" width="720" loading="lazy" decoding="async">
+
+*Figure — Balloon inflation using a typical inflation fan — the original figure from FAA-H-8083-11B, Balloon Flying Handbook, Figure 2-12 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.3 — Aircraft Documents: Airworthiness and Registration

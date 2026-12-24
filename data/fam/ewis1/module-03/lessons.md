@@ -50,6 +50,11 @@
 
 **Key terms:** *Finding* — an observed condition, documented during inspection, that differs from the expected condition and requires a decision. *Fretting* — small-amplitude rubbing wear at a contact or termination. *Intermittent fault* — a defect that appears only under certain conditions of temperature, vibration, moisture or load. *Limit* — the approved criterion that separates acceptable condition from required action.
 
+<img src="/figures/originals/fretting-corrosion-fig8-17-ewis1-3-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.4 — Light, Access and Cleaning Before Judging

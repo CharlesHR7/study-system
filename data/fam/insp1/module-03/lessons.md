@@ -93,6 +93,11 @@ The previous lesson protected the evidence. This lesson delivers the second half
 
 **Key terms:** *Maintenance-induced damage* — damage caused by maintenance activity itself, including incorrect cleaning methods. *Fretting* — wear at a contacting interface under small relative movement, often first visible as fine debris or dust at the joint — a warning sign of looseness. *Controlled cleaning* — cleaning in a planned sequence that reveals sources and condition instead of redistributing contamination.
 
+<img src="/figures/originals/fretting-corrosion-fig8-17-insp1-3-4.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.5 — Touch, Distance and Close Visual: Criteria and Limits

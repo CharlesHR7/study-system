@@ -23,6 +23,16 @@ Teamwork and communication are also "People" issues: safe and efficient companie
 
 **Key terms:** *PEAR* — People · Environment · Actions · Resources, the chapter's model of a human-factors program. *People factors* — physical, physiological, psychological and psychosocial. *Matching* — assigning tasks to the person's actual characteristics (size, strength, age, eyesight), not to an identical standard.
 
+<img 
+
+<img src="/figures/originals/pear-environment-fig14-13-hf1-2-1.jpg" alt="Environment in which they work" width="720" loading="lazy" decoding="async">
+
+*Figure — Environment in which they work — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-13 (U.S. Government work, public domain).*
+src="/figures/originals/pear-people-fig14-12-hf1-2-1.jpg" alt="People who do the job" width="720" loading="lazy" decoding="async">
+
+*Figure — People who do the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-12 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.2 — PEAR: The Two Environments
@@ -51,6 +61,11 @@ Many human-factors challenges with job cards and technical documentation fall un
 
 **Key terms:** *Actions* — the steps, sequence, staffing, information control, knowledge/skill requirements, certification and inspection requirements of a job. *Job task analysis (JTA)* — the analysis that identifies the knowledge, skills and attitudes each task requires; the basis of the general maintenance manual and training plan. *Correct and usable* — the chapter's two-part standard for instructions and checklists.
 
+<img src="/figures/originals/pear-actions-fig14-14-hf1-2-3.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
+
+*Figure — Actions they perform — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-14 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.4 — PEAR: Resources — Anything You Need to Get the Job Done
@@ -64,6 +79,11 @@ That failure mode has its own Dirty Dozen entry (Lack of Resources, Lesson 4.4),
 **On the ramp:** the cheapest moment to discover a missing resource is at the beginning of the job, not at the step that needs it. Walk the card once for resources alone — parts, tools, data, people, time — before the first fastener turns.
 
 **Key terms:** *Resources* — anything a technician needs to get the job done. *Tangible resources* — lifts, tools, test equipment, computers, manuals, materials, people. *Intangible resources* — staffing numbers and qualifications, time allocated, level of communication. *Identifying the need* — the element's core discipline: name additional resources early, before the lack becomes an improvisation.
+
+<img src="/figures/originals/pear-resources-fig14-15-hf1-2-4.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
+
+*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -30,6 +30,11 @@ In the **step-down approach**, the pilot descends in stages at varying rates, us
 
 **Key terms:** *Step-down approach* — a controlled approach flown in stages at varying descent rates, used to read lower-level winds and keep options open until the final descent. *Low (shallow) approach* — a controlled approach that brings the balloon close to the surface early, with no obstacles intervening, to check surface wind directly. *Target fixation* — concentrating on the chosen landing site so completely that obstacles and changing conditions go unseen. *Controlled approach* — the step-down and straight-line family of approaches, flown at managed descent rates. *Accelerated approach* — the steep approach, flown at a high descent rate.
 
+<img src="/figures/originals/step-down-fig12-144-bal1-10-1.jpg" alt="A step-down and a step-up transformer" width="720" loading="lazy" decoding="async">
+
+*Figure — A step-down and a step-up transformer — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-144 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.2 — Landing: The Basic Rules, High Wind and Water
