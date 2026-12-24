@@ -12,15 +12,16 @@ Because weather discussion needs a common reference, the **International Standar
 
 **Measuring pressure** is an exercise in making unlike stations comparable. Weather stations sit at many elevations, so every local barometric reading is converted to a **sea level pressure** by adding approximately 1 inch of mercury for every 1,000 feet of station elevation: a station at 5,000 feet reading 24.92 "Hg reports a sea level pressure of 29.92 "Hg. Altimeter settings come from the same mathematical reduction to mean sea level, which is what lets a pilot read MSL altitudes on the instrument. On a surface weather map, sea level pressure is plotted in millibars at each station, and lines of equal pressure — **isobars** — are drawn at 4-millibar intervals (2 millibars when finer detail is appropriate), outlining pressure areas the way contour lines outline terrain.
 
+<img src="/figures/originals/diaphragm-aneroid-fig10-11-bal1-5-1.jpg" alt="A diaphragm used for measuring pressure. An evacuated sealed diaphragm is called an aneroid" width="720" loading="lazy" decoding="async">
+
+*Figure — A diaphragm used for measuring pressure. An evacuated sealed diaphragm is called an aneroid — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-11 (U.S. Government work, public domain).*
+
+
 The meteorologist's working quantity is the **pressure gradient**: the pressure difference per unit of horizontal distance. Tracking pressure trends reads the near future. Rising pressure at a station generally signals approaching fair weather; falling pressure — especially rapidly falling pressure — usually warns of approaching bad weather and possible severe storms. For a balloon operation, that trend, watched over days as Module 4 described, is the first page of the go/no-go file.
 
 **On the ramp:** pressure measurement is an instrument discipline. The altimeter in the basket is only as truthful as the setting fed into it, and the setting comes from the sea-level reduction described above. A maintainer who understands why a station at elevation "adds back" an inch per thousand feet also understands why an altimeter checked against a wrong setting can pass a casual look and still mislead a flight — and why the standard values, 29.92 "Hg and 15 °C, are the reference every performance conversation starts from.
 
 **Key terms:** *Atmosphere* — the envelope of air surrounding the Earth; half its weight lies below 18,000 feet. *Troposphere* — the lowest atmospheric layer, where nearly all weather occurs. *International Standard Atmosphere* — the averaged reference atmosphere: 59 °F (15 °C) and 29.92 "Hg at sea level. *Isobar* — a line of equal pressure on a weather map, drawn at 4-millibar intervals in North America. *Pressure gradient* — the change of pressure per unit of horizontal distance.
-
-<img src="/figures/originals/diaphragm-aneroid-fig10-11-bal1-5-1.jpg" alt="A diaphragm used for measuring pressure. An evacuated sealed diaphragm is called an aneroid" width="720" loading="lazy" decoding="async">
-
-*Figure — A diaphragm used for measuring pressure. An evacuated sealed diaphragm is called an aneroid — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-11 (U.S. Government work, public domain).*
 
 
 ---
@@ -28,6 +29,11 @@ The meteorologist's working quantity is the **pressure gradient**: the pressure 
 ## Lesson 5.2 — Temperature: Scales, Lapse Rates and Heat Transfer
 
 **Temperature** measures the amount of heat — the degree of molecular activity — in a substance. Every substance has its own **specific heat**, so equal heat applied to equal volumes produces unequal heating: land, for example, becomes hotter than water under the same sun. The Earth is warmed by incoming solar radiation, called **insolation**, and loses heat by outgoing **terrestrial radiation**; the cooling of the night is terrestrial radiation continuing after the sun is gone.
+
+<img src="/figures/originals/comparison-of-fig5-31-bal1-5-2.jpg" alt="Comparison of temperature scales" width="720" loading="lazy" decoding="async">
+
+*Figure — Comparison of temperature scales — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-31 (U.S. Government work, public domain).*
+
 
 Two scales matter to the balloon pilot. On the **Fahrenheit** scale, water freezes at 32° and boils at 212° — a span of 180 degrees. On the **Celsius** scale the same points are 0° and 100°, and Celsius is now used almost exclusively in weather reports under ICAO convention. The handbook's field conversions are approximations: Fahrenheit to Celsius, subtract 30 and divide by two; Celsius to Fahrenheit, double and add 30.
 
@@ -42,10 +48,6 @@ Heat moves through the atmosphere three ways. **Radiation** transfers heat by el
 **On the ramp:** temperature is a materials and fuel fact as much as a flying fact. The same diurnal swing that builds the morning inversion is what drops propane vapor pressure overnight (Module 4), what the nomograph's ambient-temperature entry assumes you measured honestly, and what makes the first flight of the day the performance benchmark for the rest. Record the actual temperature at the launch site; the forecast's number belongs to a region, not to your field.
 
 **Key terms:** *Insolation* — incoming solar radiation that heats the Earth's surface. *Terrestrial radiation* — heat radiated outward by the Earth; the cause of nighttime cooling. *Lapse rate* — the decrease of temperature with increasing altitude. *Inversion* — an increase of temperature with altitude, often forming near the ground on clear, calm nights. *Advection* — the horizontal transport of heat by wind. *Adiabatic process* — temperature change in air caused by expansion or compression, with no heat added or removed.
-
-<img src="/figures/originals/comparison-of-fig5-31-bal1-5-2.jpg" alt="Comparison of temperature scales" width="720" loading="lazy" decoding="async">
-
-*Figure — Comparison of temperature scales — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-31 (U.S. Government work, public domain).*
 
 
 ---
@@ -77,20 +79,6 @@ A **cold front** is dense, stable cold air advancing like a snowplow: it stays c
 
 - **Before:** cirriform or towering cumulus, with cumulonimbus possible; showers and haze; wind from the south-southwest; high dew point and falling barometric pressure.
 - **During:** towering cumulus or cumulonimbus dominant; heavy showers, possibly lightning, thunder or hail; severe fronts can produce tornadoes. Visibility poor, winds variable and gusty, temperature and dew point dropping rapidly; pressure bottoms out.
-- **After:** clouds dissipate toward fair-weather cumulus, precipitation decreases, visibility becomes good, winds shift to the west-northwest, temperatures stay cooler and pressure rises.
-
-A **fast-moving cold front**, pushed by an intense pressure system, develops a steeper frontal surface because ground friction retards its base; its weather concentrates in a very narrow band along the leading edge, and a continuous line of thunderstorms — a **squall line** — may form along or ahead of it, a serious hazard. Behind it, skies clear rapidly, leaving gusty, turbulent winds and colder temperatures.
-
-A **warm front** is the trailing edge of retreating cold air: warm air advancing at typically **10 to 25 mph** slides up over the cooler air and gradually pushes it out. The warm air often carries high humidity; as it is lifted it cools, condensation follows, and the weather is broad and layered rather than violent. Before passage, cirriform or stratiform clouds and fog form along the boundary, with light to moderate precipitation — rain, sleet, snow or drizzle — and poor visibility; winds blow from the south-southeast and pressure falls steadily. During passage, stratiform clouds and drizzle prevail, visibility stays poor, and temperature rises steadily. Afterward, stratocumulus predominates, visibility improves though haze may linger, and winds settle from the south-southwest.
-
-A **stationary front** is a boundary neither advancing nor retreating at the surface. Air may still be lifted along it: stable saturated air gives stratiform cloud and intermittent drizzle (with icing and frozen precipitation if lifted above the freezing level), while conditionally unstable air builds cumuliform clouds and possibly thunderstorms. An **occluded front** forms when a fast-moving cold front catches a slow-moving warm front. In a **cold front occlusion**, the cold front's air is colder than the air ahead of the warm front, undercuts it, and forces the warm front aloft, producing a mixture of warm- and cold-front weather. In a **warm front occlusion**, the air ahead of the warm front is the colder air, so the cold front rides up and over it; if the air forced aloft is unstable, the weather is more severe, with embedded thunderstorms, rain and fog likely.
-
-Frontal passage — **FROPA** — brings precipitation, wind shifts, sharp temperature changes and other hazards to ballooning. Balloon pilots usually do not fly in the face of an approaching front; many hold a rule against flying within **18 to 24 hours before frontal passage**, particularly if the front has significant strength. Flight Service can often advise when a cold front will pass a given reporting station, which turns that rule into a plan.
-
-**On the ramp:** a front is a scheduling fact before it is a flying fact. The 18-to-24-hour no-fly habit around frontal passage means inspections, repairs and envelope work can be planned into the grounded window instead of competing with it — and the gusty, turbulent air behind a fast cold front is exactly the wrong environment for a test inflation. When the chart shows FROPA, the hangar gains a day; use it deliberately.
-
-**Key terms:** *Front* — the boundary between two air masses, named for the air mass that is advancing. *Cold front* — the leading edge of advancing cold air undercutting warmer air; typically moves at 25 to 30 mph. *Warm front* — the leading edge of advancing warm air overrunning colder air; typically moves at 10 to 25 mph. *Stationary front* — a front whose surface position is neither advancing nor retreating. *Occluded front* — a front formed when a fast-moving cold front overtakes a slow-moving warm front. *Squall line* — a continuous line of intense thunderstorms, sometimes forming ahead of a fast-moving cold front.
-
 
 <img src="/figures/originals/blade-regions-fig2-47-bal1-5-4.jpg" alt="Blade regions during autorotational descent" width="720" loading="lazy" decoding="async">
 
@@ -105,9 +93,25 @@ Frontal passage — **FROPA** — brings precipitation, wind shifts, sharp tempe
 <img src="/figures/originals/blanket-method-fig3-12-bal1-5-4.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
 
 *Figure — Laying out fabric during a blanket method re-covering job — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-12 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/thrust-reversal-fig3-48-bal1-5-4.jpg" alt="Exhaust gases blocked and diverted during thrust reversal" width="720" loading="lazy" decoding="async">
 
 *Figure — Exhaust gases blocked and diverted during thrust reversal — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-48 (U.S. Government work, public domain).*
+
+- **After:** clouds dissipate toward fair-weather cumulus, precipitation decreases, visibility becomes good, winds shift to the west-northwest, temperatures stay cooler and pressure rises.
+
+A **fast-moving cold front**, pushed by an intense pressure system, develops a steeper frontal surface because ground friction retards its base; its weather concentrates in a very narrow band along the leading edge, and a continuous line of thunderstorms — a **squall line** — may form along or ahead of it, a serious hazard. Behind it, skies clear rapidly, leaving gusty, turbulent winds and colder temperatures.
+
+A **warm front** is the trailing edge of retreating cold air: warm air advancing at typically **10 to 25 mph** slides up over the cooler air and gradually pushes it out. The warm air often carries high humidity; as it is lifted it cools, condensation follows, and the weather is broad and layered rather than violent. Before passage, cirriform or stratiform clouds and fog form along the boundary, with light to moderate precipitation — rain, sleet, snow or drizzle — and poor visibility; winds blow from the south-southeast and pressure falls steadily. During passage, stratiform clouds and drizzle prevail, visibility stays poor, and temperature rises steadily. Afterward, stratocumulus predominates, visibility improves though haze may linger, and winds settle from the south-southwest.
+
+A **stationary front** is a boundary neither advancing nor retreating at the surface. Air may still be lifted along it: stable saturated air gives stratiform cloud and intermittent drizzle (with icing and frozen precipitation if lifted above the freezing level), while conditionally unstable air builds cumuliform clouds and possibly thunderstorms. An **occluded front** forms when a fast-moving cold front catches a slow-moving warm front. In a **cold front occlusion**, the cold front's air is colder than the air ahead of the warm front, undercuts it, and forces the warm front aloft, producing a mixture of warm- and cold-front weather. In a **warm front occlusion**, the air ahead of the warm front is the colder air, so the cold front rides up and over it; if the air forced aloft is unstable, the weather is more severe, with embedded thunderstorms, rain and fog likely.
+
+Frontal passage — **FROPA** — brings precipitation, wind shifts, sharp temperature changes and other hazards to ballooning. Balloon pilots usually do not fly in the face of an approaching front; many hold a rule against flying within **18 to 24 hours before frontal passage**, particularly if the front has significant strength. Flight Service can often advise when a cold front will pass a given reporting station, which turns that rule into a plan.
+
+**On the ramp:** a front is a scheduling fact before it is a flying fact. The 18-to-24-hour no-fly habit around frontal passage means inspections, repairs and envelope work can be planned into the grounded window instead of competing with it — and the gusty, turbulent air behind a fast cold front is exactly the wrong environment for a test inflation. When the chart shows FROPA, the hangar gains a day; use it deliberately.
+
+**Key terms:** *Front* — the boundary between two air masses, named for the air mass that is advancing. *Cold front* — the leading edge of advancing cold air undercutting warmer air; typically moves at 25 to 30 mph. *Warm front* — the leading edge of advancing warm air overrunning colder air; typically moves at 10 to 25 mph. *Stationary front* — a front whose surface position is neither advancing nor retreating. *Occluded front* — a front formed when a fast-moving cold front overtakes a slow-moving warm front. *Squall line* — a continuous line of intense thunderstorms, sometimes forming ahead of a fast-moving cold front.
 
 
 ---

@@ -49,6 +49,11 @@ The basket itself belongs in this lesson: it is the structure that carries the i
 Flight also depends on **support equipment** that never leaves the ground — and some of it can hurt you:
 
 - **The inflation fan** — one of the **most dangerous pieces of equipment in ballooning**. Blades have shattered, thrown rocks at high velocity, and defeated inadequate guards. A spinning blade generates a significant **gyroscopic effect**: fans should **not be moved while running** — shut off, reposition, restart. Judge a fan by **CFM**, a function of blade design and performance, **not engine size**, and require a proper cowling, since a cage or grill alone is not sufficient. Do not store gasoline in the fan — fire hazard, and varnish clogs fuel passages. Maintain it lightly but regularly: check the oil periodically, change it once a year, and check hub bolts and grill screws for tightness.
+
+<img src="/figures/originals/inflation-fan-fig2-12-bal1-3-2.jpg" alt="Balloon inflation using a typical inflation fan" width="720" loading="lazy" decoding="async">
+
+*Figure — Balloon inflation using a typical inflation fan — the original figure from FAA-H-8083-11B, Balloon Flying Handbook, Figure 2-12 (U.S. Government work, public domain).*
+
 - **The transport/chase vehicle** — a van, a pickup, or either with a trailer. A low flatbed trailer makes the least lifting demands; an enclosed trailer used for storage should be a **light colour** to limit heat inside, which keeps tank pressure reasonable and stops gasoline fumes from the fan tank attacking the envelope fabric.
 - **The quick/safety release** — a restraint ("quick release" or "safety tie down") used to hold the balloon in breezy conditions during inflation. None is part of the aircraft certification process; their use is nevertheless recommended for launches, and they rate **with the inflation fan as one of the most hazardous items on the launch field**: early release under load or a breaking restraint can cause serious injury.
 - **Miscellaneous items** — two-way radios (GMRS and FM business band require FCC licensing; FRS does not; using cell phones for air–ground communication violates FCC rules); **igniters**, with at least two ignition sources on board — the best is the simple welding striker, and nearly all balloons have built-in piezo ignition; the pilot's own **fueling adapter**, kept clean and unworn; a compass; a small basket **fire extinguisher** (inspected at the annual if fitted — though for a propane-leak fire, closing a valve is usually the better use of the pilot's time); a first aid kit; a **drop line** with a quick-release provision; **helmets**; and **gloves** — light-coloured smooth leather, gauntlet style, never synthetics that melt or ventilated gloves that admit flame or gas, with a second rubberized pair for refueling. Recommended spares in the chase vehicle include maps, helium and pibals, quick pins, envelope fabric and patches, refueling adapters and extra igniters.
@@ -56,10 +61,6 @@ Flight also depends on **support equipment** that never leaves the ground — an
 **On the ramp:** treat support equipment as part of the aircraft system even when it is not part of the aircraft. The fan and the quick release are the two items the handbook singles out as most hazardous on the launch field, and both are ground equipment. Your inspection habit should cover them with the same seriousness as the envelope — guards, bolts, cables and condition — because the accident they cause will not care that they were "only" support equipment.
 
 **Key terms:** *Variometer* — the rate of climb indicator (vertical speed indicator). *Pyrometer* — the instrument that measures the air temperature inside the top of the envelope. *Instrument pod* — the package grouping altimeter, variometer and envelope temperature gauge. *Quick release* — a safety restraint used to hold the balloon during inflation in breezy or windy conditions. *Pibal* — a pilot balloon, used to check winds, tracked with a compass.
-
-<img src="/figures/originals/inflation-fan-fig2-12-bal1-3-2.jpg" alt="Balloon inflation using a typical inflation fan" width="720" loading="lazy" decoding="async">
-
-*Figure — Balloon inflation using a typical inflation fan — the original figure from FAA-H-8083-11B, Balloon Flying Handbook, Figure 2-12 (U.S. Government work, public domain).*
 
 
 ---

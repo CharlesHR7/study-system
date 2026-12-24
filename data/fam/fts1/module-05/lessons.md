@@ -24,17 +24,6 @@
 
 **A fuel tank is a confined space in the full sense.** It has limited openings for entry and exit, it is not designed for continuous occupancy, and it can contain an atmosphere that harms quickly: fuel vapour displacing oxygen, toxic components in the vapour, and residues on every surface. Confined-space discipline therefore governs entry — a permit or equivalent authorisation, defined roles, controlled entry and exit, and a rescue arrangement that exists before the first person goes in, not one invented during an emergency.
 
-**Roles are named, not assumed.** A typical entry team has the entrant or entrants doing the work, an attendant stationed outside who maintains communication and control of the entry, and a supervisor responsible for the permit conditions. The attendant never enters the tank — their job is to raise the alarm and operate the rescue arrangements from outside. Blurring roles "to get the job done faster" removes the person whose whole function is to survive and summon help.
-
-**Entry is through the plan, every time.** The entrant goes in with the specified equipment, through the designated access, after the atmosphere has been tested and the permit conditions met — and comes out when the permit says, when conditions change, when communication fails, or when the attendant orders it, without argument. Time inside is managed; symptoms such as dizziness, headache or unusual smell are exit signals, not things to work through. A second entry after a break is a new entry under the permit, not a continuation by habit.
-
-**Nobody enters to attempt a rescue bare-handed.** The recurring tragedy of confined spaces, across all industries, is the would-be rescuer becoming the second casualty. If an entrant collapses, the attendant raises the alarm and uses the planned rescue method — retrieval equipment, breathing apparatus teams as the plan provides. Entering after them without the proper equipment and training is prohibited by the plan precisely because the instinct to do it is so strong.
-
-**On the ramp:** Treat every entry as the permit describes: named roles, tested atmosphere, attendant outside, rescue ready. The day the team starts treating the permit as paperwork is the day the tank becomes dangerous again.
-
-**Key terms:** *Confined space* — a space with limited entry and exit, not designed for continuous occupancy, that may contain a hazardous atmosphere. *Entry permit* — the authorisation document recording conditions, roles and tests for a confined-space entry. *Attendant* — the person stationed outside the entry who monitors the entrant and controls the entry. *Retrieval system* — equipment allowing an entrant to be recovered from outside without another person entering.
-
-
 <img src="/figures/originals/capacitance-tank-fig14-71-fts1-5-2.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
 
 *Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
@@ -53,9 +42,22 @@
 <img src="/figures/originals/boeing-777-fig14-19-fts1-5-2.jpg" alt="Boeing 777 fuel tank locations and capacities" width="720" loading="lazy" decoding="async">
 
 *Figure — Boeing 777 fuel tank locations and capacities — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-19 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/rigid-removable-fig14-27-fts1-5-2.jpg" alt="A typical rigid removable aircraft fuel tank and its parts" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical rigid removable aircraft fuel tank and its parts — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-27 (U.S. Government work, public domain).*
+
+
+**Roles are named, not assumed.** A typical entry team has the entrant or entrants doing the work, an attendant stationed outside who maintains communication and control of the entry, and a supervisor responsible for the permit conditions. The attendant never enters the tank — their job is to raise the alarm and operate the rescue arrangements from outside. Blurring roles "to get the job done faster" removes the person whose whole function is to survive and summon help.
+
+**Entry is through the plan, every time.** The entrant goes in with the specified equipment, through the designated access, after the atmosphere has been tested and the permit conditions met — and comes out when the permit says, when conditions change, when communication fails, or when the attendant orders it, without argument. Time inside is managed; symptoms such as dizziness, headache or unusual smell are exit signals, not things to work through. A second entry after a break is a new entry under the permit, not a continuation by habit.
+
+**Nobody enters to attempt a rescue bare-handed.** The recurring tragedy of confined spaces, across all industries, is the would-be rescuer becoming the second casualty. If an entrant collapses, the attendant raises the alarm and uses the planned rescue method — retrieval equipment, breathing apparatus teams as the plan provides. Entering after them without the proper equipment and training is prohibited by the plan precisely because the instinct to do it is so strong.
+
+**On the ramp:** Treat every entry as the permit describes: named roles, tested atmosphere, attendant outside, rescue ready. The day the team starts treating the permit as paperwork is the day the tank becomes dangerous again.
+
+**Key terms:** *Confined space* — a space with limited entry and exit, not designed for continuous occupancy, that may contain a hazardous atmosphere. *Entry permit* — the authorisation document recording conditions, roles and tests for a confined-space entry. *Attendant* — the person stationed outside the entry who monitors the entrant and controls the entry. *Retrieval system* — equipment allowing an entrant to be recovered from outside without another person entering.
 
 
 ---

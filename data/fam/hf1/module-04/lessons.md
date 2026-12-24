@@ -58,15 +58,6 @@ A lack of resources can interfere with the ability to complete a task because of
 
 **Parts** are not the only resource, but they frequently become critical: AMTs can be proactive by checking suspected areas or tasks that may require parts at the **beginning** of the inspection. When a part is needed urgently, the **AOG** system answers: AOG (aircraft on ground) indicates a problem serious enough to prevent an aircraft from flying, and also describes the critical shipments of parts or materials for aircraft out of service. The escalation runs through an internal AOG desk, then the manufacturer's AOG desk, then competitors' AOG desks; all major carriers have an AOG desk manned **24 hours a day, 7 days a week** by personnel trained in purchasing, hazardous-materials shipping and parts processes.
 
-Having the **correct tools** means not having to improvise. The chapter's example: an aircraft was weighed without the proper electronic load cells between jack and aircraft; it slipped off a load cell and the jack point creased the spar. **The cost of improvising can be very steep.** The right tools must be used at all times; if they are broken, out of calibration, or missing, they need to be repaired, calibrated, or found as soon as possible. **Technical documentation** is another critical resource: when manuals or diagrams are unavailable, personnel should ask a supervisor or speak with a technical representative or the manufacturer's publications department rather than ignoring the problem — manuals are in a constant state of revision. And the **flight crew** is also a resource: crews can provide valuable information about a defective part or problem, and the chapter prints a list of questions technicians can ask them (Fig. 14-26 — when and where the event occurred, prior indications, surges or flickers, noises, vibrations, trim behaviour, smoke or fumes, loss of amperage or voltage, and more).
-
-The poster's mitigations (Fig. 14-25): maintain a sufficient supply of parts and order anticipated parts before they are required · never replace a part with one that is not compatible for the sake of getting the job done · preserve all equipment through proper maintenance. The figure's framing states the hard rule: when resources are lacking, a decision should be made to **cease maintenance until the proper parts are available**.
-
-**On the ramp:** "we don't have it" is information, not an instruction to improvise. The chapter's sequence is escalate, substitute only with compatible approved parts, or stop — in that order, and stopping is a legitimate outcome, not a failure of effort.
-
-**Key terms:** *AOG* — aircraft on ground: a problem serious enough to prevent flight; also the critical parts shipments that answer it. *AOG desk escalation* — internal desk → manufacturer's desk → competitors' desks, manned 24/7 at major carriers. *Improvisation cost* — the chapter's rule: working without the correct tools or parts can cost far more than the delay it tries to save.
-
-
 <img src="/figures/originals/micrometer-parts-fig11-36-hf1-4-4.jpg" alt="Outside micrometer parts" width="720" loading="lazy" decoding="async">
 
 *Figure — Outside micrometer parts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 11-36 (U.S. Government work, public domain).*
@@ -85,9 +76,20 @@ The poster's mitigations (Fig. 14-25): maintain a sufficient supply of parts and
 <img src="/figures/originals/impulse-coupling-fig4-33-hf1-4-4.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
 
 *Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/basic-parts-fig1-4-hf1-4-4.jpg" alt="Basic parts of a reciprocating engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Basic parts of a reciprocating engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-4 (U.S. Government work, public domain).*
+
+
+Having the **correct tools** means not having to improvise. The chapter's example: an aircraft was weighed without the proper electronic load cells between jack and aircraft; it slipped off a load cell and the jack point creased the spar. **The cost of improvising can be very steep.** The right tools must be used at all times; if they are broken, out of calibration, or missing, they need to be repaired, calibrated, or found as soon as possible. **Technical documentation** is another critical resource: when manuals or diagrams are unavailable, personnel should ask a supervisor or speak with a technical representative or the manufacturer's publications department rather than ignoring the problem — manuals are in a constant state of revision. And the **flight crew** is also a resource: crews can provide valuable information about a defective part or problem, and the chapter prints a list of questions technicians can ask them (Fig. 14-26 — when and where the event occurred, prior indications, surges or flickers, noises, vibrations, trim behaviour, smoke or fumes, loss of amperage or voltage, and more).
+
+The poster's mitigations (Fig. 14-25): maintain a sufficient supply of parts and order anticipated parts before they are required · never replace a part with one that is not compatible for the sake of getting the job done · preserve all equipment through proper maintenance. The figure's framing states the hard rule: when resources are lacking, a decision should be made to **cease maintenance until the proper parts are available**.
+
+**On the ramp:** "we don't have it" is information, not an instruction to improvise. The chapter's sequence is escalate, substitute only with compatible approved parts, or stop — in that order, and stopping is a legitimate outcome, not a failure of effort.
+
+**Key terms:** *AOG* — aircraft on ground: a problem serious enough to prevent flight; also the critical parts shipments that answer it. *AOG desk escalation* — internal desk → manufacturer's desk → competitors' desks, manned 24/7 at major carriers. *Improvisation cost* — the chapter's rule: working without the correct tools or parts can cost far more than the delay it tries to save.
 
 
 ---

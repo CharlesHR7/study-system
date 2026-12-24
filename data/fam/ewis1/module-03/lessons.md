@@ -40,6 +40,11 @@
 
 **The catalogue of a good look.** A competent EWIS inspection finds, in rough order of frequency: chafing at contact points; clamps missing, broken, loose or cutting into the bundle; contamination — fluid, dust, debris, metal shavings; insulation cracking, especially on aged runs and at bends; heat discoloration and stiffness; corrosion at terminations and bonding points; connectors with damaged seals, recessed or bent contacts, loose backshells; sleeving and protection displaced or perished; and wiring repairs from the past that no longer meet the standard.
 
+<img src="/figures/originals/fretting-corrosion-fig8-17-ewis1-3-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
 **Intermittent faults leave physical evidence.** The wiring behind an intermittent defect often shows its story: a fretted terminal, a strand bundle thinned at a crimp, a shield termination corroded, a wire bent sharply where it enters a backshell. When a fault report sends you to a zone, inspect for the mechanism, not only for a broken wire. A circuit that tests good on the ground has told you the fault is conditional — temperature, vibration, moisture, load — and your eyes must find what the meter cannot provoke.
 
 **Judge against the standard, not against yesterday.** A finding is a condition measured against approved criteria: the SWPM's limits for insulation damage, strand breakage, corrosion, clamp condition and the rest. "It flew in like that" and "the other aircraft look the same" are not criteria. Where the data gives a limit, use it; where it gives a repair, do that repair; where it is silent, escalate rather than invent.
@@ -49,10 +54,6 @@
 **On the ramp:** Slow down at the predictable places: every contact point, every clamp, every connector back, every low point, every place a previous repair lives. Findings cluster where physics concentrates them; a good look spends its time there.
 
 **Key terms:** *Finding* — an observed condition, documented during inspection, that differs from the expected condition and requires a decision. *Fretting* — small-amplitude rubbing wear at a contact or termination. *Intermittent fault* — a defect that appears only under certain conditions of temperature, vibration, moisture or load. *Limit* — the approved criterion that separates acceptable condition from required action.
-
-<img src="/figures/originals/fretting-corrosion-fig8-17-ewis1-3-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
 
 
 ---

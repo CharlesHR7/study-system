@@ -8,6 +8,16 @@
 
 **Two jobs, four fluids.** Every winter fluid does one or both of two jobs: de-icing — removing contamination already on the surface — and anti-icing — protecting the clean surface against contamination returning before takeoff. The four SAE types divide the work by chemistry and thickness. Choosing a fluid is choosing how much of each job the departure needs, at this temperature, in this precipitation, with this much taxi time ahead.
 
+<img src="/figures/originals/no-direct-fig15-39-wops1-3-1.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
+
+*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/probes-thermal-fig15-14-wops1-3-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
+
 **Type I is the cleaner.** Type I fluid is a thin, low-viscosity fluid, usually applied hot. Heated and sprayed with pressure, it melts and flushes contamination off the surface — the classic de-icing tool. Its weakness is endurance: the thin film it leaves offers only a short anti-icing protection, measured in minutes in active precipitation. Type I alone suits a quick removal with an immediate departure, or the first step of a two-step treatment.
 
 **Types II and IV are the protectors.** Type II and Type IV fluids are thickened: they cling to the surface as a protective blanket that absorbs falling precipitation and delays ice formation — the anti-icing job. Type IV, with its longer endurance, is the standard protector for longer taxi and queue times in heavier weather; Type II sits between. Their film is designed to shear off cleanly as the aircraft accelerates for takeoff, which is why each type carries a minimum rotation speed applicability — the film must be gone, or nearly, when the wing starts to fly.
@@ -17,14 +27,6 @@
 **On the ramp:** Before any treatment, say the sentence in full: fluid type, concentration, and why this departure needs it. If the 'why' is 'it's what we always use', stop — the tables, not habit, choose the fluid.
 
 **Key terms:** *De-icing* — removing contamination already adhering to a surface; *Anti-icing* — protecting a clean surface against contamination returning; *Thickened fluid* — fluid formulated to cling as a protective film on the surface; *Shear off* — the fluid film flowing off the wing under takeoff airflow.
-
-
-<img src="/figures/originals/no-direct-fig15-39-wops1-3-1.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
-
-*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-<img src="/figures/originals/probes-thermal-fig15-14-wops1-3-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
-
-*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 
 
 ---

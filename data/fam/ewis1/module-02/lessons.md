@@ -8,6 +8,13 @@
 
 **The most common mechanical failure.** Chafing is the wearing of insulation by repeated rubbing against structure, a clamp, another bundle or a line. Aircraft vibrate continuously, so any contact point is a slow saw. The wear begins as a polished flat on the jacket, progresses through the insulation, and ends with conductor exposed to its neighbour or to structure — at which point the circuit can short, arc, or take a system down without warning.
 
+Chafing leaves a signature at the contact point: fretting corrosion, the dark oxide debris that repeated small-amplitude rubbing grinds out of the surfaces.
+
+<img src="/figures/originals/fretting-corrosion-fig8-17-ewis1-2-1.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
 **Where chafe hides.** Look where bundles pass structure edges, cross lines, enter clamps, turn corners and penetrate bulkheads. Look where a bundle rests on something because a clamp failed or was never refitted. Look at the back of connectors, where unsupported wires flex at the backshell. Chafe damage concentrates at contact points, and contact points are predictable — which is why a systematic look finds chafe before it finds you.
 
 **Vibration multiplies everything.** Vibration does not only rub insulation. It works loose clamps, frets terminals, fatigues strands at crimps and drives contamination deeper into bundles. A zone with a known vibration source — an engine, an APU, a pump, a fan — ages its wiring faster than a quiet zone, and its inspection findings should be read with that multiplier in mind.
@@ -17,10 +24,6 @@
 **On the ramp:** Run your gloved hand gently along a bundle and feel for the flat spot, the sharp edge beneath, the clamp that no longer grips. Chafe announces itself to touch before it always shows to the eye.
 
 **Key terms:** *Chafing* — wear of insulation by repeated rubbing against another surface. *Fretting* — small-amplitude rubbing wear at a contact or termination. *Contact point* — any place a bundle touches structure, lines or other wiring. *Edge protection* — material fitted to a structural edge to prevent it cutting into wiring.
-
-<img src="/figures/originals/fretting-corrosion-fig8-17-ewis1-2-1.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
 
 
 ---
@@ -45,17 +48,6 @@
 
 **Corrosion attacks the metal, quietly.** Conductors, terminals, connector contacts, shield terminations and bonding paths are metals in an environment of moisture, salt, fluids and dissimilar-metal contact. Corrosion raises resistance at joints, weakens strands and crimps, degrades shield and bonding continuity, and produces the classic intermittent fault: a circuit that works until temperature, vibration or load changes the resistance at one corroded point.
 
-**Where it starts.** Corrosion starts where moisture sits: low points in runs, unsealed connector backs, under clamps and sleeving that trap water, in bilges and below galleys and lavatories, and at any place two dissimilar metals meet with an electrolyte between them. Green or white deposits, dull or blackened metal, pitting and powdery residue at a termination are its visible signatures.
-
-**Bonding and grounding suffer first.** The paths nobody thinks of as circuits — bonding jumpers, shield grounds, static dischargers' connections — corrode without announcing themselves, because nothing monitors them in normal operation. Their failure appears later as interference, lightning damage beyond expectation, or a fault that cannot be isolated. Inspection of EWIS includes these paths deliberately, not as an afterthought.
-
-**Prevention is sealing and drainage.** Corrosion control on wiring is mostly moisture control: connectors sealed, backshells tight, drip loops shedding water away from terminations, drains open, protective finishes intact. When corrosion is found, the approved data decides between cleaning and treatment, and replacement of the affected contact, terminal or wire section — corrosion that has eaten into strands or contact plating is not cleaned back to health.
-
-**On the ramp:** Any termination you open in a wet zone gets a corrosion look before it gets reconnected: contact faces, the back of the insert, the shield termination and the first centimetres of wire under the sleeving, where moisture hides longest.
-
-**Key terms:** *Corrosion* — chemical or electrochemical attack on metal, degrading conductivity and strength. *Dissimilar-metal (galvanic) corrosion* — accelerated attack where different metals meet in the presence of moisture. *Bonding* — the deliberate electrical connection of parts to keep them at the same potential. *Pitting* — localised corrosion producing small deep holes in a metal surface.
-
-
 <img src="/figures/originals/pitting-corrosion-fig6-5-ewis1-2-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
@@ -74,9 +66,22 @@
 <img src="/figures/originals/galvanic-corrosion-fig6-11-ewis1-2-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/galvanic-corrosion-fig8-18-ewis1-2-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+
+**Where it starts.** Corrosion starts where moisture sits: low points in runs, unsealed connector backs, under clamps and sleeving that trap water, in bilges and below galleys and lavatories, and at any place two dissimilar metals meet with an electrolyte between them. Green or white deposits, dull or blackened metal, pitting and powdery residue at a termination are its visible signatures.
+
+**Bonding and grounding suffer first.** The paths nobody thinks of as circuits — bonding jumpers, shield grounds, static dischargers' connections — corrode without announcing themselves, because nothing monitors them in normal operation. Their failure appears later as interference, lightning damage beyond expectation, or a fault that cannot be isolated. Inspection of EWIS includes these paths deliberately, not as an afterthought.
+
+**Prevention is sealing and drainage.** Corrosion control on wiring is mostly moisture control: connectors sealed, backshells tight, drip loops shedding water away from terminations, drains open, protective finishes intact. When corrosion is found, the approved data decides between cleaning and treatment, and replacement of the affected contact, terminal or wire section — corrosion that has eaten into strands or contact plating is not cleaned back to health.
+
+**On the ramp:** Any termination you open in a wet zone gets a corrosion look before it gets reconnected: contact faces, the back of the insert, the shield termination and the first centimetres of wire under the sleeving, where moisture hides longest.
+
+**Key terms:** *Corrosion* — chemical or electrochemical attack on metal, degrading conductivity and strength. *Dissimilar-metal (galvanic) corrosion* — accelerated attack where different metals meet in the presence of moisture. *Bonding* — the deliberate electrical connection of parts to keep them at the same potential. *Pitting* — localised corrosion producing small deep holes in a metal surface.
 
 
 ---

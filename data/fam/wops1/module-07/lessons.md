@@ -68,10 +68,6 @@
 
 **Licence bridge:** this capstone changes nothing about the course's standing: winter ground operations are not a standalone subject of the TC AME written examinations, and Winter Operations One claims no exam credit. What the January departure rehearses is the maintenance side of the operator's approved ground icing programme — clean aircraft, honest clocks, closed loops, fit people — worked with the holdover guidelines that programme adopts. That is where winter competence is actually examined: on the ramp, on the next departure, by the weather itself.
 
-<img src="/figures/originals/analog-autopilot-fig10-111-wops1-7-4.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
-
-*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
-
 
 ---
 

@@ -30,13 +30,14 @@
 
 **Fail-safe thinking ties it together.** The standard is not "nothing will ever fail." It is "no single failure, and no foreseeable combination the analysis covers, creates an ignition source in a flammable tank." Maintenance preserves that argument by keeping the aircraft in the analysed configuration. Every unauthorised change — a different pump, a moved wire, a removed shield — steps outside the analysis, into conditions nobody has shown to be safe.
 
-**On the ramp:** You are the custodian of an analysis you will never read in full. Keep the configuration the analysis assumed, and the conclusion — no ignition source — remains true. Change the configuration, and nobody knows what is true.
-
-**Key terms:** *Energy limitation* — designing electrical systems so fault energy stays below ignition thresholds. *Fail-safe* — a design property by which a failure does not create an unsafe condition. *Single failure* — one fault, which alone must not be able to create an ignition source in the tank. *Certification basis* — the set of rules and analyses against which a design was approved.
-
 <img src="/figures/originals/fail-safe-fig1-30-fts1-3-2.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
 
 *Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
+**On the ramp:** You are the custodian of an analysis you will never read in full. Keep the configuration the analysis assumed, and the conclusion — no ignition source — remains true. Change the configuration, and nobody knows what is true.
+
+**Key terms:** *Energy limitation* — designing electrical systems so fault energy stays below ignition thresholds. *Fail-safe* — a design property by which a failure does not create an unsafe condition. *Single failure* — one fault, which alone must not be able to create an ignition source in the tank. *Certification basis* — the set of rules and analyses against which a design was approved.
 
 
 ---
@@ -77,6 +78,11 @@
 
 **Bonding is designed, not improvised.** The aircraft's bonding system is an engineered network: structure, components, pipes and equipment connected so that electrical charges, fault currents and lightning currents flow along intended paths without sparking, overheating or side-tracking through places they could ignite vapour. Around fuel systems, bonding jumpers bridge joints in pipework, connect components to structure, and ensure that a current never has to jump a gap inside a tank zone.
 
+<img src="/figures/originals/bonding-jumpers-fig9-145-fts1-3-5.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
 **Every joint is a decision.** Fuel pipes are metal sections joined by couplings; each coupling interrupts the electrical path unless a bonding provision bridges it. Components are mounted on structure that may be painted or sealed — both of which insulate. The design answers with bonding leads, conductive mounts and specified surface preparation, and the maintenance data specifies resistance values and how they are measured. A bonding check is therefore a measurement against a number, not a tug on a wire.
 
 **Corrosion and careless work are the enemies.** Bonding paths degrade quietly: corrosion under a lug, a lead left disconnected after a component change, a replacement pipe fitted without its jumper, paint applied over a bonding surface during a tidy-up. None of these announces itself in normal operation. They are found by the bonding inspections and resistance checks in the programme — and by mechanics who, whenever they disturb a joint in a fuel system, restore and verify its bonding as part of the same job.
@@ -88,10 +94,6 @@
 **Key terms:** *Bonding jumper* — a conductive lead bridging a joint to maintain the electrical path. *Bonding resistance* — the measured electrical resistance of a bonding path, checked against a specified limit. *Electrical path* — the intended route for charge or current through structure and bonding connections. *Surface preparation* — cleaning and treatment of a contact area so a bonding connection actually conducts.
 
 **Licence bridge:** The design defences in this module are not a standalone subject of the TC AME written examinations, and this course claims none. Their regulated home is twofold: the certification rule the course has already named, 14 CFR 25.981, on the design side, and the recurrent fuel tank safety and CDCCL training of approved maintenance organisations on the maintenance side. That training exists because these defences only protect the aircraft while maintenance keeps them exactly as designed — which is your part of the design case.
-
-<img src="/figures/originals/bonding-jumpers-fig9-145-fts1-3-5.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
-
-*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 
 
 ---

@@ -8,6 +8,16 @@
 
 **PEAR** is the chapter's unified model — a memory jogger used for more than a decade to prompt recall of the four considerations of a human-factors program: **P**eople who do the job · **E**nvironment in which they work · **A**ctions they perform · **R**esources necessary to complete the job. This lesson and the next three take the letters in order.
 
+<img src="/figures/originals/pear-people-fig14-12-hf1-2-1.jpg" alt="People who do the job" width="720" loading="lazy" decoding="async">
+
+*Figure — People who do the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pear-environment-fig14-13-hf1-2-1.jpg" alt="Environment in which they work" width="720" loading="lazy" decoding="async">
+
+*Figure — Environment in which they work — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-13 (U.S. Government work, public domain).*
+
+
 A human-factors program focuses first on the people who perform the work, and addresses four families of factors (Fig. 14-12):
 
 - **Physical** — physical size, sex, age, strength and sensory limitations.
@@ -22,14 +32,6 @@ Teamwork and communication are also "People" issues: safe and efficient companie
 **On the ramp:** matching person to task is also a peer skill. If you can see a colleague is the wrong size, strength or state for the task in front of them, saying so early — and swapping — is the People element working at floor level.
 
 **Key terms:** *PEAR* — People · Environment · Actions · Resources, the chapter's model of a human-factors program. *People factors* — physical, physiological, psychological and psychosocial. *Matching* — assigning tasks to the person's actual characteristics (size, strength, age, eyesight), not to an identical standard.
-
-
-<img src="/figures/originals/pear-environment-fig14-13-hf1-2-1.jpg" alt="Environment in which they work" width="720" loading="lazy" decoding="async">
-
-*Figure — Environment in which they work — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-13 (U.S. Government work, public domain).*
-<img src="/figures/originals/pear-people-fig14-12-hf1-2-1.jpg" alt="People who do the job" width="720" loading="lazy" decoding="async">
-
-*Figure — People who do the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-12 (U.S. Government work, public domain).*
 
 
 ---
@@ -52,6 +54,11 @@ The chapter defines that culture precisely: a **safe culture** is one where ther
 
 Successful programs carefully analyse **all the actions** people must perform to complete a job efficiently and safely (Fig. 14-14): the steps to perform a task, the sequence of activity, the number of people involved, information control requirements, knowledge and skill requirements, altitude, certification and inspection requirements.
 
+<img src="/figures/originals/pear-actions-fig14-14-hf1-2-3.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
+
+*Figure — Actions they perform — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-14 (U.S. Government work, public domain).*
+
+
 The standard human-factors approach is the **job task analysis (JTA)**: it identifies the **knowledge, skills and attitudes** necessary to perform each task in a given job. The JTA helps identify what instructions, tools and other resources are necessary; adherence to it helps ensure each worker is properly trained and each workplace has the necessary equipment. Its weight in the system is larger than it looks: many regulatory authorities require that the JTA serve as the basis for the company's **general maintenance manual and training plan**. The analysis of actions is, literally, where manuals and training come from.
 
 Many human-factors challenges with job cards and technical documentation fall under this element: clearly understandable documentation ensures instructions and checklists are **correct and usable**. Read that as a two-part standard. *Correct* is the engineering question — does the card describe the approved procedure? *Usable* is the human-factors question — can a competent technician, at 03:00, in the rain, actually follow it as written? A card can pass the first test and fail the second, and when it does, the failure belongs to Actions — to the design of the work — not to the technician who improvised around it. That is SHEL's Software interface (Lesson 1.4) wearing its PEAR clothes.
@@ -59,10 +66,6 @@ Many human-factors challenges with job cards and technical documentation fall un
 **On the ramp:** when a card cannot be followed as written, that is a finding, not an inconvenience. Report unusable documentation through your company's system with the same seriousness as a defective part — the next technician's improvisation is being designed right now, by that card.
 
 **Key terms:** *Actions* — the steps, sequence, staffing, information control, knowledge/skill requirements, certification and inspection requirements of a job. *Job task analysis (JTA)* — the analysis that identifies the knowledge, skills and attitudes each task requires; the basis of the general maintenance manual and training plan. *Correct and usable* — the chapter's two-part standard for instructions and checklists.
-
-<img src="/figures/originals/pear-actions-fig14-14-hf1-2-3.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
-
-*Figure — Actions they perform — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-14 (U.S. Government work, public domain).*
 
 
 ---
@@ -73,15 +76,16 @@ It is sometimes difficult to separate resources from the other PEAR elements —
 
 The chapter's definition is deliberately wide: a resource is **anything a technician (or anyone else) needs to get the job done** — protective clothing is a resource; a mobile phone can be a resource; rivets can be resources. What matters in this element of the program is not the inventory; it is the discipline of **identifying the need for additional resources** — early, explicitly, and before the lack becomes an improvisation.
 
+<img src="/figures/originals/pear-resources-fig14-15-hf1-2-4.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
+
+*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
+
+
 That failure mode has its own Dirty Dozen entry (Lack of Resources, Lesson 4.4), where you will meet the AOG system and the cost of improvising. Here, at program level, hold the planner's version: every task plan that does not name its resources has silently assumed them, and a silent assumption about parts, people or time is a latent error (Lesson 1.3) with a schedule attached.
 
 **On the ramp:** the cheapest moment to discover a missing resource is at the beginning of the job, not at the step that needs it. Walk the card once for resources alone — parts, tools, data, people, time — before the first fastener turns.
 
 **Key terms:** *Resources* — anything a technician needs to get the job done. *Tangible resources* — lifts, tools, test equipment, computers, manuals, materials, people. *Intangible resources* — staffing numbers and qualifications, time allocated, level of communication. *Identifying the need* — the element's core discipline: name additional resources early, before the lack becomes an improvisation.
-
-<img src="/figures/originals/pear-resources-fig14-15-hf1-2-4.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
-
-*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
 
 
 ---

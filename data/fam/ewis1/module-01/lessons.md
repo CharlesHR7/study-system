@@ -60,15 +60,16 @@
 
 **Coaxial cable is a measured component.** Coax carries radio-frequency signals in a geometry that must stay constant: crushing, kinking or bending it too sharply changes its impedance and degrades the signal, sometimes intermittently and at temperature extremes. Coax connectors are precision parts, assembled with specified tools and dimensions. A coax run is never clamped like a power bundle or pulled tight around a corner.
 
+<img src="/figures/originals/coaxial-cable-fig11-94-ewis1-1-4.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+
+*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
+
 **Handle the special cables specially.** Shielded and data cables look like ordinary wire and fail like special components. Support them at the specified spacing, respect their bend radius, keep their shields intact through every repair, and never substitute an unshielded wire for a shielded one because "the signal still works on the ground" — interference problems are chosen in flight conditions, not on the bench.
 
 **On the ramp:** If the cable has a shield, a twist or a coax connector, slow down. Its invisible properties — impedance, noise rejection, shield continuity — are the component, and they are destroyed by handling that ordinary wire would survive.
 
 **Key terms:** *Shield* — a conductive braid or foil around a conductor or bundle, grounded by design to control interference. *Twisted pair* — two wires twisted together so interference cancels and the signal remains. *Coaxial cable* — a cable whose conductor geometry sets a controlled impedance for radio-frequency signals. *Pigtail* — a short length of conductor used to terminate a shield to its ground point.
-
-<img src="/figures/originals/coaxial-cable-fig11-94-ewis1-1-4.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
-
-*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
 
 
 ---

@@ -8,6 +8,21 @@
 
 The **National Airspace System (NAS)** is the whole network: facilities, equipment, services, airports, charts, rules, procedures, information, people and material. The United States adopted the primary elements of the **International Civil Aviation Organization (ICAO)** classification system. Airspace falls into two categories, **regulatory** and **non-regulatory**, and four types: **uncontrolled**, **controlled**, **special use** and **other airspace**. The handbook presents the classes in reverse order, least complicated first; almost all sport balloon operations take place in **Class E or Class G**. Controlled airspace is airspace of defined dimensions within which ATC service is provided per the classification: Classes E, D, C, B and A.
 
+<img src="/figures/originals/third-class-fig5-9-bal1-7-1.jpg" alt="Third class lever" width="720" loading="lazy" decoding="async">
+
+*Figure — Third class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/second-class-fig5-8-bal1-7-1.jpg" alt="Second class lever" width="720" loading="lazy" decoding="async">
+
+*Figure — Second class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/first-class-fig5-7-bal1-7-1.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
+
+*Figure — First class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-7 (U.S. Government work, public domain).*
+
+
 **Class G** is the uncontrolled remainder: airspace not designated A, B, C, D or E, extending from the surface to the base of the overlying Class E. ATC does not control traffic in it, but VFR minimums still apply. Most balloon operations are conducted in Class G, with **no communications requirements**. At or below 1,200 feet AGL: **clear of clouds**, **1 statute mile** visibility. Above 1,200 feet AGL but below 10,000 feet MSL, visibility stays at 1 statute mile and cloud clearance becomes **1,000 feet above, 500 feet below, 2,000 feet horizontally** — the mnemonic **"C152"**: clouds 1,000, 500, 2,000. How high Class G reaches varies: in the east, Class E usually begins at 700 or 1,200 feet AGL; in the west, much Class G extends to 14,500 feet MSL. The sectional chart is the authority in an unfamiliar area.
 
 **Class E** is the controlled airspace that is not A, B, C or D. It extends upward from the surface or a designated altitude to the overlying or adjacent controlled airspace, including the federal airways and transition airspace beginning at **700 or 1,200 feet AGL**. Unless designated lower, Class E begins at **14,500 feet MSL**, up to but not including 18,000 feet MSL, and resumes above FL 600. No specific communications requirements apply, though establishing them near instrument approach areas is prudent. Below 10,000 feet MSL: **3 statute miles** visibility, C152 clearances; at or above it, **5 statute miles** and 1,000 above, 1,000 below, 1 statute mile horizontal.
@@ -21,19 +36,6 @@ The **National Airspace System (NAS)** is the whole network: facilities, equipme
 **On the ramp:** airspace is a ground decision before it is an airborne one. The launch site you choose, and the field you plan to recover from, sit under a specific stack of classes, and the drift direction decides which of them the balloon will meet. The person preparing the flight — reading the sectional, noting where the Class E floor drops to 700 feet, where the Class D ring begins, which way the Class B shelf lies — is doing airspace work with both feet on the ground. Build that check into the site survey and the rigging routine, not into the pilot's first radio call.
 
 **Key terms:** *Controlled airspace* — airspace of defined dimensions (Classes A, B, C, D and E) within which ATC service is provided according to the classification. *Class G airspace* — uncontrolled airspace not designated A, B, C, D or E, extending from the surface to the base of the overlying Class E. *C152* — the mnemonic for the standard VFR cloud clearances: 1,000 feet above, 500 feet below, 2,000 feet horizontal. *Encoding transponder* — the equipment, required with two-way radio for Class C entry, that reports the aircraft to ATC radar. *Class A airspace* — the airspace from 18,000 feet MSL to FL 600, where operations are conducted under IFR unless otherwise authorised.
-
-
-<img src="/figures/originals/third-class-fig5-9-bal1-7-1.jpg" alt="Third class lever" width="720" loading="lazy" decoding="async">
-
-*Figure — Third class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-9 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/second-class-fig5-8-bal1-7-1.jpg" alt="Second class lever" width="720" loading="lazy" decoding="async">
-
-*Figure — Second class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-8 (U.S. Government work, public domain).*
-<img src="/figures/originals/first-class-fig5-7-bal1-7-1.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
-
-*Figure — First class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-7 (U.S. Government work, public domain).*
 
 
 ---

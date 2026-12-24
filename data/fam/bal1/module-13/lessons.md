@@ -81,31 +81,38 @@ Left alone, the gas balloon seeks its **equilibrium altitude** and flies level �
 
 **Landing** is the most critical phase of the flight — tired pilots, unfamiliar country, perhaps fading light. The decision is made jointly, and the approach begins with ballast in hand to abort at least once: about **50 pounds** may suffice for a 1,000 m³ balloon in easy conditions under a shallow descent; **250 pounds or more** may be advisable in adverse conditions. Equipment is stowed, helmets donned, working ballast brought inside the basket, and the **trail rope** rigged: deployed at a height about equal to its own length — usually about 150 feet — it slows the descent (from roughly 340 fpm at 150 feet to zero at contact), orients the basket with its attachment on the upwind side, and bleeds horizontal speed through ground friction; as retrievable ballast, it is deployed only when landing is certain. Unlike hot air practice, the **rip-out landing is the norm** in gas: at about five feet the deflation port line — usually red — is pulled to dump a large quantity of gas at once and end the flight. After touchdown: exit once the balloon is no longer buoyant, see to any medical concerns, find the landowner, and inventory the gondola for anything bounced out. When the chase arrives, **pack-up proceeds in reverse of assembly**.
 
+<img src="/figures/originals/servicing-shock-fig13-25-bal1-13-4.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/spoilers-deployed-fig1-68-bal1-13-4.jpg" alt="Spoilers deployed upon landing on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Spoilers deployed upon landing on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-68 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/determining-cg-fig3-9-bal1-13-4.jpg" alt="Determining the CG with datum forward of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum forward of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/determining-cg-fig3-11-bal1-13-4.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public
+
+
+<img src="/figures/originals/landing-gear-fig8-20-bal1-13-4.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
+
+*Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
+
+
 **On the ramp:** pack-up in reverse of assembly is also an inspection opportunity no checklist should waste: the envelope, net or tapes, cabling and valve have just survived a flight and a rip-out landing, and the hands packing them are the first to feel the chafe, the tear or the stiff valve line. Log what the pack-up finds, every time — the next flight's planning starts from that record.
 
 **Key terms:** *Airborne heater limitation* — the certificate limitation restricting a balloon pilot to balloons with an airborne heater (hot air), removed by the prescribed gas balloon experience and an instructor's logbook endorsement. *Launch master* — the experienced gas balloonist who directs the weigh-off and gives the final "Hands off!" release command. *Equilibrium altitude* — the altitude at which a gas balloon naturally settles and flies level without pilot intervention. *Rip-out landing* — the normal gas balloon landing, in which the deflation port is opened close to the ground to release a large quantity of gas and end the flight at once. *Weigh-off* — the launch procedure of removing inflation ballast until neutral buoyancy, then adjusting ballast to set the desired ascent rate.
 
 **Licence bridge:** this module, and with it the course, closes where it began — with the whole handbook read as professional depth behind the Canadian Balloon licence. The BREGS written examination tests the Transport Canada study and reference guide syllabus, and nothing in this course promises a different coverage; the FAA regulations quoted in this lesson are the handbook's own framework, presented so the candidate understands the practice they describe, not as a substitute for the Canadian regulatory texts that govern flying in Canada. What the course has built, module by module, is the AME's and the licence holder's complete picture: how the balloon is built, serviced, inspected, flown and judged. Hold that depth, sit the TC examination on its own syllabus, and the licence rests on understanding rather than on cramming — which is the only foundation that survives contact with a real balloon, a real wind and a real landing field.
 
-<img src="/figures/originals/servicing-shock-fig13-25-bal1-13-4.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
 
-*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/spoilers-deployed-fig1-68-bal1-13-4.jpg" alt="Spoilers deployed upon landing on a transport category aircraft" width="720" loading="lazy" decoding="async">
-
-*Figure — Spoilers deployed upon landing on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-68 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/determining-cg-fig3-9-bal1-13-4.jpg" alt="Determining the CG with datum forward of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
-
-*Figure — Determining the CG with datum forward of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-9 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/determining-cg-fig3-11-bal1-13-4.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
-
-*Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public
-
-<img src="/figures/originals/landing-gear-fig8-20-bal1-13-4.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
-
-*Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
  domain).*
 
 

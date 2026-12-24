@@ -26,15 +26,6 @@
 
 **Valves guard the system's intentions.** Shutoff, check, refuel and vent valves each enforce a one-way or on-off intention somewhere in the system. A check valve passing backwards, a shutoff valve not fully closing, a refuel valve leaking through: each defeats a boundary the fuel system relies on — crossfeed isolation, tank segregation, pressure control. Functional checks exist because a valve can look perfect and fail its intention completely. Record the measured behaviour, not the handle position.
 
-**Filters are the system's diary.** What a filter catches is a sample of everything the fuel carried to it: water, rust, sealant fragments, microbial matter, metal. Inspection of filters and their bowls is therefore diagnostic, not janitorial. Note what was found, in what quantity, and keep the evidence where the procedure requires — the debris pattern of Module 2's failing bearing first announces itself here. A filter changed without a look is a page torn out of the diary.
-
-**Replacement discipline closes the lesson.** Pumps, valves and filter elements are replaced with specified parts, seals renewed as directed, bonding restored and verified, and the work leak-checked and function-tested as the task requires. The component's CDCCL features — where they apply — ride along with the part number. A maintenance visit that renews a pump but leaves its bonding unmeasured has done the visible half of the job.
-
-**On the ramp:** Read filters like reports, test valves by their behaviour, and treat every pump as a witness in the ignition story. The record you write is how the next mechanic reads over your shoulder.
-
-**Key terms:** *Check valve* — a valve that permits flow in one direction only. *Shutoff valve* — a valve that stops flow completely when closed. *Filter bowl* — the housing where a filter element and collected contaminants can be inspected. *Leak check* — a test, after work, that a disturbed joint or component does not leak.
-
-
 <img src="/figures/originals/inline-check-fig12-38-fts1-6-2.jpg" alt="An inline check valve and orifice type inline check valve" width="720" loading="lazy" decoding="async">
 
 *Figure — An inline check valve and orifice type inline check valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-38 (U.S. Government work, public domain).*
@@ -43,9 +34,20 @@
 <img src="/figures/originals/regulating-and-fig5-23-fts1-6-2.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/pressure-regulating-fig5-24-fts1-6-2.jpg" alt="Pressure-regulating and shutoff valve in on position" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure-regulating and shutoff valve in on position — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-24 (U.S. Government work, public domain).*
+
+
+**Filters are the system's diary.** What a filter catches is a sample of everything the fuel carried to it: water, rust, sealant fragments, microbial matter, metal. Inspection of filters and their bowls is therefore diagnostic, not janitorial. Note what was found, in what quantity, and keep the evidence where the procedure requires — the debris pattern of Module 2's failing bearing first announces itself here. A filter changed without a look is a page torn out of the diary.
+
+**Replacement discipline closes the lesson.** Pumps, valves and filter elements are replaced with specified parts, seals renewed as directed, bonding restored and verified, and the work leak-checked and function-tested as the task requires. The component's CDCCL features — where they apply — ride along with the part number. A maintenance visit that renews a pump but leaves its bonding unmeasured has done the visible half of the job.
+
+**On the ramp:** Read filters like reports, test valves by their behaviour, and treat every pump as a witness in the ignition story. The record you write is how the next mechanic reads over your shoulder.
+
+**Key terms:** *Check valve* — a valve that permits flow in one direction only. *Shutoff valve* — a valve that stops flow completely when closed. *Filter bowl* — the housing where a filter element and collected contaminants can be inspected. *Leak check* — a test, after work, that a disturbed joint or component does not leak.
 
 
 ---

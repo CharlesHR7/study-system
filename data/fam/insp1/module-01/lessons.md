@@ -46,6 +46,11 @@ Use the light you have well. In daylight, shadow can hide damage; at night, a go
 
 - Servicing quantities and caps, panels, and replenishment points correctly secured after servicing
 - Wheels, tyres, brakes, and landing gear in more detail than a transit glance allows
+
+<img src="/figures/originals/servicing-shock-fig13-25-insp1-1-2.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
 - Engine and auxiliary power areas for leaks, security, and obvious damage, with intakes checked for debris
 - Emergency and safety equipment at the stations the task specifies, present, in date where applicable, and secure
 - Exterior lights, probes, drains, and antennas, plus doors and seals for damage and correct operation where tasked
@@ -60,10 +65,6 @@ Do not expand the list from memory. If an item matters and is not on the task, r
 **On the ramp:** Use the daily check to see trends, not just items. Record real values, work the written task in sequence, and close up as carefully as you inspected — the aircraft should leave the daily check known, not merely looked at.
 
 **Key terms:** *Daily check* — a line inspection at a defined daily interval under the approved programme, broader in scope than a transit check. *Trend* — a pattern in recorded values over time that shows change even when each value is within limits. *Repeat inspection* — a further inspection required at a set interval while a deferred or monitored condition remains open. *Servicing* — replenishment and preparation tasks such as fluids and gases, performed to approved instructions.
-
-<img src="/figures/originals/servicing-shock-fig13-25-insp1-1-2.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
-
-*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
 
 
 ---

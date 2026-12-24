@@ -72,6 +72,26 @@
 
 **A fuel pump is a motor immersed in the hazard.** Boost and transfer pumps live in or at the tank, cooled and lubricated in normal service by the fuel around them. Running correctly, submerged, a pump is a controlled device. Running dry — with no fuel to cool and lubricate it — it becomes something else: bearings overheat, seals distress, and internal temperatures climb toward ignition territory inside the very space the pump serves. Several tank events in the record involve pumps that ran dry or were left running in an empty tank.
 
+<img src="/figures/originals/centrifugal-boost-fig14-48-fts1-2-5.jpg" alt="A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B)" width="720" loading="lazy" decoding="async">
+
+*Figure — A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-48 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/ejector-pump-fig14-51-fts1-2-5.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+
+*Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/centrifugal-boost-fig14-49-fts1-2-5.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/boost-pump-fig14-50-fts1-2-5.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-50 (U.S. Government work, public domain).*
+
+
 **Dry running is usually a procedural failure.** Pumps run dry when they are left on after a tank empties, switched on to "check" them with no fuel present, or operated during maintenance without the precautions the procedure specifies. Flight and ground procedures therefore control pump operation by tank quantity, and your discipline is simple: never run a tank pump unless the approved procedure for that task, with that fuel state, says to. A pump that has run dry is not returned to service on a shrug; it is dealt with as the approved data directs, because the damage is internal and invisible.
 
 **Friction and impact sparks complete the picture.** Metal striking or grinding on metal can throw sparks, and certain material pairs are especially prone to it. Inside a tank the risk arrives with work itself: a dropped tool, grinding or drilling without authorisation, a loose item rattling against structure. This is why tank work controls tools so tightly, forbids unauthorised powered equipment, and treats anything dropped into a tank as a stop-and-recover event, not a "leave it, it's small" event.
@@ -83,23 +103,6 @@
 **Key terms:** *Dry running* — operating a fuel pump without fuel present to cool and lubricate it. *Boost pump* — a pump that supplies fuel pressure from a tank to the engine feed system. *Friction spark* — a spark produced by contact, impact or grinding between surfaces. *Foreign object debris (FOD)* — loose material in a tank or system that should not be there.
 
 **Licence bridge:** Ignition sources are not a standalone subject of the TC AME written examinations, and this course claims no examination coverage for them. They are core substance of the fuel tank safety training approved maintenance organisations run recurrently — the training world that grew out of SFAR 88 and, in Europe, the Part-145 framework. Learn the sources here at study depth, and the recurrent training you will sit through — and the task cards it produces — will read as conclusions you can already derive.
-
-<img src="/figures/originals/ejector-pump-fig14-51-fts1-2-5.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
-
-*Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/centrifugal-boost-fig14-49-fts1-2-5.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
-
-*Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/centrifugal-boost-fig14-48-fts1-2-5.jpg" alt="A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached 
-
-<img src="/figures/originals/boost-pump-fig14-50-fts1-2-5.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
-
-*Figure — A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-50 (U.S. Government work, public domain).*
-to the outside of the tank (B)" width="720" loading="lazy" decoding="async">
-
-*Figure — A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-48 (U.S. Government work, public domain).*
 
 
 ---

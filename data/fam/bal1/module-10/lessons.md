@@ -18,6 +18,11 @@ That planning is visual and continuous. The pilot imagines the whole path throug
 
 In the **step-down approach**, the pilot descends in stages at varying rates, using each level segment to read the winds below and keep options open until the final descent. One caution comes with it: long, level segments below minimum safe altitudes, flown without intending to land, can make it look as though the pilot has abandoned the approach and settled into low flight. The **low (shallow) approach** is the other controlled option: with no obstacles between balloon and site, it brings the balloon close to the surface early, where the surface wind can be checked directly — and the closer the balloon is to the surface, the easier the landing. It belongs in open areas with few obstacles.
 
+<img src="/figures/originals/step-down-fig12-144-bal1-10-1.jpg" alt="A step-down and a step-up transformer" width="720" loading="lazy" decoding="async">
+
+*Figure — A step-down and a step-up transformer — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-144 (U.S. Government work, public domain).*
+
+
 **Obstacles** change the geometry. The classic error is aiming at the landing site past an obstacle and clearing it by two or three feet: any overcontrol after that point carries the balloon past the site, and saving the approach demands a "close shave" and excessive burning and venting. The better technique is to **aim for a point of safe clearance above the obstacle** — about ten feet above the silo, in the handbook's example — knowing a short vent on the far side sharpens the descent into the field, which lands the balloon slightly closer to the obstacle, a possibility evaluated *before* committing. The handbook gives exactly **three safe choices**:
 
 1. Give the obstacle appropriate clearance and **drop in** from altitude — the most difficult choice, demanding a fast descent at low altitude.
@@ -29,10 +34,6 @@ In the **step-down approach**, the pilot descends in stages at varying rates, us
 **On the ramp:** the approach is where the balloon meets the world it must be inspected in afterwards. Powerline contact, tree strikes and hard arrivals all begin as approach decisions, and the damage they cause — scorched or torn throat fabric, abraded envelope, bent basket structure — is what the AME finds later. When a pilot debriefs a rough arrival, listen for the approach story: it tells you where on the aircraft to look first.
 
 **Key terms:** *Step-down approach* — a controlled approach flown in stages at varying descent rates, used to read lower-level winds and keep options open until the final descent. *Low (shallow) approach* — a controlled approach that brings the balloon close to the surface early, with no obstacles intervening, to check surface wind directly. *Target fixation* — concentrating on the chosen landing site so completely that obstacles and changing conditions go unseen. *Controlled approach* — the step-down and straight-line family of approaches, flown at managed descent rates. *Accelerated approach* — the steep approach, flown at a high descent rate.
-
-<img src="/figures/originals/step-down-fig12-144-bal1-10-1.jpg" alt="A step-down and a step-up transformer" width="720" loading="lazy" decoding="async">
-
-*Figure — A step-down and a step-up transformer — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-144 (U.S. Government work, public domain).*
 
 
 ---

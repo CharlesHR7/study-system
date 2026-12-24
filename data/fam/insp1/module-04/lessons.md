@@ -12,8 +12,12 @@
 ## Lesson 4.1 — Landing Gear, Wheels and Brakes
 
 
-
 **Start with the stance.** Before you touch anything, stand back and read the aircraft as a whole. Does it sit level? Does one gear leg look more compressed than its opposite number? Is a tyre visibly softer, a door slightly out of line, or a stain on the pavement fresher than the rest? Many gear findings announce themselves at a distance, and that first wide look also protects you: you approach a pressurised, energised system with your eyes already informed, not with your hands first.
+
+<img src="/figures/originals/servicing-shock-fig13-25-insp1-4-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
 
 <img src="/figures/insp1/extra-kc135-wheel-brake-maintenance.jpg" alt="Airmen performing maintenance on the brakes of a KC-135R — a close view of the landing-gear wheel" width="420">
 
@@ -22,6 +26,11 @@
 **Work the leg from top to bottom.** Follow a fixed path so nothing depends on memory. At the top, check the attachment area and surrounding structure for cracks, distortion, loose fasteners and signs of fluid weeping from above. Move down the leg looking for:
 
 - **Damage and corrosion** — nicks, scoring, chipped protective finish and rust staining, especially where water and de-icing fluid collect.
+
+<img src="/figures/originals/blending-corrosion-fig8-23-insp1-4-1.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*
+
 - **Fluid evidence** — dampness, drips, or a cleaned-looking streak below a seal or fitting, which often means a leak has been washing the dirt away.
 - **Security** — locking devices present and intact, torque-seal marks unbroken where applied, and no fastener backing out.
 - **Chafing** — hoses, looms and hydraulic lines rubbing against structure or each other, particularly where the gear articulates.
@@ -37,14 +46,6 @@
 **On the ramp:** Use the same top-to-bottom path on every leg, every time, and rotate your attention to the far side of the tyre and the back of the wheel. Most missed gear findings were visible; they were simply on the side nobody walked to.
 
 **Key terms:** *Oleo / shock strut* — the energy-absorbing leg element whose condition shows in extension, leakage and smooth travel. *Fretting* — wear at a contacting interface under small relative movement, often first visible as fine debris or dust at the joint — a warning sign of looseness. *Tie bolts* — bolts that join wheel halves and whose security is critical to wheel integrity.
-
-
-<img src="/figures/originals/blending-corrosion-fig8-23-insp1-4-1.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
-
-*Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*
-<img src="/figures/originals/servicing-shock-fig13-25-insp1-4-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
-
-*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
 
 
 ---
@@ -112,7 +113,6 @@ Do not reach into an intake casually. Use the access, lighting and tooling the t
 ## Lesson 4.4 — Structure, Doors, Seals and Drains
 
 
-
 **Structure speaks in small deformations.** Primary structure rarely fails without first whispering: a wrinkle in skin, a line of fasteners tilting together, a crack starting at a cutout corner, corrosion blistering under paint. Your job in this zone is to read surfaces as load paths. Ask of every panel: what loads pass through here, where would they concentrate, and what would the first visible symptom look like? That question directs your eyes to corners, edges, joints and fastener rows — the places where stress and moisture both collect.
 
 <img src="/figures/insp1/extra-corrosion-inspection-fa18.jpg" alt="Sailors inspect an F/A-18C Hornet for corrosion in the hangar bay of an aircraft carrier" width="420">
@@ -122,6 +122,16 @@ Do not reach into an intake casually. Use the access, lighting and tooling the t
 **Read the skin systematically.** Work panel by panel in a fixed direction, using light at a low angle when you can; grazing light reveals dents, wrinkles and pillowing between fasteners that flat light hides. Look for:
 
 - **Cracks** — especially radiating from fastener holes, corners of cutouts, edges of repairs and ends of stiffeners.
+
+<img src="/figures/originals/stop-drilling-fig4-170-insp1-4-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stop-drilling-fig7-93-insp1-4-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+
+*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
+
 - **Corrosion** — blistered or lifted paint, white or rust-coloured deposits, pitting, exfoliation along edges, and staining trailing from joints and fasteners.
 - **Deformation** — dents, creases, oil-canning and wrinkles, noting whether fasteners nearby are loose, tilted or smoking with fretting marks.
 - **Fastener condition** — missing, loose, corroded or incorrectly replaced fasteners, and sealant or paint cracked along a joint line.
@@ -141,14 +151,6 @@ Distinguish damage from design: doublers, joints and repairs are supposed to hav
 **Key terms:** *Pillowing* — skin bulging between fasteners, a classic sign of corrosion product building up in a joint. *Doubler* — an added layer of material that reinforces a local area of structure. *Striker plate* — the fixed fitting a latch engages, whose wear shows how a door is seating.
 
 
-<img src="/figures/originals/stop-drilling-fig4-170-insp1-4-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
-
-*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
-<img src="/figures/originals/stop-drilling-fig7-93-insp1-4-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
-
-*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 4.5 — Antennas, Probes, Lightning and FOD-Prone Areas
@@ -164,9 +166,34 @@ Distinguish damage from design: doublers, joints and repairs are supposed to hav
 - **Heater and surface condition** — evidence of overheating, damaged coatings around heated probes, and contamination on sensing surfaces.
 - **Markings** — the warning markings around static ports and sensitive areas exist because polish, paint and damage there change readings; respect and preserve them.
 
+<img src="/figures/originals/typical-extinguisher-fig1-7-insp1-4-5.jpg" alt="Typical extinguisher markings" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical extinguisher markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-7 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wire-markings-fig9-124-insp1-4-5.jpg" alt="Wire markings for single wire without sleeve" width="720" loading="lazy" decoding="async">
+
+*Figure — Wire markings for single wire without sleeve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-124 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/hose-identification-fig9-33-insp1-4-5.jpg" alt="Hose identification markings" width="720" loading="lazy" decoding="async">
+
+*Figure — Hose identification markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-33 (U.S. Government work, public domain).*
+
+
 Never blow into a probe or port with shop air or test a vane by forcing it; these are precision devices, and the inspection methods for them come from the maintenance data.
 
 **Lightning protection is a system of paths.** When lightning strikes an aircraft, current must travel across the skin and exit without concentrating damage or igniting anything on the way. Your inspection share of that system is condition: bonding jumpers intact and secure, static wicks present and undamaged where fitted, conductive paths across control surfaces unbroken, and access panels correctly fastened so the skin stays electrically continuous. After a reported strike, inspections follow the specified procedure, but even on routine work you should recognise the signatures: small burn marks, pitting, discolouration or melted wick tips, often at extremities and exit points. Report such marks factually; deciding their significance belongs to the referenced procedure.
+
+<img src="/figures/originals/typical-aircraft-fig7-1-insp1-4-5.jpg" alt="typical aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — typical aircraft — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-1 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bonding-jumpers-fig9-145-insp1-4-5.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
 
 **FOD-prone areas: think like debris.** Some places collect and generate foreign objects: intakes and exhausts, gear bays, cargo holds, around open panels, on stands and in the grass and cracked pavement at parking edges. Inspect these areas with a collector's eye — loose fasteners, wire clippings, blanks, caps, tools, stones and ice chunks are all future damage in transit. Distinguish aircraft-generated debris (a fastener backing out, a chafed clamp shedding metal) from environment debris, because the first kind points to a defect on the aircraft, not just a housekeeping task.
 
@@ -176,21 +203,7 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Key terms:** *Static port* — a flush opening that senses ambient air pressure and must stay clean, smooth and unobstructed. *Static wick* — a discharge point that bleeds static electricity into the air and forms part of lightning and static protection. *Bonding jumper* — a conductive strap that keeps an electrical path between parts that move relative to each other.
 
-<img src="/figures/originals/typical-extinguisher-fig1-7-insp1-4-5.jpg" alt="Typical extinguisher markings" width="720" loading="lazy" decoding="async">
 
-*Figure — Typical extinguisher markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-7 (U.S. Government work, public domain).*
-<img src="/figures/originals/wire-markings-fig9-124-insp1-4-5.jpg" alt="Wire markings for single wire without sleeve" width="720" loading="lazy" decoding="async">
-
-*Figure — Wire markings for single wire without sleeve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-124 (U.S. Government work, public domain).*
-<img src="/figures/originals/hose-identification-fig9-33-insp1-4-5.jpg" alt="Hose identification markings" width="720" loading="lazy" decoding="async">
-
-*Figure — Hose identification markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-33 (U.S. Government work, public domain).*
-<img src="/figures/originals/typical-aircraft-fig7-1-insp1-4-5.jpg" alt="typical aircraft" width="720" loading="lazy" decoding="async">
-
-*Figure — typical aircraft — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-1 (U.S. Government work, public domain).*
-<img src="/figures/originals/bonding-jumpers-fig9-145-insp1-4-5.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
-
-*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 ## Lesson 4.6 — Corrosion: Reading the Attack
 
 **The damage that eats in the dark.** Corrosion deserves two lessons of its own because it is the most common serious finding in the fleet and the most commonly under-judged. It is an electrochemical attack: metal returns toward its natural state, helped by moisture, salts, dissimilar metals, and time. It rarely announces itself dramatically. It works under paint, inside lap joints, beneath floorboards and around fasteners — which is why Module 3 taught you to read the dirt and the surface before cleaning, and why this lesson teaches you to name what you find. The name matters: each form of corrosion has its own speed, its own depth, and its own consequence.
@@ -205,6 +218,16 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Where corrosion lives.** It follows water and neglect: bilges and lower fuselage, around lavatories and galleys, battery compartments, lap joints and faying surfaces, wheel wells and gear, engine inlets and exhaust paths, antenna bases, drain paths that no longer drain. It follows damage: a chipped paint film, a scratched surface, a dissimilar-metal repair done without isolation. And it follows time in maritime, tropical, and industrial air. The zonal discipline of Module 2 is the net; this lesson is the knowledge of what the net is for. When you find one site, look for its siblings — corrosion is rarely a single child, because the conditions that fed it usually fed a family.
 
+<img src="/figures/originals/types-of-fig8-9-insp1-4-6.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig8-18-insp1-4-6.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+
 **Judging what you find.** Corrosion is judged after it is removed: the area is cleaned to sound metal and the remaining depth and extent are measured against the limits in the approved data, as the next lesson details. Until that measurement exists, every judgement is provisional. What you record at discovery is the form if you can name it, the location and extent, the state of the protective treatment, and the clues about source — the blocked drain, the leaking seal, the missing isolation. Those clues are not decoration: they are what stops the same corrosion being found again at the next check, in the same place, deeper.
 
 **Look-alikes and false alarms.** Not everything that stains is corrosion, and the inspector who treats every mark as attack wastes the fleet's metal on unnecessary blending. Sealant squeeze-out darkens with age and mimics deposits; hydraulic fluid and exhaust staining imitate corrosion products; paint defects blister from solvent and application faults without metal loss beneath; dissimilar-metal *staining* can mark a surface that cleaning proves sound. The discipline is differential: clean a test area, look for the true signatures — pitting, roughness that catches the nail, powdery product in the metal's own colours, lifting at fastener edges — and measure before you condemn. The reverse error is worse, of course: corrosion dismissed as staining. When in doubt, the area is opened and cleaned as the data directs; doubt is resolved by evidence, never by optimism in either direction.
@@ -213,34 +236,26 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Holes and fasteners: where corrosion hides best.** If corrosion has a favourite address, it is the fastener hole. The hole concentrates everything the attack loves: a break in the protective film where the fastener was driven, a crevice that traps moisture against bare metal, dissimilar materials in intimate contact, and load that works the joint and pumps the moisture in and out. Corrosion in holes announces itself indirectly — a fastener head tilted or loose, a halo of product around the head, pillowing of the skin between fasteners as the joint swells from inside, a fastener that turns too easily or not at all. Judging it requires removal: the fastener comes out and the hole is inspected and measured, because the damage lives on the hole wall where no surface look can grade it. This is why programmes schedule fastener removal on sampling and at defined tasks, and why a row of fasteners showing early signs is treated as a population, not as individual coincidences. One corroded hole is a finding; the pattern of holes is the diagnosis.
 
-**Speed: why some corrosion cannot wait for the interval.** Most corrosion is patient, but the inspector should know its accelerants by sight. Active corrosion — wet, growing, fed by a live source such as a leaking battery, a lavatory spill path, or trapped salt water — does not respect the calendar; it is rectified when found, and its source is a finding in itself. Corrosion found in primary structure, in a fitting, or at a repair's edge carries the location weight of Lesson 3.6's third number. And corrosion discovered well ahead of the programme's expectation — deep attack at a young age or low hours — is information about the aircraft's life that the programme must hear promptly, through the escalation paths this course has built, because intervals are promises made by prediction, and the metal has just corrected the prediction.
-
-**On the ramp:** Never grade corrosion through its paint. Blistering, swelling between fasteners, and powder at a joint are not the damage — they are the damage reporting itself. Open, clean, measure, then judge.
-
-**Key terms:** *Pitting* — Localised corrosion producing deep, narrow cavities beneath small surface openings. *Intergranular corrosion* — Attack along the grain boundaries within a metal, weakening it with little surface evidence. *Exfoliation* — Advanced intergranular attack that forces metal layers apart, lifting and swelling the surface. *Galvanic corrosion* — Accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Faying surface* — A surface that is in contact with another surface, as inside a lap joint.
-
-
-<img src="/figures/originals/types-of-fig8-9-insp1-4-6.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
-
-
 <img src="/figures/originals/galvanic-corrosion-fig6-11-insp1-4-6.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/galvanic-corrosion-fig8-18-insp1-4-6.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
-
-
 <img src="/figures/originals/intergranular-corrosion-fig6-9-insp1-4-6.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/intergranular-corrosion-fig8-14-insp1-4-6.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
+
+
+**Speed: why some corrosion cannot wait for the interval.** Most corrosion is patient, but the inspector should know its accelerants by sight. Active corrosion — wet, growing, fed by a live source such as a leaking battery, a lavatory spill path, or trapped salt water — does not respect the calendar; it is rectified when found, and its source is a finding in itself. Corrosion found in primary structure, in a fitting, or at a repair's edge carries the location weight of Lesson 3.6's third number. And corrosion discovered well ahead of the programme's expectation — deep attack at a young age or low hours — is information about the aircraft's life that the programme must hear promptly, through the escalation paths this course has built, because intervals are promises made by prediction, and the metal has just corrected the prediction.
+
+**On the ramp:** Never grade corrosion through its paint. Blistering, swelling between fasteners, and powder at a joint are not the damage — they are the damage reporting itself. Open, clean, measure, then judge.
+
+**Key terms:** *Pitting* — Localised corrosion producing deep, narrow cavities beneath small surface openings. *Intergranular corrosion* — Attack along the grain boundaries within a metal, weakening it with little surface evidence. *Exfoliation* — Advanced intergranular attack that forces metal layers apart, lifting and swelling the surface. *Galvanic corrosion* — Accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Faying surface* — A surface that is in contact with another surface, as inside a lap joint.
 
 
 ---
@@ -250,6 +265,11 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 **From finding to programme.** Lesson 4.6 taught you to read the attack. This lesson is about what the system does with it — because corrosion is the one form of damage the industry manages as a *programme*, not as a series of surprises. The Corrosion Prevention and Control Programme, introduced in Module 2.5, rests on a simple bargain: inspect each area at intervals set so corrosion is found while it is still minor, remove it to stated limits, restore the protection, and report the findings so the programme itself can learn. Your inspection is one cycle of that bargain. Doing it well means the next cycle starts from knowledge, not from zero.
 
 **The treatment sequence.** When corrosion is found, the approved sequence is consistent across fleets. *Expose*: gain access and clean the area so the full extent is visible — corrosion, like an iceberg, is judged by what is below the waterline, and its edges are found by cleaning beyond them. *Remove*: take the corrosion out by the approved mechanical or chemical means, blending smoothly into sound metal, without removing more material than the task allows. *Measure*: with the attack gone, measure the depth and extent of what was lost and compare it with the limits for that structure — this is the judgement point, and it decides between continued service, a repair, or escalation. *Protect*: restore the full protective system — conversion coating, primer, paint, sealant, corrosion-inhibiting compound as the data specifies — because bare, freshly blended metal in the same environment is simply the next finding, scheduled. *Record*: what was found, what was removed, what the measurement said, and what protection was restored, in the language of Module 5.
+
+<img src="/figures/originals/blend-multiple-fig8-25-insp1-4-7.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
+
+*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
 
 **Levels and what they trigger.** Programmes grade corrosion findings — commonly in levels of increasing severity. Light, localised attack within limits is the programme working as designed: treat it, record it, move on. Corrosion beyond the expected level, corrosion found in many areas at once, or corrosion arriving well before its interval is the programme asking a question: intervals may shorten, areas may be added, and the operator's reliability process gets involved. The inspector's contribution to that machinery is honest grading. Calling a deep finding light to avoid paperwork does not save the aircraft work; it steals the programme's eyesight and guarantees a worse finding later, in metal that had less to give.
 
@@ -267,16 +287,17 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 ---
 
-<img src="/figures/originals/blend-multiple-fig8-25-insp1-4-7.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
-
-*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
-
 
 ---
 
 ## Lesson 4.8 — Key Points: Where to Look
 
 **The module in one line.** Defects hide in predictable places — the far side of the wheel, the inside of the intake, the middle hinge, the joint under the paint — and each area of the aircraft has a small set of findings that decide its airworthiness.
+
+<img src="/figures/originals/blend-multiple-fig8-25-insp1-4-8.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
+
+*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
 
 **The points that decide.**
 
@@ -300,10 +321,6 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 **Key terms:** *Pillowing* — skin bulging between fasteners, signalling corrosion product in the joint. *Faying surface* — a surface in contact with another, as inside a lap joint. *Blend out* — smooth, gradual removal of corrosion or damage to a fair surface within stated limits. *Free play* — movement at a joint before the system responds, measured against the data's limit.
 
 **Licence bridge:** Where defects hide is knowledge every licensing system expects the practising AME to build: gear, engines, flight controls and structure are examined subjects in their own right, and this module teaches the inspection half of that knowledge — the search pattern proper to each zone. The corrosion discipline in particular, judged from sound metal against the limits in approved data, is the daily form of the structural judgement the licence certifies.
-
-<img src="/figures/originals/blend-multiple-fig8-25-insp1-4-8.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
-
-*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
 
 
 ---

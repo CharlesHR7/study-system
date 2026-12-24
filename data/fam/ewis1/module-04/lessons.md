@@ -86,6 +86,11 @@
 
 **Sleeving has rules.** Protective sleeving must cover the exposure it was fitted for, be secured so it cannot migrate, and be the specified material — some sleeves protect against chafe, others against fluid or heat, and they are not interchangeable. Sleeving also hides the wire beneath it, so its ends and condition are inspection points: fraying, saturation with fluid, or heat damage on a sleeve is a report about the wire inside as well.
 
+<img src="/figures/originals/identification-sleeving-fig9-128-ewis1-4-5.jpg" alt="Recommended size of identification sleeving" width="720" loading="lazy" decoding="async">
+
+*Figure — Recommended size of identification sleeving — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-128 (U.S. Government work, public domain).*
+
+
 **High-risk zones earn their name.** Wheel wells combine water, debris, vibration, hydraulic fluid and brake heat. Lavatory and galley zones combine water, waste corrosion and heavy maintenance traffic. Cargo holds add impact, shifting loads and loader strikes. Engine and APU zones add heat and vibration. In these zones the protection standard is higher, the inspection expectation is sharper, and housekeeping — Module 6 — matters most, because the zone attacks wiring from every direction at once.
 
 **Feeders and fuel-tank boundaries.** The heaviest protection of all surrounds wiring associated with fuel tanks and high-energy feeders, where design rules demand specific separation, bonding and protection against the ignition mechanisms of Module 2. Work in these areas follows the type's specific data without substitution of materials or methods.
@@ -95,10 +100,6 @@
 **Key terms:** *Raceway* — an enclosed channel or tray that carries and protects a wiring run. *Conduit* — a tube enclosing wiring for mechanical and environmental protection. *Sleeving* — a protective covering applied over a bundle against abrasion, fluid or heat. *High-risk zone* — an area whose environment or traffic makes wiring damage especially likely.
 
 **Licence bridge:** Separation, support, bend radius and drainage are design facts before they are maintenance habits: 14 CFR Part 25 Subpart H requires them to be designed in, and the ICA and the SWPM carry them to the hangar floor. EWIS is not a standalone subject of the TC AME written examinations and this module claims no such coverage; its regulated home remains the EWIS training target groups inside approved maintenance organisations. Restoring an installation to its designed separation is licence-level work, judged against approved data — not against how the run looked when you found it.
-
-<img src="/figures/originals/identification-sleeving-fig9-128-ewis1-4-5.jpg" alt="Recommended size of identification sleeving" width="720" loading="lazy" decoding="async">
-
-*Figure — Recommended size of identification sleeving — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-128 (U.S. Government work, public domain).*
 
 
 ---

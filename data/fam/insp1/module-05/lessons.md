@@ -36,7 +36,6 @@
 ## Lesson 5.2 — Measurements and Photos
 
 
-
 **A measurement is an argument.** "Worn", "deep" and "excessive" are opinions until a number, a gauge result or a comparison supports them. Measurements convert your entry from a claim into evidence: they let the next mechanic judge the defect against the limit in the maintenance data, let a later inspection prove whether the condition is growing, and let the auditor see that the judgement was made with instruments, not impressions.
 
 <img src="/figures/insp1/extra-kc135-wheel-tire-torque.jpg" alt="Two technicians torquing the bolts on a KC-135 main landing-gear wheel and tyre — measured work, recorded work" width="420">
@@ -48,6 +47,21 @@
 - **The value and the unit**, exactly as read, without silent rounding that could move a result across a limit.
 - **The method and instrument** where relevant — the gauge, indicator or technique used, so the measurement can be repeated the same way.
 - **The conditions** that affect the reading, such as temperature, pressure state, control position or load, when the data makes them relevant.
+
+<img src="/figures/originals/aft-adverse-fig7-10-insp1-5-2.jpg" alt="Load conditions for aft adverse-load CG check" width="720" loading="lazy" decoding="async">
+
+*Figure — Load conditions for aft adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/forward-adverse-fig7-9-insp1-5-2.jpg" alt="Load conditions for forward adverse-load CG check" width="720" loading="lazy" decoding="async">
+
+*Figure — Load conditions for forward adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/heat-treatment-fig7-8-insp1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+
+*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
+
 - **The location of the measurement** on the part, tied to the location language of your entry.
 
 **Know the difference between measuring and judging.** Your entry records the measurement; the limit lives in the maintenance data, and your entry should reference it rather than restate it from memory. If a measurement falls close to a limit, say so factually and follow the required escalation — borderline results are precisely where guesswork must stop. If you could not measure something, write that plainly and state why; an admitted gap invites the right follow-up, while a vague adjective hides one.
@@ -61,19 +75,6 @@
 **On the ramp:** Take one more photograph than you think you need, from one step further back. Months later, that wider frame is usually the one that proves where the defect actually was.
 
 **Key terms:** *As-found condition* — the state of a defect when first observed, before cleaning, adjustment or removal. *Scale reference* — an object or marker of known size placed in a photograph so size can be judged. *Repeatability* — the quality of a measurement that lets another person, using the same method, obtain the same result.
-
-
-<img src="/figures/originals/aft-adverse-fig7-10-insp1-5-2.jpg" alt="Load conditions for aft adverse-load CG check" width="720" loading="lazy" decoding="async">
-
-*Figure — Load conditions for aft adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-10 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/forward-adverse-fig7-9-insp1-5-2.jpg" alt="Load conditions for forward adverse-load CG check" width="720" loading="lazy" decoding="async">
-
-*Figure — Load conditions for forward adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-9 (U.S. Government work, public domain).*
-<img src="/figures/originals/heat-treatment-fig7-8-insp1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
-
-*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
 
 
 ---
@@ -133,6 +134,21 @@
 
 - **Eligibility** — whether this kind of defect, on this system, may be deferred at all under the approved documents.
 - **Conditions** — any operational or maintenance conditions attached, such as procedures to be followed, systems to be treated as inoperative, or additional checks to be performed.
+
+<img src="/figures/originals/aft-adverse-fig7-10-insp1-5-5.jpg" alt="Load conditions for aft adverse-load CG check" width="720" loading="lazy" decoding="async">
+
+*Figure — Load conditions for aft adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/forward-adverse-fig7-9-insp1-5-5.jpg" alt="Load conditions for forward adverse-load CG check" width="720" loading="lazy" decoding="async">
+
+*Figure — Load conditions for forward adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/heat-treatment-fig7-8-insp1-5-5.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+
+*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
+
 - **Time or usage limit** — the deadline by which rectification must occur, expressed as the framework defines it.
 - **Notification and placarding** — how the deferred status is made visible to the crews and staff who must know about it.
 
@@ -148,15 +164,7 @@ The inspector's duty inside this step is accuracy, not advocacy: provide the fac
 
 **Key terms:** *Deferral* — the authorised postponement of rectification under an approved framework, with stated conditions and a deadline. *Placard* — a visible notice that records the status of an inoperative or deferred item for those who operate or maintain the aircraft. *Open item* — a defect record that remains active and tracked until rectification is completed and properly closed.
 
-<img src="/figures/originals/aft-adverse-fig7-10-insp1-5-5.jpg" alt="Load conditions for aft adverse-load CG check" width="720" loading="lazy" decoding="async">
 
-*Figure — Load conditions for aft adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-10 (U.S. Government work, public domain).*
-<img src="/figures/originals/forward-adverse-fig7-9-insp1-5-5.jpg" alt="Load conditions for forward adverse-load CG check" width="720" loading="lazy" decoding="async">
-
-*Figure — Load conditions for forward adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-9 (U.S. Government work, public domain).*
-<img src="/figures/originals/heat-treatment-fig7-8-insp1-5-5.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
-
-*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
 ## Lesson 5.6 — Inspecting the Records: Logbooks, Status and Life
 
 **The second aeroplane.** Every aircraft exists twice: once in metal, and once in records. This module has taught you to raise findings on the metal one. This lesson turns the same inspector's eye on the paper one — because an aircraft whose records cannot prove its condition is, in the only sense the system can certify, not in that condition. Records inspection is not clerical tidiness. It is the verification that the work the metal claims was done, was done; that the parts fitted are the parts recorded; and that the limits counted in hours, cycles, and calendar time have been counted honestly.

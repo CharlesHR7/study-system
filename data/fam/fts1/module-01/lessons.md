@@ -8,23 +8,25 @@
 
 **Three elements, one event.** Fire needs three things at the same time and in the same place: fuel, oxygen, and a source of ignition energy. Remove any one of them and combustion cannot start; this simple picture is called the fire triangle, and the whole of fuel tank safety is the work of keeping its three sides apart inside a structure that, by design, always contains the first side.
 
+<img src="/figures/originals/three-elements-fig1-3-fts1-1-1.jpg" alt="Three elements of fire" width="720" loading="lazy" decoding="async">
+
+*Figure — Three elements of fire — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-3 (U.S. Government work, public domain).*
+
+
 **The tank always holds the fuel side.** A fuel tank cannot be designed without fuel and fuel vapour — that is its purpose. So of the three sides, one is permanently present whenever vapour exists in the flammable range. That is why design and maintenance concentrate on the other two sides: controlling the oxygen in the ullage, and excluding ignition energy. Every rule in this course hangs on one of those two hooks.
 
 **Oxygen is the variable designers learned to move.** Air is roughly one-fifth oxygen, and a vapour mixture in ordinary air can burn readily when the fuel concentration is right. Lower the oxygen concentration far enough and the same fuel concentration cannot sustain combustion, however much ignition energy appears. That threshold behaviour is the physical basis of inerting, and it explains why flammability reduction works even though the fuel and a possible spark may both still be present.
+
+<img src="/figures/originals/oxygen-concentration-fig8-12-fts1-1-1.jpg" alt="Oxygen concentration cell" width="720" loading="lazy" decoding="async">
+
+*Figure — Oxygen concentration cell — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-12 (U.S. Government work, public domain).*
+
 
 **Ignition energy is smaller than you think.** A flammable vapour-air mixture does not need a flame or a welding arc to ignite. Under favourable conditions, the minimum ignition energy is a tiny fraction of what a small electrical arc or a static discharge can deliver. This is why the standards treat seemingly trivial energy sources — a chafed wire's intermittent arc, a static spark from unbonded equipment — as fully credible ignition sources, and why "it was only a small spark" is never a reassuring sentence near a tank.
 
 **On the ramp:** For any tank situation, name the three sides out loud: where is the fuel vapour, where is the oxygen, and where could energy come from? If one side is genuinely absent, say why. If you cannot account for a side, treat it as present.
 
 **Key terms:** *Fire triangle* — the three elements required for combustion: fuel, oxygen and ignition energy. *Minimum ignition energy* — the smallest energy input capable of igniting a given flammable mixture. *Combustion* — a self-sustaining chemical reaction of fuel with oxygen, releasing heat. *Oxygen concentration* — the proportion of oxygen in the ullage gas, central to inerting.
-
-
-<img src="/figures/originals/three-elements-fig1-3-fts1-1-1.jpg" alt="Three elements of fire" width="720" loading="lazy" decoding="async">
-
-*Figure — Three elements of fire — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-3 (U.S. Government work, public domain).*
-<img src="/figures/originals/oxygen-concentration-fig8-12-fts1-1-1.jpg" alt="Oxygen concentration cell" width="720" loading="lazy" decoding="async">
-
-*Figure — Oxygen concentration cell — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-12 (U.S. Government work, public domain).*
 
 
 ---
@@ -74,10 +76,6 @@
 **On the ramp:** Before tank work, read the combination: fuel grade, fuel quantity, tank temperature history, and what has been running beneath or inside the tank. If several factors push toward flammability, escalate your precautions — and say why, in the record.
 
 **Key terms:** *Heat soak* — gradual warming of fuel or structure by a nearby heat source over time. *Ground soak* — the period an aircraft sits on the ground with systems running, during which tank temperatures can rise. *Flight profile* — the sequence of altitudes, temperatures and fuel states across a flight, used in flammability analysis. *Uplift* — fuel taken on board at a refuelling.
-
-<img src="/figures/originals/soaking-times-fig7-7-fts1-1-4.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
-
-*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
 
 
 ---

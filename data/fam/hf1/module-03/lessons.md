@@ -12,6 +12,11 @@ The twelve, in the workbook's order (FAA-H-8083-30B, Chapter 14, Fig. 14-1):
 
 1. **Lack of Communication** · 2. **Complacency** · 3. **Lack of Knowledge** · 4. **Distraction** · 5. Lack of Teamwork · 6. Fatigue · 7. Lack of Resources · 8. Pressure · 9. Lack of Assertiveness · 10. Stress · 11. Lack of Awareness · 12. Norms.
 
+<img src="/figures/originals/dirty-dozen-fig14-18-hf1-3-1.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
+
 The order is fixed industry vocabulary — learn it as printed, the way you learn a checklist. The chapter's discipline for all twelve is the same three verbs: **know them, recognise their symptoms, and avoid or contain the errors they produce.** Recognition is the skill: each factor announces itself differently — a rushed turnover, a signature too easily given, a task started without the current data, a job resumed from memory — and each lesson in this module trains one announcement.
 
 This module takes the first four, in order. They are grouped deliberately: communication and knowledge are about *information* — getting it, handing it over, keeping it current — while complacency and distraction are about *attention* — the slow drift and the sudden break. Most real events mix the two families, which is why Module 0 warned that three or four factors combined create the problem.
@@ -19,10 +24,6 @@ This module takes the first four, in order. They are grouped deliberately: commu
 **On the ramp:** when something goes wrong on your shift, run the list before you run the blame. Naming the factor correctly is the first countermeasure, because each factor has a different one.
 
 **Key terms:** *Dirty Dozen* — Transport Canada's twelve factors (list above). *Symptom* — the observable sign a factor is present. *Countermeasure* — the printed "mitigating the risk" practice paired with each factor (Figs. 14-18 to 14-31).
-
-<img src="/figures/originals/dirty-dozen-fig14-18-hf1-3-1.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
-
-*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
 
 
 ---

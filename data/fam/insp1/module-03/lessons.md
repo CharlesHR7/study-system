@@ -72,7 +72,6 @@ Every instinct of a tidy mechanic says: clean it, then look at it. This lesson t
 ## Lesson 3.4 — Clean, Then Inspect
 
 
-
 The previous lesson protected the evidence. This lesson delivers the second half of the discipline: once the dirt has been read, it must come off — because dirt also hides. Cracks close over with grime, corrosion blooms unseen under dust and deposits, chafing wears through beneath a blanket of debris, and a slow leak seals its own trail under accumulated filth. An inspection performed on a dirty surface is an inspection of the dirt. Clean, then inspect is therefore not housekeeping; it is the step that makes the surface available for judgement.
 
 <img src="/figures/insp1/extra-corrosion-closeup-c131b.jpg" alt="Corrosion on the structure of a C-131B aeroplane — the kind of finding that only appears once the surface is clean enough to read" width="420">
@@ -85,6 +84,11 @@ The previous lesson protected the evidence. This lesson delivers the second half
 
 **What cleaning reveals.** With grime gone, the real inspection list appears: cracks that were filled flush with dirt; corrosion pitting under deposits; chafe marks where a line, bundle or duct has been rubbing; fretting dust at a joint; loose or missing protective treatment; damaged sealant that was invisible under dust. Electrical installations deserve special mention: accumulated contamination on wiring and connectors both hides damage and degrades the installation, so cleaning there is inspection and prevention at once — done gently, with approved methods, and without disturbing clamping and support.
 
+<img src="/figures/originals/fretting-corrosion-fig8-17-insp1-3-4.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
 **Judge the clean surface, not the memory.** After cleaning, perform the inspection as a fresh act: proper light, proper angles, aids as needed, and criteria in hand. Resist grading the part by how it looked dirty — a component that "looked terrible" may be fully serviceable clean, and one that looked merely dusty may show a crack that grounds the aircraft. The clean surface is the first thing you have actually inspected; everything before was reconnaissance.
 
 **Leave it protected.** Inspection cleaning often removes, along with the dirt, some of the protection the surface relied on — preservatives disturbed, finishes opened by corrosion removal, sealant renewed. The job is finished only when the area is left in its proper state: treatments restored as the data requires, no cleaning residue or foreign material left behind, and the area dry and protected. A clean, unprotected surface is tomorrow's corrosion finding already scheduled.
@@ -92,10 +96,6 @@ The previous lesson protected the evidence. This lesson delivers the second half
 **On the ramp:** Sequence every dirty-area job in three spoken steps: read it, clean it, then inspect it — and never let step two borrow methods the data does not allow. At a suspected leak, clean it dry, run the system as directed, and watch for the first fresh wetness: that is your source, found by method rather than by guessing.
 
 **Key terms:** *Maintenance-induced damage* — damage caused by maintenance activity itself, including incorrect cleaning methods. *Fretting* — wear at a contacting interface under small relative movement, often first visible as fine debris or dust at the joint — a warning sign of looseness. *Controlled cleaning* — cleaning in a planned sequence that reveals sources and condition instead of redistributing contamination.
-
-<img src="/figures/originals/fretting-corrosion-fig8-17-insp1-3-4.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
 
 
 ---
