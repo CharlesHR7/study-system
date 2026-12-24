@@ -20,6 +20,11 @@ Finally, marking out includes the allowances that are not part of the finished p
 
 **Key terms:** *Marking out* — transferring a part's flat pattern — outline, holes and bend lines — onto the sheet before cutting and forming. *Datum* — the single true edge or line from which all layout dimensions are measured. *Flat pattern* — the developed flat shape of a part, including the material its bends will consume. *Grain direction* — the direction imparted to sheet metal by rolling, affecting how it may be bent without cracking. *Stress raiser* — a notch, scratch or sharp feature that concentrates stress and can start a crack.
 
+<img src="/figures/originals/flat-pattern-fig4-130-easa-m7-14-1.jpg" alt="Flat pattern layout" width="720" loading="lazy" decoding="async">
+
+*Figure — Flat pattern layout — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-130 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.2 — Bend Allowance: The Calculation
@@ -38,6 +43,31 @@ Errors here have a signature: the part is the right shape and the wrong size, co
 
 **Key terms:** *Bend allowance* — the length of material consumed by a bend, measured along the neutral axis through the bend. *Neutral axis* — the layer within a bend that neither stretches nor compresses, whose length is unchanged by bending. *Setback* — the distance from the tangent point of a bend to the mould point where the extended flat faces would meet. *Inside bend radius* — the radius of the inner face of a bend, one of the factors deciding bend allowance. *Mould point* — the point where the extended planes of two flat faces of a bent part would intersect.
 
+<img 
+
+<img src="/figures/originals/neutral-axis-fig4-126-easa-m7-14-2.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-129-easa-m7-14-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-128-easa-m7-14-2.jpg" alt="Bend allowance" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-127-easa-m7-14-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
+src="/figures/originals/bend-allowance-fig4-120-easa-m7-14-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.3 — Bending and Forming Sheet Metal
@@ -55,6 +85,11 @@ The formed part is then checked as Lesson 14.4 describes — but the forming han
 **On the ramp:** prove the bend on a test piece of the same material and thickness first — radius, springback and angle — before the repair sheet goes into the brake. Scrap is the cheapest teacher in the workshop; let it teach on offcuts, not on the part.
 
 **Key terms:** *Minimum bend radius* — the smallest inside radius to which a given material and thickness may be bent without cracking, as given in the approved data. *Springback* — the partial return of formed metal towards its flat state when the forming force is released. *Brake* — a folding machine that clamps sheet and folds a straight bend along a line. *Work hardening* — the increase in hardness and brittleness of metal caused by cold working such as bending. *Cladding* — a thin surface layer on sheet metal, applied for corrosion protection, which forming must not damage.
+
+<img src="/figures/originals/shrinking-stretching-fig4-66-easa-m7-14-3.jpg" alt="Shrinking and stretching tools" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrinking and stretching tools — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-66 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -94,3 +129,7 @@ The record is the last act of inspection: material and batch where required, the
 | Work hardening | Increased hardness and brittleness caused by cold working such as bending |
 | Edge distance | The distance from a hole centre to the sheet edge, which must meet the specified minimum |
 | Structural repair manual (SRM) | The manufacturer's approved data giving repair schemes and limits for structure |
+
+<img src="/figures/originals/single-lap-fig4-5-easa-m7-14-4.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*

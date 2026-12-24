@@ -26,6 +26,16 @@ In service, power is measured rather than calculated. On the test bench a dynamo
 
 **Key terms:** *PLANK formula* — The indicated-power relation: power proportional to mean effective Pressure, stroke Length, power strokes per minute (N) and number of cylinders (K). *Power stroke frequency* — For a four-stroke cylinder, one power stroke per two crankshaft revolutions — rpm divided by two per cylinder. *Manifold pressure* — The absolute pressure in the induction manifold, a primary measure of the power a piston engine is developing. *Power chart* — The manufacturer's table or graph giving expected power for combinations of rpm, manifold pressure, altitude and temperature. *Test bench* — A rig on which an engine is run against a dynamometer so its output can be measured directly.
 
+<img 
+
+<img src="/figures/originals/manifold-pressure-fig10-37-easa-m16-2-2.jpg" alt="Manifold pressure gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Manifold pressure gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-37 (U.S. Government work, public domain).*
+src="/figures/originals/manifold-pressure-fig5-35-easa-m16-2-2.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
+
+*Figure — Manifold pressure gauge indicating absolute pressure — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-35 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.3 — Factors Affecting Power: Air, Heat and the Engine Itself

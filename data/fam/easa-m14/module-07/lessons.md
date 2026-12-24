@@ -14,6 +14,16 @@ The **forces** on the blade complete the picture: the aerodynamic force whose fo
 
 **Key terms:** *Blade element theory* — The analysis of a propeller blade as a series of aerofoil sections, each meeting a relative airflow from rotation and forward speed combined. *Blade angle* — The angle between a blade section's chord line and the plane of rotation, measured at a reference station. *Angle of attack (propeller)* — The angle between a blade section's chord line and its relative airflow. *Centrifugal twisting moment* — The tendency of centrifugal force to twist a propeller blade toward fine (low) pitch. *Thrust bending force* — The forward bending load on a propeller blade produced by the thrust it generates.
 
+<img 
+
+<img src="/figures/originals/blade-elements-fig7-6-easa-m14-7-1.jpg" alt="Typical propeller blade elements" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical propeller blade elements — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
+src="/figures/originals/blade-angle-fig7-35-easa-m14-7-1.jpg" alt="Blade angle measurement" width="720" loading="lazy" decoding="async">
+
+*Figure — Blade angle measurement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-35 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Speed Control and Pitch Change: The Electrical/Electronic Heart
@@ -26,6 +36,31 @@ The **pitch change mechanisms** divide by their energy source: hydraulic mechani
 
 **Key terms:** *Constant-speed unit* — A governor that holds selected rpm by varying blade angle as power and flight conditions change. *Propeller control unit* — The (electronic) unit that schedules blade angle for governing, feathering, reverse and protection on modern turboprops. *Beta range* — The ground operating range in which the power lever schedules blade angle directly, including reverse. *Feathering* — Rotating the blades to the angle of minimum drag and rotation, used after engine failure or shutdown. *Slip rings / rotating transfer* — The brush-and-ring or contactless means of passing electrical power and signals between airframe and rotating propeller hub.
 
+<img 
+
+<img src="/figures/originals/propeller-control-fig7-48-easa-m14-7-2.jpg" alt="Propeller control system schematic" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller control system schematic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-48 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/feathering-installation-fig7-57-easa-m14-7-2.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m14-7-2.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-24-easa-m14-7-2.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+src="/figures/originals/constant-speed-fig9-78-easa-m14-7-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.3 — Feathering, Reverse Pitch and Overspeed Protection
@@ -37,6 +72,21 @@ Three functions protect the aircraft from its own propeller. **Feathering** turn
 **On the ramp:** test what protects you. Feathering, reverse interlocks and overspeed trips sit idle for years; their functional tests at maintenance are the only proof they would work on the one day they are needed.
 
 **Key terms:** *Autofeather* — An automatic system that feathers the propeller of an engine sensed to have failed, without crew action. *Reverse pitch* — A negative blade angle producing rearward thrust for braking and ground manoeuvre. *Overspeed governor* — An independent governor that limits propeller rpm if the primary governing fails. *Pitch lock* — A mechanical lock that freezes blade angle on loss of pitch-change pressure, preventing a runaway to fine pitch. *Windmilling* — The rotation of a propeller (and engine) driven by the airflow alone, producing drag after engine failure.
+
+<img 
+
+<img src="/figures/originals/feathering-installation-fig7-57-easa-m14-7-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m14-7-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+src="/figures/originals/constant-speed-fig7-24-easa-m14-7-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +101,27 @@ On multi-engine aircraft, unsynchronised propellers beat against each other — 
 **Key terms:** *Synchronising* — The automatic matching of all propellers' rpm to a master engine's propeller speed. *Synchrophasing* — The control of the relative angular phase between propellers, in addition to equal rpm, to minimise cabin noise and vibration. *Propeller de-icing (electrical)* — The shedding of accumulated ice from blades by cyclically heated mats on the blade leading edges. *Propeller anti-icing (fluid)* — The prevention of ice formation by a fluid film distributed over the blade from the hub. *Composite propeller blade* — A blade built of fibre-reinforced composite material, lighter and more damage-tolerant in service, with its own inspection and repair scheme.
 
 **Licence bridge:** sub-module **14.3 Propeller systems** is examined at **Level 2** for **Category B2** (general knowledge, applicable — the level of this module of the course). The Module 14 examination, under Appendix II to Part-66, is **32 multiple-choice questions in 40 minutes** at a pass mark of **75 percent**, with **no essay questions**. Module 14 exists only in the Category B2 track. The Module 14 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/blade-airfoil-fig7-2-easa-m14-7-4.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/blade-elements-fig7-6-easa-m14-7-4.jpg" alt="Typical propeller blade elements" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical propeller blade elements — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/synchrophasing-system-fig7-31-easa-m14-7-4.jpg" alt="Synchrophasing system" width="720" loading="lazy" decoding="async">
+
+*Figure — Synchrophasing system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-31 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/blade-cross-fig7-7-easa-m14-7-4.jpg" alt="Cross-section of a propeller blade" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-section of a propeller blade — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-7 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/starter-ring-fig5-10-easa-m14-7-4.jpg" alt="Starter ring gear mounted on the propeller hub" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter ring gear mounted on the propeller hub — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-10 (U.S. Government work, public domain).*
+
 
 ---
 

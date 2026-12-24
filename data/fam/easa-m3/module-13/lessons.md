@@ -60,6 +60,15 @@ Phase sequence — the order in which the three voltages peak, ABC or ACB — so
 
 **Key terms:** *Single-phase* — An AC system of one alternating voltage, whose power pulsates to zero twice per cycle. *Three-phase* — An AC system of three voltages 120° apart, delivering constant total power and producing rotating fields. *Phase voltage* — The voltage between one line and neutral in a star system (115 V on the standard aircraft system). *Line voltage* — The voltage between two lines: √3 × phase voltage (200 V on the standard aircraft system). *Phase sequence* — The order (e.g. A-B-C) in which the phase voltages reach their peaks; it decides three-phase motor direction.
 
+<img src="/figures/originals/rotating-magnetic-fig12-307-easa-m3-13-4.jpg" alt="Rotating magnetic field developed by application of three-phase voltages" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotating magnetic field developed by application of three-phase voltages — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-307 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/phase-of-fig12-124-easa-m3-13-4.jpg" alt="Phase of current and voltage" width="720" loading="lazy" decoding="async">
+
+*Figure — Phase of current and voltage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-124 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 13 Glossary

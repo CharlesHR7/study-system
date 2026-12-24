@@ -14,6 +14,11 @@ The same thermoelectric principle, in different alloys and ranges, measures **cy
 
 **Key terms:** *Thermocouple* — A temperature sensor of two dissimilar conductors joined at a measuring junction, generating a voltage proportional to the temperature difference along it. *Exhaust gas temperature (EGT)* — The temperature of the exhaust gas measured downstream of the turbine, the primary hot-section limit and health parameter. *Interstage turbine temperature (ITT)* — Turbine temperature measured between turbine stages, used as the limiting temperature on many turboprops and turboshafts. *Cold-junction compensation* — Correction of a thermocouple reading for the temperature at the circuit's reference junction. *Cylinder head temperature (CHT)* — The temperature of a piston engine's cylinder head, measured by thermocouple or resistance probe, indicating cooling and mixture health.
 
+<img src="/figures/originals/cylinder-head-fig10-39-easa-m14-6-1.jpg" alt="Cylinder head temperature gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Cylinder head temperature gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-39 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Speed and Thrust Indication: N1, N2, EPR
@@ -26,6 +31,11 @@ Thrust itself cannot be weighed in flight, so it is indicated by proxy. On the t
 
 **Key terms:** *N1* — The rotational speed of the low-pressure spool and fan, expressed as a percentage of its reference value; the usual thrust-setting parameter on turbofans. *N2* — The rotational speed of the high-pressure (core) spool, expressed as a percentage of its reference value. *Pulse probe (speed sensor)* — A magnetic sensor generating a pulse for each passing tooth or blade, whose frequency is proportional to rotational speed. *Engine pressure ratio (EPR)* — The ratio of turbine discharge (jet pipe) pressure to intake pressure, used as a thrust indication on engines so equipped. *Tachometer generator* — An engine-driven generator whose output frequency is proportional to shaft speed, used in classic tachometer systems.
 
+<img src="/figures/originals/engine-pressure-fig10-72-easa-m14-6-2.jpg" alt="Engine pressure ratio indications" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine pressure ratio indications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-72 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.3 — Pressures, Flows and Torque: Oil, Fuel, Manifold Pressure
@@ -37,6 +47,31 @@ Two parameters belong to the shaft and piston worlds. **Manifold pressure** on t
 **On the ramp:** torque and manifold pressure are the power gauges of their worlds, as N1 is of the fan's. Know which parameter a type sets power by, and you know which indication failure grounds it.
 
 **Key terms:** *Fuel flow transmitter* — A sensor in the fuel feed line that converts fuel flow into an electrical signal for indication and totalising. *Manifold pressure gauge* — An aneroid instrument indicating induction manifold pressure, the piston engine's primary power reference. *Torquemeter* — A system measuring shaft torque — by shaft twist (phase displacement) or gearbox reaction oil pressure — for power indication. *Resistance bulb* — A temperature sensor whose electrical resistance changes predictably with temperature, used for oil and coolant temperature. *Pressure transmitter* — A sensor converting fluid pressure into an electrical signal, by variable resistance, capacitance or strain effect.
+
+<img 
+
+<img src="/figures/originals/turbofan-torsion-fig5-21-easa-m14-6-3.jpg" alt="Turbofan engine, torque creating torsion in the shaft" width="720" loading="lazy" decoding="async">
+
+*Figure — Turbofan engine, torque creating torsion in the shaft — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-21 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/piston-engine-fig5-6-easa-m14-6-3.jpg" alt="Piston engine and torque" width="720" loading="lazy" decoding="async">
+
+*Figure — Piston engine and torque — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-6 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/manifold-pressure-fig10-37-easa-m14-6-3.jpg" alt="Manifold pressure gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Manifold pressure gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-37 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/manifold-pressure-fig5-35-easa-m14-6-3.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
+
+*Figure — Manifold pressure gauge indicating absolute pressure — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-35 (U.S. Government work, public domain).*
+src="/figures/originals/psig-fuel-fig5-34-easa-m14-6-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
+
 
 ---
 

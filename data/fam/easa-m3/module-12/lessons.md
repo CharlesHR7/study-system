@@ -16,6 +16,11 @@ Around the loop stand the machine's named parts, each earning its place: the **f
 
 **Key terms:** *DC machine* — A machine converting between mechanical and DC electrical energy, usable as motor or generator. *Armature* — The rotating winding of a DC machine, in which EMF is induced (generator) or force produced (motor). *Commutator* — The segmented rotating switch that reverses connections each half-turn, giving DC output (generator) or continuous torque (motor). *Brushes* — Carbon blocks riding the commutator, carrying current between the rotating armature and the external circuit. *Field system* — The poles and windings (or permanent magnets) producing the machine's magnetic flux.
 
+<img src="/figures/originals/commutator-and-fig12-298-easa-m3-12-1.jpg" alt="Commutator and brushes" width="720" loading="lazy" decoding="async">
+
+*Figure — Commutator and brushes — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-298 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.2 — The DC Generator: Output and Direction
@@ -30,6 +35,26 @@ Output in service is bounded by heat and by the machine's own behaviour: armatur
 
 **Key terms:** *Generated EMF* — The EMF induced in a generator's armature, proportional to flux and speed (E ∝ ΦN). *Fleming's Right-Hand Rule* — The generator rule: thuMb Motion, First finger Field, seCond finger induced Current. *Armature reaction* — The distortion of a machine's main field by the armature current's own field, disturbing commutation. *Reverse-current relay* — The device that disconnects a generator whose voltage has fallen below the battery's, preventing motoring. *Interpoles* — Small auxiliary poles between the main poles, correcting commutation against armature reaction.
 
+<img 
+
+<img src="/figures/originals/operation-of-fig12-275-easa-m3-12-2.jpg" alt="Operation of a basic DC generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Operation of a basic DC generator — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-275 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/basic-dc-fig12-274-easa-m3-12-2.jpg" alt="Basic DC generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic DC generator — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-274 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/generator-left-fig12-106-easa-m3-12-2.jpg" alt="An application of the generator left-hand rule" width="720" loading="lazy" decoding="async">
+
+*Figure — An application of the generator left-hand rule — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-106 (U.S. Government work, public domain).*
+src="/figures/originals/reverse-current-fig9-62-easa-m3-12-2.jpg" alt="Reverse-current relay" width="720" loading="lazy" decoding="async">
+
+*Figure — Reverse-current relay — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-62 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.3 — The DC Motor: Torque, Speed and Direction
@@ -43,6 +68,11 @@ The starting problem deserves its own sentence. At standstill there is no back E
 **On the ramp:** a DC motor that slows under load and draws more current is not failing — it is regulating itself exactly as designed. The failures are the extremes: no back EMF because it cannot turn (a stalled motor cooks), or no torque because flux or current is missing. Diagnose which term of T ∝ Φ × Iₐ has gone missing.
 
 **Key terms:** *Torque* — The turning force at a motor's shaft, proportional to flux and armature current. *Back EMF (motor)* — The EMF induced in a motor's armature by its rotation, opposing the supply and limiting current. *Stall* — The state of a motor prevented from rotating, drawing maximum current with no back EMF. *Angular speed* — Rotation rate, with which back EMF and output power both scale.
+
+<img src="/figures/originals/basic-dc-fig12-296-easa-m3-12-3.jpg" alt="Basic DC motor operation" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic DC motor operation — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-296 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +89,27 @@ The **starter generator** closes the sub-module by uniting its two halves: one m
 **On the ramp:** never run a series motor unloaded on the bench 'just to test it' — unloaded is precisely its dangerous state. And when a starter-generator misbehaves, name the life it was living: starting faults and generating faults share a casing, not a cause.
 
 **Key terms:** *Series motor* — A DC motor whose field winding carries the armature current: very high starting torque, speed varying strongly with load. *Shunt motor* — A DC motor whose field winding is across the supply: nearly constant flux and speed. *Compound motor* — A DC motor with both series and shunt field windings, blending their characteristics. *Starter generator* — A single engine-mounted DC machine that motors for starting and generates in flight. *Runaway* — The dangerous overspeeding of an unloaded series motor as its flux collapses.
+
+<img src="/figures/originals/typical-starter-fig5-16-easa-m3-12-4.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/starter-generator-fig5-17-easa-m3-12-4.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/starter-generator-fig5-18-easa-m3-12-4.jpg" alt="Starter generator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-18 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/starter-generator-fig9-55-easa-m3-12-4.jpg" alt="Starter-generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter-generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-55 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/series-motor-fig12-299-easa-m3-12-4.jpg" alt="Series motor" width="720" loading="lazy" decoding="async">
+
+*Figure — Series motor — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-299 (U.S. Government work, public domain).*
+
 
 ---
 

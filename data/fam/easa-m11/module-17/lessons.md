@@ -16,6 +16,11 @@ Duct integrity is the servicing theme: ducts at high temperature and pressure, b
 
 **Key terms:** *Pneumatic manifold* — The duct collecting bleed air from all sources and distributing it to the users. *Bleed regulating valve* — The valve holding manifold pressure to its schedule from an engine bleed source. *Ground pneumatic connection* — The connector for a ground air cart supplying the pneumatic system. *Duct leak detection* — The sensing loops detecting hot-air leaks along pneumatic ducts. *Crossbleed* — The use of one source's air by another engine's or side's users through the manifold.
 
+<img src="/figures/originals/regulating-and-fig5-23-easa-m11-17-1.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.2 — Vacuum Systems and Their Instruments
@@ -30,6 +35,11 @@ For B3 and B1.2 candidates this is Level 3 knowledge because the vacuum system i
 
 **Key terms:** *Vacuum system* — The engine-driven pump system supplying suction to air-driven gyroscopic instruments. *Suction gauge* — The cockpit gauge showing vacuum system pressure, whose green range certifies gyro operation. *Relief valve (vacuum)* — The valve regulating system suction to its set value. *Air-driven gyro* — A gyroscopic instrument whose rotor is spun by an airflow through the instrument. *Central air filter* — The filter protecting the vacuum system and gyros from pump carbon and atmospheric contamination.
 
+<img src="/figures/originals/vacuum-suction-fig10-19-easa-m11-17-2.jpg" alt="Vacuum suction gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Vacuum suction gauge — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-19 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.3 — Pumps: Engine-Driven, Electric and Vacuum Pumps
@@ -43,6 +53,31 @@ Close with the diagnostic order the syllabus implies: instruments slow or flagge
 **On the ramp:** a vacuum pump dies suddenly but announces itself for months: falling suction at low rpm, a filter overdue, a gauge that needs a moment to rise. Read the announcements; the failure keeps the appointment they describe.
 
 **Key terms:** *Vane pump* — A rotary pump with sliding carbon vanes in an eccentric rotor, the classic engine-driven vacuum pump. *Shear coupling* — The pump drive section designed to fail first if the pump seizes, protecting the engine drive. *Dry-running pump* — A pump operating without oil lubrication, as vacuum pumps must to keep instrument air clean. *Standby vacuum pump* — An electric or alternative pump backing up the engine-driven vacuum source. *Suction trend* — The recorded behaviour of vacuum over time, whose deterioration predicts pump failure.
+
+<img 
+
+<img src="/figures/originals/vane-type-fig12-28-easa-m11-17-3.jpg" alt="Vane-type power pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Vane-type power pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-28 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-55-easa-m11-17-3.jpg" alt="The bypass feature in a vane-type fuel pump allows fuel to flow through the pump during starting or when the pump is inoperative" width="720" loading="lazy" decoding="async">
+
+*Figure — The bypass feature in a vane-type fuel pump allows fuel to flow through the pump during starting or when the pump is inoperative — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-53-easa-m11-17-3.jpg" alt="The basic mechanism of a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The basic mechanism of a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-53 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-54-easa-m11-17-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
+src="/figures/originals/compensated-vane-fig14-56-easa-m11-17-3.jpg" alt="A compensated vane pump is used in engine-driven applications" width="720" loading="lazy" decoding="async">
+
+*Figure — A compensated vane pump is used in engine-driven applications — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-56 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +94,19 @@ The module's closing discipline is safety: bleed ducts are hot, pressurised and 
 **Key terms:** *Air turbine starter* — An engine starter motor driven by pneumatic manifold air. *Reservoir pressurisation* — The use of bleed air to pressurise hydraulic reservoirs and water tanks. *Source substitution* — Diagnosing or operating by exchanging pneumatic sources (engine, APU, ground) to isolate a fault. *Manifold fault* — A fault in the shared pneumatic supply presenting as simultaneous faults in several user systems. *Duct burst protection* — The detection and shut-off provisions limiting the damage of a failed pneumatic duct.
 
 **Licence bridge:** — **Sub-module 11.16, Pneumatic/vacuum (ATA 36)** — (a) Systems and (b) Pumps are each examined at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, and Level 2 for B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/air-turbine-fig5-20-easa-m11-17-4.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/air-turbine-fig5-21-easa-m11-17-4.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/air-turbine-fig5-22-easa-m11-17-4.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-22 (U.S. Government work, public domain).*
+
 
 ---
 

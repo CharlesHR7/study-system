@@ -14,6 +14,11 @@ The loads vocabulary is the B1 world's daily bread, asked here at concept level:
 
 **Key terms:** *Primary structure* — Structure carrying the main flight and ground loads, whose failure would be catastrophic. *Fail-safe* — A design philosophy in which the failure of one structural element is survived by redistribution of load to remaining elements. *Damage tolerance* — A design philosophy assuming cracks exist and grow slowly and detectably, with inspections set to find them before they become critical. *Safe-life* — A design philosophy in which a component is retired at a calculated life before fatigue failure is expected. *Fatigue* — Progressive structural cracking under repeated (cyclic) loading.
 
+<img src="/figures/originals/fail-safe-fig1-30-easa-m13-2-1.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.2 — Zones, Stations and the Language of Location
@@ -25,6 +30,21 @@ For the avionics engineer the zoning system is not bureaucracy: the wiring diagr
 **On the ramp:** learn the zone numbers of your type the way you learn its bay layout. 'Zone 122' on a task card is an address; the mechanic who has to ask where it is loses the shift's first hour.
 
 **Key terms:** *Station* — A measured position on the airframe from a datum, used to locate structure and equipment precisely. *Zone* — A numbered division of the aircraft (ATA zoning) used to organise access, inspection and documentation. *Datum* — The reference point or plane from which station measurements are made. *Zonal inspection* — A general visual inspection of a zone for condition and security, forming part of the maintenance programme. *System installation provisions* — The brackets, raceways and separations designed into the structure for the installation of systems.
+
+<img 
+
+<img src="/figures/originals/large-turbofan-fig9-7-easa-m13-2-2.jpg" alt="Large turbofan engine fire zones" width="720" loading="lazy" decoding="async">
+
+*Figure — Large turbofan engine fire zones — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-7 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/blade-elements-fig7-6-easa-m13-2-2.jpg" alt="Typical propeller blade elements" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical propeller blade elements — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
+src="/figures/originals/fuselage-stations-fig1-88-easa-m13-2-2.jpg" alt="The various fuselage stations relative to a single point of origin illustrated in inches or some other measurement (if of foreign development)" width="720" loading="lazy" decoding="async">
+
+*Figure — The various fuselage stations relative to a single point of origin illustrated in inches or some other measurement (if of foreign development) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-88 (U.S. Government work, public domain).*
+
 
 ---
 

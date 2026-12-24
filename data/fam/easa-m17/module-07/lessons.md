@@ -14,6 +14,11 @@ The threats differ by material, as construction taught: wood fears moisture move
 
 **Key terms:** *Preservation* — The procedures that protect a propeller against corrosion, moisture and deterioration for a defined period out of service. *Storage period* — The period for which a stated preservation procedure protects the propeller, after which represervation or inspection falls due. *False brinelling* — Wear of bearing surfaces caused by vibration or load while stationary, marking the races at the contact points. *Corrosion protection* — The coatings, oils and coverings applied to prevent corrosion of metal propeller parts during storage and service.
 
+<img src="/figures/originals/organic-film-fig6-2-easa-m17-7-1.jpg" alt="Elimination of corrosion by application of an organic film to metal surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Elimination of corrosion by application of an organic film to metal surface — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Preservation Procedures: Blades, Hub and Coverings

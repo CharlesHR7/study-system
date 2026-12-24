@@ -16,6 +16,11 @@ Aircraft are full of both. A landing-light switch is open loop. An autopilot hol
 
 **Key terms:** *Servomechanism* — A closed-loop control system that drives an output to a demanded value using feedback of the output's actual state. *Open-loop system* — A control system with no feedback: the output is not measured or corrected. *Error signal* — The difference between the demanded value and the measured actual value, which drives a servo's correction. *Feedback* — The return of a measurement of the output to the input comparison point of a control system.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m4-8-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Feedback, Follow-Up and the Analogue Transducer
@@ -29,6 +34,11 @@ The **analogue transducer** is the translator between the physical world and the
 **On the ramp:** a servo driving hard against a stop with zero indicated error is usually believing a lying transducer. The loop is innocent; it achieved exactly the position it was told it had. Test the witness before the muscle.
 
 **Key terms:** *Negative feedback (servo)* — Feedback that opposes the demand, so the loop settles when measurement cancels demand. *Follow-up* — The feedback arrangement by which the output's movement reduces the error signal as the demand is approached. *Analogue transducer* — A device converting a physical quantity (position, pressure, temperature) into a proportional continuous electrical signal. *Summing point* — The point in a control loop where demand and feedback are compared to produce the error signal.
+
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m4-8-2.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
 
 ---
 

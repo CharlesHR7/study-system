@@ -16,6 +16,11 @@ Know, for each surface on a type: what commands it, what powers it, what indicat
 
 **Key terms:** *Primary flight controls* — The ailerons, elevator and rudder (and their assisting spoilers) that manoeuvre the aircraft continuously. *Secondary flight controls* — The flaps, slats, spoilers in symmetric roles and trim systems that configure and trim the aircraft. *Asymmetry protection* — The monitoring that stops a high-lift system if left and right surfaces disagree in position. *Trim system* — A system adjusting the neutral position of a control axis (for example the trimmable stabiliser) to relieve sustained control loads. *Power drive unit* — The central motor unit driving a high-lift system through torque tubes or transmissions.
 
+<img src="/figures/originals/pitot-static-fig10-22-easa-m11-10-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
+
+*Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.2 — Actuation and Protection: Manual, Hydraulic, Pneumatic, Feel and Guards
@@ -59,6 +64,11 @@ The paperwork is part of the rigging: travels, tensions and balance figures are 
 **Key terms:** *Rigging* — The adjustment of a control system so that travels, tensions, neutral positions and stops match the manual's values. *Cable tension* — The tightness of a control cable, set from a chart corrected for temperature and measured with a tensiometer. *Rigging pin* — A pin inserted at defined points to lock a control run in its neutral position during adjustment. *Travel* — The total angular or linear movement of a control surface between its stops. *Balance rig* — The equipment that measures a control surface's weight and moment about its hinge line.
 
 **Licence bridge:** — **Sub-module 11.9, Flight controls (ATA 27)** — (a) Primary and secondary flight controls at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, Level 2 for B3**; (b) Actuation and protection and (c) System operation at **Level 1 for A1 and Level 3 for B1.1 only**; (d) Balancing and rigging at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, Level 2 for B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/cable-rigging-fig2-89-easa-m11-10-4.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
+
 
 ---
 

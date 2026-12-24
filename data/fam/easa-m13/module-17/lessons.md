@@ -14,6 +14,21 @@ The B2's interest starts at the sensors on this iron: brake temperature and wear
 
 **Key terms:** *Oleo-pneumatic strut* — A shock absorber using oil and compressed gas to absorb landing energy. *Fusible plug* — A tyre/wheel plug that melts at high temperature to deflate the tyre safely before it can burst. *Carbon brake* — A brake using carbon discs, light and heat-tolerant, whose wear and temperature are monitored. *Anti-skid* — The system modulating brake pressure per wheel to prevent skidding and maximise braking. *Autobrake* — The system applying a selected deceleration automatically after touchdown (and in rejected take-off).
 
+<img 
+
+<img src="/figures/originals/anti-skid-fig13-111-easa-m13-17-1.jpg" alt="An anti-skid control valve uses a torque motor controlled flapper in the first stage of the valve to adjust pressure on a spool in the second stage of the valve to build or relieve pressure to the brake" width="720" loading="lazy" decoding="async">
+
+*Figure — An anti-skid control valve uses a torque motor controlled flapper in the first stage of the valve to adjust pressure on a spool in the second stage of the valve to build or relieve pressure to the brake — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-111 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/anti-skid-fig13-108-easa-m13-17-1.jpg" alt="The stator of an anti-skid wheel sensor is mounted in the axle, and the rotor is coupled to the wheel hub spider that rotates with the wheel" width="720" loading="lazy" decoding="async">
+
+*Figure — The stator of an anti-skid wheel sensor is mounted in the axle, and the rotor is coupled to the wheel hub spider that rotates with the wheel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-108 (U.S. Government work, public domain).*
+src="/figures/originals/anti-skid-fig13-107-easa-m13-17-1.jpg" alt="A wheel sensor (left), a control unit (center), and a control valve (right) are components of an anti-skid system. A sensor is located on each wheel equipped with a brake assembly. An anti-skid control valve for each brake assembly is controlled from a single central control unit" width="720" loading="lazy" decoding="async">
+
+*Figure — A wheel sensor (left), a control unit (center), and a control valve (right) are components of an anti-skid system. A sensor is located on each wheel equipped with a brake assembly. An anti-skid control valve for each brake assembly is controlled from a single central control unit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-107 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.2 — The System: Extension, Retraction, Locks and Doors (Level 3)
@@ -37,6 +52,26 @@ The brake system is a control system wearing iron clothes. Pedals (or autobrake 
 **On the ramp:** anti-skid faults hide in wheel-speed signals: a chafed tachometer harness makes a healthy brake system release a good wheel. In braking, as in autoflight, suspect the senses before the muscle.
 
 **Key terms:** *Brake control unit* — The controller metering brake pressure from pedal/autobrake demands with anti-skid protection. *Touchdown protection* — Anti-skid logic preventing brake application before wheel spin-up after landing. *Rejected take-off (RTO) autobrake* — The autobrake mode applying maximum braking automatically on a high-speed rejected take-off. *Steering authority limiting* — The reduction of nosewheel steering angle available as groundspeed rises. *Wheel speed tachometer* — The sensor feeding each wheel's speed to the anti-skid system.
+
+<img 
+
+<img src="/figures/originals/nose-wheel-fig13-53-easa-m13-17-3.jpg" alt="Hydraulic system flow diagram of large aircraft nose wheel steering system" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydraulic system flow diagram of large aircraft nose wheel steering system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-53 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/light-aircraft-fig13-51-easa-m13-17-3.jpg" alt="Nose wheel steering on a light aircraft often uses a push-pull rod system connected to the rudder pedals" width="720" loading="lazy" decoding="async">
+
+*Figure — Nose wheel steering on a light aircraft often uses a push-pull rod system connected to the rudder pedals — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-51 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/nose-wheel-fig13-7-easa-m13-17-3.jpg" alt="A nose wheel steering tiller located on the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — A nose wheel steering tiller located on the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-7 (U.S. Government work, public domain).*
+src="/figures/originals/large-aircraft-fig13-52-easa-m13-17-3.jpg" alt="Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units" width="720" loading="lazy" decoding="async">
+
+*Figure — Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-52 (U.S. Government work, public domain).*
+
 
 ---
 

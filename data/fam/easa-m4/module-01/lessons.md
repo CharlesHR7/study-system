@@ -16,6 +16,11 @@ Why begin with symbols? Because the diagram is the contract between the designer
 
 **Key terms:** *Diode* — A two-terminal semiconductor device that conducts current essentially in one direction only. *Anode* — The diode terminal toward which conventional current flows when the diode conducts; the triangle of the symbol. *Cathode* — The diode terminal from which conventional current leaves; the bar of the symbol, marked by a band on the device. *Gate* — The control terminal of a thyristor; a pulse at the gate allows the device to conduct.
 
+<img src="/figures/originals/zener-diode-fig9-72-easa-m4-1-1.jpg" alt="Zener diode" width="720" loading="lazy" decoding="async">
+
+*Figure — Zener diode — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-72 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — The PN Junction: Characteristics and Properties
@@ -30,6 +35,11 @@ Two properties ride on the curve. First, the forward drop is not zero — a cond
 
 **Key terms:** *PN junction* — The boundary between p-type and n-type semiconductor material; the working heart of every diode and transistor. *Depletion layer* — The thin region at a PN junction almost empty of free charge carriers, forming the junction barrier. *Forward bias* — Voltage applied in the conducting direction — anode positive with respect to cathode in a diode. *Breakdown voltage* — The reverse voltage at which a diode suddenly conducts heavily in the reverse direction.
 
+<img src="/figures/originals/forward-biased-fig12-212-easa-m4-1-2.jpg" alt="Forward biased PN junction" width="720" loading="lazy" decoding="async">
+
+*Figure — Forward biased PN junction — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-212 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.3 — Diodes in Series and Parallel
@@ -43,6 +53,11 @@ Aircraft power supplies use both arrangements in anger: series strings in high-v
 **On the ramp:** a failed diode in a series or parallel set is a set problem, not a single-part problem. Ask what the sharing did to the survivors before you sign for the single replacement the parts catalogue seems to offer.
 
 **Key terms:** *Series connection (diodes)* — Diodes connected end to end so the same current flows through each and their blocking voltages add. *Parallel connection (diodes)* — Diodes connected across the same two points so the voltage is common and their currents add. *Equalising resistor* — A resistor placed across each diode of a series string to force the reverse voltage to share evenly. *Thermal runaway* — The self-reinforcing rise of current and temperature in a device whose conduction increases as it heats.
+
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m4-1-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -16,6 +16,11 @@ Where the defect is **corrosion**, the syllabus names the full treatment cycle a
 
 **Key terms:** *Visual inspection* — the systematic examination of a surface by eye, aided by light, mirrors and magnification, under conditions of access and cleanliness that give defects a chance to be seen. *Defect* — any condition — crack, corrosion, damage, wear, leakage or insecurity — that departs from the approved state of the item. *Corrosion* — the deterioration of a metal by chemical or electrochemical attack from its environment. *Blend-out* — the smooth, gradual removal of material to eliminate damage or corrosion without creating a stress concentration. *Reprotection* — restoring the protective treatment and coating system to an area after corrosion removal or repair.
 
+<img src="/figures/originals/blend-multiple-fig8-25-easa-m7-19-1.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
+
+*Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 19.2 — General Repair Methods, the Structural Repair Manual and Control Programmes
@@ -45,6 +50,11 @@ The professional rule binding the six together: **the maintenance data specifies
 **On the ramp:** match the method to the defect you are hunting before you reach for the kit. Penetrant will never find a sub-surface void, ultrasonics will never be hurried by optimism, and a borescope finding is only as good as the access route and the light at its tip.
 
 **Key terms:** *Penetrant inspection* — NDT using a dye drawn into surface-breaking defects and developed into visible indications; finds only defects open to the surface. *Eddy current inspection* — NDT reading disturbances in currents induced in conductive material; detects surface and near-surface cracks, notably at fastener holes. *Ultrasonic inspection* — NDT reading echoes of high-frequency sound in the material; measures thickness and finds internal and laminar flaws. *Magnetic particle inspection* — NDT magnetising a ferromagnetic part so cracks gather magnetic particles into visible indications. *Radiographic inspection* — NDT imaging the interior of a part with X-rays or gamma rays; reveals voids, inclusions and hidden corrosion.
+
+<img src="/figures/originals/dye-penetrant-fig10-9-easa-m7-19-3.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -84,3 +94,11 @@ The last lesson of the sub-module is where the others are cashed in, because alm
 | Radiographic inspection | NDT imaging a part's interior with X-rays or gamma rays |
 | Borescope | An optical instrument carrying vision inside enclosed components through existing apertures |
 | Fault isolation | The structured narrowing of a symptom to its faulty element by logic and test |
+
+<img src="/figures/originals/troubleshooting-flowchart-fig4-22-easa-m7-19-4.jpg" alt="Troubleshooting flowchart" width="720" loading="lazy" decoding="async">
+
+*Figure — Troubleshooting flowchart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-22 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/battery-troubleshooting-fig9-39-easa-m7-19-4.jpg" alt="Battery troubleshooting guide" width="720" loading="lazy" decoding="async">
+
+*Figure — Battery troubleshooting guide — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-39 (U.S. Government work, public domain).*

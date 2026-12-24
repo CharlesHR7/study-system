@@ -16,6 +16,16 @@ Servicing discipline follows: loop resistance and insulation checks, detector cl
 
 **Key terms:** *Continuous-loop detector* — A fire detector in the form of a sensing loop whose pneumatic or electrical properties change with heat along its length. *Dual-loop system* — A detection arrangement with two independent loops, so one loop's failure degrades rather than disables protection. *Smoke detector* — A detector sensing smoke particles or light obscuration, used in cargo compartments and lavatories. *Fire warning* — The highest class of flight-deck warning, annunciating a detected fire. *False alarm* — A fire or smoke warning without a fire, operationally serious because it forces emergency action.
 
+<img 
+
+<img src="/figures/originals/thermocouple-fire-fig17-2-easa-m11-9-1.jpg" alt="Thermocouple fire warning circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermocouple fire warning circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-2 (U.S. Government work, public domain).*
+src="/figures/originals/thermocouple-fire-fig9-2-easa-m11-9-1.jpg" alt="Thermocouple fire warning circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermocouple fire warning circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.2 — Fire-Extinguishing Systems
@@ -29,6 +39,16 @@ The technician's hazards are the system's own: a charged bottle is a pressure ve
 **On the ramp:** treat every extinguisher bottle as loaded — because it is. Squib disconnected and the circuit safe before your hands go in, and the bottle's pressure and date checked like a life, not a line item.
 
 **Key terms:** *Extinguisher bottle* — The charged pressure vessel of extinguishing agent serving a fire zone. *Squib* — The electrically fired explosive charge that opens an extinguisher bottle's discharge. *Fire switch (handle)* — The crew control that isolates a fire zone and arms/fires its extinguishing. *Two-shot system* — An extinguishing installation providing two discharges for a zone. *Knock-down discharge* — The initial high-rate cargo discharge that suppresses the fire, followed by a metered discharge that maintains concentration.
+
+<img 
+
+<img src="/figures/originals/engine-fire-fig9-13-easa-m11-9-2.jpg" alt="Engine fire switch operation" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine fire switch operation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-13 (U.S. Government work, public domain).*
+src="/figures/originals/engine-fire-fig17-17-easa-m11-9-2.jpg" alt="Engine fire switch operation" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine fire switch operation — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-17 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +79,27 @@ Use is a crew skill, but the technician's part is the same as everywhere in this
 **Key terms:** *Portable fire extinguisher* — A hand-held extinguisher carried in the cabin and flight deck for fires accessible to the crew. *Class A fire* — A fire in ordinary combustible materials such as furnishings and paper, suited to water extinguishing. *Clean agent* — A gaseous extinguishing agent (halon or its replacements) suitable for electrical and mixed cabin fires. *Weight check* — The verification of an extinguisher's charge by comparing its weight with the stamped full weight. *Stowage (extinguisher)* — The marked, accessible and crash-secured bracket from which the extinguisher is taken in an emergency.
 
 **Licence bridge:** — **Sub-module 11.8, Fire protection (ATA 26), in the wording of Regulation (EU) 2025/111** — (a) Fire and smoke detection and warning systems, fire-extinguishing systems and system tests at **Level 3 for B1.1, B1.2 and B1.E** (raised from Level 1 by Regulation (EU) 2025/111), **Level 1 for A1 and A2, and not required for B3**; (b) Portable fire extinguisher at **Level 1 for every subcategory**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/portable-fire-fig17-11-easa-m11-9-4.jpg" alt="Portable fire extinguisher" width="720" loading="lazy" decoding="async">
+
+*Figure — Portable fire extinguisher — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-11 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/hrd-containers-fig17-12-easa-m11-9-4.jpg" alt="Built-in non-portable fire extinguisher containers (HRD bottles) on an airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Built-in non-portable fire extinguisher containers (HRD bottles) on an airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-12 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/extinguisher-pressure-fig9-18-easa-m11-9-4.jpg" alt="Fire extinguisher container pressure-temperature chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Fire extinguisher container pressure-temperature chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-18 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/fire-extinguisher-fig9-9-easa-m11-9-4.jpg" alt="Fire extinguisher containers (HRD bottles)" width="720" loading="lazy" decoding="async">
+
+*Figure — Fire extinguisher containers (HRD bottles) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-9 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/components-of-fig9-19-easa-m11-9-4.jpg" alt="Components of fire extinguisher container" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of fire extinguisher container — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-19 (U.S. Government work, public domain).*
+
 
 ---
 

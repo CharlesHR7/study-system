@@ -30,6 +30,11 @@ Hold the trio together — bias sets the point, the emitter resistor holds it ag
 
 **Key terms:** *Bias* — The steady DC voltages and currents applied to a transistor to set its working point before signal is applied. *Working point (Q point)* — The steady operating values of collector current and voltage around which the signal swings. *Stabilisation* — Circuit arrangements (notably the emitter resistor with divider bias) that hold the working point steady against temperature and device variation. *Decoupling (bypass) capacitor* — A capacitor that provides a low-impedance path for AC around a component (e.g. the emitter resistor) while leaving DC conditions unchanged.
 
+<img src="/figures/originals/bias-ply-fig13-129-easa-m4-4-2.jpg" alt="A bias ply tire has the fabric bias oriented with and across the direction of rotation and the sidewall. Since fabric can stretch on the bias, the tire is flexible, and can absorb loads. Strength is obtained by adding plies" width="720" loading="lazy" decoding="async">
+
+*Figure — A bias ply tire has the fabric bias oriented with and across the direction of rotation and the sidewall. Since fabric can stretch on the bias, the tire is flexible, and can absorb loads. Strength is obtained by adding plies — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-129 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.3 — Amplifiers: Classes, Coupling and Multistage Circuits
@@ -43,6 +48,21 @@ The **differential amplifier** deserves its name in lights: two transistors shar
 **On the ramp:** class is a fingerprint on a waveform: whole-cycle conduction and heat say A; a notch at the crossing says B; pulses into a tuned circuit say C. Read the waveform and the class names itself.
 
 **Key terms:** *Class A amplifier* — An amplifier biased so its device conducts for the whole input cycle — linear but inefficient. *Class B amplifier* — An amplifier biased at cut-off so each device conducts for half the cycle, usually in push-pull pairs — efficient, with some crossover distortion. *Class C amplifier* — An amplifier conducting for less than half the cycle, used with tuned circuits at radio frequencies. *Differential amplifier* — An amplifier that amplifies the difference between two inputs while rejecting signals common to both.
+
+<img 
+
+<img src="/figures/originals/third-class-fig5-9-easa-m4-4-3.jpg" alt="Third class lever" width="720" loading="lazy" decoding="async">
+
+*Figure — Third class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/second-class-fig5-8-easa-m4-4-3.jpg" alt="Second class lever" width="720" loading="lazy" decoding="async">
+
+*Figure — Second class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-8 (U.S. Government work, public domain).*
+src="/figures/originals/first-class-fig5-7-easa-m4-4-3.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
+
+*Figure — First class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-7 (U.S. Government work, public domain).*
+
 
 ---
 

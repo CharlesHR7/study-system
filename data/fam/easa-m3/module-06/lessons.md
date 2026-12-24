@@ -16,6 +16,11 @@ Two working habits follow. First, estimate before you measure: a mental Ohm's La
 
 **Key terms:** *Ohm's Law* — The law relating current, voltage and resistance: I = V/R, V = IR, R = V/I. *Voltage drop* — The potential difference appearing across a resistance through which current flows: V = I × R. *Ohmic conductor* — A conductor whose resistance stays constant (at constant temperature), so current is proportional to voltage. *Bus voltage* — The nominal voltage of the aircraft's electrical distribution system, e.g. 28 volts DC.
 
+<img src="/figures/originals/ohms-law-fig12-40-easa-m3-6-1.jpg" alt="Ohm's law chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Ohm's law chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-40 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Kirchhoff's Current Law: What Goes In Must Come Out
@@ -43,6 +48,11 @@ For fault-finding, KVL turns the voltmeter into a tracking instrument. In a heal
 **On the ramp:** the voltmeter walk around a dead loop is the fastest diagnosis in DC work: the component holding the whole supply voltage is the open one; the joint holding a share it should not have is the resistive one. Let the loop's accounts find the fault.
 
 **Key terms:** *Kirchhoff's Voltage Law* — The sum of the voltages around any closed loop is zero: EMFs equal the sum of the drops. *Voltage divider* — A series arrangement in which voltage divides between resistances in proportion to their values. *Open circuit* — A break in the loop across which the full supply voltage appears. *Closed loop* — A complete conducting path around which KVL is applied.
+
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m3-6-3.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -52,6 +52,11 @@ The **limitations** the AMC1 names are the honest list: quantisation error (the 
 
 **Key terms:** *Differential input* — An input measured between two conductors, rejecting noise common to both — preferred for long aircraft runs. *Aliasing* — The false low-frequency pattern produced when a signal is sampled at less than twice its highest frequency. *Nyquist rate* — The minimum sampling rate — twice the highest frequency present — needed to represent a signal faithfully. *Quantisation error* — The inherent ±½ LSB uncertainty of conversion: the true value lies somewhere within one step.
 
+<img src="/figures/originals/transferring-control-fig1-55-easa-m5-3-4.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 3 Glossary

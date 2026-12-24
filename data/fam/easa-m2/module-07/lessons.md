@@ -16,6 +16,11 @@ The discipline is conversion without hesitation: a manual in Fahrenheit, a gauge
 
 **Key terms:** *Temperature* — The measure of a body's hotness; microscopically, the average kinetic energy of its particles. *Thermometer* — An instrument measuring temperature through a property that changes predictably with it. *Thermocouple* — A temperature sensor of two dissimilar metals whose junction generates a voltage depending on temperature; used for EGT and CHT. *Celsius scale* — The temperature scale fixing 0 °C at water's freezing point and 100 °C at its boiling point at standard pressure. *Fahrenheit scale* — The scale fixing 32 °F and 212 °F at water's freezing and boiling points; °F = °C × 9/5 + 32. *Kelvin scale* — The absolute temperature scale: zero at absolute zero, degree equal to the Celsius degree; K = °C + 273. *Absolute zero* — 0 K (−273 °C): the lowest possible temperature, where particle motion is at its minimum.
 
+<img src="/figures/originals/comparison-of-fig5-31-easa-m2-7-1.jpg" alt="Comparison of temperature scales" width="720" loading="lazy" decoding="async">
+
+*Figure — Comparison of temperature scales — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-31 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Heat: Definition of Heat, Heat Capacity and Specific Heat
@@ -29,6 +34,11 @@ The distinction between heat and temperature is the lesson's examination heart. 
 **On the ramp:** a component can be at a dangerous temperature and hold little heat — or at a modest temperature and hold a great deal. Judge cool-down times and burn risk by the mass and the material (the heat), not by the gauge alone (the temperature).
 
 **Key terms:** *Heat* — Energy in transit between bodies due to a temperature difference; measured in joules. *Heat capacity* — The energy required to raise a body's temperature by one degree. *Specific heat capacity* — The energy required to raise one kilogram of a substance by one degree; a property of the material. *Thermal (internal) energy* — The energy a body holds in the motion of its particles; heat is this energy in transit.
+
+<img src="/figures/originals/specific-heat-fig5-30-easa-m2-7-2.jpg" alt="Specific heat value for various substances" width="720" loading="lazy" decoding="async">
+
+*Figure — Specific heat value for various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-30 (U.S. Government work, public domain).*
+
 
 ---
 

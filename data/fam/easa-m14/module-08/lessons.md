@@ -14,6 +14,31 @@ Whatever turns it, the starter's contract is the same: engage positively, accele
 
 **Key terms:** *Air turbine starter* — A starter in which a small turbine, driven by bleed air through a start valve, cranks the engine's spool. *Starter-generator* — A combined unit that cranks the engine as a motor and generates electrical power once the engine runs. *Start valve* — The valve admitting bleed air to an air turbine starter under control-system command. *Sprag clutch* — A one-way clutch that transmits starter drive and freewheels when the engine overruns the starter. *Starter duty limit* — The prescribed maximum cranking time and cooling interval protecting a starter from overheating.
 
+<img 
+
+<img src="/figures/originals/starter-generator-fig5-17-easa-m14-8-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/typical-starter-fig5-16-easa-m14-8-1.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-turbine-fig5-22-easa-m14-8-1.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-turbine-fig5-21-easa-m14-8-1.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
+src="/figures/originals/air-turbine-fig5-20-easa-m14-8-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Starting Circuits, Controls and the Start Sequence
@@ -25,6 +50,21 @@ The abnormal starts of Module 14.1 return here as circuit-and-logic diagnoses: t
 **On the ramp:** read a failed start like a story with four characters — rotation, ignition, fuel, temperature. The one that never appeared, or arrived early, names the faulty system.
 
 **Key terms:** *Start sequence* — The ordered, supervised progression of starter engagement, ignition, fuel introduction, light-off and starter cut-out. *Wet start* — A start attempt in which fuel is introduced without ignition, leaving unburned fuel in the engine. *Start interlock* — A condition that must be satisfied — lever position, fire handle, supply availability — before a start sequence can begin. *Light-off* — The ignition of the fuel–air mixture in the combustor during starting, recognised by a rising EGT. *Contactor (starter)* — The heavy-duty relay switching starter motor current in an electric starting circuit.
+
+<img 
+
+<img src="/figures/originals/direct-cranking-fig5-4-easa-m14-8-2.jpg" alt="Typical starting circuit using a direct cranking electric starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starting circuit using a direct cranking electric starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-4 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/electric-inertia-fig5-2-easa-m14-8-2.jpg" alt="Electric inertia starting circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Electric inertia starting circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-2 (U.S. Government work, public domain).*
+src="/figures/originals/gas-turbine-fig5-14-easa-m14-8-2.jpg" alt="Typical gas turbine engine starting sequence" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical gas turbine engine starting sequence — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-14 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +91,19 @@ Ignition systems divide by where the high voltage is made. In **low-tension syst
 **Key terms:** *Low-tension ignition* — Ignition in which low-voltage pulses are distributed and stepped up to spark voltage at each plug. *High-tension ignition* — Ignition in which the high-voltage pulse is generated centrally and carried to the plugs by screened high-tension leads. *Continuous ignition* — Uninterrupted ignition operation selected in conditions risking flameout, so relight is immediate. *Flameout* — The extinction of combustion in a running engine, from fuel interruption, airflow disturbance or adverse weather. *Stored energy (ignition)* — The charge retained by an ignition exciter's capacitor after switch-off, a shock hazard requiring discharge before handling.
 
 **Licence bridge:** sub-module **14.4 Starting and ignition systems** is examined at **Level 2** for **Category B2** (general knowledge, applicable — the level of this module of the course). The Module 14 examination, under Appendix II to Part-66, is **32 multiple-choice questions in 40 minutes** at a pass mark of **75 percent**, with **no essay questions**. Module 14 exists only in the Category B2 track. The Module 14 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence. This bridge closes Module 14: its four sub-modules — 14.1 Engines, 14.2 Indication, 14.3 Propeller systems, 14.4 Starting and ignition — are the whole of the propulsion knowledge the avionics licence examines.
+
+<img src="/figures/originals/high-tension-fig4-37-easa-m14-8-4.jpg" alt="High-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — High-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-37 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/magneto-circuit-fig4-6-easa-m14-8-4.jpg" alt="Components of a high-tension magneto circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of a high-tension magneto circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/low-tension-fig4-38-easa-m14-8-4.jpg" alt="Low-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Low-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-38 (U.S. Government work, public domain).*
+
 
 ---
 

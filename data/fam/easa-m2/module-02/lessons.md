@@ -16,6 +16,11 @@ Turn the force off-centre and a second effect appears: the **moment**, the turni
 
 **Key terms:** *Force* — A push or a pull, defined by magnitude, direction and point of application; measured in newtons. *Vector* — A quantity with both magnitude and direction, represented by an arrow; forces are vectors. *Resolution of forces* — Replacing a force by equivalent component forces, usually at right angles; the component along a direction is F × cos θ. *Resultant* — The single force equivalent to two or more forces combined, found by the parallelogram of forces. *Moment* — The turning effect of a force about a point: force × perpendicular distance from the point to the line of action, in newton metres. *Couple* — Two equal, opposite parallel forces separated by a distance, producing a pure turning effect with no resultant force. *Equilibrium* — The state in which the resultant force and the resultant moment on a body are both zero, so it does not accelerate.
 
+<img src="/figures/originals/force-vectors-fig2-48-easa-m2-2-1.jpg" alt="Force vectors in vertical autorotation descent" width="720" loading="lazy" decoding="async">
+
+*Figure — Force vectors in vertical autorotation descent — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 2-48 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.2 — Centre of Gravity
@@ -43,6 +48,31 @@ Within limits, materials answer stress **elastically**: strain proportional to s
 **On the ramp:** a bent bracket that did not spring back has been past its elastic limit — it has yielded, and it is scrap or a repair scheme, never 'straighten and refit' on your own authority. And a bolt in a joint is a shear member: the manual's bolt choice assumes the load crosses the shank, not the threads — which is why grip length matters.
 
 **Key terms:** *Stress* — The internal force per unit area developed in a material under load: load ÷ cross-sectional area, in pascals (N/m²). *Strain* — The deformation produced by stress: change in length ÷ original length, a pure ratio without units. *Tension* — Loading that pulls a member apart. *Compression* — Loading that pushes a member together; slender members fail by buckling. *Shear* — Loading that slides one part of a material across an adjacent part, as in a bolted joint. *Torsion* — Loading that twists a member about its own axis. *Hooke's law* — Within the elastic limit, strain is proportional to stress. *Modulus of elasticity* — The ratio of stress to strain in the elastic region; a measure of a material's stiffness (Young's modulus). *Elastic limit* — The stress beyond which a material takes a permanent set and no longer returns to its original shape.
+
+<img 
+
+<img src="/figures/originals/bearing-stress-fig4-2-easa-m2-2-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wing-tension-fig5-22-easa-m2-2-3.jpg" alt="Airplane on the ground, wing under tension and compression" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on the ground, wing under tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/torsion-rotating-fig5-20-easa-m2-2-3.jpg" alt="Torsion on a rotating shaft, made up of tension and compression" width="720" loading="lazy" decoding="async">
+
+*Figure — Torsion on a rotating shaft, made up of tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+src="/figures/originals/stress-corrosion-fig8-16-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
 
 ---
 

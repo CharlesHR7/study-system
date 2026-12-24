@@ -16,6 +16,31 @@ Battery servicing is its own craft: capacity checks that prove the battery can d
 
 **Key terms:** *Thermal runaway* — The self-accelerating heating of a failing NiCd cell that can destroy the battery if charging continues. *Starter-generator* — A DC machine that operates as a starter motor for starting and as a generator once the engine runs. *Capacity (battery)* — The battery's stored energy, rated in ampere-hours, proven by a timed capacity check. *Reverse current* — Current flowing backwards into a failed generator, prevented by a reverse-current cut-out or relay. *Ampere-hour* — The unit of battery capacity: the charge delivered by one ampere for one hour.
 
+<img 
+
+<img src="/figures/originals/reverse-current-fig9-62-easa-m11-7-1.jpg" alt="Reverse-current relay" width="720" loading="lazy" decoding="async">
+
+*Figure — Reverse-current relay — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-62 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m11-7-1.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/starter-generator-fig5-18-easa-m11-7-1.jpg" alt="Starter generator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/starter-generator-fig5-17-easa-m11-7-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
+src="/figures/originals/typical-starter-fig5-16-easa-m11-7-1.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — AC Generation and Emergency Power Generation
@@ -29,6 +54,21 @@ Servicing themes: IDG oil level and chip/pressure indications, RAT deployment te
 **On the ramp:** when a bus is dead, ask the load-shedding logic before you blame a wire. The system may have killed that bus on purpose to save the ones that matter.
 
 **Key terms:** *Integrated drive generator (IDG)* — A combined constant-speed drive and AC generator in one unit, delivering constant-frequency power from a variable-speed engine. *Ram air turbine (RAT)* — An emergency windmill generator deployed into the airflow when main generation is lost. *Load shedding* — The automatic removal of electrical loads, in a planned order, to match a reduced generation capacity. *Constant-speed drive* — The hydromechanical drive that holds a generator at constant speed as engine speed varies. *Essential bus* — A busbar supplied under all normal and emergency configurations, feeding essential services.
+
+<img 
+
+<img src="/figures/originals/ram-air-fig12-56-easa-m11-7-2.jpg" alt="Ram air turbine" width="720" loading="lazy" decoding="async">
+
+*Figure — Ram air turbine — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-56 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig9-78-easa-m11-7-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+src="/figures/originals/ac-power-fig12-205-easa-m11-7-2.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical aircraft AC power distribution system using main and standby rotary inverters — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-205 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +99,27 @@ Power is distributed through **busbars** — the hierarchy of buses that decides
 **Key terms:** *Busbar* — A conductor distributing electrical power to a group of circuits; buses are arranged in a hierarchy for load management. *Bus tie contactor* — A contactor connecting busbars to reconfigure distribution when a source fails. *Circuit breaker* — A resettable protective device that opens a circuit on overcurrent. *Current limiter* — A sacrificial protective device that melts to protect a high-capacity feeder. *Ground power unit* — The external source supplying aircraft power on the ground, monitored for quality before acceptance.
 
 **Licence bridge:** — **Sub-module 11.6, Electrical power (ATA 24)** is examined at **Level 1 for A1 and A2, and Level 3 for B1.1, B1.2, B1.E and B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/ac-power-fig12-205-easa-m11-7-4.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical aircraft AC power distribution system using main and standby rotary inverters — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-205 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/power-distribution-fig9-101-easa-m11-7-4.jpg" alt="Diagram of the power distribution system for a twin-engine turboprop aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagram of the power distribution system for a twin-engine turboprop aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-101 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/parallel-power-fig9-105-easa-m11-7-4.jpg" alt="Parallel power distribution system" width="720" loading="lazy" decoding="async">
+
+*Figure — Parallel power distribution system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-105 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/wired-and-fig9-171-easa-m11-7-4.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/split-bus-fig9-104-easa-m11-7-4.jpg" alt="Schematic of split-bus power distribution system" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic of split-bus power distribution system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-104 (U.S. Government work, public domain).*
+
 
 ---
 

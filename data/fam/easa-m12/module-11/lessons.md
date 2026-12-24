@@ -26,6 +26,31 @@ Failure thinking in supply is symmetrical: a failed boost pump may be invisible 
 
 **Key terms:** *Boost pump* — A tank or line pump giving positive fuel pressure to the engine-driven pump, suppressing vapour formation. *Shut-off valve* — The valve isolating fuel supply, including the fire-operated engine fuel shut-off. *Filter bypass* — The relief path allowing fuel flow past a clogged filter, with warning — flow preserved at the price of cleanliness. *Non-return valve* — A valve permitting flow in one direction only, keeping lines primed and systems separated. *Vapour formation* — The boiling of fuel in lines at low pressure/high temperature, which can interrupt supply (vapour lock).
 
+<img 
+
+<img src="/figures/originals/boost-pump-fig14-50-easa-m12-11-2.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-50 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/centrifugal-boost-fig14-48-easa-m12-11-2.jpg" alt="A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B)" width="720" loading="lazy" decoding="async">
+
+*Figure — A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-48 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/centrifugal-boost-fig14-49-easa-m12-11-2.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/filter-bypass-fig12-18-easa-m12-11-2.jpg" alt="Filter bypass valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Filter bypass valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-18 (U.S. Government work, public domain).*
+src="/figures/originals/ejector-pump-fig14-51-easa-m12-11-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+
+*Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.3 — Dumping, Venting, Draining; Cross-Feed and Transfer

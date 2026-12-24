@@ -14,6 +14,11 @@ The thermodynamic script is the **Brayton cycle**: compression, heat addition at
 
 **Key terms:** *Brayton cycle* — The continuous thermodynamic cycle of the gas turbine: compression, constant-pressure combustion, expansion through the turbine, and exhaust. *Potential energy* — Energy stored by position, pressure or chemical state, available to be converted into work. *Kinetic energy* — The energy of motion — in the jet engine, the energy of the accelerated exhaust stream that produces thrust. *Newton's third law* — For every action there is an equal and opposite reaction — the principle by which accelerating gas rearwards produces forward thrust. *Thrust* — The forward force produced by accelerating air and exhaust gas rearwards.
 
+<img src="/figures/originals/kinetic-energy-fig5-3-easa-m15-1-1.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
+
+*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — The Engine Family: Turbojet, Turbofan, Turboshaft, Turboprop
@@ -37,6 +42,11 @@ What remains of the gas leaves through the **exhaust**, which shapes the jet. Ar
 **On the ramp:** most of your engine work lives on this walk: probes in the gas path, pumps on the gearbox, harnesses across the cases. Learn the arrangement once and every engine type you meet afterwards is a variation, not a stranger.
 
 **Key terms:** *Spool* — A compressor and the turbine that drives it, joined by a shaft, rotating as one assembly. *Compressor* — The engine section that raises the pressure of the incoming air before combustion. *Combustion section* — The part of the engine where fuel is burned continuously in compressed air, raising the gas temperature before the turbine. *Turbine* — The engine section that extracts work from the hot gas to drive the compressor and the accessories or output shaft. *Accessory gearbox* — The gearbox, driven from an engine spool, that drives the fuel and oil pumps, generator, starter and other accessories.
+
+<img src="/figures/originals/dual-rotor-fig1-71-easa-m15-1-3.jpg" alt="Dual-rotor turbine for split-spool compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — Dual-rotor turbine for split-spool compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-71 (U.S. Government work, public domain).*
+
 
 ---
 

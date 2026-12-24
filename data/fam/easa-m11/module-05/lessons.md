@@ -16,6 +16,31 @@ For the technician the system is a loop to be tested end to end: controller mode
 
 **Key terms:** *Cabin altitude* — The pressure altitude inside the cabin, held far below the aircraft's actual altitude by the pressurisation system. *Pressure differential* — The difference between cabin pressure and ambient pressure, limited structurally to a maximum value. *Outflow valve* — The modulating valve, commanded by the pressure controller, that controls the escape of air and so the cabin pressure. *Cabin pressure controller* — The unit that schedules cabin altitude against flight altitude and landing elevation, commanding the outflow valve. *Safety (relief) valve* — A valve that opens independently of the controller to prevent excessive positive or negative differential.
 
+<img 
+
+<img src="/figures/originals/safety-wiring-fig7-73-easa-m11-5-1.jpg" alt="Safety wiring attachment for plug connectors" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring attachment for plug connectors — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-73 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bellows-differential-fig10-12-easa-m11-5-1.jpg" alt="A bellows unit in a differential pressure gauge compares two different pressure values…" width="720" loading="lazy" decoding="async">
+
+*Figure — A bellows unit in a differential pressure gauge compares two different pressure values… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/differential-pressure-fig5-36-easa-m11-5-1.jpg" alt="Differential pressure gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Differential pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-36 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pneumatic-pressure-fig16-51-easa-m11-5-1.jpg" alt="A pressure controller for an all pneumatic cabin pressure control system" width="720" loading="lazy" decoding="async">
+
+*Figure — A pressure controller for an all pneumatic cabin pressure control system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-51 (U.S. Government work, public domain).*
+src="/figures/originals/regulator-outflow-fig16-54-easa-m11-5-1.jpg" alt="An all-pneumatic cabin pressure regulator and outflow valve" width="720" loading="lazy" decoding="async">
+
+*Figure — An all-pneumatic cabin pressure regulator and outflow valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-54 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Air Supply: Engine Bleed, APU and Ground Cart
@@ -30,6 +55,16 @@ Bleed air's dangers are part of the lesson: ducts at several hundred degrees run
 
 **Key terms:** *Bleed air* — Hot, high-pressure air tapped from an engine compressor stage to power air systems. *Precooler* — A heat exchanger that uses fan air to hold bleed air temperature within limits. *Crossbleed valve* — A valve allowing one engine's bleed air to supply systems normally fed by another. *APU bleed* — Bleed air supplied by the auxiliary power unit, on the ground and within its certified flight envelope. *Bleed leak detection* — The sensing loops along bleed ducts that detect hot-air leaks and overheat.
 
+<img 
+
+<img src="/figures/originals/air-bleed-fig2-13-easa-m11-5-2.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
+
+*Figure — Air bleed principle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-13 (U.S. Government work, public domain).*
+src="/figures/originals/air-turbine-fig5-20-easa-m11-5-2.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Air Conditioning: Air Cycle and Vapour Cycle Machines
@@ -43,6 +78,26 @@ Downstream of the machines, the **distribution system** takes over: air enters a
 **On the ramp:** condensation is the air conditioning system's signature on the structure. Chronic moisture in the crown means insulation holding water against frames — report the pattern, not just the drip.
 
 **Key terms:** *Air cycle machine (pack)* — The unit that cools bleed air by compression, heat exchange and expansion through a turbine. *Vapour cycle system* — A refrigeration system using a compressor, condenser, expansion valve and evaporator to cool cabin air. *Water extractor* — The device that removes moisture from pack air before the turbine so the machine does not ice. *Temperature control* — The zone-by-zone regulation of delivered air temperature by trim valves and controllers. *Recirculation fan* — A fan returning filtered cabin air to the distribution system, reducing bleed air demand.
+
+<img 
+
+<img src="/figures/originals/air-cycle-fig16-69-easa-m11-5-3.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-cycle-fig16-63-easa-m11-5-3.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-cycle-fig16-67-easa-m11-5-3.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+
+*Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
+src="/figures/originals/temperature-control-fig16-71-easa-m11-5-3.jpg" alt="The temperature control system of a Boeing 777 combines the use of zone and duct temperature sensors with trim air modulating valves for each zone…" width="720" loading="lazy" decoding="async">
+
+*Figure — The temperature control system of a Boeing 777 combines the use of zone and duct temperature sensors with trim air modulating valves for each zone… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-71 (U.S. Government work, public domain).*
+
 
 ---
 

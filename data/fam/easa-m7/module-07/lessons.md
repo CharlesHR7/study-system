@@ -20,6 +20,16 @@ Together the three form the EWIS technician's first diagnostic triangle: a circu
 
 **Key terms:** *Continuity* — the unbroken electrical path through a conductor or circuit, verified by resistance measurement. *Insulation resistance* — the resistance between a conductor and other conductors or structure, measuring the separating quality of its insulation. *Bonding* — the interconnection of structure and components to equalise potential and provide paths for fault, lightning and static currents. *Low-resistance ohmmeter* — an instrument measuring very small resistances accurately, used for bonding and continuity checks. *Bonding strap* — a conductor fitted between components or structure to maintain the bonding path.
 
+<img 
+
+<img src="/figures/originals/bolt-nut-fig9-146-easa-m7-7-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-7-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Crimp Tools and Crimp Joints
@@ -36,6 +46,11 @@ Then comes the syllabus's second half: **testing of crimp joints**. Beyond visua
 
 **Key terms:** *Crimping* — forming an electrical joint by controlled deformation of a terminal barrel around a conductor. *Ratchet crimp tool* — a hand tool that cannot release until the full crimp cycle is completed. *Hydraulic crimp tool* — a tool applying crimping force hydraulically, for large terminals and lugs. *Pull test* — a tensile test of a crimped joint to the specified value, proving its mechanical strength. *Positioner* — the tool part that locates a contact correctly in the crimp tool for the wire size in use.
 
+<img src="/figures/originals/crimping-pliers-fig9-156-easa-m7-7-2.jpg" alt="Crimping pliers" width="720" loading="lazy" decoding="async">
+
+*Figure — Crimping pliers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-156 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.3 — Connectors, Coaxial Cables and Wire Types
@@ -51,6 +66,16 @@ This lesson gathers the components the circuits are built from: the connectors t
 **On the ramp:** extraction tools are connector-specific for a reason. If the pin is fighting you, you have the wrong tool or the wrong technique — force only ever wins against the connector.
 
 **Key terms:** *Extraction tool* — the connector-specific tool that releases a contact's lock for removal without damage. *Tug test* — a gentle pull on a wire after insertion to prove the contact has locked in the connector. *Coaxial cable* — a cable of centre conductor, dielectric, shield and jacket, of controlled dimensions, carrying radio-frequency signals. *Minimum bend radius* — the smallest radius to which a cable may be bent without damage to its construction or performance. *Damage tolerance* — the approved limits within which wiring damage may remain in service, beyond which repair or replacement is required.
+
+<img 
+
+<img src="/figures/originals/safety-wiring-fig7-73-easa-m7-7-3.jpg" alt="Safety wiring attachment for plug connectors" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring attachment for plug connectors — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-73 (U.S. Government work, public domain).*
+src="/figures/originals/coaxial-cable-fig11-94-easa-m7-7-3.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+
+*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
 
 ---
 

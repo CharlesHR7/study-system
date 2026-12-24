@@ -16,6 +16,11 @@ Two practical arts complete the lesson. **Magnetic shielding**: because flux pre
 
 **Key terms:** *Magnet* — A body producing a magnetic field, attracting ferromagnetic materials and aligning with the Earth's field when free. *Magnetic flux* — The total field of a magnet, pictured as lines from north to south outside the magnet; measured in webers. *Domain* — A microscopic region of a magnetic material whose atoms' magnetism is aligned; magnetisation aligns the domains. *Magnetic shielding* — Diverting magnetic flux around a protected space using a high-permeability enclosure. *Curie point* — The temperature above which a magnetic material loses its magnetism.
 
+<img src="/figures/originals/magnetic-flux-fig4-3-easa-m3-10-1.jpg" alt="Magnetic flux at three positions of the rotating magnet" width="720" loading="lazy" decoding="async">
+
+*Figure — Magnetic flux at three positions of the rotating magnet — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-3 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.2 — Electromagnets and the Hand Rules
@@ -29,6 +34,11 @@ The payoff is force. A current-carrying conductor lying in a magnetic field expe
 **On the ramp:** left hand for motors (force out), and remember the contactor on the bench: a coil, a spring and a pair of contacts are an electromagnet doing one honest job. When a relay chatters or a solenoid is weak, think ampere-turns and air gap before electronics — magnetism first, then circuitry.
 
 **Key terms:** *Electromagnet* — A magnet produced by current in a coil, usually on a soft-iron core; strength follows current and turns. *Magnetomotive force (MMF)* — The magnetic circuit's driving quantity: current × turns, in ampere-turns. *Field strength (H)* — MMF per unit length of the magnetic path. *Flux density (B)* — Magnetic flux per unit area, measured in teslas. *Fleming's Left-Hand Rule* — The rule giving the direction of force on a current-carrying conductor in a field: First finger Field, seCond finger Current, thuMb Motion.
+
+<img src="/figures/originals/generator-left-fig12-106-easa-m3-10-2.jpg" alt="An application of the generator left-hand rule" width="720" loading="lazy" decoding="async">
+
+*Figure — An application of the generator left-hand rule — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-106 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -30,6 +30,11 @@ Reflection divides by surface character. A smooth surface gives **regular (specu
 
 **Key terms:** *Normal* — The line perpendicular to a surface at the point where a ray strikes it; optical angles are measured from it. *Angle of incidence* — The angle between the incident ray and the normal. *Angle of reflection* — The angle between the reflected ray and the normal; equal to the angle of incidence. *Virtual image* — An image formed where reflected rays' backward extensions meet; it cannot be projected on a screen. *Diffuse reflection* — Reflection from a rough surface, scattering rays in many directions.
 
+<img src="/figures/originals/angle-of-fig2-4-easa-m2-9-2.jpg" alt="Angle of incidence" width="720" loading="lazy" decoding="async">
+
+*Figure — Angle of incidence — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-4 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.3 — Reflection by Spherical Mirrors; Refraction

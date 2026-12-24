@@ -94,3 +94,7 @@ Finally, security of the whole run: rods supported or guided where the design pr
 | Rod end | The fitting at the end of a rod, threaded for adjustment and carrying a bearing at its eye |
 | Lost motion | Output movement lost to the sum of clearances and play in a system of joints |
 | Brinelling | Indentation of a bearing race by the rolling elements under load or impact |
+
+<img src="/figures/originals/attached-rod-fig2-80-easa-m7-12-4.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
+
+*Figure — Attached rod end — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-80 (U.S. Government work, public domain).*

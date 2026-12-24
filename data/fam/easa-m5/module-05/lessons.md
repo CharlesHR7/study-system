@@ -14,6 +14,11 @@ Two facts give gates their power. First, **NAND alone is universal**: any logic 
 
 **Key terms:** *Logic gate* — A circuit whose output is a defined Boolean function of its binary inputs. *Truth table* — The complete table of a logic function's outputs for every combination of its inputs. *NAND gate* — A gate giving AND followed by NOT: output 0 only when all inputs are 1; universal — any function can be built from NANDs alone. *XOR (exclusive OR) gate* — A gate whose output is 1 when its two inputs differ, 0 when they are the same — the core of comparison and addition.
 
+<img src="/figures/originals/and-gate-fig12-255-easa-m5-5-1.jpg" alt="AND gate logic symbol" width="720" loading="lazy" decoding="async">
+
+*Figure — AND gate logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-255 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Truth Tables and Boolean Shorthand

@@ -14,6 +14,11 @@ The types divide by how fuel is metered: the float carburettor, holding fuel at 
 
 **Key terms:** *Carburettor* — The device metering fuel into the engine's intake air in proportion to airflow, before the mixture reaches the cylinders. *Float chamber* — The reservoir in a float carburettor where a float and needle valve maintain a constant fuel level. *Venturi* — The narrowed throat in the intake passage whose pressure drop meters fuel discharge and atomisation. *Throttle butterfly* — The pivoted disc in the intake passage, controlled by the pilot, regulating airflow and therefore power. *Metering jet* — The calibrated orifice controlling fuel flow from the float chamber to the discharge nozzle.
 
+<img src="/figures/originals/float-chamber-fig2-9-easa-m16-4-1.jpg" alt="Float chamber discharge nozzle and float" width="720" loading="lazy" decoding="async">
+
+*Figure — Float chamber discharge nozzle and float — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-9 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.2 — The Venturi at Work: Metering, Idle and Acceleration
@@ -26,6 +31,11 @@ An **economiser** (power enrichment) valve adds fuel at high power for cooling a
 
 **Key terms:** *Discharge nozzle* — The outlet in the venturi throat from which metered fuel sprays into the airstream. *Idle system* — The carburettor circuit feeding fuel through ports at the throttle edge when the butterfly is nearly closed and venturi suction is weak. *Accelerator pump* — A pump delivering an extra shot of fuel when the throttle opens quickly, preventing a lean hesitation. *Economiser valve* — A valve adding enrichment at high power settings for cooling and detonation protection. *Atomisation* — The breaking of the fuel stream into a fine spray so it vaporises and mixes with the intake air.
 
+<img src="/figures/originals/float-chamber-fig2-9-easa-m16-4-2.jpg" alt="Float chamber discharge nozzle and float" width="720" loading="lazy" decoding="async">
+
+*Figure — Float chamber discharge nozzle and float — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-9 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.3 — Pressure Carburettors and the Mixture Control
@@ -37,6 +47,11 @@ Whatever the carburettor, altitude demands the **mixture control**. As air densi
 **On the ramp:** mixture control technique is examined as knowledge, not opinion: lean for altitude, enrich for power, cut off to stop.
 
 **Key terms:** *Pressure carburettor* — A carburettor metering fuel under pump pressure, controlled by diaphragms sensing impact and venturi pressures, without a float chamber. *Mixture control* — The control by which the pilot adjusts fuel proportion to compensate for air density and operating condition. *Idle cut-off* — The full-lean position of the mixture control, stopping fuel flow to shut the engine down. *Servo regulator* — A diaphragm mechanism balancing air metering forces against fuel pressure to set metered fuel flow. *Impact pressure* — The pressure of the incoming air sensed at the carburettor entrance, one of the two air signals in pressure metering.
+
+<img src="/figures/originals/needle-mixture-fig2-16-easa-m16-4-3.jpg" alt="Needle-type mixture control system" width="720" loading="lazy" decoding="async">
+
+*Figure — Needle-type mixture control system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-16 (U.S. Government work, public domain).*
+
 
 ---
 

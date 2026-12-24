@@ -26,6 +26,26 @@ The B2's handling depth is the control layer: pump power and its switching logic
 
 **Key terms:** *Boost pump* — An electric in-tank pump supplying fuel under pressure to the engine feed manifold. *Jet pump (ejector)* — A pump with no moving electrical parts, using motive fuel flow to scavenge or transfer fuel. *Crossfeed* — The valving arrangement allowing any tank to feed any engine through a common manifold. *Pressure refuelling* — Single-point refuelling under pressure through the refuel panel, with automatic shut-off at the selected quantity. *Water drain check* — The sampling of tank low points for water contamination, a scheduled fuel-handling task.
 
+<img 
+
+<img src="/figures/originals/boost-pump-fig14-50-easa-m13-14-2.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-50 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/centrifugal-boost-fig14-48-easa-m13-14-2.jpg" alt="A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B)" width="720" loading="lazy" decoding="async">
+
+*Figure — A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-48 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/centrifugal-boost-fig14-49-easa-m13-14-2.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
+src="/figures/originals/ejector-pump-fig14-51-easa-m13-14-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+
+*Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.3 — Indications and Warnings: Fuel Quantity, Flow and Temperature (Level 3)
@@ -37,6 +57,31 @@ Here the sub-module reaches the B2's home level. **Fuel quantity indication** is
 **On the ramp:** quantity, burn and uplift must agree. When they do not, the gauging system is lying somewhere — and the drip stick, the bowser meter and the arithmetic are how you find where.
 
 **Key terms:** *Fuel quantity computer* — The computer converting probe capacitances into displayed fuel mass with density, attitude and tank-shape compensation. *Densitometer* — The sensor measuring fuel density for the quantity computation (mass from volume). *Magnetic level indicator (drip stick)* — The mechanical underwing gauge giving an independent fuel level check. *Fuel temperature indication* — Tank fuel temperature sensing, guarding against the fuel's low-temperature (waxing/freezing) limit. *Low-level warning* — The tank low-quantity warning, independent in sensing from the main gauging where so designed.
+
+<img 
+
+<img src="/figures/originals/fuel-drip-fig14-75-easa-m13-14-3.jpg" alt="A fuel drip stick is lowered from the fuel tank bottom until fuel drips out the hole at the bottom" width="720" loading="lazy" decoding="async">
+
+*Figure — A fuel drip stick is lowered from the fuel tank bottom until fuel drips out the hole at the bottom — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-75 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/tank-unit-fig14-74-easa-m13-14-3.jpg" alt="A fuel quantity tank unit and compensator unit installed inside a wing tank" width="720" loading="lazy" decoding="async">
+
+*Figure — A fuel quantity tank unit and compensator unit installed inside a wing tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-74 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/capacitance-bridge-fig14-73-easa-m13-14-3.jpg" alt="A simplified capacitance bridge for a fuel quantity system" width="720" loading="lazy" decoding="async">
+
+*Figure — A simplified capacitance bridge for a fuel quantity system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-73 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/capacitance-tank-fig14-71-easa-m13-14-3.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
+
+*Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
+src="/figures/originals/float-sight-fig14-67-easa-m13-14-3.jpg" alt="A float-type sight gauge fuel quantity indicator" width="720" loading="lazy" decoding="async">
+
+*Figure — A float-type sight gauge fuel quantity indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-67 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +96,19 @@ The special systems open at Level 1. **Fuel jettison (dump)** lets heavy types s
 **Key terms:** *Fuel jettison system* — The system discharging fuel in flight to reduce to maximum landing weight, with rate and quantity protections. *Inert gas generation (OBIGGS)* — The on-board inert gas generating system feeding nitrogen-enriched air to the tanks to keep vapour non-flammable (ATA 47). *Longitudinal fuel management* — The automatic transfer of fuel (typically to/from a tail trim tank) to control the centre of gravity in flight. *Lateral imbalance limit* — The maximum permitted fuel quantity difference between wing tanks, beyond which warning/action is required. *Air separation module* — The membrane unit of the inerting system separating nitrogen from bleed/supply air.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.13, Fuel systems (ATA 28, ATA 47): (a) system layout at Level 1, (b) fuel handling at Level 2, (c) indications and warnings at Level 3, (d) special systems at Level 1, and (e) balancing at Level 3 — for Category B2, and at the same levels in the B2L Airframe Systems rating**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L Airframe Systems paper (sub-modules 13.11 to 13.19) is **52 questions in 65 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
+
+<img src="/figures/originals/mig-welding-fig5-4-easa-m13-14-4.jpg" alt="Metal inert gas (MIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Metal inert gas (MIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-4 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/tig-welding-fig5-7-easa-m13-14-4.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Tungsten inert gas (TIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-7 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/nomogram-fuel-fig4-32-easa-m13-14-4.jpg" alt="Nomogram" width="720" loading="lazy" decoding="async">
+
+*Figure — Nomogram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-32 (U.S. Government work, public domain).*
+
 
 ---
 

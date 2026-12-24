@@ -26,6 +26,16 @@ The maintenance of electro-thermal blade systems is a world of its own: heater m
 
 **Key terms:** *Anti-icing* — Protection that prevents ice forming on a surface, operated before and during icing exposure. *De-icing* — Protection that allows ice to accrete and removes it cyclically. *Heater mat* — The electrical heating element in or on a blade leading edge, energised for anti/de-icing. *Slip ring* — The rotating electrical contact assembly (rings and brushes) carrying power across to the rotor system. *Cycle sequencing* — The controlled order and timing in which de-ice zones are energised so shedding stays symmetrical.
 
+<img 
+
+<img src="/figures/originals/no-direct-fig15-39-easa-m12-13-2.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
+
+*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
+src="/figures/originals/probes-thermal-fig15-14-easa-m12-13-2.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.3 — Rain Repellent and Removal; Probe and Drain Heating
@@ -37,6 +47,11 @@ The wet-weather half of the sub-module: **rain repellent and removal**. Repellen
 **On the ramp:** prove probe heaters by the book's test before the season that needs them. A heater element is another dormant system: its silence in summer is not evidence.
 
 **Key terms:** *Rain repellent* — A chemical windscreen treatment causing rain to bead and clear aerodynamically, applied as a servicing task. *Probe heating* — Electrical heating of pitot, static and sensor probes to prevent icing blockage. *Drain heating* — Heating or protection of drain paths to prevent freezing blockage and trapped fluid. *Heater element* — The resistive element providing anti-ice heat to a probe, screen or surface. *Windscreen clearing* — The combined effect of wipers, repellent and airflow keeping the screen transparent in rain.
+
+<img src="/figures/originals/rain-repellent-fig15-41-easa-m12-13-3.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
+
 
 ---
 

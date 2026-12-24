@@ -16,6 +16,11 @@ For the technician, the philosophies are not history — they are instructions. 
 
 **Key terms:** *Primary structure* — Structure whose failure would have catastrophic consequences for the aircraft. *Fail-safe* — A design philosophy providing multiple load paths so the structure survives the failure of one element until it is found at inspection. *Safe-life* — A design philosophy giving a component a finite, factored life at the end of which it is retired regardless of apparent condition. *Damage tolerance* — A design philosophy assuming cracks may exist, designed and inspected so cracks are detected long before reaching critical size. *Structural repair manual (SRM)* — The manufacturer's manual of allowable damage limits and approved structural repair schemes.
 
+<img src="/figures/originals/fail-safe-fig1-30-easa-m11-2-1.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.2 — Zones, Stations and the Language of Loads
@@ -30,6 +35,26 @@ The last load word is the one that ends more structures than any overload: **fat
 
 **Key terms:** *Station* — A numbered position on the airframe measured from a fixed datum, used to locate structure and damage precisely. *Zone* — A defined division of the aircraft used by inspection programmes to allocate access and tasks. *Stress* — Load per unit area applied to a material. *Strain* — The deformation produced in a material by stress. *Fatigue* — Failure under repeated loading at stresses below the static strength, by initiation and growth of cracks. *Bonding* — The electrical connection of structure and components to provide a low-resistance path, including for lightning current.
 
+<img 
+
+<img src="/figures/originals/bearing-stress-fig4-2-easa-m11-2-2.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/station-numbers-fig4-10-easa-m11-2-2.jpg" alt="Station numbers and location identification on aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Station numbers and location identification on aircraft — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m11-2-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+src="/figures/originals/stress-corrosion-fig8-16-easa-m11-2-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.3 — Construction Methods: Stressed Skin, Formers and Stringers
@@ -43,6 +68,31 @@ Read the list as a warning about repairs. Every construction method carries an a
 **On the ramp:** a repair is a construction method repeated under pressure. If you cannot name the method the original joint used — riveted, bolted, bonded — you are not ready to remake it.
 
 **Key terms:** *Stressed skin (semi-monocoque)* — Construction in which the skin carries a large share of the loads, working together with frames and stringers. *Stringer* — A lengthwise stiffening member that supports the skin against buckling and shares bending loads. *Longeron* — A principal lengthwise member of the fuselage structure, heavier than a stringer. *Bulkhead* — A major transverse frame closing a compartment or carrying concentrated loads such as pressurisation end-loads. *Bonding (structural)* — Joining structure with adhesive as a primary load path, depending critically on surface preparation.
+
+<img 
+
+<img src="/figures/originals/semimonocoque-construction-fig1-17-easa-m11-2-3.jpg" alt="The most common airframe construction is semimonocoque" width="720" loading="lazy" decoding="async">
+
+*Figure — The most common airframe construction is semimonocoque — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-17 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/monocoque-construction-fig1-16-easa-m11-2-3.jpg" alt="An airframe using monocoque construction" width="720" loading="lazy" decoding="async">
+
+*Figure — An airframe using monocoque construction — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-16 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/organic-film-fig6-2-easa-m11-2-3.jpg" alt="Elimination of corrosion by application of an organic film to metal surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Elimination of corrosion by application of an organic film to metal surface — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stressed-skin-fig4-16-easa-m11-2-3.jpg" alt="Typical repairs of stressed sheet metal coverings" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical repairs of stressed sheet metal coverings — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-16 (U.S. Government work, public domain).*
+src="/figures/originals/stressed-skin-fig1-35-easa-m11-2-3.jpg" alt="The skin is an integral load carrying part of a stressed skin design" width="720" loading="lazy" decoding="async">
+
+*Figure — The skin is an integral load carrying part of a stressed skin design — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-35 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +109,27 @@ Finally, the construction sub-module closes with the **methods of balancing of c
 **Key terms:** *Structural fastener* — A rivet or bolt that forms part of a primary load path across a structural joint. *Special fastener* — A fastener designed for a particular structural need — blind access, high strength, or repeated removal. *Faying surface* — The mating face between two parts in a joint, protected and sealed against moisture ingress and corrosion. *Surface protection* — The specified coating system — conversion coat, primer, topcoat and sealant — that protects structure from corrosion. *Control surface balancing* — The measurement and adjustment of a control surface's mass distribution against manual limits, to preserve flutter margins.
 
 **Licence bridge:** — **Sub-module 11.2, Airframe structures — general concepts (ATA 51)** — 11.2(a) General concepts and 11.2(b) Airworthiness requirements for structural strength are examined at **Level 2 for every subcategory (A1, A2, B1.1, B1.2, B1.E and B3)**; 11.2(c) Construction methods at **Level 1 for A1 and A2, Level 2 for B1.1, B1.2, B1.E and B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/transferring-control-fig1-55-easa-m11-2-4.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/drain-grommets-fig3-32-easa-m11-2-4.jpg" alt="Drain grommets cemented into place on the bottom side of a control surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Drain grommets cemented into place on the bottom side of a control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-32 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/organic-film-fig6-2-easa-m11-2-4.jpg" alt="Elimination of corrosion by application of an organic film to metal surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Elimination of corrosion by application of an organic film to metal surface — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-2 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/taper-lok-fig7-56-easa-m11-2-4.jpg" alt="Taper-Lok special fasteners" width="720" loading="lazy" decoding="async">
+
+*Figure — Taper-Lok special fasteners — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-56 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/hi-tigue-fig7-57-easa-m11-2-4.jpg" alt="HI-TIGUE™ special fasteners" width="720" loading="lazy" decoding="async">
+
+*Figure — HI-TIGUE™ special fasteners — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-57 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -14,6 +14,11 @@ The channels are named by the axis they serve — **roll, pitch and yaw** — an
 
 **Key terms:** *Closed loop* — A control system that measures its own output and corrects itself toward the commanded state. *Inner loop* — The fast attitude-holding loop of the autopilot, acting through the control servos. *Outer loop* — The slower guidance loop that commands the inner loop to follow a flight path (heading, altitude, navigation). *Servomotor* — The actuator — electric or hydraulic — by which the autopilot moves a flight control. *Comparator monitoring* — The continuous comparison of duplicate autopilot channels that disconnects or isolates a channel that disagrees.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m13-3-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Flight Director, Modes and the Navigation Interface

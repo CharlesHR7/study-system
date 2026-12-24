@@ -26,6 +26,21 @@ The B2's Level 3 is the control and indication of all this: pump control switche
 
 **Key terms:** *Variable-displacement pump* — A pump holding system pressure by varying its output (destroking) with demand. *Priority valve* — A valve that cuts off secondary users to preserve pressure for primary services when supply is short. *Power transfer unit (PTU)* — A device transferring power between hydraulic systems by motor/pump coupling without transferring fluid. *Hydraulic indication system* — The transducers, switches and displays reporting pressure, quantity and temperature of each system. *Reservoir low-quantity warning* — The warning of falling hydraulic quantity — the earliest signature of a leak.
 
+<img 
+
+<img src="/figures/originals/pressure-created-fig5-43-easa-m13-15-2.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure created in a hydraulic system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-43 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/variable-displacement-fig12-29-easa-m13-15-2.jpg" alt="Variable displacement pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Variable displacement pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-29 (U.S. Government work, public domain).*
+src="/figures/originals/closed-center-fig12-4-easa-m13-15-2.jpg" alt="A basic closed-center hydraulic system with a variable displacement pump" width="720" loading="lazy" decoding="async">
+
+*Figure — A basic closed-center hydraulic system with a variable displacement pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-4 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 15.3 — System Operation (2): Emergency Generation and Hydraulic Maintenance (Level 3)
@@ -37,6 +52,11 @@ The second operation part covers failure and care. **Emergency pressure generati
 **On the ramp:** treat every hydraulic line as loaded until you have proved it is not — gauge at zero, accumulator discharged, system depressurised by the manual's sequence. Pressure is patient; it can wait all night for your mistake.
 
 **Key terms:** *Ram air turbine (hydraulic)* — The RAT-driven pump providing emergency hydraulic power after multiple failures. *Fluid sampling* — The periodic analysis of hydraulic fluid for contamination, particles and degradation. *Hydraulic injection injury* — The injury caused by high-pressure fluid penetrating skin — a surgical emergency. *Depressurisation* — The controlled removal of system and accumulator pressure before maintenance. *Internal leakage* — Leakage within a component (across seals) that wastes pump delivery without external fluid loss.
+
+<img src="/figures/originals/ram-air-fig12-56-easa-m13-15-3.jpg" alt="Ram air turbine" width="720" loading="lazy" decoding="async">
+
+*Figure — Ram air turbine — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-56 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +71,19 @@ The **interfaces** are the consumers' demands arriving as electrical signals: ge
 **Key terms:** *Pressure transducer* — The sensor converting hydraulic pressure into an electrical signal for indication and control. *Quantity transmitter* — The reservoir sensor reporting fluid quantity, compensated for temperature effects. *Synoptic page* — The system display diagram (ECAM/EICAS) showing live values and valve/pump states. *Solenoid valve* — An electrically commanded hydraulic valve, the interface between control logic and fluid power. *Commanded vs achieved* — The diagnostic comparison between a demanded state and the sensed actual state.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.14, Hydraulic power (ATA 29): (a) system layout at Level 1, (b) system operation (1) at Level 3, and (c) system operation (2) at Level 3 — for Category B2, and at the same levels in the B2L Airframe Systems rating**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L Airframe Systems paper (sub-modules 13.11 to 13.19) is **52 questions in 65 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
+
+<img src="/figures/originals/capacitance-tank-fig14-71-easa-m13-15-4.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
+
+*Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/solenoid-operated-fig14-45-easa-m13-15-4.jpg" alt="A solenoid-operated fuel valve uses the magnetic force developed by energized solenoids to open and close a poppet" width="720" loading="lazy" decoding="async">
+
+*Figure — A solenoid-operated fuel valve uses the magnetic force developed by energized solenoids to open and close a poppet — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-45 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/pressure-created-fig5-43-easa-m13-15-4.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure created in a hydraulic system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-43 (U.S. Government work, public domain).*
+
 
 ---
 

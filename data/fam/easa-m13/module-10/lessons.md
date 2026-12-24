@@ -52,6 +52,19 @@ The **LED generation** changed the failure book: no filaments to break, but driv
 
 **Licence bridge:** Appendix I assigns **sub-module 13.9, Lights (ATA 33), Level 3 for Category B2 and Level 3 in the B2L basic requirements**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L basic-requirements paper (sub-modules 13.1, 13.2, 13.5 and 13.9) is **32 questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
 
+<img src="/figures/originals/pulse-echo-fig10-22-easa-m13-10-4.jpg" alt="Pulse-echo angle beam testing" width="720" loading="lazy" decoding="async">
+
+*Figure — Pulse-echo angle beam testing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-22 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/ultrasonic-testing-fig7-25-easa-m13-10-4.jpg" alt="Ultrasonic testing methods" width="720" loading="lazy" decoding="async">
+
+*Figure — Ultrasonic testing methods — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-25 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/standard-taxi-fig1-22-easa-m13-10-4.jpg" alt="Standard taxi light signals" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard taxi light signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-22 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 10 Glossary

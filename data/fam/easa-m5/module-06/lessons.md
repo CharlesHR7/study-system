@@ -52,6 +52,15 @@ Programmed devices blur the page — a PLD or a microcontroller executes logic t
 
 **Key terms:** *Wiring diagram* — The manual diagram showing interconnection: wires, pins, connectors and grounds between units — the physical companion to the logic diagram. *Programmable logic device (PLD)* — An integrated circuit whose logic function is set by programming rather than by manufacture — its 'diagram' is a file, described functionally in the manual. *Functional description* — The manual's prose account of what a system does — the reading source for logic that is programmed rather than drawn.
 
+<img src="/figures/originals/fire-detection-fig9-21-easa-m5-6-4.jpg" alt="Engine fire detection system functional description" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine fire detection system functional description — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-21 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/wiring-diagram-fig4-21-easa-m5-6-4.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 6 Glossary

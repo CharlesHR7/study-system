@@ -36,6 +36,21 @@ Installation care for coaxial cable is therefore a short list with no exceptions
 
 **Key terms:** *High-tension cable* — heavily insulated cable carrying ignition pulses at thousands of volts from magneto or ignition unit to spark plug. *Coaxial cable* — a cable with a central conductor, dielectric, and a concentric outer conductor, whose geometry fixes its impedance. *Characteristic impedance* — the radio-frequency property of a coaxial cable, in ohms, fixed by its dimensions and dielectric; the system is matched to it. *Dielectric* — the insulating material between a coaxial cable's conductors, part of what determines its impedance. *Minimum bend radius* — the tightest bend permitted for a cable without damaging its insulation or, in coaxial cable, its impedance.
 
+<img 
+
+<img src="/figures/originals/magneto-circuit-fig4-6-easa-m6-16-2.jpg" alt="Components of a high-tension magneto circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of a high-tension magneto circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-6 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/high-tension-fig4-37-easa-m6-16-2.jpg" alt="High-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — High-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-37 (U.S. Government work, public domain).*
+src="/figures/originals/coaxial-cable-fig11-94-easa-m6-16-2.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+
+*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 16.3 — Crimping
@@ -53,6 +68,11 @@ The classic errors are worth listing because the examination loves them and the 
 **On the ramp:** inspect every crimp you make in the ten seconds after you make it — window, brush, cracks, strands — because after the loom is taped and the panel is closed, nobody will see that joint again until it fails.
 
 **Key terms:** *Crimping* — joining a terminal or splice to a conductor by compressing a metal barrel around the strands with a calibrated tool. *Crimp terminal* — a termination — ring, spade, pin or socket — with a barrel designed to be crimped onto a wire of a specified gauge range. *Splice* — a crimped in-line joint connecting two or more conductors. *Inspection window* — a hole or window in a terminal barrel through which the inserted conductor must be visible after crimping. *Pull test* — a tensile check proving a crimped joint withstands the specified force without the wire pulling out.
+
+<img src="/figures/originals/crimping-pliers-fig9-156-easa-m6-16-3.jpg" alt="Crimping pliers" width="720" loading="lazy" decoding="async">
+
+*Figure — Crimping pliers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-156 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -97,3 +117,15 @@ Identification closes the lesson. Connectors and contacts are governed by **iden
 | Insert | Insulating block holding a connector's contacts in position, insulated from each other |
 | Current rating | Maximum current a contact or connector may carry continuously without overheating |
 | Keying (polarising) | Shaped features ensuring a connector mates only with its correct partner, correctly oriented |
+
+<img src="/figures/originals/flyweight-contacts-fig4-36-easa-m6-16-4.jpg" alt="Flyweight contacts body, releasing impulse coupling to spin" width="720" loading="lazy" decoding="async">
+
+*Figure — Flyweight contacts body, releasing impulse coupling to spin — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-36 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/impulse-coupling-fig4-33-easa-m6-16-4.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
+
+*Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/impulse-coupling-fig4-34-easa-m6-16-4.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
+
+*Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*

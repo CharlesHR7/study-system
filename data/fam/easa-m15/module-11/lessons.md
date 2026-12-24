@@ -14,6 +14,31 @@ Around the chain sit its servants: the **pressurising and dump valve** that keep
 
 **Key terms:** *Engine-driven fuel pump* — The pump, driven from the accessory gearbox, that supplies fuel at the pressures the metering system requires. *High-pressure pump* — The gear pump stage that raises fuel to metering pressure. *Fuel heater* — A heat exchanger that warms fuel to prevent ice crystals blocking the filter. *Pressurising and dump valve* — The valve that keeps the fuel manifold pressurised in running and drains it at shutdown. *Fuel manifold* — The pipework distributing metered fuel to the combustion nozzles.
 
+<img 
+
+<img src="/figures/originals/fuel-pump-fig2-40-easa-m15-11-1.jpg" alt="Fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel pump — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-40 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-53-easa-m15-11-1.jpg" alt="The basic mechanism of a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The basic mechanism of a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-53 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fuel-heater-fig2-61-easa-m15-11-1.jpg" alt="Fuel heater" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel heater — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-61 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pulsating-electric-fig14-52-easa-m15-11-1.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
+src="/figures/originals/fuel-manifold-fig2-44-easa-m15-11-1.jpg" alt="Fuel manifold valve assembly" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel manifold valve assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-44 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.2 — Fuel Control: Hydromechanical Metering
@@ -25,6 +50,11 @@ Starting has its own schedule inside the unit: enrichment for light-up, then a c
 **On the ramp:** never adjust a fuel control beyond the trims the manual authorises on the line. The unit is a computer whose program is its hardware; out-of-authority adjustment is reprogramming by guesswork.
 
 **Key terms:** *Fuel control unit (FCU)* — The unit that meters fuel flow to the combustors in response to the power lever and engine conditions — hydromechanical, or a metering stage under FADEC control. *Acceleration schedule* — The fuel-flow limit during acceleration, set against compressor pressure to prevent surge and overtemperature. *Governor* — The part of the control that holds a demanded spool speed steady against disturbances. *Trimming* — The authorised adjustment of a fuel control's settings within stated limits. *Flame-out limit* — The minimum fuel scheduling that keeps combustion alight during deceleration.
+
+<img src="/figures/originals/fuel-control-fig2-49-easa-m15-11-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +81,11 @@ The method is the chain again: verify the supply (airframe side: quantity, boost
 **Key terms:** *Hung start* — A start in which the engine stagnates below self-sustaining speed and fails to accelerate normally. *Hot start* — A start in which exhaust gas temperature exceeds its limit, requiring shutdown. *Air lock* — Air trapped in the fuel system preventing the pump from delivering fuel. *Cross-engine comparison* — The comparison of one engine's parameters with its stablemates' to identify the odd one out. *Fuel shut-off valve* — The valve that cuts fuel to the engine, operated from the cockpit and at the engine.
 
 **Licence bridge:** sub-module **15.11 Fuel Systems** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/fuel-discharge-fig2-45-easa-m15-11-4.jpg" alt="Fuel discharge nozzles" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel discharge nozzles — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-45 (U.S. Government work, public domain).*
+
 
 ---
 

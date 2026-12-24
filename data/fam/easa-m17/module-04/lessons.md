@@ -38,6 +38,11 @@ The sensing must therefore know blade position, not just speed — a **pulse gen
 
 **Key terms:** *Synchrophasing* — A refinement of synchronising that holds a chosen phase angle between propellers as well as equal speed, to minimise cabin noise and vibration. *Phase angle* — The angular offset between the blades of two propellers, held by a synchrophasing system at the value that minimises noise. *Phonic wheel* — A toothed wheel rotating with the propeller whose passing teeth generate the pulses by which speed and blade position are sensed. *Pulse pickup* — A magnetic or optical sensor mounted close to a phonic wheel or reference mark, generating the synchronising system's speed and phase signals.
 
+<img src="/figures/originals/synchrophasing-system-fig7-31-easa-m17-4-3.jpg" alt="Synchrophasing system" width="720" loading="lazy" decoding="async">
+
+*Figure — Synchrophasing system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-31 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.4 — Synchronising in Service: Checks and Fault Finding
@@ -51,6 +56,11 @@ Two disciplines govern the work. The system's authority is verified, not assumed
 **Key terms:** *Hunting* — A continuous oscillation of rotational speed around the selected value, indicating a governing or synchronising fault. *Rigging* — The adjustment of controls, governors and stops to the positions and travels specified in the maintenance manual. *Authority check* — The ground check verifying that a synchronising system trims only within its limited band and stops at its limits. *Tachometer indication* — The cockpit display of rotational speed against which synchronising sensing and crew reports are cross-checked.
 
 **Licence bridge:** this module teaches sub-module **17.4 Propeller Synchronising** of Appendix I to Part-66, at **Level not required for Category A (A1/A2)**, **Level 2 for Category B1 (B1.1/B1.2)** and **Level 2 for Category B3** — a Category A candidate does not sit this sub-module at all. The Module 17 examinations, under Appendix II to Part-66, are **Category A — 20 multiple-choice questions in 25 minutes, Category B1 — 32 multiple-choice questions in 40 minutes and Category B3 — 32 multiple-choice questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 17 exists only in the Category A, Category B1 and Category B3 tracks (aeroplane subcategories A1/A2 and B1.1/B1.2). There is no Module 17 question bank on this site yet — the course questions above are the course's own; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/cable-rigging-fig2-89-easa-m17-4-4.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
+
 
 ---
 

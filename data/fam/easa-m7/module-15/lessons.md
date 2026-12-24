@@ -20,6 +20,16 @@ Lesson 15.4 returns to the care and storage that surround this work. The lesson 
 
 **Key terms:** *Bonding* — joining materials with an adhesive so that the cured joint carries structural load. *Surface preparation* — the specified cleaning and abrasion of a surface before bonding, on which bonded strength principally depends. *Pot life* — the working time of a mixed adhesive or resin before curing makes it unusable. *Shelf life* — the permitted storage period of a material, after which it must not be used. *Curing* — the controlled hardening of a resin or adhesive under the specified conditions of temperature, pressure and time.
 
+<img 
+
+<img src="/figures/originals/bolt-nut-fig9-146-easa-m7-15-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-15-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 15.2 — Environmental Conditions: The Invisible Specification
@@ -55,6 +65,11 @@ Disposition follows the structural repair manual and the approved repair schemes
 **On the ramp:** in composites, a small surface mark is a question, not an answer. Establish the damage's real extent by the methods the data prescribes before you disposition anything — the surface is the least informative part of a laminate.
 
 **Key terms:** *Delamination* — separation between the plies of a laminate, often hidden beneath an unmarked surface. *Disbond* — separation between bonded elements, such as skin and core or a bonded fitting and its parent structure. *Tap test* — tapping a surface systematically and judging internal separation by the change from a clear ring to a dull response. *Ultrasonic inspection* — an NDT method sending sound through a part and reading reflections to find and size internal separations and voids. *Allowable damage* — damage within the limits the approved data permits to remain in service, as classified by the inspection's measured findings.
+
+<img src="/figures/originals/coin-tap-fig7-33-easa-m7-15-3.jpg" alt="Coin-tap test to check for debonds and delaminations" width="720" loading="lazy" decoding="async">
+
+*Figure — Coin-tap test to check for debonds and delaminations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -16,6 +16,21 @@ Between the two systems the layout teaches its lesson: the crew system is about 
 
 **Key terms:** *Diluter-demand regulator* — A crew oxygen regulator mixing cabin air with oxygen in proportion to altitude, delivering on demand. *Pressure-demand regulator* — A regulator delivering oxygen under positive pressure, used at high altitude and against smoke. *Quick-donning mask* — A crew mask designed to be put on with one hand within five seconds. *Chemical oxygen generator* — A canister producing oxygen by chemical reaction for a rated duration, started by pulling a mask. *Continuous-flow system* — A passenger oxygen system supplying a constant flow to simple masks.
 
+<img 
+
+<img src="/figures/originals/demand-regulator-fig16-19-easa-m11-16-1.jpg" alt="A demand regulator and demand-type mask work together to control flow and conserve oxygen…" width="720" loading="lazy" decoding="async">
+
+*Figure — A demand regulator and demand-type mask work together to control flow and conserve oxygen… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-19 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/chemical-oxygen-fig16-7-easa-m11-16-1.jpg" alt="A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator" width="720" loading="lazy" decoding="async">
+
+*Figure — A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-7 (U.S. Government work, public domain).*
+src="/figures/originals/continuous-flow-fig16-13-easa-m11-16-1.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous flow oxygen system found on small to medium size aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-13 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 16.2 — Sources, Storage, Charging and Distribution
@@ -29,6 +44,16 @@ Storage has its own discipline: cylinders secured, protected from heat, their hy
 **On the ramp:** oil and oxygen are enemies that need no spark. If your hands or tools carry grease, they do not touch oxygen fittings — clean them, change the gloves, or stop the job.
 
 **Key terms:** *Oxygen cylinder* — A high-pressure vessel storing gaseous oxygen, with valve, gauge and burst disc protection. *Burst disc* — A disc that ruptures at a set pressure to vent a cylinder before it can burst. *Aviation breathing oxygen* — Oxygen of the specified purity and dryness for aircraft use. *Oxygen cleanliness* — The scrupulous freedom of oxygen components from oil, grease and contamination, which can ignite in high-pressure oxygen. *Charging* — The refilling of oxygen storage from a ground source to a temperature-corrected pressure.
+
+<img 
+
+<img src="/figures/originals/demand-flow-fig16-18-easa-m11-16-2.jpg" alt="Location of demand-flow oxygen components on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Location of demand-flow oxygen components on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-18 (U.S. Government work, public domain).*
+src="/figures/originals/battery-charging-fig12-196-easa-m11-16-2.jpg" alt="Battery charging methods" width="720" loading="lazy" decoding="async">
+
+*Figure — Battery charging methods — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +84,11 @@ Close the module where it began: oxygen is a system for the worst minutes of a f
 **Key terms:** *Portable oxygen bottle* — A small self-contained oxygen cylinder and mask for mobile crew use and first aid. *Protective breathing equipment (PBE)* — A sealed hood or mask set giving a rated supply of breathable gas for firefighting and smoke protection. *Seal indicator* — The vacuum or humidity indicator proving a PBE's container seal is intact. *First-aid oxygen* — Portable oxygen carried for the treatment of ill passengers. *Smoke hood* — A protective hood filtering or supplying breathable air in smoke.
 
 **Licence bridge:** — **Sub-module 11.15, Oxygen (ATA 35)** is examined at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, and Level 2 for B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/demand-flow-fig16-18-easa-m11-16-4.jpg" alt="Location of demand-flow oxygen components on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Location of demand-flow oxygen components on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-18 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -14,6 +14,11 @@ The air the wing flies in is standardised as the **International Standard Atmosp
 
 **Key terms:** *Aerofoil* — The cross-sectional shape of a wing, designed to produce lift efficiently from the airflow over it. *Angle of attack* — The angle between the aerofoil's chord line and the relative airflow; lift rises with it up to the stall. *Stall* — The breakdown of smooth airflow over the wing beyond the critical angle of attack, with loss of lift and rise in drag. *Induced drag* — The drag that is the by-product of producing lift, greatest at low speed and high angle of attack. *International Standard Atmosphere (ISA)* — The standard atmosphere model — 15 °C and 1013.25 hPa at sea level — to which performance and instruments are referenced.
 
+<img src="/figures/originals/effect-increasing-fig2-6-easa-m13-1-1.jpg" alt="Effect on increasing angle of attack" width="720" loading="lazy" decoding="async">
+
+*Figure — Effect on increasing angle of attack — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-6 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Flight Controls: What the Surfaces Do
@@ -26,6 +31,26 @@ For the B2 candidate the point of this lesson is not rigging — it is the vocab
 
 **Key terms:** *Aileron* — The primary roll control surface, normally at the wing trailing edge toward the tip. *Spoiler* — A surface that spoils lift and adds drag; used for roll assistance, speed braking and lift dumping on the ground. *Lift augmentation* — Devices — flaps, slats and slots — that increase the wing's maximum lift for take-off and landing. *Trim tab* — A small surface that aerodynamically unloads a primary control, holding it in position without pilot force. *Flaperon* — A surface combining the functions of flap and aileron.
 
+<img 
+
+<img src="/figures/originals/trim-tabs-fig2-12-easa-m13-1-2.jpg" alt="Trim tabs" width="720" loading="lazy" decoding="async">
+
+*Figure — Trim tabs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/trim-tab-fig2-82-easa-m13-1-2.jpg" alt="Trim tab cable drum" width="720" loading="lazy" decoding="async">
+
+*Figure — Trim tab cable drum — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-82 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/trim-tab-fig1-70-easa-m13-1-2.jpg" alt="Example of a trim tab" width="720" loading="lazy" decoding="async">
+
+*Figure — Example of a trim tab — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-70 (U.S. Government work, public domain).*
+src="/figures/originals/trim-tab-fig2-13-easa-m13-1-2.jpg" alt="Types of trim tabs" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of trim tabs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-13 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.3 — High-Speed Flight and Stability
@@ -37,6 +62,11 @@ For the B2 candidate the point of this lesson is not rigging — it is the vocab
 **On the ramp:** a centre of gravity loaded aft of the limit does not make the aircraft 'a bit unstable' — it removes the longitudinal stability the flight controls were certified around. Loading discipline is stability, applied on the ramp.
 
 **Key terms:** *Mach number* — The ratio of the aircraft's true airspeed to the local speed of sound. *Critical Mach number* — The flight Mach number at which airflow first reaches sonic speed somewhere on the aircraft. *Compressibility buffet* — The vibration caused by shock-induced airflow separation at high Mach numbers. *Static stability* — The initial tendency of an aircraft to return toward its trimmed condition after a disturbance. *Longitudinal stability* — Stability in pitch, determined mainly by the centre of gravity position relative to the neutral point.
+
+<img src="/figures/originals/f18-vapor-fig5-52-easa-m13-1-3.jpg" alt="F-18 high-speed fly-by and a vapor cloud" width="720" loading="lazy" decoding="async">
+
+*Figure — F-18 high-speed fly-by and a vapor cloud — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-52 (U.S. Government work, public domain).*
+
 
 ---
 

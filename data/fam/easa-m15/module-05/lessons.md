@@ -14,6 +14,31 @@ The **annular chamber** — one continuous ring-shaped liner inside an annular c
 
 **Key terms:** *Annular combustion chamber* — A single continuous ring-shaped liner within an annular casing — the standard modern combustion layout. *Can combustion chamber* — A combustion layout of separate cylindrical liners arranged around the engine, each removable individually. *Can-annular chamber* — A layout of separate flame tubes inside one common annular casing. *Primary zone* — The front part of the liner where fuel burns in about a quarter of the air, swirled to stabilise the flame. *Dilution air* — Air admitted through the rear liner holes to mix with the combustion gas and set the temperature profile for the turbine.
 
+<img 
+
+<img src="/figures/originals/annular-combustion-fig1-55-easa-m15-5-1.jpg" alt="Annular combustion chamber liner" width="720" loading="lazy" decoding="async">
+
+*Figure — Annular combustion chamber liner — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/can-type-fig1-52-easa-m15-5-1.jpg" alt="Can-type combustion chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Can-type combustion chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-52 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/annular-chamber-fig1-58-easa-m15-5-1.jpg" alt="Annular combustion chamber with ceramic coating" width="720" loading="lazy" decoding="async">
+
+*Figure — Annular combustion chamber with ceramic coating — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-58 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/can-annular-fig1-57-easa-m15-5-1.jpg" alt="Airflow through a can-annular combustion chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Airflow through a can-annular combustion chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-57 (U.S. Government work, public domain).*
+src="/figures/originals/can-annular-fig1-56-easa-m15-5-1.jpg" alt="Can-annular combustion chamber components and arrangement" width="720" loading="lazy" decoding="async">
+
+*Figure — Can-annular combustion chamber components and arrangement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-56 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — The Liner, the Fuel Nozzle and the Flame
@@ -25,6 +50,21 @@ Combustion must be **complete and stable** across the envelope: at altitude, rel
 **On the ramp:** a hot spot on a liner, seen at borescope, is usually a fuel nozzle story before it is a liner story. Check the spray before you condemn the metal.
 
 **Key terms:** *Flame tube (liner)* — The heat-resisting perforated structure that contains the flame and meters air into the combustion process. *Fuel nozzle* — The nozzle that atomises fuel into a fine spray matched to the combustor airflow. *Swirler* — Vanes around the fuel nozzle that spin the primary air to create the recirculation zone anchoring the flame. *Duplex nozzle* — A fuel nozzle with pilot and main spray circuits, giving a good spray pattern across a wide flow range. *Hot streak* — A localised stream of overheated gas from a distorted spray or damaged liner, which overheats the turbine downstream.
+
+<img 
+
+<img src="/figures/originals/duplex-nozzle-fig2-65-easa-m15-5-2.jpg" alt="Duplex nozzle spray pattern" width="720" loading="lazy" decoding="async">
+
+*Figure — Duplex nozzle spray pattern — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-65 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fuel-nozzle-fig2-38-easa-m15-5-2.jpg" alt="Fuel nozzle assembly" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel nozzle assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-38 (U.S. Government work, public domain).*
+src="/figures/originals/duplex-fuel-fig2-66-easa-m15-5-2.jpg" alt="Duplex fuel nozzle" width="720" loading="lazy" decoding="async">
+
+*Figure — Duplex fuel nozzle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-66 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +91,15 @@ The deeper principle is that the combustion section is where the engine's temper
 **Key terms:** *Thermal fatigue* — Cracking caused by repeated heating and cooling cycles, typical at liner holes and seams. *Flame-out* — The extinction of combustion in flight or on the ground, from fuel interruption, weak mixture or disturbed airflow. *Relight* — The re-ignition of the engine's combustion, in flight or on the ground, after a flame-out. *EGT margin* — The difference between an engine's exhaust gas temperature and its limit at reference conditions; the standard measure of hot-section health. *Carbon formation* — Deposits of unburned fuel residue on nozzles and liner heads that distort sprays and airflow.
 
 **Licence bridge:** sub-module **15.5 Combustion Section** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/stop-drilling-fig7-93-easa-m15-5-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+
+*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/stop-drilling-fig4-170-easa-m15-5-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
+
 
 ---
 

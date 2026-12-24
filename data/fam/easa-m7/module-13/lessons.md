@@ -71,6 +71,16 @@ Record what you measured: the tension found and set, the temperature, the travel
 
 **Key terms:** *Tensiometer* — an instrument that measures cable tension by the force required to deflect the cable a set amount. *Proof load test* — loading a finished assembly to a stated load for a stated time to prove its terminations. *Rigging* — the adjustment of a control system to give the specified tensions, travels and positions. *Temperature correction* — the adjustment of a rigging value for the difference in thermal expansion between cable and airframe. *Full and free movement* — the functional requirement that a control moves through its whole range, in the correct sense, without fouling or stiffness.
 
+<img 
+
+<img src="/figures/originals/cable-rigging-fig2-89-easa-m7-13-3.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
+src="/figures/originals/sulfuric-acid-fig9-37-easa-m7-13-3.jpg" alt="Sulfuric acid temperature correction" width="720" loading="lazy" decoding="async">
+
+*Figure — Sulfuric acid temperature correction — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-37 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.4 — Bowden Cables and Flexible Control Systems

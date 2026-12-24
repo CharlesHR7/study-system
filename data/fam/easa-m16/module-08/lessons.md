@@ -38,6 +38,11 @@ Cooling management is a flight discipline and a maintenance one: climb at speeds
 
 **Key terms:** *Cooling fins* — The thin radial fins cast around cylinders and heads, multiplying surface area for air cooling. *Baffles* — The sheet-metal guides inside the cowling forcing cooling air through the cylinder fin passages. *Baffle seal* — The flexible strip sealing baffles against the cowling so air cannot bypass the cylinders. *Cowl flaps* — Adjustable doors at the cowling exit controlling cooling airflow, opened for climb and ground running, closed in cruise and descent. *Shock cooling* — Rapid cylinder cooling in a fast descent with low power, risking thermal stress and cracked heads.
 
+<img src="/figures/originals/small-aircraft-fig6-54-easa-m16-8-3.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.4 — Liquid Cooling and Cooling Faults

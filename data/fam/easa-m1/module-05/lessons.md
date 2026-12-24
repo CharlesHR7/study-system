@@ -30,6 +30,11 @@ These constructions are the exact ancestors of workshop operations. Finding the 
 
 **Key terms:** *Bisect* — to divide into two equal parts. *Perpendicular bisector* — the line that cuts a segment at its midpoint at a right angle. *Midpoint* — the point dividing a segment into two equal parts. *Vertex* — the point where the arms of an angle meet. *Arc* — a part of the circumference of a circle. *Radius* — the distance from a circle's centre to its circumference, the opening of the compasses.
 
+<img src="/figures/originals/brake-overview-fig4-138-easa-m1-5-2.jpg" alt="General brake overview including radius shims" width="720" loading="lazy" decoding="async">
+
+*Figure — General brake overview including radius shims — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-138 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Constructing Triangles and Circles

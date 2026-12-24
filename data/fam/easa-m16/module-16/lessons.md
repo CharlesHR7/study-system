@@ -26,6 +26,11 @@ The **rotary (Wankel)** construction likewise persists — compact, smooth, few 
 
 **Key terms:** *Opposed-piston engine* — A two-stroke construction with two pistons sharing one cylinder, compressing toward each other without a cylinder head. *Apex seal* — The seal at each corner of a Wankel rotor, sealing the working chambers against the housing — the rotary engine's critical wear item. *Epitrochoid housing* — The shaped chamber in which a Wankel rotor turns, defining its compression and expansion volumes. *Reed valve* — A one-way flexible valve admitting charge into a two-stroke crankcase, opened by pressure difference. *Power-to-weight ratio* — Output divided by engine weight; the two-stroke's governing advantage in light aircraft and UAV use.
 
+<img src="/figures/originals/engine-primer-fig14-47-easa-m16-16-2.jpg" alt="This engine primer pump is a hand-operated piston type" width="720" loading="lazy" decoding="async">
+
+*Figure — This engine primer pump is a hand-operated piston type — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-47 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 16.3 — Hybrid and Electric Power Augmentation

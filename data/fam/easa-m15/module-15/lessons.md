@@ -26,6 +26,11 @@ The **open rotor (propfan)** removes the duct altogether: two counter-rotating r
 
 **Key terms:** *Variable fan blade* — A fan blade whose pitch angle can be changed in service to suit operating conditions. *Open rotor (propfan)* — An unducted fan of one or two counter-rotating variable-pitch blade rows, giving very high propulsive efficiency. *Counter-rotation* — The arrangement of two blade rows rotating in opposite directions to recover swirl energy. *Blade containment* — The ability of a casing to retain a liberated blade; unducted designs must solve it without a case. *Pitch change mechanism* — The mechanism in a hub that alters blade angle in service.
 
+<img src="/figures/originals/pitch-change-fig7-49-easa-m15-15-2.jpg" alt="Pitch change mechanism" width="720" loading="lazy" decoding="async">
+
+*Figure — Pitch change mechanism — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-49 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 15.3 — Hybrid Turbine-Electric Concepts and Electric Power Augmentation

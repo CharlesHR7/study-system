@@ -101,3 +101,11 @@ The weighing closes in the records, which is where its whole value lives. The **
 | Tare | Non-aircraft weight on the scales during weighing, deducted from the readings |
 | Load cell | A calibrated transducer measuring the reaction at a jack or wheel |
 | Weighing report | The record of readings, tare, state and calculation from a weighing |
+
+<img src="/figures/originals/airplane-on-fig6-20-easa-m7-17-4.jpg" alt="Airplane on jacks with load cells in use" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on jacks with load cells in use — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 6-20 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/load-cell-fig3-3-easa-m7-17-4.jpg" alt="Load cell scales" width="720" loading="lazy" decoding="async">
+
+*Figure — Load cell scales — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-3 (U.S. Government work, public domain).*

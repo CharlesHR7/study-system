@@ -44,6 +44,11 @@ A **second-degree (quadratic) equation** contains the unknown squared: x² − 5
 
 **Key terms:** *Binary* — the base-2 numbering system, digits 0 and 1. *Hexadecimal* — the base-16 numbering system, digits 0–9 and A–F. *Place value* — the worth of a digit's position, a power of the system's base. *Simultaneous equations* — two or more equations in the same unknowns, true together. *Elimination* — solving simultaneous equations by adding or subtracting them to remove an unknown. *Quadratic equation* — a second-degree equation, containing the unknown squared, with one unknown at this level.
 
+<img src="/figures/originals/place-value-fig3-35-easa-m1-4-3.jpg" alt="Place value chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Place value chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-35 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.4 — Logarithms

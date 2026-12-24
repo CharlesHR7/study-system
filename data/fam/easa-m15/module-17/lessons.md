@@ -26,6 +26,11 @@ Between the power turbine and the rotor head stands a drive system of gearboxes 
 
 **Key terms:** *Freewheel unit* — A one-way coupling that lets the rotor turn without driving the engine, as in autorotation. *Main gearbox* — The helicopter gearbox that reduces engine output speed to rotor speed and distributes drive to the rotors and accessories. *Flexible coupling* — A coupling that joins shafts while absorbing small misalignment and movement. *Autorotation* — The state in which the rotor is driven by the airflow, with the engines disconnected by the freewheel units. *Torque limit* — The maximum torque the drive system may transmit, enforced by the engine control.
 
+<img src="/figures/originals/freewheeling-unit-fig4-12-easa-m15-17-2.jpg" alt="Freewheeling unit in normal drive position and freewheeling position…" width="720" loading="lazy" decoding="async">
+
+*Figure — Freewheeling unit in normal drive position and freewheeling position… — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-12 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.3 — Turboshaft Control Systems

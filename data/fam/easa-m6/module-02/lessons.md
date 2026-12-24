@@ -36,6 +36,16 @@ The pattern across the whole lesson is the pattern of the module: **no metal is 
 
 **Key terms:** *Magnesium* — the lightest common structural metal, used mainly in castings; corrodes readily and is flammable in finely divided form. *Titanium* — a strong, corrosion-resistant metal retaining strength at temperature, used where its high cost is justified. *Brass* — an alloy of copper and zinc, used for fittings and bushings. *Bronze* — a copper alloy, classically with tin, used for bearings and bushings for its low friction and wear properties. *Dissimilar-metal corrosion* — accelerated corrosion occurring where metals of different electrochemical character are in contact in the presence of moisture.
 
+<img 
+
+<img src="/figures/originals/dissimilar-metal-fig8-30-easa-m6-2-2.jpg" alt="Dissimilar metal contacts that will result in electrolytic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Dissimilar metal contacts that will result in electrolytic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-30 (U.S. Government work, public domain).*
+src="/figures/originals/dissimilar-metal-fig8-10-easa-m6-2-2.jpg" alt="Dissimilar metal corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Dissimilar metal corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-10 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.3 — Heat Treatment and Testing of Non-Ferrous Materials
@@ -49,6 +59,31 @@ Testing follows the same four questions as for ferrous materials — hardness, t
 **On the ramp:** never put a torch, a heat gun or a welding arc near a finished aluminium part to "make the job easier" unless the approved data tells you to. You will not see the strength leave — the part will look better formed and be quietly weaker.
 
 **Key terms:** *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve, then quenching to hold them in solution. *Ageing* — the precipitation stage, natural or artificial, in which fine particles form and give a solution-treated alloy its strength. *Precipitation hardening* — strengthening of an alloy by solution treatment followed by ageing. *Proof stress* — the conventional stress at which a stated permanent strain is produced, used as the yield measure for alloys without a sharp yield point. *Endurance limit* — a cyclic stress below which some steels endure indefinitely; aluminium alloys show no such clear limit.
+
+<img 
+
+<img src="/figures/originals/heat-treatment-fig7-8-easa-m6-2-3.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+
+*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/soaking-times-fig7-7-easa-m6-2-3.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/heat-treatment-fig7-6-easa-m6-2-3.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+
+*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/rockwell-hardness-fig7-10-easa-m6-2-3.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
+src="/figures/originals/brinell-hardness-fig7-9-easa-m6-2-3.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -90,3 +125,7 @@ As with steel, **protection and records close the job**: conversion coatings, pr
 | Exfoliation | Corrosion splitting a metal along its grain boundaries into leaf-like layers |
 | Dye penetrant inspection | NDT in which penetrant drawn into surface cracks is revealed by a developer |
 | Doubler | A reinforcing plate fitted over a damaged area to restore the load path, to an approved scheme |
+
+<img src="/figures/originals/dye-penetrant-fig10-9-easa-m6-2-4.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*

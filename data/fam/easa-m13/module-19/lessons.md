@@ -14,6 +14,11 @@ Regulation is staged: a **pressure regulating and shut-off valve (PRSOV)** per e
 
 **Key terms:** *Pneumatic manifold* — The duct system distributing bleed air to the aircraft's pneumatic consumers. *PRSOV* — The pressure regulating and shut-off valve controlling an engine's bleed supply. *High-pressure valve* — The valve selecting the high-pressure compressor tapping at low engine speeds. *Cross-bleed valve* — The valve joining the left and right pneumatic manifolds. *Fan air valve* — The valve metering fan air through the precooler to regulate bleed temperature.
 
+<img src="/figures/originals/regulating-and-fig5-23-easa-m13-19-1.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 19.2 — Distribution, Indications and Interfaces
@@ -26,6 +31,21 @@ The starting interface deserves its sentence: the **air turbine starter** conver
 
 **Key terms:** *Air turbine starter* — The pneumatic motor starting the engine, driven by manifold air through its start valve. *Bleed trip-off* — The automatic shut-down of a bleed source on over-temperature or over-pressure. *Valve disagreement* — The fault state where a valve's sensed position contradicts its commanded position. *Duct leak detection* — The loop system detecting hot-air leaks from the pneumatic ducts (see 13.11). *Start valve* — The valve admitting manifold air to the starter for engine starting.
 
+<img 
+
+<img src="/figures/originals/air-turbine-fig5-22-easa-m13-19-2.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-turbine-fig5-21-easa-m13-19-2.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
+src="/figures/originals/air-turbine-fig5-20-easa-m13-19-2.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 19.3 — Vacuum Systems and Gyro Instruments
@@ -37,6 +57,16 @@ The failure teaching is classic: a vacuum pump fails progressively (vanes wear, 
 **On the ramp:** vacuum gyros fail by lying slowly. The low-vacuum warning is the confession that must arrive before the lie convinces — its test is part of the system's honesty.
 
 **Key terms:** *Vacuum pump* — The engine-driven dry pump generating suction for pneumatic gyro instruments. *Suction relief valve* — The regulator holding gyro system vacuum within its specified band. *Suction gauge* — The instrument displaying gyro system vacuum to the crew. *Dry (carbon vane) pump* — An oil-free vacuum pump with carbon vanes, life-limited and rotation-sensitive. *Low-vacuum warning* — The annunciation that gyro drive vacuum has fallen below the instruments' needs.
+
+<img 
+
+<img src="/figures/originals/vane-pump-fig14-54-easa-m13-19-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
+src="/figures/originals/vacuum-suction-fig10-19-easa-m13-19-3.jpg" alt="Vacuum suction gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Vacuum suction gauge — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-19 (U.S. Government work, public domain).*
+
 
 ---
 

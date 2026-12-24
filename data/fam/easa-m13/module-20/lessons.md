@@ -14,6 +14,11 @@ Potable water is a serviced, pressurised, heated utility. The **water tank(s)** 
 
 **Key terms:** *Potable water system* — The system storing and distributing drinking-quality water to galleys and lavatories. *Water service panel* — The external panel for filling, draining and gauging the potable water system. *Water pressurisation* — The bleed-air or electric pressure driving water distribution. *Line heating (water)* — The electrical heating of water lines against freezing in cold areas. *Drain valve (water)* — The low-point valve for completely draining the water system on the ground.
 
+<img src="/figures/originals/servicing-shock-fig13-25-easa-m13-20-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 20.2 — Waste System Layout and Servicing

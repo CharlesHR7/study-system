@@ -38,6 +38,21 @@ On FADEC turboprops the integration is electronic and total — one control unit
 
 **Key terms:** *Propeller governor* — The control that varies blade angle to hold a demanded propeller speed. *Beta range* — The ground operating range in which the power lever controls blade angle directly, including reverse. *Constant-speed propeller* — A propeller whose governor holds selected rpm by varying blade angle. *Feathering* — Turning the blades to the angle of minimum drag and rotation, used after shutdown of an engine in flight. *Integrated control* — The coordination of fuel control and propeller control so power and pitch always agree.
 
+<img 
+
+<img src="/figures/originals/feathering-installation-fig7-57-easa-m15-16-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+src="/figures/originals/constant-speed-fig7-24-easa-m15-16-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 16.4 — Overspeed Safety Devices
@@ -51,6 +66,19 @@ Each device has a ground test, and the tests are flown on the ground exactly as 
 **Key terms:** *Overspeed governor* — An independent governor that drives the blades toward coarse pitch if propeller speed exceeds its setting. *Negative torque sensing (NTS)* — A system that detects the propeller driving the engine and moves the blades toward feather to reduce drag. *Auto-feather* — A system that automatically feathers the propeller of an engine whose torque collapses, typically armed for take-off. *Feathering* — Turning the blades to the angle of minimum drag and rotation, used after shutdown of an engine in flight. *Windmilling* — Rotation of an engine or propeller driven by the airflow rather than by power.
 
 **Licence bridge:** sub-module **15.16 Turboprop Engines** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/constant-speed-fig7-24-easa-m15-16-4.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-4.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/feathering-installation-fig7-57-easa-m15-16-4.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
+
 
 ---
 

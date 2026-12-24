@@ -14,6 +14,11 @@ Corrections are made where the design allows: **pitch-link adjustments** change 
 
 **Key terms:** *Tracking* — The condition (and the task of achieving it) in which all blades fly in the same tip-path plane. *Out of track* — The state of a blade flying above or below the common tip-path plane, producing once-per-revolution vibration. *Pitch-link adjustment* — The fine length adjustment of a blade's pitch link used to bring that blade into track. *Rotor alignment* — The static setting of mast, head and control geometry to approved data before dynamic tracking and balancing. *Trim tab (blade)* — A small adjustable tab on a rotor blade used to correct its flight path at speed.
 
+<img src="/figures/originals/propeller-blade-fig7-34-easa-m12-3-1.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Tail-Rotor Tracking, Static and Dynamic Balancing

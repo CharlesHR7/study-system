@@ -16,6 +16,11 @@ The fourth factor, **temperature**, cuts both ways by material. Metals have a **
 
 **Key terms:** *Specific resistance (resistivity)* — The resistance of a unit cube of a material; the material constant ρ in R = ρL/A. *Temperature coefficient* — The fractional change of resistance per degree of temperature change; positive for metals, negative for carbon and semiconductors. *Cross-sectional area* — The area of a conductor's cut face, to which resistance is inversely proportional. *Unit cube* — The standard specimen (unit length, unit area) by which resistivity is defined.
 
+<img src="/figures/originals/blade-airfoil-fig7-2-easa-m3-7-1.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — The Resistor Colour Code, Values and Ratings

@@ -30,6 +30,11 @@ Aircraft turn on this lesson. In a banked turn the lift vector tilts and its hor
 
 **Key terms:** *Centripetal force* — The real, centre-seeking force required to keep a body moving in a circle: F = mv² ÷ r. *Centripetal acceleration* — The centre-seeking acceleration of circular motion: a = v² ÷ r. *Centrifugal force* — The apparent outward force experienced in a rotating frame; the effect of inertia, not a separate applied force. *Load factor* — The ratio of lift to weight in manoeuvring flight; it grows as a turn tightens because of the centripetal requirement.
 
+<img src="/figures/originals/circular-motion-fig5-26-easa-m2-4-2.jpg" alt="Circular motion" width="720" loading="lazy" decoding="async">
+
+*Figure — Circular motion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-26 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.3 — Periodic Motion: Pendular Motion, Vibration, Harmonics and Resonance

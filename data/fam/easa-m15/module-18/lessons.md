@@ -52,6 +52,11 @@ Because the APU is a gas turbine, every earlier sub-module applies in miniature 
 
 **Licence bridge:** sub-module **15.18 Auxiliary Power Units (APUs)** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
 
+<img src="/figures/originals/chip-detector-fig6-44-easa-m15-18-4.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 18 Glossary

@@ -40,6 +40,11 @@ The **pal-nut** is a thin, pressed spring-steel nut whose formed threads grip th
 
 **Key terms:** *Tab washer* — a washer with bendable tabs, one bent against the fastener and one against the component, giving positive locking. *Spring washer* — a washer that maintains spring pressure and friction under a fastener; a friction locking device of limited effect once preload is lost. *Locking plate* — a shaped plate engaging two fasteners, or a fastener and the structure, so that neither can rotate independently. *Split pin* — a pin passed through a castellated nut and a drilled bolt and bent over, positively preventing the nut from rotating. *Pal-nut* — a thin pressed spring-steel nut run down over a tightened nut, gripping the bolt threads as a friction lock.
 
+<img src="/figures/originals/valve-spring-fig1-22-easa-m6-9-2.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
+
+*Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.3 — Wire Locking
@@ -61,6 +66,11 @@ Inspection of finished wire locking is a judgement the examiner expects you to b
 **On the ramp:** before you twist, point at each fastener and say its loosening direction out loud, then check the wire pulls the other way. Ten seconds of geometry beats an hour of explaining a departed bolt.
 
 **Key terms:** *Wire locking (safety wiring)* — positive locking in which soft wire links fasteners, arranged so that any loosening tendency tightens the wire and pulls the fastener toward tightening. *Pair wiring* — wire locking in which two fasteners are linked so that each restrains the other. *Series wiring* — wire locking in which one continuous run links several fasteners in sequence. *Pigtail* — the twisted tail of wire beyond the last fastener, bent down against the work to finish the run safely. *Lock wire* — the soft, corrosion-resistant wire, of specified diameter and material, used for wire locking; renewed at every disturbance.
+
+<img src="/figures/originals/safetying-turnbuckles-fig7-75-easa-m6-9-3.jpg" alt="Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method" width="720" loading="lazy" decoding="async">
+
+*Figure — Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -106,3 +116,7 @@ Not every closure on an aircraft is a bolted joint. Cowlings and access panels m
 | Circlip | A spring ring seated in a groove on a shaft or in a bore, retaining components axially |
 | Cotter pin | A pin passed through a hole and bent over, retaining a nut or preventing a pin from sliding out |
 | Castellated nut | A nut with a slotted crown, designed to be locked by a pin through a drilled bolt |
+
+<img src="/figures/originals/7-7-fig7-6-easa-m6-9-4.jpg" alt="7 7" width="720" loading="lazy" decoding="async">
+
+*Figure — 7 7 — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-6 (U.S. Government work, public domain).*

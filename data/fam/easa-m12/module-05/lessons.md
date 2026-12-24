@@ -14,6 +14,11 @@ The load vocabulary follows: **stress and strain; bending, compression, shear, t
 
 **Key terms:** *Primary structure* — Structure whose failure would have catastrophic effect on the aircraft. *Fail-safe* — A design philosophy in which the structure retains required strength after the failure of a single element, through alternate load paths. *Damage tolerance* — A design philosophy assuming initial damage that grows predictably and is detected by inspection before reaching critical size. *Hoop stress* — The circumferential stress in a cylindrical pressure vessel or duct wall, proportional to pressure and radius. *Zonal identification* — The division of the airframe into numbered zones used to locate structure, systems and inspection tasks.
 
+<img src="/figures/originals/fail-safe-fig1-30-easa-m12-5-1.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Construction Methods: Skins, Frames and the Helicopter Airframe
@@ -26,6 +31,16 @@ The attachments the syllabus names are the load junctions: **pylon, stabiliser a
 
 **Key terms:** *Stressed skin* — Construction in which the skin carries a major share of the structural loads, stiffened by frames and stringers. *Longeron* — A principal longitudinal member of the fuselage structure, carrying bending loads along the shell. *Doubler* — A reinforcing plate added over a structural area to restore or increase strength. *Firewall* — A fire-resistant bulkhead isolating an engine compartment from the rest of the airframe. *Tailboom* — The structure extending aft from the fuselage carrying the tail rotor and fin loads in bending and torsion.
 
+<img 
+
+<img src="/figures/originals/stressed-skin-fig4-16-easa-m12-5-2.jpg" alt="Typical repairs of stressed sheet metal coverings" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical repairs of stressed sheet metal coverings — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-16 (U.S. Government work, public domain).*
+src="/figures/originals/stressed-skin-fig1-35-easa-m12-5-2.jpg" alt="The skin is an integral load carrying part of a stressed skin design" width="720" loading="lazy" decoding="async">
+
+*Figure — The skin is an integral load carrying part of a stressed skin design — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-35 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Assembly Techniques, Surface Protection and Cleaning
@@ -37,6 +52,21 @@ Structure is joined by the three techniques the syllabus names — **riveting, b
 **On the ramp:** a bond joint's strength was decided in its preparation, not in its appearance. Respect process-controlled work: if the process record is missing, the joint is unproven — however tidy it looks.
 
 **Key terms:** *Bonding* — Joining structure with adhesive across an area; strength depends on controlled surface preparation and cure. *Anodising* — An electrochemical surface treatment forming a protective oxide film on aluminium alloys, usually under paint. *Chromating* — A chemical conversion coating giving corrosion protection and paint adhesion on aluminium. *Riveting* — Joining with permanently deformed rivets — the classic light-structure joint, inspected by head form and condition. *SRM* — Structural Repair Manual: the approved data for assessing and repairing structural damage.
+
+<img 
+
+<img src="/figures/originals/naca-riveting-fig4-99-easa-m12-5-3.jpg" alt="NACA riveting method" width="720" loading="lazy" decoding="async">
+
+*Figure — NACA riveting method — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-99 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/riveting-practice-fig4-6-easa-m12-5-3.jpg" alt="Riveting practice and rivet imperfections" width="720" loading="lazy" decoding="async">
+
+*Figure — Riveting practice and rivet imperfections — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-6 (U.S. Government work, public domain).*
+src="/figures/originals/bolt-nut-fig9-146-easa-m12-5-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +81,11 @@ These checks are the structural counterpart of control rigging: they convert 'it
 **Key terms:** *Datum* — The reference plane or point from which structural measurements and stations are taken. *Alignment check* — Measurement proving that structure and installed systems sit at their designed positions relative to the datums. *Symmetry check* — Comparison of corresponding measurements on both sides of the airframe to detect distortion. *Levelling* — Placing the aircraft in its reference attitude using levelling points, as the basis for measurement. *Station* — A numbered position along the airframe measured from the datum, used to locate structure and components.
 
 **Licence bridge:** Appendix I assigns **sub-module 12.5, Airframe structures (ATA 51): (a) general concept at Level 2 for A3/A4 and Level 2 for B1.3/B1.4; (b) construction methods of the principal elements at Level 1 for A3/A4 and Level 2 for B1.3/B1.4**. The Module 12 examination, under Appendix II to Part-66, is: **A3 and A4 — 100 multiple-choice questions in 125 minutes; B1.3 and B1.4 — 128 in 160 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 12 does not exist in the Category B2 or B3 tracks.
+
+<img src="/figures/originals/symmetry-check-fig2-87-easa-m12-5-4.jpg" alt="Typical measurements used to check aircraft symmetry" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical measurements used to check aircraft symmetry — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-87 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -30,6 +30,16 @@ On the ground, de-icing is a fluid operation: heated **de-icing fluids** remove 
 
 **Key terms:** *Pneumatic boot* — A rubber leading-edge chamber inflated in sequence to crack and shed accreted ice. *Distributor valve* — The valve sequencing boot inflation and vacuum hold in a pneumatic de-icing system. *Holdover time* — The estimated time an anti-icing fluid protects a surface before re-inspection or re-treatment is required. *Clean aircraft concept* — The rule that an aircraft must not take off with contamination adhering to its critical surfaces. *Electro-thermal de-icing* — Cyclic electrical heating of surface sections to shed ice while limiting electrical load.
 
+<img 
+
+<img src="/figures/originals/electro-thermal-fig15-35-easa-m11-13-2.jpg" alt="Electro thermal propeller deice system components" width="720" loading="lazy" decoding="async">
+
+*Figure — Electro thermal propeller deice system components — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-35 (U.S. Government work, public domain).*
+src="/figures/originals/deicing-boot-fig15-17-easa-m11-13-2.jpg" alt="Cross-section of a pneumatic deicing boot uninflated (top) and inflated (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-section of a pneumatic deicing boot uninflated (top) and inflated (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.3 — Anti-Icing: Preventing the Accretion
@@ -43,6 +53,26 @@ The examination's distinction is the lesson's spine: de-icing permits accretion 
 **On the ramp:** an anti-ice valve that opens late or a piccolo duct blocked by debris leaves one spanwise section cold. Thermal anti-icing is only as good as its coldest metre — prove the whole span heats.
 
 **Key terms:** *Thermal anti-icing* — Continuous heating of leading edges and intakes with bleed air to prevent ice forming. *Piccolo tube* — A duct inside a leading edge with holes jetting hot air against the inner skin. *Weeping wing* — A fluid anti-icing system pumping fluid through a porous leading-edge panel over the surface. *Anti-icing fluid (in-flight)* — The fluid distributed by a weeping-wing system to prevent accretion for a limited endurance. *Overheat detection (anti-ice)* — The sensing protecting structure and systems from excessive anti-icing air temperature.
+
+<img 
+
+<img src="/figures/originals/slat-anti-fig15-9-easa-m11-13-3.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
+
+*Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wing-anti-fig15-10-easa-m11-13-3.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
+
+*Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/no-direct-fig15-39-easa-m11-13-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
+
+*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
+src="/figures/originals/probes-thermal-fig15-14-easa-m11-13-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +89,23 @@ Together with the windshield heating of the de-icing lesson, wipers and repellen
 **Key terms:** *Windshield wiper system* — The motor-driven wiper clearing each pilot's panel, with speed selection and a parked position. *Rain repellent* — A fluid applied to the windshield causing rain to bead and blow clear. *Hydrophobic coating* — A permanent water-repellent coating applied to windshield panels and renewed in maintenance. *Park position* — The stowed position of a wiper blade, clear of the airflow and the pilot's view. *Dry operation (wiper)* — Running a wiper on dry glass, prohibited because it scratches the panel.
 
 **Licence bridge:** — **Sub-module 11.12, Ice and rain protection (ATA 30)** — (a) Principles and (b) De-icing at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, Level 1 for B3**; (c) Anti-icing at **Level 1 for A1 and Level 3 for B1.1 only**; (d) Wipers at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, Level 1 for B3**; (e) Rain repellent systems at **Level 1 for A1 and Level 3 for B1.1 only**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/rain-repellent-fig15-41-easa-m11-13-4.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/ice-and-fig15-3-easa-m11-13-4.jpg" alt="Ice and rain protection systems" width="720" loading="lazy" decoding="async">
+
+*Figure — Ice and rain protection systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-3 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/windshield-wiper-fig15-40-easa-m11-13-4.jpg" alt="Windshield wiper assembly/installation on a transport category aircraft. The motor-converter is mounted under the aircraft skin" width="720" loading="lazy" decoding="async">
+
+*Figure — Windshield wiper assembly/installation on a transport category aircraft. The motor-converter is mounted under the aircraft skin — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-40 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/hydrophobic-coating-fig15-42-easa-m11-13-4.jpg" alt="Hydrophobic coating on windshield" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydrophobic coating on windshield — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-42 (U.S. Government work, public domain).*
+
 
 ---
 

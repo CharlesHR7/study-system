@@ -38,6 +38,16 @@ The operational difference is the lesson: anti-icing is selected **before** the 
 
 **Key terms:** *Anti-icing* — The prevention of ice formation by continuous heating or fluid, selected before entering icing conditions. *Piccolo tube* — The perforated tube distributing hot air inside a leading edge for anti-icing. *Weeping wing (TKS)* — A fluid anti-icing system pumping fluid through porous leading-edge panels. *Engine intake anti-icing* — Hot-air protection of the engine intake/cowl against ice accretion and shedding into the engine. *Runback* — Water flowing back from a protected area and freezing behind it.
 
+<img 
+
+<img src="/figures/originals/no-direct-fig15-39-easa-m13-16-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
+
+*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
+src="/figures/originals/probes-thermal-fig15-14-easa-m13-16-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 16.4 — Wipers and Rain Repellent (Level 1)
@@ -51,6 +61,19 @@ The maintenance is humble and exact: wiper blade condition and pressure, convert
 **Key terms:** *Windshield wiper system* — The electric/hydraulic wiper installation clearing the crew's windshield panels. *Rain repellent* — A chemical agent applied to the windshield to shed water for airflow clearing (or a permanent hydrophobic coating). *Hydrophobic coating* — A durable water-repellent windshield treatment replacing applied repellent on many modern types. *Wiper park position* — The stowed position of the wiper clear of the airflow and the crew's view. *Blade pressure* — The wiper arm's force holding the blade to the glass, critical to clearing performance.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.15, Ice and rain protection (ATA 30): (a) principles at Level 2, (b) de-icing at Level 3, (c) anti-icing at Level 2, (d) wiper systems at Level 1, and (e) rain repellent at Level 1 — for Category B2, and at the same levels in the B2L Airframe Systems rating**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L Airframe Systems paper (sub-modules 13.11 to 13.19) is **52 questions in 65 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
+
+<img src="/figures/originals/rain-repellent-fig15-41-easa-m13-16-4.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/windshield-wiper-fig15-40-easa-m13-16-4.jpg" alt="Windshield wiper assembly/installation on a transport category aircraft. The motor-converter is mounted under the aircraft skin" width="720" loading="lazy" decoding="async">
+
+*Figure — Windshield wiper assembly/installation on a transport category aircraft. The motor-converter is mounted under the aircraft skin — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-40 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/hydrophobic-coating-fig15-42-easa-m13-16-4.jpg" alt="Hydrophobic coating on windshield" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydrophobic coating on windshield — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-42 (U.S. Government work, public domain).*
+
 
 ---
 

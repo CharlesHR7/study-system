@@ -30,6 +30,31 @@ Sub-module 11.11(b) starts the system working. **Pressure generation** comes fro
 
 **Key terms:** *Variable-displacement pump* — A pump that varies its output to match demand while holding system pressure constant. *Power transfer unit (PTU)* — A motor-pump pair transferring power between hydraulic systems without transferring fluid. *Priority valve* — A valve that restricts supply to non-essential services to preserve pressure for essential ones. *Relief valve* — A valve limiting system pressure by returning fluid to the reservoir at a set pressure. *Compensator* — The pump control that adjusts displacement to hold the set outlet pressure.
 
+<img 
+
+<img src="/figures/originals/pressure-relief-fig6-38-easa-m11-12-2.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure relief valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-38 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/variable-displacement-fig12-29-easa-m11-12-2.jpg" alt="Variable displacement pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Variable displacement pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-29 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/closed-center-fig12-4-easa-m11-12-2.jpg" alt="A basic closed-center hydraulic system with a variable displacement pump" width="720" loading="lazy" decoding="async">
+
+*Figure — A basic closed-center hydraulic system with a variable displacement pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-4 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/parallel-power-fig9-105-easa-m11-12-2.jpg" alt="Parallel power distribution system" width="720" loading="lazy" decoding="async">
+
+*Figure — Parallel power distribution system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-105 (U.S. Government work, public domain).*
+src="/figures/originals/power-distribution-fig9-101-easa-m11-12-2.jpg" alt="Diagram of the power distribution system for a twin-engine turboprop aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagram of the power distribution system for a twin-engine turboprop aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-101 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.3 — System Operation (2): Air-Driven and Emergency Systems; Maintenance of Hydraulic Systems
@@ -43,6 +68,26 @@ The lesson's closing rule unites the two halves: emergency systems are maintaine
 **On the ramp:** prove it dead before you open it: pumps off, pressure dumped, accumulator state known. Hydraulic pressure is invisible and patient — it waits inside a 'dead' system for the first spanner.
 
 **Key terms:** *Air-driven pump* — A hydraulic pump powered by bleed air, independent of engine-driven and electric pumps. *Ram air turbine (hydraulic)* — The emergency turbine driving a hydraulic pump to keep primary flight controls powered. *Filter clogging indicator* — A device showing that a filter element is bypassing due to contamination. *Fluid cleanliness* — The control of particulate contamination in hydraulic fluid and components, essential at fine clearances. *Stored energy (hydraulic)* — The pressure remaining in a system or accumulator after shutdown, a hazard during maintenance.
+
+<img 
+
+<img src="/figures/originals/pressure-created-fig5-43-easa-m11-12-3.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure created in a hydraulic system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-43 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/ram-air-fig12-56-easa-m11-12-3.jpg" alt="Ram air turbine" width="720" loading="lazy" decoding="async">
+
+*Figure — Ram air turbine — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-56 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-turbine-fig5-22-easa-m11-12-3.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-22 (U.S. Government work, public domain).*
+src="/figures/originals/air-turbine-fig5-21-easa-m11-12-3.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +104,11 @@ Close with the **reading of a system**: the technician who understands 11.11 rea
 **Key terms:** *Actuator (jack)* — A hydraulic cylinder converting pressure into linear force and movement. *Servo valve* — The valve metering hydraulic power to an actuator in proportion to an input signal. *Dynamic seal* — A seal at a moving interface, such as a piston rod, sealing under relative motion. *Internal bypass (actuator)* — Leakage past an actuator's piston seals, causing creep under load. *Wiper seal* — A seal scraping contamination from a piston rod as it retracts into the cylinder.
 
 **Licence bridge:** — **Sub-module 11.11, Hydraulic power (ATA 29)** — (a) System description and (b) System operation (1) at **Level 1 for A1 and A2, Level 3 for B1.1, B1.2 and B1.E, Level 2 for B3**; (c) System operation (2) at **Level 1 for A1 and Level 3 for B1.1 only**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/pressure-created-fig5-43-easa-m11-12-4.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure created in a hydraulic system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-43 (U.S. Government work, public domain).*
+
 
 ---
 

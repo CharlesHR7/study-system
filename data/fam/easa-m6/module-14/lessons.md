@@ -22,6 +22,21 @@ Finally, the **rack and pinion** converts between rotation and straight-line mot
 
 **Key terms:** *Spur gear* — a gear with straight teeth parallel to its axis, meshing between parallel shafts with no axial thrust. *Helical gear* — a gear with teeth cut at an angle to its axis, running smoother and quieter than a spur gear but producing axial thrust. *Bevel gear* — a gear with teeth cut on a cone, transmitting between shafts that meet at an angle. *Worm gear* — a screw-like gear meshing with a toothed wheel, giving a large single-stage reduction and usually resisting back-driving. *Rack and pinion* — a gear meshing with a straight toothed bar, converting between rotation and linear motion.
 
+<img 
+
+<img src="/figures/originals/bevel-gears-fig5-14-easa-m6-14-1.jpg" alt="Bevel gears" width="720" loading="lazy" decoding="async">
+
+*Figure — Bevel gears — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-14 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/spur-gears-fig5-13-easa-m6-14-1.jpg" alt="Spur gears" width="720" loading="lazy" decoding="async">
+
+*Figure — Spur gears — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-13 (U.S. Government work, public domain).*
+src="/figures/originals/worm-gear-fig5-15-easa-m6-14-1.jpg" alt="Worm gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Worm gear — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-15 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.2 — Gear Ratios: Reduction and Multiplication

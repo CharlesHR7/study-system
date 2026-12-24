@@ -26,6 +26,21 @@ Design answers each road: **shielding** against radiated and coupled energy, **f
 
 **Key terms:** *Coupling* — The transfer of electromagnetic energy from a source to a victim circuit — conducted, inductive, capacitive or radiated. *Shielding (cable)* — A conductive screen around cables, bonded to structure, that intercepts coupled energy and returns it without entering the signal conductors. *Segregation (looms)* — The designed separation of wiring by category and sensitivity, preventing coupling between sources and victims. *Static wick* — A discharge point fitted to trailing edges that bleeds precipitation static quietly into the air, preventing noisy corona discharge.
 
+<img 
+
+<img src="/figures/originals/flyweight-contacts-fig4-36-easa-m5-16-2.jpg" alt="Flyweight contacts body, releasing impulse coupling to spin" width="720" loading="lazy" decoding="async">
+
+*Figure — Flyweight contacts body, releasing impulse coupling to spin — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-36 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/impulse-coupling-fig4-33-easa-m5-16-2.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
+
+*Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
+src="/figures/originals/impulse-coupling-fig4-34-easa-m5-16-2.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
+
+*Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 16.3 — Faults Following Lightning and HIRF: Inspection and Evidence

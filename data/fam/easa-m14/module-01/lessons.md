@@ -14,6 +14,11 @@ The thermodynamic script of that exchange is the **Brayton cycle**: compression,
 
 **Key terms:** *Brayton cycle* — The continuous thermodynamic cycle of the gas turbine: compression, constant-pressure combustion, expansion through the turbine, and exhaust. *Potential energy* — Energy stored by position, pressure or chemical state, available to be converted into work. *Kinetic energy* — The energy of motion — in the jet engine, the energy of the accelerated exhaust stream that produces thrust. *Specific fuel consumption (SFC)* — The fuel flow required to produce a unit of thrust (or power) for one hour; the standard measure of engine economy. *Thrust* — The forward force produced by accelerating air and exhaust gas rearwards, the reaction described by Newton's third law.
 
+<img src="/figures/originals/kinetic-energy-fig5-3-easa-m14-1-1.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
+
+*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — The Engine Family: Turbojet, Turbofan, Turboshaft, Turboprop
@@ -38,6 +43,21 @@ The **turbine section** extracts work from the hot gas through nozzle guide vane
 
 **Key terms:** *Axial compressor* — A compressor of successive rows of rotating and stationary blades, each stage adding a modest pressure rise along the axis. *Centrifugal compressor* — A compressor in which an impeller accelerates air outward and a diffuser converts velocity into pressure. *Combustion section* — The part of the engine where fuel is burned continuously in compressed air, raising the gas temperature before the turbine. *Accessory gearbox* — The gearbox, driven from an engine spool, that drives the fuel and oil pumps, generator, starter and other accessories. *Thrust reverser* — A device that redirects fan or exhaust flow forwards to provide braking force after landing.
 
+<img 
+
+<img src="/figures/originals/centrifugal-compressor-fig1-46-easa-m14-1-3.jpg" alt="(A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — (A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-46 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/thrust-reverser-fig3-49-easa-m14-1-3.jpg" alt="Components of a thrust reverser system" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of a thrust reverser system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-49 (U.S. Government work, public domain).*
+src="/figures/originals/axial-compressor-fig1-48-easa-m14-1-3.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotor and stator elements of a typical axial-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-48 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.4 — Engine Systems at Level 1: Lubrication, Fuel, Bearings and Seals
@@ -51,6 +71,19 @@ The **fuel system** on the engine meters what the combustor receives: from the a
 **Key terms:** *Lubrication system* — The engine system that delivers oil to bearings and gears, scavenges, filters and cools it, and vents the bearing chambers. *Chip detector* — A magnetic plug or sensor in the oil system that collects ferrous debris and signals bearing or gear wear. *Fuel control unit* — The unit that meters fuel flow to the combustors in response to the power lever and engine conditions — hydromechanical, or a metering stage under FADEC control. *Labyrinth seal* — A non-contact seal of successive restrictions that limits leakage along a rotating shaft. *Turbine fuel* — Kerosene-type fuel used by gas turbine engines, specified for energy content, freezing point and cleanliness.
 
 **Licence bridge:** sub-module **14.1(a) Turbine engines** is examined at **Level 1** for **Category B2** (familiarisation — the level of this module of the course). The Module 14 examination, under Appendix II to Part-66, is **32 multiple-choice questions in 40 minutes** at a pass mark of **75 percent**, with **no essay questions**. Module 14 exists only in the Category B2 track. The Module 14 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/fuel-control-fig2-49-easa-m14-1-4.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/chip-detector-fig6-44-easa-m14-1-4.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/turbine-main-fig1-76-easa-m14-1-4.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of main bearings used for gas turbine rotor support — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-76 (U.S. Government work, public domain).*
+
 
 ---
 

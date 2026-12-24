@@ -44,6 +44,16 @@ Sound's quantities are the wave lesson's quantities wearing acoustic names, and 
 
 **Key terms:** *Sound* — A mechanical longitudinal wave in a material medium, detected by the ear; it cannot travel in a vacuum. *Speed of sound* — About 340 m/s in air at sea level, rising with temperature; about 1,500 m/s in water and about 5,000 m/s in steel. *Compression and rarefaction* — The crowded and thinned regions of a longitudinal wave, alternating as the wave passes.
 
+<img 
+
+<img src="/figures/originals/machmeter-fig10-45-easa-m2-10-3.jpg" alt="A Machmeter indicates aircraft speed relative to the speed of sound" width="720" loading="lazy" decoding="async">
+
+*Figure — A Machmeter indicates aircraft speed relative to the speed of sound — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-45 (U.S. Government work, public domain).*
+src="/figures/originals/speed-of-fig10-44-easa-m2-10-3.jpg" alt="As temperatures fall at higher altitudes, the speed of sound is reduced" width="720" loading="lazy" decoding="async">
+
+*Figure — As temperatures fall at higher altitudes, the speed of sound is reduced — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-44 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.4 — Intensity, Pitch and Quality; the Doppler Effect

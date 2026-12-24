@@ -34,6 +34,21 @@ Finally the spring is checked in its context: the seats it bears on, the guides 
 
 **Key terms:** *Pitting* — localised corrosion eating small cavities into the wire's surface, acting as stress raisers where the stress is highest. *Stress raiser* — a notch, pit, score or sharp change of section that concentrates stress and can originate a fatigue crack. *End coil* — the coil at the end of a spring, formed to seat against its abutment; a common site of cracking. *Dye penetrant inspection* — a crack-detection method using penetrating dye and developer to reveal surface-breaking defects. *Set (taking a set)* — the permanent shortening or deformation a spring acquires when overstressed, seen as lost free length.
 
+<img 
+
+<img src="/figures/originals/pitting-corrosion-fig6-5-easa-m7-10-2.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/types-of-fig8-9-easa-m7-10-2.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
+src="/figures/originals/dye-penetrant-fig10-9-easa-m7-10-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.3 — Testing Springs
@@ -86,3 +101,11 @@ The module's teaching closes where it opened. The official topic was only ever i
 | Fatigue crack | A crack growing progressively under repeated loading until the remaining section fractures |
 | Hydrogen embrittlement | Loss of ductility from absorbed hydrogen, leading to brittle fracture of high-strength steel |
 | Beach marks | Curved lines on a fatigue fracture face marking successive positions of the crack front |
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m7-10-4.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m7-10-4.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*

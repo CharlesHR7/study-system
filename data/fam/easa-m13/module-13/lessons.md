@@ -14,6 +14,31 @@ The control philosophy is the B2's examination ground: detector loops are superv
 
 **Key terms:** *Fire detection loop* — A continuous sensing element around a fire zone detecting overheat/fire along its whole length. *Dual-loop logic* — The voting of two detection loops to distinguish a real fire from a single-loop fault. *Smoke detector (optical)* — A detector sensing smoke particles by light scatter/absorption in a sampling chamber. *Fire zone* — A region of the aircraft designated for fire detection and extinguishing provision (engine, APU, cargo). *Supervised circuit* — A circuit whose own failure (open/short) is detected and annunciated as a fault.
 
+<img 
+
+<img src="/figures/originals/engine-fire-fig9-20-easa-m13-13-1.jpg" alt="Engine fire detection system" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine fire detection system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-20 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/optical-fire-fig9-3-easa-m13-13-1.jpg" alt="Optical fire detection system circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Optical fire detection system circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-3 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fire-detection-fig9-21-easa-m13-13-1.jpg" alt="Engine fire detection system functional description" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine fire detection system functional description — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-21 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/continuous-loop-fig17-5-easa-m13-13-1.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
+src="/figures/originals/continuous-loop-fig9-6-easa-m13-13-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.2 — Fire Extinguishing: Bottles, Handles and Squibs
@@ -26,6 +51,16 @@ Maintenance is weight, pressure and continuity: bottles are weighed and pressure
 
 **Key terms:** *High-rate discharge (HRD) bottle* — A fire extinguisher bottle discharging its agent in seconds for engine/APU fire knock-down. *Squib* — The electrically fired explosive cartridge that ruptures the bottle's seal to discharge the agent. *Fire handle/switch* — The crew control that isolates the engine's services and arms/fires the extinguishing system. *Metered discharge* — The slow, sustained agent flow maintaining extinguishing concentration in a cargo hold during diversion. *Discharge indicator* — The external disc showing whether a bottle has been discharged (or thermally relieved).
 
+<img 
+
+<img src="/figures/originals/discharge-indicators-fig17-15-easa-m13-13-2.jpg" alt="Discharge indicators" width="720" loading="lazy" decoding="async">
+
+*Figure — Discharge indicators — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-15 (U.S. Government work, public domain).*
+src="/figures/originals/discharge-indicators-fig9-11-easa-m13-13-2.jpg" alt="Discharge indicators" width="720" loading="lazy" decoding="async">
+
+*Figure — Discharge indicators — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-11 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.3 — System Tests and the Fire Test Discipline
@@ -37,6 +72,16 @@ Two rules govern all of it. First, **a test that cannot fail is not a test**: ev
 **On the ramp:** after any fire-system work, the restoration is the signature: system live, test passed, guards on. An inhibited detector left inhibited is a fire waiting for its aeroplane.
 
 **Key terms:** *Fire test* — The built-in test exercising detection, warning and indication circuits of the fire protection system. *Squib circuit test* — Continuity testing of firing circuits with current-limited equipment that cannot fire the cartridge. *Detector integrity test* — The check of a detection loop's electrical integrity against its specified values. *Restoration* — The return of a system to its fully operative state after test or maintenance, verified and recorded. *Inhibited detector* — A detector taken out of service (e.g. for maintenance), whose state must be controlled and restored.
+
+<img 
+
+<img src="/figures/originals/continuous-loop-fig17-5-easa-m13-13-3.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
+src="/figures/originals/continuous-loop-fig9-6-easa-m13-13-3.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +96,27 @@ For the avionics licence the portable's sharpest point is the lithium battery fi
 **Key terms:** *Portable fire extinguisher* — A hand-held extinguisher placed in the aircraft for crew use against incipient fires. *Fire classes* — The classification of fires by fuel (A solids, B liquids, C gases/electrical context, D metals) matching agent to fire. *Clean agent* — An extinguishing agent (e.g. halon and its replacements) leaving no corrosive residue, suited to cabins and avionics. *Thermal runaway (battery fire)* — The self-sustaining overheating of a lithium cell, fought by flame knock-down followed by sustained cooling with water. *Extinguisher inspection state* — The seal, weight/pressure and date checks proving a portable extinguisher is serviceable.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.12, Fire protection (ATA 26): (a) fire and smoke detection and fire-extinguishing systems at Level 3, and (b) portable fire extinguisher at Level 1 — for Category B2, and at the same levels in the B2L Airframe Systems rating**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L Airframe Systems paper (sub-modules 13.11 to 13.19) is **52 questions in 65 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
+
+<img src="/figures/originals/portable-fire-fig17-11-easa-m13-13-4.jpg" alt="Portable fire extinguisher" width="720" loading="lazy" decoding="async">
+
+*Figure — Portable fire extinguisher — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-11 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/hrd-containers-fig17-12-easa-m13-13-4.jpg" alt="Built-in non-portable fire extinguisher containers (HRD bottles) on an airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Built-in non-portable fire extinguisher containers (HRD bottles) on an airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-12 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/extinguisher-pressure-fig9-18-easa-m13-13-4.jpg" alt="Fire extinguisher container pressure-temperature chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Fire extinguisher container pressure-temperature chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-18 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/fire-extinguisher-fig9-9-easa-m13-13-4.jpg" alt="Fire extinguisher containers (HRD bottles)" width="720" loading="lazy" decoding="async">
+
+*Figure — Fire extinguisher containers (HRD bottles) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-9 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/components-of-fig9-19-easa-m13-13-4.jpg" alt="Components of fire extinguisher container" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of fire extinguisher container — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-19 (U.S. Government work, public domain).*
+
 
 ---
 

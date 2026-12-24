@@ -16,6 +16,11 @@ Two complications belong to this first lesson because they appear in the examina
 
 **Key terms:** *Longitudinal axis* — The axis running nose to tail through the centre of gravity; rotation around it is roll, controlled by the ailerons. *Lateral axis* — The axis running wingtip to wingtip; rotation around it is pitch, controlled by the elevator. *Vertical (normal) axis* — The axis running vertically through the centre of gravity; rotation around it is yaw, controlled by the rudder. *Adverse yaw* — The yaw away from a turn caused by the extra drag of the down-going aileron, countered by differential travel or rudder coupling. *Flaperon* — A surface combining the functions of flap and aileron.
 
+<img src="/figures/originals/flight-control-fig1-49-easa-m11-1-1.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Lift Augmentation: Slats, Slots, Flaps and Flaperons
@@ -29,6 +34,26 @@ A **slat** is a small aerofoil at the leading edge that moves forward and down, 
 **On the ramp:** on a walkaround, read the wing's edges like a sentence: slats and slots at the front buy angle of attack; flaps at the back buy lift — and at full travel they buy drag on purpose.
 
 **Key terms:** *Slat* — A movable leading-edge aerofoil that opens a slot and delays stall to a higher angle of attack. *Slot* — The gap between a slat and the wing (or within a slotted flap) that ducts energised air over the upper surface. *Fowler flap* — A trailing-edge flap that moves aft as well as down, increasing wing area and opening slots — the greatest lift increase of the common flap types. *Lift augmentation* — The use of leading- and trailing-edge devices to increase the wing's maximum lift at low speed. *Boundary layer* — The thin layer of air next to a surface, slowed by friction, whose separation causes the stall.
+
+<img 
+
+<img src="/figures/originals/wing-flap-fig2-14-easa-m11-1-2.jpg" alt="Types of wing flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of wing flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-14 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/flap-types-fig1-63-easa-m11-1-2.jpg" alt="Various types of flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Various types of flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-63 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/leading-edge-fig1-65-easa-m11-1-2.jpg" alt="Leading edge flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Leading edge flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-65 (U.S. Government work, public domain).*
+src="/figures/originals/small-aircraft-fig6-54-easa-m11-1-2.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +84,15 @@ On the wing, the devices manage the boundary layer and the spanwise flow. A **wi
 **Key terms:** *Servo tab* — A tab moved directly by the pilot's control, whose aerodynamic force then moves the main control surface. *Spring tab* — A servo tab with a spring in the linkage, giving direct control at low speed and tab assistance as air loads grow. *Mass balance* — Weight fitted ahead of a control surface's hinge line to place its centre of gravity at or ahead of the hinge and prevent flutter. *Flutter* — A violent self-excited oscillation of a structure in airflow, capable of destroying a control surface in seconds. *Vortex generator* — A small vane that sheds a vortex to energise the boundary layer and delay separation. *Stall wedge (stall strip)* — A small leading-edge strip that trips its section into stalling first, so the stall starts inboard with warning while the tips keep flying.
 
 **Licence bridge:** — **Sub-module 11.1, Theory of flight** — 11.1(a) Aeroplane aerodynamics and flight controls and 11.1(b) Aeroplane: other aerodynamic devices are both examined at **Level 1 for A1, A2 and B3, and Level 2 for B1.1, B1.2 and B1.E**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
+
+<img src="/figures/originals/servo-tab-fig1-72-easa-m11-1-4.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
+
+*Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/spring-tab-fig1-73-easa-m11-1-4.jpg" alt="Many tab linkages have a spring tab that kicks in as the forces needed to deflect a control increase with speed and the angle of desired deflection" width="720" loading="lazy" decoding="async">
+
+*Figure — Many tab linkages have a spring tab that kicks in as the forces needed to deflect a control increase with speed and the angle of desired deflection — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-73 (U.S. Government work, public domain).*
+
 
 ---
 

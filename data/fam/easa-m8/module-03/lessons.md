@@ -52,6 +52,23 @@ At the slow end of the envelope, designers cheat the stall honestly with **lift 
 
 **Key terms:** *Flight envelope (V-n diagram)* — The plot of load factor against speed bounded by the stall line and the structural limits; the region within which the aircraft may be flown. *Limit load factor* — The maximum load factor of normal operation (typically +2.5 g for transport aeroplanes); beyond it, permanent deformation may occur. *Flap* — A trailing-edge high-lift device that increases camber (and, in the Fowler type, area), raising CLmax and lowering stall speed. *Slat* — A leading-edge high-lift device that opens a slot, re-energising the boundary layer and delaying the stall to a higher angle of attack.
 
+<img src="/figures/originals/small-aircraft-fig6-54-easa-m8-3-4.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/leading-edge-fig1-65-easa-m8-3-4.jpg" alt="Leading edge flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Leading edge flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-65 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/flap-types-fig1-63-easa-m8-3-4.jpg" alt="Various types of flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Various types of flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-63 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/wing-flap-fig2-14-easa-m8-3-4.jpg" alt="Types of wing flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of wing flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-14 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 3 Glossary

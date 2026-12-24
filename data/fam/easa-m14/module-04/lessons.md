@@ -14,6 +14,11 @@ In a **parallel hybrid**, the combustion engine and the electric motor both driv
 
 **Key terms:** *All-electric propulsion* — Propulsion in which stored electrical energy alone drives the motor and propulsor. *Parallel hybrid* — A hybrid architecture in which the combustion engine and the electric motor both mechanically drive the propulsor. *Series hybrid* — A hybrid architecture in which the combustion engine drives only a generator and the propulsor is driven electrically. *Inverter* — The power-electronic unit that converts DC from the store or bus into controlled AC for the motor, and vice versa when generating. *Energy density* — The usable energy stored per unit mass; the limiting figure for battery-electric aircraft range.
 
+<img src="/figures/originals/motor-driven-fig14-44-easa-m14-4-1.jpg" alt="An electric motor-driven gate valve commonly used in large aircraft fuel systems" width="720" loading="lazy" decoding="async">
+
+*Figure — An electric motor-driven gate valve commonly used in large aircraft fuel systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-44 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.2 — Components: Motors, Inverters, Generators and Energy Storage
@@ -25,6 +30,16 @@ Each store has its own maintenance personality, and the syllabus expects the con
 **On the ramp:** a battery pack is a fuel tank that can also be a fire source and an electrical source while 'empty' on the gauge. The management system's data is its fuel-quantity indication and its chip detector in one.
 
 **Key terms:** *Permanent-magnet motor* — An electric motor using permanent magnets in its rotor, favoured in propulsion for its high power density. *Battery management system* — The electronic system that monitors and protects an energy-storage pack — cell voltages, temperatures, state of charge and isolation. *Fuel cell* — A device that generates electricity electrochemically from hydrogen and oxygen, producing water as its main by-product. *Supercapacitor* — An energy store of very high power but low energy density, used for brief power bursts and regenerative capture. *Thermal runaway* — The self-accelerating exothermic failure of a battery cell that can propagate through a pack and vent hot, flammable gases.
+
+<img 
+
+<img src="/figures/originals/motor-driven-fig14-44-easa-m14-4-2.jpg" alt="An electric motor-driven gate valve commonly used in large aircraft fuel systems" width="720" loading="lazy" decoding="async">
+
+*Figure — An electric motor-driven gate valve commonly used in large aircraft fuel systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-44 (U.S. Government work, public domain).*
+src="/figures/originals/thermal-runaway-fig9-35-easa-m14-4-2.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
 
 ---
 

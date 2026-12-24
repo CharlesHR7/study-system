@@ -16,6 +16,21 @@ Density is not constant — it answers to temperature and, for gases, to pressur
 
 **Key terms:** *Density* — Mass per unit volume: ρ = m ÷ V, in kg/m³. *Specific gravity (relative density)* — The ratio of a substance's density to the density of water; a pure number with no units. *Hydrometer* — The floating instrument that reads specific gravity directly from the depth at which it floats.
 
+<img 
+
+<img src="/figures/originals/specific-gravity-fig5-1-easa-m2-6-1.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
+
+*Figure — Specific gravity of various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-1 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/hydrometer-readings-fig12-195-easa-m2-6-1.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
+src="/figures/originals/hydrometer-battery-fig5-2-easa-m2-6-1.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Viscosity, Fluid Resistance and the Effects of Streamlining
@@ -59,6 +74,23 @@ The **venturi** is Bernoulli machined in metal: a duct that narrows and widens a
 **Key terms:** *Static pressure* — The pressure of a fluid at rest, acting equally in all directions; sensed by the static port. *Dynamic pressure* — The pressure equivalent of the flow's kinetic energy per unit volume: q = ½ρv². *Total pressure* — Static + dynamic pressure; the pressure where flow is brought to rest, sensed by the pitot tube. *Bernoulli's principle* — Along a streamline in steady incompressible flow, pressure falls where velocity rises and rises where velocity falls; total energy is conserved. *Venturi* — A duct with a converging throat and diverging exit: flow speeds up and pressure falls in the throat.
 
 **Licence bridge:** this module teaches **sub-module 2.2.4, Fluid dynamics**, of Appendix I to Part-66. Its official levels are: **(a) gravity and density — level 2 for EVERY category (A, B3, B1 and B2 alike); (b) viscosity, compressibility and pressures — Category A level 1, B3 level 1, B1 level 2, B2 level 2** (the B2L column follows the B values). The Module 2 examination, under Appendix II, is: **Category A — 32 multiple-choice questions in 40 minutes; Category B1 — 52 in 65 minutes; Category B2 — 52 in 65 minutes; Category B3 — 32 in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 2 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/bernoulli-venturi-fig5-46-easa-m2-6-4.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's principle and a venturi — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-46 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/bernoulli-converging-fig5-54-easa-m2-6-4.jpg" alt="Bernoulli's principle and a converging duct" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's principle and a converging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-54 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/bernoulli-diverging-fig5-55-easa-m2-6-4.jpg" alt="Bernoulli's principle and a diverging duct" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's principle and a diverging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-55 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/bernoullis-principle-fig2-2-easa-m2-6-4.jpg" alt="Bernoulli's Principle" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's Principle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-2 (U.S. Government work, public domain).*
+
 
 ---
 

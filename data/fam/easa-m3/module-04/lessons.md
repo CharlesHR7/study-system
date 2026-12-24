@@ -44,6 +44,16 @@ Chemical action also works uninvited. Any two dissimilar metals with an electrol
 
 **Key terms:** *Voltaic cell* — A device producing EMF by chemical action between two electrodes in an electrolyte. *Electrode* — A conductor by which current enters or leaves an electrolyte or device. *Primary cell* — A cell whose chemical action is not practically reversible; it is used once and discarded. *Secondary cell* — A rechargeable cell whose chemical action is reversed by charging. *Galvanic corrosion* — Corrosion driven by the voltaic cell formed between dissimilar metals in an electrolyte.
 
+<img 
+
+<img src="/figures/originals/galvanic-corrosion-fig6-11-easa-m3-4-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+src="/figures/originals/galvanic-corrosion-fig8-18-easa-m3-4-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.4 — Magnetism and Motion: The Method That Powers the Aircraft
@@ -59,6 +69,23 @@ The sub-module's list is now complete, and it deserves a final sorting by role. 
 **On the ramp:** sort every electrical device you meet by its generation method and you will rarely be surprised by its failure modes: chemical sources run down, magnetic machines fail with their drive or their field, signal devices fail with their stimulus. The method predicts the maintenance.
 
 **Key terms:** *Electromagnetic induction* — The production of an EMF in a conductor by a changing magnetic flux linking it — motion between conductor and field. *Faraday's Law* — The law stating that the induced EMF is proportional to the rate of change of flux linkage. *Magneto* — A self-contained generator using a permanent magnet, producing ignition sparks independently of the aircraft's electrical system. *Regulator* — A device controlling a generator's output, typically by governing its field current.
+
+<img src="/figures/originals/glideslope-antenna-fig11-112-easa-m3-4-4.jpg" alt="A glideslope antenna broadcasts radio signals to guide an aircraft vertically to the runway" width="720" loading="lazy" decoding="async">
+
+*Figure — A glideslope antenna broadcasts radio signals to guide an aircraft vertically to the runway — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-112 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/standard-taxi-fig1-22-easa-m3-4-4.jpg" alt="Standard taxi light signals" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard taxi light signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-22 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/standard-faa-fig1-24-easa-m3-4-4.jpg" alt="Standard FAA hand taxi signals" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard FAA hand taxi signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-24 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/helicopter-operating-fig1-25-easa-m3-4-4.jpg" alt="Helicopter operating signals" width="720" loading="lazy" decoding="async">
+
+*Figure — Helicopter operating signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-25 (U.S. Government work, public domain).*
+
 
 ---
 

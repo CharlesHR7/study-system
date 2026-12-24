@@ -30,6 +30,11 @@ F = m × a is the bridge between the statics and kinetics already learned: stati
 
 **Key terms:** *Work* — Force multiplied by the distance moved in the force's direction: W = F × s, in joules. *Potential energy* — Energy stored by position: PE = m × g × h. *Kinetic energy* — Energy stored by motion: KE = ½ × m × v². *Power* — The rate of doing work: P = W ÷ t, in watts. *Conservation of energy* — Energy is neither created nor destroyed, only converted between forms; total energy in a closed exchange is constant.
 
+<img src="/figures/originals/kinetic-energy-fig5-3-easa-m2-5-2.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
+
+*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Momentum, Conservation of Momentum and Impulse

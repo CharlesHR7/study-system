@@ -14,6 +14,16 @@ The **gyroscopic** family follows: **artificial horizon, attitude director, dire
 
 **Key terms:** *Pitot-static system* — The pressure-sensing system (pitot and static sources and lines) feeding altimeter, airspeed and vertical speed indicators. *Vertical speed indicator* — The instrument presenting rate of climb or descent from the rate of change of static pressure. *Turn coordinator* — A gyro instrument presenting rate of turn and roll information, with an inclinometer for balance. *Remote-reading compass* — A compass system in which a remote magnetic detector slaves a gyro-stabilised heading indicator. *Compass swing* — The procedure of determining and compensating compass deviation and producing its correction card.
 
+<img 
+
+<img src="/figures/originals/vertical-speed-fig10-38-easa-m12-7-1.jpg" alt="A typical vertical speed indicator" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical vertical speed indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-38 (U.S. Government work, public domain).*
+src="/figures/originals/pitot-static-fig10-22-easa-m12-7-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
+
+*Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Vibration Indication, HUMS and the Glass Cockpit
@@ -37,6 +47,11 @@ Sub-module 12.7.2 is a Level 1 survey for every Module 12 candidate: **fundament
 **On the ramp:** at Level 1, learn each avionics system as a sentence: what it senses or carries, what it feeds, and what the crew loses when it fails. That sentence is what fault isolation starts from.
 
 **Key terms:** *Autoflight (ATA 22)* — Automatic flight control functions — stability augmentation, autopilot and flight director — fitted to the helicopter. *ELT* — Emergency locator transmitter: the beacon that transmits a distress signal after an accident or on activation. *CVR* — Cockpit voice recorder: the crash-protected recorder of flight-deck audio. *Radio altimeter* — The instrument measuring height above the surface directly by radio reflection — a primary height source in helicopter operations. *TCAS* — Traffic alert and collision avoidance system, presenting traffic and resolution advisories from transponder interrogations.
+
+<img src="/figures/originals/tcas-advisory-fig11-131-easa-m12-7-3.jpg" alt="Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity…" width="720" loading="lazy" decoding="async">
+
+*Figure — Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-131 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -30,6 +30,11 @@ A real transformer keeps a toll, in two currencies. **Iron (core) losses** are t
 
 **Key terms:** *Iron losses* — Core losses: hysteresis plus eddy currents, roughly constant at rated voltage. *Copper losses* — Winding I²R losses, rising with the square of load current. *Magnetising current* — The small, largely reactive primary current that establishes core flux at no load. *Voltage regulation (transformer)* — The change in secondary voltage from no load to full load. *Polarity markings* — Dots or letter markings identifying terminals of the same instantaneous polarity.
 
+<img src="/figures/originals/iron-core-fig12-142-easa-m3-15-2.jpg" alt="An iron-core transformer" width="720" loading="lazy" decoding="async">
+
+*Figure — An iron-core transformer — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-142 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 15.3 — Three-Phase Transformers and Power Calculations

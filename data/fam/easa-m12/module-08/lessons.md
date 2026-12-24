@@ -14,6 +14,26 @@ Generation is only half the sentence: every source is governed. Voltage regulati
 
 **Key terms:** *Battery* — The rechargeable store of electrical energy used for starting and essential backup power. *Starter-generator* — A DC machine performing both engine starting and DC generation duties on turbine helicopters. *Voltage regulation* — The control of generator output voltage to its specified value across load and speed. *Loadmeter* — An instrument showing a generator's output as a proportion of its rated capacity. *Essential bus* — The bus supplied under emergency electrical configurations, carrying the services needed for safe flight.
 
+<img 
+
+<img src="/figures/originals/starter-generator-fig9-55-easa-m12-8-1.jpg" alt="Starter-generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter-generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/starter-generator-fig5-18-easa-m12-8-1.jpg" alt="Starter generator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/starter-generator-fig5-17-easa-m12-8-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
+src="/figures/originals/typical-starter-fig5-16-easa-m12-8-1.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Emergency Power, Regulation and Circuit Protection
@@ -26,6 +46,31 @@ The maintenance disciplines are correspondingly paired: regulators and control u
 
 **Key terms:** *Emergency power* — The power available after loss of main generation — principally the battery, with load shedding to extend its endurance. *Circuit protection* — Devices (breakers, fuses, electronic limiters) that disconnect a faulty circuit before damage spreads. *Load shedding* — The automatic or manual removal of non-essential loads to preserve essential power. *Circuit breaker* — A resettable protective device that opens a circuit on overcurrent. *GCU* — Generator control unit: the unit regulating a generator and protecting/controlling its connection to the bus.
 
+<img 
+
+<img src="/figures/originals/light-aircraft-fig9-83-easa-m12-8-2.jpg" alt="Light aircraft circuit breaker panel" width="720" loading="lazy" decoding="async">
+
+*Figure — Light aircraft circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-83 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/circuit-breaker-fig12-69-easa-m12-8-2.jpg" alt="Circuit breaker assembly for aircraft electrical system" width="720" loading="lazy" decoding="async">
+
+*Figure — Circuit breaker assembly for aircraft electrical system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/circuit-breaker-fig9-173-easa-m12-8-2.jpg" alt="Circuit breaker panel" width="720" loading="lazy" decoding="async">
+
+*Figure — Circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-173 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/schematic-symbol-fig12-68-easa-m12-8-2.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic symbol for circuit breaker — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-68 (U.S. Government work, public domain).*
+src="/figures/originals/wired-and-fig9-171-easa-m12-8-2.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.3 — Power Distribution, Inverters, Transformers and Rectifiers
@@ -37,6 +82,26 @@ For the B1 at Level 3 the distribution diagram is a working document: given a fa
 **On the ramp:** learn your type's distribution diagram until you can draw the emergency configuration from memory. In a real electrical emergency there is no time to learn it then.
 
 **Key terms:** *Bus* — A distribution point (busbar) from which a group of services is fed and protected. *Inverter* — A device converting DC to AC power. *Transformer-rectifier unit (TRU)* — A unit converting AC power to regulated DC for the DC buses. *Bus tie* — The connection allowing one source or bus to feed another bus, used in normal sharing and emergency reconfiguration. *Contactor* — A heavy-duty remotely operated switch connecting sources and major loads to buses.
+
+<img 
+
+<img src="/figures/originals/split-bus-fig9-104-easa-m12-8-3.jpg" alt="Schematic of split-bus power distribution system" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic of split-bus power distribution system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-104 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/parallel-power-fig9-105-easa-m12-8-3.jpg" alt="Parallel power distribution system" width="720" loading="lazy" decoding="async">
+
+*Figure — Parallel power distribution system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-105 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/power-distribution-fig9-101-easa-m12-8-3.jpg" alt="Diagram of the power distribution system for a twin-engine turboprop aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagram of the power distribution system for a twin-engine turboprop aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-101 (U.S. Government work, public domain).*
+src="/figures/originals/ac-power-fig12-205-easa-m12-8-3.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical aircraft AC power distribution system using main and standby rotary inverters — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-205 (U.S. Government work, public domain).*
+
 
 ---
 

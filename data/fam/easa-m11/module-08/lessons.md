@@ -60,6 +60,15 @@ Together the two topics state 11.7's closing principle: on an aeroplane, everyth
 
 **Licence bridge:** — **Sub-module 11.7, Equipment and furnishings (ATA 25)** — (a) Emergency equipment at **Level 2 for every subcategory (A1, A2, B1.1, B1.2, B1.E and B3)**; (b) Cabin and cargo layout at **Level 1 for A1, A2, B1.1, B1.2 and B1.E, and not required for B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
 
+<img src="/figures/originals/tiedown-points-fig1-11-easa-m11-8-4.jpg" alt="Common tie-down points" width="720" loading="lazy" decoding="async">
+
+*Figure — Common tie-down points — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-11 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/tiedown-knots-fig1-10-easa-m11-8-4.jpg" alt="Knots commonly used for aircraft tie-down" width="720" loading="lazy" decoding="async">
+
+*Figure — Knots commonly used for aircraft tie-down — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-10 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 8 Glossary

@@ -44,6 +44,11 @@ Identification discipline closes the lesson: components are located by **referen
 
 **Key terms:** *Through-hole mounting* — Mounting in which component leads pass through plated holes in the board and are soldered on the opposite face. *Surface-mount device (SMD)* — A component mounted directly on surface pads, without leads through the board. *Dry joint* — A defective soldered joint that appears connected but makes poor or intermittent contact; dull and grainy in appearance. *Reference designator* — The code (R, C, Q, U + number) identifying a component's position on the board and in the schematic.
 
+<img src="/figures/originals/premarked-lacing-fig3-25-easa-m4-7-3.jpg" alt="A premarked location for a lacing hole, which is punched through the fabric with a pencil" width="720" loading="lazy" decoding="async">
+
+*Figure — A premarked location for a lacing hole, which is punched through the fabric with a pencil — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.4 — Boards in Service: Handling, Inspection and Repair Discipline

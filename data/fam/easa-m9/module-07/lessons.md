@@ -103,3 +103,7 @@ For the individual, the lesson of this sub-module is twofold. Use the channels: 
 | Dissemination | Distributing information to those who need it, in a usable form and at a usable time |
 | Feedback loop | The return path by which recipients report results, problems and questions |
 | Toolbox talk | A short, focused briefing to a work team on a single safety or technical topic |
+
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m9-7-4.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*

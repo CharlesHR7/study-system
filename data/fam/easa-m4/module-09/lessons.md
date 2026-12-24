@@ -30,6 +30,11 @@ Construction details carry the maintenance story: tachogenerators whose brushes 
 
 **Key terms:** *Tachogenerator* — A small generator coupled to a shaft, producing a voltage proportional to rotational speed, used for rate feedback. *Rate feedback* — Feedback of the output's speed, used to damp a servo's approach and prevent overshoot and hunting. *Servo motor* — A motor designed for servo duty — rapid starting, stopping and reversing with fast response and low inertia. *Two-phase induction motor* — An AC servo motor with a reference phase and a control phase; the control phase's magnitude and phase set torque and direction.
 
+<img src="/figures/originals/autopilot-servo-fig10-109-easa-m4-9-2.jpg" alt="A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right)" width="720" loading="lazy" decoding="async">
+
+*Figure — A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-109 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.3 — The Servo Loop Assembled: Error, Amplification and Drive
@@ -59,6 +64,11 @@ And so Module 4 closes where it began: inside the boxes. Diodes rectified and pr
 **On the ramp:** carry the five questions to every new system you meet in service — demand, measurement, comparison, drive, follow-up. They are the whole of servo literacy, and they work on systems that have not been invented yet.
 
 **Key terms:** *Autopilot servo* — The closed-loop actuator chain that moves flight controls to hold the attitudes and modes the autopilot demands. *Inner loop* — The actuator-position loop nested inside a larger (outer) control loop, e.g. surface position inside a flight-path loop. *Outer loop* — The loop that commands a variable (flight path, temperature) by setting the demand of an inner loop. *Fly-by-wire* — A control system in which surface demands are transmitted electrically and executed by servo actuators with position feedback.
+
+<img src="/figures/originals/autopilot-servo-fig10-109-easa-m4-9-4.jpg" alt="A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right)" width="720" loading="lazy" decoding="async">
+
+*Figure — A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-109 (U.S. Government work, public domain).*
+
 
 ---
 

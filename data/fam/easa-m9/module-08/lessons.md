@@ -22,6 +22,11 @@ A final caution belongs to every model: it is a simplification. Real events are 
 
 **Key terms:** *SHEL model* — a model describing work as the fit between Liveware and Software, Hardware, Environment and other Liveware. *Liveware* — the human element in the SHEL model: the person at the centre, and the people around him. *Latent condition* — a weakness built into a system by earlier decisions, lying dormant until it combines with other factors. *Active failure* — an error or violation at the operational level, with effects close in time to the event. *Organisational accident model* — Reason's model in which accidents occur when holes in successive defensive layers align.
 
+<img src="/figures/originals/shel-model-fig14-16-easa-m9-8-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
+
+*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Types of Error in Maintenance Tasks

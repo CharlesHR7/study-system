@@ -16,6 +16,26 @@ Every item here has a number: strut extension, tyre pressure, brake wear pin, to
 
 **Key terms:** *Oleo-pneumatic strut* — A shock strut absorbing energy by oil metered through an orifice compressing a gas charge. *Torque links* — The hinged links keeping a strut's piston aligned with its barrel while allowing it to stroke. *Fusible plug* — A wheel plug that melts at a set temperature to deflate the tyre safely before it can burst. *Carbon brake* — A brake whose disc pack is carbon composite, light and heat-tolerant, with its own wear and oxidation care. *Creep mark* — The aligned marks on tyre and wheel showing whether the tyre has slipped around the rim.
 
+<img 
+
+<img src="/figures/originals/nose-wheel-fig13-53-easa-m11-14-1.jpg" alt="Hydraulic system flow diagram of large aircraft nose wheel steering system" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydraulic system flow diagram of large aircraft nose wheel steering system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-53 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/light-aircraft-fig13-51-easa-m11-14-1.jpg" alt="Nose wheel steering on a light aircraft often uses a push-pull rod system connected to the rudder pedals" width="720" loading="lazy" decoding="async">
+
+*Figure — Nose wheel steering on a light aircraft often uses a push-pull rod system connected to the rudder pedals — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-51 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/nose-wheel-fig13-7-easa-m11-14-1.jpg" alt="A nose wheel steering tiller located on the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — A nose wheel steering tiller located on the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-7 (U.S. Government work, public domain).*
+src="/figures/originals/large-aircraft-fig13-52-easa-m11-14-1.jpg" alt="Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units" width="720" loading="lazy" decoding="async">
+
+*Figure — Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-52 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.2 — System Operation: Extension, Retraction, Indications and Emergency Extension

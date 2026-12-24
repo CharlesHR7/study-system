@@ -14,6 +14,11 @@ Hydraulic actuation is the mature form: engine oil, boosted by the governor's pu
 
 **Key terms:** *Pitch-change mechanism* — The mechanism in the hub that twists all blades together through their angle range, driven mechanically, hydraulically or electrically. *Counterweight propeller* — A propeller in which masses on the blade roots use centrifugal force to drive the blades toward coarse pitch, opposed by oil pressure toward fine. *Single-acting propeller* — A propeller in which oil pressure moves the blades in one direction and springs, counterweights or twisting moment move them in the other. *Double-acting propeller* — A propeller in which oil pressure moves the blades in both directions.
 
+<img src="/figures/originals/pitch-change-fig7-49-easa-m17-3-1.jpg" alt="Pitch change mechanism" width="720" loading="lazy" decoding="async">
+
+*Figure — Pitch change mechanism — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-49 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — The Governor and the Constant-Speed Unit; Electrical and Electronic Control
@@ -44,6 +49,16 @@ The syllabus pairs the governor with its modern relatives: **electrical and elec
 
 **Key terms:** *Propeller governor* — The engine-driven constant-speed unit whose flyweights sense rotational speed and whose valve meters oil to the pitch-change mechanism to hold the speed the pilot selected. *Flyweights* — The rotating masses in a governor that fly outward with speed, moving the pilot valve against the speeder spring. *Speeder spring* — The spring in a governor, compressed by the pilot's propeller control, whose force the flyweights must match for the propeller to be on speed. *Electronic propeller control* — Pitch and speed control in which an electronic unit schedules blade angle and an electrical actuator moves the blades, as in FADEC-controlled turboprops.
 
+<img 
+
+<img src="/figures/originals/propeller-control-fig7-48-easa-m17-3-2.jpg" alt="Propeller control system schematic" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller control system schematic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-48 (U.S. Government work, public domain).*
+src="/figures/originals/flyweights-engage-fig4-35-easa-m17-3-2.jpg" alt="Flyweights engage stop pins" width="720" loading="lazy" decoding="async">
+
+*Figure — Flyweights engage stop pins — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-35 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.3 — Feathering and Reverse Pitch
@@ -55,6 +70,21 @@ At the ends of the angle range live the two emergency-and-ground settings. **Fea
 **On the ramp:** never select reverse in flight and never let a ground run creep toward the beta range unbriefed — the stops and interlocks are there because the aerodynamic consequences at the ends of the range are unforgiving.
 
 **Key terms:** *Feathering* — Driving the blades to an angle of about ninety degrees, aligned with the airflow, to stop a failed engine's propeller windmilling and minimise drag. *Reverse pitch* — A negative blade angle, beyond fine pitch, at which the propeller produces forward thrust used for braking after landing and for ground manoeuvring. *Beta range* — The range of blade angles, from flight fine pitch down through ground fine to reverse, in which blade angle is controlled directly rather than by the governor. *Auto-feather* — A system that feathers a turboprop propeller automatically when engine torque falls sharply, as after a failure during take-off. *Flight fine pitch stop* — A stop or lock that prevents the blade angle reducing below a safe minimum in flight.
+
+<img 
+
+<img src="/figures/originals/feathering-installation-fig7-57-easa-m17-3-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m17-3-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+src="/figures/originals/constant-speed-fig7-24-easa-m17-3-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
 
 ---
 

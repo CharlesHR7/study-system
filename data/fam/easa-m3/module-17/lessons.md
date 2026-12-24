@@ -16,6 +16,11 @@ Speed stability is frequency stability, and frequency is a system quantity (3.13
 
 **Key terms:** *Alternator* — An AC generator: a machine converting mechanical rotation into alternating EMF. *Slip rings* — Continuous rings carrying AC from a rotating winding to stationary brushes, without commutation. *Pole pair* — One north-south pair of field poles; frequency = pole pairs × revolutions per second. *Constant-speed drive* — The drive unit holding an aircraft alternator at constant speed despite varying engine RPM.
 
+<img src="/figures/originals/constant-speed-fig9-78-easa-m3-17-1.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.2 — Revolving Armature and Revolving Field Generators
@@ -30,6 +35,11 @@ The revolving-armature design survives in small and older machines and in instru
 
 **Key terms:** *Revolving armature* — An alternator construction with the output winding rotating and power taken out through slip rings. *Revolving field* — An alternator construction with the field rotating and the output winding stationary — the aircraft standard. *Brushless alternator* — A revolving-field machine whose field is supplied by a shaft-mounted exciter and rotating rectifiers, needing no brushes. *Exciter* — A small generator on the main shaft supplying the main field's DC.
 
+<img src="/figures/originals/a-typical-fig12-324-easa-m3-17-2.jpg" alt="A typical brushless alternator" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical brushless alternator — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-324 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.3 — Single, Two and Three Phase Alternators; Star and Delta
@@ -43,6 +53,21 @@ The three windings meet in **star** or **delta**, and the advantages divide clea
 **On the ramp:** know which connection you are measuring before interpreting a voltage: 115 where 200 was expected is often a phase-to-neutral reading on a healthy star system, not a fault. Diagram first, meter second.
 
 **Key terms:** *Star connection* — Three windings joined at a neutral point, giving phase and line voltages in the ratio 1:√3. *Delta connection* — Three windings joined in a closed triangle; line voltage equals phase voltage, no neutral. *Neutral point* — The star point of a three-phase system, reference for phase voltages and path for unbalanced current. *Two-phase* — A system of two voltages 90° apart, used in instruments and servos.
+
+<img 
+
+<img src="/figures/originals/tabs-table-fig1-69-easa-m3-17-3.jpg" alt="Various tabs and their uses" width="720" loading="lazy" decoding="async">
+
+*Figure — Various tabs and their uses — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/truss-type-fig1-15-easa-m3-17-3.jpg" alt="A truss-type fuselage. A Warren truss uses mostly diagonal bracing" width="720" loading="lazy" decoding="async">
+
+*Figure — A truss-type fuselage. A Warren truss uses mostly diagonal bracing — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-15 (U.S. Government work, public domain).*
+src="/figures/originals/rotating-magnetic-fig12-307-easa-m3-17-3.jpg" alt="Rotating magnetic field developed by application of three-phase voltages" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotating magnetic field developed by application of three-phase voltages — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-307 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +84,11 @@ So the generation story of Module 3 completes its arc: from a loop in a field to
 **On the ramp:** a PMG's independence is its purpose: it powers the protection that judges the main machine. When generation faults confuse, check whether the PMG supply to the control unit is alive — a dead referee stops the match as surely as a dead player.
 
 **Key terms:** *Permanent magnet generator* — A generator whose field is provided by permanent magnets; output follows speed, with no field control possible. *Wild frequency* — Variable-frequency generation accepted by loads designed for it, avoiding a constant-speed drive. *Integrated drive generator* — A combined constant-speed drive and alternator in one unit (IDG). *Dedicated PMG* — A PMG supplying a control/protection unit independently of the main electrical system.
+
+<img src="/figures/originals/constant-speed-fig9-78-easa-m3-17-4.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+
 
 ---
 

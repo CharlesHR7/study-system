@@ -26,6 +26,16 @@ Before electronics — and still inside every FADEC system as its hands — lies
 
 **Key terms:** *Hydromechanical fuel control* — Fuel scheduling by mechanical and pneumatic/hydraulic means — cams, bellows, governors and servo pressures. *Fuel metering unit* — The unit whose metering valve, positioned under control-system command, sets the fuel flow delivered to the combustors. *Fuel scheduling* — The determination of fuel flow as a function of demand and engine conditions across starting, acceleration, steady running and deceleration. *Variable stator vanes* — Compressor stator rows whose angle is scheduled by the control system to preserve surge margin at part speed. *Surge margin* — The distance between the compressor's operating line and its surge line, protected by control scheduling and bleed valves.
 
+<img 
+
+<img src="/figures/originals/fuel-metering-fig2-34-easa-m14-5-2.jpg" alt="Fuel metering section of the injector" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel metering section of the injector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-34 (U.S. Government work, public domain).*
+src="/figures/originals/fuel-control-fig2-49-easa-m14-5-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Inputs, Outputs, Modes and the Cockpit Interface

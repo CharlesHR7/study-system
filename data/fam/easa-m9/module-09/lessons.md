@@ -103,3 +103,7 @@ After people are safe, two duties remain. The first is to **preserve evidence**:
 | Human factors programme | The organisation's structured system of HF training, reporting, investigation and promotion |
 | MEDA | Maintenance Error Decision Aid — a structured method for investigating maintenance errors and their contributing factors |
 | Safety promotion | Communication activities keeping safety lessons and priorities visible in daily work |
+
+<img src="/figures/originals/list-of-fig14-5-easa-m9-9-4.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
+
+*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*

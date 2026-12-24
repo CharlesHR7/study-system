@@ -14,6 +14,11 @@ That flexibility is deliberate: many main-shaft bearings sit in **squeeze-film**
 
 **Key terms:** *Ball bearing* — A rolling-element bearing using balls, suited to carrying axial thrust load and locating a spool. *Roller bearing* — A rolling-element bearing using rollers, suited to heavy radial load while allowing axial movement. *Bearing chamber (sump)* — The enclosed housing around a group of main bearings, supplied with oil and vented. *Squeeze-film damper* — A thin oil film in the bearing support that damps vibration and absorbs shock loads. *Cage* — The component that separates and spaces the rolling elements of a bearing.
 
+<img src="/figures/originals/turbine-main-fig1-76-easa-m15-8-1.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of main bearings used for gas turbine rotor support — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-76 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Seals: Keeping Oil In and Gas Out
@@ -26,6 +31,11 @@ Where leakage must be near zero, contacting seals serve: the **carbon seal**, a 
 
 **Key terms:** *Labyrinth seal* — A non-contact seal of successive restrictions that limits leakage along a rotating shaft. *Carbon seal* — A contacting seal in which a carbon ring runs against a polished face, giving very low leakage. *Brush seal* — A seal of densely packed fine wires that combs the shaft, tolerating growth and movement. *Abradable seal* — A seal land designed to be cut into by the rotating part to establish a minimal running clearance. *Intershaft seal* — A seal between two concentric rotating shafts.
 
+<img src="/figures/originals/carbon-oil-fig1-77-easa-m15-8-2.jpg" alt="Carbon oil seal" width="720" loading="lazy" decoding="async">
+
+*Figure — Carbon oil seal — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-77 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.3 — Bearing and Seal Faults: The Debris Story
@@ -37,6 +47,11 @@ Seals fail more quietly: a worn carbon face or a damaged labyrinth raises oil co
 **On the ramp:** never wash debris off a chip detector before it has been recorded and assessed. The particles are the bearing's testimony — destroying them destroys the diagnosis.
 
 **Key terms:** *Spalling* — The flaking of material from a bearing race or rolling element under rolling-contact fatigue. *Chip detector* — A magnetic plug or sensor in the oil system that collects ferrous debris and signals bearing or gear wear. *Seizure* — The welding and locking of a bearing through loss of lubrication or overheating. *Oil consumption* — The rate at which an engine uses oil in service, a primary indicator of seal and bearing health. *Debris monitoring* — The scheduled examination of oil filters, chip detectors and oil samples to detect component wear.
+
+<img src="/figures/originals/chip-detector-fig6-44-easa-m15-8-3.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -14,6 +14,11 @@ Real engines do not open and close their valves exactly at top and bottom dead c
 
 **Key terms:** *Otto cycle* — The constant-volume combustion cycle of the spark-ignition piston engine: intake, compression, ignition and power, exhaust — four strokes, five events. *Intake stroke* — The stroke in which the descending piston draws fuel-air mixture into the cylinder through the open inlet valve. *Compression stroke* — The stroke in which the rising piston, both valves closed, compresses the charge into the clearance volume. *Power stroke* — The stroke in which the pressure of the burning charge drives the piston down, delivering work to the crankshaft. *Valve overlap* — The period around top dead centre when inlet and exhaust valves are open together, using gas momentum to improve cylinder filling and scavenging.
 
+<img src="/figures/originals/four-stroke-fig1-36-easa-m16-1-1.jpg" alt="Four-stroke cycle" width="720" loading="lazy" decoding="async">
+
+*Figure — Four-stroke cycle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-36 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Two-Stroke, Diesel and Rotary: The Other Cycles
@@ -25,6 +30,11 @@ The diesel's virtues for aircraft are real — it burns Jet A, sips fuel, and ha
 **On the ramp:** when a question names a cycle, answer from the cycle — compression-ignition means diesel whatever airframe the question dresses it in.
 
 **Key terms:** *Two-stroke cycle* — A cycle completed in two piston strokes — one crankshaft revolution — using ports uncovered by the piston and charge scavenging instead of separate intake and exhaust strokes. *Diesel cycle* — The compression-ignition cycle: air alone is compressed to a high ratio and fuel is injected into the hot air, burning at approximately constant pressure. *Compression ignition* — Ignition of the fuel by the heat of highly compressed air, without a spark — the defining feature of the diesel engine. *Scavenging* — The clearing of burned gas from a cylinder by the incoming charge, critical in two-stroke engines where intake and exhaust overlap in time. *Rotary (Wankel) engine* — An engine using a triangular rotor in a shaped housing instead of reciprocating pistons, each rotor face completing an Otto cycle per revolution.
+
+<img src="/figures/originals/four-stroke-fig1-36-easa-m16-1-2.jpg" alt="Four-stroke cycle" width="720" loading="lazy" decoding="async">
+
+*Figure — Four-stroke cycle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-36 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +61,19 @@ Cylinders are arranged in **configurations**: inline, V, horizontally opposed �
 **Key terms:** *Piston displacement* — The volume swept by one piston between bottom and top dead centre — bore area times stroke; total displacement counts all cylinders. *Compression ratio* — The ratio of cylinder volume at bottom dead centre to clearance volume at top dead centre. *Horizontally opposed engine* — An engine with cylinders in two flat banks on opposite sides of the crankcase — the standard modern light-aircraft layout. *Radial engine* — An engine with cylinders arranged in a ring around a single crankpin, connected by a master rod and link rods. *Firing order* — The fixed sequence in which the cylinders of an engine fire, spreading power strokes evenly and determining ignition lead assignment.
 
 **Licence bridge:** this module teaches sub-module **16.1 Fundamentals** of Appendix I to Part-66, at **Level 1 for Category A (A2/A4)**, **Level 2 for Category B1 (B1.2/B1.4)** and **Level 2 for Category B3**. The Module 16 examinations, under Appendix II to Part-66, are **Category A — 52 multiple-choice questions in 65 minutes, Category B1 — 76 multiple-choice questions in 95 minutes and Category B3 — 76 multiple-choice questions in 95 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 16 exists only in the Category A, Category B1 and Category B3 tracks (piston subcategories). The Module 16 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/crankshaft-single-fig1-8-easa-m16-1-4.jpg" alt="A single-throw radial engine crankshaft" width="720" loading="lazy" decoding="async">
+
+*Figure — A single-throw radial engine crankshaft — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-8 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/valve-mechanism-fig1-24-easa-m16-1-4.jpg" alt="Valve-operating mechanism (radial engine)" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve-operating mechanism (radial engine) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-24 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/exhaust-collector-fig3-40-easa-m16-1-4.jpg" alt="Elements of an exhaust collector ring installed on a radial engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Elements of an exhaust collector ring installed on a radial engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-40 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -14,6 +14,16 @@ Why the proportion matters is **compressibility**. Below about Mach 0.3, air can
 
 **Key terms:** *Speed of sound (a)* — The speed at which pressure disturbances propagate through air; depends only on temperature — about 340 m/s at ISA sea level. *Mach number* — The ratio of true airspeed (or local flow speed) to the local speed of sound: M = V/a. *Compressibility* — The change of air density under pressure changes at higher speeds; negligible below about Mach 0.3, dominant in the transonic range. *Machmeter* — An instrument displaying Mach number, derived from pitot and static pressures.
 
+<img 
+
+<img src="/figures/originals/machmeter-fig10-45-easa-m8-4-1.jpg" alt="A Machmeter indicates aircraft speed relative to the speed of sound" width="720" loading="lazy" decoding="async">
+
+*Figure — A Machmeter indicates aircraft speed relative to the speed of sound — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-45 (U.S. Government work, public domain).*
+src="/figures/originals/speed-of-fig10-44-easa-m8-4-1.jpg" alt="As temperatures fall at higher altitudes, the speed of sound is reduced" width="720" loading="lazy" decoding="async">
+
+*Figure — As temperatures fall at higher altitudes, the speed of sound is reduced — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-44 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.2 — Subsonic, Transonic, Supersonic: The Regimes
@@ -51,6 +61,11 @@ Two more high-speed citizens complete the sub-module. **Intakes** for fast jets 
 **On the ramp:** intake lips are aerodynamic surfaces with engine consequences: a dented or eroded lip distorts the shock and diffusion pattern and can cost surge margin — report lip damage as an aerodynamic defect, not a cosmetic one.
 
 **Key terms:** *Sweepback* — The backward angle of a wing's leading edge; raises critical Mach by reducing the flow component normal to the leading edge. *Area rule* — The design principle of smoothing an aircraft's total cross-sectional area distribution along its length to minimise transonic wave drag. *Intake (high-speed)* — An inlet that decelerates supersonic air to subsonic speed for the engine, using ramps or cones and their shock systems. *Aerodynamic heating* — Heating of the airframe skin by friction and compression at high speed, significant in supersonic flight.
+
+<img src="/figures/originals/f18-vapor-fig5-52-easa-m8-4-4.jpg" alt="F-18 high-speed fly-by and a vapor cloud" width="720" loading="lazy" decoding="async">
+
+*Figure — F-18 high-speed fly-by and a vapor cloud — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-52 (U.S. Government work, public domain).*
+
 
 ---
 

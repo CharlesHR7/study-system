@@ -44,6 +44,11 @@ Read each circuit by following one half-cycle at a time and asking of every diod
 
 **Key terms:** *Peak inverse voltage (PIV)* — The maximum reverse voltage a diode is rated to withstand without breakdown. *Clipping circuit* — A diode circuit that removes the part of a waveform above or below a chosen level. *Clamping circuit* — A diode-and-capacitor circuit that shifts a waveform so its peak is held at a chosen (usually zero) level. *Bridge rectifier* — A four-diode arrangement that rectifies both half-cycles of an AC input without a centre-tapped transformer.
 
+<img src="/figures/originals/full-wave-fig12-216-easa-m4-2-3.jpg" alt="Full-wave bridge rectifier" width="720" loading="lazy" decoding="async">
+
+*Figure — Full-wave bridge rectifier — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-216 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.4 — Special Diodes in Detail: Zener, Tunnel, Varactor, Schottky and the Controlled Rectifiers
@@ -59,6 +64,11 @@ One line unites the family: every special diode is the plain junction with one p
 **On the ramp:** a Zener found hot in service is usually doing its job — breakdown with limited current is its working state. Check the limiting resistor and the load before condemning the diode that is holding its voltage exactly as designed.
 
 **Key terms:** *Zener diode* — A diode designed to operate in reverse breakdown at a sharp, stable voltage, used for voltage reference and regulation. *Tunnel diode* — A heavily doped diode whose forward characteristic has a negative-resistance region, used in oscillators and fast switches. *Varactor diode* — A diode used as a voltage-controlled capacitor; reverse bias changes its junction capacitance. *Schottky (hot-carrier) diode* — A metal-semiconductor diode with very fast switching and a low forward drop of about 0.3 V.
+
+<img src="/figures/originals/zener-diode-fig9-72-easa-m4-2-4.jpg" alt="Zener diode" width="720" loading="lazy" decoding="async">
+
+*Figure — Zener diode — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-72 (U.S. Government work, public domain).*
+
 
 ---
 

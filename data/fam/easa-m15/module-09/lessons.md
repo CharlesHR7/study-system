@@ -14,6 +14,16 @@ Turbine engines burn kerosene-type fuels, and the syllabus now names three famil
 
 **Key terms:** *Jet A-1* — The standard turbine kerosene for international operations, with a freezing point of −47 °C. *Jet A* — The standard turbine kerosene used mainly in North America, with a freezing point of −40 °C. *Drop-in fuel* — A certified fuel, such as sustainable aviation fuel, that meets the standard specification and can replace kerosene without modification to aircraft or infrastructure. *Alternate fuel* — Another fuel approved for use in an engine under stated conditions and limitations in its manual. *Freezing point* — The temperature at which wax crystals first form in the fuel, limiting cold-weather operation.
 
+<img 
+
+<img src="/figures/originals/electrolyte-freezing-fig9-36-easa-m15-9-1.jpg" alt="Lead-acid battery electrolyte freezing points" width="720" loading="lazy" decoding="async">
+
+*Figure — Lead-acid battery electrolyte freezing points — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-36 (U.S. Government work, public domain).*
+src="/figures/originals/standard-fuels-fig3-4-easa-m15-9-1.jpg" alt="Standard fuels and weights with temperatures of 32 °F and 59 °F" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard fuels and weights with temperatures of 32 °F and 59 °F — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-4 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.2 — Fuel Properties, Additives and Contamination

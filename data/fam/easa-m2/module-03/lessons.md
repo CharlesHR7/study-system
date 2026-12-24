@@ -16,6 +16,16 @@ Finally, a solid **expands** when heated and contracts when cooled — a small e
 
 **Key terms:** *Density* — Mass per unit volume, ρ = m ÷ V, in kg/m³. *Hardness* — A solid's resistance to surface indentation, measured by a standardised test. *Ductile* — Describing a material that deforms visibly — stretches or bends — before fracturing. *Brittle* — Describing a material that fractures with little prior deformation and little warning. *Thermal expansion (solid)* — The increase in a solid's dimensions as its temperature rises; small per degree, significant over large structures.
 
+<img 
+
+<img src="/figures/originals/rockwell-hardness-fig7-10-easa-m2-3-1.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
+src="/figures/originals/brinell-hardness-fig7-9-easa-m2-3-1.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Nature and Properties of Fluid Matter: Liquids

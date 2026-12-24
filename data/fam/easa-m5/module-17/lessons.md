@@ -14,6 +14,11 @@ For the maintainer, these are not three systems but one ecology: they share sens
 
 **Key terms:** *EFIS* — Electronic flight instrument system: the sensors, symbol generators and displays presenting PFD and ND formats. *Flight warning computer* — The computer that monitors aircraft systems and generates ECAM/EICAS warnings, cautions and procedures. *FMS (flight management system)* — The system that computes position, holds the route and database, and provides guidance and predictions for the flight.
 
+<img src="/figures/originals/eicas-schematic-fig4-29-easa-m5-17-1.jpg" alt="Schematic of an engine indicating and crew alerting system (EICAS)" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic of an engine indicating and crew alerting system (EICAS) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-29 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 17.2 — Guidance and Protection: Fly-by-Wire, GPS and IRS
@@ -37,6 +42,11 @@ The last systems are the aircraft's outward senses and its memory. **TCAS** — 
 **On the ramp:** the central maintenance system is the module's confession booth: every system in this lesson reports there. Learn its menus before you learn any single system's — it is the index to the whole book.
 
 **Key terms:** *TCAS* — Traffic alert and collision avoidance system: interrogates transponders, computes collision risk and issues coordinated resolution advisories. *Integrated modular avionics (IMA)* — An architecture hosting many avionics functions as software applications on shared computing and network resources. *ACARS* — The aircraft communications addressing and reporting system: data link messaging between aircraft and airline operations. *Central maintenance system* — The system that collects BITE and fault data from the aircraft's systems into a single interrogation point for maintenance.
+
+<img src="/figures/originals/tcas-advisory-fig11-131-easa-m5-17-3.jpg" alt="Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity…" width="720" loading="lazy" decoding="async">
+
+*Figure — Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-131 (U.S. Government work, public domain).*
+
 
 ---
 

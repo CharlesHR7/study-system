@@ -60,6 +60,11 @@ Inside the source itself, both arrows reverse: within the battery or generator, 
 
 **Key terms:** *Conventional current flow* — The convention that current flows from positive to negative in the external circuit. *Electron flow* — The physical drift of electrons, from negative to positive in the external circuit. *External circuit* — The part of the circuit outside the source, where current is driven by the source's EMF. *Source* — A device (cell, battery, generator) that converts another form of energy into electrical energy.
 
+<img src="/figures/originals/inducing-a-fig12-104-easa-m3-3-4.jpg" alt="Inducing a current flow" width="720" loading="lazy" decoding="async">
+
+*Figure — Inducing a current flow — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-104 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 3 Glossary

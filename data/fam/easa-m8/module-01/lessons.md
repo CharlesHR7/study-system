@@ -26,6 +26,16 @@ Because the three variables move together, aviation works with two derived altit
 
 **Key terms:** *Pressure altitude* — The altitude in the ISA corresponding to the ambient pressure; indicated altitude with 1013.25 hPa set. *Density altitude* — Pressure altitude corrected for non-standard temperature: the ISA altitude having the actual air density; the altitude the aircraft 'feels' for performance. *Static pressure* — The pressure of the undisturbed air at a point — the pressure a static port senses, used by altimeters and airspeed indicators. *Gas law (density relation)* — Density rises with pressure and falls with temperature: ρ = p / (R·T) for air — the chain linking the three variables.
 
+<img 
+
+<img src="/figures/originals/extinguisher-pressure-fig9-18-easa-m8-1-2.jpg" alt="Fire extinguisher container pressure-temperature chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Fire extinguisher container pressure-temperature chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-18 (U.S. Government work, public domain).*
+src="/figures/originals/bourdon-tube-fig10-10-easa-m8-1-2.jpg" alt="The Bourdon tube mechanism can be used to measure pressure or temperature…" width="720" loading="lazy" decoding="async">
+
+*Figure — The Bourdon tube mechanism can be used to measure pressure or temperature… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-10 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.3 — The International Standard Atmosphere
@@ -51,6 +61,11 @@ Apply the standard and the applications follow. **Take-off and climb** live on d
 **On the ramp:** before a performance-related defect investigation, write down the day's pressure, temperature and elevation and compute the density altitude. Half of 'the aircraft underperformed' is the atmosphere performing exactly as modelled.
 
 **Key terms:** *Dynamic pressure (q)* — ½ρV² — the pressure equivalent of motion through air; the quantity pitot systems measure and aerodynamic forces scale with. *Indicated airspeed (IAS)* — Airspeed read from an instrument calibrated to ISA sea-level density, uncorrected for position and compressibility errors. *True airspeed (TAS)* — The aircraft's actual speed through the air mass; exceeds IAS as density falls with altitude. *High, hot and humid* — The three conditions that each reduce air density and therefore aircraft performance.
+
+<img src="/figures/originals/true-airspeed-fig10-43-easa-m8-1-4.jpg" alt="An analog true airspeed indicator. The pilot manually aligns the outside air temperature with the pressure altitude scale, resulting in an indication of true airspeed" width="720" loading="lazy" decoding="async">
+
+*Figure — An analog true airspeed indicator. The pilot manually aligns the outside air temperature with the pressure altitude scale, resulting in an indication of true airspeed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-43 (U.S. Government work, public domain).*
+
 
 ---
 

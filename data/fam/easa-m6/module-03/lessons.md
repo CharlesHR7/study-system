@@ -20,6 +20,11 @@ Around the composites sit the other non-metallics of this sub-module: **plastics
 
 **Key terms:** *Composite material* — a material made by combining a reinforcing fibre with a matrix resin so the combination has properties neither has alone. *Matrix* — the resin, commonly epoxy, that binds the fibres, transfers load between them and protects them. *Anisotropy* — having properties that differ with direction; a laminate is strong along its fibres and much weaker across them. *Laminate* — a structure built from layers (plies) of fibre reinforcement laid at chosen angles and cured together. *Honeycomb core* — a lightweight cellular core bonded between two skins to form a stiff, light sandwich panel.
 
+<img src="/figures/originals/sine-wave-fig1-29-easa-m6-3-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
+
+*Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Sealants and Bonding Agents
@@ -51,6 +56,11 @@ Detection is layered, from the hand to the instrument. **Visual inspection** rem
 **On the ramp:** on composite structure, treat every mark as a question, not an answer. Tap around it, compare with sound structure nearby, and if the event that caused it was energetic, escalate to the inspection the manual specifies — the surface is the worst witness of what happened inside.
 
 **Key terms:** *Delamination* — separation of the plies within a laminate, destroying the load-sharing the layers were cured to provide. *Disbond* — separation at a bonded interface, such as a skin detaching from its honeycomb core. *Barely visible impact damage (BVID)* — impact damage at the threshold of visual detectability that may conceal extensive internal failure. *Tap test* — tapping a composite surface with a coin or tap hammer and judging soundness by the sound: clear and solid, or dull and flat. *Moisture ingress* — entry of water into a composite structure, typically into honeycomb cells, causing weight gain and progressive degradation.
+
+<img src="/figures/originals/coin-tap-fig7-33-easa-m6-3-3.jpg" alt="Coin-tap test to check for debonds and delaminations" width="720" loading="lazy" decoding="async">
+
+*Figure — Coin-tap test to check for debonds and delaminations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -92,3 +102,7 @@ In service, composite structure is inspected to the maintenance programme: sched
 | Barely visible impact damage (BVID) | Impact damage near the threshold of visibility concealing internal failure |
 | Tap test | Judging composite soundness by the sound produced when the surface is tapped |
 | Scarf repair | Repair restoring a laminate by tapering out damaged plies and laying in replacements |
+
+<img src="/figures/originals/typical-scarf-fig3-7-easa-m6-3-4.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*

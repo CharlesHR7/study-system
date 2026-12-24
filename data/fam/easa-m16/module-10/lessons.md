@@ -26,6 +26,21 @@ The properties that matter are examinable one by one. **Octane (anti-knock) valu
 
 **Key terms:** *Volatility* — A fuel's readiness to vaporise, specified to balance easy starting against vapour-lock tendency. *Vapour pressure* — The pressure exerted by a fuel's vapour, limited by specification to control boiling in fuel systems. *Specific gravity (fuel)* — The ratio of fuel density to water density — about 0.72 for avgas — used to convert volume to mass. *Fuel additive* — A substance added to fuel in small proportion for a specific purpose — anti-knock, anti-icing, antioxidant or anti-static. *Fuel grade colour* — The dye identifying an avgas grade: blue for 100LL, green for 100, red for 80.
 
+<img 
+
+<img src="/figures/originals/specific-gravity-fig5-1-easa-m16-10-2.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
+
+*Figure — Specific gravity of various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-1 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/hydrometer-readings-fig12-195-easa-m16-10-2.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
+src="/figures/originals/hydrometer-battery-fig5-2-easa-m16-10-2.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
+
+*Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.3 — Piston Lubricants: Mineral, Ashless Dispersant and Multigrade

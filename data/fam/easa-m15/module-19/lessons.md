@@ -26,6 +26,11 @@ Mount inspection is dimensional and patient: cracks at welds and lugs, corrosion
 
 **Key terms:** *Engine mount* — The structure that attaches the engine to the airframe and carries its weight, thrust, torque and inertia loads. *Anti-vibration mount* — A resilient mounting unit that isolates engine and airframe vibration from each other. *Fail-safe* — A design principle by which no single failure causes loss of the function — here, retention of the engine. *Bonding* — The electrical connection of parts to equalise potential, protecting against lightning and static. *Pylon* — The structure that carries a wing- or fuselage-mounted engine and joins it to the airframe.
 
+<img src="/figures/originals/fail-safe-fig1-30-easa-m15-19-2.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 19.3 — Hoses, Pipes, Feeders and Connectors

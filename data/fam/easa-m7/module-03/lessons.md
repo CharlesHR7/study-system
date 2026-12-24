@@ -26,6 +26,21 @@ The hand tool is where workmanship begins: the aircraft can usually tell, afterw
 
 **Key terms:** *Spanner* — a tool for turning nuts and bolt heads, in open-ended, ring and socket forms, sized exactly to the fastener. *Torque wrench* — a wrench that applies a measured tightening torque, set and read to the value the approved data specifies. *Pliers* — gripping tools with jaws, in types for holding, forming, cutting and fitting items such as circlips. *File* — a hardened cutting tool with rows of teeth, used with a handle to remove small amounts of material by hand. *Punch* — a struck tool used to drive pins, mark centres or align holes, in types for each purpose.
 
+<img 
+
+<img src="/figures/originals/crimping-pliers-fig9-156-easa-m7-3-1.jpg" alt="Crimping pliers" width="720" loading="lazy" decoding="async">
+
+*Figure — Crimping pliers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-156 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/torque-wrench-fig5-24-easa-m7-3-1.jpg" alt="Deflecting beam torque wrench measures strain by distortion" width="720" loading="lazy" decoding="async">
+
+*Figure — Deflecting beam torque wrench measures strain by distortion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-24 (U.S. Government work, public domain).*
+src="/figures/originals/torque-wrench-fig7-2-easa-m7-3-1.jpg" alt="Torque wrench with various adapters" width="720" loading="lazy" decoding="async">
+
+*Figure — Torque wrench with various adapters — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Common Power Tools

@@ -22,6 +22,11 @@ For the student, the practical conclusion of this lesson is the foundation of th
 
 **Key terms:** *Human factors* — the discipline that applies knowledge of human performance and limitations to the design of tasks, tools, environments and organisations. *Latent error* — an error built into the aircraft or the system that may remain hidden until it combines with other conditions, often much later. *Accident record* — the accumulated evidence of investigations, from which the need for human factors in maintenance was established. *Part-145* — Annex II to Regulation (EU) No 1321/2014, covering approved maintenance organisations, which requires human factors training for staff. *Human error* — an action or omission by a person that departs from what the task required.
 
+<img src="/figures/originals/list-of-fig14-5-easa-m9-1-1.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
+
+*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Incidents Attributable to Human Factors and Human Error
@@ -100,3 +105,7 @@ So study this module as the authority intends it: not as a soft hurdle between y
 | Recurrent training | Periodic refresher training keeping knowledge current after initial qualification |
 | Professional competence | The combination of knowledge, skill, experience and self-knowledge required to perform and certify work safely |
 | Teaching case | A real event used in training, in general terms, to illustrate a human-factors pattern |
+
+<img src="/figures/originals/cg-limits-fig5-5-easa-m9-1-4.jpg" alt="CG limits chart from a typical POH" width="720" loading="lazy" decoding="async">
+
+*Figure — CG limits chart from a typical POH — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (U.S. Government work, public domain).*

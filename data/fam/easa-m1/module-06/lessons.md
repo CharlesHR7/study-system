@@ -16,6 +16,21 @@ The first reading skill is orientation: title, axis labels, units, and the range
 
 **Key terms:** *Graph* — a drawing of the relationship between two quantities. *Axis* — a reference line of a graph, scaled and labelled with its quantity and unit. *Independent variable* — the quantity plotted on the x-axis, chosen or measured first. *Dependent variable* — the quantity plotted on the y-axis, responding to the independent variable. *Coordinates* — the pair of values fixing a point on a graph. *Scale* — the relation between distance on an axis and the quantity it represents.
 
+<img 
+
+<img src="/figures/originals/bent-axis-fig12-55-easa-m1-6-1.jpg" alt="Bent axis piston motor" width="720" loading="lazy" decoding="async">
+
+*Figure — Bent axis piston motor — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wing-leveler-fig10-107-easa-m1-6-1.jpg" alt="The wing leveler system on a small aircraft is a vacuum-operated single-axis autopilot. Only the ailerons are controlled…" width="720" loading="lazy" decoding="async">
+
+*Figure — The wing leveler system on a small aircraft is a vacuum-operated single-axis autopilot. Only the ailerons are controlled… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-107 (U.S. Government work, public domain).*
+src="/figures/originals/neutral-axis-fig4-126-easa-m1-6-1.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Reading Graphs: Scales, Plotting and Interpolation
@@ -82,3 +97,7 @@ The closing discipline is recording: a value taken from a chart is recorded with
 | Family of curves | A set of curves on one chart, one for each value of a third quantity |
 | Correction chart | A graph converting an indicated value to its corrected value |
 | Limit chart | A graph drawing a permitted boundary as a function of another quantity |
+
+<img src="/figures/originals/cg-limits-fig5-5-easa-m1-6-4.jpg" alt="CG limits chart from a typical POH" width="720" loading="lazy" decoding="async">
+
+*Figure — CG limits chart from a typical POH — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (U.S. Government work, public domain).*

@@ -20,6 +20,11 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 
 **Key terms:** *Dirty Dozen* — the twelve common preconditions for maintenance error, developed by Gordon Dupont at Transport Canada in 1993 and now in the Part-66 syllabus. *Precondition* — a condition present before work that makes an error more likely, such as fatigue or missing resources. *Gordon Dupont* — the Transport Canada specialist who developed the Dirty Dozen from accident and incident experience. *Norms* — the twelfth item of the list: the unwritten, customary way work is done in a group, treated fully in Lesson 10.3. *Countermeasure* — a habit, check or control adopted to counteract a specific precondition for error.
 
+<img src="/figures/originals/dirty-dozen-fig14-18-easa-m9-10-1.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.2 — The First Six: Communication, Complacency, Knowledge, Distraction, Teamwork, Fatigue
@@ -40,6 +45,11 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 
 **Key terms:** *Complacency* — the reduced vigilance that grows from repeated success with a familiar task. *Distraction* — the diversion of attention during a task, with the risk of resuming beyond the point actually reached. *Handover* — the formal transfer of task state and information between technicians or shifts, normally written. *Fatigue* — the degraded physical and mental state produced by insufficient rest, impairing attention, memory and judgement. *Counter-habit* — a practised routine behaviour adopted specifically to neutralise one of the Dirty Dozen preconditions.
 
+<img src="/figures/originals/dirty-dozen-fig14-18-easa-m9-10-2.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.3 — The Second Six: Resources, Pressure, Assertiveness, Stress, Awareness, Norms
@@ -59,6 +69,26 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 **On the ramp:** hold the second six the same way as the first — escalate shortages instead of improvising, let pressure change the plan and never the standard, speak the concern until it is answered, manage your own stress openly, keep the whole aircraft in view, and audit your habits against the manual, not against the crew's custom.
 
 **Key terms:** *Resources* — the tools, parts, data, time and personnel a task requires; their absence is a precondition for error. *Pressure* — the real or self-imposed urgency to complete work within a time or expectation, capable of bending standards. *Assertiveness* — the skill of stating a safety concern clearly and persistently, regardless of hierarchy. *Stress* — the physical and mental response to demands, from work or life, that degrades performance when unmanaged. *Norms* — the unwritten, customary practices of a group, which may drift away from the approved procedure without being noticed.
+
+<img 
+
+<img src="/figures/originals/bearing-stress-fig4-2-easa-m9-10-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pear-resources-fig14-15-easa-m9-10-3.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
+
+*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+src="/figures/originals/stress-corrosion-fig8-16-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -18,6 +18,26 @@ Finally, the drawing must flatten a three-dimensional object onto a sheet, and i
 
 **Key terms:** *Detail drawing* — a drawing describing a single part completely enough for manufacture or inspection. *Assembly drawing* — a drawing showing how parts fit together and their relationship in the assembly. *Tolerance* — the permitted variation from a stated dimension within which a part remains acceptable. *First-angle projection* — the projection convention placing each view on the side opposite the viewing direction; the European convention. *Section* — a view showing the object cut on a stated plane, exposing internal features, with cut material hatched.
 
+<img 
+
+<img src="/figures/originals/pictorial-drawing-fig4-15-easa-m7-5-1.jpg" alt="Pictorial drawing" width="720" loading="lazy" decoding="async">
+
+*Figure — Pictorial drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-15 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/basic-meter-fig12-149-easa-m7-5-1.jpg" alt="Basic meter drawing" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic meter drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-149 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/installation-drawing-fig4-5-easa-m7-5-1.jpg" alt="Installation drawing" width="720" loading="lazy" decoding="async">
+
+*Figure — Installation drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-5 (U.S. Government work, public domain).*
+src="/figures/originals/detail-drawing-fig4-3-easa-m7-5-1.jpg" alt="Detail drawing" width="720" loading="lazy" decoding="async">
+
+*Figure — Detail drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-3 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Reading the Title Block
@@ -90,3 +110,15 @@ Both diagrams are read with their supporting conventions: wire identification co
 | Wiring diagram | A diagram of the physical electrical installation: wires, connectors, pins and grounds |
 | Schematic diagram | A diagram of how a system functions electrically, ignoring physical location |
 | Parts list | The tabulation of an assembly's items with part numbers, quantities and materials |
+
+<img src="/figures/originals/schematic-diagram-fig9-109-easa-m7-5-4.jpg" alt="Schematic diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic diagram — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-109 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/schematic-diagram-fig4-19-easa-m7-5-4.jpg" alt="Schematic diagram of an air conditioning system for a B737 NG" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic diagram of an air conditioning system for a B737 NG — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-19 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/wiring-diagram-fig4-21-easa-m7-5-4.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*

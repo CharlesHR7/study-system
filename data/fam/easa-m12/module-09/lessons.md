@@ -26,6 +26,11 @@ Both halves share a maintenance character: they are used rarely and must work pe
 
 **Key terms:** *Harness* — The multi-strap restraint (typically four or five point) securing an occupant to the seat. *Inertia reel* — The device allowing belt webbing to extend freely in normal use but locking under sudden deceleration. *Rescue hoist* — The powered winch installation for raising and lowering personnel outside the cabin, with cable, hook and emergency cut provisions. *Cargo hook* — The installation for carrying underslung external loads, with controlled and emergency release. *Cable cutter (hoist)* — The device provided to sever the hoist cable in an emergency.
 
+<img src="/figures/originals/slack-between-fig9-130-easa-m12-9-2.jpg" alt="Slack between supports of a cable harness" width="720" loading="lazy" decoding="async">
+
+*Figure — Slack between supports of a cable harness — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-130 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.3 — Emergency Flotation Systems, Cabin Layout and Cargo Retention
@@ -37,6 +42,11 @@ Sub-module 12.9(b) opens with the helicopter's own survival system: **emergency 
 **On the ramp:** treat an armed flotation system on the ground with the respect of any stored-energy device: know its state before you work around it, and control that state by the book.
 
 **Key terms:** *Emergency flotation system* — Inflatable floats, their bottles and deployment mechanisms, keeping a ditched helicopter upright and afloat for evacuation. *Cargo retention* — The nets, straps, fittings and tie-downs restraining cargo and baggage to their rated loads. *Tie-down point* — A rated floor or structure fitting to which retention equipment is attached. *Ditching* — A controlled emergency landing on water. *Cabin layout* — The approved arrangement of seats, equipment and provisions in the cabin for a given role.
+
+<img src="/figures/originals/tiedown-points-fig1-11-easa-m12-9-3.jpg" alt="Common tie-down points" width="720" loading="lazy" decoding="async">
+
+*Figure — Common tie-down points — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-11 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -18,6 +18,11 @@ The handling rules that surround all of this are part of the lesson: bearings ar
 
 **Key terms:** *Bearing* — a component that supports a rotating or moving part on rolling or sliding contact, carrying load with low friction. *Raceway* — the hardened track on the inner or outer race on which the rolling elements run. *Cage* — the component that separates and spaces the rolling elements around the raceway; also called a separator or retainer. *Internal clearance* — the total movement possible between the races of an unmounted bearing, measured against the data's limits. *Sealed bearing* — a bearing with its lubricant enclosed by seals for its service life, not opened or re-greased unless the data provides for it.
 
+<img src="/figures/originals/bearing-stress-fig4-2-easa-m7-11-1.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.2 — Lubrication Requirements for Bearings
@@ -47,6 +52,11 @@ Mechanical damage completes the catalogue: **cracked or distorted cages**, which
 **On the ramp:** photograph or keep a condemned bearing until its defect has been read and recorded. The bearing is evidence: once it is in the bin, the cause it was carrying is gone with it.
 
 **Key terms:** *True brinelling* — indentations in the raceway at rolling-element spacing, pressed in by impact or excessive static load. *False brinelling* — wear depressions at rolling-element spacing caused by vibration while the bearing is stationary. *Spalling* — the breaking away of surface material as the end stage of rolling-contact fatigue; also called flaking. *Scoring* — lines worn in the direction of rotation by debris or a failed lubricant film. *Discoloration* — tempering colours on bearing steel indicating overheating and loss of hardness.
+
+<img src="/figures/originals/pitting-corrosion-fig6-5-easa-m7-11-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
+
 
 ---
 

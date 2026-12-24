@@ -14,6 +14,16 @@ Operation is measurement: capacity is a tested quantity, not a hope — the work
 
 **Key terms:** *Nickel-cadmium battery* — The classic aircraft battery chemistry: high power, requiring capacity checks, cell balancing and thermal-runaway awareness. *Thermal runaway* — The self-accelerating overheating of a battery (classically NiCd) under charge abuse, destroying the battery and endangering the bay. *Capacity check* — The workshop test discharging a battery against a defined load to verify the charge it actually holds. *Battery bus* — The bus fed directly by the battery, alive whenever the battery is connected, carrying the always-on essential loads. *Emergency endurance* — The rated time the battery (and standby generation) can carry the essential loads after total generation failure.
 
+<img 
+
+<img src="/figures/originals/nickel-cadmium-fig12-198-easa-m13-6-1.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
+
+*Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
+src="/figures/originals/thermal-runaway-fig9-35-easa-m13-6-1.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — DC and AC Generation; Emergency Generation
@@ -25,6 +35,31 @@ Generation follows the engine. **DC generation** — generators and **starter-ge
 **On the ramp:** an IDG disconnected for high oil temperature is a generator protecting itself; the defect is in the oil system or the drive, and re-engaging it 'to see' is how a protected machine becomes a burnt one.
 
 **Key terms:** *Integrated drive generator (IDG)* — The combined constant-speed drive and AC generator supplying constant-frequency 115 V/400 Hz power. *Starter-generator* — A DC machine that starts the engine/APU and then generates DC power. *Ram air turbine (RAT)* — The emergency generator (and pump) driven by a propeller deployed into the airflow after generation failure. *Generator control unit (GCU)* — The unit regulating a generator's voltage/frequency and controlling its connection, protection and load sharing. *Load shedding* — The automatic disconnection of lower-priority loads when generation capacity is insufficient.
+
+<img 
+
+<img src="/figures/originals/starter-generator-fig9-55-easa-m13-6-2.jpg" alt="Starter-generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter-generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/starter-generator-fig5-18-easa-m13-6-2.jpg" alt="Starter generator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/starter-generator-fig5-17-easa-m13-6-2.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/typical-starter-fig5-16-easa-m13-6-2.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
+src="/figures/originals/constant-speed-fig9-78-easa-m13-6-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +86,27 @@ Aircraft run two electrical worlds, and conversion joins them: **transformer-rec
 **Key terms:** *Transformer-rectifier unit (TRU)* — The converter supplying DC bus power from the AC system, often also charging the battery. *Inverter* — The converter supplying AC power from a DC source, classically for standby/emergency AC loads. *Circuit breaker* — A resettable protective device that opens a circuit on overcurrent to protect the wiring. *Solid-state power controller* — An electronic switch/protector that controls a load circuit and reports its state to the load management system. *Protection coordination* — The arrangement by which the protective device nearest a fault operates, leaving the rest of the system alive.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.5, Electrical power (ATA 24), Level 3 for Category B2 and Level 3 in the B2L basic requirements**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L basic-requirements paper (sub-modules 13.1, 13.2, 13.5 and 13.9) is **32 questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
+
+<img src="/figures/originals/wired-and-fig9-171-easa-m13-6-4.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/schematic-symbol-fig12-68-easa-m13-6-4.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic symbol for circuit breaker — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-68 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/circuit-breaker-fig9-173-easa-m13-6-4.jpg" alt="Circuit breaker panel" width="720" loading="lazy" decoding="async">
+
+*Figure — Circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-173 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/circuit-breaker-fig12-69-easa-m13-6-4.jpg" alt="Circuit breaker assembly for aircraft electrical system" width="720" loading="lazy" decoding="async">
+
+*Figure — Circuit breaker assembly for aircraft electrical system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-69 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/light-aircraft-fig9-83-easa-m13-6-4.jpg" alt="Light aircraft circuit breaker panel" width="720" loading="lazy" decoding="async">
+
+*Figure — Light aircraft circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-83 (U.S. Government work, public domain).*
+
 
 ---
 

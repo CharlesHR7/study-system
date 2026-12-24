@@ -38,6 +38,11 @@ Around it stand the other instruments of the inspection: the **borescope** throu
 
 **Key terms:** *Differential compression test* — The test feeding regulated air pressure to a cylinder at top dead centre and reading retained pressure to grade its sealing. *Borescope inspection* — Visual inspection of internal parts — valves, piston crown, cylinder walls — with a rigid or flexible optical instrument through an access hole. *Wear limit* — The manufacturer's maximum permitted dimension or measurement beyond which a part is unserviceable. *Tolerance* — The permitted variation from a specified dimension or value in the manufacturer's data. *Serviceable limit* — The boundary in the manufacturer's data between parts fit for continued service and parts requiring repair or replacement.
 
+<img src="/figures/originals/differential-compression-fig10-53-easa-m16-14-3.jpg" alt="Differential compression tester diagrams" width="720" loading="lazy" decoding="async">
+
+*Figure — Differential compression tester diagrams — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-53 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.4 — Fault Finding on the Ground: Rough Running and the Mag Check
@@ -51,6 +56,11 @@ Then the method of Lesson 14.2 runs: parameters first (which cylinder is cold?),
 **Key terms:** *Rough running* — Uneven engine operation from misfiring or unequal cylinder contribution, the commonest ground-operation fault presentation. *Swap test* — Moving a suspect component to another cylinder or position to see whether the fault follows it, isolating the cause. *Misfiring* — Failure of a cylinder's charge to ignite or burn properly on one or more cycles. *Propeller tracking* — The alignment of propeller blade tips in one plane of rotation; out-of-track blades cause vibration imitating engine roughness. *Fault isolation* — The structured process of narrowing a fault to its single cause by successive discriminating tests.
 
 **Licence bridge:** this module teaches sub-module **16.12 Engine Monitoring and Ground Operation** of Appendix I to Part-66, at **Level 1 for Category A (A2/A4)**, **Level 3 for Category B1 (B1.2/B1.4)** and **Level 3 for Category B3**. The Module 16 examinations, under Appendix II to Part-66, are **Category A — 52 multiple-choice questions in 65 minutes, Category B1 — 76 multiple-choice questions in 95 minutes and Category B3 — 76 multiple-choice questions in 95 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 16 exists only in the Category A, Category B1 and Category B3 tracks (piston subcategories). The Module 16 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/propeller-blade-fig7-34-easa-m16-14-4.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
 
 ---
 

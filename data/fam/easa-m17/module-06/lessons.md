@@ -26,6 +26,21 @@ Tracking points at the deeper measurement behind it: **blade angle at the refere
 
 **Key terms:** *Blade tracking* — The check that all blade tips travel in the same plane of rotation, within the tolerance stated in the manual. *Track tolerance* — The maximum permitted difference between the paths of the blade tips, stated in the propeller manual. *Propeller protractor* — The instrument used to measure blade angle at a stated station against the plane of rotation. *Reference station* — The blade station, commonly near three-quarters radius, at which blade angle is specified and checked.
 
+<img 
+
+<img src="/figures/originals/universal-propeller-fig2-90-easa-m17-6-2.jpg" alt="Universal propeller protractor" width="720" loading="lazy" decoding="async">
+
+*Figure — Universal propeller protractor — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-90 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/universal-propeller-fig7-37-easa-m17-6-2.jpg" alt="Universal propeller protractor" width="720" loading="lazy" decoding="async">
+
+*Figure — Universal propeller protractor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-37 (U.S. Government work, public domain).*
+src="/figures/originals/propeller-blade-fig7-34-easa-m17-6-2.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.3 — Assessing Blade Damage and Repair Schemes

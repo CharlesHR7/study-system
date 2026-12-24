@@ -14,6 +14,11 @@ Distribution is by ducts, manifolds and valves around the engine, much of it ins
 
 **Key terms:** *Bleed air* — Compressed air taken from a compressor stage of an engine or APU to power pneumatic services. *Air tapping* — A port at a compressor stage from which bleed air is extracted. *Seal pressurisation* — The use of compressor air to pressurise bearing-chamber seals and keep oil in place. *Bleed duct* — The ducting that carries bleed air from the engine to aircraft services. *Internal cooling* — The routing of compressor air inside the engine to cool turbine components and disks.
 
+<img src="/figures/originals/air-bleed-fig2-13-easa-m15-12-1.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
+
+*Figure — Air bleed principle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-13 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.2 — Anti-Icing Control: Engine and Inlet Air Systems
@@ -26,6 +31,16 @@ The performance connection must be understood: anti-ice bleed is spent compresso
 
 **Key terms:** *Anti-ice valve* — The valve controlling hot bleed air to the inlet anti-icing system, manually or automatically operated. *Ice detection* — The sensing of icing conditions or accretion to command automatic anti-icing. *Probe heating* — Electrical heating of engine sensing probes to keep them free of ice. *Bleed penalty* — The performance cost — higher EGT and fuel flow, lower thrust — of extracting bleed air. *Spinner* — The conical cap on the fan hub, shaped to guide airflow and shed ice.
 
+<img 
+
+<img src="/figures/originals/slat-anti-fig15-9-easa-m15-12-2.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
+
+*Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
+src="/figures/originals/wing-anti-fig15-10-easa-m15-12-2.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
+
+*Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.3 — Customer Bleed and the Aircraft Interface
@@ -37,6 +52,16 @@ For the engine engineer, the interface faults are the common ones: a bleed valve
 **On the ramp:** bleed complaints belong to two licences' territories at once. Test with the airframe side, share the numbers, and write one agreed finding — pneumatic faults breed duplicate work when each side tests alone.
 
 **Key terms:** *Customer bleed* — The bleed air supplied by the engine to the aircraft's pneumatic services. *High-stage valve* — The valve that extracts bleed air from a high compressor stage at low engine speeds. *Bleed regulating valve* — The valve that controls bleed delivery pressure to the aircraft manifold. *Check valve* — A valve that permits flow in one direction only, preventing reverse flow into the engine. *Crossbleed start* — Starting an engine using bleed air from another engine or source through the aircraft manifold.
+
+<img 
+
+<img src="/figures/originals/inline-check-fig12-38-easa-m15-12-3.jpg" alt="An inline check valve and orifice type inline check valve" width="720" loading="lazy" decoding="async">
+
+*Figure — An inline check valve and orifice type inline check valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-38 (U.S. Government work, public domain).*
+src="/figures/originals/regulating-and-fig5-23-easa-m15-12-3.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +76,11 @@ Two disciplines protect the system. First, **duct and clamp integrity**: hot duc
 **Key terms:** *Duct leak* — The escape of bleed air from a split duct or failed joint, wasting performance and overheating its surroundings. *Fretting* — Surface damage from small repeated relative movement, typical at duct clamps and supports. *Valve proving* — The scheduled exercise and indication check of a valve to confirm it operates when demanded. *Cooling failure* — The loss of cooling air to a hot-section part, causing local overheating. *Pneumatic manifold* — The aircraft duct system distributing bleed air to its consumers.
 
 **Licence bridge:** sub-module **15.12 Air Systems** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/fretting-corrosion-fig8-17-easa-m15-12-4.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
 
 ---
 

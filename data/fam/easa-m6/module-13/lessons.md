@@ -20,6 +20,11 @@ Two ideas complete the foundation. First, a rolling bearing's races must be **fi
 
 **Key terms:** *Radial load* — a load acting at right angles to the axis of a shaft or bearing. *Axial load* — a load acting along the axis of a shaft, also called a thrust load. *Race* — a hardened ring of a rolling bearing whose ground track, the raceway, the rolling elements run in. *Rolling element* — a ball or roller that carries load between the races by rolling instead of sliding. *Cage* — the separator that spaces the rolling elements evenly around the raceway.
 
+<img src="/figures/originals/radial-thrust-fig1-32-easa-m6-13-1.jpg" alt="Radial and thrust loads" width="720" loading="lazy" decoding="async">
+
+*Figure — Radial and thrust loads — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-32 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.2 — Types of Bearings
@@ -40,6 +45,11 @@ The rule that ties the lesson together: **the type is chosen by load, speed, spa
 
 **Key terms:** *Plain bearing* — a bearing, such as a bush, that carries load on sliding contact across a lubricated surface. *Ball bearing* — a rolling bearing using balls as its elements, suited to high speed and combined radial and moderate axial loads. *Tapered roller bearing* — a roller bearing with cone-shaped elements and raceways, carrying heavy radial and axial loads together. *Needle bearing* — a roller bearing using many thin rollers, giving high load capacity in very small radial space. *Sealed bearing* — a bearing closed by seals with its lubricant packed in at manufacture, normally replaced rather than serviced.
 
+<img src="/figures/originals/bearings-fig1-33-easa-m6-13-2.jpg" alt="Bearings" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearings — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-33 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.3 — Bearing Applications Around the Aircraft
@@ -59,6 +69,31 @@ The pattern: **heavy combined load and adjustment — tapered rollers; high spee
 **On the ramp:** at any bearing you are about to disturb, ask two questions — what loads does this position carry, and is this the type built for them? If the answers do not match, the defect may be the selection, not the part.
 
 **Key terms:** *Rod-end bearing* — a bearing with a swivelling ball in a threaded housing, connecting control rods while allowing angular misalignment. *Angular-contact bearing* — a ball bearing whose races meet the balls at an angle, built to carry axial load and locate a shaft precisely. *Wheel bearing* — in aircraft practice, usually a tapered roller bearing fitted in opposed pairs and adjusted as the approved data directs. *Accessory drive* — the gearbox and shafts taking power from an engine to drive accessories such as generators, pumps and magnetos. *Spherical bearing* — a bearing whose inner member is a ball free to swivel in its housing, taking combined load with misalignment.
+
+<img 
+
+<img src="/figures/originals/datum-aft-fig3-14-easa-m6-13-3.jpg" alt="The datum is aft of the main wheels, at the intersection of the wing trailing edge and the fuselage" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum is aft of the main wheels, at the intersection of the wing trailing edge and the fuselage — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-14 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/datum-aft-fig3-10-easa-m6-13-3.jpg" alt="The datum is aft of the main wheels at the wing trailing edge" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum is aft of the main wheels at the wing trailing edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/two-piece-fig13-59-easa-m6-13-3.jpg" alt="Two-piece split-wheel aircraft wheels found on modern light aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Two-piece split-wheel aircraft wheels found on modern light aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-59 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/determining-cg-fig3-11-easa-m6-13-3.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public domain).*
+src="/figures/originals/attached-rod-fig2-80-easa-m6-13-3.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
+
+*Figure — Attached rod end — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-80 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -14,6 +14,31 @@ Real aircraft turbines use the blend — **impulse-reaction** blading, with a de
 
 **Key terms:** *Impulse blade* — A turbine blade across which there is no pressure drop; work is extracted by the gas jet's change of direction alone. *Reaction blade* — A turbine blade whose passages form nozzles, so pressure drops across the rotor and the gas accelerates relative to the blades. *Degree of reaction* — The proportion of a stage's pressure (or enthalpy) drop that takes place in the rotor row. *Nozzle guide vanes* — The stationary row ahead of each turbine rotor that accelerates and directs the gas onto the blades at the correct angle. *Tip shroud* — The interlocking plate at the tip of some turbine blades that seals the gas path and damps vibration.
 
+<img 
+
+<img src="/figures/originals/single-stage-fig1-69-easa-m15-6-1.jpg" alt="Single-stage rotor turbine" width="720" loading="lazy" decoding="async">
+
+*Figure — Single-stage rotor turbine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/shrouded-turbine-fig1-68-easa-m15-6-1.jpg" alt="Shrouded turbine blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrouded turbine blades — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-68 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/rivet-turbine-fig1-66-easa-m15-6-1.jpg" alt="Rivet method of turbine blade retention" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet method of turbine blade retention — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-66 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/turbine-rotor-fig1-64-easa-m15-6-1.jpg" alt="Rotor elements of the turbine assembly" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotor elements of the turbine assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-64 (U.S. Government work, public domain).*
+src="/figures/originals/impulse-reaction-fig1-62-easa-m15-6-1.jpg" alt="Impulse and reaction turbine blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Impulse and reaction turbine blades — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-62 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Blade-to-Disk Attachment and the Nozzle Guide Vanes
@@ -26,6 +51,21 @@ Ahead of the rotor, the **nozzle guide vanes (NGVs)** form the other half of the
 
 **Key terms:** *Fir-tree root* — The multi-lobed serrated blade root that locks into a matching disk slot, sharing the centrifugal load over many faces. *Blade cooling* — The passage of compressor air through internal blade passages and out of surface holes to keep blade metal below gas temperature. *Thermal barrier coating* — A ceramic coating on hot-section parts that insulates the metal from the gas temperature. *Squealer tip* — A blade tip design with a raised rim that tolerates rubbing against the casing while limiting leakage. *Disk* — The rotating forging that carries the blades of a turbine (or compressor) stage and transmits their work to the shaft.
 
+<img 
+
+<img src="/figures/originals/rivet-turbine-fig1-66-easa-m15-6-2.jpg" alt="Rivet method of turbine blade retention" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet method of turbine blade retention — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-66 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/turbine-blade-fig1-65-easa-m15-6-2.jpg" alt="Turbine blade with fir-tree design and lock-tab method of blade retention" width="720" loading="lazy" decoding="async">
+
+*Figure — Turbine blade with fir-tree design and lock-tab method of blade retention — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-65 (U.S. Government work, public domain).*
+src="/figures/originals/turbine-blade-fig1-67-easa-m15-6-2.jpg" alt="Turbine blade with cooling holes" width="720" loading="lazy" decoding="async">
+
+*Figure — Turbine blade with cooling holes — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-67 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.3 — Stress and Creep: Why Turbine Blades Grow
@@ -37,6 +77,11 @@ Design fights creep with materials and cooling: nickel superalloys, directionall
 **On the ramp:** tip rub marks, blade elongation findings and coating loss at borescope are creep's handwriting. Report dimensions against the manual's limits — the blade is keeping time even when it looks unchanged.
 
 **Key terms:** *Creep* — The slow permanent deformation of a metal under sustained stress at high temperature. *Single-crystal blade* — A turbine blade cast as one crystal, eliminating the grain boundaries along which creep damage forms. *Life-limited part* — A part with a mandatory retirement life in hours or cycles, which must be removed at that life regardless of apparent condition. *Centrifugal stress* — The stress in a rotating blade or disk caused by its own mass under rotation. *Overtemperature* — Operation above a certified temperature limit, consuming component life at a multiplied rate.
+
+<img src="/figures/originals/shrouded-turbine-fig1-68-easa-m15-6-3.jpg" alt="Shrouded turbine blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrouded turbine blades — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-68 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +96,19 @@ For the engineer, cooling explains the inspection vocabulary of the hot section:
 **Key terms:** *Film cooling* — The discharge of cooling air through surface holes to form a protective layer between the hot gas and the metal. *Serpentine passage* — The multi-pass internal cooling channel cast inside a turbine blade. *Hot spot* — A local area of overheating caused by blocked cooling or coating loss, leading to burning and cracking. *Directionally solidified blade* — A blade cast with its crystal grains aligned along the blade's length to resist creep. *Cooling air* — Compressor air diverted to cool turbine blades, vanes and disks and to pressurise bearing seals.
 
 **Licence bridge:** sub-module **15.6 Turbine Section** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 2** for **Category A (A1/A3)** (general knowledge, applicable in practice). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/differential-air-fig6-55-easa-m15-6-4.jpg" alt="Differential air cooling" width="720" loading="lazy" decoding="async">
+
+*Figure — Differential air cooling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-55 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/turbine-rotor-fig1-64-easa-m15-6-4.jpg" alt="Rotor elements of the turbine assembly" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotor elements of the turbine assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-64 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/turbine-main-fig1-76-easa-m15-6-4.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of main bearings used for gas turbine rotor support — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-76 (U.S. Government work, public domain).*
+
 
 ---
 

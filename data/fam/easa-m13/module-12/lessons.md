@@ -14,6 +14,31 @@ The numbers the B2 must hold: cabin altitude in cruise typically 6,000–8,000 f
 
 **Key terms:** *Differential pressure* — The difference between cabin pressure and ambient pressure, limited by the structure's design maximum. *Outflow valve* — The modulated valve controlling the escape of cabin air, by which cabin pressure is regulated. *Cabin altitude* — The pressure altitude equivalent of the cabin's pressure, scheduled by the controller. *Cabin pressure controller* — The (now digital) controller scheduling cabin altitude and rate from flight and air data. *Rate control* — The limiting of cabin altitude change to rates comfortable for occupants (a few hundred ft/min).
 
+<img 
+
+<img src="/figures/originals/vsi-differential-fig10-39-easa-m13-12-1.jpg" alt="The VSI is a differential pressure gauge that compares free-flowing static air pressure in the diaphragm with restricted static air pressure around the diaphragm in the instrument case" width="720" loading="lazy" decoding="async">
+
+*Figure — The VSI is a differential pressure gauge that compares free-flowing static air pressure in the diaphragm with restricted static air pressure around the diaphragm in the instrument case — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-39 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bellows-differential-fig10-12-easa-m13-12-1.jpg" alt="A bellows unit in a differential pressure gauge compares two different pressure values…" width="720" loading="lazy" decoding="async">
+
+*Figure — A bellows unit in a differential pressure gauge compares two different pressure values… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/differential-pressure-fig5-36-easa-m13-12-1.jpg" alt="Differential pressure gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Differential pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-36 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pneumatic-pressure-fig16-51-easa-m13-12-1.jpg" alt="A pressure controller for an all pneumatic cabin pressure control system" width="720" loading="lazy" decoding="async">
+
+*Figure — A pressure controller for an all pneumatic cabin pressure control system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-51 (U.S. Government work, public domain).*
+src="/figures/originals/regulator-outflow-fig16-54-easa-m13-12-1.jpg" alt="An all-pneumatic cabin pressure regulator and outflow valve" width="720" loading="lazy" decoding="async">
+
+*Figure — An all-pneumatic cabin pressure regulator and outflow valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-54 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.2 — Air Supply: Bleed Air and Its Alternatives
@@ -38,6 +63,21 @@ Humidity and its control (too dry is a complaint, too wet is corrosion and fog),
 
 **Key terms:** *Air cycle machine* — The bootstrap machine cooling air by compression, heat exchange and turbine expansion, without refrigerant. *Vapour cycle* — A refrigerant-based cooling system (compressor, condenser, evaporator) used on smaller types and for supplementary cooling. *Trim air* — Hot air added by zone valves to the cold conditioned baseline to set each zone's temperature. *Recirculation fan* — The fan returning filtered cabin air to the mix manifold, reducing bleed demand. *Zone temperature control* — The closed loop holding each cabin zone at its demanded temperature via sensors and trim valves.
 
+<img 
+
+<img src="/figures/originals/air-cycle-fig16-69-easa-m13-12-3.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-cycle-fig16-63-easa-m13-12-3.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain).*
+src="/figures/originals/air-cycle-fig16-67-easa-m13-12-3.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+
+*Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.4 — Safety and Warning Devices: The Cabin Altitude Warning
@@ -51,6 +91,11 @@ Duct protection completes the set: **overheat detection** in the bleed and condi
 **Key terms:** *Cabin altitude warning* — The warning (aural and visual) triggered at a cabin altitude of about 10,000 ft, alerting to pressurisation failure. *Safety valve (pressurisation)* — The valve relieving excessive positive differential and preventing negative differential on the pressure vessel. *Negative pressure relief* — Protection against the cabin pressure falling below ambient (e.g. in a rapid descent), which would load the vessel inwards. *Duct overheat detection* — The sensing that shuts down a bleed/conditioning duct run on over-temperature before damage occurs. *Manual pressurisation mode* — The standby control mode in which the crew controls the outflow valve directly after controller failure.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.11, Air conditioning and cabin pressurisation (ATA 21): (a) pressurisation at Level 3, (b) air supply at Level 1, (c) air conditioning at Level 3, and (d) safety and warning devices at Level 3 — for Category B2, and at the same levels in the B2L Airframe Systems rating**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L Airframe Systems paper (sub-modules 13.11 to 13.19) is **52 questions in 65 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
+
+<img src="/figures/originals/safety-wiring-fig7-73-easa-m13-12-4.jpg" alt="Safety wiring attachment for plug connectors" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring attachment for plug connectors — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-73 (U.S. Government work, public domain).*
+
 
 ---
 

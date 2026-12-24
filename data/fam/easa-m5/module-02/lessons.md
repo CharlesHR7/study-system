@@ -38,6 +38,11 @@ Worked: decimal 100. Largest power ≤ 100 is 64 (bit 6); remainder 36; 32 fits 
 
 **Key terms:** *Conversion* — Re-expressing the same value in a different number base without changing the value. *Weight (positional value)* — The value a digit contributes by its position — powers of the base, increasing to the left. *Two's complement* — The standard binary representation of negative numbers: invert the bits and add 1; used by aircraft computers for signed values. *Binary coded decimal (BCD)* — A representation in which each decimal digit is stored as its own 4-bit binary group — used in some bus word formats.
 
+<img src="/figures/originals/conversion-from-fig3-36-easa-m5-2-3.jpg" alt="Conversion from decimal number to binary number" width="720" loading="lazy" decoding="async">
+
+*Figure — Conversion from decimal number to binary number — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-36 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.4 — Signed Numbers, BCD and Words in the Real Aircraft

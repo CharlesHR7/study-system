@@ -14,6 +14,21 @@ The gains over carburation are the syllabus's list: no venturi, so **no carburet
 
 **Key terms:** *Fuel injection* — A system delivering pressurised fuel to each cylinder's intake port or combustion chamber, metered in proportion to engine demand. *Continuous-flow system* — An injection system spraying fuel continuously into the intake ports, metered by airflow, as in the Bendix RSA and Continental systems. *Timed injection* — Injection delivering a measured fuel charge at a specific point in each cylinder's cycle, as in diesel and some direct-injection systems. *Fuel distribution* — The evenness with which fuel is shared among cylinders; injection's per-cylinder delivery makes it far more even than carburation. *Vapour lock* — The blocking of fuel flow by fuel vapour bubbles in hot lines or pumps, a characteristic injection-system fault.
 
+<img 
+
+<img src="/figures/originals/air-fuel-fig10-46-easa-m16-5-1.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air-fuel curve for a water-injection engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fuel-injection-fig2-41-easa-m16-5-1.jpg" alt="Fuel injection pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel injection pump — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-41 (U.S. Government work, public domain).*
+src="/figures/originals/continuous-flow-fig16-13-easa-m16-5-1.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous flow oxygen system found on small to medium size aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-13 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — The RSA System: Servo Regulator and Flow Divider
@@ -26,6 +41,16 @@ Metered fuel passes to the **flow divider**, a spring-loaded distributor that op
 
 **Key terms:** *Servo regulator* — The RSA metering unit in which diaphragm forces from air signals and fuel pressures position a servo valve to meter fuel in proportion to airflow. *Flow divider* — The spring-loaded unit distributing metered fuel equally to all cylinder nozzles above its opening pressure. *Air-bleed nozzle* — An injection nozzle admitting a small amount of air into the fuel stream to improve atomisation, especially at idle. *Unmetered fuel pressure* — Fuel pressure before the metering restriction, sensed by the regulator's fuel diaphragm. *Fuel-flow gauge* — The cockpit instrument reading flow-divider pressure, calibrated to indicate fuel flow.
 
+<img 
+
+<img src="/figures/originals/flow-divider-fig2-37-easa-m16-5-2.jpg" alt="Flow divider cutaway" width="720" loading="lazy" decoding="async">
+
+*Figure — Flow divider cutaway — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-37 (U.S. Government work, public domain).*
+src="/figures/originals/flow-divider-fig2-36-easa-m16-5-2.jpg" alt="Flow divider" width="720" loading="lazy" decoding="async">
+
+*Figure — Flow divider — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-36 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Continental Injection and the Fuel Manifold
@@ -37,6 +62,16 @@ Metered fuel reaches a **fuel manifold valve** — the 'spider' on top of the en
 **On the ramp:** two philosophies, one result: when fault-finding, first identify which system is fitted — the manuals, and the symptoms, diverge from there.
 
 **Key terms:** *Continental injection system* — A continuous-flow system metering fuel by engine-driven pump output, a throttle-linked metering valve and bypass orifices, without air diaphragms. *Fuel manifold valve* — The distribution unit ('spider') sharing metered fuel among the cylinder lines and providing idle cut-off shutoff in the Continental system. *Metering valve* — The throttle-linked valve controlling how much pump output is bypassed back and how much is delivered as metered fuel. *Vapour separator* — A chamber in the pump assembly separating fuel vapour and returning it to the tank, preventing vapour lock. *Positive-displacement pump* — A pump delivering a fixed volume per revolution, so output rises in proportion to engine speed.
+
+<img 
+
+<img src="/figures/originals/fuel-inlet-fig2-35-easa-m16-5-3.jpg" alt="Fuel inlet and metering" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel inlet and metering — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-35 (U.S. Government work, public domain).*
+src="/figures/originals/fuel-manifold-fig2-44-easa-m16-5-3.jpg" alt="Fuel manifold valve assembly" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel manifold valve assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-44 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +86,11 @@ Injection faults have signatures. A **blocked or restricted nozzle** starves one
 **Key terms:** *Restricted nozzle* — A partially blocked injector nozzle, raising system pressure (high gauge reading) while reducing actual flow to its cylinder. *Hot start (injection)* — The difficult starting of a heat-soaked injected engine, requiring purging of vaporised fuel from the lines by the manufacturer's procedure. *Idle mixture adjustment* — The maintenance setting of fuel flow at idle, made at the servo or metering unit to the manufacturer's specification. *Fuel screen* — The fine filter protecting injection metering parts from debris, inspected and cleaned at scheduled intervals. *Distribution fault* — Uneven fuel sharing among cylinders, shown by rough running and divergent EGT/CHT readings.
 
 **Licence bridge:** this module teaches sub-module **16.4.2 Fuel Injection Systems** of Appendix I to Part-66, at **Level 1 for Category A (A2/A4)**, **Level 2 for Category B1 (B1.2/B1.4)** and **Level 2 for Category B3**. The Module 16 examinations, under Appendix II to Part-66, are **Category A — 52 multiple-choice questions in 65 minutes, Category B1 — 76 multiple-choice questions in 95 minutes and Category B3 — 76 multiple-choice questions in 95 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 16 exists only in the Category A, Category B1 and Category B3 tracks (piston subcategories). The Module 16 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+<img src="/figures/originals/fuel-inlet-fig2-35-easa-m16-5-4.jpg" alt="Fuel inlet and metering" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel inlet and metering — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-35 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -60,6 +60,15 @@ End the module with the ramp reality: lights are how the aircraft announces itse
 
 **Licence bridge:** — **Sub-module 11.14, Lights (ATA 33)** is examined at **Level 2 for A1, A2 and B3, and Level 3 for B1.1, B1.2 and B1.E**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
 
+<img src="/figures/originals/pulse-echo-fig10-22-easa-m11-15-4.jpg" alt="Pulse-echo angle beam testing" width="720" loading="lazy" decoding="async">
+
+*Figure — Pulse-echo angle beam testing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-22 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/ultrasonic-testing-fig7-25-easa-m11-15-4.jpg" alt="Ultrasonic testing methods" width="720" loading="lazy" decoding="async">
+
+*Figure — Ultrasonic testing methods — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 15 Glossary

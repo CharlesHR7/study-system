@@ -20,6 +20,16 @@ Underneath all four hazards runs one habit that ties this lesson together: **kno
 
 **Key terms:** *Safety data sheet* — the document supplied with a chemical describing its hazards, protective measures, first aid and disposal. *Bonding* — electrically connecting components so no potential difference can produce a spark between them. *Oxygen service* — equipment, cleaning and lubricants approved for use with oxygen, kept free of oil and grease. *Inert gas* — a gas such as nitrogen that does not support combustion, used where a non-flammable pressure source is required. *Personal protective equipment (PPE)* — gloves, eye protection, respiratory protection and other equipment worn to protect against a specific hazard.
 
+<img 
+
+<img src="/figures/originals/tig-welding-fig5-7-easa-m7-1-1.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Tungsten inert gas (TIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-7 (U.S. Government work, public domain).*
+src="/figures/originals/mig-welding-fig5-4-easa-m7-1-1.jpg" alt="Metal inert gas (MIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Metal inert gas (MIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-4 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Fuel Tank Safety and Entry
@@ -38,6 +48,31 @@ When the work is finished, the closing discipline matches the opening one: the t
 
 **Key terms:** *Fuel tank entry* — controlled entry of personnel into an aircraft fuel tank for inspection or repair, under a prepared and authorised procedure. *Purging* — removing fuel vapour from a tank, by ventilation, until the atmosphere measures within safe limits. *Atmosphere testing* — measuring a tank's internal atmosphere for flammable vapour and oxygen content with calibrated equipment before and during entry. *Tank attendant* — the trained person stationed outside the tank who monitors the entrant, keeps communication and initiates the rescue plan. *Rescue plan* — the pre-arranged method for recovering an entrant from the tank without unprotected entry by rescuers.
 
+<img 
+
+<img src="/figures/originals/finger-strainers-fig14-58-easa-m7-1-2.jpg" alt="Fuel tank outlet finger strainers are used in light aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel tank outlet finger strainers are used in light aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-58 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wet-wing-fig1-36-easa-m7-1-2.jpg" alt="Fuel is often carried in the wings" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel is often carried in the wings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-36 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/boeing-777-fig14-19-easa-m7-1-2.jpg" alt="Boeing 777 fuel tank locations and capacities" width="720" loading="lazy" decoding="async">
+
+*Figure — Boeing 777 fuel tank locations and capacities — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-19 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/rigid-removable-fig14-27-easa-m7-1-2.jpg" alt="A typical rigid removable aircraft fuel tank and its parts" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical rigid removable aircraft fuel tank and its parts — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-27 (U.S. Government work, public domain).*
+src="/figures/originals/ejector-pump-fig14-51-easa-m7-1-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+
+*Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.3 — Ballistic Parachutes and Other Stored-Energy Surprises
@@ -53,6 +88,11 @@ Awareness, in the examination's sense, means three concrete things. You can reco
 **On the ramp:** when you meet a cylinder, a rocket placard, a red handle or a device you cannot identify, stop before you touch. Stored energy does not announce itself twice.
 
 **Key terms:** *Ballistic recovery system (BRS)* — a whole-aircraft parachute system, deployed by a rocket motor, fitted to some light aircraft for emergency descent of the complete aircraft. *Rocket motor* — the solid-fuel pyrotechnic device that extracts and deploys the ballistic parachute; once ignited it cannot be stopped. *Stored energy* — energy held in a device — pyrotechnic, pneumatic, hydraulic, spring or electrical — that can release suddenly if the device is disturbed. *Safety pin* — a physical device fitted to prevent accidental activation of a system while maintenance is performed around it. *Placard* — a fixed warning or information label on the aircraft identifying a hazard or a required action.
+
+<img src="/figures/originals/motor-driven-fig14-44-easa-m7-1-3.jpg" alt="An electric motor-driven gate valve commonly used in large aircraft fuel systems" width="720" loading="lazy" decoding="async">
+
+*Figure — An electric motor-driven gate valve commonly used in large aircraft fuel systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-44 (U.S. Government work, public domain).*
+
 
 ---
 
