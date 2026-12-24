@@ -20,6 +20,11 @@ There is a final, quieter function. Standard practices are what make a structure
 
 **Key terms:** *Standard practices* — the established methods, materials knowledge and workmanship rules that apply across aircraft types unless type-specific data governs otherwise. *Workmanship* — the quality standard of execution below which work is rejectable regardless of the result's apparent strength. *Structural Repair Manual (SRM)* — the manufacturer's approved data for damage assessment and structural repair of a specific type, including its standard material on processes and fasteners. *AC 43.13-1B* — the FAA advisory circular collecting acceptable methods, techniques and practices for aircraft inspection and repair.
 
+<img src="/figures/originals/standard-material-fig4-27-str1-1-1.jpg" alt="Standard material symbols" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard material symbols — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-27 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Primary and Secondary Structure: Members and Load Paths
@@ -55,6 +60,26 @@ Hold the five stresses as a diagnostic instrument. Every lesson that follows in 
 **On the ramp:** take the wing of the aircraft in front of you in normal flight and narrate it: bottom skin in tension, top skin in compression, spar webs in shear, the whole wing in bending, the root carrying the most of all of it. When that narration is automatic, you are ready to judge damage in any of it.
 
 **Key terms:** *Tension* — stress that pulls a member apart along its length, stretching it. *Compression* — stress that pushes a member together; slender members under it may fail by buckling rather than crushing. *Shear* — stress acting parallel to a surface, tending to make layers of material slide over one another; the stress a loaded rivet resists. *Bending* — the action of a beam under transverse load, resolving into tension on one face, compression on the other and shear between, about a neutral axis. *Torsion* — twisting stress about a member's own axis, best resisted by closed sections.
+
+<img 
+
+<img src="/figures/originals/tube-bending-fig9-5-str1-1-3.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
+
+*Figure — tube bending — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wing-tension-fig5-22-str1-1-3.jpg" alt="Airplane on the ground, wing under tension and compression" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on the ground, wing under tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/neutral-axis-fig4-126-str1-1-3.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+src="/figures/originals/torsion-rotating-fig5-20-str1-1-3.jpg" alt="Torsion on a rotating shaft, made up of tension and compression" width="720" loading="lazy" decoding="async">
+
+*Figure — Torsion on a rotating shaft, made up of tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -96,3 +121,7 @@ For the working technician, the three philosophies converge on one habit: **the 
 | Safe life | Philosophy giving structure a finite life, at whose end the part is retired regardless of condition |
 | Fail-safe | Philosophy providing multiple load paths so one element's failure is carried by the rest until found |
 | Damage tolerance | Philosophy assuming cracks will exist, requiring slow growth, residual strength and inspections timed to find them in time |
+
+<img src="/figures/originals/fail-safe-fig1-30-str1-1-4.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*

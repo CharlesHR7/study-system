@@ -31,6 +31,11 @@ Finally, **ADF sense antenna**: the non-directional antenna whose signal, combin
 **On the ramp:** a radio altimeter that misreads over one terrain type is reporting physics — reflectivity is part of its measurement, and the manual knows it.
 **Key terms:** *Radio altimeter* — the instrument measuring height above terrain by timing reflected radio pulses, feeding approach, autoland and ground-proximity systems. *Weather radar* — the airborne radar that detects precipitation by reflected energy and displays its intensity and position to the crew. *ADF sense antenna* — the non-directional antenna whose signal, combined with the loop's, resolves the ADF needle's 180-degree ambiguity. *Avionics IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/loop-sense-fig11-105-tce1-9-3.jpg" alt="The reception fields of a loop and sense antenna combine to create a field with a sharp null on just one side. This removes directional ambiguity when navigating to an ADF station" width="720" loading="lazy" decoding="async">
+
+*Figure — The reception fields of a loop and sense antenna combine to create a field with a sharp null on just one side. This removes directional ambiguity when navigating to an ADF station — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-105 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.4 — GNSS, Transponders and Surveillance

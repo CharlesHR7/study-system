@@ -11,6 +11,11 @@ Finally, **Semimonocoque**: a structure in which the skin and a complete interna
 **On the ramp:** run a hand along a fuselage skin and read it: rows of rivets mark the frames and stringers underneath — the structure is drawn on the surface.
 **Key terms:** *Stressed-skin structure* — a structure in which the outer skin carries part of the applied loads, sharing them with the internal frames, stringers and spars. *Monocoque* — a structure in which the skin carries the primary loads with little internal framework, stiffened mainly by formers and bulkheads. *Semimonocoque* — a structure in which the skin and a complete internal framework of frames, stringers and spars share the loads — the standard fuselage construction. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/stressed-skin-fig4-16-faaa1-1-1.jpg" alt="Typical repairs of stressed sheet metal coverings" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical repairs of stressed sheet metal coverings — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — Forming, Bending and Layout
@@ -20,6 +25,26 @@ Next, **Setback**: the distance from the bend tangent line to the mold point, us
 Finally, **Minimum bend radius**: the smallest inside radius to which a sheet may be bent without cracking, taken from the approved data for the alloy and thickness. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** measure a bend twice on the flat pattern before you touch the brake: the metal you save is the part you do not scrap.
 **Key terms:** *Bend allowance* — the amount of material consumed in a bend, calculated from the thickness, the bend radius and the angle of bend. *Setback* — the distance from the bend tangent line to the mold point, used to position the bend in the flat layout. *Minimum bend radius* — the smallest inside radius to which a sheet may be bent without cracking, taken from the approved data for the alloy and thickness. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img 
+
+<img src="/figures/originals/bend-allowance-fig4-129-faaa1-1-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-128-faaa1-1-2.jpg" alt="Bend allowance" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-127-faaa1-1-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
+src="/figures/originals/bend-allowance-fig4-120-faaa1-1-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
+
 
 ---
 

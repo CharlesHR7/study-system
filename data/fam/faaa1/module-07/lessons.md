@@ -11,6 +11,11 @@ Finally, **Pressure safety valve**: a valve that opens to prevent the cabin diff
 **On the ramp:** the pressure vessel is the fuselage itself: every dent and repair on it is a pressure decision, not a cosmetic one.
 **Key terms:** *Cabin differential pressure* — the difference between cabin pressure and the ambient pressure outside, limited by the structure to the maximum in the approved data. *Outflow valve* — the valve that controls the rate at which cabin air escapes, and so controls cabin pressure, under command of the pressurization controller. *Pressure safety valve* — a valve that opens to prevent the cabin differential from exceeding the structural limit, and to prevent negative differential on descent. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/regulator-outflow-fig16-54-faaa1-7-1.jpg" alt="An all-pneumatic cabin pressure regulator and outflow valve" width="720" loading="lazy" decoding="async">
+
+*Figure — An all-pneumatic cabin pressure regulator and outflow valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-54 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Heating and Cooling Systems
@@ -20,6 +25,11 @@ Next, **Carbon monoxide**: the colorless, odorless gas produced by incomplete co
 Finally, **Bleed air**: compressed air taken from a turbine engine compressor, used for cabin pressurization, heating and anti-icing on the types so equipped. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a cracked exhaust heater shroud is a carbon-monoxide path into the cabin: inspect it as a safety system, not a muffler.
 **Key terms:** *Combustion heater* — a cabin heater that burns fuel in its own chamber and warms ventilation air across a heat exchanger, independent of the engines. *Carbon monoxide* — the colorless, odorless gas produced by incomplete combustion, whose entry into the cabin is the standing hazard of exhaust-type heating. *Bleed air* — compressed air taken from a turbine engine compressor, used for cabin pressurization, heating and anti-icing on the types so equipped. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img src="/figures/originals/air-bleed-fig2-13-faaa1-7-2.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
+
+*Figure — Air bleed principle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-13 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -31,6 +41,21 @@ Finally, **Oxygen cylinder**: a pressure vessel storing gaseous oxygen, hydrosta
 **On the ramp:** no oil, no grease, no exceptions: oxygen servicing uses clean, approved materials because the gas makes everything burn.
 **Key terms:** *Diluter-demand regulator* — an oxygen regulator that mixes cabin air with oxygen in proportion to altitude and delivers the mixture only when the user inhales. *Continuous-flow oxygen* — a system that delivers a constant flow of oxygen to simple masks, used mainly for passengers at the altitudes the system serves. *Oxygen cylinder* — a pressure vessel storing gaseous oxygen, hydrostatically tested at the intervals the approved data and regulations prescribe. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/demand-flow-fig16-18-faaa1-7-3.jpg" alt="Location of demand-flow oxygen components on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Location of demand-flow oxygen components on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/demand-regulator-fig16-19-faaa1-7-3.jpg" alt="A demand regulator and demand-type mask work together to control flow and conserve oxygen…" width="720" loading="lazy" decoding="async">
+
+*Figure — A demand regulator and demand-type mask work together to control flow and conserve oxygen… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-19 (U.S. Government work, public domain).*
+src="/figures/originals/continuous-flow-fig16-13-faaa1-7-3.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous flow oxygen system found on small to medium size aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-13 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.4 — Air Cycle and Vapor Cycle Cooling
@@ -41,6 +66,28 @@ Finally, **Pack**: the air conditioning unit of a pressurized aircraft — the a
 **On the ramp:** the pack makes cold by expansion, not by magic: follow the air from bleed to turbine to cabin and the system explains itself.
 **Key terms:** *Air cycle machine* — a cooling unit in which compressed air drives a turbine and expands through it, emerging cold for cabin air conditioning. *Vapor cycle system* — a refrigeration system that circulates a refrigerant through compressor, condenser, expansion valve and evaporator to cool the cabin. *Pack* — the air conditioning unit of a pressurized aircraft — the air cycle machine and its heat exchangers, taken as one assembly. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Airframe (AMA)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/vapor-cycle-fig16-74-faaa1-7-4.jpg" alt="A basic vapor cycle air conditioning system…" width="720" loading="lazy" decoding="async">
+
+*Figure — A basic vapor cycle air conditioning system… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-74 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/air-cycle-fig16-67-faaa1-7-4.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+
+*Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/vapor-cycle-fig16-80-faaa1-7-4.jpg" alt="The vapor cycle air conditioning system on a Cessna Mustang has two evaporators, one for the flight deck and one for the cabin…" width="720" loading="lazy" decoding="async">
+
+*Figure — The vapor cycle air conditioning system on a Cessna Mustang has two evaporators, one for the flight deck and one for the cabin… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-80 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/air-cycle-fig16-63-faaa1-7-4.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain)
+
+<img src="/figures/originals/air-cycle-fig16-69-faaa1-7-4.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-69 (U.S. Government work, public domain).*
+.*
+
 
 ---
 

@@ -21,6 +21,11 @@ Finally, **Float chamber**: the carburetor bowl in which a float-operated needle
 **On the ramp:** a sunken float or a leaking needle shows itself as richness and flooding at idle — the level in the bowl is the mixture's foundation.
 **Key terms:** *Carburetor* — a device that mixes fuel and air in the correct proportion for combustion, metering fuel in response to the airflow through it. *Venturi* — a restriction in the carburetor throat that speeds the airflow and lowers its pressure, drawing fuel from the discharge nozzle. *Float chamber* — the carburetor bowl in which a float-operated needle valve maintains a constant fuel level for metering. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/float-chamber-fig2-9-faap1-4-2.jpg" alt="Float chamber discharge nozzle and float" width="720" loading="lazy" decoding="async">
+
+*Figure — Float chamber discharge nozzle and float — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-9 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.3 — Fuel Injection and Metering
@@ -30,6 +35,40 @@ Next, **Flow divider**: the component that distributes metered fuel evenly among
 Finally, **Discharge nozzle**: the calibrated outlet at each cylinder through which metered fuel is sprayed into the intake port airstream. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** uneven nozzles make uneven cylinders: one lean and hot, one rich and fouling — distribution is mixture control at the level of the single cylinder.
 **Key terms:** *Fuel injection system* — a metering system that delivers fuel under pressure to the intake ports or cylinders, metered in proportion to airflow and engine demand. *Flow divider* — the component that distributes metered fuel evenly among the cylinders' discharge nozzles in a continuous-flow injection system. *Discharge nozzle* — the calibrated outlet at each cylinder through which metered fuel is sprayed into the intake port airstream. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img 
+
+<img src="/figures/originals/float-chamber-fig2-9-faap1-4-3.jpg" alt="Float chamber discharge nozzle and float" width="720" loading="lazy" decoding="async">
+
+*Figure — Float chamber discharge nozzle and float — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fuel-injection-fig2-41-faap1-4-3.jpg" alt="Fuel injection pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel injection pump — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-41 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/flow-divider-fig2-37-faap1-4-3.jpg" alt="Flow divider cutaway" width="720" loading="lazy" decoding="async">
+
+*Figure — Flow divider cutaway — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-37 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/flow-divider-fig2-36-faap1-4-3.jpg" alt="Flow divider" width="720" loading="lazy" decoding="async">
+
+*Figure — Flow divider — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-36 (U.S. Government work, public domain).*
+src="/figures/originals/air-fuel-fig10-46-faap1-4-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air-fuel curve for a water-injection engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/fuel-discharge-fig2-45-faap1-4-3.jpg" alt="Fuel discharge nozzles" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel discharge nozzles — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-45 (U.S. Government work, public domain).*
+rc="/figures/originals/fuel-inlet-fig2-35-faap1-4-3.jpg" alt="Fuel inlet and metering" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel inlet and metering — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-35 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -41,6 +80,19 @@ Finally, **Hot start**: a turbine start in which exhaust gas temperature exceeds
 **On the ramp:** the FCU is a limit-keeper before it is a fuel tap: most of its complexity exists to say no — to overspeed, over-temperature and surge — at exactly the right moment.
 **Key terms:** *Fuel control unit (FCU)* — the hydromechanical or electronic unit that meters fuel to a turbine engine according to power demand and sensed conditions. *FADEC* — full authority digital engine control: the electronic system with complete control of engine fuel scheduling and limits, without mechanical backup. *Hot start* — a turbine start in which exhaust gas temperature exceeds its limit, requiring shutdown to prevent engine damage. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/fuel-control-fig2-49-faap1-4-4.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/fuel-inlet-fig2-35-faap1-4-4.jpg" alt="Fuel inlet and metering" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel inlet and metering — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-35 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/fuel-discharge-fig2-45-faap1-4-4.jpg" alt="Fuel discharge nozzles" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel discharge nozzles — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-45 (U.S. Government work, public domain).*
+
 
 ---
 

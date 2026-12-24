@@ -18,6 +18,16 @@ The matrix in structural aircraft composites is most often an **epoxy resin** sy
 
 **Key terms:** *Composite* — a material of load-carrying fibres held in a resin matrix, its strength directed along the fibres. *Matrix* — the resin that positions and protects the fibres and transfers load between them. *Prepreg* — fibre pre-impregnated with resin, stored frozen, with tracked shelf life and out-time. *Sandwich construction* — two face sheets bonded to a light core, giving high stiffness at low weight.
 
+<img 
+
+<img src="/figures/originals/sine-wave-fig1-29-str1-11-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
+
+*Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
+src="/figures/originals/honeycomb-sandwich-fig7-17-str1-11-1.jpg" alt="Honeycomb sandwich construction" width="720" loading="lazy" decoding="async">
+
+*Figure — Honeycomb sandwich construction — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.2 — Composite Damage: Finding What Eyes Miss
@@ -33,6 +43,11 @@ Discipline closes the lesson. Suspect areas are marked, protected from further h
 **On the ramp:** when anyone reports an impact on a composite part — tool drop, tug strike, hail — write it down and start the manual's inspection before the aircraft moves. The cheapest composite repair is the one investigated the day of the blow; the most expensive begins "it looked fine at the time."
 
 **Key terms:** *Barely visible impact damage* — impact damage with little surface evidence but serious internal fibre breakage and delamination. *Delamination* — separation between plies within a laminate, destroying compression and bending strength. *Disbond* — separation at a bonded joint, such as face sheet from core. *Tap test* — screening inspection by tapping and listening for the dull response of separated structure.
+
+<img src="/figures/originals/coin-tap-fig7-33-str1-11-2.jpg" alt="Coin-tap test to check for debonds and delaminations" width="720" loading="lazy" decoding="async">
+
+*Figure — Coin-tap test to check for debonds and delaminations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +66,11 @@ Smaller damage has smaller schemes — filler repairs for true cosmetic damage w
 **On the ramp:** photograph or sketch the ply stack as you expose it in the scarf, ply by ply, before the first replacement ply is cut. The manual's map is the authority — but your record of what you actually found is what the layup must match.
 
 **Key terms:** *Scarf repair* — structural composite repair tapering the damage so replacement plies lap gradually into the parent laminate. *Layup* — the placement of plies in their specified materials, order and fibre orientations. *Cure* — the controlled time-and-temperature cycle that cross-links the resin to full strength. *Vacuum bag* — the sealed bagging arrangement that consolidates a layup and removes air and excess resin during cure.
+
+<img src="/figures/originals/typical-scarf-fig3-7-str1-11-3.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -90,3 +110,11 @@ The lesson closes with the structural boundary. Transparencies on pressurized ai
 | Cure | Controlled time-temperature cycle cross-linking resin to full strength |
 | Thermoplastic | Plastic that softens with heat and hardens on cooling, repeatedly |
 | Crazing | Fine surface crack network in plastic from stress plus chemical attack |
+
+<img src="/figures/originals/stop-drilling-fig7-93-str1-11-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+
+*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/stop-drilling-fig4-170-str1-11-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*

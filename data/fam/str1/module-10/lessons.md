@@ -18,6 +18,26 @@ Inspection is hands-on: sight along the piece for grain run-out, flex and listen
 
 **Key terms:** *Sitka spruce* — the reference aircraft wood species, against which substitutes and their strength reductions are measured. *Grain slope* — the angle at which grain runs out of a piece, limited by ratio in the references; excessive slope rejects the piece. *Moisture content* — the water in wood as a percentage of its dry weight, which must lie in the accepted range for aircraft work. *Decay* — rot in wood; any decay rejects the piece outright, with no repair permitted.
 
+<img 
+
+<img src="/figures/originals/tiedown-knots-fig1-10-str1-10-1.jpg" alt="Knots commonly used for aircraft tie-down" width="720" loading="lazy" decoding="async">
+
+*Figure — Knots commonly used for aircraft tie-down — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/hiding-rib-fig3-29-str1-10-1.jpg" alt="Hiding rib lacing knots below the fabric surface results in a smooth surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Hiding rib lacing knots below the fabric surface results in a smooth surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-29 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/scarf-slope-fig6-18-str1-10-1.jpg" alt="Relationship of scarf slope to grain slope" width="720" loading="lazy" decoding="async">
+
+*Figure — Relationship of scarf slope to grain slope — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-18 (U.S. Government work, public domain).*
+src="/figures/originals/rib-lacing-fig3-28-str1-10-1.jpg" alt="In this example of rib lacing, modified seine knots are used and shown above the fabric surface" width="720" loading="lazy" decoding="async">
+
+*Figure — In this example of rib lacing, modified seine knots are used and shown above the fabric surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-28 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.2 — Wood Repair: Scarf Joints, Splices and Plywood
@@ -34,6 +54,31 @@ Glue is the structure. Aircraft wood work uses **approved adhesives** — histor
 
 **Key terms:** *Scarf joint* — a joint of two long, matching shallow tapers glued face to face, transferring load gradually through a long glue line. *Spar splice* — a repair joining a new spar section between scarfed ends, reinforced with glued plywood plates as the data specifies. *Approved adhesive* — a glue system accepted by the references for aircraft wood, used exactly to its maker's instructions. *Aircraft plywood* — specification plywood of thin crossed-grain veneers, used for webs, ribs and stressed skin.
 
+<img 
+
+<img src="/figures/originals/making-scarf-fig6-25-str1-10-2.jpg" alt="Making a scarf joint" width="720" loading="lazy" decoding="async">
+
+*Figure — Making a scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-25 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/beveled-scarf-fig6-24-str1-10-2.jpg" alt="Beveled scarf joint" width="720" loading="lazy" decoding="async">
+
+*Figure — Beveled scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-24 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/splice-repair-fig6-22-str1-10-2.jpg" alt="Typical splice repair of solid rectangular spar" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical splice repair of solid rectangular spar — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/splice-repair-fig6-21-str1-10-2.jpg" alt="Typical splice repair of solid rectangular spar" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical splice repair of solid rectangular spar — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-21 (U.S. Government work, public domain).*
+src="/figures/originals/typical-scarf-fig3-7-str1-10-2.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.3 — Fabric Covering: Materials and the Covering Process
@@ -49,6 +94,55 @@ Coatings follow, and they are the subject of the next lesson; but the covering l
 **On the ramp:** before any coating touches new fabric, walk the whole surface with a palm and a lamp at a low angle. Missed lacing, a sharp screw tip, a forgotten tool inside a bay — the palm finds what the eye forgives, and after coating, nobody finds anything cheaply.
 
 **Key terms:** *Polyester fabric* — the modern covering fabric, heat-shrunk and finished with its own approved coating systems. *Rib lacing* — cord attachment of fabric through the structure at each rib, with specified knots and spacing. *Surface tape* — pinked tape finished into the coating over ribs, seams and edges to protect and fair them. *Covering system* — fabric, tapes, attachments and coatings approved and used together as one system.
+
+<img 
+
+<img src="/figures/originals/rib-lacing-fig3-27-str1-10-3.jpg" alt="A starter knot for rib lacing can be a square knot with a half hitch on each side" width="720" loading="lazy" decoding="async">
+
+*Figure — A starter knot for rib lacing can be a square knot with a half hitch on each side — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-27 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/hiding-rib-fig3-29-str1-10-3.jpg" alt="Hiding rib lacing knots below the fabric surface results in a smooth surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Hiding rib lacing knots below the fabric surface results in a smooth surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-29 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/rib-lacing-fig3-28-str1-10-3.jpg" alt="In this example of rib lacing, modified seine knots are used and shown above the fabric surface" width="720" loading="lazy" decoding="async">
+
+*Figure — In this example of rib lacing, modified seine knots are used and shown above the fabric surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-28 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/splice-knot-fig3-30-str1-10-3.jpg" alt="The splice knot can be used to join two pieces of rib lacing cord" width="720" loading="lazy" decoding="async">
+
+*Figure — The splice knot can be used to join two pieces of rib lacing cord — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-30 (U.S. Government work, public domain).*
+src="/figures/originals/covering-systems-fig3-9-str1-10-3.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
+
+*Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/rib-lacing-fig3-26-str1-10-3.jpg" alt="A rib lacing spacing chart. Unless manufacturer data specifies otherwise, use the spacing indicated" width="720" loading="lazy" decoding="async">
+
+*Figure — A rib lacing spacing chart. Unless manufacturer data specifies otherwise, use the spacing indicated — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-26 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/seine-knot-fig2-9c-str1-10-3.jpg" alt="Alternate sequence to tie a modified seine knot for rib lacing" width="720" loading="lazy" decoding="async">
+
+*Figure — Alternate sequence to tie a modified seine knot for rib lacing — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 2-9c (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/seine-knot-fig2-9b-str1-10-3.jpg" alt="Alternate sequence to tie a modified seine knot for rib lacing" width="720" loading="lazy" decoding="async">
+
+*Figure — Alternate sequence to tie a modified seine knot for rib lacing — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 2-9b (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/seine-knot-fig2-9a-str1-10-3.jpg" alt="Alternate sequence to tie a modified seine knot for rib lacing" width="720" loading="lazy" decoding="async">
+
+*Figure — Alternate sequence to tie a modified seine knot for rib lacing — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 2-9a (U.S. Government work, public domain).*
+rc="/figures/originals/modified-seine-fig2-4-str1-10-3.jpg" alt="Standard external modified seine knot used for single and double rib lacing" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard external modified seine knot used for single and double rib lacing — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 2-4 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -88,3 +182,19 @@ The module closes where all structures work closes: inspection, protection and r
 | Fabric tester | Instrument measuring fabric strength against a specified minimum |
 | Fabric patch | Same-fabric repair with specified margins, attachment and finish |
 | Covering system | Fabric, tapes, attachments and coatings approved and used together |
+
+<img src="/figures/originals/strength-testers-fig3-11-str1-10-4.jpg" alt="Seyboth and Maule fabric strength testers" width="720" loading="lazy" decoding="async">
+
+*Figure — Seyboth and Maule fabric strength testers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-11 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/repair-of-fig2-13-str1-10-4.jpg" alt="Repair of tears in fabric" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of tears in fabric — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 2-13 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/hiding-rib-fig3-29-str1-10-4.jpg" alt="Hiding rib lacing knots below the fabric surface results in a smooth surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Hiding rib lacing knots below the fabric surface results in a smooth surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-29 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/rib-lacing-fig3-28-str1-10-4.jpg" alt="In this example of rib lacing, modified seine knots are used and shown above the fabric surface" width="720" loading="lazy" decoding="async">
+
+*Figure — In this example of rib lacing, modified seine knots are used and shown above the fabric surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-28 (U.S. Government work, public domain).*

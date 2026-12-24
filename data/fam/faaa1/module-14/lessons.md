@@ -11,6 +11,11 @@ Finally, **Autorotation**: the flight condition in which the rotor is driven by 
 **On the ramp:** the advancing blade flies faster than the aircraft, the retreating blade slower: everything in rotor design answers that one asymmetry.
 **Key terms:** *Dissymmetry of lift* — the difference in lift between the advancing and retreating halves of the rotor disc in forward flight, corrected by blade flapping and feathering. *Retreating blade stall* — the stall of the retreating blade at high forward speed, when its low airspeed demands an angle of attack beyond the stall. *Autorotation* — the flight condition in which the rotor is driven by the airflow upward through the disc, allowing a controlled descent without engine power. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/dissymmetry-of-fig5-94-faaa1-14-1.jpg" alt="Dissymmetry of lift for rotor blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Dissymmetry of lift for rotor blades — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-94 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.2 — Rotor Systems and Vibration
@@ -21,6 +26,16 @@ Finally, **Ground resonance**: a destructive oscillation that can occur on the g
 **On the ramp:** track and balance are measurements, not opinions: the strobe and the accelerometer tell you what the seat of the pants argues about.
 **Key terms:** *Fully articulated rotor* — a rotor system in which each blade flaps, leads and lags, and feathers on its own hinges or bearings. *Blade tracking* — the adjustment that brings all blade tips into the same plane of rotation, verified in flight or by approved ground methods. *Ground resonance* — a destructive oscillation that can occur on the ground when rotor lead-lag motion couples with the aircraft on its gear. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/fully-articulated-fig4-8-faaa1-14-2.jpg" alt="Fully articulated rotor blade with flapping hinge" width="720" loading="lazy" decoding="async">
+
+*Figure — Fully articulated rotor blade with flapping hinge — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-8 (U.S. Government work, public domain).*
+src="/figures/originals/propeller-blade-fig7-34-faaa1-14-2.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.3 — Transmissions and Drive Systems
@@ -30,6 +45,16 @@ Next, **Freewheeling unit**: the one-way clutch that lets the rotor drive train 
 Finally, **Chip detector**: a magnetic plug or electric sensor in a gearbox or engine oil system that collects or signals metallic debris from internal wear. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a chip detector is a gearbox writing its diary: read it at every inspection and trend what it says.
 **Key terms:** *Main gearbox* — the transmission that reduces engine speed to rotor speed and drives the main and tail rotors and the accessories. *Freewheeling unit* — the one-way clutch that lets the rotor drive train turn free of the engine in autorotation. *Chip detector* — a magnetic plug or electric sensor in a gearbox or engine oil system that collects or signals metallic debris from internal wear. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img 
+
+<img src="/figures/originals/chip-detector-fig6-44-faaa1-14-3.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+src="/figures/originals/freewheeling-unit-fig4-12-faaa1-14-3.jpg" alt="Freewheeling unit in normal drive position and freewheeling position…" width="720" loading="lazy" decoding="async">
+
+*Figure — Freewheeling unit in normal drive position and freewheeling position… — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-12 (U.S. Government work, public domain).*
+
 
 ---
 

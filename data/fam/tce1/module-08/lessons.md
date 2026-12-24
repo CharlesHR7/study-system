@@ -21,6 +21,11 @@ Finally, **Audio integrating system**: the system that routes and mixes communic
 **On the ramp:** HF that works at noon and fails at midnight is behaving like HF — propagation is part of the system, and the logbook entry should say what the ionosphere was doing.
 **Key terms:** *Line of sight* — the propagation limit of VHF and higher frequencies, which travel essentially straight and are blocked by the earth's curvature and terrain. *Selcal* — the selective calling system that monitors HF and VHF frequencies and alerts the crew only when their assigned code is received. *Audio integrating system* — the system that routes and mixes communication and navigation audio to the crew's headsets and speakers under panel control. *Avionics III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/sight-line-fig4-131-tce1-8-2.jpg" alt="Sight line" width="720" loading="lazy" decoding="async">
+
+*Figure — Sight line — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-131 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.3 — Interphone, Passenger Address and the Audio Aircraft

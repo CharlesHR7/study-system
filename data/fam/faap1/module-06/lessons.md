@@ -36,6 +36,30 @@ Finally, **Spark plug**: the component that delivers the ignition spark across i
 
 *Figure — Timing marks at the number-one firing position: the red chamfered tooth in the timing window — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-50 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/hot-cold-fig4-41-faap1-6-2.jpg" alt="Hot and cold spark plugs" width="720" loading="lazy" decoding="async">
+
+*Figure — Hot and cold spark plugs — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-41 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/spark-plug-fig4-60-faap1-6-2.jpg" alt="Proper spark plug removal technique" width="720" loading="lazy" decoding="async">
+
+*Figure — Proper spark plug removal technique — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-60 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/spark-plug-fig4-57-faap1-6-2.jpg" alt="Spark plug gap erosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Spark plug gap erosion — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-57 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/spark-plug-fig4-42-faap1-6-2.jpg" alt="Spark plug reach" width="720" loading="lazy" decoding="async">
+
+*Figure — Spark plug reach — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-42 (U.S. Government work, public domain).*
+rc="/figures/originals/spark-plug-fig4-39-faap1-6-2.jpg" alt="Spark plug cutaway" width="720" loading="lazy" decoding="async">
+
+*Figure — Spark plug cutaway — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-39 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -57,6 +81,35 @@ Finally, **Starter duty cycle**: the manufacturer's limit on cranking time and r
 **On the ramp:** crank in the published bursts and rest in between: a starter cooked by impatience fails on the ramp, in front of the passengers, every time.
 **Key terms:** *Electric starter* — a motor, engaged with the engine's starter gear, that cranks a reciprocating engine or drives a turbine engine to starting speed. *Air turbine starter* — a pneumatic starter that uses compressed air on a small turbine to crank a turbine engine to light-off speed. *Starter duty cycle* — the manufacturer's limit on cranking time and required cooling intervals, protecting the starter from overheating. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/air-turbine-fig5-20-faap1-6-4.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/air-turbine-fig5-21-faap1-6-4.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/air-turbine-fig5-22-faap1-6-4.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-22 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/direct-cranking-fig5-4-faap1-6-4.jpg" alt="Typical starting circuit using a direct cranking electric starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical starting circuit using a direct cranking electric starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-4 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/inertia-starter-fig5-1-faap1-6-4.jpg" alt="Combination hand and electric inertia starter" width="720" loading="lazy" decoding="async">
+
+*Figure — Combination hand and electric inertia starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-1 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/electric-inertia-fig5-2-faap1-6-4.jpg" alt="Electric inertia starting circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Electric inertia starting circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-2 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/engine-starting-fig5-5-faap1-6-4.jpg" alt="Engine starting schematic for a light twin-engine aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine starting schematic for a light twin-engine aircraft — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-5 (U.S. Government work, public domain).*
+
 
 ---
 

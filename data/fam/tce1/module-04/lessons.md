@@ -11,6 +11,11 @@ Finally, **Chafing**: wear of insulation or structure by rubbing contact, preven
 **On the ramp:** run your hand — gloved, power off — along a loom you are inspecting: fingers find chafing and broken strands that eyes walk past.
 **Key terms:** *Wire identification* — the marking system printed along aircraft wire that identifies its circuit, gauge and specification. *Wire gauge* — the sizing system for conductors — a larger gauge number means a smaller conductor and a lower current capacity. *Chafing* — wear of insulation or structure by rubbing contact, prevented by separation, clamping and protection at every pass-through. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/identification-wire-fig11-25-tce1-4-1.jpg" alt="Identification of wire bundles and harnesses" width="720" loading="lazy" decoding="async">
+
+*Figure — Identification of wire bundles and harnesses — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 11-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.2 — Terminations, Bonding and the Return Path
@@ -20,6 +25,16 @@ Next, **Bonding**: the electrical connection of metallic parts to give a low-res
 Finally, **Shielding**: a conductive screen around a conductor or unit that intercepts interference and carries it away from the signal it protects. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** when a fault comes and goes with vibration, suspect the termination before the unit — wiggle with the system live and monitored, under the manual's procedure.
 **Key terms:** *Crimped termination* — a terminal joined to a conductor by controlled compression, giving a gas-tight, low-resistance connection when the correct tool and die are used. *Bonding* — the electrical connection of metallic parts to give a low-resistance path for current, static discharge and lightning energy. *Shielding* — a conductive screen around a conductor or unit that intercepts interference and carries it away from the signal it protects. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
+
+<img 
+
+<img src="/figures/originals/bolt-nut-fig9-146-tce1-4-2.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+src="/figures/originals/bonding-jumpers-fig9-145-tce1-4-2.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
 
 ---
 

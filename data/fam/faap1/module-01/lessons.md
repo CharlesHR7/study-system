@@ -20,6 +20,49 @@ Finally, **Radial engine**: an engine with cylinders arranged in a circle around
 
 *Figure — Connecting-rod assemblies: plain rod, fork-and-blade, solid-type and split-type master rods — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-11 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/exhaust-collector-fig3-40-faap1-1-1.jpg" alt="Elements of an exhaust collector ring installed on a radial engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Elements of an exhaust collector ring installed on a radial engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-40 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/valve-mechanism-fig1-25-faap1-1-1.jpg" alt="Valve-operating mechanism (opposed engine)" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve-operating mechanism (opposed engine) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-25 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/valve-mechanism-fig1-24-faap1-1-1.jpg" alt="Valve-operating mechanism (radial engine)" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve-operating mechanism (radial engine) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-24 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/basic-parts-fig1-4-faap1-1-1.jpg" alt="Basic parts of a reciprocating engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic parts of a reciprocating engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-4 (U.S. Government work, public domain).*
+rc="/figures/originals/crankshaft-single-fig1-8-faap1-1-1.jpg" alt="A single-throw radial engine crankshaft" width="720" loading="lazy" decoding="async">
+
+*Figure — A single-throw radial engine crankshaft — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-8 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/cam-drive-fig1-28-faap1-1-1.jpg" alt="Cam drive mechanism opposed-type aircraft engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Cam drive mechanism opposed-type aircraft engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-28 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pneumatic-deicing-fig15-18-faap1-1-1.jpg" alt="Pneumatic deicing system for a twin engine GA aircraft with reciprocating engines" width="720" loading="lazy" decoding="async">
+
+*Figure — Pneumatic deicing system for a twin engine GA aircraft with reciprocating engines — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/filter-assembly-fig14-60-faap1-1-1.jpg" alt="A filter assembly on a light twin reciprocating-engine aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — A filter assembly on a light twin reciprocating-engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-60 (U.S. Government work, public domain).*
+rc="/figures/originals/pulsating-electric-fig14-52-faap1-1-1.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -35,6 +78,14 @@ Finally, **Valve overlap**: the period near top center when both the intake and 
 <img src="/figures/originals/valvulas-fig1-20-faap1-1-2.jpg" alt="Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber" width="720" loading="lazy" decoding="async">
 
 *Figure — Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-20 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/four-stroke-fig1-36-faap1-1-2.jpg" alt="Four-stroke cycle" width="720" loading="lazy" decoding="async">
+
+*Figure — Four-stroke cycle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-36 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/valve-timing-fig1-37-faap1-1-2.jpg" alt="Valve timing chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve timing chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-37 (U.S. Government work, public domain).*
 
 
 ---
@@ -72,6 +123,14 @@ Finally, **Engine overhaul**: the complete disassembly, inspection, repair and r
 <img src="/figures/originals/pistao-fig1-14-faap1-1-4.jpg" alt="The piston assembly: pin and plug, ring types, head and pin boss, and the design classifications" width="720" loading="lazy" decoding="async">
 
 *Figure — The piston assembly: pin and plug, ring types, head and pin boss, and the design classifications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-14 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/cylinder-head-fig1-18-faap1-1-4.jpg" alt="The aluminum head and steel barrel of a cylinder" width="720" loading="lazy" decoding="async">
+
+*Figure — The aluminum head and steel barrel of a cylinder — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-18 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/piston-rings-fig1-15-faap1-1-4.jpg" alt="Machined rings around a piston" width="720" loading="lazy" decoding="async">
+
+*Figure — Machined rings around a piston — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-15 (U.S. Government work, public domain).*
 
 
 ---

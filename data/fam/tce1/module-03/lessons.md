@@ -31,6 +31,15 @@ Finally, **Data word**: a group of bits treated as a unit of information, whose 
 **On the ramp:** write the binary out in full when a conversion looks wrong: nine times in ten the error is a dropped bit, visible the moment the word is whole.
 **Key terms:** *Binary* — the base-2 number system of digital systems, in which each digit (bit) is 0 or 1. *Logic gate* — a circuit that performs a basic logical operation — AND, OR, NOT and their combinations — on one or more binary inputs. *Data word* — a group of bits treated as a unit of information, whose length and format the system's data standard defines. *Standard Practices III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/and-gate-fig12-255-tce1-3-3.jpg" alt="AND gate logic symbol" width="720" loading="lazy" decoding="async">
+
+*Figure — AND gate logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-255 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/standard-logic-fig12-253-tce1-3-3.jpg" alt="Standard logic symbol" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-253 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.4 — Integrated Circuits, Displays and the Solid-State Cockpit

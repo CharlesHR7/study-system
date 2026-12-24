@@ -11,6 +11,15 @@ Finally, **Trend monitoring**: the recording and comparison of engine parameters
 **On the ramp:** a turbine engine is a balance of heat, speed and clearance measured in thousandths — trend the numbers and the engine will warn you politely, once.
 **Key terms:** *Compressor and turbine* — the rotating machinery that raises air pressure and extracts work from the gas stream to drive it. *Turbofan and turboprop* — the arrangements that move most air with a fan or a propeller for efficiency at their design speeds. *Trend monitoring* — the recording and comparison of engine parameters over time to detect deterioration before it becomes failure. *Powerplant II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/dual-rotor-fig1-71-tcm1-13-1.jpg" alt="Dual-rotor turbine for split-spool compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — Dual-rotor turbine for split-spool compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-71 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/single-stage-fig1-69-tcm1-13-1.jpg" alt="Single-stage rotor turbine" width="720" loading="lazy" decoding="async">
+
+*Figure — Single-stage rotor turbine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-69 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.2 — Turbine Fuel, Lubrication, Induction and Exhaust
@@ -21,6 +30,21 @@ Finally, **Thrust reverser**: the system that redirects exhaust or fan flow to h
 **On the ramp:** in turbine work the oil system is a messenger: what the chip detector catches today is the bearing that would have spoken louder next month.
 **Key terms:** *Fuel control unit* — the device that meters turbine fuel to the schedule the engine's speed, temperature and altitude demand. *Chip detector* — the magnetic plug or sensor that catches ferrous debris in the oil as an early warning of internal failure. *Thrust reverser* — the system that redirects exhaust or fan flow to help decelerate the aircraft after landing. *Powerplant II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img 
+
+<img src="/figures/originals/chip-detector-fig6-44-tcm1-13-2.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/thrust-reverser-fig3-49-tcm1-13-2.jpg" alt="Components of a thrust reverser system" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of a thrust reverser system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-49 (U.S. Government work, public domain).*
+src="/figures/originals/fuel-control-fig2-49-tcm1-13-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.3 — Fire Protection, Indicating and Water Injection
@@ -30,6 +54,16 @@ Next, **Vibration monitoring**: the measurement of engine vibration level as a h
 Finally, **Water injection**: the injection of water or water-methanol into the engine to cool the charge and increase mass flow and power. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** believe the indicating system after you have proved it: a sensor lying about temperature is worse than no sensor at all.
 **Key terms:** *Engine indicating* — the torque, speed, temperature, pressure and vibration measurements by which the engine's state is known. *Vibration monitoring* — the measurement of engine vibration level as a health indicator and a maintenance trigger. *Water injection* — the injection of water or water-methanol into the engine to cool the charge and increase mass flow and power. *Powerplant II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
+
+<img 
+
+<img src="/figures/originals/eicas-schematic-fig4-29-tcm1-13-3.jpg" alt="Schematic of an engine indicating and crew alerting system (EICAS)" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic of an engine indicating and crew alerting system (EICAS) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-29 (U.S. Government work, public domain).*
+src="/figures/originals/air-fuel-fig10-46-tcm1-13-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
+
+*Figure — Air-fuel curve for a water-injection engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -46,6 +80,18 @@ Finally, **Propeller inspection**: the examination for nicks, cracks, erosion, t
 <img src="/figures/originals/governador-fig7-16-tcm1-13-4.jpg" alt="The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it" width="720" loading="lazy" decoding="async">
 
 *Figure — The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/constant-speed-fig7-25-tcm1-13-4.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/constant-speed-fig7-24-tcm1-13-4.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/feathering-installation-fig7-57-tcm1-13-4.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
 
 
 ---

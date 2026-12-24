@@ -11,6 +11,11 @@ Finally, **Flight director**: the system computing and displaying steering comma
 **On the ramp:** an autopilot that hunts is a loop telling you about its gains, its sensors or its backlash: watch the whole loop work before replacing any part of it.
 **Key terms:** *Closed loop* — a control arrangement in which the result is sensed and fed back to correct the command, continuously reducing error. *Servo* — the actuator that converts autopilot commands into control-surface or throttle movement, with force and rate limiting for safety. *Flight director* — the system computing and displaying steering commands for the pilot to follow manually — the autopilot's brain shown without its hands. *Avionics V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-tce1-10-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 10.2 — Autoflight Safety: Engagement, Trim and Failure Behaviour
@@ -41,6 +46,11 @@ Finally, **TCAS**: the traffic alert and collision avoidance system that interro
 **On the ramp:** a nuisance warning is still a system output: silence it by procedure, then fix its cause — an alert the crew learns to ignore is a guard who has stopped guarding.
 **Key terms:** *Alerting philosophy* — the designed hierarchy of warnings, cautions and advisories, matched in colour, sound and persistence to the urgency of crew action. *GPWS and TAWS* — ground proximity warning systems that alert the crew to dangerous terrain closure, using radio altitude and — in enhanced systems — terrain databases and position. *TCAS* — the traffic alert and collision avoidance system that interrogates transponders, displays traffic and issues coordinated resolution advisories to climb or descend. *Avionics V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Avionics (AV)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/tcas-advisory-fig11-131-tce1-10-4.jpg" alt="Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity…" width="720" loading="lazy" decoding="async">
+
+*Figure — Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-131 (U.S. Government work, public domain).*
+
 
 ---
 

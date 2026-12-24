@@ -11,6 +11,11 @@ Finally, **Bonding**: the electrical connection of metallic parts to provide a l
 **On the ramp:** an antenna is structure and radio at once: its mount carries flight loads and its bonding carries the signal's return path.
 **Key terms:** *Antenna* — the structure that radiates and receives radio energy, matched to its system by type, frequency and position on the airframe. *Coaxial cable* — a transmission line of a central conductor within a shield, carrying radio-frequency energy between radio and antenna with controlled impedance. *Bonding* — the electrical connection of metallic parts to provide a low-resistance path, preventing static buildup and giving radio systems their ground plane. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/coaxial-cable-fig11-94-faaa1-9-1.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+
+*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.2 — Radio Communication Systems
@@ -30,6 +35,11 @@ Next, **Instrument Landing System (ILS)**: a precision approach system whose loc
 Finally, **GPS**: the Global Positioning System: satellite-based navigation giving the aircraft's position, ground speed and track from satellite signals. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** each navigation system fails differently: know what a flag, a drift and a lost satellite each mean before you condemn a receiver.
 **Key terms:** *VOR* — the very high frequency omnidirectional range: a ground station system from which the aircraft determines its bearing to or from the station. *Instrument Landing System (ILS)* — a precision approach system whose localizer gives lateral guidance and whose glide slope gives vertical guidance to a runway. *GPS* — the Global Positioning System: satellite-based navigation giving the aircraft's position, ground speed and track from satellite signals. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img src="/figures/originals/ils-components-fig11-110-faaa1-9-3.jpg" alt="Components of an instrument landing system (ILS)" width="720" loading="lazy" decoding="async">
+
+*Figure — Components of an instrument landing system (ILS) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-110 (U.S. Government work, public domain).*
+
 
 ---
 

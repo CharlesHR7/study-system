@@ -45,6 +45,31 @@ Two structural ideas govern control-surface repair, and both are unforgiving. Th
 
 **Key terms:** *Flight control system* — the chain of cables, rods, bellcranks, hinges and surfaces that moves the aircraft's control surfaces. *Bellcrank* — a lever that changes the direction of a control run, carrying control loads between its arms. *Rigging* — setting a control system to the data: neutral positions, travel to the stops, and cable tensions, verified by measurement. *Mass balance* — the distribution of a control surface's weight about its hinge line, set by design and checked after repair, that protects the surface against flutter.
 
+<img 
+
+<img src="/figures/originals/cable-rigging-fig2-89-str1-13-2.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/transferring-control-fig1-55-str1-13-2.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/servo-tab-fig1-72-str1-13-2.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
+
+*Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/transport-flight-fig1-56-str1-13-2.jpg" alt="Typical flight control surfaces on a transport category aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical flight control surfaces on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-56 (U.S. Government work, public domain).*
+src="/figures/originals/flight-control-fig1-49-str1-13-2.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.3 — Electrical Wiring Through Structure: Bonding, Support and Protection
@@ -60,6 +85,21 @@ Separation and support complete the picture. Wiring is kept clear of control cab
 **On the ramp:** before you close any bay your repair opened, run the wiring check by hand and eye: every grommet in place, every clamp snug and cushioned, no bundle resting on an edge, every bonding strap you disturbed reconnected to clean metal. The structures signature certifies the bay — wiring included.
 
 **Key terms:** *Harness* — a bundle of insulated wires routed and supported as one run through the airframe. *Grommet* — a protective fitting lining a hole through structure so its edge can never chafe the wires passing through it. *Bonding* — electrically joining components and structure with straps and jumpers so no dangerous potential difference can build between them. *EWIS* — electrical wiring interconnection system: the wiring, terminations, supports and protection treated as one system with its own inspection discipline.
+
+<img 
+
+<img src="/figures/originals/bolt-nut-fig9-146-str1-13-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/slack-between-fig9-130-str1-13-3.jpg" alt="Slack between supports of a cable harness" width="720" loading="lazy" decoding="async">
+
+*Figure — Slack between supports of a cable harness — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-130 (U.S. Government work, public domain).*
+src="/figures/originals/bonding-jumpers-fig9-145-str1-13-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -78,6 +118,15 @@ The two disciplines meet in practice: a sealed joint is laid out so sealant can 
 **Key terms:** *Sealant* — a compound that closes gaps in structure — faying surfaces, fastener holes, tank boundaries — against leakage, pressure and corrosion. *Working life* — the period after mixing during which a sealant can still be applied and will perform as specified. *Edge distance* — the distance from a rivet-hole centre to the sheet edge; too little invites tear-out. *Pitch* — the spacing between rivets in a row, set by the data to share load without weakening the sheet. *Staggering* — offsetting parallel rivet rows so no single cross-section carries every hole.
 
 **Licence bridge:** this module serves the Standard Practices subjects of the Transport Canada AME examinations for the **S** rating, as set out in **TP 14038**, the *Study and Reference Guide — Aircraft Maintenance Engineer Technical Examinations* — control cables and their fittings, flight control systems, aircraft electrical wiring, sealants and rivet layout among them, topics the earlier modules of this course left at the edges and this module now treats in full. The written examinations are Transport Canada's, and the pass mark is **70 percent**. Hold the honest division clearly: this course covers the whole subject for understanding, while the examination tests the programme TP 14038 defines for the S rating. In real work, neither governs a repair — approved data does: the structural repair manual, the aircraft's maintenance manual and rigging data, and the CARs and Standard 571 framework under which the work is recorded and released.
+
+<img src="/figures/originals/rivet-layout-fig4-81-str1-13-4.jpg" alt="Rivet layout" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet layout — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-81 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/single-lap-fig4-5-str1-13-4.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
+
 
 ---
 

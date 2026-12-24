@@ -20,6 +20,35 @@ Materials, forming and layout are one continuous judgement: what is this metal, 
 
 **Key terms:** *Alloy* — a metal composed of a base metal and other elements added for strength or other properties; identified by a series number in aluminium. *Temper* — the heat treatment and work-hardening condition of a metal, stated in its designation, fixing strength and formability. *Clad sheet* — sheet with a strong alloy core and a thin pure-aluminium surface layer for corrosion protection. *Layout* — the transfer of a part's dimensions, bend lines and hole locations onto flat sheet before cutting and forming.
 
+<img 
+
+<img src="/figures/originals/v-block-fig4-149-str1-8-1.jpg" alt="V-block forming" width="720" loading="lazy" decoding="async">
+
+*Figure — V-block forming — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-149 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/hammer-mallet-fig4-55-str1-8-1.jpg" alt="Hammer and mallet forming" width="720" loading="lazy" decoding="async">
+
+*Figure — Hammer and mallet forming — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/shrink-forming-fig4-118-str1-8-1.jpg" alt="Shrink forming metal" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrink forming metal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-118 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stretch-forming-fig4-117-str1-8-1.jpg" alt="Stretch forming metal" width="720" loading="lazy" decoding="async">
+
+*Figure — Stretch forming metal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-117 (U.S. Government work, public domain).*
+src="/figures/originals/valve-spring-fig1-22-str1-8-1.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
+
+*Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/joggle-blocks-fig4-163-str1-8-1.jpg" alt="Forming joggle using joggle blocks" width="720" loading="lazy" decoding="async">
+
+*Figure — Forming joggle using joggle blocks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-163 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Bending: Bend Allowance, Setback and Radius
@@ -37,6 +66,31 @@ The discipline that binds the lesson is minimum radius. Every alloy and temper h
 **On the ramp:** prove the pattern before you commit the part: calculate the flat length, mark the tangent and sight lines, and form a test piece from scrap of the same alloy, temper and gauge. Two minutes of scrap is the cheapest inspection a bend will ever get.
 
 **Key terms:** *Neutral axis* — the layer within a bend that neither stretches nor compresses; bend allowance is measured along it. *Setback* — the distance from the mold point to the bend tangent line, used to locate bends in the flat pattern. *Bend allowance* — the length of material consumed by the bend itself, measured along the neutral axis. *Minimum bend radius* — the smallest inside radius to which a material of given alloy, temper and thickness may be bent without cracking.
+
+<img 
+
+<img src="/figures/originals/neutral-axis-fig4-126-str1-8-2.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-129-str1-8-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-128-str1-8-2.jpg" alt="Bend allowance" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-127-str1-8-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
+src="/figures/originals/bend-allowance-fig4-120-str1-8-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -61,6 +115,15 @@ Riveting is also planned before it is performed: **edge distance** — the rivet
 **On the ramp:** inspect your own rivets before anyone else does — head dimensions by eye and gauge, sheets closed, no damage around the hole. And drill out your mistakes immediately, while the hole is still the size the rivet left it. A bad rivet replaced costs a rivet; a bad rivet discovered at inspection costs the joint.
 
 **Key terms:** *Solid rivet* — a fastener of a shank and one manufactured head, installed by upsetting the shank end into a shop head. *Shop head* — the head formed during installation on the protruding end of the rivet shank. *Bucking bar* — the shaped steel mass held against the shank to form the shop head under the rivet gun's blows. *Edge distance* — the distance from a rivet's centre to the edge of the sheet, conventionally about two rivet diameters.
+
+<img src="/figures/originals/bucking-bars-fig4-83-str1-8-3.jpg" alt="Bucking bars" width="720" loading="lazy" decoding="async">
+
+*Figure — Bucking bars — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-83 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/single-lap-fig4-5-str1-8-3.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -102,3 +165,15 @@ Every step of that sequence — assess, classify against the SRM, arrest, repair
 | Bucking bar | The shaped steel mass held against a rivet shank to form the shop head under gun blows |
 | Edge distance | The distance from a rivet's centre to the sheet edge, conventionally about two diameters |
 | Doubler | A patch plate riveted over or into damaged structure to restore the load path |
+
+<img src="/figures/originals/stop-drilling-fig7-93-str1-8-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+
+*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/stop-drilling-fig4-170-str1-8-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/stresses-aircraft-fig4-1-str1-8-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
+
+*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*

@@ -11,6 +11,11 @@ Finally, **Cowl flaps**: adjustable doors in the cowling exit that control the v
 **On the ramp:** a torn baffle seal is a cooling leak as real as a coolant hose leak on a liquid-cooled engine — the air simply takes the easy path and the cylinder pays.
 **Key terms:** *Cooling fins* — the thin projections cast or machined on cylinders and heads that multiply the surface area exposed to cooling air. *Baffles* — the shaped plates around an air-cooled engine that direct cooling air through the cylinder fins and prevent it bypassing them. *Cowl flaps* — adjustable doors in the cowling exit that control the volume of cooling air flowing through the engine compartment. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/small-aircraft-fig6-54-faap1-7-1.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — Liquid Cooling
@@ -31,6 +36,16 @@ Finally, **Cooling airflow (turbine)**: the controlled flow of air over and thro
 **On the ramp:** cooling air is invisible structure: a blade with its film holes blocked by debris runs hotter than its neighbor and fails first, silently, at speed.
 **Key terms:** *Blade cooling air* — compressor air routed through passages inside turbine blades and vanes to limit their metal temperature in the hot gas stream. *Thermal barrier coating* — a ceramic coating on hot-section parts that insulates the metal from the gas temperature, extending part life. *Cooling airflow (turbine)* — the controlled flow of air over and through hot-section and accessory parts that keeps their temperatures within limits. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/regulating-cooling-fig6-51-faap1-7-3.jpg" alt="Regulating the cooling airflow" width="720" loading="lazy" decoding="async">
+
+*Figure — Regulating the cooling airflow — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-51 (U.S. Government work, public domain).*
+src="/figures/originals/turbine-blade-fig1-67-faap1-7-3.jpg" alt="Turbine blade with cooling holes" width="720" loading="lazy" decoding="async">
+
+*Figure — Turbine blade with cooling holes — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-67 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.4 — Temperature Indication and Limits
@@ -41,6 +56,11 @@ Finally, **Temperature limit**: the maximum permitted temperature for a componen
 **On the ramp:** one cylinder hotter than its brothers is a diagnosis waiting to be made — cooling, mixture or ignition — and the spread between cylinders is the first chart to read.
 **Key terms:** *Cylinder head temperature (CHT)* — the temperature measured at a cylinder head, indicating the cooling state of an air-cooled engine against its published limit. *Exhaust gas temperature (reciprocating)* — the temperature of the exhaust gas at a probe near a cylinder, used for mixture leaning and cylinder health comparison. *Temperature limit* — the maximum permitted temperature for a component or indication, published in the approved data, beyond which operation must not continue. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/cylinder-head-fig10-39-faap1-7-4.jpg" alt="Cylinder head temperature gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Cylinder head temperature gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-39 (U.S. Government work, public domain).*
+
 
 ---
 

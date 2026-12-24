@@ -11,6 +11,21 @@ Finally, **Revision state**: the recorded amendment level of a document — work
 **On the ramp:** follow one wire across three sheets using its identification alone before you touch the aircraft: if you can travel on paper, you can travel in the airframe.
 **Key terms:** *Wiring diagram* — a drawing showing the electrical connections of a system as installed — wire identities, terminations and connectors. *Schematic diagram* — a drawing showing how a circuit functions, using symbols, without regard to the physical arrangement of parts. *Revision state* — the recorded amendment level of a document — work is done to the current revision, and the revision is checked before the work begins. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img 
+
+<img src="/figures/originals/schematic-diagram-fig9-109-tce1-5-1.jpg" alt="Schematic diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic diagram — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-109 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wiring-diagram-fig4-21-tce1-5-1.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
+src="/figures/originals/schematic-diagram-fig4-19-tce1-5-1.jpg" alt="Schematic diagram of an air conditioning system for a B737 NG" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic diagram of an air conditioning system for a B737 NG — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-19 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Weight, Balance and the Avionics Change
@@ -41,6 +56,15 @@ Finally, **Handover**: the documented transfer of work state between technicians
 **On the ramp:** the connector you leave 'for the next shift' without a log entry is the fault they will troubleshoot as a ghost — write it down.
 **Key terms:** *Dirty Dozen* — the twelve common human-factor preconditions to maintenance error identified in the Gordon Dupont programme, taught across Canadian maintenance. *SHEL model* — the model relating Software, Hardware, Environment and Liveware — the person at the centre — whose mismatches are where errors grow. *Handover* — the documented transfer of work state between technicians or shifts, recording what is done, what is open and what is disconnected or unsafe. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Standard Practices (SPE)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/shel-model-fig14-16-tce1-5-4.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
+
+*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/dirty-dozen-fig14-18-tce1-5-4.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
 
 ---
 

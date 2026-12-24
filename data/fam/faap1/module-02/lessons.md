@@ -21,6 +21,16 @@ Finally, **Compressor stall**: a breakdown of the smooth airflow through the com
 **On the ramp:** a stalled compressor announces itself — bangs, vibration, rising temperature: the airflow has let go of the blades, and the cure begins with the controls, not the wrench.
 **Key terms:** *Axial compressor* — a compressor in which air flows parallel to the axis through alternating rows of rotating blades and stationary vanes. *Centrifugal compressor* — a compressor in which an impeller slings air outward by centrifugal action into a diffuser that converts velocity to pressure. *Compressor stall* — a breakdown of the smooth airflow through the compressor in which blades exceed their angle of attack and pressure rise collapses. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/centrifugal-compressor-fig1-46-faap1-2-2.jpg" alt="(A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — (A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-46 (U.S. Government work, public domain).*
+src="/figures/originals/axial-compressor-fig1-48-faap1-2-2.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotor and stator elements of a typical axial-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-48 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.3 — Combustion and Turbines
@@ -30,6 +40,50 @@ Next, **Turbine**: a bladed wheel driven by the exhaust gas stream that extracts
 Finally, **Creep**: the slow permanent stretching of turbine blades under sustained load at high temperature. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** respect the hot section: metal that lives near its melting point survives on cooling air and coatings — blocked cooling holes are a failure already scheduled.
 **Key terms:** *Combustion chamber* — the section where fuel is sprayed into compressed air and burned continuously, raising the temperature of the gas flow. *Turbine* — a bladed wheel driven by the exhaust gas stream that extracts energy to drive the compressor and accessories. *Creep* — the slow permanent stretching of turbine blades under sustained load at high temperature. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img 
+
+<img src="/figures/originals/combustion-chamber-fig1-53-faap1-2-3.jpg" alt="Inside view of a combustion chamber liner" width="720" loading="lazy" decoding="async">
+
+*Figure — Inside view of a combustion chamber liner — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-53 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/annular-combustion-fig1-55-faap1-2-3.jpg" alt="Annular combustion chamber liner" width="720" loading="lazy" decoding="async">
+
+*Figure — Annular combustion chamber liner — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/can-type-fig1-52-faap1-2-3.jpg" alt="Can-type combustion chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Can-type combustion chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-52 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/can-annular-fig1-57-faap1-2-3.jpg" alt="Airflow through a can-annular combustion chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Airflow through a can-annular combustion chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-57 (U.S. Government work, public domain).*
+src="/figures/originals/can-annular-fig1-56-faap1-2-3.jpg" alt="Can-annular combustion chamber components and arrangement" width="720" loading="lazy" decoding="async">
+
+*Figure — Can-annular combustion chamber components and arrangement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-56 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/shrouded-turbine-fig1-68-faap1-2-3.jpg" alt="Shrouded turbine blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrouded turbine blades — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-68 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/interconnecting-flame-fig1-54-faap1-2-3.jpg" alt="Interconnecting flame tubes for can-type combustion chambers" width="720" loading="lazy" decoding="async">
+
+*Figure — Interconnecting flame tubes for can-type combustion chambers — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-54 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/combustion-chamber-fig1-59-faap1-2-3.jpg" alt="Combustion chamber louvers and holes" width="720" loading="lazy" decoding="async">
+
+*Figure — Combustion chamber louvers and holes — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-59 (U.S. Government work, public domain).*
+rc="/figures/originals/annular-chamber-fig1-58-faap1-2-3.jpg" alt="Annular combustion chamber with ceramic coating" width="720" loading="lazy" decoding="async">
+
+*Figure — Annular combustion chamber with ceramic coating — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-58 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -41,6 +95,11 @@ Finally, **Thrust**: the force produced by accelerating air rearward, the useful
 **On the ramp:** trend is truth: a single EGT reading informs, but a rising EGT margin loss across weeks is the engine asking for attention before it demands it.
 **Key terms:** *Exhaust gas temperature (EGT)* — the temperature of the gas leaving the turbine, used as a primary indication of engine health and operating margin. *N1 and N2* — the rotational speeds of the low-pressure and high-pressure spools, expressed as a percentage of a reference speed. *Thrust* — the force produced by accelerating air rearward, the useful output of a jet engine measured against its operating limits. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/shrouded-turbine-fig1-68-faap1-2-4.jpg" alt="Shrouded turbine blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrouded turbine blades — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-68 (U.S. Government work, public domain).*
+
 
 ---
 

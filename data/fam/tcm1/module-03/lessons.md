@@ -46,6 +46,15 @@ Finally, **Calibration**: the periodic comparison of a measuring instrument agai
 
 *Figure — Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-33 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/torque-wrench-fig5-24-tcm1-3-3.jpg" alt="Deflecting beam torque wrench measures strain by distortion" width="720" loading="lazy" decoding="async">
+
+*Figure — Deflecting beam torque wrench measures strain by distortion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-24 (U.S. Government work, public domain).*
+rc="/figures/originals/torque-wrench-fig7-2-tcm1-3-3.jpg" alt="Torque wrench with various adapters" width="720" loading="lazy" decoding="async">
+
+*Figure — Torque wrench with various adapters — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-2 (U.S. Government work, public domain).*
+
 
 ---
 

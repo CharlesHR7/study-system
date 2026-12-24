@@ -31,6 +31,50 @@ Finally, **Pressure regulator**: a valve that maintains system pressure within l
 **On the ramp:** a relief valve is a promise: it opens at its set pressure and not before — bench-test the promise, do not assume it.
 **Key terms:** *Relief valve* — a valve that opens at a set pressure to return fluid to the reservoir, protecting the system from overpressure. *Selector valve* — a valve that directs pressure to the chosen side of an actuator and connects the other side to return, controlling the direction of motion. *Pressure regulator* — a valve that maintains system pressure within limits by unloading a constant-delivery pump to return when the set pressure is reached. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/selector-valve-fig14-38-faaa1-6-3.jpg" alt="Detents for each position, an indicating handle, and labeling aid the pilot in knowing the position of the fuel valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Detents for each position, an indicating handle, and labeling aid the pilot in knowing the position of the fuel valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-38 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pressure-regulator-fig12-45-faaa1-6-3.jpg" alt="The location of a pressure regulator in a basic hydraulic system. The regulator unloads the constant delivery pump by bypassing fluid to the return line when the predetermined system pressure is reached" width="720" loading="lazy" decoding="async">
+
+*Figure — The location of a pressure regulator in a basic hydraulic system. The regulator unloads the constant delivery pump by bypassing fluid to the return line when the predetermined system pressure is reached — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-45 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/closed-center-fig12-33-faaa1-6-3.jpg" alt="Operation of a closed-center four-way selector valve, which controls an actuator" width="720" loading="lazy" decoding="async">
+
+*Figure — Operation of a closed-center four-way selector valve, which controls an actuator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-33 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pressure-relief-fig12-44-faaa1-6-3.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure relief valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-44 (U.S. Government work, public domain).*
+src="/figures/originals/pressure-relief-fig6-38-faaa1-6-3.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Pressure relief valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-38 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/pressure-carburetor-fig2-24-faaa1-6-3.jpg" alt="Regulator unit" width="720" loading="lazy" decoding="async">
+
+*Figure — Regulator unit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-24 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/poppet-selector-fig14-42-faaa1-6-3.jpg" alt="The internal mechanism of a poppet-type fuel selector valve" width="720" loading="lazy" decoding="async">
+
+*Figure — The internal mechanism of a poppet-type fuel selector valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-42 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-54-faaa1-6-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
+rc="/figures/originals/regulator-outflow-fig16-54-faaa1-6-3.jpg" alt="An all-pneumatic cabin pressure regulator and outflow valve" width="720" loading="lazy" decoding="async">
+
+*Figure — An all-pneumatic cabin pressure regulator and outflow valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-54 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.4 — Pneumatic Systems and Troubleshooting
@@ -41,6 +85,11 @@ Finally, **Internal leakage**: fluid passing a seal or valve inside a component,
 **On the ramp:** troubleshoot on the schematic first: the diagram tells you which half of the system to open before you open any of it.
 **Key terms:** *Pneumatic system* — a system that transmits power by compressed air or gas, used for emergency gear extension, brakes and starting on the types so equipped. *System schematic* — the diagram that shows the components of a system and their connections, the map on which hydraulic and pneumatic faults are isolated. *Internal leakage* — fluid passing a seal or valve inside a component, felt as drift, slow operation or pressure loss without external evidence. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Airframe (AMA)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/cartridge-pneumatic-fig5-15-faaa1-6-4.jpg" alt="Cartridge/pneumatic starter schematic" width="720" loading="lazy" decoding="async">
+
+*Figure — Cartridge/pneumatic starter schematic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-15 (U.S. Government work, public domain).*
+
 
 ---
 

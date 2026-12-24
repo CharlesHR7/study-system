@@ -31,6 +31,11 @@ Finally, **Kirchhoff's laws**: the current law (currents at a junction sum to ze
 **On the ramp:** calculate the expected reading before the meter goes on: a measurement that surprises you is information, a measurement you never predicted is just a number.
 **Key terms:** *Ohm's law* — the relation V = I × R binding voltage, current and resistance in a DC circuit. *Series and parallel* — in series the same current flows through each element and voltages add; in parallel the same voltage appears across each branch and currents add. *Kirchhoff's laws* — the current law (currents at a junction sum to zero) and the voltage law (voltages around a loop sum to zero) that let complex circuits be solved branch by branch. *Standard Practices II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/ohms-law-fig12-40-tce1-2-3.jpg" alt="Ohm's law chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Ohm's law chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-40 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.4 — Transformers, Motors and Circuit Protection
@@ -41,6 +46,15 @@ Finally, **Circuit protection**: fuses and circuit breakers that open a circuit 
 **On the ramp:** a breaker that trips is reporting, not misbehaving: find what it protected the wire from before you reset it a second time.
 **Key terms:** *Transformer* — a device transferring AC energy between coils by mutual inductance, raising or lowering voltage in inverse proportion to current. *Electric motor* — a machine converting electrical energy to mechanical rotation through the interaction of magnetic fields. *Circuit protection* — fuses and circuit breakers that open a circuit on overcurrent, sized to protect the wiring before it overheats. *Standard Practices II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Standard Practices (SPE)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/wired-and-fig9-171-tce1-2-4.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/motor-driven-fig14-44-tce1-2-4.jpg" alt="An electric motor-driven gate valve commonly used in large aircraft fuel systems" width="720" loading="lazy" decoding="async">
+
+*Figure — An electric motor-driven gate valve commonly used in large aircraft fuel systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-44 (U.S. Government work, public domain).*
+
 
 ---
 

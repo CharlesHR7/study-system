@@ -22,6 +22,21 @@ Together the four models form one argument: errors are produced by systems of pe
 
 **Key terms:** *PEAR model* — a human factors model organizing a task into People, Environment, Actions and Resources. *SHEL model* — a model of the fit between the human (Liveware) at the centre and Software, Hardware, Environment and other Liveware around. *Swiss cheese model* — Reason's model in which an event occurs when holes in successive defensive layers align. *MEDA* — the Maintenance Error Decision Aid, an investigation process that identifies contributing factors to a maintenance error rather than assigning blame.
 
+<img 
+
+<img src="/figures/originals/pear-actions-fig14-14-str1-7-1.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
+
+*Figure — Actions they perform — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-14 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pear-resources-fig14-15-str1-7-1.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
+
+*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
+src="/figures/originals/shel-model-fig14-16-str1-7-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
+
+*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 7.2 — The Dirty Dozen in Structural Work
@@ -39,6 +54,11 @@ Read the list again and notice its shape: not one of the twelve is a lack of wre
 **On the ramp:** pick the three members of the Dirty Dozen your own shop is most prone to — every shop has its favourites — and learn to spot them by name, out loud, early. A named precondition can be managed; an unnamed one just gets worked through until it produces its defect.
 
 **Key terms:** *Dirty Dozen* — Gordon Dupont's twelve common human preconditions of maintenance error, developed for Transport Canada. *Complacency* — the loss of vigilance that grows from repetition and experience, causing defects to be overlooked. *Norms* — the unwritten workplace practices, "the way we do it here," which may diverge from approved procedures. *Assertiveness* — the willingness to state a concern or a finding clearly and hold it until it is addressed.
+
+<img src="/figures/originals/dirty-dozen-fig14-18-str1-7-2.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -99,3 +119,7 @@ The structures technician's licence will certify that he knows how structure car
 | Independent inspection | Examination of completed work by a second qualified person with fresh eyes |
 | Just culture | A culture investigating honest error for its factors while holding recklessness accountable |
 | Assertiveness | Stating a concern clearly and holding it until it is addressed |
+
+<img src="/figures/originals/stresses-aircraft-fig4-1-str1-7-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
+
+*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*

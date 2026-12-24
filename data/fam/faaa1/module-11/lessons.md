@@ -11,6 +11,11 @@ Finally, **Voltage regulator**: the device that controls generator or alternator
 **On the ramp:** the battery is the last power aboard: its capacity test is the measure of how long the aircraft stays alive with the generators gone.
 **Key terms:** *Alternator* — a generator that produces alternating current internally and rectifies it to direct current for the aircraft system, driven by the engine. *Aircraft battery* — a rechargeable lead-acid or nickel-cadmium battery that provides starting power and emergency electrical power. *Voltage regulator* — the device that controls generator or alternator output to hold system voltage at its set value as load and speed change. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/nickel-cadmium-fig12-198-faaa1-11-1.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
+
+*Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.2 — Distribution: Bus Bars, Wiring and Bonding
@@ -21,6 +26,11 @@ Finally, **Ground return**: the completion of a circuit through the aircraft str
 **On the ramp:** wire is structure: clamp it, protect it and route it as if it must last the life of the aircraft — it must.
 **Key terms:** *Bus bar* — a common electrical distribution point from which individual circuits are fed and protected. *Wire bundle* — a group of wires routed and supported together, installed with the clamping, bend radius and separation the wiring standards prescribe. *Ground return* — the completion of a circuit through the aircraft structure or a dedicated conductor, on which bonding and system operation depend. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/staggered-splices-fig9-132-faaa1-11-2.jpg" alt="Staggered splices in wire bundle" width="720" loading="lazy" decoding="async">
+
+*Figure — Staggered splices in wire bundle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-132 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.3 — Circuit Protection and Switches
@@ -30,6 +40,45 @@ Next, **Fuse**: a one-time protective device whose element melts to open the cir
 Finally, **Current limiter**: a heavy-duty fuse-like device that protects a major power feeder, opening only on a major fault. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a breaker that trips twice has told you twice: find the fault before the third telling is smoke.
 **Key terms:** *Circuit breaker* — a resettable protective device that opens a circuit on overcurrent and can be reset after the fault is found and corrected. *Fuse* — a one-time protective device whose element melts to open the circuit on overcurrent, replaced only with the same rating. *Current limiter* — a heavy-duty fuse-like device that protects a major power feeder, opening only on a major fault. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img 
+
+<img src="/figures/originals/current-limiter-fig9-61-faaa1-11-3.jpg" alt="Current limiter" width="720" loading="lazy" decoding="async">
+
+*Figure — Current limiter — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-61 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/light-aircraft-fig9-83-faaa1-11-3.jpg" alt="Light aircraft circuit breaker panel" width="720" loading="lazy" decoding="async">
+
+*Figure — Light aircraft circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-83 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/circuit-breaker-fig12-69-faaa1-11-3.jpg" alt="Circuit breaker assembly for aircraft electrical system" width="720" loading="lazy" decoding="async">
+
+*Figure — Circuit breaker assembly for aircraft electrical system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/circuit-breaker-fig9-173-faaa1-11-3.jpg" alt="Circuit breaker panel" width="720" loading="lazy" decoding="async">
+
+*Figure — Circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-173 (U.S. Government work, public domain).*
+src="/figures/originals/schematic-symbol-fig12-68-faaa1-11-3.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic symbol for circuit breaker — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-68 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/schematic-symbol-fig12-67-faaa1-11-3.jpg" alt="Schematic symbol for fuse (A) and current limiter (B)" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic symbol for fuse (A) and current limiter (B) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-67 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/low-tension-fig4-38-faaa1-11-3.jpg" alt="Low-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Low-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-38 (U.S. Government work, public domain).*
+rc="/figures/originals/high-tension-fig4-37-faaa1-11-3.jpg" alt="High-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — High-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-37 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -11,6 +11,21 @@ Finally, **Water separator**: the unit that removes moisture from air-cycle air 
 **On the ramp:** pressurization faults are valve-and-sensor faults before they are structure faults — read the mode logic first: what is selected, what is the outflow valve doing, and which mode should the system be in at this altitude?
 **Key terms:** *Isobaric mode* — the pressurization control mode that holds the cabin at a single selected cabin altitude while the aircraft's altitude changes, until the maximum differential pressure approaches. *Air cycle machine* — the refrigeration unit of an air-cycle system in which bleed air, cooled in two heat exchangers, gives up its greatest temperature drop expanding through the expansion turbine. *Water separator* — the unit that removes moisture from air-cycle air by forcing it through a fiberglass sock, where the water condenses and coalesces, collects and drains away. *Standard Practices VIII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img 
+
+<img src="/figures/originals/air-cycle-fig16-69-tce1-14-1.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-69 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/air-cycle-fig16-63-tce1-14-1.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
+
+*Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain).*
+src="/figures/originals/air-cycle-fig16-67-tce1-14-1.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+
+*Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.2 — Ventilation and Oxygen Systems
@@ -20,6 +35,11 @@ Next, **Chemical oxygen generator**: the sodium chlorate 'candle' that, once ign
 Finally, **Aviator's breathing oxygen**: the low-moisture oxygen grade with which aircraft oxygen cylinders — high-pressure bottles painted green — may be charged; a cylinder below 50 psi is treated as empty and removed from service. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time. The 50 psi floor is not about the last of the gas: a cylinder allowed to fall below it may have breathed in air carrying water vapour, and moisture inside an oxygen bottle means internal corrosion — and ice that can form and clog a narrow passageway in the valve or the system. Only aviator's breathing oxygen, manufactured to a low moisture content, ever goes in.
 **On the ramp:** oxygen is serviced like a contaminant system in reverse — scrupulous cleanliness, the correct grade, and a bottle at 40 psi treated as empty, because what entered it may matter more than what is left.
 **Key terms:** *Gasper air* — cabin ventilation ducted from the cold air manifold to an adjustable overhead nozzle at each passenger station, fed by an inline fan controlled from the flight deck. *Chemical oxygen generator* — the sodium chlorate 'candle' that, once ignited, cannot be extinguished and produces a steady flow of oxygen until it burns out, typically in 10 to 20 minutes. *Aviator's breathing oxygen* — the low-moisture oxygen grade with which aircraft oxygen cylinders — high-pressure bottles painted green — may be charged; a cylinder below 50 psi is treated as empty and removed from service. *Standard Practices VIII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
+
+<img src="/figures/originals/chemical-oxygen-fig16-7-tce1-14-2.jpg" alt="A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator" width="720" loading="lazy" decoding="async">
+
+*Figure — A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-7 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -31,6 +51,11 @@ Finally, **Follow-up mechanism**: the linkage in a nose wheel steering system th
 **On the ramp:** gear indication is a sensing system before it is a lamp — target gaps, sensor outputs and warning logic are verified against approved data, and a green light is believed only when the sensing chain behind it has been proved.
 **Key terms:** *Bogie* — the mechanism that attaches more than two wheels to a single landing gear strut, its wheel count set by the aircraft's gross design weight and the surfaces it must land on. *Proximity sensor* — a contactless position sensor whose output changes with the distance of a conductive target, used for gear position sensing with its target gap set by go/no-go gauges. *Follow-up mechanism* — the linkage in a nose wheel steering system that returns the metering valve to neutral once the selected steering angle is reached, so the gear stops and holds that angle. *Standard Practices VIII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/nose-gear-fig13-45-tce1-14-3.jpg" alt="A cutaway view of a nose gear internal centering cam" width="720" loading="lazy" decoding="async">
+
+*Figure — A cutaway view of a nose gear internal centering cam — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-45 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 14.4 — Ice and Rain Protection: Detection, Anti-Ice, De-Ice and Repellent
@@ -41,6 +66,15 @@ Finally, **Rain repellent**: a chemical treatment that films the windshield so w
 **On the ramp:** anti-ice is prevention scheduled ahead of the weather, de-ice is removal rationed in seconds — and both are tested on the ground, in the hangar, where a boot cycle or a valve response can be watched instead of believed.
 **Key terms:** *Running wet* — anti-icing a surface by heating it just enough to prevent freezing without evaporating the water, one of the three ways a surface may be anti-iced. *Deice boot* — a pneumatic rubber boot on a leading edge, inflated for a few seconds to crack accumulated ice away and held flat against the surface by vacuum between cycles. *Rain repellent* — a chemical treatment that films the windshield so water draws up into beads the slipstream continually removes; it is metered in a fixed dose and must never be applied to a dry windshield. *Standard Practices VIII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Standard Practices (SPE)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/rain-repellent-fig15-41-tce1-14-4.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/deice-boot-fig15-20-tce1-14-4.jpg" alt="Right-side deice boot system on a large aircraft (left side similar)" width="720" loading="lazy" decoding="async">
+
+*Figure — Right-side deice boot system on a large aircraft (left side similar) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-20 (U.S. Government work, public domain).*
+
 
 ---
 

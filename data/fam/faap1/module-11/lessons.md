@@ -11,6 +11,11 @@ Finally, **APU generator**: the generator driven by the APU that supplies aircra
 **On the ramp:** the APU is a complete turbine engine in miniature: every discipline of the main engines — fuel, ignition, lubrication, limits — applies in its bay, at its scale.
 **Key terms:** *Auxiliary power unit (APU)* — a self-contained turbine power unit installed in the aircraft that provides electrical power and pneumatic air on the ground and, on some types, in flight. *Bleed air* — compressed air taken from a compressor for starting, air conditioning and other pneumatic services. *APU generator* — the generator driven by the APU that supplies aircraft electrical power when the main engine generators are offline. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/air-bleed-fig2-13-faap1-11-1.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
+
+*Figure — Air bleed principle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-13 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 11.2 — APU Operation and Controls
@@ -30,6 +35,31 @@ Next, **APU oil system**: the self-contained lubrication system of the APU, with
 Finally, **APU igniter**: the ignition device that lights the APU combustor during its automatic starting sequence. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** service the APU like an engine, not an accessory: its oil level, its filter and its fuel nozzle decide whether the aircraft is self-sufficient or waiting for a ground cart.
 **Key terms:** *APU fuel pump* — the pump that delivers aircraft fuel at the pressure the APU fuel control requires for starting and running. *APU oil system* — the self-contained lubrication system of the APU, with its own reservoir, pump, filter and cooling arrangement. *APU igniter* — the ignition device that lights the APU combustor during its automatic starting sequence. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img 
+
+<img src="/figures/originals/fuel-pump-fig2-40-faap1-11-3.jpg" alt="Fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel pump — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-40 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/apu-fuel-fig2-52-faap1-11-3.jpg" alt="APU fuel system schematic" width="720" loading="lazy" decoding="async">
+
+*Figure — APU fuel system schematic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-52 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-53-faap1-11-3.jpg" alt="The basic mechanism of a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The basic mechanism of a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-53 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/vane-pump-fig14-54-faap1-11-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
+
+*Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
+src="/figures/originals/pulsating-electric-fig14-52-faap1-11-3.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
+
 
 ---
 

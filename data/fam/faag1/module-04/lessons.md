@@ -50,6 +50,10 @@ Finally, **Adverse loading check**: the computation that verifies the CG stays w
 
 *Figure — The CG computation worked end to end: CG = total moment ÷ total weight = 65,756 ÷ 2,006 = 32.8 in behind the datum — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (U.S. Government work, public domain).*
 
+<img src="/figures/originals/sample-cg-fig6-4-faag1-4-3.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Sample CG range chart — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (U.S. Government work, public domain).*
+
 
 ---
 

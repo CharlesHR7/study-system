@@ -11,6 +11,21 @@ Finally, **Heat treatment**: the controlled heating and cooling of a metal to ch
 **On the ramp:** an unmarked piece of stock is an unknown, and unknowns do not go on aircraft; identification is a maintenance task, not paperwork.
 **Key terms:** *Ferrous metal* — a metal whose principal constituent is iron, such as the steels used in aircraft structure and hardware. *Alloy designation* — the numbering system that identifies an aluminum or steel alloy and its temper or condition. *Heat treatment* — the controlled heating and cooling of a metal to change its properties — hardening, tempering, annealing or normalizing. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/heat-treatment-fig7-8-faag1-5-1.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+
+*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/soaking-times-fig7-7-faag1-5-1.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
+src="/figures/originals/heat-treatment-fig7-6-faag1-5-1.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+
+*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.2 — Nonmetals: Plastics, Composites, Rubber and Wood
@@ -20,6 +35,11 @@ Next, **Elastomer**: a rubber-like material used for seals, hoses and mounts, ch
 Finally, **Shelf life**: the period for which a material or part may be stored and still be used, after which it must be retested or discarded. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** store materials like the data treats them — dated, identified and within life — and the shelf becomes part of the inspection.
 **Key terms:** *Composite material* — a material of fibers in a resin matrix, combining high strength with low weight, repaired only by approved procedures. *Elastomer* — a rubber-like material used for seals, hoses and mounts, chosen for the fluid and temperature it must resist. *Shelf life* — the period for which a material or part may be stored and still be used, after which it must be retested or discarded. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img src="/figures/originals/sine-wave-fig1-29-faag1-5-2.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
+
+*Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -48,6 +68,15 @@ Finally, **Safetying**: securing a fastener against loosening by an approved pos
 
 *Figure — Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-72 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/safetying-turnbuckles-fig7-26-faag1-5-3.jpg" alt="safetying turnbuckles" width="720" loading="lazy" decoding="async">
+
+*Figure — safetying turnbuckles — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-26 (U.S. Government work, public domain).*
+rc="/figures/originals/safetying-turnbuckles-fig7-75-faag1-5-3.jpg" alt="Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method" width="720" loading="lazy" decoding="async">
+
+*Figure — Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -67,6 +96,18 @@ Finally, **Welding process**: a fusion joining process — gas, arc or resistanc
 
 <img src="/figures/originals/swaging-ac-fig7-11-faag1-5-4.jpg" alt="Gauging a swaged terminal: the go/no-go gauge" width="720" loading="lazy" decoding="async">
 *Figure — Gauging a swaged terminal: the go/no-go gauge — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-11 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/tig-welding-fig5-7-faag1-5-4.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Tungsten inert gas (TIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-7 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/mig-welding-fig5-4-faag1-5-4.jpg" alt="Metal inert gas (MIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Metal inert gas (MIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-4 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/good-bad-fig5-31-faag1-5-4.jpg" alt="Examples of good and bad stick welds" width="720" loading="lazy" decoding="async">
+
+*Figure — Examples of good and bad stick welds — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-31 (U.S. Government work, public domain).*
 
 
 ---

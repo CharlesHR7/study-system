@@ -26,6 +26,10 @@ Finally, **Symmetry check**: the verification that paired surfaces and systems m
 
 *Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
 
+<img src="/figures/originals/symmetry-check-fig2-87-tcm1-8-2.jpg" alt="Typical measurements used to check aircraft symmetry" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical measurements used to check aircraft symmetry — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-87 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -47,6 +51,11 @@ Finally, **Vibration analysis**: the measurement of vibration level and frequenc
 **On the ramp:** in a helicopter, a new vibration is never a personality trait — it is a report, and it is addressed to you.
 **Key terms:** *Tracking* — the adjustment that brings all blade tips into the same plane of rotation. *Main gearbox* — the transmission that reduces engine speed to rotor speed and carries the rotor's loads into the airframe. *Vibration analysis* — the measurement of vibration level and frequency to locate its source in the rotating system. *Airframe II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Airframe (AF)** examination of the Transport Canada AME **Licence M**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an M engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/propeller-blade-fig7-34-tcm1-8-4.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
 
 ---
 

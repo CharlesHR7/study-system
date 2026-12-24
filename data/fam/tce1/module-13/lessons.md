@@ -20,6 +20,15 @@ Finally, **Dynamic damper**: a pendulum fastened to the crankshaft, free to swin
 
 *Figure — The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-6 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/dynamic-damper-fig1-9-tce1-13-1.jpg" alt="Principles of a dynamic damper" width="720" loading="lazy" decoding="async">
+
+*Figure — Principles of a dynamic damper — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-9 (U.S. Government work, public domain).*
+rc="/figures/originals/four-stroke-fig1-36-tce1-13-1.jpg" alt="Four-stroke cycle" width="720" loading="lazy" decoding="async">
+
+*Figure — Four-stroke cycle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-36 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -51,6 +60,15 @@ Finally, **High-rate discharge**: a fire extinguishing system that uses open-end
 **On the ramp:** a fire loop is a sensor, not a pipe — route, clamp and handle it to the manufacturer's limits, leave its dents alone, and weigh the bottle that has no gauge before you sign for it.
 **Key terms:** *Continuous-loop detection* — fire detection by a sensing element run around the whole protected zone, sensing heat along its entire length rather than at a single point as a spot detector does. *Thermocouple system* — a fire warning system that answers the rate of temperature rise: its hot junction must heat faster than its reference junction to produce a voltage, so a slow overheat produces no warning. *High-rate discharge* — a fire extinguishing system that uses open-end tubes to deliver its agent into the protected zone within one to two seconds. *Standard Practices VII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Standard Practices (SPE)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/continuous-loop-fig9-6-tce1-13-4.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/continuous-loop-fig17-5-tce1-13-4.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+
+*Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
+
 
 ---
 

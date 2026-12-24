@@ -20,6 +20,35 @@ Identification matters before any repair. The technician establishes what the me
 
 **Key terms:** *Welded steel tube structure* — a primary structure of thin-walled steel tubes joined by welding at clusters, carrying load axially through the members. *Truss fuselage* — a fuselage built as a braced framework of longerons, uprights and diagonals, covered by a non-structural covering. *Chromium-molybdenum steel (4130)* — the alloy steel most used for welded aircraft tube structure, valued for strength and weldability. *Engine mount* — the welded truss that attaches the engine to the airframe and carries thrust, torque and weight loads.
 
+<img 
+
+<img src="/figures/originals/landing-gear-fig8-20-str1-9-1.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
+
+*Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/determining-cg-fig3-11-str1-9-1.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/determining-cg-fig3-9-str1-9-1.jpg" alt="Determining the CG with datum forward of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
+
+*Figure — Determining the CG with datum forward of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/streamline-landing-fig5-52-str1-9-1.jpg" alt="Streamline landing gear repair using round tube" width="720" loading="lazy" decoding="async">
+
+*Figure — Streamline landing gear repair using round tube — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-52 (U.S. Government work, public domain).*
+src="/figures/originals/servicing-shock-fig13-25-str1-9-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+
+*Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/truss-type-fig1-15-str1-9-1.jpg" alt="A truss-type fuselage. A Warren truss uses mostly diagonal bracing" width="720" loading="lazy" decoding="async">
+
+*Figure — A truss-type fuselage. A Warren truss uses mostly diagonal bracing — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-15 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.2 — Welding Steel Tube: Methods, Skill and Inspection
@@ -35,6 +64,36 @@ Two professional points close the lesson. First, welding on an aircraft structur
 **On the ramp:** when you inspect a cluster, get light and eyes on the back side of every joint, and run a fingertip over the bead toes. Undercut and cracks hide where the welder's own view was worst — which is exactly where yours must be best.
 
 **Key terms:** *TIG welding* — gas tungsten arc welding; an inert-gas-shielded arc process giving precise, narrow welds well suited to thin-wall 4130 tube. *Gas welding* — joining with an oxy-acetylene flame, the traditional method for steel tube airframes. *Undercut* — a groove melted into the parent metal at the toe of a weld, weakening the joint and raising stress. *Fusion* — the actual melting together of filler and parent metal; its absence leaves a joint that looks welded but is not.
+
+<img 
+
+<img src="/figures/originals/good-bad-fig5-31-str1-9-2.jpg" alt="Examples of good and bad stick welds" width="720" loading="lazy" decoding="async">
+
+*Figure — Examples of good and bad stick welds — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-31 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/tig-ac-fig4-30-str1-9-2.jpg" alt="Set TIG to AC current for welding aluminum and magnesium" width="720" loading="lazy" decoding="async">
+
+*Figure — Set TIG to AC current for welding aluminum and magnesium — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-30 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/basic-gas-fig4-28-str1-9-2.jpg" alt="Basic gas-welding flames: each has distinctive shape, color and sound" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic gas-welding flames: each has distinctive shape, color and sound — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-28 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/typical-setup-fig5-8-str1-9-2.jpg" alt="Typical setup for TIG welding" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical setup for TIG welding — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/mig-welding-fig5-4-str1-9-2.jpg" alt="Metal inert gas (MIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Metal inert gas (MIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-4 (U.S. Government work, public domain).*
+src="/figures/originals/tig-welding-fig5-7-str1-9-2.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
+
+*Figure — Tungsten inert gas (TIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-7 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -92,3 +151,7 @@ Finishing follows. Weld areas are cleaned, inspected once more after stress reli
 | Residual stress | Stress locked into a weld by restrained contraction during cooling |
 | Stress relief | Controlled reheating of a weld area to relax residual stress, with slow cooling |
 | Alignment | Restoration and verification of a structure's original geometry by measurement |
+
+<img src="/figures/originals/stresses-aircraft-fig4-1-str1-9-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
+
+*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*

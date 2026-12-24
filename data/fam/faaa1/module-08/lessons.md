@@ -11,6 +11,11 @@ Finally, **Gyroscopic instrument**: an instrument whose reference is a spinning 
 **On the ramp:** the colored arcs are the approved data painted on the glass: an instrument with wrong markings is wrong information, legally and practically.
 **Key terms:** *Range markings* — the colored arcs and lines on an instrument face that show normal, caution and limiting ranges from the approved data. *Pitot-static system* — the system that supplies ram air pressure to the airspeed indicator and static pressure to the altimeter, airspeed and vertical speed instruments. *Gyroscopic instrument* — an instrument whose reference is a spinning gyroscope, giving attitude and heading information independent of the aircraft's motion. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/pitot-static-fig10-22-faaa1-8-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
+
+*Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.2 — Pitot-Static and Gyroscopic Instruments
@@ -20,6 +25,11 @@ Next, **Vertical speed indicator**: an instrument that shows the rate of climb o
 Finally, **Attitude indicator**: a gyroscopic instrument that displays the aircraft's pitch and roll against an artificial horizon. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a blocked static port lies consistently across three instruments: learn the family signatures and the diagnosis is half done.
 **Key terms:** *Altimeter* — an aneroid instrument that measures static pressure and displays it as altitude, corrected by the barometric setting in its window. *Vertical speed indicator* — an instrument that shows the rate of climb or descent from the rate of change of static pressure across a calibrated leak. *Attitude indicator* — a gyroscopic instrument that displays the aircraft's pitch and roll against an artificial horizon. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img src="/figures/originals/vertical-speed-fig10-38-faaa1-8-2.jpg" alt="A typical vertical speed indicator" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical vertical speed indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-38 (U.S. Government work, public domain).*
+
 
 ---
 

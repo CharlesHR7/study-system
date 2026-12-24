@@ -11,6 +11,11 @@ Finally, **Bus**: a distribution point from which circuits are fed and protected
 **On the ramp:** draw your aircraft's power architecture from memory, then check it against the manual: the gaps in the drawing are the gaps in your troubleshooting.
 **Key terms:** *Transformer-rectifier unit* — a unit converting AC power to DC power through a transformer and rectifiers, supplying the DC buses. *Inverter* — a unit converting DC power to AC power for AC loads on aircraft whose generation is DC. *Bus* — a distribution point from which circuits are fed and protected — the named junction between sources and loads. *Avionics I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/ac-power-fig12-205-tce1-6-1.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical aircraft AC power distribution system using main and standby rotary inverters — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-205 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Distribution, Switching and Load Control
@@ -30,6 +35,11 @@ Next, **Thermal runaway**: the self-accelerating overheating of a nickel-cadmium
 Finally, **Essential bus**: the bus that remains powered from the battery in emergency configuration, feeding only the loads needed for safe flight and landing. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a battery that passes a voltage check can still fail a capacity test — voltage is a claim, capacity is the evidence.
 **Key terms:** *Capacity test* — the controlled discharge test that proves a battery delivers its rated capacity — the test that decides airworthiness, not the voltmeter. *Thermal runaway* — the self-accelerating overheating of a nickel-cadmium battery under charge, in which rising temperature lowers resistance and raises current until damage follows. *Essential bus* — the bus that remains powered from the battery in emergency configuration, feeding only the loads needed for safe flight and landing. *Avionics I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
+
+<img src="/figures/originals/thermal-runaway-fig9-35-tce1-6-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
 
 ---
 

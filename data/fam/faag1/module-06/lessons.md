@@ -44,6 +44,10 @@ Finally, **Hose identification**: the markings on a hose stating its size, speci
 
 *Figure — Line identification on the line itself: tape wrapped on the tube, or a tag hung on metal band clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-17 (U.S. Government work, public domain).*
 
+<img src="/figures/originals/hose-identification-fig9-33-faag1-6-2.jpg" alt="Hose identification markings" width="720" loading="lazy" decoding="async">
+
+*Figure — Hose identification markings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-33 (U.S. Government work, public domain).*
+
 
 ---
 

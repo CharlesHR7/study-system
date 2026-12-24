@@ -21,6 +21,16 @@ Finally, **Jacking**: raising an aircraft on jacks at its designated jack points
 **On the ramp:** nobody improvises around a moving aircraft: stations, signals and speeds are briefed before the first inch.
 **Key terms:** *Towing* — moving an aircraft with a tow vehicle and bar, at walking pace, with wing walkers and a brake operator as the aircraft's instructions require. *Mooring (tie-down)* — securing a parked aircraft against wind by ropes or chains at its designated tie-down points. *Jacking* — raising an aircraft on jacks at its designated jack points, leveled and stabilized exactly as the maintenance instructions direct. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/tiedown-knots-fig1-10-faag1-8-2.jpg" alt="Knots commonly used for aircraft tie-down" width="720" loading="lazy" decoding="async">
+
+*Figure — Knots commonly used for aircraft tie-down — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-10 (U.S. Government work, public domain).*
+src="/figures/originals/tiedown-points-fig1-11-faag1-8-2.jpg" alt="Common tie-down points" width="720" loading="lazy" decoding="async">
+
+*Figure — Common tie-down points — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-11 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.3 — Servicing: Fuel, Oil, Oxygen and Fluids

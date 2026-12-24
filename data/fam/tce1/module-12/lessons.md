@@ -11,6 +11,50 @@ Finally, **Pressurization fatigue**: the metal fatigue produced by cycling a fus
 **On the ramp:** when you open a fuselage access panel, read the structure before the wiring: former, longeron, stringer, skin — knowing which member carries what tells you what a chafed loom or a loose clamp is really threatening.
 **Key terms:** *Semimonocoque construction* — the stressed-skin construction in which formers, longerons, stringers and skin share the loads together, so no single piece is failure critical and the structure can withstand considerable damage and still hold together. *Wing spar* — the principal spanwise strength member of the wing; in an I-beam spar the top and bottom caps carry the bending loads and the vertical web between them forms the principal depth of the spar. *Pressurization fatigue* — the metal fatigue produced by cycling a fuselage from unpressurized to pressurized and back on every flight, the reason pressurized structures undergo extensive periodic inspections. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img 
+
+<img src="/figures/originals/plate-web-fig1-28-tce1-12-1.jpg" alt="A plate web wing spar with vertical stiffeners" width="720" loading="lazy" decoding="async">
+
+*Figure — A plate web wing spar with vertical stiffeners — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-28 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/truss-wing-fig1-27-tce1-12-1.jpg" alt="A truss wing spar" width="720" loading="lazy" decoding="async">
+
+*Figure — A truss wing spar — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-27 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/metal-wing-fig1-26-tce1-12-1.jpg" alt="Examples of metal wing spar shapes" width="720" loading="lazy" decoding="async">
+
+*Figure — Examples of metal wing spar shapes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-26 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/semimonocoque-construction-fig1-17-tce1-12-1.jpg" alt="The most common airframe construction is semimonocoque" width="720" loading="lazy" decoding="async">
+
+*Figure — The most common airframe construction is semimonocoque — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-17 (U.S. Government work, public domain).*
+src="/figures/originals/wooden-wing-fig1-25-tce1-12-1.jpg" alt="Typical wooden wing spar cross-sections" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical wooden wing spar cross-sections — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-25 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/rib-capstrip-fig4-13-tce1-12-1.jpg" alt="Typical repair for buckled or cracked metal wing rib capstrips" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical repair for buckled or cracked metal wing rib capstrips — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-13 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wing-spar-fig4-190-tce1-12-1.jpg" alt="Wing spar repair" width="720" loading="lazy" decoding="async">
+
+*Figure — Wing spar repair — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-190 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wing-spar-fig4-189-tce1-12-1.jpg" alt="Wing spar repair" width="720" loading="lazy" decoding="async">
+
+*Figure — Wing spar repair — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-189 (U.S. Government work, public domain).*
+rc="/figures/originals/sine-wave-fig1-29-tce1-12-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
+
+*Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.2 — Rotary-Wing Structures and Flight Control Systems
@@ -31,6 +75,40 @@ Finally, **Bend allowance**: the length of material consumed by a bend, calculat
 **On the ramp:** classify before you cut, calculate before you bend — the repair scheme, the alloy and the flat pattern are decided on paper, under approved data, not discovered at the bench.
 **Key terms:** *Damage repairable by insertion* — damage too extensive to be bridged by a patch, or where repair members would interfere with structural alignment, repaired by removing the damaged portion and splicing in a member identical in material and shape. *Stop-drilling* — drilling a small hole — 3/32 inch or 1/8 inch — at each extreme end of a crack to arrest its spread before reinforcement is added. *Bend allowance* — the length of material consumed by a bend, calculated as BA = (0.01743R + 0.0078T) × N, where R is the inside radius, T the material thickness and N the degrees of bend. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img 
+
+<img src="/figures/originals/stop-drilling-fig4-170-tce1-12-3.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
+
+*Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-129-tce1-12-3.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-128-tce1-12-3.jpg" alt="Bend allowance" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-127-tce1-12-3.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
+src="/figures/originals/bend-allowance-fig4-120-tce1-12-3.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/stop-drilling-fig7-93-tce1-12-3.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+
+*Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
+rc="/figures/originals/stressed-skin-fig4-16-tce1-12-3.jpg" alt="Typical repairs of stressed sheet metal coverings" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical repairs of stressed sheet metal coverings — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.4 — Sheet Metal Practice: Special Fasteners, Scratch Inspection and Sealant
@@ -41,6 +119,11 @@ Finally, **Wet installation**: installing fasteners coated or dipped in sealant,
 **On the ramp:** a missing blind-rivet stem, a scratch through Alclad, a dry fastener in a wet joint — small findings, structural consequences; report them in the handbook's words and repair them by the handbook's method.
 **Key terms:** *Blind rivet* — a rivet that can be installed from one side of the structure only; the friction-lock type loses most of its shear strength if its centre stem falls out in service, which is why the mechanical-lock type was developed. *Nick* — a local break or notch on the edge of a part, in which the metal is displaced rather than lost. *Wet installation* — installing fasteners coated or dipped in sealant, and setting them within the sealant's working time, so the fastener, its hole and the joint edges are sealed against moisture. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Standard Practices (SPE)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/metal-wing-fig1-26-tce1-12-4.jpg" alt="Examples of metal wing spar shapes" width="720" loading="lazy" decoding="async">
+
+*Figure — Examples of metal wing spar shapes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-26 (U.S. Government work, public domain).*
+
 
 ---
 

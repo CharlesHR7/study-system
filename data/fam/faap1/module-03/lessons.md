@@ -21,6 +21,11 @@ Finally, **Borescope inspection**: the visual inspection of internal engine part
 **On the ramp:** listen while you test: air at the exhaust pipe, the intake or the breather tells you which seal is leaking before any gauge number does.
 **Key terms:** *Differential compression check* — a test that measures a cylinder's ability to hold pressure by comparing supplied regulated air pressure with the pressure retained in the cylinder. *Blow-by* — combustion gas leaking past the piston rings into the crankcase, indicating ring or cylinder wall wear. *Borescope inspection* — the visual inspection of internal engine parts through access ports with a rigid or flexible optical instrument, without disassembly. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img src="/figures/originals/differential-compression-fig10-53-faap1-3-2.jpg" alt="Differential compression tester diagrams" width="720" loading="lazy" decoding="async">
+
+*Figure — Differential compression tester diagrams — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-53 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.3 — Propeller and Engine Mount Inspection
@@ -30,6 +35,11 @@ Next, **Dye penetrant inspection**: a nondestructive method that draws a visible
 Finally, **Dynamic propeller inspection**: the examination of a propeller installation for tracking, vibration and security as part of the powerplant inspection. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a mount tube with rust at a cluster weld is a story half told — clean it, inspect it properly, and let the method, not the flashlight glance, decide.
 **Key terms:** *Engine mount* — the structure, usually welded steel tube, that attaches the engine to the airframe and carries its weight, thrust and torque loads. *Dye penetrant inspection* — a nondestructive method that draws a visible dye into surface cracks so they can be detected under the proper lighting. *Dynamic propeller inspection* — the examination of a propeller installation for tracking, vibration and security as part of the powerplant inspection. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+<img src="/figures/originals/dye-penetrant-fig10-9-faap1-3-3.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
 
 ---
 

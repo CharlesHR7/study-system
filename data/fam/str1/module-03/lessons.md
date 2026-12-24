@@ -28,6 +28,21 @@ Finally, a fastener that can loosen will loosen. **Locking** is chosen by the da
 
 **Key terms:** *Grip length* — the unthreaded portion of a bolt shank, which should fill the joined material so the smooth shank bears in the hole. *Head marking* — the forged or stamped symbols on a bolt head identifying its material and specification. *Structural screw* — a screw made to bolt-like strength standards, permitted where its strength is counted in the joint. *Castellated nut* — a nut with slots across its top, locked by a cotter pin passed through the slots and a drilled bolt shank.
 
+<img 
+
+<img src="/figures/originals/safetying-turnbuckles-fig7-75-str1-3-1.jpg" alt="Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method" width="720" loading="lazy" decoding="async">
+
+*Figure — Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/self-locking-fig7-26-str1-3-1.jpg" alt="Self-locking nuts" width="720" loading="lazy" decoding="async">
+
+*Figure — Self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-26 (U.S. Government work, public domain).*
+src="/figures/originals/non-self-fig7-25-str1-3-1.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
+
+*Figure — Non-self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Solid Rivets and Special Pin Fasteners
@@ -45,6 +60,11 @@ Above the solid rivet in strength and precision sit the **special pin fasteners*
 **On the ramp:** judge a driven rivet with a gauge and your eyes, not with optimism: one and a half diameters wide, half a diameter high, sitting flat, skin undamaged. And when a rivet's alloy matters to the repair, prove it from the head marking — "it came from the AD bin" is not an identification.
 
 **Key terms:** *Icebox rivet* — a rivet in a temper that age-hardens at room temperature, kept refrigerated and driven within a limited time after removal. *Edge distance* — the distance from the centre of a rivet hole to the edge of the sheet, normally not less than two rivet diameters. *Lockbolt* — a two-piece pin fastener whose collar is swaged into grooves on the pin for high, repeatable clamp-up. *Driven head* — the head formed on the tail of a solid rivet during installation, standard at about 1.5 diameters wide and 0.5 diameter high.
+
+<img src="/figures/originals/single-lap-fig4-5-str1-3-2.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -105,3 +125,6 @@ Two rules govern all of it. The first is **calibration**: precision instruments 
 | Micrometer | A precision instrument reading to 0.001 in (0.0001 in with vernier) by sleeve and thimble scales |
 | FOD | Foreign object debris — any object, including a tool, left where it does not belong |
 
+<img src="/figures/originals/calipers-fig11-34-str1-3-4.jpg" alt="Calipers" width="720" loading="lazy" decoding="async">
+
+*Figure — Calipers — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 11-34 (U.S. Government work, public domain).*

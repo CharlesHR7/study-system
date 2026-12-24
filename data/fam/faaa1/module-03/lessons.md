@@ -16,6 +16,15 @@ Finally, **Control travel**: the total angular movement of a control surface fro
 
 *Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/cable-rigging-fig2-89-faaa1-3-1.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
+rc="/figures/originals/pitot-static-fig10-22-faaa1-3-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
+
+*Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -43,6 +52,31 @@ Finally, **Spoiler**: a surface that, when raised, disrupts lift on the wing and
 **On the ramp:** run the trim from stop to stop and watch the tab answer: a trim system that hesitates is a control problem found on the ground.
 **Key terms:** *Trim tab* — a small adjustable surface on a primary control that relieves control force by aerodynamic balance, set by the pilot in flight. *Trailing-edge flap* — a hinged surface at the wing trailing edge that increases lift and drag for takeoff and landing when extended. *Spoiler* — a surface that, when raised, disrupts lift on the wing and adds drag, used for roll assistance, speed control and lift dumping on landing. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/datum-aft-fig3-10-faaa1-3-3.jpg" alt="The datum is aft of the main wheels at the wing trailing edge" width="720" loading="lazy" decoding="async">
+
+*Figure — The datum is aft of the main wheels at the wing trailing edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/trim-tabs-fig2-12-faaa1-3-3.jpg" alt="Trim tabs" width="720" loading="lazy" decoding="async">
+
+*Figure — Trim tabs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/trim-tab-fig2-82-faaa1-3-3.jpg" alt="Trim tab cable drum" width="720" loading="lazy" decoding="async">
+
+*Figure — Trim tab cable drum — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-82 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/trim-tab-fig2-13-faaa1-3-3.jpg" alt="Types of trim tabs" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of trim tabs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-13 (U.S. Government work, public domain).*
+src="/figures/originals/trim-tab-fig1-70-faaa1-3-3.jpg" alt="Example of a trim tab" width="720" loading="lazy" decoding="async">
+
+*Figure — Example of a trim tab — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-70 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.4 — Control Inspection and Balancing
@@ -53,6 +87,19 @@ Finally, **Control surface rebalancing**: the check and adjustment of a surface'
 **On the ramp:** weigh the surface after paint, not before: the last coat is part of the balance, and flutter does not forgive arithmetic.
 **Key terms:** *Flutter* — a rapid, self-excited oscillation of a control surface or structure in the airflow, capable of destroying the structure in seconds. *Mass balance* — weight added ahead of a control surface hinge line to bring its center of gravity to the position the approved data requires. *Control surface rebalancing* — the check and adjustment of a surface's balance after repair or repainting, required before the aircraft returns to service. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Airframe (AMA)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/transferring-control-fig1-55-faaa1-3-4.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/drain-grommets-fig3-32-faaa1-3-4.jpg" alt="Drain grommets cemented into place on the bottom side of a control surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Drain grommets cemented into place on the bottom side of a control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-32 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/control-surface-fig2-62-faaa1-3-4.jpg" alt="Establishing a neutral position of the control surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Establishing a neutral position of the control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-62 (U.S. Government work, public domain).*
+
 
 ---
 

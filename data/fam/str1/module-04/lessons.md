@@ -38,6 +38,21 @@ It is worth stating why this lesson sits in a structures course at all. Weight a
 
 **Key terms:** *Datum* — the fixed reference plane from which all arms and stations for balance purposes are measured. *Moment* — weight multiplied by arm; the measure of an item's effect on balance, combining its size and its position. *Centre of gravity (CG)* — total moment divided by total weight; the balance point that must remain within the certified range. *Negligible weight change* — a change below the threshold defined in the aircraft's documentation, which does not require revision of the weight and balance figures.
 
+<img 
+
+<img src="/figures/originals/balance-point-fig2-2-str1-4-2.jpg" alt="Balance point locations" width="720" loading="lazy" decoding="async">
+
+*Figure — Balance point locations — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/large-aircraft-fig3-17-str1-4-2.jpg" alt="Large aircraft weight and balance calculation diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Large aircraft weight and balance calculation diagram — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-17 (U.S. Government work, public domain).*
+src="/figures/originals/sample-cg-fig6-4-str1-4-2.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Sample CG range chart — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.3 — Procedures: Recording Work, Releases and Structural Documentation
@@ -99,3 +114,12 @@ Ground handling closes the lesson: towing by the approved points and bars, moori
 | Jack point | A designed, reinforced location at which a jack may lift the aircraft |
 | Shoring | Independent stands or cribbing supporting the aircraft so no load rests on hydraulics alone |
 
+<img src="/figures/originals/airplane-on-fig5-4-str1-4-4.jpg" alt="Airplane on jacks" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on jacks — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-4 (U.S. Government work, public domain).*
+<img src="/figures/originals/airplane-on-fig6-20-str1-4-4.jpg" alt="Airplane on jacks with load cells in use" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on jacks with load cells in use — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 6-20 (U.S. Government work, public domain).*
+<img src="/figures/originals/symmetry-check-fig2-87-str1-4-4.jpg" alt="Typical measurements used to check aircraft symmetry" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical measurements used to check aircraft symmetry — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-87 (U.S. Government work, public domain).*

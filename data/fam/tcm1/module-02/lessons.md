@@ -31,6 +31,20 @@ Finally, **Bonding**: the deliberate low-resistance connection of structure and 
 **On the ramp:** a breaker that trips is the system reporting, not misbehaving: find what it protected the wire from before you reset it a second time.
 **Key terms:** *Bus* — a distribution point from which several circuits are fed and protected. *Circuit protection* — devices — breakers and fuses — sized to protect the wiring, opening the circuit before the wire is harmed. *Bonding* — the deliberate low-resistance connection of structure and components, giving current a designed path and equalizing potential. *Standard Practices II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/wired-and-fig9-171-tcm1-2-3.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/bolt-nut-fig9-146-tcm1-2-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+rc="/figures/originals/bonding-jumpers-fig9-145-tcm1-2-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 2.4 — Semiconductors, Motors, Protection and Number Systems

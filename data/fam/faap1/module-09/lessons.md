@@ -16,6 +16,24 @@ Finally, **Blade station**: a distance measured from the propeller hub centerlin
 
 *Figure — Propeller blade stations: measured from the centre of the hub in 6-inch increments, each station with its own airfoil section — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/blade-cross-fig7-7-faap1-9-1.jpg" alt="Cross-section of a propeller blade" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-section of a propeller blade — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-7 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/blade-airfoil-fig7-2-faap1-9-1.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
+rc="/figures/originals/blade-angle-fig7-35-faap1-9-1.jpg" alt="Blade angle measurement" width="720" loading="lazy" decoding="async">
+
+*Figure — Blade angle measurement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-35 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/propeller-blade-fig7-34-faap1-9-1.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -48,6 +66,20 @@ Finally, **Governor**: the engine-driven unit that senses rpm and directs oil pr
 
 *Figure — The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
 
+<img s
+
+<img src="/figures/originals/fixed-pitch-fig7-11-faap1-9-2.jpg" alt="Fixed-pitch propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Fixed-pitch propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig9-78-faap1-9-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+rc="/figures/originals/constant-speed-fig7-25-faap1-9-2.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -59,6 +91,21 @@ Finally, **Propeller synchronization**: the matching of the rpm of propellers on
 **On the ramp:** a propeller that will not feather on the check is not a paperwork item: on the day the engine quits, that function is the difference between a glide and a drag anchor.
 **Key terms:** *Feathering* — the turning of propeller blades to a high angle parallel to the airflow, minimizing drag and windmilling from a stopped engine. *Reverse pitch* — a blade angle beyond the low-pitch stop that produces thrust opposite to the normal direction, used to slow the aircraft after landing. *Propeller synchronization* — the matching of the rpm of propellers on a multi-engine aircraft to eliminate the beating noise and vibration of unsynchronized blades. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+<img 
+
+<img src="/figures/originals/feathering-installation-fig7-57-faap1-9-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-24-faap1-9-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+src="/figures/originals/constant-speed-fig7-25-faap1-9-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.4 — Propeller Inspection and Maintenance
@@ -69,6 +116,11 @@ Finally, **Propeller overspeed**: operation of a propeller above its maximum per
 **On the ramp:** dress a nick the way the manual draws it — long, shallow and smooth: a filed notch is a crack with a head start, and blades fail from exactly such courtesies.
 **Key terms:** *Propeller tracking* — the check that all blades of a propeller follow the same plane of rotation, measured at the tips against a fixed reference. *Blade dressing* — the careful blending and finishing of minor blade damage within the manufacturer's limits, restoring a smooth contour. *Propeller overspeed* — operation of a propeller above its maximum permitted rpm, requiring the inspection the manufacturer prescribes before further flight. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+<img src="/figures/originals/propeller-blade-fig7-34-faap1-9-4.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
 
 ---
 

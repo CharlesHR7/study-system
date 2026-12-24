@@ -21,6 +21,11 @@ Finally, **Unit discipline**: the habit of carrying the unit with every number, 
 **On the ramp:** write the unit beside every number on your worksheet — the habit looks slow for a week and then saves an aircraft part for a career.
 **Key terms:** *Conversion factor* — the fixed multiplier that carries a value from one unit system to another without changing the quantity itself. *Decimal equivalent* — the decimal form of a fractional size — the language measuring instruments and drill charts actually speak. *Unit discipline* — the habit of carrying the unit with every number, so a value is never separated from what it measures. *Standard Practices I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+<img src="/figures/originals/conversion-factors-fig3-23-tce1-1-2.jpg" alt="Applied mathematics formula sheet" width="720" loading="lazy" decoding="async">
+
+*Figure — Applied mathematics formula sheet — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-23 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.3 — Motion, Force and the Physics Beneath the Systems
@@ -41,6 +46,15 @@ Finally, **Pitot-static principle**: flight instruments derive airspeed and alti
 **On the ramp:** stand behind a pitot tube on a windy ramp and the lesson is physical: the instrument reads the air you give it — position, angle and contamination included.
 **Key terms:** *Lift and drag* — lift is the aerodynamic force opposing weight, produced by the wing's passage through the air; drag opposes motion through the air. *Angle of attack* — the angle between the wing's chord line and the relative airflow — the angle that governs lift and the stall. *Pitot-static principle* — flight instruments derive airspeed and altitude from total pressure at the pitot head and static pressure at the static port — aerodynamics made readable. *Standard Practices I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Standard Practices (SPE)** examination of the Transport Canada AME **Licence E**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an E engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals, wiring diagrams and approved engineering data for the aircraft in front of you.
+
+<img src="/figures/originals/effect-increasing-fig2-6-tce1-1-4.jpg" alt="Effect on increasing angle of attack" width="720" loading="lazy" decoding="async">
+
+*Figure — Effect on increasing angle of attack — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/resultant-lift-fig2-8-tce1-1-4.jpg" alt="Resultant of lift and drag" width="720" loading="lazy" decoding="async">
+
+*Figure — Resultant of lift and drag — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-8 (U.S. Government work, public domain).*
+
 
 ---
 

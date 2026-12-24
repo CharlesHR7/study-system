@@ -34,6 +34,31 @@ The designation system writes this history after the alloy number. For aluminium
 
 **Key terms:** *Temper* — the condition of an alloy produced by heat treatment and cold work, designated by the suffix to the alloy number, such as -T4 or -T6. *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve uniformly, followed by quenching to trap them in solution. *Precipitation (age) hardening* — the strengthening that follows solution treatment as fine particles precipitate, naturally or by controlled heating. *Hardness test* — a standardized indentation test (Rockwell, Brinell) whose reading verifies temper and detects softening.
 
+<img 
+
+<img src="/figures/originals/brinell-hardness-fig7-9-str1-5-2.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/rockwell-hardness-fig7-10-str1-5-2.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/heat-treatment-fig7-8-str1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+
+*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/soaking-times-fig7-7-str1-5-2.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
+src="/figures/originals/heat-treatment-fig7-6-str1-5-2.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+
+*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.3 — Corrosion: Forms, Mechanisms and Where It Hides
@@ -49,6 +74,55 @@ Where it hides follows from the mechanism: anywhere water collects and stays, an
 **On the ramp:** when you find corrosion, assume the visible area is the smaller part of it. Clean and inspect around it, look on the other side of the joint, and check the same bay on the other side of the aircraft — corrosion keeps appointments in matching places.
 
 **Key terms:** *Galvanic corrosion* — accelerated attack on the more anodic of two dissimilar metals in contact, in the presence of an electrolyte. *Pitting* — localized corrosion forming small, deep cavities, dangerous beyond its surface appearance. *Exfoliation* — intergranular corrosion that lifts metal in layers, splitting thick sections apart. *Stress corrosion cracking* — cracking produced by sustained tensile stress combined with a corrosive environment in a susceptible alloy and temper.
+
+<img 
+
+<img src="/figures/originals/galvanic-corrosion-fig6-11-str1-5-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig8-18-str1-5-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/filiform-corrosion-fig8-8-str1-5-3.jpg" alt="Filiform corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Filiform corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig6-12-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+src="/figures/originals/stress-corrosion-fig8-16-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
+<img s
+
+<img src="/figures/originals/pitting-corrosion-fig6-5-str1-5-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/types-of-fig8-9-str1-5-3.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fretting-corrosion-fig8-17-str1-5-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/intergranular-corrosion-fig6-9-str1-5-3.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
+rc="/figures/originals/intergranular-corrosion-fig8-14-str1-5-3.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -89,3 +163,6 @@ Corrosion is managed, not cured. The manufacturer's **corrosion prevention and c
 | Conversion coating | A chemical film, classically chromate on aluminium, resisting corrosion and keying primer |
 | CPCP | Corrosion prevention and control programme: scheduled inspection, removal, treatment and protection |
 
+<img src="/figures/originals/blending-corrosion-fig8-23-str1-5-4.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*
