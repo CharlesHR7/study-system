@@ -1847,14 +1847,31 @@ function AdvancedEngine({
     // Agora é garantido via useEffect (abaixo).
   };
 
-  // Navegação no modo TESTE: a questão já respondida reabre com a
-  // resposta registrada marcada (é ela que vale até o aluno trocar).
-  // Prática e flashcards seguem como sempre: seleção limpa ao navegar
-  // (na prática a questão reabre travada, com o feedback já dado).
+  // Navegação: a questão já respondida reabre com a resposta
+  // registrada marcada. No TESTE é ela que vale até o aluno trocar.
+  // Na PRÁTICA a questão reabre TRAVADA, com o feedback já dado —
+  // revisão só de leitura: a seleção e o feedback voltam do registo
+  // e o clique não muda nada (a trava em handleAnswerSelect mantém).
+  // Questão da prática ainda não respondida reabre limpa, como
+  // sempre; flashcards seguem com seleção limpa ao navegar.
   const recordedSelectionFor = (q: Question | undefined) => {
-    if (studyMode !== 'test' || !q) return { value: '', correct: false };
+    if (!q || studyMode === 'flashcard')
+      return { value: '', correct: false, answered: false };
     const rec = userAnswers.find((a) => a.questionId === q.id);
-    return { value: rec?.selectedAnswer ?? '', correct: rec?.isCorrect ?? false };
+    if (studyMode === 'practice') {
+      if (!rec || !lockedQuestions[q.id])
+        return { value: '', correct: false, answered: false };
+      return {
+        value: rec.selectedAnswer,
+        correct: rec.isCorrect,
+        answered: true,
+      };
+    }
+    return {
+      value: rec?.selectedAnswer ?? '',
+      correct: rec?.isCorrect ?? false,
+      answered: !!rec,
+    };
   };
 
   const handleNextQuestion = () => {
@@ -1878,7 +1895,9 @@ function AdvancedEngine({
     setSelectedAnswer(rec.value);
     setIsCorrect(rec.correct);
     if (studyMode === 'practice') {
-      setShowFeedback(false);
+      // Já respondida → reabre com o feedback dado; por responder →
+      // sem feedback, como sempre.
+      setShowFeedback(rec.answered);
     }
   };
 
@@ -1890,7 +1909,9 @@ function AdvancedEngine({
     setSelectedAnswer(rec.value);
     setIsCorrect(rec.correct);
     if (studyMode === 'practice') {
-      setShowFeedback(false);
+      // Já respondida → reabre com o feedback dado; por responder →
+      // sem feedback, como sempre.
+      setShowFeedback(rec.answered);
     }
   };
 
