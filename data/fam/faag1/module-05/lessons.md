@@ -31,6 +31,24 @@ Finally, **Safetying**: securing a fastener against loosening by an approved pos
 **On the ramp:** a fastener without its safety is a task half signed; the pin and the wire are part of the installation, not an afterthought.
 **Key terms:** *Bolt identification* — the markings on a bolt head and its specification number, which together state its material and strength. *Torque* — the measured twisting force applied to a fastener, taken from the approved data for that installation. *Safetying* — securing a fastener against loosening by an approved positive means — lockwire, cotter pin or locking device. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/parafusos-fig7-19-faag1-5-3.jpg" alt="Bolt identification: head types and the head-marking code" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt identification: head types and the head-marking code — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-19 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/torque-fig7-33-faag1-5-3.jpg" alt="Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B" width="720" loading="lazy" decoding="async">
+
+*Figure — Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-33 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/contrapino-fig7-77-faag1-5-3.jpg" alt="Cotter pin in a castle nut: the optional method and the preferred method" width="720" loading="lazy" decoding="async">
+
+*Figure — Cotter pin in a castle nut: the optional method and the preferred method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-77 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/frenagem-fig7-72-faag1-5-3.jpg" alt="Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-72 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 5.4 — Cables, Turnbuckles, Rivets and Welding Processes
@@ -41,6 +59,15 @@ Finally, **Welding process**: a fusion joining process — gas, arc or resistanc
 **On the ramp:** every joint in this lesson is a promise under load; learn how each is inspected, because inspection is where the promise is kept.
 **Key terms:** *Swaged terminal* — a cable terminal attached by compressing it onto the cable, whose strength must develop the full rated strength of the cable. *Rivet identification* — the head markings and alloy codes that state a solid rivet's material and required condition for driving. *Welding process* — a fusion joining process — gas, arc or resistance — each with its applications and its limits in aircraft work. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **General (AMG)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **60 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+
+<img src="/figures/originals/estirador-fig7-75-faag1-5-4.jpg" alt="Turnbuckle safetying: clip-locking and wire wrapping, single and double wrap, four turns minimum" width="720" loading="lazy" decoding="async">
+
+*Figure — Turnbuckle safetying: clip-locking and wire wrapping, single and double wrap, four turns minimum — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/swaging-ac-fig7-11-faag1-5-4.jpg" alt="Gauging a swaged terminal: the go/no-go gauge" width="720" loading="lazy" decoding="async">
+*Figure — Gauging a swaged terminal: the go/no-go gauge — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-11 (U.S. Government work, public domain).*
+
 
 ---
 

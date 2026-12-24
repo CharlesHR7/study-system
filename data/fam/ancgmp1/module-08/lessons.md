@@ -10,6 +10,12 @@ Por fim, **Ângulo da pá**: o ângulo entre a corda da pá numa estação de re
 **On the ramp:** Corte mentalmente uma pá a três quartos do cubo: é uma asa a girar, com perfil, ângulo e velocidade próprios — a hélice é a asa que puxa o avião.
 **Key terms:** *Perfil da pá* — a secção aerodinâmica da pá da hélice, uma asa rotativa cujo ângulo em relação ao plano de rotação produz a tração. *Passo da hélice* — a distância que a hélice avançaria numa volta se não houvesse escorregamento, definida pelo ângulo das pás. *Ângulo da pá* — o ângulo entre a corda da pá numa estação de referência e o plano de rotação, medido e ajustado conforme os dados aprovados. *Hélices na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/pa-estacoes-fig7-6-ancgmp1-8-1.jpg" alt="Estações da pá da hélice: medidas do centro do cubo em incrementos de 6 polegadas, cada estação com a sua secção de aerofólio" width="720" loading="lazy" decoding="async">
+
+*Figure — Estações da pá da hélice: medidas do centro do cubo em incrementos de 6 polegadas, cada estação com a sua secção de aerofólio — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 8.2 — Hélices de passo fixo e variável
@@ -18,6 +24,24 @@ Em seguida, **Hélice de velocidade constante**: a hélice de passo variável cu
 Por fim, **Governador da hélice**: a unidade acionada pelo motor que sente a rotação e comanda o passo por pressão de óleo, mantendo o regime escolhido pelo piloto. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Uma hélice de passo fixo é um compromisso único; a de velocidade constante muda o passo em voo para o motor trabalhar sempre no seu regime.
 **Key terms:** *Hélice de passo fixo* — a hélice cujo ângulo das pás é fixo no solo, eficiente numa faixa estreita de regime e velocidade. *Hélice de velocidade constante* — a hélice de passo variável cujo governador mantém a rotação selecionada, variando o ângulo das pás com a potência e a velocidade. *Governador da hélice* — a unidade acionada pelo motor que sente a rotação e comanda o passo por pressão de óleo, mantendo o regime escolhido pelo piloto. *Hélices na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+
+<img src="/figures/originals/governador-fig7-16-ancgmp1-8-2.jpg" alt="O governador de hélice nos três estados: overspeed, underspeed e on speed — contrapesos, mola e válvula-piloto em equilíbrio ou fora dele" width="720" loading="lazy" decoding="async">
+
+*Figure — O governador de hélice nos três estados: overspeed, underspeed e on speed — contrapesos, mola e válvula-piloto em equilíbrio ou fora dele — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-16 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/governador-underspeed-fig7-17-ancgmp1-8-2.jpg" alt="Dentro da cabeça do governador: comando do piloto, mola reguladora, contrapesos e válvula-piloto" width="720" loading="lazy" decoding="async">
+
+*Figure — Dentro da cabeça do governador: comando do piloto, mola reguladora, contrapesos e válvula-piloto — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-17 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/governador-onspeed-fig7-19-ancgmp1-8-2.jpg" alt="O conjunto da cabeça do governador: comando do piloto, mola reguladora, contrapesos e válvula-piloto" width="720" loading="lazy" decoding="async">
+
+*Figure — O conjunto da cabeça do governador: comando do piloto, mola reguladora, contrapesos e válvula-piloto — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-19 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/cubo-fig7-24-ancgmp1-8-2.jpg" alt="O cubo de velocidade constante não-embandeirável em corte: retenção da pá, cilindro de mudança de passo, pistão e mola" width="720" loading="lazy" decoding="async">
+
+*Figure — O cubo de velocidade constante não-embandeirável em corte: retenção da pá, cilindro de mudança de passo, pistão e mola — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

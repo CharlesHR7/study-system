@@ -38,6 +38,16 @@ Por fim, **Frenagem (safetying)**: o travamento positivo de porcas, parafusos e 
 **Key terms:** *Parafuso aeronáutico* — o elemento de fixação roscado de alta resistência, identificado pela marcação na cabeça, usado onde há cargas de tração e cisalhamento. *Rebite* — o elemento de fixação permanente deformado na instalação, usado na união de chapas e perfis de estrutura. *Frenagem (safetying)* — o travamento positivo de porcas, parafusos e conexões por arame de freno, contrapino ou trava, para que não afrouxem em serviço. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 **Licence bridge:** este módulo pertence ao **Módulo Básico (BAS)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com a prova BAS de **20 questões em 30 minutos** e aprovação com **70 por cento (nota 7,0)**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
 
+
+<img src="/figures/originals/parafusos-fig7-19-ancbas1-6-4.jpg" alt="Identificação de parafusos: tipos de cabeça e o código de marcações" width="720" loading="lazy" decoding="async">
+
+*Figure — Identificação de parafusos: tipos de cabeça e o código de marcações — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-19 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/frenagem-fig7-72-ancbas1-6-4.jpg" alt="Métodos de frenagem com arame: os oito métodos padrão, cada um no seu quadro — o arame puxa sempre cada fixador no sentido de apertar o seguinte" width="720" loading="lazy" decoding="async">
+
+*Figure — Métodos de frenagem com arame: os oito métodos padrão, cada um no seu quadro — o arame puxa sempre cada fixador no sentido de apertar o seguinte — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-72 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Module 6 Glossary

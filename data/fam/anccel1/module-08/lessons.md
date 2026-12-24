@@ -28,6 +28,12 @@ Por fim, **Batentes de comando**: os limites mecânicos que param o movimento da
 **On the ramp:** Rigging é afinação com régua e tensiômetro, não com o polegar: o comando certo sente-se igual em qualquer temperatura depois de bem regulado.
 **Key terms:** *Tensão de cabo de comando* — a força de tração aplicada ao cabo de comando, verificada com tensiômetro e corrigida pela temperatura, conforme os dados aprovados. *Curso da superfície* — o deslocamento angular total de uma superfície de comando entre batentes, verificado na montagem com transferidor ou gabarito. *Batentes de comando* — os limites mecânicos que param o movimento da superfície e do comando no fim do curso projetado. *Montagem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/tensiometro-fig2-75-anccel1-8-3.jpg" alt="O tensiómetro de cabos: o cabo assenta entre as bigornas sobre o riser, e o pointer lock guarda a leitura" width="720" loading="lazy" decoding="async">
+
+*Figure — O tensiómetro de cabos: o cabo assenta entre as bigornas sobre o riser, e o pointer lock guarda a leitura — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 8.4 — Verificações finais: pesagem, simetria e voo de ensaio

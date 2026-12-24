@@ -42,6 +42,12 @@ Finally, **Propeller inspection**: the examination for nicks, cracks, erosion, t
 **Key terms:** *Constant-speed propeller* — the propeller whose governor holds selected RPM by varying blade angle against changing power and airspeed. *Feathering* — the movement of blades to the low-drag position that stops windmilling after engine failure. *Propeller inspection* — the examination for nicks, cracks, erosion, track and governor function by which a propeller stays airworthy. *Powerplant II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Powerplant (PP)** examination of the Transport Canada AME **Licence M**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an M engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved engineering data for the aircraft in front of you.
 
+
+<img src="/figures/originals/governador-fig7-16-tcm1-13-4.jpg" alt="The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it" width="720" loading="lazy" decoding="async">
+
+*Figure — The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-16 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Module 13 Glossary

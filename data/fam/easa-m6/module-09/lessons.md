@@ -22,6 +22,12 @@ Three golden rules govern all locking in aircraft work. First, **locking is neve
 
 The simplest locking devices are also the oldest, and each works in its own way. The **tab washer** is a flat washer with one or more tabs around its edge. It is fitted under a nut or bolt head; once the fastener is tightened, one tab is bent up against a flat of the nut or head and another tab is bent down against the component — or into a hole or slot provided — so the fastener is mechanically prevented from turning. Its virtues are simplicity and positive action; its discipline is that the tabs must be bent cleanly, without cracking, and **a tab washer is used once only**: re-bending a tab works the metal at the bend and invites fracture.
 
+
+<img src="/figures/originals/contrapino-fig7-77-easa-m6-9-2.jpg" alt="Cotter pin in a castle nut: the optional method and the preferred method" width="720" loading="lazy" decoding="async">
+
+*Figure — Cotter pin in a castle nut: the optional method and the preferred method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-77 (U.S. Government work, public domain).*
+
+
 The **spring washer** works on friction and spring pressure. In its common split form it is a single coil of spring steel with offset ends; compressed flat under the fastener, it pushes back, maintaining a measure of load on the threads and biting lightly at the bearing faces to resist rotation. Its limits must be understood honestly: a spring washer is a **friction device only**. Once a joint has genuinely lost preload under severe vibration, a flattened spring washer offers little resistance to a nut that wants to turn, and on hardened surfaces its bite is minimal. It has its approved places — commonly in less critical applications — but it is never to be treated as the equal of a positive lock, and it is renewed when the joint is disturbed.
 
 A **locking plate** (lock plate) extends the tab idea: a shaped plate that engages flats on two fasteners at once, or a fastener and the structure, tying them together so neither can rotate without moving the plate. Plates are common on gearbox and accessory installations where pairs of fasteners sit close together.
@@ -40,6 +46,12 @@ The **pal-nut** is a thin, pressed spring-steel nut whose formed threads grip th
 
 **Wire locking** — safety wiring — is the most versatile positive locking method in the hangar, and the one whose quality is most visible. A length of soft, corrosion-resistant wire is passed through holes drilled in the heads of bolts, or in nuts and other fittings, and twisted so that the wire runs between two fasteners — or between a fastener and a fixed anchor point — in a direction such that **any tendency of the fastener to loosen pulls the wire tighter and rotates the fastener toward tightening**. That direction is the whole principle. Wire applied in the wrong sense is worse than decoration: it holds the fastener exactly as free to loosen as before, while looking finished. The wire must always be arranged so its pull on each fastener opposes the loosening direction of that fastener's thread.
 
+
+<img src="/figures/originals/frenagem-fig7-72-easa-m6-9-3.jpg" alt="Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-72 (U.S. Government work, public domain).*
+
+
 Fasteners are wired **in pairs or in series**. In a pair, the wire links two fasteners so each locks the other. In a series, one continuous run links several fasteners in sequence, each leg pulling its fastener toward tight. A single fastener with no partner is wired to a convenient fixed anchor — a nearby structure point or a purpose-made hole — chosen so the pull direction is still correct. The run is finished by twisting the wire ends together beyond the last fastener and bending the twisted tail — the **pigtail** — safely against the work, so it cannot snag, chafe or cut the next pair of hands.
 
 Wire selection follows the approved data: **diameter and material are specified for the application** — commonly stainless steel or corrosion-resistant alloys for general use, with other materials where heat or specific environments demand them — and the principle is that the wire must be strong enough to restrain the fastener, soft enough to twist without cracking, and compatible with its environment. The twisting itself is a craft: an even, firm twist along the span, neither so loose that the span sags and can work, nor so tight that the wire is nicked, over-stressed and ready to fail at the twist. The span between fasteners should be taut and lie close to the work, without sharp bends over edges that would chafe it.
@@ -55,6 +67,12 @@ Inspection of finished wire locking is a judgement the examiner expects you to b
 ## Lesson 9.4 — Quick-Release Fasteners, Keys, Circlips and Cotter Pins
 
 Not every closure on an aircraft is a bolted joint. Cowlings and access panels must come off often and go back quickly, and they are held by **quick-release fasteners**: devices that lock with a fraction of a turn or a push, and release the same way. The familiar forms work on a stud-and-receptacle principle — the stud, carried in the panel, engages a receptacle fixed in the structure, and a cam, spring or cross-pin action draws the panel tight and holds it against vibration. Their virtues are speed and repeatability; their disciplines are that the fastener must be **fully engaged** — a quarter-turn stud stopped halfway holds nothing — that the correct length of stud is fitted for the panel stack, and that worn receptacles and bent studs are replaced, because a quick-release fastener that feels slack has already stopped doing its job. Panels and cowlings carry aerodynamic load and, on some installations, structural and fire-zone duties: a row of fasteners with several missing or unengaged is a panel waiting to depart.
+
+
+<img src="/figures/originals/contrapino-fig7-77-easa-m6-9-4.jpg" alt="Cotter pin in a castle nut: the optional method and the preferred method" width="720" loading="lazy" decoding="async">
+
+*Figure — Cotter pin in a castle nut: the optional method and the preferred method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-77 (U.S. Government work, public domain).*
+
 
 **Keys** lock rotating parts to shafts. A key is a precisely fitted block seated half in a keyway in the shaft and half in a keyway in the hub of a gear, pulley or coupling, so that torque passes between shaft and hub by the key's shear and bearing strength rather than by friction alone. Keys must fit their keyways as the data specifies — a slack key hammers its keyway wider with every load reversal — and the assembly is normally further secured against the hub sliding axially off the key by a nut, pin or plate.
 

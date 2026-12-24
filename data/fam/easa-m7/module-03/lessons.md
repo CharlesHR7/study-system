@@ -8,6 +8,12 @@
 
 Hand tools are the oldest technology in the hangar and still the ones that touch the aircraft most. The syllabus asks for the **common hand-tool types**, and the useful way to learn them is by the job each family does to the material: gripping, turning, cutting, striking, and shaping.
 
+
+<img src="/figures/originals/torque-fig7-33-easa-m7-3-1.jpg" alt="Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B" width="720" loading="lazy" decoding="async">
+
+*Figure — Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-33 (U.S. Government work, public domain).*
+
+
 **Turning tools** work on fasteners. Spanners — open-ended, ring, and the socket sets that do most modern work — are sized to the fastener and chosen so the drive is full and square; a spanner that half-fits rounds the fastener and multiplies the job. Screwdrivers are matched to the drive and the blade to the slot or recess, because a mismatched driver cams out and damages the head. Torque wrenches belong to this family too, applying a measured tightening rather than a judged one, under the calibration regime of Lesson 2.4. **Gripping tools** — pliers in their types, from combination and long-nose to the locking and circlip pliers that exist because ordinary jaws cannot do their jobs — hold, form and manipulate; their standing temptation is misuse as substitute spanners, which damages fastener corners and is a workmanship defect, not a shortcut.
 
 **Cutting tools** remove material in controlled amounts: files, graded by cut and coarseness and used with a handle, always; hacksaws with the blade matched to the material and tooth pitch; drills and reamers for holes to size; snips for sheet; chisels for cutting and splitting under a hammer. **Striking tools** — hammers in their weights and faces, soft-faced mallets where a surface must survive the blow, punches to drive, drift and mark — deliver impulse, and are used with eye protection because their failures are fragments. **Shaping and other tools** complete the bench: scrapers, taps and dies for threads, riveting equipment, and the inspection aids — mirror, magnet, light — that extend the hand and the eye into the structure.

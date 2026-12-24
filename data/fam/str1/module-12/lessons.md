@@ -8,6 +8,16 @@
 
 A **rigid fluid line** is metal tubing, cut, bent, flared and joined to carry fuel, oil, hydraulic fluid, air or vacuum between the aircraft's components. It looks like the simplest structure in this course and fails in instructive ways: it work-hardens, it cracks at flares, it chafes through at clamps, and it bursts or leaks when it was made from the wrong material or bent past its limits. The technician who makes and installs lines is doing structural work on a pressure vessel that happens to be long and thin.
 
+
+<img src="/figures/originals/flange-fig9-10-str1-12-1.jpg" alt="Flared tube ends in cutaway: single flare and double flare" width="720" loading="lazy" decoding="async">
+
+*Figure — Flared tube ends in cutaway: single flare and double flare — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-10 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/flaretool-fig9-11-str1-12-1.jpg" alt="The 37-degree flare: the standard angle of AN/MS flared fittings" width="720" loading="lazy" decoding="async">
+
+*Figure — The 37-degree flare: the standard angle of AN/MS flared fittings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-11 (U.S. Government work, public domain).*
+
+
 **Materials** are chosen by pressure, fluid and temperature, and the drawing or manual specifies them. **Aluminium alloy tubing** serves low and medium pressure lines — fuel, oil, vent and instrument lines — in the alloys and tempers the references list, light and easy to form but limited in pressure and fatigue life. **Stainless steel tubing** serves high-pressure hydraulic and pneumatic service, strong and corrosion-resistant at the cost of weight and harder forming. **Copper** survives mainly in older primer and instrument applications, and its known weakness is part of the lesson: copper work-hardens with vibration and age, becomes brittle, and cracks — which is why the references direct annealing or replacement on a schedule of suspicion and why copper has largely yielded to aluminium. Identification is by specification and marking, never by eye alone, and substitution of material, diameter or wall thickness is approved-data business only: a line is a designed part.
 
 **Bending** is done to the line's limits. Every tube has a **minimum bend radius** — set by its diameter, wall and material in the tables of the references and manuals — below which the tube flattens, wrinkles on the inside of the bend and thins on the outside, building tomorrow's crack into today's installation. Bends are made with proper benders that support the tube wall, or by the hand methods the references describe for small tube, keeping the bend smooth, the cross-section round and the flattened portion within the allowable percentage the data sets. A kinked tube is scrap: no straightening restores its section or its fatigue life. Routing is planned before bending — the line must arrive at its fittings without springing, because a line forced into place carries assembly stress forever, and its fittings and flares pay for it in leaks and cracks.
@@ -23,6 +33,12 @@ A **rigid fluid line** is metal tubing, cut, bent, flared and joined to carry fu
 ## Lesson 12.2 — Flexible Hoses and Fittings
 
 Where a line must cross movement — engine to airframe, pump to vibrating structure, control run to flexing mount — the rigid tube gives way to the **flexible hose**: a tube of rubber or of **Teflon** inner core, reinforced with braided textile or stainless steel wire, finished with end fittings that are swaged, clamped or reusable as their design provides. The hose absorbs vibration and movement that would fatigue a rigid line to cracking, and in exchange it brings its own discipline: hoses are life- and condition-limited components whose materials age whether the aircraft flies or not.
+
+
+<img src="/figures/originals/mangueira-fig9-40-str1-12-2.jpg" alt="Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-40 (U.S. Government work, public domain).*
+
 
 Identification is exact. A hose assembly is specified by its **inside diameter**, its pressure rating, its fluid and temperature compatibility and its construction, and the assembly installed must match the part the manual calls for — a fuel hose in an oil line, an unrated hose in a hydraulic pressure line, or a hose whose reinforcement suits a lower pressure are each failures installed on purpose. **Teflon hose** with stainless braid serves high temperature and pressure and resists nearly every aircraft fluid, but it kinks permanently if bent below its radius and it holds a set; rubber hose is more forgiving to handle and more limited in life and temperature. End **fittings** divide into the permanently attached — swaged or crimped by the hose shop with calibrated equipment — and the reusable fittings assembled to the manufacturer's instructions with the correct mandrels and lubricants, the finished assembly then proof-tested as required. Field assembly of hose ends is done only where the fitting's data permits and exactly as it directs; a reusable fitting assembled dry, short of its marks or on a hose of the wrong construction is a blow-off waiting for pressure.
 

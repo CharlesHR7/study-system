@@ -28,6 +28,12 @@ Por fim, **Remoção de rebites**: a extração do rebite danificado furando a c
 **On the ramp:** Conte os rebites de um reparo bem feito e depois os de um mal feito: a resistência mora nos espaçamentos, não na quantidade.
 **Key terms:** *Rebite estrutural* — o fixador permanente deformado na instalação que une chapas transmitindo cargas por cisalhamento entre elas. *Passo e margem de borda* — o passo é a distância entre centros de rebites vizinhos; a margem de borda é a distância do centro do rebite à borda da chapa — ambos definidos pelos dados aprovados. *Remoção de rebites* — a extração do rebite danificado furando a cabeça formada e expulsando a haste sem alargar nem danificar o furo. *Reparos estruturais na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/rebites-fig4-97-anccel1-5-3.jpg" alt="Cabeças de rebite formadas, aceitáveis e defeituosas: cada defeito tem uma causa e uma acção" width="720" loading="lazy" decoding="async">
+
+*Figure — Cabeças de rebite formadas, aceitáveis e defeituosas: cada defeito tem uma causa e uma acção — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-97 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 5.4 — Reparos típicos: remendos, duplicadores e stop drill

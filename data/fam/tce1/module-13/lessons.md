@@ -11,6 +11,16 @@ Finally, **Dynamic damper**: a pendulum fastened to the crankshaft, free to swin
 **On the ramp:** you will not balance a crankshaft, but you will read the engine's instruments and sign around its accessories — know what machine the indications come from, and what its vibrations are trying to say.
 **Key terms:** *Four-stroke cycle* — the reciprocating-engine cycle of intake, compression, power and exhaust completed in four piston strokes and two crankshaft revolutions, so each cylinder fires once in every 720° of rotation. *Master rod* — the connecting rod that joins one piston of each radial-engine row directly to the crankshaft, carrying the articulated rods of all the other pistons in that row. *Dynamic damper* — a pendulum fastened to the crankshaft, free to swing in a small arc, which oscillates out of time with crankshaft vibration and so reduces that vibration to a minimum. *Standard Practices VII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+
+<img src="/figures/originals/cilindro-fig1-17-tce1-13-1.jpg" alt="The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel" width="720" loading="lazy" decoding="async">
+
+*Figure — The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-17 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/motor-explodido-fig1-6-tce1-13-1.jpg" alt="The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories" width="720" loading="lazy" decoding="async">
+
+*Figure — The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-6 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 13.2 — Turbine Engines: Cycles, Compressors and Performance

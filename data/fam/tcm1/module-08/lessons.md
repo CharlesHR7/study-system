@@ -21,6 +21,12 @@ Finally, **Symmetry check**: the verification that paired surfaces and systems m
 **On the ramp:** rigging is the one maintenance act the pilot can feel in the first minute of flight — measure it like someone will bet their hands on it, because they will.
 **Key terms:** *Cable tension* — the rigging load in a control cable, set from the data against ambient temperature and verified with a tensiometer. *Control travel* — the total movement of a surface between its stops, measured and compared with the limits in the data. *Symmetry check* — the verification that paired surfaces and systems move equally and opposite as designed. *Airframe II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+
+<img src="/figures/originals/tensiometro-fig2-75-tcm1-8-2.jpg" alt="The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading" width="720" loading="lazy" decoding="async">
+
+*Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 8.3 — Rotary-Wing Fundamentals: Rotors and Autorotation

@@ -24,6 +24,12 @@
 
 **Clamps do three jobs.** A wiring clamp supports the bundle's weight, holds its routing and separation, and controls its movement under vibration. The clamp type, size and cushion are specified: too small crushes insulation, too large lets the bundle saw inside the clamp, and a clamp without its cushion or with a perished cushion becomes the chafe source it was fitted to prevent.
 
+
+<img src="/figures/originals/ewis-fig11-9a-ewis1-4-2.jpg" alt="Wire-bundle slack between supports: half an inch of deflection at most, under normal hand pressure" width="720" loading="lazy" decoding="async">
+
+*Figure — Wire-bundle slack between supports: half an inch of deflection at most, under normal hand pressure — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 11-9a (U.S. Government work, public domain).*
+
+
 **Spacing is specified, not estimated.** Support spacing — the maximum distance between clamps — is set by the design and the SWPM for the bundle size and zone. Spacing that grows because a clamp was removed for access and not refitted leaves a span free to flex, sag onto structure and fret at its remaining supports. Every clamp you remove goes back, in its place, at its torque or closure standard; a clamp position is not a suggestion.
 
 **Clamp condition is inspection content.** Look for cushions extruded, split or missing; metal bands cutting toward the bundle; clamps rotated so the bundle rests on the band's edge; mounting hardware loose or corroded; and bundles that move inside the clamp when touched gently. Each is a finding with a simple remedy now and an expensive one after the insulation is through.
@@ -39,6 +45,12 @@
 ## Lesson 4.3 — Bend Radius and Slack
 
 **Wire has a minimum bend.** Every wire and cable type has a minimum bend radius — commonly expressed as a multiple of its outside diameter — below which strands are strained, insulation is stretched thin on the outside of the bend and compressed on the inside, and shields and coax geometry are distorted. The SWPM states the values; the habit is simple: bends are swept, never kinked, and never forced around a corner by pulling the bundle tight.
+
+
+<img src="/figures/originals/ewis-fig11-9a-ewis1-4-3.jpg" alt="Wire-bundle slack between supports: half an inch of deflection at most, under normal hand pressure" width="720" loading="lazy" decoding="async">
+
+*Figure — Wire-bundle slack between supports: half an inch of deflection at most, under normal hand pressure — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 11-9a (U.S. Government work, public domain).*
+
 
 **Slack is a feature, not untidiness.** A correctly installed run has deliberate slack: enough to allow connector removal and refitting without strain, to absorb vibration and structural flexing, and to permit one re-termination in the wire's life. A bundle pulled drum-tight looks smart in a photograph and fails in service — every movement loads its terminations, and no repair length remains when a contact must be cut back.
 

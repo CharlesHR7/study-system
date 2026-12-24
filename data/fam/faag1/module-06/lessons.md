@@ -11,6 +11,16 @@ Finally, **Minimum bend radius**: the smallest radius to which a tube may be ben
 **On the ramp:** measure a bend before you admire it: radius, flattening and scratches are findings with limits, not opinions.
 **Key terms:** *Tubing size* — metal tubing is designated by its outside diameter, expressed in sixteenths of an inch by its dash number. *Flare* — the expanded cone formed at a tube end to seal against a fitting — single or double, formed to the specified angle. *Minimum bend radius* — the smallest radius to which a tube may be bent without flattening or weakening it, taken from the approved data. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/flange-fig9-10-faag1-6-1.jpg" alt="Flared tube ends in cutaway: single flare and double flare" width="720" loading="lazy" decoding="async">
+
+*Figure — Flared tube ends in cutaway: single flare and double flare — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-10 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/flaretool-fig9-11-faag1-6-1.jpg" alt="The 37-degree flare: the standard angle of AN/MS flared fittings" width="720" loading="lazy" decoding="async">
+
+*Figure — The 37-degree flare: the standard angle of AN/MS flared fittings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-11 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Flexible Hose: Types, Identification and Life
@@ -20,6 +30,20 @@ Next, **Lay line**: the stripe along a hose that reveals twist: if the line spir
 Finally, **Hose identification**: the markings on a hose stating its size, specification, manufacturer and date of manufacture. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** a straight lay line is a signature: read it on every hose you pass, installed or in stores.
 **Key terms:** *Flexible hose* — a hose of elastomer or synthetic construction with reinforcing braid, used where movement or vibration must be absorbed. *Lay line* — the stripe along a hose that reveals twist: if the line spirals after installation, the hose is twisted and must be corrected. *Hose identification* — the markings on a hose stating its size, specification, manufacturer and date of manufacture. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+
+<img src="/figures/originals/mangueira-fig9-40-faag1-6-2.jpg" alt="Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-40 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/linhas-fig9-16-faag1-6-2.jpg" alt="Fluid-line identification: the word, colour and symbol code for sixteen systems" width="720" loading="lazy" decoding="async">
+
+*Figure — Fluid-line identification: the word, colour and symbol code for sixteen systems — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/etiquetas-fig9-17-faag1-6-2.jpg" alt="Line identification on the line itself: tape wrapped on the tube, or a tag hung on metal band clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Line identification on the line itself: tape wrapped on the tube, or a tag hung on metal band clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-17 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -41,6 +65,16 @@ Finally, **Chafing**: wear caused by contact between a line and structure or ano
 **On the ramp:** replace the cause with the line: a new tube on the same rub point is a defect scheduled, not repaired.
 **Key terms:** *Damage limits (tubing)* — the approved limits for dents, scratches and nicks in tubing, beyond which the section must be replaced. *Proof pressure check* — the pressure test, at the value the approved data states, that verifies a repaired or installed line before service. *Chafing* — wear caused by contact between a line and structure or another line — a defect to be corrected at its cause, not only at its mark. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **General (AMG)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **60 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+
+<img src="/figures/originals/linhas-fig9-16-faag1-6-4.jpg" alt="Fluid-line identification: the word, colour and symbol code for sixteen systems" width="720" loading="lazy" decoding="async">
+
+*Figure — Fluid-line identification: the word, colour and symbol code for sixteen systems — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/etiquetas-fig9-17-faag1-6-4.jpg" alt="Line identification on the line itself: tape wrapped on the tube, or a tag hung on metal band clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Line identification on the line itself: tape wrapped on the tube, or a tag hung on metal band clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-17 (U.S. Government work, public domain).*
+
 
 ---
 

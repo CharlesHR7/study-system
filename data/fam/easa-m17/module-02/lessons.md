@@ -32,6 +32,16 @@ The **composite propeller** is the modern answer: blades built from carbon or gl
 
 Precision about a propeller starts with naming its parts exactly. Distance along the blade is measured in **blade stations**, numbered in inches or centimetres from the centre of the hub, and every angle, chord and thickness in the manual is quoted at a station — the **reference station**, commonly around three-quarters of the radius, is where blade angle is set and checked. The blade's surfaces have names too: the **blade face** is the flat-ish rear surface, the side the pilot sees from the cockpit, which works as the blade's pressure side in the sense of the aerofoil analogy; the **blade back** is the cambered front surface, the thrust side of the section. The **blade shank** is the thickened root portion that enters the hub, shaped for retention rather than for thrust, and the **hub assembly** — barrel, retention and pitch-change mechanism — holds the shanks against the enormous centrifugal pull and, in a variable-pitch propeller, turns them.
 
+
+<img src="/figures/originals/pa-estacoes-fig7-6-easa-m17-2-3.jpg" alt="Propeller blade stations: measured from the centre of the hub in 6-inch increments, each station with its own airfoil section" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade stations: measured from the centre of the hub in 6-inch increments, each station with its own airfoil section — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/cubo-fig7-24-easa-m17-2-3.jpg" alt="The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring" width="720" loading="lazy" decoding="async">
+
+*Figure — The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+
 Around the hub sits the **spinner**, the streamlined fairing over the hub assembly: part aerodynamics, part weather protection, and — because it rotates with the propeller — a part whose security and freedom from cracks matters as much as any blade check. A spinner that is loose, cracked or wrongly indexed after refitting is a defect, not a cosmetic detail.
 
 **On the ramp:** quote the station with every measurement. 'Blade angle out of limits' means nothing until the station, the blade and the protractor position are on the worksheet.
@@ -43,6 +53,12 @@ Around the hub sits the **spinner**, the streamlined fairing over the hub assemb
 ## Lesson 2.4 — Propeller Types and Propeller/Spinner Installation
 
 The syllabus closes construction with the family tree. A **fixed-pitch propeller** has its blade angle set at manufacture — or, in the ground-adjustable type, set on the ground with the propeller stopped — and accepts the compromise that follows. A **controllable-pitch propeller** lets the pilot select blade angle in flight, in its simplest form between two positions. A **constant-speed propeller** goes the whole way: the pilot selects rotational speed, and a governor moves the blade angle continuously to hold it — strictly a controllable-pitch propeller with an automatic brain, and the standard fit on serious piston and turboprop aircraft.
+
+
+<img src="/figures/originals/cubo-fig7-24-easa-m17-2-4.jpg" alt="The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring" width="720" loading="lazy" decoding="async">
+
+*Figure — The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
 
 Installation is construction knowledge because it is done by hand, to the manual: the propeller is offered up to the **crankshaft flange or splined shaft**, located by its dowel or index marks, and secured with its bolts or hub nut torqued **in the prescribed sequence and stages**, then safetied. The **spinner** is refitted with its bulkhead aligned to its index marks so its cut-outs clear the blades exactly as designed. Every step — torque, sequence, safetying, index — is a place where a rushed installation writes a defect the next inspector, or the next flight, will find.
 

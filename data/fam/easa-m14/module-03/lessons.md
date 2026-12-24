@@ -20,6 +20,12 @@ Everything else about the piston engine follows from those two choices: how the 
 
 The engine's skeleton is the **crankcase**: the housing that carries the crankshaft bearings, encloses the oil, and to which the cylinders are bolted. Each **cylinder** is a barrel — steel, finned for air cooling on most aircraft engines — with a head carrying the valves and the spark plugs or injectors. Inside it the **piston**, sealed against the bore by its rings, is driven by the burning gas; the **connecting rod** joins piston to **crankshaft**, converting the piston's straight push into rotation, and the crankshaft's throws set the stroke and the firing geometry of the whole engine.
 
+
+<img src="/figures/originals/cilindro-fig1-17-easa-m14-3-2.jpg" alt="The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel" width="720" loading="lazy" decoding="async">
+
+*Figure — The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-17 (U.S. Government work, public domain).*
+
+
 Cylinders are arranged in the patterns the syllabus names: **opposed** (flat) engines with cylinders in two horizontal banks — the general-aviation standard; **radial** engines with cylinders in a circle around the crankshaft; and **in-line** and **V** arrangements. At the front, a **propeller reduction gear** may intervene between crankshaft and propeller where the engine's efficient rpm is higher than the propeller's. None of this is B2 mechanical practice — but the ignition harness, the induction system and the indicating senders of 14.2 and 14.4 all bolt onto this arrangement.
 
 **On the ramp:** a cylinder's fins, a crankcase breather, a reduction gearbox — each is a place where an electrical sender or harness lives. Know the iron and the wiring makes sense.
@@ -31,6 +37,16 @@ Cylinders are arranged in the patterns the syllabus names: **opposed** (flat) en
 ## Lesson 3.3 — Valve Gear, Carburation, Injection and the Magneto
 
 The valves that admit mixture and release exhaust are worked by the **valve operating mechanism**: a camshaft — driven at half crankshaft speed — with pushrods and rocker arms on most aircraft engines, opening each valve once per cycle against its springs. The mixture they admit is made in one of two ways. **Carburation** mixes fuel with the incoming air in a venturi, where the pressure drop draws fuel from a float chamber in proportion to airflow — simple, and prone to icing as the fuel evaporates in the venturi. **Fuel injection** meters fuel and delivers it under pressure to each cylinder's intake port or directly into the cylinder — more precise, largely immune to carburettor icing, and the standard on larger and diesel engines.
+
+
+<img src="/figures/originals/valvulas-fig1-20-easa-m14-3-3.jpg" alt="Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-20 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/magneto-fig4-17-easa-m14-3-3.jpg" alt="The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor" width="720" loading="lazy" decoding="async">
+
+*Figure — The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-17 (U.S. Government work, public domain).*
+
 
 Ignition on the spark-ignition engine belongs to the **magneto**: a self-contained engine-driven generator and ignition system that needs no aircraft electrical power to run — which is why piston aircraft engines keep turning when the aircraft electrics fail, and why the magneto's switch works by *earthing* it off rather than disconnecting it on. Twin magnetos and two plugs per cylinder are the norm: redundancy and better combustion in one arrangement. Induction and exhaust systems, and the air-cooled cylinders' baffles, complete the arrangement the syllabus lists.
 

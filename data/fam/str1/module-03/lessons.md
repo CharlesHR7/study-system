@@ -8,6 +8,12 @@
 
 A threaded fastener is not interchangeable with the one beside it in the bin, even when the threads match. Aircraft **bolts** are made to controlled specifications, from controlled material, with rolled threads, a defined grip and a head marking that identifies what they are. The first discipline of hardware is therefore identification: before a bolt goes into structure, the technician must be able to say what it is, what it is made of, and whether the approved data for that joint calls for exactly that part.
 
+
+<img src="/figures/originals/parafusos-fig7-19-str1-3-1.jpg" alt="Bolt identification: head types and the head-marking code" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt identification: head types and the head-marking code — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-19 (U.S. Government work, public domain).*
+
+
 Start with the language of the common **AN bolt**. In a designation such as AN4-7A, the AN identifies the specification family, the first number gives the diameter in sixteenths of an inch — an AN4 shank is 4/16, or one-quarter inch — and the number after the dash gives the length in eighths of an inch, so the example is seven-eighths of an inch long under the head. The letter A means the shank is not drilled for a cotter pin; a drilled shank, or a drilled head shown by an H in the code, exists so the fastener can be locked. Added letters change the material: C identifies **corrosion-resistant steel**, and DD identifies an **aluminium alloy** bolt, which is restricted to shear and non-critical applications and never substituted for steel where the data calls for steel.
 
 The **head marking** is the fastener's identity card, forged or stamped on top of the head. A plain raised cross or manufacturer's mark is typical of a standard steel bolt; corrosion-resistant steel bolts carry a single raised dash; aluminium alloy bolts carry two raised dashes; close-tolerance bolts, ground to a tighter shank fit for precision joints, carry a distinctive triangle or speckled marking, depending on the specification. The lesson inside the lesson is that an unmarked or unfamiliar bolt is an unknown bolt. Unknown hardware does not go on an aircraft, however good it looks, because strength you cannot identify is strength you cannot certify.

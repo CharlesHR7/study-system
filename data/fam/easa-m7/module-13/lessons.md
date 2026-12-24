@@ -8,6 +8,15 @@
 
 A control cable is only as strong as its ends. The wire rope itself is made to a specification and tested by its maker; the joint between the rope and the fitting that connects it to the aircraft is made in the workshop, by a person, with a press — and **swaging is the process that makes that joint as strong as the rope it terminates**.
 
+
+<img src="/figures/originals/estirador-fig7-75-easa-m7-13-1.jpg" alt="Turnbuckle safetying: clip-locking and wire wrapping, single and double wrap, four turns minimum" width="720" loading="lazy" decoding="async">
+
+*Figure — Turnbuckle safetying: clip-locking and wire wrapping, single and double wrap, four turns minimum — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/swaging-ac-fig7-11-easa-m7-13-1.jpg" alt="Gauging a swaged terminal: the go/no-go gauge" width="720" loading="lazy" decoding="async">
+*Figure — Gauging a swaged terminal: the go/no-go gauge — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-11 (U.S. Government work, public domain).*
+
+
 In swaging, a metal sleeve or a fitting with a shank is placed over the cable end and **compressed onto the rope by a die under great pressure**, so that the metal of the fitting flows into the spaces between the wires and strands and grips the rope along the whole length of the swage. Done correctly, the fitting does not hold the cable by friction at one point but by a continuous mechanical grip, and a properly swaged terminal will develop the full breaking strength of the cable. Done badly — wrong die, wrong fitting, wrong cable size, insufficient or uneven compression — it makes a joint that looks finished and is not, which is the most dangerous kind of defect in the whole of maintenance practice.
 
 That is why the process is controlled at every step. **The cable, the fitting and the die are a matched set**: each belongs to a stated cable diameter and construction, and mixing them is not ingenuity, it is scrap production. The cable end is cut cleanly, without fraying or flattening the strands, and inserted to the full depth the fitting requires — a fitting swaged on a cable that stops short of full insertion is gripping less rope than its strength assumes. The press is operated for the number of compressions, in the positions, that the tool and fitting instructions state, and the finished swage is then **verified with a go/no-go gauge**: the gauge checks the swaged diameter after compression, and a swage outside the gauged dimension is rejected, not filed smooth and passed.
@@ -43,6 +52,12 @@ One rule governs disposition. Cable criteria are written as limits because cable
 ## Lesson 13.3 — Testing of Control Cables
 
 Inspection finds condition; **testing proves function and measurement**. For control cables, testing has three faces in maintenance practice: proof loading of new or repaired assemblies, measurement of cable tension in the installed system, and the functional check of travel and freedom that closes every cable task. Each answers a different question, and none substitutes for the others.
+
+
+<img src="/figures/originals/tensiometro-fig2-75-easa-m7-13-3.jpg" alt="The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading" width="720" loading="lazy" decoding="async">
+
+*Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
+
 
 **Proof loading** answers: will this assembly's terminations hold? A newly made cable assembly, swaged as Lesson 13.1 described, may be required by the approved data to be loaded to a stated proof load — a load well above anything the assembly will see in service, held for a stated time — and then examined for slipping, cracking or permanent distortion at the terminals. The logic is exact: a termination with a hidden weakness is made to reveal it on the test rig, under control, rather than in the control run, in flight. An assembly that slips at a terminal under proof load is not adjusted and retested into compliance; it is rejected and remade, because the grip that failed once at a stated load has told you what it is.
 

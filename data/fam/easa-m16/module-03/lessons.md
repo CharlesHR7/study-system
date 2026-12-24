@@ -8,6 +8,16 @@
 
 The **crankcase** is the engine's skeleton: it carries the crankshaft bearings, holds the cylinders, mounts the accessories, and contains the oil. In opposed engines it splits into two halves bolted along the centreline, with the crankshaft captured between them. The **crankshaft** itself is a forged steel shaft with main journals running in the case bearings and offset crankpins driving the connecting rods; it carries the propeller flange at the front and the accessory drives at the rear, and hollow passages inside it distribute oil to the bearings and, on constant-speed installations, to the propeller governor circuit.
 
+
+<img src="/figures/originals/motor-explodido-fig1-6-easa-m16-3-1.jpg" alt="The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories" width="720" loading="lazy" decoding="async">
+
+*Figure — The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/cambota-fig1-8-easa-m16-3-1.jpg" alt="The single-throw radial crankshaft: crankpin, journal, crank cheek, counterweight and damping weights" width="720" loading="lazy" decoding="async">
+
+*Figure — The single-throw radial crankshaft: crankpin, journal, crank cheek, counterweight and damping weights — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-8 (U.S. Government work, public domain).*
+
+
 The **camshaft** — gear-driven from the crankshaft at half engine speed, because each valve must open once per two revolutions — carries a lobe for every valve and, on many engines, drives the magnetos, pumps and tachometer. Beneath everything sits the **sump**, the oil reservoir of the wet-sump engine, bolted to the bottom of the case with the oil pump pick-up inside it. Construction questions in this module are mostly *where does it live and what drives it* — build the mental picture now and the systems modules will hang on it.
 
 **On the ramp:** the crankcase split line is why an engine overhaul is a marriage of halves: torque sequence and case-through-studs are not paperwork, they are the bearings' alignment.
@@ -20,6 +30,16 @@ The **camshaft** — gear-driven from the crankshaft at half engine speed, becau
 
 Each **cylinder** is a steel barrel — finned for air cooling — screwed and shrunk into an aluminium head that carries the valves, the spark-plug bushes and the rocker gear. The barrel's inner wall is the surface the piston rides; its finish, taper (choke) and condition decide oil control and compression. The **piston**, aluminium alloy, carries rings in grooves near its crown: **compression rings** above, sealing the combustion pressure, and an **oil-control ring** below, scraping the wall's oil back to the sump. The piston is joined to the connecting rod by the floating **gudgeon pin** (piston pin).
 
+
+<img src="/figures/originals/cilindro-fig1-17-easa-m16-3-2.jpg" alt="The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel" width="720" loading="lazy" decoding="async">
+
+*Figure — The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-17 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/pistao-fig1-14-easa-m16-3-2.jpg" alt="The piston assembly: pin and plug, ring types, head and pin boss, and the design classifications" width="720" loading="lazy" decoding="async">
+
+*Figure — The piston assembly: pin and plug, ring types, head and pin boss, and the design classifications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-14 (U.S. Government work, public domain).*
+
+
 Cylinders live hard lives: the head runs hottest at the exhaust valve, the barrel wears oval with side thrust, and the whole assembly is a replaceable unit — cylinders are removed individually for overhaul or replacement without splitting the case, which is why so much piston-engine maintenance is cylinder work. Valve seats and guides in the head, ring gaps and side clearances in the barrel: the tolerances of Lesson 16.12 are measured mostly here.
 
 **On the ramp:** a cylinder is the engine's consumable heart: compression test low, borescope in hand — this assembly is where you will spend your inspection hours.
@@ -31,6 +51,16 @@ Cylinders live hard lives: the head runs hottest at the exhaust valve, the barre
 ## Lesson 3.3 — Connecting Rods, Manifolds and Valve Mechanisms
 
 The **connecting rod** links piston to crankpin: an I-section steel forging with a small end at the gudgeon pin and a split big end, with precision shell bearings, at the crankshaft. In radial engines one **master rod** carries the crankpin bearing and the other cylinders' link rods pivot on its big end — the arrangement in the photograph of Lesson 1.4. The **inlet manifold** distributes mixture from the carburettor or injection unit to each cylinder's intake port; the **exhaust manifold** collects the hot gas and leads it to the tailpipe, often through a muffler and cabin-heat exchanger — which is why exhaust cracks are a carbon-monoxide hazard, not just a noise.
+
+
+<img src="/figures/originals/bielas-fig1-11-easa-m16-3-3.jpg" alt="Connecting-rod assemblies: plain rod, fork-and-blade, solid-type and split-type master rods" width="720" loading="lazy" decoding="async">
+
+*Figure — Connecting-rod assemblies: plain rod, fork-and-blade, solid-type and split-type master rods — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-11 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/valvulas-fig1-20-easa-m16-3-3.jpg" alt="Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-20 (U.S. Government work, public domain).*
+
 
 The **valve mechanism** turns camshaft rotation into valve motion: lobe, tappet (lifter), pushrod, rocker arm, valve. Hydraulic tappets take up clearance automatically with engine oil pressure; solid lifters are set by adjustment. Valves themselves are steel, the exhaust valve often sodium-filled in its hollow stem to carry heat away, turning slowly by rotators so seat wear spreads evenly. Each valve is closed by springs — usually two, concentric, wound in opposite directions, so a single spring failure does not drop the valve.
 

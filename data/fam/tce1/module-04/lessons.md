@@ -31,6 +31,12 @@ Finally, **Wiring repair limits**: the repairs the manufacturer's wiring manual 
 **On the ramp:** photograph the bundle before you open it — the reassembly you swear you will remember is the one the next shift inherits.
 **Key terms:** *EWIS* — the Electrical Wiring Interconnection System: the wires, terminations, splices, bonding and support that interconnect aircraft systems, maintained under its own instructions for continued airworthiness. *Zonal inspection* — inspection organized by aircraft zone, examining everything in the zone — including wiring — rather than one system at a time. *Wiring repair limits* — the repairs the manufacturer's wiring manual authorizes — splice types, counts and locations — beyond which the wire run is replaced, not repaired. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+
+<img src="/figures/originals/ewis-fig11-9a-tce1-4-3.jpg" alt="Wire-bundle slack between supports: half an inch of deflection at most, under normal hand pressure" width="720" loading="lazy" decoding="async">
+
+*Figure — Wire-bundle slack between supports: half an inch of deflection at most, under normal hand pressure — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 11-9a (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 4.4 — Tools, Test Equipment and the Multimeter Habit

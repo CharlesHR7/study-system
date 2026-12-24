@@ -28,6 +28,12 @@ Por fim, **Calibração**: a comparação periódica de um instrumento ou ferram
 **On the ramp:** Torque é carga controlada: a menos, afrouxa; a mais, alonga o parafuso até a falha.
 **Key terms:** *Torque* — o momento de força aplicado no aperto de um elemento roscado, produto da força pelo comprimento da chave. *Sequência de aperto* — a ordem prescrita de aperto dos parafusos de um conjunto, para assentar as superfícies por igual sem empenar. *Calibração* — a comparação periódica de um instrumento ou ferramenta com um padrão rastreável, com registro do resultado. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/torque-fig7-33-ancbas1-13-3.jpg" alt="Chaves de torque e a fórmula da extensão: com extensão na ponta, a chave marca Tw = Te × A/B" width="720" loading="lazy" decoding="async">
+
+*Figure — Chaves de torque e a fórmula da extensão: com extensão na ponta, a chave marca Tw = Te × A/B — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-33 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 13.4 — Cuidado, guarda e controle de ferramentas

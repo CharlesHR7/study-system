@@ -11,6 +11,12 @@ Finally, **Blade station**: a distance measured from the propeller hub centerlin
 **On the ramp:** read a blade the way you read a wing: twist, angle and condition all vary along its length, and a nick at the tip is aerodynamics, not cosmetics.
 **Key terms:** *Propeller blade angle* — the angle between the chord line of a blade section and the plane of rotation of the propeller. *Pitch* — the distance a propeller would advance in one revolution if it moved through a solid medium at its blade angle, with no slip. *Blade station* — a distance measured from the propeller hub centerline along the blade, used as the reference for blade angle measurement. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/pa-estacoes-fig7-6-faap1-9-1.jpg" alt="Propeller blade stations: measured from the centre of the hub in 6-inch increments, each station with its own airfoil section" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade stations: measured from the centre of the hub in 6-inch increments, each station with its own airfoil section — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 9.2 — Fixed-Pitch and Constant-Speed Propellers
@@ -20,6 +26,28 @@ Next, **Constant-speed propeller**: a propeller system in which a governor varie
 Finally, **Governor**: the engine-driven unit that senses rpm and directs oil pressure to the propeller pitch-change mechanism to hold the selected speed. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** an rpm that hunts is a governor telling you about its oil, its drive or its speeder spring — the propeller is the messenger, not the culprit.
 **Key terms:** *Fixed-pitch propeller* — a propeller whose blade angle cannot be changed in flight, set by its manufacture or by ground adjustment. *Constant-speed propeller* — a propeller system in which a governor varies blade angle automatically to hold the rpm selected by the pilot. *Governor* — the engine-driven unit that senses rpm and directs oil pressure to the propeller pitch-change mechanism to hold the selected speed. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+
+<img src="/figures/originals/governador-fig7-16-faap1-9-2.jpg" alt="The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it" width="720" loading="lazy" decoding="async">
+
+*Figure — The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/governador-underspeed-fig7-17-faap1-9-2.jpg" alt="Inside the governor head: pilot control, speeder spring, flyweights and pilot valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Inside the governor head: pilot control, speeder spring, flyweights and pilot valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-17 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/governador-overspeed-fig7-18-faap1-9-2.jpg" alt="The governor head in three conditions: on speed balanced, underspeed at low RPM, overspeed at high RPM" width="720" loading="lazy" decoding="async">
+
+*Figure — The governor head in three conditions: on speed balanced, underspeed at low RPM, overspeed at high RPM — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-18 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/governador-onspeed-fig7-19-faap1-9-2.jpg" alt="The governor head assembly: pilot control, speeder spring, flyweights and pilot valve" width="720" loading="lazy" decoding="async">
+
+*Figure — The governor head assembly: pilot control, speeder spring, flyweights and pilot valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-19 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/cubo-fig7-24-faap1-9-2.jpg" alt="The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring" width="720" loading="lazy" decoding="async">
+
+*Figure — The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
 
 ---
 

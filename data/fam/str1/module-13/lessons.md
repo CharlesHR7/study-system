@@ -8,6 +8,15 @@
 
 Structure does not end at the skin. Running through the fuselage and wings, over pulleys and through fairleads, are the **control cables** that connect the pilot's hands to the control surfaces — and on a great many aircraft, especially the older and smaller ones the S technician meets constantly, those cables and their fittings are structures work: they carry load, they wear, they corrode, and their failure is a structural failure with flight-control consequences.
 
+
+<img src="/figures/originals/estirador-fig7-75-str1-13-1.jpg" alt="Turnbuckle safetying: clip-locking and wire wrapping, single and double wrap, four turns minimum" width="720" loading="lazy" decoding="async">
+
+*Figure — Turnbuckle safetying: clip-locking and wire wrapping, single and double wrap, four turns minimum — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/swaging-ac-fig7-11-str1-13-1.jpg" alt="Gauging a swaged terminal: the go/no-go gauge" width="720" loading="lazy" decoding="async">
+*Figure — Gauging a swaged terminal: the go/no-go gauge — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-11 (U.S. Government work, public domain).*
+
+
 A control cable is a flexible steel wire rope, built by twisting strands of individual wires. The constructions the data names most often are described by their lay-up — strands and wires per strand — and the choice between them is a trade the designer made: more, finer wires give flexibility for runs over small pulleys; fewer, heavier wires give strength and abrasion resistance on straighter runs. Cables are made in carbon steel, which must be protected against corrosion, and in corrosion-resistant steel for exposed or severe environments. What matters to the technician is that a cable is not generic rope: the replacement is the size, construction and material the data specifies, because strength, stretch and pulley compatibility were all chosen together.
 
 The cable ends at a **terminal**. Terminals are attached by **swaging** — compressing the terminal onto the cable with a press and dies until the metal flows into the strands — or, on some approved applications, by other methods the data names. A swaged terminal is only as good as its process: the correct terminal for the cable size, the correct dies, the full number of compressions in the order the tool maker specifies, and the finished diameter checked with the go/no-go gauge for that terminal. An under-swaged terminal can slip under load; an over-swaged one can crack. The gauge check is not ceremony — it is the only evidence the joint inside the terminal is what it should be, and it is recorded practice wherever the data requires it. Proof loading, where specified, completes the verification.

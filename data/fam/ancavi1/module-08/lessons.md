@@ -19,6 +19,12 @@ Por fim, **Velas de ignição**: os componentes que produzem a centelha na câma
 **On the ramp:** Dois magnetos, duas velas por cilindro: a ignição do pistão é dupla porque a sua falha não pode ser simples.
 **Key terms:** *Magneto* — o gerador autónomo acionado pelo motor que produz a corrente de alta tensão das velas, independente do sistema elétrico da aeronave. *Ignição dupla* — o arranjo de dois magnetos independentes e duas velas por cilindro, que aumenta a segurança e melhora a combustão. *Velas de ignição* — os componentes que produzem a centelha na câmara de combustão, cuja condição, folga e limpeza seguem os dados aprovados do motor. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/magneto-fig4-17-ancavi1-8-2.jpg" alt="O magneto em corte: íman rotativo, bobina, came do platinado, condensador e distribuidor" width="720" loading="lazy" decoding="async">
+
+*Figure — O magneto em corte: íman rotativo, bobina, came do platinado, condensador e distribuidor — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-17 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 8.3 — Ignição de turbinas e partida pneumática

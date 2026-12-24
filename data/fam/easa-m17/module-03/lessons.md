@@ -20,6 +20,24 @@ Hydraulic actuation is the mature form: engine oil, boosted by the governor's pu
 
 The brain of the constant-speed propeller is the **governor** — the constant-speed unit. It is a small engine-driven pump and valve with a speed sensor built in: **flyweights**, spun by the engine, fly outward against a **speeder spring** whose compression the pilot's propeller control sets. On speed, flyweights and spring balance and the valve holds the oil where it is. Overspeed, and the flyweights lift the valve to send oil the way that coarsens the pitch and loads the engine back down; underspeed, and the valve moves the other way. The pilot selects rpm; the governor spends the whole flight making tiny corrections to keep it — the **constant-speed principle** in one sentence.
 
+
+<img src="/figures/originals/governador-fig7-16-easa-m17-3-2.jpg" alt="The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it" width="720" loading="lazy" decoding="async">
+
+*Figure — The propeller governor in its three states: overspeed, underspeed and on speed — flyweights, speeder spring and pilot valve in balance or out of it — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-16 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/governador-underspeed-fig7-17-easa-m17-3-2.jpg" alt="Inside the governor head: pilot control, speeder spring, flyweights and pilot valve" width="720" loading="lazy" decoding="async">
+
+*Figure — Inside the governor head: pilot control, speeder spring, flyweights and pilot valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-17 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/governador-overspeed-fig7-18-easa-m17-3-2.jpg" alt="The governor head in three conditions: on speed balanced, underspeed at low RPM, overspeed at high RPM" width="720" loading="lazy" decoding="async">
+
+*Figure — The governor head in three conditions: on speed balanced, underspeed at low RPM, overspeed at high RPM — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-18 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/governador-onspeed-fig7-19-easa-m17-3-2.jpg" alt="The governor head assembly: pilot control, speeder spring, flyweights and pilot valve" width="720" loading="lazy" decoding="async">
+
+*Figure — The governor head assembly: pilot control, speeder spring, flyweights and pilot valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-19 (U.S. Government work, public domain).*
+
+
 The syllabus pairs the governor with its modern relatives: **electrical and electronic pitch control**, in which an electric motor or actuator in the hub changes the angle and an electronic control unit schedules speed and angle — the arrangement of most modern composite propellers on light aircraft, and of the electronic propeller control integrated with FADEC on turboprops. The sensing changes, the actuator changes; the governing idea — hold the selected speed by trading blade angle against load — does not.
 
 **On the ramp:** a hunting or surging propeller is usually a governing fault, not an engine fault: check the governor, its drive, its oil supply and its control rigging before condemning the engine.
@@ -43,6 +61,12 @@ At the ends of the angle range live the two emergency-and-ground settings. **Fea
 ## Lesson 3.4 — Overspeed Protection
 
 A propeller that loses its load — a shaft failure, a governor failure, a sudden unloading — can run away in seconds, and centrifugal force grows with the **square** of speed: a modest overspeed is a structural event, not a number on a gauge. **Overspeed protection** is therefore layered. The first layer is the governor itself and its correct rigging. Behind it, many installations add an independent **overspeed governor**, set a few percent above the normal governing range, which overrides the main governor and drives the pitch coarse if speed climbs past its setting. Turboprops add further layers — pitch locks that freeze the blades if oil pressure is lost, and fuel-scheduling protection that cuts the engine's power if the propeller still runs away.
+
+
+<img src="/figures/originals/governador-overspeed-fig7-18-easa-m17-3-4.jpg" alt="The governor head in three conditions: on speed balanced, underspeed at low RPM, overspeed at high RPM" width="720" loading="lazy" decoding="async">
+
+*Figure — The governor head in three conditions: on speed balanced, underspeed at low RPM, overspeed at high RPM — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-18 (U.S. Government work, public domain).*
+
 
 For the mechanic, overspeed protection is inspection knowledge: the protections are tested and rigged to the manual, their settings are not field-adjustable by opinion, and **an actual overspeed is a maintenance event** — the propeller and engine are inspected to the manufacturer's overspeed limits before further flight, however well the aircraft seems to run. The tachometer's red line is the visible edge of a structural calculation.
 

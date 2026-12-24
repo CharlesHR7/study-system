@@ -8,6 +8,12 @@
 
 Every maintenance act changes the aircraft a little; some change its weight and its centre of gravity, and the regulatory system treats those two numbers as airworthiness facts, not bookkeeping. An aircraft is certificated inside a **weight and centre-of-gravity envelope**: maximum weights for take-off, landing and zero fuel where they apply, and a CG range within which the aircraft is controllable and its structure is loaded as designed. Fly outside the envelope and the aircraft is, by definition, outside the state its type certificate approves — however sweetly it handles on the day.
 
+
+<img src="/figures/originals/alavanca-fig2-1-reg1-12-1.jpg" alt="Weight and balance on the lever: arm, moment and datum — 100 lb at −50 in balances 200 lb at +25 in" width="720" loading="lazy" decoding="async">
+
+*Figure — Weight and balance on the lever: arm, moment and datum — 100 lb at −50 in balances 200 lb at +25 in — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-1 (U.S. Government work, public domain).*
+
+
 The document that carries the aircraft's side of the story is the **weight and balance report**: the record of the aircraft's empty weight, its empty CG, and the equipment installed, from which every loading calculation starts. The report is part of the aircraft's **technical records** — Standard 625, Appendix C, lists it among them — and it must be **current**. Current is the operative word. A report that describes the aircraft as it was three modifications ago is not an old document; it is a wrong document, and every load sheet built on it inherits the error.
 
 This is where the AME enters the subject, because maintenance is what makes reports go stale. A **major repair or modification** — a structural repair with doubler material, a repaint that adds kilograms of finish, an avionics installation that swaps a rack of radios for a glass panel, seats removed or added — changes empty weight, empty CG, or both. The rule of the system is that the change is **accounted at the time of the work**: the effect is calculated from the data of the items added and removed, or established by **reweighing** where calculation cannot be trusted, and the weight and balance report and the **equipment list** are amended before the aircraft's numbers are used again. The maintenance release certifies the work; the amended report certifies that the work's effect on the aircraft's mass is known.

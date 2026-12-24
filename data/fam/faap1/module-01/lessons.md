@@ -11,6 +11,16 @@ Finally, **Radial engine**: an engine with cylinders arranged in a circle around
 **On the ramp:** name the layout before you open the cowl: the arrangement of the cylinders tells you where the accessories, the intake and the exhaust will be found.
 **Key terms:** *Reciprocating engine* — an engine in which pistons move back and forth in cylinders, driving a crankshaft through connecting rods to produce rotating power. *Opposed engine* — an engine with cylinders arranged in two banks opposite each other on either side of the crankcase, the common layout of light-aircraft engines. *Radial engine* — an engine with cylinders arranged in a circle around the crankcase, in one or two rows, with a single crank throw. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/motor-explodido-fig1-6-faap1-1-1.jpg" alt="The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories" width="720" loading="lazy" decoding="async">
+
+*Figure — The opposed engine exploded: crankcase, crankshaft, camshaft, cylinders, induction and accessories — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-6 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/bielas-fig1-11-faap1-1-1.jpg" alt="Connecting-rod assemblies: plain rod, fork-and-blade, solid-type and split-type master rods" width="720" loading="lazy" decoding="async">
+
+*Figure — Connecting-rod assemblies: plain rod, fork-and-blade, solid-type and split-type master rods — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-11 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.2 — The Four-Stroke Cycle and Valve Timing
@@ -20,6 +30,12 @@ Next, **Valve timing**: the opening and closing of the intake and exhaust valves
 Finally, **Valve overlap**: the period near top center when both the intake and the exhaust valves are open together, aiding the scavenging of the cylinder. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** turn the propeller through a cycle by hand on a training engine: feel where compression resists — that resistance is the cycle made physical.
 **Key terms:** *Four-stroke cycle* — the operating cycle of intake, compression, power and exhaust strokes, completed in two revolutions of the crankshaft. *Valve timing* — the opening and closing of the intake and exhaust valves in relation to piston position, fixed by the camshaft and its drive. *Valve overlap* — the period near top center when both the intake and the exhaust valves are open together, aiding the scavenging of the cylinder. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+
+<img src="/figures/originals/valvulas-fig1-20-faap1-1-2.jpg" alt="Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber" width="720" loading="lazy" decoding="async">
+
+*Figure — Valve types: mushroom and tulip, solid and hollow — the hollow head carries the sodium chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-20 (U.S. Government work, public domain).*
+
 
 ---
 
@@ -31,6 +47,12 @@ Finally, **Crankcase**: the engine's central structure, housing the crankshaft a
 **On the ramp:** a bearing that shows through its overlay is not worn politely — it is reporting distress upstream: find the cause before the case is closed again.
 **Key terms:** *Crankshaft* — the engine's main rotating shaft, converting the reciprocating motion of the pistons into rotary motion through its throws and journals. *Main bearing* — a bearing that supports the crankshaft in the crankcase and carries the loads transmitted from the pistons. *Crankcase* — the engine's central structure, housing the crankshaft and bearings and carrying the cylinders and accessory drives. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/cambota-fig1-8-faap1-1-3.jpg" alt="The single-throw radial crankshaft: crankpin, journal, crank cheek, counterweight and damping weights" width="720" loading="lazy" decoding="async">
+
+*Figure — The single-throw radial crankshaft: crankpin, journal, crank cheek, counterweight and damping weights — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-8 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 1.4 — Cylinder Assembly and Overhaul Principles
@@ -41,6 +63,16 @@ Finally, **Engine overhaul**: the complete disassembly, inspection, repair and r
 **On the ramp:** measure, do not admire: a cylinder that looks fine and measures out of limits is out of limits — the micrometer, not the eye, signs the overhaul.
 **Key terms:** *Cylinder barrel* — the machined tube in which the piston travels, forming the combustion chamber together with the head and the piston crown. *Piston rings* — the spring seals fitted in grooves on the piston that seal combustion pressure and control the oil film on the cylinder wall. *Engine overhaul* — the complete disassembly, inspection, repair and reassembly of an engine in accordance with the manufacturer's overhaul data and limits. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 **Certificate bridge:** this module belongs to the **Powerplant (AMP)** examination of the FAA **mechanic certificate**, under the **Airman Certification Standards (FAA-S-ACS-1)** and 14 CFR Parts 43, 65 and 91 as applicable, the written examination taken as **100 questions in 2.0 hours** to a pass mark of **70 percent**. The course covers the subject as a mechanic should know it; the examination tests the standards the ACS fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved data for the aircraft in front of you.
+
+
+<img src="/figures/originals/cilindro-fig1-17-faap1-1-4.jpg" alt="The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel" width="720" loading="lazy" decoding="async">
+
+*Figure — The cylinder assembly in cutaway: head, valves, piston, pin, connecting rod and barrel — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-17 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/pistao-fig1-14-faap1-1-4.jpg" alt="The piston assembly: pin and plug, ring types, head and pin boss, and the design classifications" width="720" loading="lazy" decoding="async">
+
+*Figure — The piston assembly: pin and plug, ring types, head and pin boss, and the design classifications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-14 (U.S. Government work, public domain).*
+
 
 ---
 

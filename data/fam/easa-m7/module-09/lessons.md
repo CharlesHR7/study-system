@@ -24,6 +24,16 @@ Material governs handling. Aluminium alloy tube is light and corrosion-resistant
 
 A pipe is only as good as its ends, because the ends are where it joins the system and where it leaks or lets go. Rigid pipes are finished in two principal ways. In the **flared fitting**, the tube end is opened into a cone — the flare — which is drawn against a matching conical seat in the fitting by the coupling nut, making a metal-to-metal seal. In the **beaded, or belled, connection**, the end is raised into a bead over which a flexible hose is pushed and clamped. Sub-module 7.9 names both, and the technician must know which end form the installation in front of him requires, because they are not interchangeable and neither can be improvised from the other.
 
+
+<img src="/figures/originals/flange-fig9-10-easa-m7-9-2.jpg" alt="Flared tube ends in cutaway: single flare and double flare" width="720" loading="lazy" decoding="async">
+
+*Figure — Flared tube ends in cutaway: single flare and double flare — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-10 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/flaretool-fig9-11-easa-m7-9-2.jpg" alt="The 37-degree flare: the standard angle of AN/MS flared fittings" width="720" loading="lazy" decoding="async">
+
+*Figure — The 37-degree flare: the standard angle of AN/MS flared fittings — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-11 (U.S. Government work, public domain).*
+
+
 The flare is made with a **flaring tool**: the tube is cut square, deburred inside and out, clamped in a block bored to its size, and a cone is screwed or driven into the end to form the flare to the standard angle for the fitting system in use. Every step carries a defect with it. A tube cut off square and left burred will flare eccentrically and crack at the burr. A flare formed too large will not seat; too small, and it seals on too little metal. **Cracks in the flare — often fine, radial, and easiest to see with the flare clean and well lit — condemn the end outright**, because a cracked flare is a leak that has already started and a fatigue origin under vibration. The remedy is to cut the flare off and form a new one, provided the pipe still has the length and the data permits it.
 
 Belling — beading — raises a ridge near the tube end so that a hose pushed over it and clamped behind the bead cannot blow off under pressure. The bead must be smooth, of the correct height, and free of the scoring that gives the fluid a path under the hose. In both end forms the same inspection logic applies: **the sealing surface is examined as a sealing surface** — smooth, concentric, undamaged, and of the dimensions the fitting expects. A flare that is scratched across its face, a bead that is flattened on one side, a tube end out of round: each is a joint already leaking in principle, waiting only for pressure and time.
@@ -40,6 +50,12 @@ Hoses complete the picture. A flexible hose is a manufactured component with its
 
 Pipes and hoses fail in a small number of honest ways, and inspection is the discipline of looking for exactly those. **The rigid pipe's enemies are cracking, chafing, corrosion and denting.** Cracks start where the pipe has been worked — at flares, at bends, beside clamps — and where vibration concentrates at an unsupported span. Chafing starts wherever the pipe touches structure or a neighbour pipe, and it works quietly through the wall. Corrosion attacks from outside in damp bays and from inside where fluids stand. Dents matter by depth and position: a shallow smooth dent in a straight run may be within limits, while any dent at a bend or flare, or a dent that has creased the wall, is a rejection — the approved data gives the figures, and the inspector's task is to measure against them, not to admire the pipe's general appearance.
 
+
+<img src="/figures/originals/mangueira-fig9-40-easa-m7-9-3.jpg" alt="Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-40 (U.S. Government work, public domain).*
+
+
 Hoses fail differently, because a hose is a reinforced rubber or synthetic component with a life. Inspection looks for **perishing and hardening of the cover, chafing through the outer braid, blistering, weeping at the end fittings, and kinking or twisting from installation**. A hose that has gone hard has lost the flexibility it was installed for; a hose whose cover is chafed to the reinforcement has lost its protection and part of its strength; a hose weeping at the ferrule is telling you the end fitting is letting go. Date and life matter as well: where the manufacturer or the maintenance programme sets a life limit, the hose is changed on life regardless of how well it looks, because the ageing that condemns it happens inside the wall where no lens can reach.
 
 Testing is the proof that inspection cannot give. A pipe that has been made or repaired is **pressure tested before it is trusted**: the system or the component is subjected to the test pressure the approved data specifies — proof testing is normally done with the system fluid or a suitable medium, with the pipe restrained, the joints accessible, and the test watched for the whole of its duration. The evidence sought is negative and absolute: **no leak, no weep, no distortion, no drop of pressure that cannot be accounted for**. A joint that weeps under test is not tightened hopefully and retested until it passes; it is dismantled, its faces inspected, the cause found — a cracked flare, a damaged seat, a crossed thread — corrected, and then tested again as a new joint.
@@ -55,6 +71,12 @@ The record is part of the test. What was tested, to what pressure, with what res
 ## Lesson 9.4 — Installation and Clamping of Pipes
 
 Installation is where a good pipe is either preserved or ruined. The first rule is that **the pipe must fit without force**. A correctly made run aligns with its fittings by hand; if a pipe has to be sprung sideways or pulled up to its connection, the joint will carry that strain for life, the flare will sit cocked on its seat, and vibration will do the rest. Forcing a pipe is not fitting it — the pipe is remade or the routing corrected, and the fitting is never used as the tool to pull the run into shape. The same rule governs the connection sequence: unions are started by hand to prove the threads are true, then tightened to the torque or the turns the data specifies, because a crossed thread in a high-pressure union is a defect installed under torque and hidden by it.
+
+
+<img src="/figures/originals/mangueira-fig9-40-easa-m7-9-4.jpg" alt="Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-40 (U.S. Government work, public domain).*
+
 
 Support is the second rule. Pipes are held by **clamps** at the intervals the approved data states, positioned to support the run without crushing it and to keep spans short enough that vibration cannot build in them. The clamps themselves are cushioned where the data requires — the cushion protects the pipe from the clamp, which would otherwise become the chafe point — and a clamp is fitted so the pipe sits in it naturally, not pinched to one side. **Every clamp is also a decision about what the pipe must not touch**: clearance from structure, from moving controls, from hot components and from other pipes is maintained along the whole run, and where pipes run together they are clamped so they cannot fret against each other.
 

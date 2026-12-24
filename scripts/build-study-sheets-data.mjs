@@ -116,6 +116,29 @@ for (const bf of batchFiles) {
   }
 }
 
+// ---------- figuras originais das fontes oficiais (23/dez/2026) ----------
+// Figuras FAA originais (domínio público) embaladas no cartão da casa
+// Hangar 101 — decisão do Charles das 17:50 de 23/dez/2026 (recorte
+// profissional da figura original; a via dos clones foi aposentada).
+// Blocos definidos em study-sheets/src/originals.mjs e inseridos no
+// diagrama de cada folha, antes da caixa COMO FUNCIONA.
+const { SHEET_ORIGINALS } = await import(path.join(SS, 'src', 'originals.mjs'));
+for (const s of sheets) {
+  const blocks = SHEET_ORIGINALS[s.id];
+  if (!blocks) continue;
+  const marker = 'COMO FUNCIONA — ';
+  const idx = s.diagram.indexOf(marker);
+  let divStart = idx >= 0 ? s.diagram.lastIndexOf('<div style="margin-top:14px;background:linear-gradient', idx) : -1;
+  if (divStart < 0) {
+    // Folhas sem caixa COMO FUNCIONA (ex.: P05, vitrine): inserir antes da
+    // caixa final do painel (a de pegadinha, quando existe).
+    const trap = s.diagram.indexOf('PEGADINHA DE PROVA');
+    divStart = trap >= 0 ? s.diagram.lastIndexOf('<div style="margin-top:14px', trap) : s.diagram.lastIndexOf('</div>');
+  }
+  if (divStart < 0) throw new Error(`originais: ${s.id} sem âncora de inserção no diagrama`);
+  s.diagram = s.diagram.slice(0, divStart) + blocks + '\n    ' + s.diagram.slice(divStart);
+}
+
 // ---------- restauração do legado (correção de rumo, chamada 20/dez) ----------
 // As folhas novas REEMBALAM o Compass legado, não o substituem: o
 // resumão legado entra verbatim (legacyUnits/Concepts/Formulas), a

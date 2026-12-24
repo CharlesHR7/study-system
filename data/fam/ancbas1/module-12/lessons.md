@@ -10,6 +10,12 @@ Por fim, **Momento**: o produto do peso de um item pelo seu braço: o efeito de 
 **On the ramp:** Peso sem posição é metade da informação: o balanceamento mora no produto dos dois.
 **Key terms:** *Datum* — o plano vertical imaginário de referência a partir do qual se medem todas as distâncias horizontais — os braços. *Braço* — a distância horizontal entre o datum e um item, positiva ou negativa conforme a posição em relação ao datum. *Momento* — o produto do peso de um item pelo seu braço: o efeito de rotação desse peso em torno do datum. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/alavanca-fig2-1-ancbas1-12-1.jpg" alt="Peso e balanceamento na alavanca: braço, momento e datum — 100 lb a −50 in equilibram 200 lb a +25 in" width="720" loading="lazy" decoding="async">
+
+*Figure — Peso e balanceamento na alavanca: braço, momento e datum — 100 lb a −50 in equilibram 200 lb a +25 in — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-1 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 12.2 — Pesagem da aeronave
@@ -27,6 +33,16 @@ Em seguida, **Envelope de CG**: a região de combinações de peso e CG dentro d
 Por fim, **Ficha de peso e balanceamento**: o documento que registra o peso vazio, o CG vazio e a lista de equipamentos de cada aeronave, atualizado a cada alteração. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** O CG fora do envelope não é opinião: é física com consequência no primeiro voo.
 **Key terms:** *Centro de gravidade (CG)* — o ponto onde se considera aplicada a resultante de todos os pesos da aeronave, que deve permanecer dentro dos limites aprovados. *Envelope de CG* — a região de combinações de peso e CG dentro da qual a aeronave pode operar com segurança, definida pelo fabricante. *Ficha de peso e balanceamento* — o documento que registra o peso vazio, o CG vazio e a lista de equipamentos de cada aeronave, atualizado a cada alteração. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+
+<img src="/figures/originals/envelope-cg-fig5-8-ancbas1-12-3.jpg" alt="O envelope de momentos do CG: o peso carregado contra o momento, dentro dos limites de descolagem e aterragem" width="720" loading="lazy" decoding="async">
+
+*Figure — O envelope de momentos do CG: o peso carregado contra o momento, dentro dos limites de descolagem e aterragem — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-8 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/formula-cg-fig3-7-ancbas1-12-3.jpg" alt="O cálculo do CG trabalhado do princípio ao fim: CG = momento total ÷ peso total = 65.756 ÷ 2.006 = 32,8 in atrás do datum" width="720" loading="lazy" decoding="async">
+
+*Figure — O cálculo do CG trabalhado do princípio ao fim: CG = momento total ÷ peso total = 65.756 ÷ 2.006 = 32,8 in atrás do datum — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

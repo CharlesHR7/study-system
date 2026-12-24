@@ -10,6 +10,20 @@ Por fim, **Sincronização do magneto (timing)**: o ajuste do instante em que o 
 **On the ramp:** O magneto é a razão de um motor a pistão continuar a trabalhar com a bateria morta: ele gera a própria energia, e é por isso que se trata com respeito redobrado.
 **Key terms:** *Magneto* — o gerador autónomo acionado pelo motor que produz a corrente de alta tensão das velas, independente do sistema elétrico da aeronave. *Ignição dupla* — o arranjo de dois magnetos independentes e duas velas por cilindro, que aumenta a segurança e melhora a combustão. *Sincronização do magneto (timing)* — o ajuste do instante em que o magneto dispara em relação à posição do pistão, verificado e regulado conforme os dados aprovados. *Ignição na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/magneto-fig4-17-ancgmp1-5-1.jpg" alt="O magneto em corte: íman rotativo, bobina, came do platinado, condensador e distribuidor" width="720" loading="lazy" decoding="async">
+
+*Figure — O magneto em corte: íman rotativo, bobina, came do platinado, condensador e distribuidor — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-17 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/egap-fig4-51-ancgmp1-5-1.jpg" alt="Verificação do E-gap pela janela de inspecção: as marcas de sincronização alinhadas, e desalinhadas" width="720" loading="lazy" decoding="async">
+
+*Figure — Verificação do E-gap pela janela de inspecção: as marcas de sincronização alinhadas, e desalinhadas — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-51 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/timing-fig4-50-ancgmp1-5-1.jpg" alt="Marcas de sincronização na posição de disparo do cilindro n.º 1: o dente chanfrado vermelho na janela" width="720" loading="lazy" decoding="async">
+
+*Figure — Marcas de sincronização na posição de disparo do cilindro n.º 1: o dente chanfrado vermelho na janela — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-50 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 5.2 — Velas, cabos e manutenção da ignição
@@ -18,6 +32,12 @@ Em seguida, **Chicote de ignição**: o conjunto de cabos blindados que conduz a
 Por fim, **Folga de elétrodos**: a distância entre os elétrodos da vela, medida e ajustada com calibre próprio contra o valor dos dados aprovados — nunca de memória. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Retire as velas por ordem e leia-as como um diário: cor, depósitos e desgaste contam a combustão de cada cilindro.
 **Key terms:** *Vela de ignição* — o elemento que produz a centelha dentro do cilindro, com gama térmica e folga de elétrodos definidas para o motor. *Chicote de ignição* — o conjunto de cabos blindados que conduz a alta tensão do magneto às velas, cuja blindagem também protege os rádios de interferências. *Folga de elétrodos* — a distância entre os elétrodos da vela, medida e ajustada com calibre próprio contra o valor dos dados aprovados — nunca de memória. *Ignição na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+
+<img src="/figures/originals/egap-fig4-51-ancgmp1-5-2.jpg" alt="Verificação do E-gap pela janela de inspecção: as marcas de sincronização alinhadas, e desalinhadas" width="720" loading="lazy" decoding="async">
+
+*Figure — Verificação do E-gap pela janela de inspecção: as marcas de sincronização alinhadas, e desalinhadas — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-51 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

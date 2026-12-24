@@ -11,6 +11,12 @@ Finally, **E-gap angle**: the magneto rotor position, a set number of degrees pa
 **On the ramp:** a magneto does not care whether the battery lives or dies — treat every propeller as live when the switch and the P-leads are in doubt.
 **Key terms:** *Magneto* — a self-contained engine-driven ignition generator that produces high-voltage pulses for the spark plugs without external electrical power. *Breaker points* — the contacts in the magneto that open at the timed instant to collapse the primary circuit and induce the high-voltage spark. *E-gap angle* — the magneto rotor position, a set number of degrees past neutral, at which the breaker points open for maximum spark energy. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/magneto-fig4-17-faap1-6-1.jpg" alt="The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor" width="720" loading="lazy" decoding="async">
+
+*Figure — The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 6.2 — Ignition Timing and Harnesses
@@ -20,6 +26,16 @@ Next, **Ignition harness**: the shielded set of high-tension leads that carries 
 Finally, **Spark plug**: the component that delivers the ignition spark across its electrode gap inside the combustion chamber. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** timing drifts with point wear, quietly and in the retarding direction: an engine that has lost its crispness may simply be firing late.
 **Key terms:** *Ignition timing* — the setting of the spark to occur at the specified crankshaft position before top center on the compression stroke. *Ignition harness* — the shielded set of high-tension leads that carries the magneto's output to the spark plugs in firing order. *Spark plug* — the component that delivers the ignition spark across its electrode gap inside the combustion chamber. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+
+<img src="/figures/originals/egap-fig4-51-faap1-6-2.jpg" alt="Checking the E-gap through the inspection window: the timing marks aligned, and misaligned" width="720" loading="lazy" decoding="async">
+
+*Figure — Checking the E-gap through the inspection window: the timing marks aligned, and misaligned — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-51 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/timing-fig4-50-faap1-6-2.jpg" alt="Timing marks at the number-one firing position: the red chamfered tooth in the timing window" width="720" loading="lazy" decoding="async">
+
+*Figure — Timing marks at the number-one firing position: the red chamfered tooth in the timing window — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-50 (U.S. Government work, public domain).*
+
 
 ---
 

@@ -20,6 +20,12 @@ The piston engine is started by turning it: an **electric starter motor**, engag
 
 The **magneto** is a self-contained ignition generator: it makes its own electricity, which is why aircraft ignition owes nothing to the aircraft battery. Inside, a **rotating magnet** driven from the engine turns within a soft-iron frame carrying the coil. The **primary winding** of few turns builds current as the magnetic flux grows; at the precise firing position the **contact breaker points** open, the flux collapses violently, and the **secondary winding** of many thousands of turns transforms the collapse into a pulse of some 20 000 volts. A **condenser** across the points absorbs the primary self-induction, sharpening the collapse and sparing the points from arcing.
 
+
+<img src="/figures/originals/magneto-fig4-17-easa-m16-7-2.jpg" alt="The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor" width="720" loading="lazy" decoding="async">
+
+*Figure — The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-17 (U.S. Government work, public domain).*
+
+
 A **distributor** — geared at half speed on four-stroke engines — routes each pulse to the correct cylinder's plug lead in firing order. At cranking speed the magneto turns too slowly to spark well, so an **impulse coupling** (or a booster/shower-of-sparks system) snaps the magnet through the firing point to give a fat, retarded starting spark, then locks solid at running speed. Most engines carry **two magnetos**, each firing its own set of plugs — two plugs per cylinder — for combustion efficiency and for redundancy: either magneto alone runs the engine.
 
 **On the ramp:** the magneto is an engine-driven generator that needs the aircraft for nothing: switch off means grounding its primary — remember that when we reach the safety lesson of Module 7's world and the live-magneto hazard here.
@@ -43,6 +49,16 @@ The **spark plug** is the business end: a steel shell screwed into the head, a c
 ## Lesson 7.4 — Low and High Tension Systems; Timing and the Magneto Check
 
 Ignition systems divide by voltage architecture. In the **low-tension system**, the magneto produces low voltage that is carried to a transformer coil at each plug, where it is stepped up — the high-tension energy travels only centimetres, which suited large radials with long harness runs. The **high-tension system** — the universal light-aircraft arrangement — makes the full spark voltage in the magneto and sends it down the harness. Know both, and know which you are looking at: their components and their faults are not interchangeable.
+
+
+<img src="/figures/originals/egap-fig4-51-easa-m16-7-4.jpg" alt="Checking the E-gap through the inspection window: the timing marks aligned, and misaligned" width="720" loading="lazy" decoding="async">
+
+*Figure — Checking the E-gap through the inspection window: the timing marks aligned, and misaligned — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-51 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/timing-fig4-50-easa-m16-7-4.jpg" alt="Timing marks at the number-one firing position: the red chamfered tooth in the timing window" width="720" loading="lazy" decoding="async">
+
+*Figure — Timing marks at the number-one firing position: the red chamfered tooth in the timing window — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-50 (U.S. Government work, public domain).*
+
 
 **Timing** ties the magneto to the engine: internally, the points must open at the magneto's own most efficient position (the E-gap); externally, the magneto is set so that opening occurs at the specified crankshaft angle before top dead centre — commonly around 20–25 degrees. The in-service check is the **magneto (rpm-drop) check** on the run-up: each magneto off in turn, a small specified rpm drop expected; no drop suggests a magneto not grounding (a live-mag hazard on shutdown), an excessive drop or roughness names a sick ignition side. Timing drift — worn points, a slipped drive — shows first as lost power and hard starting.
 

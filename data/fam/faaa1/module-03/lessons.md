@@ -11,6 +11,12 @@ Finally, **Control travel**: the total angular movement of a control surface fro
 **On the ramp:** rig to the data, not to feel: travel, tension and neutral are numbers on a chart before they are a hand on the stick.
 **Key terms:** *Primary flight controls* — the movable surfaces — ailerons, elevator and rudder — that control the aircraft about its roll, pitch and yaw axes. *Rigging* — the adjustment of flight control travels, cable tensions and surface positions to the values in the approved data. *Control travel* — the total angular movement of a control surface from stop to stop, measured against the limits in the approved data. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
+
+<img src="/figures/originals/tensiometro-fig2-75-faaa1-3-1.jpg" alt="The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading" width="720" loading="lazy" decoding="async">
+
+*Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Cable Systems, Pulleys and Fairleads
@@ -20,6 +26,12 @@ Next, **Turnbuckle**: a threaded tensioning device joining cable terminals, adju
 Finally, **Fairlead**: a guide that supports a cable and prevents chafing where the cable changes direction slightly or passes structure, without changing its direction of pull. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** inspect a cable where it works hardest — over the pulley, at the fairlead, inside the sleeve: that is where the strands break first.
 **Key terms:** *Control cable* — a flexible steel cable — by construction 7x7 or 7x19 — that transmits control forces in tension between the cockpit and the surface. *Turnbuckle* — a threaded tensioning device joining cable terminals, adjusted to set cable tension and safetied when the adjustment is final. *Fairlead* — a guide that supports a cable and prevents chafing where the cable changes direction slightly or passes structure, without changing its direction of pull. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
+
+
+<img src="/figures/originals/tensiometro-fig2-75-faaa1-3-2.jpg" alt="The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading" width="720" loading="lazy" decoding="async">
+
+*Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
+
 
 ---
 

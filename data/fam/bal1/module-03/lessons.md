@@ -8,6 +8,12 @@
 
 The **heater system** consists of **propane burners** (one or more), **fuel tanks** that store liquid propane, and **fuel lines** that carry the propane from the tanks to the burners. A typical burner is built from a valve block, burner can, coil assembly, liquid fire jet assembly, ignitor assembly and pilot light assembly; double installations add gimbal blocks and a pressure gauge assembly. Heaters in use typically produce approximately **20 million BTU** of output, and output falls with altitude — a power loss generally considered to be **four percent per thousand feet**.
 
+
+<img src="/figures/originals/mangueira-fig9-40-bal1-3-1.jpg" alt="Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps" width="720" loading="lazy" decoding="async">
+
+*Figure — Flexible hose installation, wrong and right: slack, lay line, bend radius and support clamps — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-40 (U.S. Government work, public domain).*
+
+
 **Propane** is stored as a liquid in one or more tanks in the basket. A withdrawal tube at the tank valve draws **liquid propane from the bottom**, and fuel hoses carry it to the burner. There are **two types of pilot light systems**:
 
 - **Liquid pilot light** — liquid propane is diverted from the main supply line at the heater through a pilot shut-off valve, passes through a vapor converter and regulator, and reaches a pilot head. A **piezo-electric system** ignites the vapor at inflation on most heaters, though many balloonists prefer a striker.

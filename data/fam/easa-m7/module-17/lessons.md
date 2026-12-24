@@ -8,6 +8,16 @@
 
 Every weight and balance calculation is built from three quantities, and the student who masters them owns the whole subject. **Weight** is the easy one — what the item or the aircraft weighs. The **arm** is the item's distance from a fixed reference plane called the **datum**, a plane chosen by the manufacturer, often at or ahead of the nose, from which every station on the aircraft is measured. The **moment** is the product of the two: weight multiplied by arm, the item's tendency to rotate the aircraft about its balance point, expressed in kilogram-metres or pound-inches according to the type's documents.
 
+
+<img src="/figures/originals/alavanca-fig2-1-easa-m7-17-1.jpg" alt="Weight and balance on the lever: arm, moment and datum — 100 lb at −50 in balances 200 lb at +25 in" width="720" loading="lazy" decoding="async">
+
+*Figure — Weight and balance on the lever: arm, moment and datum — 100 lb at −50 in balances 200 lb at +25 in — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-1 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/formula-cg-fig3-7-easa-m7-17-1.jpg" alt="The CG computation worked end to end: CG = total moment ÷ total weight = 65,756 ÷ 2,006 = 32.8 in behind the datum" width="720" loading="lazy" decoding="async">
+
+*Figure — The CG computation worked end to end: CG = total moment ÷ total weight = 65,756 ÷ 2,006 = 32.8 in behind the datum — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (U.S. Government work, public domain).*
+
+
 The **centre of gravity** is where those moments balance: the single point at which the aircraft's whole weight can be considered to act. Its position is found by the calculation that this sub-module exists to teach: **add the moments of everything on board, and divide the total moment by the total weight**. The result is an arm — the CG's distance from the datum — which is then compared with the limits for the aircraft's weight. On many types the position is also expressed as a **percentage of the mean aerodynamic chord**, the CG's location along the wing's chord expressed against the chord's length, because the aerodynamic behaviour that the limits protect is tied to the wing.
 
 None of this arithmetic is free-standing. It is done **from the relevant documents, and only from them**: the aircraft flight manual carries the certificated limits, the loading instructions and the data for variable loads; the **weight schedule** carries this individual aircraft's basic weight and CG; the load and trim documentation applies the two together for a specific flight. The technician's skill is not inventing numbers but knowing which document owns which figure — limits from the flight manual, the aircraft's own state from its weight schedule, the flight's loading from the load sheet — and refusing to mix sources.
@@ -23,6 +33,12 @@ Two habits separate competent balance work from dangerous arithmetic. The first 
 ## Lesson 17.2 — Balance Limits and the Weight Schedule
 
 The centre of gravity is not free to wander. For every aircraft there is a **certificated envelope**: at any given weight, the CG must lie between a **forward limit** and an **aft limit**, and those limits can themselves vary with weight, which is why they are drawn as an envelope rather than quoted as two numbers. The forward limit protects controllability and loads: too far forward, the elevator may lack the authority to raise the nose at low speed, stick forces grow heavy, and the nose gear carries loads it was not meant to bear on the ground. The **aft limit protects stability**: as the CG moves aft the aircraft's natural tendency to return to its trimmed state weakens, until beyond the limit the aircraft may be unstable and unable to recover from a stall. Neither limit is advisory. An aircraft loaded within its maximum weight but outside its CG envelope is **not in a condition for safe flight**, and no signature can make it so.
+
+
+<img src="/figures/originals/envelope-cg-fig5-8-easa-m7-17-2.jpg" alt="The CG moment envelope: the loaded weight against the moment, inside the takeoff and landing limits" width="720" loading="lazy" decoding="async">
+
+*Figure — The CG moment envelope: the loaded weight against the moment, inside the takeoff and landing limits — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-8 (U.S. Government work, public domain).*
+
 
 Against those limits stands the aircraft's own starting point, recorded in its **weight schedule** — the document that states this individual aircraft's **basic weight** (the aircraft in its defined basic state, including unusable fuel, operating fluids and the basic equipment), the CG position that goes with it, and the equipment included in that state. Every loading calculation begins from the weight schedule's figures. That is why the schedule is a living document: **fit or remove equipment, repaint, repair structure, and the basic weight and CG change** — and the schedule must be amended, by calculation from the known weights and arms of the change or, when the change is large or its data uncertain, by reweighing the aircraft.
 

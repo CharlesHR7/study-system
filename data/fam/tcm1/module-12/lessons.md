@@ -31,6 +31,12 @@ Finally, **Starter system**: the electric or inertia mechanism that rotates the 
 **On the ramp:** treat every propeller as if the magneto switch is lying to you — because one day, in one aircraft, it will be.
 **Key terms:** *Magneto* — the self-contained ignition generator whose timing to the engine decides spark quality and engine manners. *Ignition timing* — the setting of spark delivery relative to piston position, checked and set to the data. *Starter system* — the electric or inertia mechanism that rotates the engine for starting, with its engagement and disengagement protection. *Powerplant I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+
+<img src="/figures/originals/magneto-fig4-17-tcm1-12-3.jpg" alt="The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor" width="720" loading="lazy" decoding="async">
+
+*Figure — The magneto in cutaway: rotating magnet, coil, breaker cam, capacitor and distributor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-17 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 12.4 — Lubrication, Cooling and Engine Indications

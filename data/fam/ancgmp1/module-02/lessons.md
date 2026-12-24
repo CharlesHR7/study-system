@@ -19,6 +19,32 @@ Por fim, **Cilindro, pistão e biela**: o cilindro guia o pistão e contém a co
 **On the ramp:** Compare um motor em linha, um radial e um oposto no hangar: a mesma função, três geometrias — e três acessos de manutenção diferentes.
 **Key terms:** *Motor oposto (boxer)* — o motor a pistão com duas bancadas de cilindros opostas no mesmo plano, arranjo dominante na aviação ligeira pela compacidade e pelo arrefecimento. *Cárter e virabrequim* — o cárter é a estrutura que aloja e alinha o virabrequim e os apoios; o virabrequim transforma o movimento dos pistões em rotação e entrega a potência ao eixo da hélice. *Cilindro, pistão e biela* — o cilindro guia o pistão e contém a combustão; o pistão recebe a pressão dos gases; a biela liga o pistão ao virabrequim transmitindo a força. *Teoria de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+
+<img src="/figures/originals/cilindro-fig1-17-ancgmp1-2-2.jpg" alt="O conjunto do cilindro em corte: cabeça, válvulas, pistão, pino, biela e camisa" width="720" loading="lazy" decoding="async">
+
+*Figure — O conjunto do cilindro em corte: cabeça, válvulas, pistão, pino, biela e camisa — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-17 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/motor-explodido-fig1-6-ancgmp1-2-2.jpg" alt="O motor oposto explodido: cárter, cambota, árvore de cames, cilindros, indução e acessórios" width="720" loading="lazy" decoding="async">
+
+*Figure — O motor oposto explodido: cárter, cambota, árvore de cames, cilindros, indução e acessórios — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-6 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/bielas-fig1-11-ancgmp1-2-2.jpg" alt="Conjuntos de bielas: biela simples, fork-and-blade, biela-mestra sólida e biela-mestra bipartida" width="720" loading="lazy" decoding="async">
+
+*Figure — Conjuntos de bielas: biela simples, fork-and-blade, biela-mestra sólida e biela-mestra bipartida — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-11 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/pistao-fig1-14-ancgmp1-2-2.jpg" alt="O conjunto do pistão: pino e bujão, tipos de anéis, cabeça e boss do pino, e as classificações de desenho" width="720" loading="lazy" decoding="async">
+
+*Figure — O conjunto do pistão: pino e bujão, tipos de anéis, cabeça e boss do pino, e as classificações de desenho — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-14 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/cambota-fig1-8-ancgmp1-2-2.jpg" alt="A cambota de um motor radial de um só lançamento: moente, munhão, braço, contrapeso e pesos amortecedores" width="720" loading="lazy" decoding="async">
+
+*Figure — A cambota de um motor radial de um só lançamento: moente, munhão, braço, contrapeso e pesos amortecedores — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-8 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/valvulas-fig1-20-ancgmp1-2-2.jpg" alt="Tipos de válvulas: cogumelo e tulipa, maciças e ocas — a cabeça oca guarda a câmara de sódio" width="720" loading="lazy" decoding="async">
+
+*Figure — Tipos de válvulas: cogumelo e tulipa, maciças e ocas — a cabeça oca guarda a câmara de sódio — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-20 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 2.3 — O motor a reação: ciclo Brayton e a turbina a gás

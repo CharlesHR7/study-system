@@ -11,6 +11,16 @@ Finally, **Grip length**: the unthreaded portion of a bolt that must fill the jo
 **On the ramp:** never install hardware from memory of what it looks like: read the marking, check the part number, then pick up the wrench.
 **Key terms:** *Specification* — the document that fixes the material, dimensions and performance a part must meet to carry its identity. *Fastener identification* — the markings, part numbers and standards by which a fastener's type, material and strength are known before installation. *Grip length* — the unthreaded portion of a bolt that must fill the joint, so threads never bear in the shear plane the data forbids. *Standard Practices III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
+
+<img src="/figures/originals/parafusos-fig7-19-tcm1-3-1.jpg" alt="Bolt identification: head types and the head-marking code" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt identification: head types and the head-marking code — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-19 (U.S. Government work, public domain).*
+
+<img src="/figures/originals/frenagem-fig7-72-tcm1-3-1.jpg" alt="Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring methods: the eight standard methods, each in its own frame — the wire always pulls each fastener toward tightening the next — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-72 (U.S. Government work, public domain).*
+
+
 ---
 
 ## Lesson 3.2 — Rivets, Special Fasteners, Cables and Bearings
@@ -30,6 +40,12 @@ Next, **Tool control**: the accounting of every tool taken to the aircraft, so n
 Finally, **Calibration**: the periodic comparison of a measuring instrument against a known standard, recorded and traceable. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** count your tools onto the aircraft and count them off again; the count that matters is the one done before the panel closes.
 **Key terms:** *Torque wrench* — a measuring instrument that applies a specified clamping load; it is calibrated, stored unloaded and never used as a breaker bar. *Tool control* — the accounting of every tool taken to the aircraft, so nothing is left inside structure, intakes or control runs. *Calibration* — the periodic comparison of a measuring instrument against a known standard, recorded and traceable. *Standard Practices III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
+
+
+<img src="/figures/originals/torque-fig7-33-tcm1-3-3.jpg" alt="Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B" width="720" loading="lazy" decoding="async">
+
+*Figure — Torque wrenches and the extension formula: with an extension on the drive end, the wrench reads Tw = Te × A/B — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-33 (U.S. Government work, public domain).*
+
 
 ---
 
