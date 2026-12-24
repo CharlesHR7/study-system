@@ -36,7 +36,6 @@ Installation care for coaxial cable is therefore a short list with no exceptions
 
 **Key terms:** *High-tension cable* — heavily insulated cable carrying ignition pulses at thousands of volts from magneto or ignition unit to spark plug. *Coaxial cable* — a cable with a central conductor, dielectric, and a concentric outer conductor, whose geometry fixes its impedance. *Characteristic impedance* — the radio-frequency property of a coaxial cable, in ohms, fixed by its dimensions and dielectric; the system is matched to it. *Dielectric* — the insulating material between a coaxial cable's conductors, part of what determines its impedance. *Minimum bend radius* — the tightest bend permitted for a cable without damaging its insulation or, in coaxial cable, its impedance.
 
-<img 
 
 <img src="/figures/originals/magneto-circuit-fig4-6-easa-m6-16-2.jpg" alt="Components of a high-tension magneto circuit" width="720" loading="lazy" decoding="async">
 
@@ -46,7 +45,7 @@ Installation care for coaxial cable is therefore a short list with no exceptions
 <img src="/figures/originals/high-tension-fig4-37-easa-m6-16-2.jpg" alt="High-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — High-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-37 (U.S. Government work, public domain).*
-src="/figures/originals/coaxial-cable-fig11-94-easa-m6-16-2.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/coaxial-cable-fig11-94-easa-m6-16-2.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
 
 *Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
 

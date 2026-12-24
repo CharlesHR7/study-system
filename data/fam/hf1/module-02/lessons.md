@@ -23,12 +23,11 @@ Teamwork and communication are also "People" issues: safe and efficient companie
 
 **Key terms:** *PEAR* — People · Environment · Actions · Resources, the chapter's model of a human-factors program. *People factors* — physical, physiological, psychological and psychosocial. *Matching* — assigning tasks to the person's actual characteristics (size, strength, age, eyesight), not to an identical standard.
 
-<img 
 
 <img src="/figures/originals/pear-environment-fig14-13-hf1-2-1.jpg" alt="Environment in which they work" width="720" loading="lazy" decoding="async">
 
 *Figure — Environment in which they work — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-13 (U.S. Government work, public domain).*
-src="/figures/originals/pear-people-fig14-12-hf1-2-1.jpg" alt="People who do the job" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pear-people-fig14-12-hf1-2-1.jpg" alt="People who do the job" width="720" loading="lazy" decoding="async">
 
 *Figure — People who do the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-12 (U.S. Government work, public domain).*
 

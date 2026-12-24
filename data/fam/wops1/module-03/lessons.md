@@ -18,12 +18,11 @@
 
 **Key terms:** *De-icing* — removing contamination already adhering to a surface; *Anti-icing* — protecting a clean surface against contamination returning; *Thickened fluid* — fluid formulated to cling as a protective film on the surface; *Shear off* — the fluid film flowing off the wing under takeoff airflow.
 
-<img 
 
 <img src="/figures/originals/no-direct-fig15-39-wops1-3-1.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-wops1-3-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-wops1-3-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 

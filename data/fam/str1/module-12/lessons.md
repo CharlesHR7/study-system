@@ -28,7 +28,6 @@ A **rigid fluid line** is metal tubing, cut, bent, flared and joined to carry fu
 
 **Key terms:** *Rigid fluid line* — a metal tube line carrying fluid or air between aircraft components. *Minimum bend radius* — the smallest radius a tube may be bent to without flattening, wrinkling or thinning beyond limits. *Double flare* — a flare folded back on itself, giving a double wall thickness at the sealing face. *Work hardening* — the hardening and embrittlement of metal, notably copper tube, by repeated flexing and vibration.
 
-<img 
 
 <img src="/figures/originals/fluid-line-fig9-17-str1-12-1.jpg" alt="Fluid line identification using: tape and decals (A) and metal tags (B)" width="720" loading="lazy" decoding="async">
 
@@ -43,7 +42,7 @@ A **rigid fluid line** is metal tubing, cut, bent, flared and joined to carry fu
 <img src="/figures/originals/tube-bending-fig9-5-str1-12-1.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
 
 *Figure — tube bending — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-5 (U.S. Government work, public domain).*
-src="/figures/originals/sine-wave-fig1-29-str1-12-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/sine-wave-fig1-29-str1-12-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
 
 *Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
 
@@ -92,12 +91,11 @@ More fluid lines fail from their installation than from their manufacture. This 
 
 **Key terms:** *Cushioned clamp* — a line support clamp with an insulating cushion that prevents metal-to-metal contact and chafe. *Separation* — the required clearances between fluid lines and controls, wiring, heat and other systems. *Chafing* — wear by rubbing contact between a line and structure, another line or a clamp; a leading cause of line failure. *Bonding* — deliberate electrical connection of components to give static and fault currents a safe path.
 
-<img 
 
 <img src="/figures/originals/bolt-nut-fig9-146-str1-12-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
-src="/figures/originals/bonding-jumpers-fig9-145-str1-12-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bonding-jumpers-fig9-145-str1-12-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
 *Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 

@@ -21,7 +21,6 @@ Finally, **Specific gravity**: the measure of a lead-acid battery's electrolyte 
 **On the ramp:** a battery that cranks slowly on a warm morning is announcing the cold morning it will not crank at all — capacity tests exist so the announcement is heard in the shop.
 **Key terms:** *Aircraft battery* — the rechargeable battery that supplies power for starting and for essential loads when no generator is online. *Starter contactor* — the heavy-duty relay that connects the battery to the starter motor under control of the start switch. *Specific gravity* — the measure of a lead-acid battery's electrolyte density, indicating its state of charge when read with a hydrometer. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/nickel-cadmium-fig12-198-faap1-10-2.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
 
@@ -36,7 +35,7 @@ Finally, **Specific gravity**: the measure of a lead-acid battery's electrolyte 
 <img src="/figures/originals/hydrometer-readings-fig12-195-faap1-10-2.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
-src="/figures/originals/hydrometer-battery-fig5-2-faap1-10-2.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/hydrometer-battery-fig5-2-faap1-10-2.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
 
@@ -51,7 +50,6 @@ Finally, **Wire bundle protection**: the chafe protection, clamping and separati
 **On the ramp:** chafed insulation in the engine compartment is a fire with a fuse already lit: routing and clamping are inspected because vibration never stops working.
 **Key terms:** *Bonding* — the electrical connection of metallic parts to provide a low-resistance path for current and static discharge. *Circuit breaker* — a protective device that opens a circuit on overcurrent and can be reset after the fault is corrected. *Wire bundle protection* — the chafe protection, clamping and separation by which engine-compartment wiring is kept from rubbing, heat and fluid damage. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/bonding-jumpers-fig9-145-faap1-10-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
@@ -71,7 +69,7 @@ Finally, **Wire bundle protection**: the chafe protection, clamping and separati
 <img src="/figures/originals/circuit-breaker-fig9-173-faap1-10-3.jpg" alt="Circuit breaker panel" width="720" loading="lazy" decoding="async">
 
 *Figure — Circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-173 (U.S. Government work, public domain).*
-src="/figures/originals/schematic-symbol-fig12-68-faap1-10-3.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/schematic-symbol-fig12-68-faap1-10-3.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic symbol for circuit breaker — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-68 (U.S. Government work, public domain).*
 

@@ -20,12 +20,11 @@ Lesson 15.4 returns to the care and storage that surround this work. The lesson 
 
 **Key terms:** *Bonding* — joining materials with an adhesive so that the cured joint carries structural load. *Surface preparation* — the specified cleaning and abrasion of a surface before bonding, on which bonded strength principally depends. *Pot life* — the working time of a mixed adhesive or resin before curing makes it unusable. *Shelf life* — the permitted storage period of a material, after which it must not be used. *Curing* — the controlled hardening of a resin or adhesive under the specified conditions of temperature, pressure and time.
 
-<img 
 
 <img src="/figures/originals/bolt-nut-fig9-146-easa-m7-15-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
-src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-15-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-15-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
 *Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 

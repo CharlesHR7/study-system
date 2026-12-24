@@ -36,12 +36,11 @@ Finally, **Cooling airflow (turbine)**: the controlled flow of air over and thro
 **On the ramp:** cooling air is invisible structure: a blade with its film holes blocked by debris runs hotter than its neighbor and fails first, silently, at speed.
 **Key terms:** *Blade cooling air* — compressor air routed through passages inside turbine blades and vanes to limit their metal temperature in the hot gas stream. *Thermal barrier coating* — a ceramic coating on hot-section parts that insulates the metal from the gas temperature, extending part life. *Cooling airflow (turbine)* — the controlled flow of air over and through hot-section and accessory parts that keeps their temperatures within limits. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/regulating-cooling-fig6-51-faap1-7-3.jpg" alt="Regulating the cooling airflow" width="720" loading="lazy" decoding="async">
 
 *Figure — Regulating the cooling airflow — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-51 (U.S. Government work, public domain).*
-src="/figures/originals/turbine-blade-fig1-67-faap1-7-3.jpg" alt="Turbine blade with cooling holes" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/turbine-blade-fig1-67-faap1-7-3.jpg" alt="Turbine blade with cooling holes" width="720" loading="lazy" decoding="async">
 
 *Figure — Turbine blade with cooling holes — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-67 (U.S. Government work, public domain).*
 

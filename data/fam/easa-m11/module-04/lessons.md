@@ -44,7 +44,6 @@ Sub-module 11.3.4 takes the surfaces that Module 11.1 animated — ailerons, ele
 
 **Key terms:** *Free play* — Lost motion at a control surface's trailing edge due to wear in hinges and linkages, limited by the manual because of flutter risk. *Balance weight* — Mass fitted ahead of a control surface's hinge line to achieve the required mass balance. *Hinge line* — The axis about which a control surface rotates. *Composite sandwich* — A construction of two skins bonded to a light core, giving high stiffness for low weight. *Aerodynamic balance* — Reduction of hinge moment by surface area or panels ahead of the hinge line.
 
-<img 
 
 <img src="/figures/originals/large-aircraft-fig3-17-easa-m11-4-3.jpg" alt="Large aircraft weight and balance calculation diagram" width="720" loading="lazy" decoding="async">
 
@@ -59,7 +58,7 @@ Sub-module 11.3.4 takes the surfaces that Module 11.1 animated — ailerons, ele
 <img src="/figures/originals/flight-control-fig1-49-easa-m11-4-3.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
 
 *Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
-src="/figures/originals/servo-tab-fig1-72-easa-m11-4-3.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/servo-tab-fig1-72-easa-m11-4-3.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
 
 *Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
 

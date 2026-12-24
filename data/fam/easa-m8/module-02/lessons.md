@@ -14,7 +14,6 @@ Touching the surface itself is a different world: the **boundary layer**. Air at
 
 **Key terms:** *Streamline* — The path followed by a particle of air in steady flow; streamlines crowd where flow accelerates. *Bernoulli's principle* — Along a streamline, an increase in flow speed is accompanied by a decrease in static pressure (for incompressible, steady flow). *Boundary layer* — The thin layer of air next to a surface in which viscosity slows the flow from full speed to zero at the skin. *Flow separation* — The detachment of the boundary layer from the surface under an adverse pressure gradient, causing loss of lift and rise in drag.
 
-<img 
 
 <img src="/figures/originals/bernoullis-principle-fig2-2-easa-m8-2-1.jpg" alt="Bernoulli's Principle" width="720" loading="lazy" decoding="async">
 
@@ -29,7 +28,7 @@ Touching the surface itself is a different world: the **boundary layer**. Air at
 <img src="/figures/originals/bernoulli-converging-fig5-54-easa-m8-2-1.jpg" alt="Bernoulli's principle and a converging duct" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's principle and a converging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-54 (U.S. Government work, public domain).*
-src="/figures/originals/bernoulli-venturi-fig5-46-easa-m8-2-1.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bernoulli-venturi-fig5-46-easa-m8-2-1.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's principle and a venturi — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-46 (U.S. Government work, public domain).*
 

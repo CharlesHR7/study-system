@@ -26,7 +26,6 @@ Retractable helicopter gears (the wheeled minority, typically larger and faster 
 
 **Key terms:** *Downlock* — The mechanical lock holding an extended gear in the down position, whose engagement the indication senses. *Emergency extension* — The alternative means (free-fall, stored gas, manual) of extending the gear after a normal-system failure. *Uplock* — The lock retaining the gear in the retracted position. *Parking brake* — The provision holding the wheel brakes applied for parking and ground running. *Shimmy* — A violent self-excited oscillation of a castering wheel, controlled by geometry, tyre state and shimmy dampers.
 
-<img 
 
 <img src="/figures/originals/nose-wheel-fig13-53-easa-m12-14-2.jpg" alt="Hydraulic system flow diagram of large aircraft nose wheel steering system" width="720" loading="lazy" decoding="async">
 
@@ -41,7 +40,7 @@ Retractable helicopter gears (the wheeled minority, typically larger and faster 
 <img src="/figures/originals/nose-wheel-fig13-7-easa-m12-14-2.jpg" alt="A nose wheel steering tiller located on the flight deck" width="720" loading="lazy" decoding="async">
 
 *Figure — A nose wheel steering tiller located on the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-7 (U.S. Government work, public domain).*
-src="/figures/originals/large-aircraft-fig13-52-easa-m12-14-2.jpg" alt="Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/large-aircraft-fig13-52-easa-m12-14-2.jpg" alt="Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units" width="720" loading="lazy" decoding="async">
 
 *Figure — Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-52 (U.S. Government work, public domain).*
 

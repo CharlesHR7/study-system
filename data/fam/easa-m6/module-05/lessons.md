@@ -20,7 +20,6 @@ The fabric itself is specified by grade and strength for its application: heavie
 
 **Key terms:** *Linen* — the historic premium aircraft fabric woven from flax, strong but subject to rot and ultraviolet degradation. *Cotton fabric* — natural aircraft covering fabric, widely used historically, with the same organic vulnerability to rot. *Polyester fabric* — the modern synthetic aircraft fabric: strong, rot-proof and heat-shrunk, used with an approved covering system. *Dope* — the traditional lacquer finish applied to fabric to seal the weave, tauten it and carry protective coats. *Covering system* — an approved combination of fabric, adhesives, tapes and coatings designed and used together.
 
-<img 
 
 <img src="/figures/originals/fabric-overlap-fig3-20-easa-m6-5-1.jpg" alt="For appearance, fabric can be overlapped differently on high wing and low wing aircraft" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ The fabric itself is specified by grade and strength for its application: heavie
 <img src="/figures/originals/covering-systems-fig3-9-easa-m6-5-1.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
 
 *Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
-src="/figures/originals/inspection-ring-fig3-31-easa-m6-5-1.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/inspection-ring-fig3-31-easa-m6-5-1.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
 
 *Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
 
@@ -61,7 +60,6 @@ Tensioning and finishing transform the fitted cloth into the taut skin. Polyeste
 
 **Key terms:** *Rib stitching* — securing fabric to each rib with a lacing cord passed through the surface and around the rib at specified spacing. *Surface tape* — a strip of fabric, usually with pinked edges, applied over ribs, seams and stitching to protect and fair them. *Pinked edge* — a serrated, zig-zag cut edge on tape that lies flat and resists lifting. *Shrinking* — tensioning polyester fabric by controlled application of heat at the temperature the system specifies. *Anti-chafe tape* — tape applied to structure under the fabric to prevent the fabric wearing against edges and fittings.
 
-<img 
 
 <img src="/figures/originals/shrinking-fig4-152-easa-m6-5-2.jpg" alt="Shrinking" width="720" loading="lazy" decoding="async">
 
@@ -71,7 +69,7 @@ Tensioning and finishing transform the fitted cloth into the taut skin. Polyeste
 <img src="/figures/originals/shrinking-stretching-fig4-66-easa-m6-5-2.jpg" alt="Shrinking and stretching tools" width="720" loading="lazy" decoding="async">
 
 *Figure — Shrinking and stretching tools — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-66 (U.S. Government work, public domain).*
-src="/figures/originals/anti-chafe-fig3-18-easa-m6-5-2.jpg" alt="Anti-chafe tape is applied to all features that might cut or wear through the fabric" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/anti-chafe-fig3-18-easa-m6-5-2.jpg" alt="Anti-chafe tape is applied to all features that might cut or wear through the fabric" width="720" loading="lazy" decoding="async">
 
 *Figure — Anti-chafe tape is applied to all features that might cut or wear through the fabric — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-18 (U.S. Government work, public domain).*
 

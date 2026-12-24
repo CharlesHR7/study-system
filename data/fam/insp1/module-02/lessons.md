@@ -154,12 +154,11 @@ Some programme families organise inspection by theme rather than by single item.
 
 **Key terms:** *Penetrant inspection (PT)* — A surface method using capillary action and a developer to reveal defects open to the surface. *Magnetic particle inspection (MT)* — A method for ferromagnetic materials in which flux leakage at a flaw collects magnetic particles into a visible indication. *Eddy current inspection (ET)* — A method that induces currents in a conductive part and reads their disturbance to find cracks, thickness change, or material-condition change. *Indication* — The visible or instrument response that marks a possible discontinuity and must be interpreted against criteria.
 
-<img 
 
 <img src="/figures/originals/detecting-eddy-fig10-12-insp1-2-6.jpg" alt="Detecting an eddy current" width="720" loading="lazy" decoding="async">
 
 *Figure — Detecting an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-12 (U.S. Government work, public domain).*
-src="/figures/originals/generating-eddy-fig10-11-insp1-2-6.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/generating-eddy-fig10-11-insp1-2-6.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
 
 *Figure — Generating an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-11 (U.S. Government work, public domain).*
 

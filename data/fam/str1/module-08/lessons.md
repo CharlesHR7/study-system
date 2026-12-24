@@ -20,7 +20,6 @@ Materials, forming and layout are one continuous judgement: what is this metal, 
 
 **Key terms:** *Alloy* — a metal composed of a base metal and other elements added for strength or other properties; identified by a series number in aluminium. *Temper* — the heat treatment and work-hardening condition of a metal, stated in its designation, fixing strength and formability. *Clad sheet* — sheet with a strong alloy core and a thin pure-aluminium surface layer for corrosion protection. *Layout* — the transfer of a part's dimensions, bend lines and hole locations onto flat sheet before cutting and forming.
 
-<img 
 
 <img src="/figures/originals/v-block-fig4-149-str1-8-1.jpg" alt="V-block forming" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ Materials, forming and layout are one continuous judgement: what is this metal, 
 <img src="/figures/originals/stretch-forming-fig4-117-str1-8-1.jpg" alt="Stretch forming metal" width="720" loading="lazy" decoding="async">
 
 *Figure — Stretch forming metal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-117 (U.S. Government work, public domain).*
-src="/figures/originals/valve-spring-fig1-22-str1-8-1.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/valve-spring-fig1-22-str1-8-1.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
 
 *Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
 
@@ -67,7 +66,6 @@ The discipline that binds the lesson is minimum radius. Every alloy and temper h
 
 **Key terms:** *Neutral axis* — the layer within a bend that neither stretches nor compresses; bend allowance is measured along it. *Setback* — the distance from the mold point to the bend tangent line, used to locate bends in the flat pattern. *Bend allowance* — the length of material consumed by the bend itself, measured along the neutral axis. *Minimum bend radius* — the smallest inside radius to which a material of given alloy, temper and thickness may be bent without cracking.
 
-<img 
 
 <img src="/figures/originals/neutral-axis-fig4-126-str1-8-2.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
 
@@ -87,7 +85,7 @@ The discipline that binds the lesson is minimum radius. Every alloy and temper h
 <img src="/figures/originals/bend-allowance-fig4-127-str1-8-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
-src="/figures/originals/bend-allowance-fig4-120-str1-8-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bend-allowance-fig4-120-str1-8-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
 

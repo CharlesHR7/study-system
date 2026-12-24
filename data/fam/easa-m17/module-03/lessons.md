@@ -49,12 +49,11 @@ The syllabus pairs the governor with its modern relatives: **electrical and elec
 
 **Key terms:** *Propeller governor* — The engine-driven constant-speed unit whose flyweights sense rotational speed and whose valve meters oil to the pitch-change mechanism to hold the speed the pilot selected. *Flyweights* — The rotating masses in a governor that fly outward with speed, moving the pilot valve against the speeder spring. *Speeder spring* — The spring in a governor, compressed by the pilot's propeller control, whose force the flyweights must match for the propeller to be on speed. *Electronic propeller control* — Pitch and speed control in which an electronic unit schedules blade angle and an electrical actuator moves the blades, as in FADEC-controlled turboprops.
 
-<img 
 
 <img src="/figures/originals/propeller-control-fig7-48-easa-m17-3-2.jpg" alt="Propeller control system schematic" width="720" loading="lazy" decoding="async">
 
 *Figure — Propeller control system schematic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-48 (U.S. Government work, public domain).*
-src="/figures/originals/flyweights-engage-fig4-35-easa-m17-3-2.jpg" alt="Flyweights engage stop pins" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/flyweights-engage-fig4-35-easa-m17-3-2.jpg" alt="Flyweights engage stop pins" width="720" loading="lazy" decoding="async">
 
 *Figure — Flyweights engage stop pins — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-35 (U.S. Government work, public domain).*
 
@@ -71,7 +70,6 @@ At the ends of the angle range live the two emergency-and-ground settings. **Fea
 
 **Key terms:** *Feathering* — Driving the blades to an angle of about ninety degrees, aligned with the airflow, to stop a failed engine's propeller windmilling and minimise drag. *Reverse pitch* — A negative blade angle, beyond fine pitch, at which the propeller produces forward thrust used for braking after landing and for ground manoeuvring. *Beta range* — The range of blade angles, from flight fine pitch down through ground fine to reverse, in which blade angle is controlled directly rather than by the governor. *Auto-feather* — A system that feathers a turboprop propeller automatically when engine torque falls sharply, as after a failure during take-off. *Flight fine pitch stop* — A stop or lock that prevents the blade angle reducing below a safe minimum in flight.
 
-<img 
 
 <img src="/figures/originals/feathering-installation-fig7-57-easa-m17-3-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
 
@@ -81,7 +79,7 @@ At the ends of the angle range live the two emergency-and-ground settings. **Fea
 <img src="/figures/originals/constant-speed-fig7-25-easa-m17-3-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig7-24-easa-m17-3-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig7-24-easa-m17-3-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
 

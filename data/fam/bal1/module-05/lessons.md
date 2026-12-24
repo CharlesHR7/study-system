@@ -91,7 +91,6 @@ Frontal passage — **FROPA** — brings precipitation, wind shifts, sharp tempe
 
 **Key terms:** *Front* — the boundary between two air masses, named for the air mass that is advancing. *Cold front* — the leading edge of advancing cold air undercutting warmer air; typically moves at 25 to 30 mph. *Warm front* — the leading edge of advancing warm air overrunning colder air; typically moves at 10 to 25 mph. *Stationary front* — a front whose surface position is neither advancing nor retreating. *Occluded front* — a front formed when a fast-moving cold front overtakes a slow-moving warm front. *Squall line* — a continuous line of intense thunderstorms, sometimes forming ahead of a fast-moving cold front.
 
-<img 
 
 <img src="/figures/originals/blade-regions-fig2-47-bal1-5-4.jpg" alt="Blade regions during autorotational descent" width="720" loading="lazy" decoding="async">
 
@@ -106,7 +105,7 @@ Frontal passage — **FROPA** — brings precipitation, wind shifts, sharp tempe
 <img src="/figures/originals/blanket-method-fig3-12-bal1-5-4.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
 
 *Figure — Laying out fabric during a blanket method re-covering job — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-12 (U.S. Government work, public domain).*
-src="/figures/originals/thrust-reversal-fig3-48-bal1-5-4.jpg" alt="Exhaust gases blocked and diverted during thrust reversal" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thrust-reversal-fig3-48-bal1-5-4.jpg" alt="Exhaust gases blocked and diverted during thrust reversal" width="720" loading="lazy" decoding="async">
 
 *Figure — Exhaust gases blocked and diverted during thrust reversal — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-48 (U.S. Government work, public domain).*
 

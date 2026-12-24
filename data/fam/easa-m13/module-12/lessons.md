@@ -14,7 +14,6 @@ The numbers the B2 must hold: cabin altitude in cruise typically 6,000–8,000 f
 
 **Key terms:** *Differential pressure* — The difference between cabin pressure and ambient pressure, limited by the structure's design maximum. *Outflow valve* — The modulated valve controlling the escape of cabin air, by which cabin pressure is regulated. *Cabin altitude* — The pressure altitude equivalent of the cabin's pressure, scheduled by the controller. *Cabin pressure controller* — The (now digital) controller scheduling cabin altitude and rate from flight and air data. *Rate control* — The limiting of cabin altitude change to rates comfortable for occupants (a few hundred ft/min).
 
-<img 
 
 <img src="/figures/originals/vsi-differential-fig10-39-easa-m13-12-1.jpg" alt="The VSI is a differential pressure gauge that compares free-flowing static air pressure in the diaphragm with restricted static air pressure around the diaphragm in the instrument case" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ The numbers the B2 must hold: cabin altitude in cruise typically 6,000–8,000 f
 <img src="/figures/originals/pneumatic-pressure-fig16-51-easa-m13-12-1.jpg" alt="A pressure controller for an all pneumatic cabin pressure control system" width="720" loading="lazy" decoding="async">
 
 *Figure — A pressure controller for an all pneumatic cabin pressure control system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-51 (U.S. Government work, public domain).*
-src="/figures/originals/regulator-outflow-fig16-54-easa-m13-12-1.jpg" alt="An all-pneumatic cabin pressure regulator and outflow valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/regulator-outflow-fig16-54-easa-m13-12-1.jpg" alt="An all-pneumatic cabin pressure regulator and outflow valve" width="720" loading="lazy" decoding="async">
 
 *Figure — An all-pneumatic cabin pressure regulator and outflow valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-54 (U.S. Government work, public domain).*
 
@@ -63,7 +62,6 @@ Humidity and its control (too dry is a complaint, too wet is corrosion and fog),
 
 **Key terms:** *Air cycle machine* — The bootstrap machine cooling air by compression, heat exchange and turbine expansion, without refrigerant. *Vapour cycle* — A refrigerant-based cooling system (compressor, condenser, evaporator) used on smaller types and for supplementary cooling. *Trim air* — Hot air added by zone valves to the cold conditioned baseline to set each zone's temperature. *Recirculation fan* — The fan returning filtered cabin air to the mix manifold, reducing bleed demand. *Zone temperature control* — The closed loop holding each cabin zone at its demanded temperature via sensors and trim valves.
 
-<img 
 
 <img src="/figures/originals/air-cycle-fig16-69-easa-m13-12-3.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
 
@@ -73,7 +71,7 @@ Humidity and its control (too dry is a complaint, too wet is corrosion and fog),
 <img src="/figures/originals/air-cycle-fig16-63-easa-m13-12-3.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
 
 *Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain).*
-src="/figures/originals/air-cycle-fig16-67-easa-m13-12-3.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-cycle-fig16-67-easa-m13-12-3.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
 
 *Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
 

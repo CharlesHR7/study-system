@@ -11,7 +11,6 @@ Finally, **Formed head standards**: the accepted dimensions of a driven rivet he
 **On the ramp:** layout is the cheapest inspection there is: the mistake caught in pencil never has to be drilled out of metal.
 **Key terms:** *Bend allowance* — the length of material consumed by a bend, calculated so the flat pattern forms into the finished dimensions. *Rivet pitch and edge distance* — the spacing between rivets in a row and the distance from rivet centre to sheet edge — the geometry that keeps a joint from tearing out. *Formed head standards* — the accepted dimensions of a driven rivet head by which the closed joint is judged. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/single-lap-fig4-5-tcm1-6-1.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ Finally, **Formed head standards**: the accepted dimensions of a driven rivet he
 <img src="/figures/originals/bend-allowance-fig4-127-tcm1-6-1.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
-src="/figures/originals/bend-allowance-fig4-120-tcm1-6-1.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bend-allowance-fig4-120-tcm1-6-1.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
 
@@ -61,7 +60,6 @@ Finally, **Rib stitching**: the lacing that attaches fabric to the ribs so air l
 **On the ramp:** a finish is a system, not a colour: skip a layer and you have not saved time, you have removed a function.
 **Key terms:** *Fabric covering system* — the fabric, attachment, stitching and finish acting together as a load-carrying, protective skin. *Finishing system* — the sequence of coatings, each with its function, that seals and protects fabric and metal surfaces. *Rib stitching* — the lacing that attaches fabric to the ribs so air loads are shared into the structure. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/approved-fabrics-fig3-4-tcm1-6-3.jpg" alt="Approved fabrics for covering aircraft" width="720" loading="lazy" decoding="async">
 
@@ -81,7 +79,7 @@ Finally, **Rib stitching**: the lacing that attaches fabric to the ribs so air l
 <img src="/figures/originals/covering-systems-fig3-9-tcm1-6-3.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
 
 *Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
-src="/figures/originals/inspection-ring-fig3-31-tcm1-6-3.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/inspection-ring-fig3-31-tcm1-6-3.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
 
 *Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
 

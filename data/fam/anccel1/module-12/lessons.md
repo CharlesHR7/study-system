@@ -24,12 +24,11 @@ Por fim, **DME e marcador (marker beacon)**: o DME mede a distância à estaçã
 **On the ramp:** Cada sistema de navegação é uma pergunta feita ao solo ou ao céu — e uma antena na célula a fazer a pergunta.
 **Key terms:** *VOR e ADF* — as ajudas clássicas de navegação: o VOR fornece rumos a partir de estações terrestres; o ADF aponta para a estação NDB sintonizada. *GNSS (GPS)* — o sistema de navegação por satélite que fornece posição precisa à aeronave, com antena própria normalmente no topo da fuselagem. *DME e marcador (marker beacon)* — o DME mede a distância à estação terrestre; o marcador assinala por luzes e tons a passagem sobre pontos da aproximação. *Comunicação e navegação na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/gps-space-fig11-152-anccel1-12-2.jpg" alt="Ilustração da constelação GPS" width="720" loading="lazy" decoding="async">
 
 *Figure — Ilustração da constelação GPS — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-152 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/vor-glideslope-fig11-96-anccel1-12-2.jpg" alt="Quatro formas reais de antenas VOR/glideslope" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/vor-glideslope-fig11-96-anccel1-12-2.jpg" alt="Quatro formas reais de antenas VOR/glideslope" width="720" loading="lazy" decoding="async">
 
 *Figure — Quatro formas reais de antenas VOR/glideslope — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-96 (obra do Governo dos EUA, domínio público).*
 

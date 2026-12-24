@@ -31,12 +31,11 @@ The attachments the syllabus names are the load junctions: **pylon, stabiliser a
 
 **Key terms:** *Stressed skin* — Construction in which the skin carries a major share of the structural loads, stiffened by frames and stringers. *Longeron* — A principal longitudinal member of the fuselage structure, carrying bending loads along the shell. *Doubler* — A reinforcing plate added over a structural area to restore or increase strength. *Firewall* — A fire-resistant bulkhead isolating an engine compartment from the rest of the airframe. *Tailboom* — The structure extending aft from the fuselage carrying the tail rotor and fin loads in bending and torsion.
 
-<img 
 
 <img src="/figures/originals/stressed-skin-fig4-16-easa-m12-5-2.jpg" alt="Typical repairs of stressed sheet metal coverings" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical repairs of stressed sheet metal coverings — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-16 (U.S. Government work, public domain).*
-src="/figures/originals/stressed-skin-fig1-35-easa-m12-5-2.jpg" alt="The skin is an integral load carrying part of a stressed skin design" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stressed-skin-fig1-35-easa-m12-5-2.jpg" alt="The skin is an integral load carrying part of a stressed skin design" width="720" loading="lazy" decoding="async">
 
 *Figure — The skin is an integral load carrying part of a stressed skin design — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-35 (U.S. Government work, public domain).*
 
@@ -53,7 +52,6 @@ Structure is joined by the three techniques the syllabus names — **riveting, b
 
 **Key terms:** *Bonding* — Joining structure with adhesive across an area; strength depends on controlled surface preparation and cure. *Anodising* — An electrochemical surface treatment forming a protective oxide film on aluminium alloys, usually under paint. *Chromating* — A chemical conversion coating giving corrosion protection and paint adhesion on aluminium. *Riveting* — Joining with permanently deformed rivets — the classic light-structure joint, inspected by head form and condition. *SRM* — Structural Repair Manual: the approved data for assessing and repairing structural damage.
 
-<img 
 
 <img src="/figures/originals/naca-riveting-fig4-99-easa-m12-5-3.jpg" alt="NACA riveting method" width="720" loading="lazy" decoding="async">
 
@@ -63,7 +61,7 @@ Structure is joined by the three techniques the syllabus names — **riveting, b
 <img src="/figures/originals/riveting-practice-fig4-6-easa-m12-5-3.jpg" alt="Riveting practice and rivet imperfections" width="720" loading="lazy" decoding="async">
 
 *Figure — Riveting practice and rivet imperfections — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-6 (U.S. Government work, public domain).*
-src="/figures/originals/bolt-nut-fig9-146-easa-m12-5-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bolt-nut-fig9-146-easa-m12-5-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
 

@@ -30,7 +30,6 @@ The three laws share one commandment, already met: **temperatures in Kelvin, alw
 
 **Key terms:** *Boyle's law* — At constant temperature, a gas's pressure times its volume is constant: p × V = constant. *Charles's law* — At constant pressure, a gas's volume divided by its absolute temperature is constant: V ÷ T = constant. *Pressure law* — At constant volume, a gas's pressure divided by its absolute temperature is constant: p ÷ T = constant. *General gas law* — pV ÷ T = constant for a fixed mass of gas, combining Boyle's and Charles's laws. *Specific heat at constant pressure (cp)* — The heat to raise a gas's temperature allowing expansion; it exceeds cv by the expansion work done. *Specific heat at constant volume (cv)* — The heat to raise a gas's temperature at fixed volume; no expansion work is done.
 
-<img 
 
 <img src="/figures/originals/turbine-main-fig1-76-easa-m2-8-2.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ The three laws share one commandment, already met: **temperatures in Kelvin, alw
 <img src="/figures/originals/boyles-law-fig5-37-easa-m2-8-2.jpg" alt="Boyle's law example" width="720" loading="lazy" decoding="async">
 
 *Figure — Boyle's law example — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-37 (U.S. Government work, public domain).*
-src="/figures/originals/specific-heat-fig5-30-easa-m2-8-2.jpg" alt="Specific heat value for various substances" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/specific-heat-fig5-30-easa-m2-8-2.jpg" alt="Specific heat value for various substances" width="720" loading="lazy" decoding="async">
 
 *Figure — Specific heat value for various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-30 (U.S. Government work, public domain).*
 

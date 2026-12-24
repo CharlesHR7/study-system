@@ -34,7 +34,6 @@ Finally the spring is checked in its context: the seats it bears on, the guides 
 
 **Key terms:** *Pitting* — localised corrosion eating small cavities into the wire's surface, acting as stress raisers where the stress is highest. *Stress raiser* — a notch, pit, score or sharp change of section that concentrates stress and can originate a fatigue crack. *End coil* — the coil at the end of a spring, formed to seat against its abutment; a common site of cracking. *Dye penetrant inspection* — a crack-detection method using penetrating dye and developer to reveal surface-breaking defects. *Set (taking a set)* — the permanent shortening or deformation a spring acquires when overstressed, seen as lost free length.
 
-<img 
 
 <img src="/figures/originals/pitting-corrosion-fig6-5-easa-m7-10-2.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
 
@@ -44,7 +43,7 @@ Finally the spring is checked in its context: the seats it bears on, the guides 
 <img src="/figures/originals/types-of-fig8-9-easa-m7-10-2.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
-src="/figures/originals/dye-penetrant-fig10-9-easa-m7-10-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dye-penetrant-fig10-9-easa-m7-10-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
 
 *Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
 

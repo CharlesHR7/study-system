@@ -14,12 +14,11 @@ The **forces** on the blade complete the picture: the aerodynamic force whose fo
 
 **Key terms:** *Blade element theory* — The analysis of a propeller blade as a series of aerofoil sections, each meeting a relative airflow from rotation and forward speed combined. *Blade angle* — The angle between a blade section's chord line and the plane of rotation, measured at a reference station. *Angle of attack (propeller)* — The angle between a blade section's chord line and its relative airflow. *Centrifugal twisting moment* — The tendency of centrifugal force to twist a propeller blade toward fine (low) pitch. *Thrust bending force* — The forward bending load on a propeller blade produced by the thrust it generates.
 
-<img 
 
 <img src="/figures/originals/blade-elements-fig7-6-easa-m14-7-1.jpg" alt="Typical propeller blade elements" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical propeller blade elements — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
-src="/figures/originals/blade-angle-fig7-35-easa-m14-7-1.jpg" alt="Blade angle measurement" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/blade-angle-fig7-35-easa-m14-7-1.jpg" alt="Blade angle measurement" width="720" loading="lazy" decoding="async">
 
 *Figure — Blade angle measurement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-35 (U.S. Government work, public domain).*
 
@@ -36,7 +35,6 @@ The **pitch change mechanisms** divide by their energy source: hydraulic mechani
 
 **Key terms:** *Constant-speed unit* — A governor that holds selected rpm by varying blade angle as power and flight conditions change. *Propeller control unit* — The (electronic) unit that schedules blade angle for governing, feathering, reverse and protection on modern turboprops. *Beta range* — The ground operating range in which the power lever schedules blade angle directly, including reverse. *Feathering* — Rotating the blades to the angle of minimum drag and rotation, used after engine failure or shutdown. *Slip rings / rotating transfer* — The brush-and-ring or contactless means of passing electrical power and signals between airframe and rotating propeller hub.
 
-<img 
 
 <img src="/figures/originals/propeller-control-fig7-48-easa-m14-7-2.jpg" alt="Propeller control system schematic" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +54,7 @@ The **pitch change mechanisms** divide by their energy source: hydraulic mechani
 <img src="/figures/originals/constant-speed-fig7-24-easa-m14-7-2.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig9-78-easa-m14-7-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig9-78-easa-m14-7-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
 
@@ -73,7 +71,6 @@ Three functions protect the aircraft from its own propeller. **Feathering** turn
 
 **Key terms:** *Autofeather* — An automatic system that feathers the propeller of an engine sensed to have failed, without crew action. *Reverse pitch* — A negative blade angle producing rearward thrust for braking and ground manoeuvre. *Overspeed governor* — An independent governor that limits propeller rpm if the primary governing fails. *Pitch lock* — A mechanical lock that freezes blade angle on loss of pitch-change pressure, preventing a runaway to fine pitch. *Windmilling* — The rotation of a propeller (and engine) driven by the airflow alone, producing drag after engine failure.
 
-<img 
 
 <img src="/figures/originals/feathering-installation-fig7-57-easa-m14-7-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
 
@@ -83,7 +80,7 @@ Three functions protect the aircraft from its own propeller. **Feathering** turn
 <img src="/figures/originals/constant-speed-fig7-25-easa-m14-7-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig7-24-easa-m14-7-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig7-24-easa-m14-7-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
 

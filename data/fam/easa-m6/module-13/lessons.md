@@ -70,7 +70,6 @@ The pattern: **heavy combined load and adjustment — tapered rollers; high spee
 
 **Key terms:** *Rod-end bearing* — a bearing with a swivelling ball in a threaded housing, connecting control rods while allowing angular misalignment. *Angular-contact bearing* — a ball bearing whose races meet the balls at an angle, built to carry axial load and locate a shaft precisely. *Wheel bearing* — in aircraft practice, usually a tapered roller bearing fitted in opposed pairs and adjusted as the approved data directs. *Accessory drive* — the gearbox and shafts taking power from an engine to drive accessories such as generators, pumps and magnetos. *Spherical bearing* — a bearing whose inner member is a ball free to swivel in its housing, taking combined load with misalignment.
 
-<img 
 
 <img src="/figures/originals/datum-aft-fig3-14-easa-m6-13-3.jpg" alt="The datum is aft of the main wheels, at the intersection of the wing trailing edge and the fuselage" width="720" loading="lazy" decoding="async">
 
@@ -90,7 +89,7 @@ The pattern: **heavy combined load and adjustment — tapered rollers; high spee
 <img src="/figures/originals/determining-cg-fig3-11-easa-m6-13-3.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
 
 *Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public domain).*
-src="/figures/originals/attached-rod-fig2-80-easa-m6-13-3.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/attached-rod-fig2-80-easa-m6-13-3.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
 
 *Figure — Attached rod end — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-80 (U.S. Government work, public domain).*
 

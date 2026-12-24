@@ -39,12 +39,11 @@ Around these headline tools sits the supporting kit the lesson expects you to kn
 
 **Key terms:** *Rivet gun* — the pneumatic hammer that drives the rivet through a fitted set against the bucking bar. *Bucking bar* — the shaped steel mass held against the rivet shank to form the driven head as the gun drives. *Rivet set* — the interchangeable gun attachment whose cup matches the form of the rivet's manufactured head. *Rivet squeezer* — a hand or pneumatic tool that upsets the rivet by compression in one stroke, used where its throat can reach. *Dimpling* — forming a conical depression in thin sheet with matched dies to receive a flush rivet head, where the sheet is too thin to countersink.
 
-<img 
 
 <img src="/figures/originals/bucking-bars-fig4-83-easa-m7-8-2.jpg" alt="Bucking bars" width="720" loading="lazy" decoding="async">
 
 *Figure — Bucking bars — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-83 (U.S. Government work, public domain).*
-src="/figures/originals/dimpling-techniques-fig4-95-easa-m7-8-2.jpg" alt="Dimpling techniques" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dimpling-techniques-fig4-95-easa-m7-8-2.jpg" alt="Dimpling techniques" width="720" loading="lazy" decoding="async">
 
 *Figure — Dimpling techniques — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-95 (U.S. Government work, public domain).*
 

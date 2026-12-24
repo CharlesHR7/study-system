@@ -21,12 +21,11 @@ Finally, **Manifold pressure**: the absolute pressure of the air or mixture in t
 **On the ramp:** boost is borrowed air: every inch of manifold pressure is paid for in heat and stress — the gauges, not the throttle quadrant, say how much the engine can afford.
 **Key terms:** *Supercharger* — an engine-driven compressor that raises the pressure of the air or mixture delivered to the cylinders. *Turbocharger* — an exhaust-driven compressor that uses exhaust gas energy through a turbine to compress the induction air. *Manifold pressure* — the absolute pressure of the air or mixture in the induction manifold, the primary indication of reciprocating-engine power. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/manifold-pressure-fig10-37-faap1-5-2.jpg" alt="Manifold pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Manifold pressure gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-37 (U.S. Government work, public domain).*
-src="/figures/originals/manifold-pressure-fig5-35-faap1-5-2.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/manifold-pressure-fig5-35-faap1-5-2.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
 
 *Figure — Manifold pressure gauge indicating absolute pressure — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-35 (U.S. Government work, public domain).*
 

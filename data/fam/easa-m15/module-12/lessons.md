@@ -31,12 +31,11 @@ The performance connection must be understood: anti-ice bleed is spent compresso
 
 **Key terms:** *Anti-ice valve* — The valve controlling hot bleed air to the inlet anti-icing system, manually or automatically operated. *Ice detection* — The sensing of icing conditions or accretion to command automatic anti-icing. *Probe heating* — Electrical heating of engine sensing probes to keep them free of ice. *Bleed penalty* — The performance cost — higher EGT and fuel flow, lower thrust — of extracting bleed air. *Spinner* — The conical cap on the fan hub, shaped to guide airflow and shed ice.
 
-<img 
 
 <img src="/figures/originals/slat-anti-fig15-9-easa-m15-12-2.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
 
 *Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
-src="/figures/originals/wing-anti-fig15-10-easa-m15-12-2.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/wing-anti-fig15-10-easa-m15-12-2.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
 
 *Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
 
@@ -53,12 +52,11 @@ For the engine engineer, the interface faults are the common ones: a bleed valve
 
 **Key terms:** *Customer bleed* — The bleed air supplied by the engine to the aircraft's pneumatic services. *High-stage valve* — The valve that extracts bleed air from a high compressor stage at low engine speeds. *Bleed regulating valve* — The valve that controls bleed delivery pressure to the aircraft manifold. *Check valve* — A valve that permits flow in one direction only, preventing reverse flow into the engine. *Crossbleed start* — Starting an engine using bleed air from another engine or source through the aircraft manifold.
 
-<img 
 
 <img src="/figures/originals/inline-check-fig12-38-easa-m15-12-3.jpg" alt="An inline check valve and orifice type inline check valve" width="720" loading="lazy" decoding="async">
 
 *Figure — An inline check valve and orifice type inline check valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-38 (U.S. Government work, public domain).*
-src="/figures/originals/regulating-and-fig5-23-easa-m15-12-3.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/regulating-and-fig5-23-easa-m15-12-3.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
 

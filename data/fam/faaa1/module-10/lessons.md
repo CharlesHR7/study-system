@@ -11,7 +11,6 @@ Finally, **Fuel sump**: the low point of a tank or system, fitted with a drain, 
 **On the ramp:** drain the sumps and look at what comes out: the fuel sample is the system's daily report, and water in it is a finding, not a nuisance.
 **Key terms:** *Integral fuel tank* — a tank formed by the sealed structure of the wing or fuselage itself — the wet wing — holding fuel directly within the airframe. *Bladder cell* — a flexible fuel tank of reinforced rubber-like material fitted inside a structural cavity, removable for inspection and repair. *Fuel sump* — the low point of a tank or system, fitted with a drain, where water and sediment collect to be sampled and removed. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/finger-strainers-fig14-58-faaa1-10-1.jpg" alt="Fuel tank outlet finger strainers are used in light aircraft" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ Finally, **Fuel sump**: the low point of a tank or system, fitted with a drain, 
 <img src="/figures/originals/rigid-removable-fig14-27-faaa1-10-1.jpg" alt="A typical rigid removable aircraft fuel tank and its parts" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical rigid removable aircraft fuel tank and its parts — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-27 (U.S. Government work, public domain).*
-src="/figures/originals/ejector-pump-fig14-51-faaa1-10-1.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ejector-pump-fig14-51-faaa1-10-1.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
 
 *Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
 
@@ -60,7 +59,6 @@ Finally, **Capacitance fuel quantity system**: a quantity system that measures f
 **On the ramp:** calibrate the quantity system to the tank, not to the gauge: the indication is only as honest as its last calibration.
 **Key terms:** *Boost pump* — an electrically driven pump, usually in or at the tank, that supplies fuel under pressure for starting, takeoff and as backup to the engine-driven pump. *Crossfeed valve* — a valve that allows fuel from one tank or side to feed the opposite engine, for balance or single-engine operation. *Capacitance fuel quantity system* — a quantity system that measures fuel by the electrical capacitance of tank probes, compensating for the fuel's density and temperature. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/centrifugal-boost-fig14-48-faaa1-10-2.jpg" alt="A centrifugal fuel boost pump can be submersed in the fuel tank (A) or can be attached to the outside of the tank (B)" width="720" loading="lazy" decoding="async">
 
@@ -80,7 +78,7 @@ Finally, **Capacitance fuel quantity system**: a quantity system that measures f
 <img src="/figures/originals/capacitance-tank-fig14-71-faaa1-10-2.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
 
 *Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
-src="/figures/originals/ejector-pump-fig14-51-faaa1-10-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ejector-pump-fig14-51-faaa1-10-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
 
 *Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
 

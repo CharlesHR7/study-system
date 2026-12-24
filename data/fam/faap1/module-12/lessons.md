@@ -11,7 +11,6 @@ Finally, **Thermocouple detector**: a fire detector that generates a signal when
 **On the ramp:** a detector that tests well on the panel and is crushed flat in the nacelle protects nothing: the loop's routing and condition are the system, not the test button.
 **Key terms:** *Fire detection system* — the system of sensors in the engine compartment that detects fire or overheat and warns the flight crew. *Continuous-loop detector* — a sensing element routed through the protected zone that responds to heat along its length, by resistance or gas pressure change. *Thermocouple detector* — a fire detector that generates a signal when heated rapidly, using junctions of dissimilar metals. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/engine-fire-fig9-20-faap1-12-1.jpg" alt="Engine fire detection system" width="720" loading="lazy" decoding="async">
 
@@ -26,7 +25,7 @@ Finally, **Thermocouple detector**: a fire detector that generates a signal when
 <img src="/figures/originals/continuous-loop-fig17-5-faap1-12-1.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
-src="/figures/originals/continuous-loop-fig9-6-faap1-12-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-loop-fig9-6-faap1-12-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
 
@@ -60,12 +59,11 @@ Finally, **Fire bottle pressure check**: the verification, by gauge or weight as
 **On the ramp:** an extinguisher bottle is a stored promise with a pressure gauge: check it like you will need it tonight, because the schedule of fires is not published.
 **Key terms:** *Fire extinguishing system* — the installed containers, plumbing and controls that discharge extinguishing agent into an engine compartment on command. *Extinguishing agent* — the chemical carried in the fire containers that suppresses combustion in the protected zone. *Fire bottle pressure check* — the verification, by gauge or weight as the data specifies, that an extinguishing container holds its required charge. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/typical-fire-fig9-8-faap1-12-3.jpg" alt="Typical fire extinguishing system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical fire extinguishing system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-8 (U.S. Government work, public domain).*
-src="/figures/originals/lavatory-extinguishing-fig17-24-faap1-12-3.jpg" alt="Lavatory fire extinguishing bottle" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/lavatory-extinguishing-fig17-24-faap1-12-3.jpg" alt="Lavatory fire extinguishing bottle" width="720" loading="lazy" decoding="async">
 
 *Figure — Lavatory fire extinguishing bottle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-24 (U.S. Government work, public domain).*
 

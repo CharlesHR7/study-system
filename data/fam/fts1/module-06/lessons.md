@@ -34,7 +34,6 @@
 
 **Key terms:** *Check valve* — a valve that permits flow in one direction only. *Shutoff valve* — a valve that stops flow completely when closed. *Filter bowl* — the housing where a filter element and collected contaminants can be inspected. *Leak check* — a test, after work, that a disturbed joint or component does not leak.
 
-<img 
 
 <img src="/figures/originals/inline-check-fig12-38-fts1-6-2.jpg" alt="An inline check valve and orifice type inline check valve" width="720" loading="lazy" decoding="async">
 
@@ -44,7 +43,7 @@
 <img src="/figures/originals/regulating-and-fig5-23-fts1-6-2.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
-src="/figures/originals/pressure-regulating-fig5-24-fts1-6-2.jpg" alt="Pressure-regulating and shutoff valve in on position" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pressure-regulating-fig5-24-fts1-6-2.jpg" alt="Pressure-regulating and shutoff valve in on position" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure-regulating and shutoff valve in on position — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-24 (U.S. Government work, public domain).*
 

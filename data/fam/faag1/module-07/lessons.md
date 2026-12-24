@@ -11,7 +11,6 @@ Finally, **Intergranular corrosion**: corrosion that attacks along the grain bou
 **On the ramp:** corrosion never sleeps and never announces itself twice; the first faint bloom is the cheapest finding you will ever get.
 **Key terms:** *Corrosion* — the electrochemical deterioration of a metal by reaction with its environment. *Galvanic corrosion* — accelerated corrosion where dissimilar metals are in contact in the presence of an electrolyte. *Intergranular corrosion* — corrosion that attacks along the grain boundaries of an alloy, weakening it with little surface evidence. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/intergranular-corrosion-fig6-9-faag1-7-1.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
@@ -26,7 +25,7 @@ Finally, **Intergranular corrosion**: corrosion that attacks along the grain bou
 <img src="/figures/originals/galvanic-corrosion-fig6-11-faag1-7-1.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-src="/figures/originals/galvanic-corrosion-fig8-18-faag1-7-1.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/galvanic-corrosion-fig8-18-faag1-7-1.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
 

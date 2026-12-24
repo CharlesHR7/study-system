@@ -19,12 +19,11 @@ Por fim, **Torção da asa (washout)**: a variação construída do ângulo de i
 **On the ramp:** Uma aeronave torta voa a corrigir-se sozinha o tempo todo: o alinhamento é a geometria a concordar com o projeto.
 **Key terms:** *Ângulo de incidência* — o ângulo entre a corda da asa e o eixo longitudinal da aeronave, fixado na montagem conforme o projeto. *Diedro* — o ângulo para cima das asas a partir da horizontal, que confere estabilidade lateral à aeronave. *Torção da asa (washout)* — a variação construída do ângulo de incidência ao longo da envergadura, menor na ponta, para que o estol comece na raiz. *Montagem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/angle-of-fig2-4-anccel1-8-2.jpg" alt="Avião de perfil com o ângulo entre a chord line of wing e o longitudinal axis assinalado — o ângulo de incidência, montado de" width="720" loading="lazy" decoding="async">
 
 *Figure — Avião de perfil com o ângulo entre a chord line of wing e o longitudinal axis assinalado — o ângulo de incidência, montado de — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-4 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/checking-dihedral-fig2-84-anccel1-8-2.jpg" alt="Vista frontal com a dihedral board especial (com nível de bolha incorporado) sobre uma asa e a régua recta com nível ajustável" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/checking-dihedral-fig2-84-anccel1-8-2.jpg" alt="Vista frontal com a dihedral board especial (com nível de bolha incorporado) sobre uma asa e a régua recta com nível ajustável" width="720" loading="lazy" decoding="async">
 
 *Figure — Vista frontal com a dihedral board especial (com nível de bolha incorporado) sobre uma asa e a régua recta com nível ajustável — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-84 (obra do Governo dos EUA, domínio público).*
 

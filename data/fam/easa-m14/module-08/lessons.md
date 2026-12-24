@@ -14,7 +14,6 @@ Whatever turns it, the starter's contract is the same: engage positively, accele
 
 **Key terms:** *Air turbine starter* — A starter in which a small turbine, driven by bleed air through a start valve, cranks the engine's spool. *Starter-generator* — A combined unit that cranks the engine as a motor and generates electrical power once the engine runs. *Start valve* — The valve admitting bleed air to an air turbine starter under control-system command. *Sprag clutch* — A one-way clutch that transmits starter drive and freewheels when the engine overruns the starter. *Starter duty limit* — The prescribed maximum cranking time and cooling interval protecting a starter from overheating.
 
-<img 
 
 <img src="/figures/originals/starter-generator-fig5-17-easa-m14-8-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Whatever turns it, the starter's contract is the same: engage positively, accele
 <img src="/figures/originals/air-turbine-fig5-21-easa-m14-8-1.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
 
 *Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
-src="/figures/originals/air-turbine-fig5-20-easa-m14-8-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-turbine-fig5-20-easa-m14-8-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
 
@@ -51,7 +50,6 @@ The abnormal starts of Module 14.1 return here as circuit-and-logic diagnoses: t
 
 **Key terms:** *Start sequence* — The ordered, supervised progression of starter engagement, ignition, fuel introduction, light-off and starter cut-out. *Wet start* — A start attempt in which fuel is introduced without ignition, leaving unburned fuel in the engine. *Start interlock* — A condition that must be satisfied — lever position, fire handle, supply availability — before a start sequence can begin. *Light-off* — The ignition of the fuel–air mixture in the combustor during starting, recognised by a rising EGT. *Contactor (starter)* — The heavy-duty relay switching starter motor current in an electric starting circuit.
 
-<img 
 
 <img src="/figures/originals/direct-cranking-fig5-4-easa-m14-8-2.jpg" alt="Typical starting circuit using a direct cranking electric starter" width="720" loading="lazy" decoding="async">
 
@@ -61,7 +59,7 @@ The abnormal starts of Module 14.1 return here as circuit-and-logic diagnoses: t
 <img src="/figures/originals/electric-inertia-fig5-2-easa-m14-8-2.jpg" alt="Electric inertia starting circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Electric inertia starting circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-2 (U.S. Government work, public domain).*
-src="/figures/originals/gas-turbine-fig5-14-easa-m14-8-2.jpg" alt="Typical gas turbine engine starting sequence" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/gas-turbine-fig5-14-easa-m14-8-2.jpg" alt="Typical gas turbine engine starting sequence" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical gas turbine engine starting sequence — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-14 (U.S. Government work, public domain).*
 

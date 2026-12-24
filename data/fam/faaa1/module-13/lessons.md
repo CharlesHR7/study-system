@@ -11,7 +11,6 @@ Finally, **Continuous-loop detector**: a sensing element running the length of a
 **On the ramp:** a detection loop that tests well on the panel can still be dead at a chafed sensor: inspect the sensing element, not only the light.
 **Key terms:** *Fire detection system* — the system of sensors, control unit and warnings that detects fire or overheat in a protected zone and alerts the crew. *Thermocouple detector* — a fire sensor whose voltage output depends on the rate of temperature rise, answering a sudden fire faster than a slow overheat. *Continuous-loop detector* — a sensing element running the length of a protected zone that signals when any part of it reaches its alarm temperature. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/engine-fire-fig9-20-faaa1-13-1.jpg" alt="Engine fire detection system" width="720" loading="lazy" decoding="async">
 
@@ -26,7 +25,7 @@ Finally, **Continuous-loop detector**: a sensing element running the length of a
 <img src="/figures/originals/continuous-loop-fig17-5-faaa1-13-1.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
-src="/figures/originals/continuous-loop-fig9-6-faaa1-13-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-loop-fig9-6-faaa1-13-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
 
@@ -50,7 +49,6 @@ Finally, **Discharge cartridge**: an electrically fired explosive cartridge whos
 **On the ramp:** weigh the bottle and read the disc: an extinguishing system reports its readiness in grams and colors, long before the fire.
 **Key terms:** *Fire extinguishing system* — the system of agent containers, discharge cartridges, plumbing and nozzles that floods a protected zone with extinguishing agent on crew command. *Extinguishing agent* — the chemical — historically halon and its approved replacements — that interrupts combustion in the protected zone. *Discharge cartridge* — an electrically fired explosive cartridge whose gas pressure ruptures the container seal and drives the agent out. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/discharge-valve-fig17-14-faaa1-13-2.jpg" alt="Discharge valve (left) and cartridge, or squib (right)" width="720" loading="lazy" decoding="async">
 
@@ -65,7 +63,7 @@ Finally, **Discharge cartridge**: an electrically fired explosive cartridge whos
 <img src="/figures/originals/typical-fire-fig9-8-faaa1-13-2.jpg" alt="Typical fire extinguishing system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical fire extinguishing system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-8 (U.S. Government work, public domain).*
-src="/figures/originals/lavatory-extinguishing-fig17-24-faaa1-13-2.jpg" alt="Lavatory fire extinguishing bottle" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/lavatory-extinguishing-fig17-24-faaa1-13-2.jpg" alt="Lavatory fire extinguishing bottle" width="720" loading="lazy" decoding="async">
 
 *Figure — Lavatory fire extinguishing bottle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-24 (U.S. Government work, public domain).*
 

@@ -21,12 +21,11 @@ Finally, **Compressor stall**: a breakdown of the smooth airflow through the com
 **On the ramp:** a stalled compressor announces itself — bangs, vibration, rising temperature: the airflow has let go of the blades, and the cure begins with the controls, not the wrench.
 **Key terms:** *Axial compressor* — a compressor in which air flows parallel to the axis through alternating rows of rotating blades and stationary vanes. *Centrifugal compressor* — a compressor in which an impeller slings air outward by centrifugal action into a diffuser that converts velocity to pressure. *Compressor stall* — a breakdown of the smooth airflow through the compressor in which blades exceed their angle of attack and pressure rise collapses. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/centrifugal-compressor-fig1-46-faap1-2-2.jpg" alt="(A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor" width="720" loading="lazy" decoding="async">
 
 *Figure — (A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-46 (U.S. Government work, public domain).*
-src="/figures/originals/axial-compressor-fig1-48-faap1-2-2.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/axial-compressor-fig1-48-faap1-2-2.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
 
 *Figure — Rotor and stator elements of a typical axial-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-48 (U.S. Government work, public domain).*
 
@@ -41,7 +40,6 @@ Finally, **Creep**: the slow permanent stretching of turbine blades under sustai
 **On the ramp:** respect the hot section: metal that lives near its melting point survives on cooling air and coatings — blocked cooling holes are a failure already scheduled.
 **Key terms:** *Combustion chamber* — the section where fuel is sprayed into compressed air and burned continuously, raising the temperature of the gas flow. *Turbine* — a bladed wheel driven by the exhaust gas stream that extracts energy to drive the compressor and accessories. *Creep* — the slow permanent stretching of turbine blades under sustained load at high temperature. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/combustion-chamber-fig1-53-faap1-2-3.jpg" alt="Inside view of a combustion chamber liner" width="720" loading="lazy" decoding="async">
 
@@ -61,7 +59,7 @@ Finally, **Creep**: the slow permanent stretching of turbine blades under sustai
 <img src="/figures/originals/can-annular-fig1-57-faap1-2-3.jpg" alt="Airflow through a can-annular combustion chamber" width="720" loading="lazy" decoding="async">
 
 *Figure — Airflow through a can-annular combustion chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-57 (U.S. Government work, public domain).*
-src="/figures/originals/can-annular-fig1-56-faap1-2-3.jpg" alt="Can-annular combustion chamber components and arrangement" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/can-annular-fig1-56-faap1-2-3.jpg" alt="Can-annular combustion chamber components and arrangement" width="720" loading="lazy" decoding="async">
 
 *Figure — Can-annular combustion chamber components and arrangement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-56 (U.S. Government work, public domain).*
 

@@ -19,12 +19,11 @@ Por fim, **Laminado sólido**: o empilhamento de camadas de fibra e resina curad
 **On the ramp:** Bata levemente num painel sanduíche e num laminado sólido: o som diferente é a geometria a trabalhar, não o material a faltar.
 **Key terms:** *Painel sanduíche* — a construção de duas faces finas resistentes separadas por um núcleo leve, que ganha rigidez pela distância entre as faces. *Núcleo em colmeia (honeycomb)* — o núcleo de células hexagonais — papel aramida, alumínio ou fibra — que separa as faces do sanduíche com peso mínimo. *Laminado sólido* — o empilhamento de camadas de fibra e resina curadas como uma só peça, sem núcleo. *Compostos na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/honeycomb-sandwich-fig7-17-anccel1-7-2.jpg" alt="Sanduíche explodido" width="720" loading="lazy" decoding="async">
 
 *Figure — Sanduíche explodido — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-17 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/scarf-patch-fig7-65-anccel1-7-2.jpg" alt="A execução do scarf em laminado sólido com disco de lixa" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/scarf-patch-fig7-65-anccel1-7-2.jpg" alt="A execução do scarf em laminado sólido com disco de lixa" width="720" loading="lazy" decoding="async">
 
 *Figure — A execução do scarf em laminado sólido com disco de lixa — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-65 (obra do Governo dos EUA, domínio público).*
 

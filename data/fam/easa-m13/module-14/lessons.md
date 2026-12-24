@@ -26,7 +26,6 @@ The B2's handling depth is the control layer: pump power and its switching logic
 
 **Key terms:** *Boost pump* — An electric in-tank pump supplying fuel under pressure to the engine feed manifold. *Jet pump (ejector)* — A pump with no moving electrical parts, using motive fuel flow to scavenge or transfer fuel. *Crossfeed* — The valving arrangement allowing any tank to feed any engine through a common manifold. *Pressure refuelling* — Single-point refuelling under pressure through the refuel panel, with automatic shut-off at the selected quantity. *Water drain check* — The sampling of tank low points for water contamination, a scheduled fuel-handling task.
 
-<img 
 
 <img src="/figures/originals/boost-pump-fig14-50-easa-m13-14-2.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
 
@@ -41,7 +40,7 @@ The B2's handling depth is the control layer: pump power and its switching logic
 <img src="/figures/originals/centrifugal-boost-fig14-49-easa-m13-14-2.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
-src="/figures/originals/ejector-pump-fig14-51-easa-m13-14-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ejector-pump-fig14-51-easa-m13-14-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
 
 *Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
 
@@ -58,7 +57,6 @@ Here the sub-module reaches the B2's home level. **Fuel quantity indication** is
 
 **Key terms:** *Fuel quantity computer* — The computer converting probe capacitances into displayed fuel mass with density, attitude and tank-shape compensation. *Densitometer* — The sensor measuring fuel density for the quantity computation (mass from volume). *Magnetic level indicator (drip stick)* — The mechanical underwing gauge giving an independent fuel level check. *Fuel temperature indication* — Tank fuel temperature sensing, guarding against the fuel's low-temperature (waxing/freezing) limit. *Low-level warning* — The tank low-quantity warning, independent in sensing from the main gauging where so designed.
 
-<img 
 
 <img src="/figures/originals/fuel-drip-fig14-75-easa-m13-14-3.jpg" alt="A fuel drip stick is lowered from the fuel tank bottom until fuel drips out the hole at the bottom" width="720" loading="lazy" decoding="async">
 
@@ -78,7 +76,7 @@ Here the sub-module reaches the B2's home level. **Fuel quantity indication** is
 <img src="/figures/originals/capacitance-tank-fig14-71-easa-m13-14-3.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
 
 *Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
-src="/figures/originals/float-sight-fig14-67-easa-m13-14-3.jpg" alt="A float-type sight gauge fuel quantity indicator" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/float-sight-fig14-67-easa-m13-14-3.jpg" alt="A float-type sight gauge fuel quantity indicator" width="720" loading="lazy" decoding="async">
 
 *Figure — A float-type sight gauge fuel quantity indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-67 (U.S. Government work, public domain).*
 

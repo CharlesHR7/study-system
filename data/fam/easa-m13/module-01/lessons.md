@@ -31,7 +31,6 @@ For the B2 candidate the point of this lesson is not rigging — it is the vocab
 
 **Key terms:** *Aileron* — The primary roll control surface, normally at the wing trailing edge toward the tip. *Spoiler* — A surface that spoils lift and adds drag; used for roll assistance, speed braking and lift dumping on the ground. *Lift augmentation* — Devices — flaps, slats and slots — that increase the wing's maximum lift for take-off and landing. *Trim tab* — A small surface that aerodynamically unloads a primary control, holding it in position without pilot force. *Flaperon* — A surface combining the functions of flap and aileron.
 
-<img 
 
 <img src="/figures/originals/trim-tabs-fig2-12-easa-m13-1-2.jpg" alt="Trim tabs" width="720" loading="lazy" decoding="async">
 
@@ -46,7 +45,7 @@ For the B2 candidate the point of this lesson is not rigging — it is the vocab
 <img src="/figures/originals/trim-tab-fig1-70-easa-m13-1-2.jpg" alt="Example of a trim tab" width="720" loading="lazy" decoding="async">
 
 *Figure — Example of a trim tab — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-70 (U.S. Government work, public domain).*
-src="/figures/originals/trim-tab-fig2-13-easa-m13-1-2.jpg" alt="Types of trim tabs" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/trim-tab-fig2-13-easa-m13-1-2.jpg" alt="Types of trim tabs" width="720" loading="lazy" decoding="async">
 
 *Figure — Types of trim tabs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-13 (U.S. Government work, public domain).*
 

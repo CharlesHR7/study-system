@@ -33,12 +33,11 @@ Por fim, **Reparo de entelagem**: a restauração localizada do tecido — remen
 **On the ramp:** Uma entelagem conta a sua idade nas dobras, nas manchas e no som ao toque: aprender a ouvi-la é metade da inspeção.
 **Key terms:** *Ensaio de resistência do tecido* — a verificação da resistência do tecido entelado por instrumento ou por amostra, conforme o processo aprovado, para julgar a sua condição. *Degradação ultravioleta* — o enfraquecimento do tecido e dos revestimentos pela radiação solar, razão da proteção por camadas com pigmento adequado. *Reparo de entelagem* — a restauração localizada do tecido — remendo colado ou costurado — executada dentro dos limites e pelo processo aprovado para o sistema de entelagem. *Entelagem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/inspection-rings-fig3-8-anccel1-3-3.jpg" alt="Fotografia dos anéis de inspeção (plástico/alumínio, ~3 in internos) e da tampa de inspeção com clip de mola — o acesso à" width="720" loading="lazy" decoding="async">
 
 *Figure — Fotografia dos anéis de inspeção (plástico/alumínio, ~3 in internos) e da tampa de inspeção com clip de mola — o acesso à — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-8 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/approved-fabrics-fig3-4-anccel1-3-3.jpg" alt="Tabela dos tecidos aprovados (nome/tipo, peso, count warp×fill, resistência à ruptura nova e mínima deteriorada, TSO) — a base de" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/approved-fabrics-fig3-4-anccel1-3-3.jpg" alt="Tabela dos tecidos aprovados (nome/tipo, peso, count warp×fill, resistência à ruptura nova e mínima deteriorada, TSO) — a base de" width="720" loading="lazy" decoding="async">
 
 *Figure — Tabela dos tecidos aprovados (nome/tipo, peso, count warp×fill, resistência à ruptura nova e mínima deteriorada, TSO) — a base de — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-4 (obra do Governo dos EUA, domínio público).*
 

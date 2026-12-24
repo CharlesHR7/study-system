@@ -16,7 +16,6 @@ Battery servicing is its own craft: capacity checks that prove the battery can d
 
 **Key terms:** *Thermal runaway* — The self-accelerating heating of a failing NiCd cell that can destroy the battery if charging continues. *Starter-generator* — A DC machine that operates as a starter motor for starting and as a generator once the engine runs. *Capacity (battery)* — The battery's stored energy, rated in ampere-hours, proven by a timed capacity check. *Reverse current* — Current flowing backwards into a failed generator, prevented by a reverse-current cut-out or relay. *Ampere-hour* — The unit of battery capacity: the charge delivered by one ampere for one hour.
 
-<img 
 
 <img src="/figures/originals/reverse-current-fig9-62-easa-m11-7-1.jpg" alt="Reverse-current relay" width="720" loading="lazy" decoding="async">
 
@@ -36,7 +35,7 @@ Battery servicing is its own craft: capacity checks that prove the battery can d
 <img src="/figures/originals/starter-generator-fig5-17-easa-m11-7-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
-src="/figures/originals/typical-starter-fig5-16-easa-m11-7-1.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/typical-starter-fig5-16-easa-m11-7-1.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
 
@@ -55,7 +54,6 @@ Servicing themes: IDG oil level and chip/pressure indications, RAT deployment te
 
 **Key terms:** *Integrated drive generator (IDG)* — A combined constant-speed drive and AC generator in one unit, delivering constant-frequency power from a variable-speed engine. *Ram air turbine (RAT)* — An emergency windmill generator deployed into the airflow when main generation is lost. *Load shedding* — The automatic removal of electrical loads, in a planned order, to match a reduced generation capacity. *Constant-speed drive* — The hydromechanical drive that holds a generator at constant speed as engine speed varies. *Essential bus* — A busbar supplied under all normal and emergency configurations, feeding essential services.
 
-<img 
 
 <img src="/figures/originals/ram-air-fig12-56-easa-m11-7-2.jpg" alt="Ram air turbine" width="720" loading="lazy" decoding="async">
 
@@ -65,7 +63,7 @@ Servicing themes: IDG oil level and chip/pressure indications, RAT deployment te
 <img src="/figures/originals/constant-speed-fig9-78-easa-m11-7-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
-src="/figures/originals/ac-power-fig12-205-easa-m11-7-2.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ac-power-fig12-205-easa-m11-7-2.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical aircraft AC power distribution system using main and standby rotary inverters — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-205 (U.S. Government work, public domain).*
 

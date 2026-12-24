@@ -18,7 +18,6 @@
 
 **Key terms:** *Separation* — the breakdown of smooth airflow over a surface, destroying lift; *Stall* — the loss of lift when airflow separates at a high angle of attack; *Leading edge* — the forward part of the wing, most sensitive to contamination; *Angle of attack* — the angle between the wing and the oncoming airflow.
 
-<img 
 
 <img src="/figures/originals/leading-edge-fig1-65-wops1-2-1.jpg" alt="Leading edge flaps" width="720" loading="lazy" decoding="async">
 
@@ -38,7 +37,7 @@
 <img src="/figures/originals/datum-100-fig3-8-wops1-2-1.jpg" alt="The datum is 100 inches forward of the wing root leading edge" width="720" loading="lazy" decoding="async">
 
 *Figure — The datum is 100 inches forward of the wing root leading edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-8 (U.S. Government work, public domain).*
-src="/figures/originals/slat-anti-fig15-9-wops1-2-1.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/slat-anti-fig15-9-wops1-2-1.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
 
 *Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
 
@@ -59,7 +58,6 @@ src="/figures/originals/slat-anti-fig15-9-wops1-2-1.jpg" alt="Wing leading edge 
 
 **Key terms:** *Critical surfaces* — surfaces that must be free of contamination for safe flight; *Representative surface* — an approved area checked as a proxy for a critical surface; *Downwash* — the downward deflection of air by the wing, affecting the tail; *Balance bay* — the area ahead of a control surface hinge affecting its balance.
 
-<img 
 
 <img src="/figures/originals/balance-tab-fig1-71-wops1-2-2.jpg" alt="Balance tabs assist with forces needed to position control surfaces" width="720" loading="lazy" decoding="async">
 
@@ -79,7 +77,7 @@ src="/figures/originals/slat-anti-fig15-9-wops1-2-1.jpg" alt="Wing leading edge 
 <img src="/figures/originals/flight-control-fig1-49-wops1-2-2.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
 
 *Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
-src="/figures/originals/servo-tab-fig1-72-wops1-2-2.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/servo-tab-fig1-72-wops1-2-2.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
 
 *Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
 
@@ -116,7 +114,6 @@ src="/figures/originals/servo-tab-fig1-72-wops1-2-2.jpg" alt="Servo tabs can be 
 
 **Key terms:** *Foreshortening* — the visual compression of a surface viewed at a shallow angle; *Leading edge wrap* — the curved transition from upper to lower wing surface; *Flat light* — diffuse light that removes shadows and hides surface detail.
 
-<img 
 
 <img src="/figures/originals/heated-wing-fig15-8-wops1-2-4.jpg" alt="Heated wing leading edge" width="720" loading="lazy" decoding="async">
 
@@ -136,7 +133,7 @@ src="/figures/originals/servo-tab-fig1-72-wops1-2-2.jpg" alt="Servo tabs can be 
 <img src="/figures/originals/datum-100-fig3-8-wops1-2-4.jpg" alt="The datum is 100 inches forward of the wing root leading edge" width="720" loading="lazy" decoding="async">
 
 *Figure — The datum is 100 inches forward of the wing root leading edge — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-8 (U.S. Government work, public domain).*
-src="/figures/originals/slat-anti-fig15-9-wops1-2-4.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/slat-anti-fig15-9-wops1-2-4.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
 
 *Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
 

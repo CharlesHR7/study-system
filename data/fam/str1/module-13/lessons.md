@@ -45,7 +45,6 @@ Two structural ideas govern control-surface repair, and both are unforgiving. Th
 
 **Key terms:** *Flight control system* — the chain of cables, rods, bellcranks, hinges and surfaces that moves the aircraft's control surfaces. *Bellcrank* — a lever that changes the direction of a control run, carrying control loads between its arms. *Rigging* — setting a control system to the data: neutral positions, travel to the stops, and cable tensions, verified by measurement. *Mass balance* — the distribution of a control surface's weight about its hinge line, set by design and checked after repair, that protects the surface against flutter.
 
-<img 
 
 <img src="/figures/originals/cable-rigging-fig2-89-str1-13-2.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
 
@@ -65,7 +64,7 @@ Two structural ideas govern control-surface repair, and both are unforgiving. Th
 <img src="/figures/originals/transport-flight-fig1-56-str1-13-2.jpg" alt="Typical flight control surfaces on a transport category aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical flight control surfaces on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-56 (U.S. Government work, public domain).*
-src="/figures/originals/flight-control-fig1-49-str1-13-2.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/flight-control-fig1-49-str1-13-2.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
 
 *Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
 
@@ -86,7 +85,6 @@ Separation and support complete the picture. Wiring is kept clear of control cab
 
 **Key terms:** *Harness* — a bundle of insulated wires routed and supported as one run through the airframe. *Grommet* — a protective fitting lining a hole through structure so its edge can never chafe the wires passing through it. *Bonding* — electrically joining components and structure with straps and jumpers so no dangerous potential difference can build between them. *EWIS* — electrical wiring interconnection system: the wiring, terminations, supports and protection treated as one system with its own inspection discipline.
 
-<img 
 
 <img src="/figures/originals/bolt-nut-fig9-146-str1-13-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
@@ -96,7 +94,7 @@ Separation and support complete the picture. Wiring is kept clear of control cab
 <img src="/figures/originals/slack-between-fig9-130-str1-13-3.jpg" alt="Slack between supports of a cable harness" width="720" loading="lazy" decoding="async">
 
 *Figure — Slack between supports of a cable harness — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-130 (U.S. Government work, public domain).*
-src="/figures/originals/bonding-jumpers-fig9-145-str1-13-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bonding-jumpers-fig9-145-str1-13-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
 *Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 

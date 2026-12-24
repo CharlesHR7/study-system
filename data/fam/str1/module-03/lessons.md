@@ -28,7 +28,6 @@ Finally, a fastener that can loosen will loosen. **Locking** is chosen by the da
 
 **Key terms:** *Grip length* — the unthreaded portion of a bolt shank, which should fill the joined material so the smooth shank bears in the hole. *Head marking* — the forged or stamped symbols on a bolt head identifying its material and specification. *Structural screw* — a screw made to bolt-like strength standards, permitted where its strength is counted in the joint. *Castellated nut* — a nut with slots across its top, locked by a cotter pin passed through the slots and a drilled bolt shank.
 
-<img 
 
 <img src="/figures/originals/safetying-turnbuckles-fig7-75-str1-3-1.jpg" alt="Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method" width="720" loading="lazy" decoding="async">
 
@@ -38,7 +37,7 @@ Finally, a fastener that can loosen will loosen. **Locking** is chosen by the da
 <img src="/figures/originals/self-locking-fig7-26-str1-3-1.jpg" alt="Self-locking nuts" width="720" loading="lazy" decoding="async">
 
 *Figure — Self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-26 (U.S. Government work, public domain).*
-src="/figures/originals/non-self-fig7-25-str1-3-1.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/non-self-fig7-25-str1-3-1.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
 
 *Figure — Non-self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-25 (U.S. Government work, public domain).*
 

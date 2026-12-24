@@ -11,7 +11,6 @@ Finally, **Dry rot**: the decay of wood by fungi, which destroys strength with l
 **On the ramp:** tap and probe a wooden spar the way the old hands do: sound wood rings and resists; decayed wood is silent and soft.
 **Key terms:** *Sitka spruce* — the reference aircraft wood, against which the strength of substitute species is compared for spar and structural use. *Scarf joint* — a glued joint in which the members are tapered over a long slope so the glue area restores the strength of the wood across the joint. *Dry rot* — the decay of wood by fungi, which destroys strength with little change in appearance and condemns the affected member. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/making-scarf-fig6-25-faaa1-2-1.jpg" alt="Making a scarf joint" width="720" loading="lazy" decoding="async">
 
@@ -21,7 +20,7 @@ Finally, **Dry rot**: the decay of wood by fungi, which destroys strength with l
 <img src="/figures/originals/beveled-scarf-fig6-24-faaa1-2-1.jpg" alt="Beveled scarf joint" width="720" loading="lazy" decoding="async">
 
 *Figure — Beveled scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-24 (U.S. Government work, public domain).*
-src="/figures/originals/typical-scarf-fig3-7-faaa1-2-1.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/typical-scarf-fig3-7-faaa1-2-1.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*
 
@@ -36,7 +35,6 @@ Finally, **Rib lacing**: the stitching that ties the fabric to each rib through 
 **On the ramp:** press the fabric and listen for the drum, then check the finish: a covering system fails from the sun and from moisture, not from the air.
 **Key terms:** *Fabric covering* — a covering system of woven cloth — today usually polyester — attached to the structure, heat-shrunk, and finished with protective coatings. *Dope* — the traditional cellulose coating that tautens fabric and bonds the finish coats, largely replaced on modern polyester systems by the process specified for that system. *Rib lacing* — the stitching that ties the fabric to each rib through the structure, so flight loads pass from the covering into the frame. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/rib-lacing-fig3-27-faaa1-2-2.jpg" alt="A starter knot for rib lacing can be a square knot with a half hitch on each side" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +54,7 @@ Finally, **Rib lacing**: the stitching that ties the fabric to each rib through 
 <img src="/figures/originals/covering-systems-fig3-9-faaa1-2-2.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
 
 *Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
-src="/figures/originals/inspection-ring-fig3-31-faaa1-2-2.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/inspection-ring-fig3-31-faaa1-2-2.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
 
 *Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
 
@@ -95,12 +93,11 @@ Finally, **Sandwich construction**: a panel of two thin, strong face sheets bond
 **On the ramp:** respect the fiber direction: a composite panel is strong along its fibers and ordinary across them — orientation is structure.
 **Key terms:** *Composite material* — a material made of reinforcing fibers embedded in a resin matrix, the fibers carrying the load and the matrix holding them in place. *Laminate* — a composite part built up of bonded layers — plies — of fiber material, each ply placed in a planned direction. *Sandwich construction* — a panel of two thin, strong face sheets bonded to a lightweight core, giving high stiffness for its weight. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/sine-wave-fig1-29-faaa1-2-3.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
 
 *Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
-src="/figures/originals/honeycomb-sandwich-fig7-17-faaa1-2-3.jpg" alt="Honeycomb sandwich construction" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/honeycomb-sandwich-fig7-17-faaa1-2-3.jpg" alt="Honeycomb sandwich construction" width="720" loading="lazy" decoding="async">
 
 *Figure — Honeycomb sandwich construction — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-17 (U.S. Government work, public domain).*
 

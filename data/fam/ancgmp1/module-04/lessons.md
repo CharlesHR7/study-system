@@ -10,7 +10,6 @@ Por fim, **Filtro e copo decantador**: o elemento que retém partículas e água
 **On the ramp:** Siga a linha de combustível do tanque ao motor e nomeie cada componente pelo caminho: é assim que um entupimento se localiza sem adivinhação.
 **Key terms:** *Alimentação por gravidade e por bomba* — na alimentação por gravidade o tanque elevado alimenta o motor pela altura do combustível; na alimentação por bomba, uma bomba assegura o caudal — arranjos com componentes e verificações distintos. *Bomba de combustível acionada pelo motor* — a bomba montada no motor que fornece combustível sob pressão ao sistema de medição, com bomba elétrica auxiliar em muitos arranjos para partida e emergência. *Filtro e copo decantador* — o elemento que retém partículas e água do combustível antes do sistema de medição, com drenagem e inspeção previstas nos dados aprovados. *Combustível de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/gravity-feed-fig8-5-ancgmp1-4-1.jpg" alt="Fotografia da pistola de gravidade, copo por cima do corpo (sem marca visível)" width="720" loading="lazy" decoding="async">
 
@@ -30,7 +29,7 @@ Por fim, **Filtro e copo decantador**: o elemento que retém partículas e água
 <img src="/figures/originals/vane-pump-fig14-53-ancgmp1-4-1.jpg" alt="Mecanismo da bomba de palhetas" width="720" loading="lazy" decoding="async">
 
 *Figure — Mecanismo da bomba de palhetas — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-53 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/gravity-feed-fig14-24-ancgmp1-4-1.jpg" alt="Sistema por gravidade completo" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/gravity-feed-fig14-24-ancgmp1-4-1.jpg" alt="Sistema por gravidade completo" width="720" loading="lazy" decoding="async">
 
 *Figure — Sistema por gravidade completo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-24 (obra do Governo dos EUA, domínio público).*
 
@@ -44,7 +43,6 @@ Por fim, **Comando de mistura**: o comando que ajusta a riqueza da mistura ar-co
 **On the ramp:** O carburador de boia é um medidor mecânico de ar e combustível: simples, robusto — e o maior suspeito quando o motor tosse em dias frios e húmidos.
 **Key terms:** *Carburador de boia* — o dispositivo que mistura ar e combustível na proporção comandada, usando um venturi para medir o ar e uma cuba de nível constante regulado por boia. *Venturi e difusor* — o estreitamento do corpo do carburador onde a velocidade do ar aumenta e a pressão cai, aspirando o combustível do jato principal. *Comando de mistura* — o comando que ajusta a riqueza da mistura ar-combustível, empobrecendo em altitude para compensar o ar menos denso. *Combustível de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/float-type-fig2-10-ancgmp1-4-2.jpg" alt="Corte esquemático do carburador de boia completo" width="720" loading="lazy" decoding="async">
 
@@ -59,7 +57,7 @@ Por fim, **Comando de mistura**: o comando que ajusta a riqueza da mistura ar-co
 <img src="/figures/originals/injector-airflow-fig2-31-ancgmp1-4-2.jpg" alt="Secção de medição de ar do injector de fluxo contínuo" width="720" loading="lazy" decoding="async">
 
 *Figure — Secção de medição de ar do injector de fluxo contínuo — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-31 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/float-type-fig2-22-ancgmp1-4-2.jpg" alt="Corte do carburador de boia" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/float-type-fig2-22-ancgmp1-4-2.jpg" alt="Corte do carburador de boia" width="720" loading="lazy" decoding="async">
 
 *Figure — Corte do carburador de boia — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-22 (obra do Governo dos EUA, domínio público).*
 
@@ -73,7 +71,6 @@ Por fim, **Bicos injetores**: os elementos que atomizam o combustível na admiss
 **On the ramp:** Na injeção não há cuba nem boia: há pressão, medição contínua e bicos — a precisão sobe e o gelo de indução quase desaparece.
 **Key terms:** *Injeção contínua de combustível* — o sistema que entrega combustível pressurizado de forma contínua aos bicos de cada cilindro, com a quantidade medida em função do ar admitido. *Unidade de controlo de combustível (FCU)* — a unidade que mede e programa o caudal de combustível em função dos parâmetros do motor — nas turbinas, o coração hidromecânico ou eletrónico da alimentação. *Bicos injetores* — os elementos que atomizam o combustível na admissão de cada cilindro ou na câmara de combustão, com caudal calibrado e igual entre si. *Combustível de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/fuel-oil-fig6-43-ancgmp1-4-3.jpg" alt="Corte 3D do permutador combustível-óleo (fuel-oil heat exchanger) com válvula de controlo de temperatura" width="720" loading="lazy" decoding="async">
 
@@ -83,7 +80,7 @@ Por fim, **Bicos injetores**: os elementos que atomizam o combustível na admiss
 <img src="/figures/originals/air-fuel-fig10-46-ancgmp1-4-3.jpg" alt="Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem 'seca') com a mistura" width="720" loading="lazy" decoding="async">
 
 *Figure — Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem "seca") com a mistura — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/fuel-control-fig2-49-ancgmp1-4-3.jpg" alt="Esquema completo da unidade de controlo de combustível hidromecânica/eletrónica" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/fuel-control-fig2-49-ancgmp1-4-3.jpg" alt="Esquema completo da unidade de controlo de combustível hidromecânica/eletrónica" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema completo da unidade de controlo de combustível hidromecânica/eletrónica — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (obra do Governo dos EUA, domínio público).*
 

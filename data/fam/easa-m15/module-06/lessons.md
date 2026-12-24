@@ -14,7 +14,6 @@ Real aircraft turbines use the blend — **impulse-reaction** blading, with a de
 
 **Key terms:** *Impulse blade* — A turbine blade across which there is no pressure drop; work is extracted by the gas jet's change of direction alone. *Reaction blade* — A turbine blade whose passages form nozzles, so pressure drops across the rotor and the gas accelerates relative to the blades. *Degree of reaction* — The proportion of a stage's pressure (or enthalpy) drop that takes place in the rotor row. *Nozzle guide vanes* — The stationary row ahead of each turbine rotor that accelerates and directs the gas onto the blades at the correct angle. *Tip shroud* — The interlocking plate at the tip of some turbine blades that seals the gas path and damps vibration.
 
-<img 
 
 <img src="/figures/originals/single-stage-fig1-69-easa-m15-6-1.jpg" alt="Single-stage rotor turbine" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Real aircraft turbines use the blend — **impulse-reaction** blading, with a de
 <img src="/figures/originals/turbine-rotor-fig1-64-easa-m15-6-1.jpg" alt="Rotor elements of the turbine assembly" width="720" loading="lazy" decoding="async">
 
 *Figure — Rotor elements of the turbine assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-64 (U.S. Government work, public domain).*
-src="/figures/originals/impulse-reaction-fig1-62-easa-m15-6-1.jpg" alt="Impulse and reaction turbine blades" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/impulse-reaction-fig1-62-easa-m15-6-1.jpg" alt="Impulse and reaction turbine blades" width="720" loading="lazy" decoding="async">
 
 *Figure — Impulse and reaction turbine blades — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-62 (U.S. Government work, public domain).*
 
@@ -51,7 +50,6 @@ Ahead of the rotor, the **nozzle guide vanes (NGVs)** form the other half of the
 
 **Key terms:** *Fir-tree root* — The multi-lobed serrated blade root that locks into a matching disk slot, sharing the centrifugal load over many faces. *Blade cooling* — The passage of compressor air through internal blade passages and out of surface holes to keep blade metal below gas temperature. *Thermal barrier coating* — A ceramic coating on hot-section parts that insulates the metal from the gas temperature. *Squealer tip* — A blade tip design with a raised rim that tolerates rubbing against the casing while limiting leakage. *Disk* — The rotating forging that carries the blades of a turbine (or compressor) stage and transmits their work to the shaft.
 
-<img 
 
 <img src="/figures/originals/rivet-turbine-fig1-66-easa-m15-6-2.jpg" alt="Rivet method of turbine blade retention" width="720" loading="lazy" decoding="async">
 
@@ -61,7 +59,7 @@ Ahead of the rotor, the **nozzle guide vanes (NGVs)** form the other half of the
 <img src="/figures/originals/turbine-blade-fig1-65-easa-m15-6-2.jpg" alt="Turbine blade with fir-tree design and lock-tab method of blade retention" width="720" loading="lazy" decoding="async">
 
 *Figure — Turbine blade with fir-tree design and lock-tab method of blade retention — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-65 (U.S. Government work, public domain).*
-src="/figures/originals/turbine-blade-fig1-67-easa-m15-6-2.jpg" alt="Turbine blade with cooling holes" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/turbine-blade-fig1-67-easa-m15-6-2.jpg" alt="Turbine blade with cooling holes" width="720" loading="lazy" decoding="async">
 
 *Figure — Turbine blade with cooling holes — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-67 (U.S. Government work, public domain).*
 

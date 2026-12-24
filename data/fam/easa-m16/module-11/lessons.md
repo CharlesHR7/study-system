@@ -14,7 +14,6 @@ The **dry-sump** layout separates storage from circulation: a pressure pump draw
 
 **Key terms:** *Wet-sump system* — A lubrication system storing its oil in the engine sump, from which the pressure pump draws directly. *Dry-sump system* — A lubrication system storing oil in a separate tank, with pressure and scavenge pumps circulating it through the engine. *Scavenge pump* — The pump returning oil from the sump to the tank in a dry-sump system, of greater capacity than the pressure pump. *Oil gallery* — The internal passages distributing pressure oil to the engine's bearings and components. *Oil tank* — The separate reservoir of a dry-sump system, holding the oil supply and housing the return and vent connections.
 
-<img 
 
 <img src="/figures/originals/oil-tank-fig6-31-easa-m16-11-1.jpg" alt="Oil tank" width="720" loading="lazy" decoding="async">
 
@@ -29,7 +28,7 @@ The **dry-sump** layout separates storage from circulation: a pressure pump draw
 <img src="/figures/originals/dry-sump-fig6-46-easa-m16-11-1.jpg" alt="Typical turbine dry-sump variable pressure lubrication system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical turbine dry-sump variable pressure lubrication system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-46 (U.S. Government work, public domain).*
-src="/figures/originals/dry-sump-fig6-45-easa-m16-11-1.jpg" alt="Typical turbine dry-sump pressure regulated lubrication system" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dry-sump-fig6-45-easa-m16-11-1.jpg" alt="Typical turbine dry-sump pressure regulated lubrication system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical turbine dry-sump pressure regulated lubrication system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-45 (U.S. Government work, public domain).*
 
@@ -46,7 +45,6 @@ The **oil cooler** rejects the engine's waste heat — the oil carries away a si
 
 **Key terms:** *Oil pressure relief valve* — The spring valve limiting system oil pressure by returning excess pump delivery to the pump inlet. *Full-flow filter* — A filter through which all pressure oil passes on its way to the engine, fitted with a bypass for blockage protection. *Filter bypass valve* — The valve opening to feed the engine unfiltered oil if the filter element blocks, preventing oil starvation. *Oil cooler* — The heat exchanger rejecting engine heat from the oil to the cooling airstream. *Vernatherm valve* — The thermostatic valve controlling oil flow through the cooler according to oil temperature.
 
-<img 
 
 <img src="/figures/originals/fuel-oil-fig6-43-easa-m16-11-2.jpg" alt="Fuel-oil heat exchanger cooler" width="720" loading="lazy" decoding="async">
 
@@ -66,7 +64,7 @@ The **oil cooler** rejects the engine's waste heat — the oil carries away a si
 <img src="/figures/originals/pressure-relief-fig6-38-easa-m16-11-2.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure relief valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-38 (U.S. Government work, public domain).*
-src="/figures/originals/filter-bypass-fig12-18-easa-m16-11-2.jpg" alt="Filter bypass valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/filter-bypass-fig12-18-easa-m16-11-2.jpg" alt="Filter bypass valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Filter bypass valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-18 (U.S. Government work, public domain).*
 

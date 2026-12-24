@@ -38,12 +38,11 @@
 
 **Key terms:** *Oleo / shock strut* — the energy-absorbing leg element whose condition shows in extension, leakage and smooth travel. *Fretting* — wear at a contacting interface under small relative movement, often first visible as fine debris or dust at the joint — a warning sign of looseness. *Tie bolts* — bolts that join wheel halves and whose security is critical to wheel integrity.
 
-<img 
 
 <img src="/figures/originals/blending-corrosion-fig8-23-insp1-4-1.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
 
 *Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*
-src="/figures/originals/servicing-shock-fig13-25-insp1-4-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/servicing-shock-fig13-25-insp1-4-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
 
 *Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
 
@@ -141,12 +140,11 @@ Distinguish damage from design: doublers, joints and repairs are supposed to hav
 
 **Key terms:** *Pillowing* — skin bulging between fasteners, a classic sign of corrosion product building up in a joint. *Doubler* — an added layer of material that reinforces a local area of structure. *Striker plate* — the fixed fitting a latch engages, whose wear shows how a door is seating.
 
-<img 
 
 <img src="/figures/originals/stop-drilling-fig4-170-insp1-4-4.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
 
 *Figure — Repair of cracks by stop-drilling — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-170 (U.S. Government work, public domain).*
-src="/figures/originals/stop-drilling-fig7-93-insp1-4-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stop-drilling-fig7-93-insp1-4-4.jpg" alt="Stop drilling of cracks" width="720" loading="lazy" decoding="async">
 
 *Figure — Stop drilling of cracks — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-93 (U.S. Government work, public domain).*
 
@@ -221,7 +219,6 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 
 **Key terms:** *Pitting* — Localised corrosion producing deep, narrow cavities beneath small surface openings. *Intergranular corrosion* — Attack along the grain boundaries within a metal, weakening it with little surface evidence. *Exfoliation* — Advanced intergranular attack that forces metal layers apart, lifting and swelling the surface. *Galvanic corrosion* — Accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Faying surface* — A surface that is in contact with another surface, as inside a lap joint.
 
-<img 
 
 <img src="/figures/originals/types-of-fig8-9-insp1-4-6.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
 
@@ -241,7 +238,7 @@ Never blow into a probe or port with shop air or test a vane by forcing it; thes
 <img src="/figures/originals/intergranular-corrosion-fig6-9-insp1-4-6.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
-src="/figures/originals/intergranular-corrosion-fig8-14-insp1-4-6.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/intergranular-corrosion-fig8-14-insp1-4-6.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
 

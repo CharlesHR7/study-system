@@ -35,7 +35,6 @@ Output in service is bounded by heat and by the machine's own behaviour: armatur
 
 **Key terms:** *Generated EMF* — The EMF induced in a generator's armature, proportional to flux and speed (E ∝ ΦN). *Fleming's Right-Hand Rule* — The generator rule: thuMb Motion, First finger Field, seCond finger induced Current. *Armature reaction* — The distortion of a machine's main field by the armature current's own field, disturbing commutation. *Reverse-current relay* — The device that disconnects a generator whose voltage has fallen below the battery's, preventing motoring. *Interpoles* — Small auxiliary poles between the main poles, correcting commutation against armature reaction.
 
-<img 
 
 <img src="/figures/originals/operation-of-fig12-275-easa-m3-12-2.jpg" alt="Operation of a basic DC generator" width="720" loading="lazy" decoding="async">
 
@@ -50,7 +49,7 @@ Output in service is bounded by heat and by the machine's own behaviour: armatur
 <img src="/figures/originals/generator-left-fig12-106-easa-m3-12-2.jpg" alt="An application of the generator left-hand rule" width="720" loading="lazy" decoding="async">
 
 *Figure — An application of the generator left-hand rule — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-106 (U.S. Government work, public domain).*
-src="/figures/originals/reverse-current-fig9-62-easa-m3-12-2.jpg" alt="Reverse-current relay" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/reverse-current-fig9-62-easa-m3-12-2.jpg" alt="Reverse-current relay" width="720" loading="lazy" decoding="async">
 
 *Figure — Reverse-current relay — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-62 (U.S. Government work, public domain).*
 

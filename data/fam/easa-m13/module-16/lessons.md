@@ -38,12 +38,11 @@ The operational difference is the lesson: anti-icing is selected **before** the 
 
 **Key terms:** *Anti-icing* — The prevention of ice formation by continuous heating or fluid, selected before entering icing conditions. *Piccolo tube* — The perforated tube distributing hot air inside a leading edge for anti-icing. *Weeping wing (TKS)* — A fluid anti-icing system pumping fluid through porous leading-edge panels. *Engine intake anti-icing* — Hot-air protection of the engine intake/cowl against ice accretion and shedding into the engine. *Runback* — Water flowing back from a protected area and freezing behind it.
 
-<img 
 
 <img src="/figures/originals/no-direct-fig15-39-easa-m13-16-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-easa-m13-16-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m13-16-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 

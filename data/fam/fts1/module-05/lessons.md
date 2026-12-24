@@ -34,7 +34,6 @@
 
 **Key terms:** *Confined space* — a space with limited entry and exit, not designed for continuous occupancy, that may contain a hazardous atmosphere. *Entry permit* — the authorisation document recording conditions, roles and tests for a confined-space entry. *Attendant* — the person stationed outside the entry who monitors the entrant and controls the entry. *Retrieval system* — equipment allowing an entrant to be recovered from outside without another person entering.
 
-<img 
 
 <img src="/figures/originals/capacitance-tank-fig14-71-fts1-5-2.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
 
@@ -54,7 +53,7 @@
 <img src="/figures/originals/boeing-777-fig14-19-fts1-5-2.jpg" alt="Boeing 777 fuel tank locations and capacities" width="720" loading="lazy" decoding="async">
 
 *Figure — Boeing 777 fuel tank locations and capacities — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-19 (U.S. Government work, public domain).*
-src="/figures/originals/rigid-removable-fig14-27-fts1-5-2.jpg" alt="A typical rigid removable aircraft fuel tank and its parts" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/rigid-removable-fig14-27-fts1-5-2.jpg" alt="A typical rigid removable aircraft fuel tank and its parts" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical rigid removable aircraft fuel tank and its parts — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-27 (U.S. Government work, public domain).*
 

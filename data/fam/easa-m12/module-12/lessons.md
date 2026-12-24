@@ -14,12 +14,11 @@ Sub-module 12.12 on a helicopter carries a weight it does not carry on aeroplane
 
 **Key terms:** *Hydraulic fluid* — The specified liquid transmitting power in the system; types are not interchangeable or mixable. *Reservoir* — The store of hydraulic fluid feeding the pumps and receiving system returns, with quantity indication. *Accumulator* — A gas-charged vessel storing hydraulic pressure energy for smoothing, shock absorption and reserve duties. *Precharge* — The gas pressure set in an accumulator (without hydraulic pressure) to its specified value. *Servo (hydraulic)* — The powered actuator through which hydraulic pressure moves the flight controls.
 
-<img 
 
 <img src="/figures/originals/pressure-created-fig5-43-easa-m12-12-1.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure created in a hydraulic system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-43 (U.S. Government work, public domain).*
-src="/figures/originals/servo-tab-fig1-72-easa-m12-12-1.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/servo-tab-fig1-72-easa-m12-12-1.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
 
 *Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
 
@@ -36,7 +35,6 @@ src="/figures/originals/servo-tab-fig1-72-easa-m12-12-1.jpg" alt="Servo tabs can
 
 **Key terms:** *Engine-driven pump* — The main hydraulic pump driven mechanically from the engine/transmission, turning with the rotor drive. *Emergency pressure generation* — The standby sources (second system, electric pump, accumulator) preserving control power after a failure. *Clogging indicator* — The device showing that a filter element is approaching or has reached its blockage limit. *Relief valve* — The valve limiting system pressure by returning fluid to reservoir at the set maximum. *Priority valve* — A valve preserving supply to essential services by cutting off non-essential users as pressure falls.
 
-<img 
 
 <img src="/figures/originals/pressure-relief-fig12-44-easa-m12-12-2.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
 
@@ -51,7 +49,7 @@ src="/figures/originals/servo-tab-fig1-72-easa-m12-12-1.jpg" alt="Servo tabs can
 <img src="/figures/originals/vane-pump-fig14-54-easa-m12-12-2.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
-src="/figures/originals/compensated-vane-fig14-56-easa-m12-12-2.jpg" alt="A compensated vane pump is used in engine-driven applications" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/compensated-vane-fig14-56-easa-m12-12-2.jpg" alt="A compensated vane pump is used in engine-driven applications" width="720" loading="lazy" decoding="async">
 
 *Figure — A compensated vane pump is used in engine-driven applications — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-56 (U.S. Government work, public domain).*
 
@@ -68,7 +66,6 @@ src="/figures/originals/compensated-vane-fig14-56-easa-m12-12-2.jpg" alt="A comp
 
 **Key terms:** *Power distribution (hydraulic)* — The routing of pressure from pumps to users through manifolds, valves and lines. *Dual servo* — A flight-control actuator powered by two independent hydraulic systems, so one loss leaves powered control. *Low-pressure warning* — The caution generated when a system's pressure falls below its safe threshold. *Isolation valve* — A valve separating a system or branch for failure containment or maintenance. *Interface* — The defined junction between systems (hydraulic/electrical/controls) where signals and power pass.
 
-<img 
 
 <img src="/figures/originals/split-bus-fig9-104-easa-m12-12-3.jpg" alt="Schematic of split-bus power distribution system" width="720" loading="lazy" decoding="async">
 
@@ -83,7 +80,7 @@ src="/figures/originals/compensated-vane-fig14-56-easa-m12-12-2.jpg" alt="A comp
 <img src="/figures/originals/power-distribution-fig9-101-easa-m12-12-3.jpg" alt="Diagram of the power distribution system for a twin-engine turboprop aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Diagram of the power distribution system for a twin-engine turboprop aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-101 (U.S. Government work, public domain).*
-src="/figures/originals/ac-power-fig12-205-easa-m12-12-3.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ac-power-fig12-205-easa-m12-12-3.jpg" alt="A typical aircraft AC power distribution system using main and standby rotary inverters" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical aircraft AC power distribution system using main and standby rotary inverters — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-205 (U.S. Government work, public domain).*
 

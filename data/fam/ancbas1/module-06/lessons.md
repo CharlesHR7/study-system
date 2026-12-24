@@ -24,12 +24,11 @@ Por fim, **Tratamento térmico**: o aquecimento e resfriamento controlados de um
 **On the ramp:** Dureza sem tenacidade quebra; tenacidade sem dureza desgasta: o tratamento térmico é o ajuste fino entre as duas.
 **Key terms:** *Dureza* — a resistência de um material à penetração e ao risco, aumentada por tratamentos térmicos e mecânicos. *Tenacidade* — a capacidade de um material absorver energia e deformar-se antes de romper, sem fraturar de forma frágil. *Tratamento térmico* — o aquecimento e resfriamento controlados de um metal para alterar suas propriedades — têmpera, revenimento e recozimento. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/temperature-chart-fig7-5-ancbas1-6-2.jpg" alt="O termómetro-gráfico completo" width="720" loading="lazy" decoding="async">
 
 *Figure — O termómetro-gráfico completo — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-5 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/brinell-hardness-fig7-9-ancbas1-6-2.jpg" alt="O durómetro Brinell anotado" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/brinell-hardness-fig7-9-ancbas1-6-2.jpg" alt="O durómetro Brinell anotado" width="720" loading="lazy" decoding="async">
 
 *Figure — O durómetro Brinell anotado — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (obra do Governo dos EUA, domínio público).*
 

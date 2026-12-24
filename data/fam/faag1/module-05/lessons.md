@@ -11,7 +11,6 @@ Finally, **Heat treatment**: the controlled heating and cooling of a metal to ch
 **On the ramp:** an unmarked piece of stock is an unknown, and unknowns do not go on aircraft; identification is a maintenance task, not paperwork.
 **Key terms:** *Ferrous metal* — a metal whose principal constituent is iron, such as the steels used in aircraft structure and hardware. *Alloy designation* — the numbering system that identifies an aluminum or steel alloy and its temper or condition. *Heat treatment* — the controlled heating and cooling of a metal to change its properties — hardening, tempering, annealing or normalizing. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/heat-treatment-fig7-8-faag1-5-1.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
 
@@ -21,7 +20,7 @@ Finally, **Heat treatment**: the controlled heating and cooling of a metal to ch
 <img src="/figures/originals/soaking-times-fig7-7-faag1-5-1.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
-src="/figures/originals/heat-treatment-fig7-6-faag1-5-1.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/heat-treatment-fig7-6-faag1-5-1.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
 
 *Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
 

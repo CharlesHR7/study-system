@@ -38,7 +38,6 @@ On FADEC turboprops the integration is electronic and total — one control unit
 
 **Key terms:** *Propeller governor* — The control that varies blade angle to hold a demanded propeller speed. *Beta range* — The ground operating range in which the power lever controls blade angle directly, including reverse. *Constant-speed propeller* — A propeller whose governor holds selected rpm by varying blade angle. *Feathering* — Turning the blades to the angle of minimum drag and rotation, used after shutdown of an engine in flight. *Integrated control* — The coordination of fuel control and propeller control so power and pitch always agree.
 
-<img 
 
 <img src="/figures/originals/feathering-installation-fig7-57-easa-m15-16-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
 
@@ -48,7 +47,7 @@ On FADEC turboprops the integration is electronic and total — one control unit
 <img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig7-24-easa-m15-16-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig7-24-easa-m15-16-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
 

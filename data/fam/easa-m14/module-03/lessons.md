@@ -14,7 +14,6 @@ Everything else about the piston engine follows from those two choices: how the 
 
 **Key terms:** *Four-stroke cycle* — The induction, compression, power and exhaust strokes that complete one working cycle in two crankshaft revolutions. *Otto cycle* — The spark-ignition cycle of the conventional petrol piston engine, in which a compressed mixture is ignited by a spark. *Diesel cycle* — The compression-ignition cycle in which air alone is highly compressed and fuel injected into it ignites spontaneously. *Reciprocating engine* — An engine whose pistons move back and forth in cylinders, driving a crankshaft — the aircraft piston engine. *Compression ratio* — The ratio of cylinder volume at the bottom of the stroke to that at the top; higher ratios extract more work from the charge.
 
-<img 
 
 <img src="/figures/originals/pneumatic-deicing-fig15-18-easa-m14-3-1.jpg" alt="Pneumatic deicing system for a twin engine GA aircraft with reciprocating engines" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Everything else about the piston engine follows from those two choices: how the 
 <img src="/figures/originals/pulsating-electric-fig14-52-easa-m14-3-1.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
-src="/figures/originals/basic-parts-fig1-4-easa-m14-3-1.jpg" alt="Basic parts of a reciprocating engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/basic-parts-fig1-4-easa-m14-3-1.jpg" alt="Basic parts of a reciprocating engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Basic parts of a reciprocating engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-4 (U.S. Government work, public domain).*
 
@@ -57,7 +56,6 @@ Cylinders are arranged in the patterns the syllabus names: **opposed** (flat) en
 
 **Key terms:** *Crankcase* — The housing that supports the crankshaft, encloses the oil system and carries the cylinders of a piston engine. *Connecting rod* — The link between piston and crankshaft that converts reciprocating motion into rotation. *Crankshaft* — The shaft, with offset throws, that converts the pistons' strokes into rotary power output. *Opposed engine* — A piston engine with cylinders arranged in two horizontal banks on either side of the crankcase. *Radial engine* — A piston engine with cylinders arranged in a circle around the crankshaft.
 
-<img 
 
 <img src="/figures/originals/connecting-rod-fig1-11-easa-m14-3-2.jpg" alt="Connecting rod assemblies" width="720" loading="lazy" decoding="async">
 
@@ -77,7 +75,7 @@ Cylinders are arranged in the patterns the syllabus names: **opposed** (flat) en
 <img src="/figures/originals/valve-mechanism-fig1-24-easa-m14-3-2.jpg" alt="Valve-operating mechanism (radial engine)" width="720" loading="lazy" decoding="async">
 
 *Figure — Valve-operating mechanism (radial engine) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-24 (U.S. Government work, public domain).*
-src="/figures/originals/crankshaft-single-fig1-8-easa-m14-3-2.jpg" alt="A single-throw radial engine crankshaft" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/crankshaft-single-fig1-8-easa-m14-3-2.jpg" alt="A single-throw radial engine crankshaft" width="720" loading="lazy" decoding="async">
 
 *Figure — A single-throw radial engine crankshaft — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-8 (U.S. Government work, public domain).*
 
@@ -104,7 +102,6 @@ Ignition on the spark-ignition engine belongs to the **magneto**: a self-contain
 
 **Key terms:** *Valve operating mechanism* — The camshaft, pushrods and rockers (or equivalent) that open and close the cylinder valves in sequence. *Carburettor* — A device that mixes fuel with induction air in a venturi, using the pressure drop there to draw in fuel. *Fuel injection* — The delivery of metered fuel under pressure to the cylinders' intake ports or combustion chambers. *Magneto* — A self-contained, engine-driven ignition generator that produces spark energy independently of the aircraft electrical system. *Carburettor icing* — Ice formed in the carburettor venturi and throttle area by fuel evaporation and pressure drop, restricting induction air.
 
-<img 
 
 <img src="/figures/originals/air-fuel-fig10-46-easa-m14-3-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
 
@@ -119,7 +116,7 @@ Ignition on the spark-ignition engine belongs to the **magneto**: a self-contain
 <img src="/figures/originals/valve-mechanism-fig1-25-easa-m14-3-3.jpg" alt="Valve-operating mechanism (opposed engine)" width="720" loading="lazy" decoding="async">
 
 *Figure — Valve-operating mechanism (opposed engine) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-25 (U.S. Government work, public domain).*
-src="/figures/originals/valve-mechanism-fig1-24-easa-m14-3-3.jpg" alt="Valve-operating mechanism (radial engine)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/valve-mechanism-fig1-24-easa-m14-3-3.jpg" alt="Valve-operating mechanism (radial engine)" width="720" loading="lazy" decoding="async">
 
 *Figure — Valve-operating mechanism (radial engine) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-24 (U.S. Government work, public domain).*
 

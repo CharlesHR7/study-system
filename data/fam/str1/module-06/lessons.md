@@ -42,7 +42,6 @@ Set side by side, the two methods divide the hangar neatly. Penetrant goes anywh
 
 **Key terms:** *Liquid penetrant inspection* — a method that uses capillary action to draw a dye into surface-breaking defects, revealed by a developer. *Dwell time* — the period the penetrant is left on the surface to enter defects before excess removal. *Magnetic particle inspection* — a method for ferromagnetic materials in which particles gather at flux leakage over defects in a magnetized part. *Flux leakage* — the magnetic field escaping a magnetized part at a defect, which attracts the inspection particles.
 
-<img 
 
 <img src="/figures/originals/flux-leakage-fig10-27-str1-6-2.jpg" alt="Flux leakage at longitudinal discontinuity" width="720" loading="lazy" decoding="async">
 
@@ -52,7 +51,7 @@ Set side by side, the two methods divide the hangar neatly. Penetrant goes anywh
 <img src="/figures/originals/flux-leakage-fig10-26-str1-6-2.jpg" alt="Flux leakage at transverse discontinuity" width="720" loading="lazy" decoding="async">
 
 *Figure — Flux leakage at transverse discontinuity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-26 (U.S. Government work, public domain).*
-src="/figures/originals/dye-penetrant-fig10-9-str1-6-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dye-penetrant-fig10-9-str1-6-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
 
 *Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
 
@@ -77,12 +76,11 @@ Between them, these two methods cover the structures technician's hidden-defect 
 
 **Key terms:** *Eddy current inspection* — a method inducing circulating currents in a conductive material and reading the disturbances caused by cracks, thinning or conductivity changes. *Bolt-hole probe* — a rotating eddy current probe that inspects the wall of a fastener hole for cracks. *Ultrasonic inspection* — a method sending high-frequency sound into a material and interpreting returning echoes to find internal defects and measure thickness. *Couplant* — a liquid or gel applied between transducer and part to transmit sound by excluding air.
 
-<img 
 
 <img src="/figures/originals/detecting-eddy-fig10-12-str1-6-3.jpg" alt="Detecting an eddy current" width="720" loading="lazy" decoding="async">
 
 *Figure — Detecting an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-12 (U.S. Government work, public domain).*
-src="/figures/originals/generating-eddy-fig10-11-str1-6-3.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/generating-eddy-fig10-11-str1-6-3.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
 
 *Figure — Generating an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-11 (U.S. Government work, public domain).*
 

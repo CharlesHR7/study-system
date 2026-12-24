@@ -36,7 +36,6 @@ The third route is **mechanical stress**. A metal under sustained tensile stress
 
 **Key terms:** *Galvanic corrosion* — accelerated corrosion of the more active of two dissimilar metals in electrical contact in the presence of an electrolyte. *Galvanic series* — a ranking of metals and alloys by their electrochemical activity in a given environment, used to predict galvanic behaviour. *Area ratio* — the relative areas of anode and cathode in a galvanic couple; a small anode with a large cathode suffers concentrated, rapid attack. *Microbiologically influenced corrosion* — corrosion promoted by fungi or bacteria, notably in fuel tanks, whose colonies hold water and produce corrosive by-products. *Stress corrosion cracking* — cracking of a susceptible metal under sustained tensile stress in a corrosive environment, at stresses below its normal strength.
 
-<img 
 
 <img src="/figures/originals/galvanic-series-fig8-6-easa-m6-6-2.jpg" alt="The galvanic series of metals and alloys" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +55,7 @@ The third route is **mechanical stress**. A metal under sustained tensile stress
 <img src="/figures/originals/stress-corrosion-fig6-12-easa-m6-6-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-src="/figures/originals/stress-corrosion-fig8-16-easa-m6-6-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m6-6-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 
@@ -77,7 +76,6 @@ Identification in practice is a ladder of methods, climbed as suspicion deepens.
 
 **Key terms:** *Pitting* — localised corrosion producing small, deep cavities, often beneath a nearly invisible surface opening, acting as stress raisers. *Intergranular corrosion* — corrosion attacking the grain boundaries within a metal, reducing its strength with little surface evidence. *Exfoliation* — advanced intergranular corrosion in which corrosion products force the grains apart and lift the surface in layers. *Crevice corrosion* — corrosion within a narrow gap or under a deposit, where stagnant, oxygen-depleted electrolyte becomes aggressive. *Filiform corrosion* — thread-like corrosion progressing under a paint film, indicating failure of the coating and its surface preparation.
 
-<img 
 
 <img src="/figures/originals/types-of-fig8-9-easa-m6-6-3.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
 
@@ -97,7 +95,7 @@ Identification in practice is a ladder of methods, climbed as suspicion deepens.
 <img src="/figures/originals/intergranular-corrosion-fig6-9-easa-m6-6-3.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
-src="/figures/originals/intergranular-corrosion-fig8-14-easa-m6-6-3.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/intergranular-corrosion-fig8-14-easa-m6-6-3.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
 

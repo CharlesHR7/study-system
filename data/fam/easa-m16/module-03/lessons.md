@@ -46,7 +46,6 @@ Cylinders live hard lives: the head runs hottest at the exhaust valve, the barre
 
 **Key terms:** *Cylinder barrel* — The steel tube in which the piston slides, finned externally for air cooling and joined to the cylinder head. *Cylinder head* — The aluminium casting closing the cylinder, carrying the valves, spark plugs and rocker mechanism. *Compression ring* — An upper piston ring sealing combustion pressure against the cylinder wall. *Oil-control ring* — The lower piston ring that meters the oil film on the cylinder wall and returns excess oil to the sump. *Gudgeon pin* — The pin joining piston to connecting rod small end, usually fully floating in both.
 
-<img 
 
 <img src="/figures/originals/engine-primer-fig14-47-easa-m16-3-2.jpg" alt="This engine primer pump is a hand-operated piston type" width="720" loading="lazy" decoding="async">
 
@@ -66,7 +65,7 @@ Cylinders live hard lives: the head runs hottest at the exhaust valve, the barre
 <img src="/figures/originals/cylinder-head-fig10-39-easa-m16-3-2.jpg" alt="Cylinder head temperature gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Cylinder head temperature gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-39 (U.S. Government work, public domain).*
-src="/figures/originals/cylinder-head-fig1-18-easa-m16-3-2.jpg" alt="The aluminum head and steel barrel of a cylinder" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/cylinder-head-fig1-18-easa-m16-3-2.jpg" alt="The aluminum head and steel barrel of a cylinder" width="720" loading="lazy" decoding="async">
 
 *Figure — The aluminum head and steel barrel of a cylinder — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-18 (U.S. Government work, public domain).*
 
@@ -93,12 +92,11 @@ The **valve mechanism** turns camshaft rotation into valve motion: lobe, tappet 
 
 **Key terms:** *Connecting rod* — The rod joining piston to crankshaft, transmitting the power stroke's force and converting reciprocating motion to rotation. *Master rod* — In a radial engine, the rod whose big end rides the crankpin and carries the link rods of the other cylinders. *Intake manifold* — The passages distributing fuel-air mixture from the carburettor or injector to the cylinders. *Hydraulic tappet* — A valve lifter using engine oil pressure to maintain zero valve clearance automatically. *Valve spring* — The spring closing a valve; aircraft engines use two concentric springs per valve for redundancy and surge control.
 
-<img 
 
 <img src="/figures/originals/hydraulic-valve-fig1-30-easa-m16-3-3.jpg" alt="Hydraulic valve tappets" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydraulic valve tappets — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-30 (U.S. Government work, public domain).*
-src="/figures/originals/valve-spring-fig1-22-easa-m16-3-3.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/valve-spring-fig1-22-easa-m16-3-3.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
 
 *Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
 

@@ -43,7 +43,6 @@ The **turbine section** extracts work from the hot gas through nozzle guide vane
 
 **Key terms:** *Axial compressor* — A compressor of successive rows of rotating and stationary blades, each stage adding a modest pressure rise along the axis. *Centrifugal compressor* — A compressor in which an impeller accelerates air outward and a diffuser converts velocity into pressure. *Combustion section* — The part of the engine where fuel is burned continuously in compressed air, raising the gas temperature before the turbine. *Accessory gearbox* — The gearbox, driven from an engine spool, that drives the fuel and oil pumps, generator, starter and other accessories. *Thrust reverser* — A device that redirects fan or exhaust flow forwards to provide braking force after landing.
 
-<img 
 
 <img src="/figures/originals/centrifugal-compressor-fig1-46-easa-m14-1-3.jpg" alt="(A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor" width="720" loading="lazy" decoding="async">
 
@@ -53,7 +52,7 @@ The **turbine section** extracts work from the hot gas through nozzle guide vane
 <img src="/figures/originals/thrust-reverser-fig3-49-easa-m14-1-3.jpg" alt="Components of a thrust reverser system" width="720" loading="lazy" decoding="async">
 
 *Figure — Components of a thrust reverser system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-49 (U.S. Government work, public domain).*
-src="/figures/originals/axial-compressor-fig1-48-easa-m14-1-3.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/axial-compressor-fig1-48-easa-m14-1-3.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
 
 *Figure — Rotor and stator elements of a typical axial-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-48 (U.S. Government work, public domain).*
 

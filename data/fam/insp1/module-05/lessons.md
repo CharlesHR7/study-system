@@ -62,7 +62,6 @@
 
 **Key terms:** *As-found condition* — the state of a defect when first observed, before cleaning, adjustment or removal. *Scale reference* — an object or marker of known size placed in a photograph so size can be judged. *Repeatability* — the quality of a measurement that lets another person, using the same method, obtain the same result.
 
-<img 
 
 <img src="/figures/originals/aft-adverse-fig7-10-insp1-5-2.jpg" alt="Load conditions for aft adverse-load CG check" width="720" loading="lazy" decoding="async">
 
@@ -72,7 +71,7 @@
 <img src="/figures/originals/forward-adverse-fig7-9-insp1-5-2.jpg" alt="Load conditions for forward adverse-load CG check" width="720" loading="lazy" decoding="async">
 
 *Figure — Load conditions for forward adverse-load CG check — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 7-9 (U.S. Government work, public domain).*
-src="/figures/originals/heat-treatment-fig7-8-insp1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/heat-treatment-fig7-8-insp1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
 
 *Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
 

@@ -31,7 +31,6 @@ Finally, **Pressure regulator**: a valve that maintains system pressure within l
 **On the ramp:** a relief valve is a promise: it opens at its set pressure and not before — bench-test the promise, do not assume it.
 **Key terms:** *Relief valve* — a valve that opens at a set pressure to return fluid to the reservoir, protecting the system from overpressure. *Selector valve* — a valve that directs pressure to the chosen side of an actuator and connects the other side to return, controlling the direction of motion. *Pressure regulator* — a valve that maintains system pressure within limits by unloading a constant-delivery pump to return when the set pressure is reached. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/selector-valve-fig14-38-faaa1-6-3.jpg" alt="Detents for each position, an indicating handle, and labeling aid the pilot in knowing the position of the fuel valve" width="720" loading="lazy" decoding="async">
 
@@ -51,7 +50,7 @@ Finally, **Pressure regulator**: a valve that maintains system pressure within l
 <img src="/figures/originals/pressure-relief-fig12-44-faaa1-6-3.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure relief valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-44 (U.S. Government work, public domain).*
-src="/figures/originals/pressure-relief-fig6-38-faaa1-6-3.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pressure-relief-fig6-38-faaa1-6-3.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure relief valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-38 (U.S. Government work, public domain).*
 

@@ -49,7 +49,6 @@ Within limits, materials answer stress **elastically**: strain proportional to s
 
 **Key terms:** *Stress* — The internal force per unit area developed in a material under load: load ÷ cross-sectional area, in pascals (N/m²). *Strain* — The deformation produced by stress: change in length ÷ original length, a pure ratio without units. *Tension* — Loading that pulls a member apart. *Compression* — Loading that pushes a member together; slender members fail by buckling. *Shear* — Loading that slides one part of a material across an adjacent part, as in a bolted joint. *Torsion* — Loading that twists a member about its own axis. *Hooke's law* — Within the elastic limit, strain is proportional to stress. *Modulus of elasticity* — The ratio of stress to strain in the elastic region; a measure of a material's stiffness (Young's modulus). *Elastic limit* — The stress beyond which a material takes a permanent set and no longer returns to its original shape.
 
-<img 
 
 <img src="/figures/originals/bearing-stress-fig4-2-easa-m2-2-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
 
@@ -69,7 +68,7 @@ Within limits, materials answer stress **elastically**: strain proportional to s
 <img src="/figures/originals/stress-corrosion-fig6-12-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-src="/figures/originals/stress-corrosion-fig8-16-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 

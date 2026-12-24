@@ -14,7 +14,6 @@ Around the chain sit its servants: the **pressurising and dump valve** that keep
 
 **Key terms:** *Engine-driven fuel pump* — The pump, driven from the accessory gearbox, that supplies fuel at the pressures the metering system requires. *High-pressure pump* — The gear pump stage that raises fuel to metering pressure. *Fuel heater* — A heat exchanger that warms fuel to prevent ice crystals blocking the filter. *Pressurising and dump valve* — The valve that keeps the fuel manifold pressurised in running and drains it at shutdown. *Fuel manifold* — The pipework distributing metered fuel to the combustion nozzles.
 
-<img 
 
 <img src="/figures/originals/fuel-pump-fig2-40-easa-m15-11-1.jpg" alt="Fuel pump" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Around the chain sit its servants: the **pressurising and dump valve** that keep
 <img src="/figures/originals/pulsating-electric-fig14-52-easa-m15-11-1.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
-src="/figures/originals/fuel-manifold-fig2-44-easa-m15-11-1.jpg" alt="Fuel manifold valve assembly" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/fuel-manifold-fig2-44-easa-m15-11-1.jpg" alt="Fuel manifold valve assembly" width="720" loading="lazy" decoding="async">
 
 *Figure — Fuel manifold valve assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-44 (U.S. Government work, public domain).*
 

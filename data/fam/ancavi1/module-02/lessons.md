@@ -10,7 +10,6 @@ Por fim, **Potência elétrica**: o produto da tensão pela corrente, medido em 
 **On the ramp:** Antes do multímetro, a lei de Ohm: com dois valores, o terceiro não é mistério — é conta.
 **Key terms:** *Lei de Ohm* — a relação entre tensão, corrente e resistência num circuito: a corrente é diretamente proporcional à tensão e inversamente proporcional à resistência. *Tensão, corrente e resistência* — a tensão é a diferença de potencial que empurra as cargas, a corrente é o fluxo dessas cargas e a resistência é a oposição a esse fluxo, medida em ohms. *Potência elétrica* — o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/basic-ohmmeter-fig12-154-ancavi1-2-1.jpg" alt="Ohmímetro básico em dois painéis" width="720" loading="lazy" decoding="async">
 
@@ -30,7 +29,7 @@ Por fim, **Potência elétrica**: o produto da tensão pela corrente, medido em 
 <img src="/figures/originals/dc-electric-fig14-69-ancavi1-2-1.jpg" alt="Esquema do indicador elétrico DC tipo raciómetro" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do indicador elétrico DC tipo raciómetro — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-69 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/radio-waves-fig11-76-ancavi1-2-1.jpg" alt="Painel de seis passos" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/radio-waves-fig11-76-ancavi1-2-1.jpg" alt="Painel de seis passos" width="720" loading="lazy" decoding="async">
 
 *Figure — Painel de seis passos — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-76 (obra do Governo dos EUA, domínio público).*
 
@@ -44,7 +43,6 @@ Por fim, **Resistência equivalente**: a resistência única que substitui uma a
 **On the ramp:** Série divide tensão, paralelo divide corrente: desenhe o circuito antes de medir, e a medição confirma o desenho.
 **Key terms:** *Circuito série* — o circuito em que os componentes partilham o mesmo caminho e a mesma corrente, somando-se as resistências e dividindo-se a tensão. *Circuito paralelo* — o circuito em que os componentes partilham a mesma tensão entre dois nós, dividindo-se a corrente pelos ramos e diminuindo a resistência equivalente. *Resistência equivalente* — a resistência única que substitui uma associação série, paralelo ou mista produzindo o mesmo efeito aos terminais do circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-2.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
 
@@ -59,7 +57,7 @@ Por fim, **Resistência equivalente**: a resistência única que substitui uma a
 <img src="/figures/originals/current-voltage-fig12-170-ancavi1-2-2.jpg" alt="Símbolos dos medidores (A / V / Ω) e o uso simplificado de cada um" width="720" loading="lazy" decoding="async">
 
 *Figure — Símbolos dos medidores (A / V / Ω) e o uso simplificado de cada um — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-170 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/starter-generator-fig9-55-ancavi1-2-2.jpg" alt="Esquema do gerador-arranque" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/starter-generator-fig9-55-ancavi1-2-2.jpg" alt="Esquema do gerador-arranque" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do gerador-arranque — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-55 (obra do Governo dos EUA, domínio público).*
 

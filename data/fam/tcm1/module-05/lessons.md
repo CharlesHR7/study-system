@@ -11,7 +11,6 @@ Finally, **Temper designation**: the code that records the heat treatment and wo
 **On the ramp:** corrosion is cheapest on the day it is found and most expensive on the day it is noticed — inspection exists to move that day earlier.
 **Key terms:** *Galvanic corrosion* — the accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Intergranular corrosion* — attack that follows the grain boundaries inside the metal, weakening it with little surface evidence — exfoliation is its visible form in rolled products. *Temper designation* — the code that records the heat treatment and working a metal has received, and therefore the properties it actually has. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/corrosion-attack-fig6-3-tcm1-5-1.jpg" alt="Corrosion attack" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ Finally, **Temper designation**: the code that records the heat treatment and wo
 <img src="/figures/originals/galvanic-corrosion-fig6-11-tcm1-5-1.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-src="/figures/originals/galvanic-corrosion-fig8-18-tcm1-5-1.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/galvanic-corrosion-fig8-18-tcm1-5-1.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
 

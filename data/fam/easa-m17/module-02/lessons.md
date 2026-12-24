@@ -14,7 +14,6 @@ Wood's virtues are its light weight, its forgiving fatigue behaviour and its kin
 
 **Key terms:** *Wooden propeller* — A propeller whose blades are built up from glued timber laminations, shaped to the aerofoil section and protected by fabric, coating and leading-edge sheathing. *Lamination* — One of the timber boards glued face to face to form a wooden blade blank, its grain arranged for strength and stability. *Leading-edge sheathing* — The metal or plastic strip protecting the leading edge of a wooden or composite blade against stone impact and rain erosion. *Fabric covering* — The fabric layer doped or bonded over a wooden blade to protect the timber from moisture and erosion.
 
-<img 
 
 <img src="/figures/originals/blanket-method-fig3-12-easa-m17-2-1.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
 
@@ -29,7 +28,7 @@ Wood's virtues are its light weight, its forgiving fatigue behaviour and its kin
 <img src="/figures/originals/covering-systems-fig3-9-easa-m17-2-1.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
 
 *Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
-src="/figures/originals/inspection-ring-fig3-31-easa-m17-2-1.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/inspection-ring-fig3-31-easa-m17-2-1.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
 
 *Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
 

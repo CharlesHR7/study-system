@@ -16,12 +16,11 @@ Servicing discipline follows: loop resistance and insulation checks, detector cl
 
 **Key terms:** *Continuous-loop detector* — A fire detector in the form of a sensing loop whose pneumatic or electrical properties change with heat along its length. *Dual-loop system* — A detection arrangement with two independent loops, so one loop's failure degrades rather than disables protection. *Smoke detector* — A detector sensing smoke particles or light obscuration, used in cargo compartments and lavatories. *Fire warning* — The highest class of flight-deck warning, annunciating a detected fire. *False alarm* — A fire or smoke warning without a fire, operationally serious because it forces emergency action.
 
-<img 
 
 <img src="/figures/originals/thermocouple-fire-fig17-2-easa-m11-9-1.jpg" alt="Thermocouple fire warning circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Thermocouple fire warning circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-2 (U.S. Government work, public domain).*
-src="/figures/originals/thermocouple-fire-fig9-2-easa-m11-9-1.jpg" alt="Thermocouple fire warning circuit" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thermocouple-fire-fig9-2-easa-m11-9-1.jpg" alt="Thermocouple fire warning circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Thermocouple fire warning circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-2 (U.S. Government work, public domain).*
 
@@ -40,12 +39,11 @@ The technician's hazards are the system's own: a charged bottle is a pressure ve
 
 **Key terms:** *Extinguisher bottle* — The charged pressure vessel of extinguishing agent serving a fire zone. *Squib* — The electrically fired explosive charge that opens an extinguisher bottle's discharge. *Fire switch (handle)* — The crew control that isolates a fire zone and arms/fires its extinguishing. *Two-shot system* — An extinguishing installation providing two discharges for a zone. *Knock-down discharge* — The initial high-rate cargo discharge that suppresses the fire, followed by a metered discharge that maintains concentration.
 
-<img 
 
 <img src="/figures/originals/engine-fire-fig9-13-easa-m11-9-2.jpg" alt="Engine fire switch operation" width="720" loading="lazy" decoding="async">
 
 *Figure — Engine fire switch operation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-13 (U.S. Government work, public domain).*
-src="/figures/originals/engine-fire-fig17-17-easa-m11-9-2.jpg" alt="Engine fire switch operation" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/engine-fire-fig17-17-easa-m11-9-2.jpg" alt="Engine fire switch operation" width="720" loading="lazy" decoding="async">
 
 *Figure — Engine fire switch operation — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-17 (U.S. Government work, public domain).*
 

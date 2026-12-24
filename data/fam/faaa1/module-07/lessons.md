@@ -41,7 +41,6 @@ Finally, **Oxygen cylinder**: a pressure vessel storing gaseous oxygen, hydrosta
 **On the ramp:** no oil, no grease, no exceptions: oxygen servicing uses clean, approved materials because the gas makes everything burn.
 **Key terms:** *Diluter-demand regulator* — an oxygen regulator that mixes cabin air with oxygen in proportion to altitude and delivers the mixture only when the user inhales. *Continuous-flow oxygen* — a system that delivers a constant flow of oxygen to simple masks, used mainly for passengers at the altitudes the system serves. *Oxygen cylinder* — a pressure vessel storing gaseous oxygen, hydrostatically tested at the intervals the approved data and regulations prescribe. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/demand-flow-fig16-18-faaa1-7-3.jpg" alt="Location of demand-flow oxygen components on a transport category aircraft" width="720" loading="lazy" decoding="async">
 
@@ -51,7 +50,7 @@ Finally, **Oxygen cylinder**: a pressure vessel storing gaseous oxygen, hydrosta
 <img src="/figures/originals/demand-regulator-fig16-19-faaa1-7-3.jpg" alt="A demand regulator and demand-type mask work together to control flow and conserve oxygen…" width="720" loading="lazy" decoding="async">
 
 *Figure — A demand regulator and demand-type mask work together to control flow and conserve oxygen… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-19 (U.S. Government work, public domain).*
-src="/figures/originals/continuous-flow-fig16-13-faaa1-7-3.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-flow-fig16-13-faaa1-7-3.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous flow oxygen system found on small to medium size aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-13 (U.S. Government work, public domain).*
 

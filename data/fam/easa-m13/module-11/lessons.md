@@ -38,7 +38,6 @@ The **electronic library system** stores the aircraft's own documentation on boa
 
 **Key terms:** *Electronic library system* — The on-board system storing and serving the aircraft's documentation to crew and maintenance. *Revision state* — The currency status of a document or database load against the controlling revision list. *Flight-deck printer* — The printer producing operational and maintenance reports (ACARS, CMC, load data) on the flight deck. *Document control* — The operator's system ensuring only current revisions of documentation are in use. *Maintenance documentation (on board)* — The manuals and lists carried in the electronic library for line use.
 
-<img 
 
 <img src="/figures/originals/nose-wheel-fig13-7-easa-m13-11-3.jpg" alt="A nose wheel steering tiller located on the flight deck" width="720" loading="lazy" decoding="async">
 
@@ -48,7 +47,7 @@ The **electronic library system** stores the aircraft's own documentation on boa
 <img src="/figures/originals/transferring-control-fig1-55-easa-m13-11-3.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
 
 *Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
-src="/figures/originals/rain-repellent-fig15-41-easa-m13-11-3.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/rain-repellent-fig15-41-easa-m13-11-3.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
 
 *Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
 

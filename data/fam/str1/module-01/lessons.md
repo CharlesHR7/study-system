@@ -61,7 +61,6 @@ Hold the five stresses as a diagnostic instrument. Every lesson that follows in 
 
 **Key terms:** *Tension* — stress that pulls a member apart along its length, stretching it. *Compression* — stress that pushes a member together; slender members under it may fail by buckling rather than crushing. *Shear* — stress acting parallel to a surface, tending to make layers of material slide over one another; the stress a loaded rivet resists. *Bending* — the action of a beam under transverse load, resolving into tension on one face, compression on the other and shear between, about a neutral axis. *Torsion* — twisting stress about a member's own axis, best resisted by closed sections.
 
-<img 
 
 <img src="/figures/originals/tube-bending-fig9-5-str1-1-3.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
 
@@ -76,7 +75,7 @@ Hold the five stresses as a diagnostic instrument. Every lesson that follows in 
 <img src="/figures/originals/neutral-axis-fig4-126-str1-1-3.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
 
 *Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
-src="/figures/originals/torsion-rotating-fig5-20-str1-1-3.jpg" alt="Torsion on a rotating shaft, made up of tension and compression" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/torsion-rotating-fig5-20-str1-1-3.jpg" alt="Torsion on a rotating shaft, made up of tension and compression" width="720" loading="lazy" decoding="async">
 
 *Figure — Torsion on a rotating shaft, made up of tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (U.S. Government work, public domain).*
 

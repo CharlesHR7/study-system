@@ -14,12 +14,11 @@ The **gyroscopic** family follows: **artificial horizon, attitude director, dire
 
 **Key terms:** *Pitot-static system* — The pressure-sensing system (pitot and static sources and lines) feeding altimeter, airspeed and vertical speed indicators. *Vertical speed indicator* — The instrument presenting rate of climb or descent from the rate of change of static pressure. *Turn coordinator* — A gyro instrument presenting rate of turn and roll information, with an inclinometer for balance. *Remote-reading compass* — A compass system in which a remote magnetic detector slaves a gyro-stabilised heading indicator. *Compass swing* — The procedure of determining and compensating compass deviation and producing its correction card.
 
-<img 
 
 <img src="/figures/originals/vertical-speed-fig10-38-easa-m12-7-1.jpg" alt="A typical vertical speed indicator" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical vertical speed indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-38 (U.S. Government work, public domain).*
-src="/figures/originals/pitot-static-fig10-22-easa-m12-7-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pitot-static-fig10-22-easa-m12-7-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
 
 *Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
 

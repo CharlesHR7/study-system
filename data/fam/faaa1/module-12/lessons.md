@@ -11,7 +11,6 @@ Finally, **Rime and clear ice**: the two structural ice types: rime, milky and b
 **On the ramp:** anti-ice is a guard posted before the attack; deice is a battle after it: know which system you maintain and when it works.
 **Key terms:** *Anti-icing* — the prevention of ice formation on a surface, by heat or fluid, applied before and during flight in icing conditions. *Deicing* — the removal of ice after it has formed, by pneumatic, thermal or fluid means, cyclically or on demand. *Rime and clear ice* — the two structural ice types: rime, milky and brittle from small droplets, and clear ice, transparent and tenacious from larger droplets freezing on impact. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/deicing-boots-fig15-31-faaa1-12-1.jpg" alt="Deicing boots inflated (left) and deflated (right)" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ Finally, **Rime and clear ice**: the two structural ice types: rime, milky and b
 <img src="/figures/originals/no-direct-fig15-39-faaa1-12-1.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-faaa1-12-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-faaa1-12-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 
@@ -50,7 +49,6 @@ Finally, **Ice bridge**: a shell of ice that forms over a deice boot inflated to
 **On the ramp:** a patched boot must still inflate true: a repair that stiffens the boot locally is an ice bridge with paperwork.
 **Key terms:** *Deice boot* — an inflatable rubber covering on a leading edge that, when inflated in sequence, cracks and sheds accumulated ice. *Thermal anti-ice* — the heating of leading edges with hot engine bleed air ducted inside the surface, preventing ice formation. *Ice bridge* — a shell of ice that forms over a deice boot inflated too early and then cannot be shed, the reason boots are operated as the data directs. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/deice-boot-fig15-20-faaa1-12-2.jpg" alt="Right-side deice boot system on a large aircraft (left side similar)" width="720" loading="lazy" decoding="async">
 
@@ -60,7 +58,7 @@ Finally, **Ice bridge**: a shell of ice that forms over a deice boot inflated to
 <img src="/figures/originals/slat-anti-fig15-9-faaa1-12-2.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
 
 *Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
-src="/figures/originals/wing-anti-fig15-10-faaa1-12-2.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/wing-anti-fig15-10-faaa1-12-2.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
 
 *Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
 
@@ -75,7 +73,6 @@ Finally, **Pitot heat**: the electric heating of the pitot tube that prevents ic
 **On the ramp:** the pitot heater is a flight instrument's life support: check its current draw, not just its warmth to the hand.
 **Key terms:** *Propeller anti-ice* — the protection of propeller blades by alcohol fluid or electric heating elements, preventing ice from unbalancing the propeller. *Windshield anti-ice* — the heating or alcohol protection that keeps the windshield clear of ice and frost for visibility. *Pitot heat* — the electric heating of the pitot tube that prevents ice from blocking the pressure openings of the airspeed system. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/pitot-probe-fig15-15-faaa1-12-3.jpg" alt="Pitot probe heat system" width="720" loading="lazy" decoding="async">
 
@@ -85,7 +82,7 @@ Finally, **Pitot heat**: the electric heating of the pitot tube that prevents ic
 <img src="/figures/originals/slat-anti-fig15-9-faaa1-12-3.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
 
 *Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
-src="/figures/originals/wing-anti-fig15-10-faaa1-12-3.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/wing-anti-fig15-10-faaa1-12-3.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
 
 *Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
 

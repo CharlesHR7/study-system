@@ -48,7 +48,6 @@ Two parameters belong to the shaft and piston worlds. **Manifold pressure** on t
 
 **Key terms:** *Fuel flow transmitter* — A sensor in the fuel feed line that converts fuel flow into an electrical signal for indication and totalising. *Manifold pressure gauge* — An aneroid instrument indicating induction manifold pressure, the piston engine's primary power reference. *Torquemeter* — A system measuring shaft torque — by shaft twist (phase displacement) or gearbox reaction oil pressure — for power indication. *Resistance bulb* — A temperature sensor whose electrical resistance changes predictably with temperature, used for oil and coolant temperature. *Pressure transmitter* — A sensor converting fluid pressure into an electrical signal, by variable resistance, capacitance or strain effect.
 
-<img 
 
 <img src="/figures/originals/turbofan-torsion-fig5-21-easa-m14-6-3.jpg" alt="Turbofan engine, torque creating torsion in the shaft" width="720" loading="lazy" decoding="async">
 
@@ -68,7 +67,7 @@ Two parameters belong to the shaft and piston worlds. **Manifold pressure** on t
 <img src="/figures/originals/manifold-pressure-fig5-35-easa-m14-6-3.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
 
 *Figure — Manifold pressure gauge indicating absolute pressure — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-35 (U.S. Government work, public domain).*
-src="/figures/originals/psig-fuel-fig5-34-easa-m14-6-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/psig-fuel-fig5-34-easa-m14-6-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
 

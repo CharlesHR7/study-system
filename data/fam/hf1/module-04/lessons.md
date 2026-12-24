@@ -66,7 +66,6 @@ The poster's mitigations (Fig. 14-25): maintain a sufficient supply of parts and
 
 **Key terms:** *AOG* — aircraft on ground: a problem serious enough to prevent flight; also the critical parts shipments that answer it. *AOG desk escalation* — internal desk → manufacturer's desk → competitors' desks, manned 24/7 at major carriers. *Improvisation cost* — the chapter's rule: working without the correct tools or parts can cost far more than the delay it tries to save.
 
-<img 
 
 <img src="/figures/originals/micrometer-parts-fig11-36-hf1-4-4.jpg" alt="Outside micrometer parts" width="720" loading="lazy" decoding="async">
 
@@ -86,7 +85,7 @@ The poster's mitigations (Fig. 14-25): maintain a sufficient supply of parts and
 <img src="/figures/originals/impulse-coupling-fig4-33-hf1-4-4.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
 
 *Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
-src="/figures/originals/basic-parts-fig1-4-hf1-4-4.jpg" alt="Basic parts of a reciprocating engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/basic-parts-fig1-4-hf1-4-4.jpg" alt="Basic parts of a reciprocating engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Basic parts of a reciprocating engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-4 (U.S. Government work, public domain).*
 

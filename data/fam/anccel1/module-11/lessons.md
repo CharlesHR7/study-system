@@ -10,7 +10,6 @@ Por fim, **Bloqueio do sistema**: a obstrução de pitot ou de estática — por
 **On the ramp:** Três instrumentos vivem de duas pressões: quando um deles mente, a primeira suspeita mora nos tubos, não nos ponteiros.
 **Key terms:** *Sistema pitot-estático* — o conjunto de tubo de pitot, tomadas estáticas e linhas que fornece pressão total e pressão estática aos instrumentos de voo. *Altímetro, velocímetro e variómetro* — os instrumentos pitot-estáticos: o altímetro lê altitude pela pressão estática; o velocímetro compara pressão total e estática; o variómetro lê a variação da estática. *Bloqueio do sistema* — a obstrução de pitot ou de estática — por gelo, água ou objeto estranho — que produz indicações erradas características em cada instrumento. *Instrumentos na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/internal-supercharger-fig3-10-anccel1-11-1.jpg" alt="Corte do sistema com compressor interno" width="720" loading="lazy" decoding="async">
 
@@ -30,7 +29,7 @@ Por fim, **Bloqueio do sistema**: a obstrução de pitot ou de estática — por
 <img src="/figures/originals/diaphragm-aneroid-fig10-11-anccel1-11-1.jpg" alt="Diafragma de pressão e aneróide (cápsula evacuada) com a acção de mola e a alavanca que transfere o movimento ao ponteiro" width="720" loading="lazy" decoding="async">
 
 *Figure — Diafragma de pressão e aneróide (cápsula evacuada) com a acção de mola e a alavanca que transfere o movimento ao ponteiro — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-11 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/pitot-static-fig10-22-anccel1-11-1.jpg" alt="Esquema do sistema pitot-estático simples" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pitot-static-fig10-22-anccel1-11-1.jpg" alt="Esquema do sistema pitot-estático simples" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do sistema pitot-estático simples — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (obra do Governo dos EUA, domínio público).*
 
@@ -58,7 +57,6 @@ Por fim, **Luzes de aviso e anunciadores**: o painel de avisos que concentra ale
 **On the ramp:** O mecânico de célula lê os instrumentos como quem lê sintomas: cada ponteiro fora do sítio é um sistema a pedir investigação.
 **Key terms:** *Indicadores de quantidade e pressão* — os indicadores de combustível, óleo e hidráulico que apresentam quantidades e pressões por sensores elétricos ou linhas diretas. *Tacómetro e indicadores de temperatura* — os instrumentos que apresentam rotações e temperaturas, vigiados em ensaios no solo após manutenção. *Luzes de aviso e anunciadores* — o painel de avisos que concentra alertas de sistemas — portas, trens, fogo, pressões — e cuja lâmpada queimada é ela própria um achado. *Instrumentos na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/typical-turbine-fig10-73-anccel1-11-3.jpg" alt="Painel de seis instrumentos de turbina" width="720" loading="lazy" decoding="async">
 
@@ -68,7 +66,7 @@ Por fim, **Luzes de aviso e anunciadores**: o painel de avisos que concentra ale
 <img src="/figures/originals/engine-instrument-fig10-36-anccel1-11-3.jpg" alt="Cluster combinado de motor alternativo" width="720" loading="lazy" decoding="async">
 
 *Figure — Cluster combinado de motor alternativo — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-36 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/oil-system-fig6-4-anccel1-11-3.jpg" alt="Esquema completo do sistema de óleo de cárter seco" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/oil-system-fig6-4-anccel1-11-3.jpg" alt="Esquema completo do sistema de óleo de cárter seco" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema completo do sistema de óleo de cárter seco — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-4 (obra do Governo dos EUA, domínio público).*
 

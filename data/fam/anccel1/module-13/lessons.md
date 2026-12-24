@@ -10,7 +10,6 @@ Por fim, **Bomba, reservatório e acumulador**: a bomba pressuriza o sistema, o 
 **On the ramp:** A hidráulica é força com boas maneiras: o fluido não se comprime, por isso a força chega inteira — e o erro também.
 **Key terms:** *Lei de Pascal* — o princípio de que a pressão aplicada a um fluido confinado se transmite igualmente em todas as direções, base de todo o sistema hidráulico. *Atuador hidráulico* — o cilindro que converte pressão do fluido em movimento linear, acionando comandos, trens, travões e portas. *Bomba, reservatório e acumulador* — a bomba pressuriza o sistema, o reservatório guarda e alimenta o fluido, e o acumulador armazena energia e amortece picos de pressão. *Hidráulica e trem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/pressure-regulator-fig12-45-anccel1-13-1.jpg" alt="Esquema do sistema básico com o regulador de pressão no circuito" width="720" loading="lazy" decoding="async">
 
@@ -20,7 +19,7 @@ Por fim, **Bomba, reservatório e acumulador**: a bomba pressuriza o sistema, o 
 <img src="/figures/originals/basic-hydraulic-fig12-2-anccel1-13-1.jpg" alt="O sistema hidráulico mínimo" width="720" loading="lazy" decoding="async">
 
 *Figure — O sistema hidráulico mínimo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-2 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/closed-center-fig12-4-anccel1-13-1.jpg" alt="Sistema de centro fechado com três válvulas seletoras em paralelo (uma fechada, duas a operar), bomba de deslocamento variável," width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/closed-center-fig12-4-anccel1-13-1.jpg" alt="Sistema de centro fechado com três válvulas seletoras em paralelo (uma fechada, duas a operar), bomba de deslocamento variável," width="720" loading="lazy" decoding="async">
 
 *Figure — Sistema de centro fechado com três válvulas seletoras em paralelo (uma fechada, duas a operar), bomba de deslocamento variável, — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-4 (obra do Governo dos EUA, domínio público).*
 
@@ -34,7 +33,6 @@ Por fim, **Fluidos hidráulicos**: os fluidos de base mineral ou sintética resi
 **On the ramp:** Um sistema hidráulico limpo é um sistema que dura: a maior parte das avarias hidráulicas nasce em partículas que ninguém devia ter deixado entrar.
 **Key terms:** *Válvulas do sistema hidráulico* — as válvulas que dirigem e limitam o sistema — seletoras, de alívio, de retenção e redutoras de pressão — cada uma com uma função de controlo ou proteção. *Filtros e contaminação* — os elementos que retêm partículas do fluido e os indicadores que avisam da sua saturação; a contaminação é a causa dominante de desgaste prematuro. *Fluidos hidráulicos* — os fluidos de base mineral ou sintética resistente ao fogo conforme o sistema, nunca misturados entre si nem substituídos sem dados aprovados. *Hidráulica e trem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/pneumatic-control-fig12-72-anccel1-13-2.jpg" alt="Válvula de controlo pneumática (travões de emergência) em corte nos dois estados — 'off' (A) e 'on' (B)" width="720" loading="lazy" decoding="async">
 
@@ -49,7 +47,7 @@ Por fim, **Fluidos hidráulicos**: os fluidos de base mineral ou sintética resi
 <img src="/figures/originals/basic-hydraulic-fig12-2-anccel1-13-2.jpg" alt="O sistema hidráulico mínimo" width="720" loading="lazy" decoding="async">
 
 *Figure — O sistema hidráulico mínimo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-2 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/thrust-reverser-fig3-49-anccel1-13-2.jpg" alt="Componentes do sistema de reverso tipo cascata" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thrust-reverser-fig3-49-anccel1-13-2.jpg" alt="Componentes do sistema de reverso tipo cascata" width="720" loading="lazy" decoding="async">
 
 *Figure — Componentes do sistema de reverso tipo cascata — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-49 (obra do Governo dos EUA, domínio público).*
 
@@ -63,7 +61,6 @@ Por fim, **Direção da roda de nariz (nosewheel steering)**: o sistema que orie
 **On the ramp:** O trem de pouso é o único sistema que trabalha no pior segundo de cada voo: ele merece inspeção à altura desse segundo.
 **Key terms:** *Trem fixo e trem retrátil* — o trem fixo permanece exposto ao escoamento; o retrátil recolhe para a estrutura por atuadores, com portas e sequências próprias. *Amortecedor óleo-pneumático (oleo strut)* — a perna de trem que absorve o impacto por óleo forçado através de orifício e gás comprimido, com curso e extensão verificados em manutenção. *Direção da roda de nariz (nosewheel steering)* — o sistema que orienta a roda de nariz no solo, por cabos, hidráulica ou comando elétrico conforme a aeronave. *Hidráulica e trem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/shimmy-damper-fig13-21-anccel1-13-3.jpg" alt="O amortecedor de shimmy montado na perna de nariz, ao lado da roda, com a etiqueta do componente" width="720" loading="lazy" decoding="async">
 
@@ -83,7 +80,7 @@ Por fim, **Direção da roda de nariz (nosewheel steering)**: o sistema que orie
 <img src="/figures/originals/servicing-shock-fig13-25-anccel1-13-3.jpg" alt="Seis painéis (A–F) do serviço do amortecedor oleo-pneumático" width="720" loading="lazy" decoding="async">
 
 *Figure — Seis painéis (A–F) do serviço do amortecedor oleo-pneumático — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/high-pressure-fig12-70-anccel1-13-3.jpg" alt="Sistema pneumático de alta pressão com naceles LH/RH (compressor, desidratador, filtro de metal poroso, regulador), garrafa" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/high-pressure-fig12-70-anccel1-13-3.jpg" alt="Sistema pneumático de alta pressão com naceles LH/RH (compressor, desidratador, filtro de metal poroso, regulador), garrafa" width="720" loading="lazy" decoding="async">
 
 *Figure — Sistema pneumático de alta pressão com naceles LH/RH (compressor, desidratador, filtro de metal poroso, regulador), garrafa — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-70 (obra do Governo dos EUA, domínio público).*
 

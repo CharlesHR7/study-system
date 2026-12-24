@@ -26,12 +26,11 @@ Finally, **Shielding**: a conductive screen around a conductor or unit that inte
 **On the ramp:** when a fault comes and goes with vibration, suspect the termination before the unit — wiggle with the system live and monitored, under the manual's procedure.
 **Key terms:** *Crimped termination* — a terminal joined to a conductor by controlled compression, giving a gas-tight, low-resistance connection when the correct tool and die are used. *Bonding* — the electrical connection of metallic parts to give a low-resistance path for current, static discharge and lightning energy. *Shielding* — a conductive screen around a conductor or unit that intercepts interference and carries it away from the signal it protects. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/bolt-nut-fig9-146-tce1-4-2.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
-src="/figures/originals/bonding-jumpers-fig9-145-tce1-4-2.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bonding-jumpers-fig9-145-tce1-4-2.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
 *Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 

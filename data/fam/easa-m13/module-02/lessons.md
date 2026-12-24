@@ -31,7 +31,6 @@ For the avionics engineer the zoning system is not bureaucracy: the wiring diagr
 
 **Key terms:** *Station* — A measured position on the airframe from a datum, used to locate structure and equipment precisely. *Zone* — A numbered division of the aircraft (ATA zoning) used to organise access, inspection and documentation. *Datum* — The reference point or plane from which station measurements are made. *Zonal inspection* — A general visual inspection of a zone for condition and security, forming part of the maintenance programme. *System installation provisions* — The brackets, raceways and separations designed into the structure for the installation of systems.
 
-<img 
 
 <img src="/figures/originals/large-turbofan-fig9-7-easa-m13-2-2.jpg" alt="Large turbofan engine fire zones" width="720" loading="lazy" decoding="async">
 
@@ -41,7 +40,7 @@ For the avionics engineer the zoning system is not bureaucracy: the wiring diagr
 <img src="/figures/originals/blade-elements-fig7-6-easa-m13-2-2.jpg" alt="Typical propeller blade elements" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical propeller blade elements — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (U.S. Government work, public domain).*
-src="/figures/originals/fuselage-stations-fig1-88-easa-m13-2-2.jpg" alt="The various fuselage stations relative to a single point of origin illustrated in inches or some other measurement (if of foreign development)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/fuselage-stations-fig1-88-easa-m13-2-2.jpg" alt="The various fuselage stations relative to a single point of origin illustrated in inches or some other measurement (if of foreign development)" width="720" loading="lazy" decoding="async">
 
 *Figure — The various fuselage stations relative to a single point of origin illustrated in inches or some other measurement (if of foreign development) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-88 (U.S. Government work, public domain).*
 

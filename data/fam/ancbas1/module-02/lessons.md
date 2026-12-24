@@ -33,7 +33,6 @@ Por fim, **Pressão atmosférica**: a pressão exercida pela coluna de ar sobre 
 **On the ramp:** O manômetro não mente: quem entende pressão lê o sistema hidráulico antes de abrir qualquer válvula.
 **Key terms:** *Pressão* — a força exercida por unidade de área, medida em pascal, presente em sistemas hidráulicos, pneumáticos e na atmosfera. *Princípio de Pascal* — a pressão aplicada a um fluido confinado transmite-se integralmente a todos os pontos do fluido — o fundamento dos sistemas hidráulicos. *Pressão atmosférica* — a pressão exercida pela coluna de ar sobre a superfície, que diminui com a altitude e serve de referência aos instrumentos de voo. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/vapor-cycle-fig16-80-ancbas1-2-3.jpg" alt="O sistema de ciclo de vapor completo de um avião ligeiro" width="720" loading="lazy" decoding="async">
 
@@ -43,7 +42,7 @@ Por fim, **Pressão atmosférica**: a pressão exercida pela coluna de ar sobre 
 <img src="/figures/originals/atmospheric-pressure-fig5-50-ancbas1-2-3.jpg" alt="A versão da secção da atmosfera do mesmo barómetro de mercúrio" width="720" loading="lazy" decoding="async">
 
 *Figure — A versão da secção da atmosfera do mesmo barómetro de mercúrio — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-50 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/atmospheric-pressure-fig5-33-ancbas1-2-3.jpg" alt="Barómetro de mercúrio" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/atmospheric-pressure-fig5-33-ancbas1-2-3.jpg" alt="Barómetro de mercúrio" width="720" loading="lazy" decoding="async">
 
 *Figure — Barómetro de mercúrio — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-33 (obra do Governo dos EUA, domínio público).*
 

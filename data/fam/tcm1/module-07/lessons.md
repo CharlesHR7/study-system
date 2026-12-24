@@ -11,12 +11,11 @@ Finally, **Stall**: the breakdown of smooth airflow over the wing beyond the cri
 **On the ramp:** every rigging angle, every dent in a leading edge and every coat of ice is aerodynamics whether you studied it or not — this lesson is where you start studying it.
 **Key terms:** *Angle of attack* — the angle between the chord line of the aerofoil and the relative airflow — the primary control of lift and of the stall. *Lift and drag* — the aerodynamic forces perpendicular and parallel to the relative airflow, born together from the wing's work on the air. *Stall* — the breakdown of smooth airflow over the wing beyond the critical angle of attack, with lift falling and drag rising sharply. *Airframe I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/resultant-lift-fig2-8-tcm1-7-1.jpg" alt="Resultant of lift and drag" width="720" loading="lazy" decoding="async">
 
 *Figure — Resultant of lift and drag — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-8 (U.S. Government work, public domain).*
-src="/figures/originals/effect-increasing-fig2-6-tcm1-7-1.jpg" alt="Effect on increasing angle of attack" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/effect-increasing-fig2-6-tcm1-7-1.jpg" alt="Effect on increasing angle of attack" width="720" loading="lazy" decoding="async">
 
 *Figure — Effect on increasing angle of attack — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-6 (U.S. Government work, public domain).*
 

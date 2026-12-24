@@ -40,12 +40,11 @@ Across all three families the discipline is the one this module keeps repeating:
 
 **Key terms:** *Castellated nut* — a nut with slots in its crown allowing a split pin through a drilled bolt to lock it positively. *Self-locking nut* — a nut with a built-in locking feature, fibre-insert or all-metal, that resists loosening by prevailing friction. *Prevailing torque* — the torque required to run a self-locking nut along a bolt before clamping; the measure of its locking action. *Anchor nut* — a nut fixed to structure in a plate, allowing a bolt to be fitted from one side only. *Floating anchor nut* — an anchor nut held loosely in a cage so it can move slightly and align with its bolt.
 
-<img 
 
 <img src="/figures/originals/self-locking-fig7-26-easa-m6-8-2.jpg" alt="Self-locking nuts" width="720" loading="lazy" decoding="async">
 
 *Figure — Self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-26 (U.S. Government work, public domain).*
-src="/figures/originals/non-self-fig7-25-easa-m6-8-2.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/non-self-fig7-25-easa-m6-8-2.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
 
 *Figure — Non-self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-25 (U.S. Government work, public domain).*
 

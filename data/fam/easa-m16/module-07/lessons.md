@@ -37,7 +37,6 @@ A **distributor** — geared at half speed on four-stroke engines — routes eac
 
 **Key terms:** *Magneto* — A self-contained engine-driven ignition generator producing high-tension pulses for the spark plugs, independent of the aircraft electrical system. *Primary winding* — The low-tension coil winding of few turns in which current builds and is interrupted by the contact breaker. *Secondary winding* — The high-tension coil winding of many turns in which the collapsing flux induces the spark voltage. *Contact breaker points* — The mechanically opened contacts interrupting the primary current at the firing instant. *Impulse coupling* — A spring coupling that snaps the magneto magnet through the firing point at cranking speed, giving a strong retarded starting spark.
 
-<img 
 
 <img src="/figures/originals/flyweight-contacts-fig4-36-easa-m16-7-2.jpg" alt="Flyweight contacts body, releasing impulse coupling to spin" width="720" loading="lazy" decoding="async">
 
@@ -47,7 +46,7 @@ A **distributor** — geared at half speed on four-stroke engines — routes eac
 <img src="/figures/originals/impulse-coupling-fig4-33-easa-m16-7-2.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
 
 *Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
-src="/figures/originals/impulse-coupling-fig4-34-easa-m16-7-2.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/impulse-coupling-fig4-34-easa-m16-7-2.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
 
 *Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*
 
@@ -64,7 +63,6 @@ The **spark plug** is the business end: a steel shell screwed into the head, a c
 
 **Key terms:** *Ignition harness* — The set of shielded high-tension leads carrying magneto pulses to the spark plugs, identified by cylinder and magneto. *Spark plug* — The component screwed into the cylinder head across whose electrode gap the ignition spark jumps to ignite the charge. *Heat range (plug)* — A plug's ability to conduct heat away from its tip; hotter or colder plugs suit different cylinder temperatures. *Plug fouling* — Deposits of oil, lead or carbon on a plug's electrodes causing misfiring or failure to spark. *Electrode gap* — The set distance between a plug's centre and side electrodes, across which the spark jumps; it widens in service.
 
-<img 
 
 <img src="/figures/originals/hot-cold-fig4-41-easa-m16-7-3.jpg" alt="Hot and cold spark plugs" width="720" loading="lazy" decoding="async">
 
@@ -84,7 +82,7 @@ The **spark plug** is the business end: a steel shell screwed into the head, a c
 <img src="/figures/originals/spark-plug-fig4-42-easa-m16-7-3.jpg" alt="Spark plug reach" width="720" loading="lazy" decoding="async">
 
 *Figure — Spark plug reach — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-42 (U.S. Government work, public domain).*
-src="/figures/originals/spark-plug-fig4-39-easa-m16-7-3.jpg" alt="Spark plug cutaway" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/spark-plug-fig4-39-easa-m16-7-3.jpg" alt="Spark plug cutaway" width="720" loading="lazy" decoding="async">
 
 *Figure — Spark plug cutaway — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-39 (U.S. Government work, public domain).*
 

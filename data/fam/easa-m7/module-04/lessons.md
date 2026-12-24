@@ -56,7 +56,6 @@ Transport and handling carry the same logic. Damaged, defective or recalled lith
 
 **Key terms:** *Thermal runaway* — a self-accelerating heating failure in a cell, where heat generated drives further reaction until the cell's energy is spent; it cannot be switched off. *Electrolyte* — the chemical medium inside a battery; in aircraft batteries, corrosive acids or alkalis that attack skin, eyes and structure. *Venting* — the release of gas from a cell under internal pressure, an early visible stage of battery failure. *Quarantine* — the isolation of a suspect battery away from service, other batteries and combustible material, pending disposal or investigation. *Hydrogen evolution* — the release of hydrogen gas during charging of lead-acid and nickel-cadmium batteries, forming an explosive mixture with air if not ventilated.
 
-<img 
 
 <img src="/figures/originals/electrolyte-freezing-fig9-36-easa-m7-4-3.jpg" alt="Lead-acid battery electrolyte freezing points" width="720" loading="lazy" decoding="async">
 
@@ -71,7 +70,7 @@ Transport and handling carry the same logic. Damaged, defective or recalled lith
 <img src="/figures/originals/nickel-cadmium-fig12-198-easa-m7-4-3.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
 
 *Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
-src="/figures/originals/thermal-runaway-fig9-35-easa-m7-4-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m7-4-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
 
 *Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
 

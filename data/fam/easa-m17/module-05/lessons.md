@@ -14,12 +14,11 @@ Ice protection on the propeller is therefore not a refinement: on an aircraft ap
 
 **Key terms:** *Propeller icing* — The accretion of ice on the blades and spinner in icing conditions, destroying section shape and thrust. *Asymmetric shedding* — The throwing off of ice from the blades at different moments, producing sudden severe imbalance. *De-icing* — The removal of ice after it has formed, by cyclical mechanical, fluid or electrical action. *Anti-icing* — The prevention of ice formation by keeping a surface protected before and during exposure to icing conditions.
 
-<img 
 
 <img src="/figures/originals/no-direct-fig15-39-easa-m17-5-1.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-easa-m17-5-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m17-5-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 

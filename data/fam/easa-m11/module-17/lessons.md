@@ -54,7 +54,6 @@ Close with the diagnostic order the syllabus implies: instruments slow or flagge
 
 **Key terms:** *Vane pump* — A rotary pump with sliding carbon vanes in an eccentric rotor, the classic engine-driven vacuum pump. *Shear coupling* — The pump drive section designed to fail first if the pump seizes, protecting the engine drive. *Dry-running pump* — A pump operating without oil lubrication, as vacuum pumps must to keep instrument air clean. *Standby vacuum pump* — An electric or alternative pump backing up the engine-driven vacuum source. *Suction trend* — The recorded behaviour of vacuum over time, whose deterioration predicts pump failure.
 
-<img 
 
 <img src="/figures/originals/vane-type-fig12-28-easa-m11-17-3.jpg" alt="Vane-type power pump" width="720" loading="lazy" decoding="async">
 
@@ -74,7 +73,7 @@ Close with the diagnostic order the syllabus implies: instruments slow or flagge
 <img src="/figures/originals/vane-pump-fig14-54-easa-m11-17-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
-src="/figures/originals/compensated-vane-fig14-56-easa-m11-17-3.jpg" alt="A compensated vane pump is used in engine-driven applications" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/compensated-vane-fig14-56-easa-m11-17-3.jpg" alt="A compensated vane pump is used in engine-driven applications" width="720" loading="lazy" decoding="async">
 
 *Figure — A compensated vane pump is used in engine-driven applications — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-56 (U.S. Government work, public domain).*
 

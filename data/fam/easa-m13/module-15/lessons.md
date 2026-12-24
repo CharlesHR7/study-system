@@ -26,7 +26,6 @@ The B2's Level 3 is the control and indication of all this: pump control switche
 
 **Key terms:** *Variable-displacement pump* — A pump holding system pressure by varying its output (destroking) with demand. *Priority valve* — A valve that cuts off secondary users to preserve pressure for primary services when supply is short. *Power transfer unit (PTU)* — A device transferring power between hydraulic systems by motor/pump coupling without transferring fluid. *Hydraulic indication system* — The transducers, switches and displays reporting pressure, quantity and temperature of each system. *Reservoir low-quantity warning* — The warning of falling hydraulic quantity — the earliest signature of a leak.
 
-<img 
 
 <img src="/figures/originals/pressure-created-fig5-43-easa-m13-15-2.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
 
@@ -36,7 +35,7 @@ The B2's Level 3 is the control and indication of all this: pump control switche
 <img src="/figures/originals/variable-displacement-fig12-29-easa-m13-15-2.jpg" alt="Variable displacement pump" width="720" loading="lazy" decoding="async">
 
 *Figure — Variable displacement pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-29 (U.S. Government work, public domain).*
-src="/figures/originals/closed-center-fig12-4-easa-m13-15-2.jpg" alt="A basic closed-center hydraulic system with a variable displacement pump" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/closed-center-fig12-4-easa-m13-15-2.jpg" alt="A basic closed-center hydraulic system with a variable displacement pump" width="720" loading="lazy" decoding="async">
 
 *Figure — A basic closed-center hydraulic system with a variable displacement pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-4 (U.S. Government work, public domain).*
 

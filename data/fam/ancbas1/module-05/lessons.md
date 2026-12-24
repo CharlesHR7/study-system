@@ -19,7 +19,6 @@ Por fim, **Eixo vertical**: o eixo perpendicular aos outros dois, em torno do qu
 **On the ramp:** Cada comando gira a aeronave em torno de um eixo: confundir o eixo é diagnosticar a pane no sistema errado.
 **Key terms:** *Eixo longitudinal* — o eixo que vai do nariz à cauda, em torno do qual ocorre o movimento de rolamento, comandado pelos ailerons. *Eixo lateral* — o eixo que vai de ponta a ponta de asa, em torno do qual ocorre o movimento de arfagem, comandado pelo profundor. *Eixo vertical* — o eixo perpendicular aos outros dois, em torno do qual ocorre o movimento de guinada, comandado pelo leme de direção. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/three-types-fig2-11-ancbas1-5-2.jpg" alt="Os três tipos de estabilidade estática lado a lado — positiva, neutra e negativa — em dois registos" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Por fim, **Eixo vertical**: o eixo perpendicular aos outros dois, em torno do qu
 <img src="/figures/originals/flight-control-fig1-49-ancbas1-5-2.jpg" alt="Avião com os três eixos (longitudinal/lateral/vertical) e a tabela superfície → movimento → eixo de rotação → tipo de" width="720" loading="lazy" decoding="async">
 
 *Figure — Avião com os três eixos (longitudinal/lateral/vertical) e a tabela superfície → movimento → eixo de rotação → tipo de — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/motion-about-fig2-10-ancbas1-5-2.jpg" alt="Avião com os três eixos assinalados (longitudinal, lateral e vertical) e as superfícies que os comandam (aileron, elevator," width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/motion-about-fig2-10-ancbas1-5-2.jpg" alt="Avião com os três eixos assinalados (longitudinal, lateral e vertical) e as superfícies que os comandam (aileron, elevator," width="720" loading="lazy" decoding="async">
 
 *Figure — Avião com os três eixos assinalados (longitudinal, lateral e vertical) e as superfícies que os comandam (aileron, elevator, — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-10 (obra do Governo dos EUA, domínio público).*
 

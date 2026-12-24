@@ -22,7 +22,6 @@ The **National Airspace System (NAS)** is the whole network: facilities, equipme
 
 **Key terms:** *Controlled airspace* — airspace of defined dimensions (Classes A, B, C, D and E) within which ATC service is provided according to the classification. *Class G airspace* — uncontrolled airspace not designated A, B, C, D or E, extending from the surface to the base of the overlying Class E. *C152* — the mnemonic for the standard VFR cloud clearances: 1,000 feet above, 500 feet below, 2,000 feet horizontal. *Encoding transponder* — the equipment, required with two-way radio for Class C entry, that reports the aircraft to ATC radar. *Class A airspace* — the airspace from 18,000 feet MSL to FL 600, where operations are conducted under IFR unless otherwise authorised.
 
-<img 
 
 <img src="/figures/originals/third-class-fig5-9-bal1-7-1.jpg" alt="Third class lever" width="720" loading="lazy" decoding="async">
 
@@ -32,7 +31,7 @@ The **National Airspace System (NAS)** is the whole network: facilities, equipme
 <img src="/figures/originals/second-class-fig5-8-bal1-7-1.jpg" alt="Second class lever" width="720" loading="lazy" decoding="async">
 
 *Figure — Second class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-8 (U.S. Government work, public domain).*
-src="/figures/originals/first-class-fig5-7-bal1-7-1.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/first-class-fig5-7-bal1-7-1.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
 
 *Figure — First class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-7 (U.S. Government work, public domain).*
 

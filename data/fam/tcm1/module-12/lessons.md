@@ -30,7 +30,6 @@ Finally, **Mixture control**: the adjustment of fuel-air ratio for altitude, pow
 **On the ramp:** mixture is a temperature and a margin, not just a lever position: lean with knowledge or not at all.
 **Key terms:** *Carburettor icing* — ice formed by fuel evaporation and pressure drop in the carburettor, possible well above freezing outside. *Fuel injection* — the metering of fuel by pump and nozzles into the intake or cylinders, without a venturi float chamber. *Mixture control* — the adjustment of fuel-air ratio for altitude, power and economy, on which temperatures and detonation margins depend. *Powerplant I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/fuel-injection-fig2-41-tcm1-12-2.jpg" alt="Fuel injection pump" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ Finally, **Mixture control**: the adjustment of fuel-air ratio for altitude, pow
 <img src="/figures/originals/needle-mixture-fig2-16-tcm1-12-2.jpg" alt="Needle-type mixture control system" width="720" loading="lazy" decoding="async">
 
 *Figure — Needle-type mixture control system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-16 (U.S. Government work, public domain).*
-src="/figures/originals/air-fuel-fig10-46-tcm1-12-2.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-fuel-fig10-46-tcm1-12-2.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air-fuel curve for a water-injection engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (U.S. Government work, public domain).*
 

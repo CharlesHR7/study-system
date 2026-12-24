@@ -54,7 +54,6 @@ The three windings meet in **star** or **delta**, and the advantages divide clea
 
 **Key terms:** *Star connection* — Three windings joined at a neutral point, giving phase and line voltages in the ratio 1:√3. *Delta connection* — Three windings joined in a closed triangle; line voltage equals phase voltage, no neutral. *Neutral point* — The star point of a three-phase system, reference for phase voltages and path for unbalanced current. *Two-phase* — A system of two voltages 90° apart, used in instruments and servos.
 
-<img 
 
 <img src="/figures/originals/tabs-table-fig1-69-easa-m3-17-3.jpg" alt="Various tabs and their uses" width="720" loading="lazy" decoding="async">
 
@@ -64,7 +63,7 @@ The three windings meet in **star** or **delta**, and the advantages divide clea
 <img src="/figures/originals/truss-type-fig1-15-easa-m3-17-3.jpg" alt="A truss-type fuselage. A Warren truss uses mostly diagonal bracing" width="720" loading="lazy" decoding="async">
 
 *Figure — A truss-type fuselage. A Warren truss uses mostly diagonal bracing — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-15 (U.S. Government work, public domain).*
-src="/figures/originals/rotating-magnetic-fig12-307-easa-m3-17-3.jpg" alt="Rotating magnetic field developed by application of three-phase voltages" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/rotating-magnetic-fig12-307-easa-m3-17-3.jpg" alt="Rotating magnetic field developed by application of three-phase voltages" width="720" loading="lazy" decoding="async">
 
 *Figure — Rotating magnetic field developed by application of three-phase voltages — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-307 (U.S. Government work, public domain).*
 

@@ -14,7 +14,6 @@ The control philosophy is the B2's examination ground: detector loops are superv
 
 **Key terms:** *Fire detection loop* — A continuous sensing element around a fire zone detecting overheat/fire along its whole length. *Dual-loop logic* — The voting of two detection loops to distinguish a real fire from a single-loop fault. *Smoke detector (optical)* — A detector sensing smoke particles by light scatter/absorption in a sampling chamber. *Fire zone* — A region of the aircraft designated for fire detection and extinguishing provision (engine, APU, cargo). *Supervised circuit* — A circuit whose own failure (open/short) is detected and annunciated as a fault.
 
-<img 
 
 <img src="/figures/originals/engine-fire-fig9-20-easa-m13-13-1.jpg" alt="Engine fire detection system" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ The control philosophy is the B2's examination ground: detector loops are superv
 <img src="/figures/originals/continuous-loop-fig17-5-easa-m13-13-1.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
-src="/figures/originals/continuous-loop-fig9-6-easa-m13-13-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-loop-fig9-6-easa-m13-13-1.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
 
@@ -51,12 +50,11 @@ Maintenance is weight, pressure and continuity: bottles are weighed and pressure
 
 **Key terms:** *High-rate discharge (HRD) bottle* — A fire extinguisher bottle discharging its agent in seconds for engine/APU fire knock-down. *Squib* — The electrically fired explosive cartridge that ruptures the bottle's seal to discharge the agent. *Fire handle/switch* — The crew control that isolates the engine's services and arms/fires the extinguishing system. *Metered discharge* — The slow, sustained agent flow maintaining extinguishing concentration in a cargo hold during diversion. *Discharge indicator* — The external disc showing whether a bottle has been discharged (or thermally relieved).
 
-<img 
 
 <img src="/figures/originals/discharge-indicators-fig17-15-easa-m13-13-2.jpg" alt="Discharge indicators" width="720" loading="lazy" decoding="async">
 
 *Figure — Discharge indicators — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-15 (U.S. Government work, public domain).*
-src="/figures/originals/discharge-indicators-fig9-11-easa-m13-13-2.jpg" alt="Discharge indicators" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/discharge-indicators-fig9-11-easa-m13-13-2.jpg" alt="Discharge indicators" width="720" loading="lazy" decoding="async">
 
 *Figure — Discharge indicators — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-11 (U.S. Government work, public domain).*
 
@@ -73,12 +71,11 @@ Two rules govern all of it. First, **a test that cannot fail is not a test**: ev
 
 **Key terms:** *Fire test* — The built-in test exercising detection, warning and indication circuits of the fire protection system. *Squib circuit test* — Continuity testing of firing circuits with current-limited equipment that cannot fire the cartridge. *Detector integrity test* — The check of a detection loop's electrical integrity against its specified values. *Restoration* — The return of a system to its fully operative state after test or maintenance, verified and recorded. *Inhibited detector* — A detector taken out of service (e.g. for maintenance), whose state must be controlled and restored.
 
-<img 
 
 <img src="/figures/originals/continuous-loop-fig17-5-easa-m13-13-3.jpg" alt="Continuous loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous loop fire detection system test circuit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-5 (U.S. Government work, public domain).*
-src="/figures/originals/continuous-loop-fig9-6-easa-m13-13-3.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-loop-fig9-6-easa-m13-13-3.jpg" alt="Continuous-loop fire detection system test circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous-loop fire detection system test circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-6 (U.S. Government work, public domain).*
 

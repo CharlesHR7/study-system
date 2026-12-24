@@ -56,7 +56,6 @@ When the inspection is complete, its result — nil findings included — is rec
 
 **Key terms:** *Severe turbulence* — turbulence of an intensity defined by the operator and the manufacturer's criteria as an abnormal event requiring inspection. *Overstress* — loading of structure beyond its intended case, which may weaken it without visible deformation. *Control surface* — a movable aerodynamic surface such as an aileron, elevator or rudder, checked after turbulence for damage and freedom of movement. *Empennage* — the tail unit of the aircraft, whose surfaces and attachments take significant turbulence loads. *Structural repair manual* — the manufacturer's manual giving allowable damage limits and approved repairs for structure.
 
-<img 
 
 <img src="/figures/originals/control-surface-fig2-62-easa-m7-20-3.jpg" alt="Establishing a neutral position of the control surface" width="720" loading="lazy" decoding="async">
 
@@ -66,7 +65,7 @@ When the inspection is complete, its result — nil findings included — is rec
 <img src="/figures/originals/drain-grommets-fig3-32-easa-m7-20-3.jpg" alt="Drain grommets cemented into place on the bottom side of a control surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Drain grommets cemented into place on the bottom side of a control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-32 (U.S. Government work, public domain).*
-src="/figures/originals/transferring-control-fig1-55-easa-m7-20-3.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/transferring-control-fig1-55-easa-m7-20-3.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
 
 *Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
 

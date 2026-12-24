@@ -30,12 +30,11 @@ On the ground, de-icing is a fluid operation: heated **de-icing fluids** remove 
 
 **Key terms:** *Pneumatic boot* — A rubber leading-edge chamber inflated in sequence to crack and shed accreted ice. *Distributor valve* — The valve sequencing boot inflation and vacuum hold in a pneumatic de-icing system. *Holdover time* — The estimated time an anti-icing fluid protects a surface before re-inspection or re-treatment is required. *Clean aircraft concept* — The rule that an aircraft must not take off with contamination adhering to its critical surfaces. *Electro-thermal de-icing* — Cyclic electrical heating of surface sections to shed ice while limiting electrical load.
 
-<img 
 
 <img src="/figures/originals/electro-thermal-fig15-35-easa-m11-13-2.jpg" alt="Electro thermal propeller deice system components" width="720" loading="lazy" decoding="async">
 
 *Figure — Electro thermal propeller deice system components — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-35 (U.S. Government work, public domain).*
-src="/figures/originals/deicing-boot-fig15-17-easa-m11-13-2.jpg" alt="Cross-section of a pneumatic deicing boot uninflated (top) and inflated (bottom)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/deicing-boot-fig15-17-easa-m11-13-2.jpg" alt="Cross-section of a pneumatic deicing boot uninflated (top) and inflated (bottom)" width="720" loading="lazy" decoding="async">
 
 *Figure — Cross-section of a pneumatic deicing boot uninflated (top) and inflated (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-17 (U.S. Government work, public domain).*
 
@@ -54,7 +53,6 @@ The examination's distinction is the lesson's spine: de-icing permits accretion 
 
 **Key terms:** *Thermal anti-icing* — Continuous heating of leading edges and intakes with bleed air to prevent ice forming. *Piccolo tube* — A duct inside a leading edge with holes jetting hot air against the inner skin. *Weeping wing* — A fluid anti-icing system pumping fluid through a porous leading-edge panel over the surface. *Anti-icing fluid (in-flight)* — The fluid distributed by a weeping-wing system to prevent accretion for a limited endurance. *Overheat detection (anti-ice)* — The sensing protecting structure and systems from excessive anti-icing air temperature.
 
-<img 
 
 <img src="/figures/originals/slat-anti-fig15-9-easa-m11-13-3.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
 
@@ -69,7 +67,7 @@ The examination's distinction is the lesson's spine: de-icing permits accretion 
 <img src="/figures/originals/no-direct-fig15-39-easa-m11-13-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-easa-m11-13-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m11-13-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 

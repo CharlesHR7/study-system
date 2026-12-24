@@ -43,7 +43,6 @@ The supporting parameters complete the picture the crew flies by. **Oil pressure
 
 **Key terms:** *Fuel flow transmitter* — The device that measures the mass flow of fuel to the engine for indication and trending. *Oil pressure warning* — An independent low-oil-pressure warning, separate from the indicating gauge. *Accelerometer* — A vibration sensor mounted on the engine case that converts vibration into an electrical signal. *Vibration indication* — The display of engine vibration level by spool, in the cockpit and to the monitoring system. *Mass flow* — The mass of air (or gas) passing a point in the engine per unit time, the quantity at the heart of the thrust equation.
 
-<img 
 
 <img src="/figures/originals/analog-fuel-fig10-17-easa-m15-14-3.jpg" alt="A typical analog fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
@@ -53,7 +52,7 @@ The supporting parameters complete the picture the crew flies by. **Oil pressure
 <img src="/figures/originals/psig-fuel-fig5-34-easa-m15-14-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
-src="/figures/originals/analog-oil-fig10-13-easa-m15-14-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/analog-oil-fig10-13-easa-m15-14-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
 
 *Figure — An analog oil pressure gauge is driven by a Bourdon tube… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-13 (U.S. Government work, public domain).*
 

@@ -24,7 +24,6 @@ Por fim, **Válvulas de segurança e de alívio**: as válvulas que protegem a e
 **On the ramp:** A fuselagem pressurizada é um balão de metal que incha a cada voo: a pressurização é aerodinâmica e estrutura ao mesmo tempo.
 **Key terms:** *Diferencial de pressão* — a diferença entre a pressão interna da cabine e a pressão ambiente, limitada pelo projeto estrutural da fuselagem. *Válvula de saída (outflow valve)* — a válvula que regula a fuga de ar da cabine e, com o controlador, mantém o programa de pressão em voo. *Válvulas de segurança e de alívio* — as válvulas que protegem a estrutura contra diferencial excessivo positivo ou negativo, abrindo fora do controlo normal. *Ambiente de cabine na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/differential-pressure-fig16-41-anccel1-14-2.jpg" alt="Os dois casos trabalhados do diferencial" width="720" loading="lazy" decoding="async">
 
@@ -44,7 +43,7 @@ Por fim, **Válvulas de segurança e de alívio**: as válvulas que protegem a e
 <img src="/figures/originals/regulator-outflow-fig16-54-anccel1-14-2.jpg" alt="Corte do regulador/outflow valve pneumático" width="720" loading="lazy" decoding="async">
 
 *Figure — Corte do regulador/outflow valve pneumático — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-54 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/continuous-flow-fig16-13-anccel1-14-2.jpg" alt="Esquema do sistema de oxigénio de fluxo contínuo" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-flow-fig16-13-anccel1-14-2.jpg" alt="Esquema do sistema de oxigénio de fluxo contínuo" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do sistema de oxigénio de fluxo contínuo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-13 (obra do Governo dos EUA, domínio público).*
 
@@ -58,7 +57,6 @@ Por fim, **Distribuição e recirculação**: a rede de condutas, difusores e ve
 **On the ramp:** O conforto da cabine é um equilíbrio de vazões: quando um passageiro tem calor e outro frio, o sistema está a contar uma avaria de distribuição.
 **Key terms:** *Máquina de ciclo de ar (ACM)* — a unidade que arrefece o ar sangrado por expansão numa turbina, coração do sistema de ar condicionado de aeronaves a jato. *Ciclo de vapor* — o sistema de refrigeração por compressor e refrigerante, usado em aeronaves menores e em solo, análogo ao ar condicionado doméstico. *Distribuição e recirculação* — a rede de condutas, difusores e ventiladores de recirculação que entrega ar tratado por igual a toda a cabine. *Ambiente de cabine na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/vapor-cycle-fig16-74-anccel1-14-3.jpg" alt="O ciclo de vapor completo com código de cores lado alto/lado baixo" width="720" loading="lazy" decoding="async">
 
@@ -68,7 +66,7 @@ Por fim, **Distribuição e recirculação**: a rede de condutas, difusores e ve
 <img src="/figures/originals/air-cycle-fig16-63-anccel1-14-3.jpg" alt="O sistema de ciclo de ar completo com código de cores (hot / cooler / cold / conditioned / ram air)" width="720" loading="lazy" decoding="async">
 
 *Figure — O sistema de ciclo de ar completo com código de cores (hot / cooler / cold / conditioned / ram air) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/air-cycle-fig16-67-anccel1-14-3.jpg" alt="Corte da máquina de ciclo de ar (ACM)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-cycle-fig16-67-anccel1-14-3.jpg" alt="Corte da máquina de ciclo de ar (ACM)" width="720" loading="lazy" decoding="async">
 
 *Figure — Corte da máquina de ciclo de ar (ACM) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (obra do Governo dos EUA, domínio público).*
 

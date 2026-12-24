@@ -11,7 +11,6 @@ Finally, **Pressurization fatigue**: the metal fatigue produced by cycling a fus
 **On the ramp:** when you open a fuselage access panel, read the structure before the wiring: former, longeron, stringer, skin — knowing which member carries what tells you what a chafed loom or a loose clamp is really threatening.
 **Key terms:** *Semimonocoque construction* — the stressed-skin construction in which formers, longerons, stringers and skin share the loads together, so no single piece is failure critical and the structure can withstand considerable damage and still hold together. *Wing spar* — the principal spanwise strength member of the wing; in an I-beam spar the top and bottom caps carry the bending loads and the vertical web between them forms the principal depth of the spar. *Pressurization fatigue* — the metal fatigue produced by cycling a fuselage from unpressurized to pressurized and back on every flight, the reason pressurized structures undergo extensive periodic inspections. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/plate-web-fig1-28-tce1-12-1.jpg" alt="A plate web wing spar with vertical stiffeners" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ Finally, **Pressurization fatigue**: the metal fatigue produced by cycling a fus
 <img src="/figures/originals/semimonocoque-construction-fig1-17-tce1-12-1.jpg" alt="The most common airframe construction is semimonocoque" width="720" loading="lazy" decoding="async">
 
 *Figure — The most common airframe construction is semimonocoque — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-17 (U.S. Government work, public domain).*
-src="/figures/originals/wooden-wing-fig1-25-tce1-12-1.jpg" alt="Typical wooden wing spar cross-sections" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/wooden-wing-fig1-25-tce1-12-1.jpg" alt="Typical wooden wing spar cross-sections" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical wooden wing spar cross-sections — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-25 (U.S. Government work, public domain).*
 
@@ -75,7 +74,6 @@ Finally, **Bend allowance**: the length of material consumed by a bend, calculat
 **On the ramp:** classify before you cut, calculate before you bend — the repair scheme, the alloy and the flat pattern are decided on paper, under approved data, not discovered at the bench.
 **Key terms:** *Damage repairable by insertion* — damage too extensive to be bridged by a patch, or where repair members would interfere with structural alignment, repaired by removing the damaged portion and splicing in a member identical in material and shape. *Stop-drilling* — drilling a small hole — 3/32 inch or 1/8 inch — at each extreme end of a crack to arrest its spread before reinforcement is added. *Bend allowance* — the length of material consumed by a bend, calculated as BA = (0.01743R + 0.0078T) × N, where R is the inside radius, T the material thickness and N the degrees of bend. *Standard Practices VI in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/stop-drilling-fig4-170-tce1-12-3.jpg" alt="Repair of cracks by stop-drilling" width="720" loading="lazy" decoding="async">
 
@@ -95,7 +93,7 @@ Finally, **Bend allowance**: the length of material consumed by a bend, calculat
 <img src="/figures/originals/bend-allowance-fig4-127-tce1-12-3.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
-src="/figures/originals/bend-allowance-fig4-120-tce1-12-3.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bend-allowance-fig4-120-tce1-12-3.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
 

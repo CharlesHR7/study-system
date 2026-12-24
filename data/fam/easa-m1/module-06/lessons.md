@@ -16,7 +16,6 @@ The first reading skill is orientation: title, axis labels, units, and the range
 
 **Key terms:** *Graph* — a drawing of the relationship between two quantities. *Axis* — a reference line of a graph, scaled and labelled with its quantity and unit. *Independent variable* — the quantity plotted on the x-axis, chosen or measured first. *Dependent variable* — the quantity plotted on the y-axis, responding to the independent variable. *Coordinates* — the pair of values fixing a point on a graph. *Scale* — the relation between distance on an axis and the quantity it represents.
 
-<img 
 
 <img src="/figures/originals/bent-axis-fig12-55-easa-m1-6-1.jpg" alt="Bent axis piston motor" width="720" loading="lazy" decoding="async">
 
@@ -26,7 +25,7 @@ The first reading skill is orientation: title, axis labels, units, and the range
 <img src="/figures/originals/wing-leveler-fig10-107-easa-m1-6-1.jpg" alt="The wing leveler system on a small aircraft is a vacuum-operated single-axis autopilot. Only the ailerons are controlled…" width="720" loading="lazy" decoding="async">
 
 *Figure — The wing leveler system on a small aircraft is a vacuum-operated single-axis autopilot. Only the ailerons are controlled… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-107 (U.S. Government work, public domain).*
-src="/figures/originals/neutral-axis-fig4-126-easa-m1-6-1.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/neutral-axis-fig4-126-easa-m1-6-1.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
 
 *Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
 

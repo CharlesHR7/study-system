@@ -26,7 +26,6 @@ The distinctions are the examinable core: CHT is slow and structural — it limi
 
 **Key terms:** *Cylinder head temperature (CHT) gauge* — The instrument reading head metal temperature from a thermocouple, judging cooling health. *Exhaust gas temperature (EGT) gauge* — The instrument reading exhaust gas temperature, used primarily for mixture leaning and per-cylinder diagnosis. *Peak EGT* — The highest EGT reached as mixture is leaned, the reference point for setting rich-of-peak or lean-of-peak operation. *Thermocouple* — A junction of dissimilar metals producing a voltage proportional to temperature, the sensor of CHT and EGT systems. *Engine monitor* — An electronic system displaying and recording all cylinders' EGT and CHT and other parameters for diagnosis and trend.
 
-<img 
 
 <img src="/figures/originals/valve-guide-fig1-21-easa-m16-12-2.jpg" alt="View of valve guide installed on a cylinder head" width="720" loading="lazy" decoding="async">
 
@@ -41,7 +40,7 @@ The distinctions are the examinable core: CHT is slow and structural — it limi
 <img src="/figures/originals/cylinder-head-fig10-39-easa-m16-12-2.jpg" alt="Cylinder head temperature gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Cylinder head temperature gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-39 (U.S. Government work, public domain).*
-src="/figures/originals/cylinder-head-fig1-18-easa-m16-12-2.jpg" alt="The aluminum head and steel barrel of a cylinder" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/cylinder-head-fig1-18-easa-m16-12-2.jpg" alt="The aluminum head and steel barrel of a cylinder" width="720" loading="lazy" decoding="async">
 
 *Figure — The aluminum head and steel barrel of a cylinder — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-18 (U.S. Government work, public domain).*
 
@@ -58,7 +57,6 @@ Oil indication repeats Module 15's grammar in miniature. **Oil pressure** is sen
 
 **Key terms:** *Oil pressure gauge* — The instrument indicating gallery oil pressure, by direct Bourdon tube or electrical transmitter. *Oil temperature gauge* — The instrument indicating oil temperature from a resistance bulb or thermocouple at the sump or cooler. *Fuel pressure gauge* — The instrument indicating fuel supply pressure to the carburettor or injection servo. *Fuel flowmeter* — The instrument indicating fuel consumption rate, in injected systems derived from flow-divider pressure. *Transmitter (pressure)* — A sensor converting pressure into an electrical signal for a remote cockpit indicator.
 
-<img 
 
 <img src="/figures/originals/bellows-differential-fig10-12-easa-m16-12-3.jpg" alt="A bellows unit in a differential pressure gauge compares two different pressure values…" width="720" loading="lazy" decoding="async">
 
@@ -78,7 +76,7 @@ Oil indication repeats Module 15's grammar in miniature. **Oil pressure** is sen
 <img src="/figures/originals/psig-fuel-fig5-34-easa-m16-12-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
-src="/figures/originals/analog-oil-fig10-13-easa-m16-12-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/analog-oil-fig10-13-easa-m16-12-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
 
 *Figure — An analog oil pressure gauge is driven by a Bourdon tube… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-13 (U.S. Government work, public domain).*
 

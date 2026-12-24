@@ -30,7 +30,6 @@ Finally, **Thrust reverser**: the system that redirects exhaust or fan flow to h
 **On the ramp:** in turbine work the oil system is a messenger: what the chip detector catches today is the bearing that would have spoken louder next month.
 **Key terms:** *Fuel control unit* — the device that meters turbine fuel to the schedule the engine's speed, temperature and altitude demand. *Chip detector* — the magnetic plug or sensor that catches ferrous debris in the oil as an early warning of internal failure. *Thrust reverser* — the system that redirects exhaust or fan flow to help decelerate the aircraft after landing. *Powerplant II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/chip-detector-fig6-44-tcm1-13-2.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ Finally, **Thrust reverser**: the system that redirects exhaust or fan flow to h
 <img src="/figures/originals/thrust-reverser-fig3-49-tcm1-13-2.jpg" alt="Components of a thrust reverser system" width="720" loading="lazy" decoding="async">
 
 *Figure — Components of a thrust reverser system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-49 (U.S. Government work, public domain).*
-src="/figures/originals/fuel-control-fig2-49-tcm1-13-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/fuel-control-fig2-49-tcm1-13-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
 
 *Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
 
@@ -55,12 +54,11 @@ Finally, **Water injection**: the injection of water or water-methanol into the 
 **On the ramp:** believe the indicating system after you have proved it: a sensor lying about temperature is worse than no sensor at all.
 **Key terms:** *Engine indicating* — the torque, speed, temperature, pressure and vibration measurements by which the engine's state is known. *Vibration monitoring* — the measurement of engine vibration level as a health indicator and a maintenance trigger. *Water injection* — the injection of water or water-methanol into the engine to cool the charge and increase mass flow and power. *Powerplant II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/eicas-schematic-fig4-29-tcm1-13-3.jpg" alt="Schematic of an engine indicating and crew alerting system (EICAS)" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic of an engine indicating and crew alerting system (EICAS) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-29 (U.S. Government work, public domain).*
-src="/figures/originals/air-fuel-fig10-46-tcm1-13-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-fuel-fig10-46-tcm1-13-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air-fuel curve for a water-injection engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (U.S. Government work, public domain).*
 

@@ -35,7 +35,6 @@ The last load word is the one that ends more structures than any overload: **fat
 
 **Key terms:** *Station* — A numbered position on the airframe measured from a fixed datum, used to locate structure and damage precisely. *Zone* — A defined division of the aircraft used by inspection programmes to allocate access and tasks. *Stress* — Load per unit area applied to a material. *Strain* — The deformation produced in a material by stress. *Fatigue* — Failure under repeated loading at stresses below the static strength, by initiation and growth of cracks. *Bonding* — The electrical connection of structure and components to provide a low-resistance path, including for lightning current.
 
-<img 
 
 <img src="/figures/originals/bearing-stress-fig4-2-easa-m11-2-2.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
 
@@ -50,7 +49,7 @@ The last load word is the one that ends more structures than any overload: **fat
 <img src="/figures/originals/stress-corrosion-fig6-12-easa-m11-2-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-src="/figures/originals/stress-corrosion-fig8-16-easa-m11-2-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m11-2-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 
@@ -69,7 +68,6 @@ Read the list as a warning about repairs. Every construction method carries an a
 
 **Key terms:** *Stressed skin (semi-monocoque)* — Construction in which the skin carries a large share of the loads, working together with frames and stringers. *Stringer* — A lengthwise stiffening member that supports the skin against buckling and shares bending loads. *Longeron* — A principal lengthwise member of the fuselage structure, heavier than a stringer. *Bulkhead* — A major transverse frame closing a compartment or carrying concentrated loads such as pressurisation end-loads. *Bonding (structural)* — Joining structure with adhesive as a primary load path, depending critically on surface preparation.
 
-<img 
 
 <img src="/figures/originals/semimonocoque-construction-fig1-17-easa-m11-2-3.jpg" alt="The most common airframe construction is semimonocoque" width="720" loading="lazy" decoding="async">
 
@@ -89,7 +87,7 @@ Read the list as a warning about repairs. Every construction method carries an a
 <img src="/figures/originals/stressed-skin-fig4-16-easa-m11-2-3.jpg" alt="Typical repairs of stressed sheet metal coverings" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical repairs of stressed sheet metal coverings — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-16 (U.S. Government work, public domain).*
-src="/figures/originals/stressed-skin-fig1-35-easa-m11-2-3.jpg" alt="The skin is an integral load carrying part of a stressed skin design" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stressed-skin-fig1-35-easa-m11-2-3.jpg" alt="The skin is an integral load carrying part of a stressed skin design" width="720" loading="lazy" decoding="async">
 
 *Figure — The skin is an integral load carrying part of a stressed skin design — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-35 (U.S. Government work, public domain).*
 

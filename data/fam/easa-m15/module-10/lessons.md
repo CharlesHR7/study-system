@@ -14,12 +14,11 @@ Layout follows from the physics: oil must reach bearings within seconds of rotat
 
 **Key terms:** *Dry-sump system* — A lubrication system in which oil is stored in a separate tank and scavenged from the sumps rather than held in them. *Pressure pump* — The pump that delivers oil from the tank to the bearings and gears. *Scavenge pump* — A pump, larger than the pressure supply, that returns oil from a sump to the tank. *Fuel-cooled oil cooler (FCOC)* — A heat exchanger that cools the oil with the engine's fuel flow, warming the fuel in exchange. *Breather* — The venting subsystem that controls sump and tank pressure and exhausts air while retaining oil.
 
-<img 
 
 <img src="/figures/originals/dry-sump-fig6-46-easa-m15-10-1.jpg" alt="Typical turbine dry-sump variable pressure lubrication system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical turbine dry-sump variable pressure lubrication system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-46 (U.S. Government work, public domain).*
-src="/figures/originals/dry-sump-fig6-45-easa-m15-10-1.jpg" alt="Typical turbine dry-sump pressure regulated lubrication system" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dry-sump-fig6-45-easa-m15-10-1.jpg" alt="Typical turbine dry-sump pressure regulated lubrication system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical turbine dry-sump pressure regulated lubrication system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-45 (U.S. Government work, public domain).*
 
@@ -36,7 +35,6 @@ The components reward close reading. **Pumps** are usually gear or gerotor eleme
 
 **Key terms:** *Bypass valve* — A valve that opens to let oil pass around a clogged filter, preferring unfiltered oil to no oil. *Impending-bypass indicator* — A visual or electrical warning that a filter is approaching bypass. *Gerotor pump* — A rotary pump of intermeshing rotors used for pressure and scavenge oil elements. *Pressure-regulating valve* — The valve that holds oil delivery pressure within limits across speed and temperature. *De-aerator* — A device in the tank that separates air from the returning scavenge oil.
 
-<img 
 
 <img src="/figures/originals/gerotor-pump-fig12-24-easa-m15-10-2.jpg" alt="Gerotor pump" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +54,7 @@ The components reward close reading. **Pumps** are usually gear or gerotor eleme
 <img src="/figures/originals/pressure-regulating-fig5-24-easa-m15-10-2.jpg" alt="Pressure-regulating and shutoff valve in on position" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure-regulating and shutoff valve in on position — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-24 (U.S. Government work, public domain).*
-src="/figures/originals/pressure-regulating-fig6-37-easa-m15-10-2.jpg" alt="Pressure regulating valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pressure-regulating-fig6-37-easa-m15-10-2.jpg" alt="Pressure regulating valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure regulating valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-37 (U.S. Government work, public domain).*
 

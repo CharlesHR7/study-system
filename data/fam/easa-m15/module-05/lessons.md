@@ -14,7 +14,6 @@ The **annular chamber** — one continuous ring-shaped liner inside an annular c
 
 **Key terms:** *Annular combustion chamber* — A single continuous ring-shaped liner within an annular casing — the standard modern combustion layout. *Can combustion chamber* — A combustion layout of separate cylindrical liners arranged around the engine, each removable individually. *Can-annular chamber* — A layout of separate flame tubes inside one common annular casing. *Primary zone* — The front part of the liner where fuel burns in about a quarter of the air, swirled to stabilise the flame. *Dilution air* — Air admitted through the rear liner holes to mix with the combustion gas and set the temperature profile for the turbine.
 
-<img 
 
 <img src="/figures/originals/annular-combustion-fig1-55-easa-m15-5-1.jpg" alt="Annular combustion chamber liner" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ The **annular chamber** — one continuous ring-shaped liner inside an annular c
 <img src="/figures/originals/can-annular-fig1-57-easa-m15-5-1.jpg" alt="Airflow through a can-annular combustion chamber" width="720" loading="lazy" decoding="async">
 
 *Figure — Airflow through a can-annular combustion chamber — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-57 (U.S. Government work, public domain).*
-src="/figures/originals/can-annular-fig1-56-easa-m15-5-1.jpg" alt="Can-annular combustion chamber components and arrangement" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/can-annular-fig1-56-easa-m15-5-1.jpg" alt="Can-annular combustion chamber components and arrangement" width="720" loading="lazy" decoding="async">
 
 *Figure — Can-annular combustion chamber components and arrangement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-56 (U.S. Government work, public domain).*
 
@@ -51,7 +50,6 @@ Combustion must be **complete and stable** across the envelope: at altitude, rel
 
 **Key terms:** *Flame tube (liner)* — The heat-resisting perforated structure that contains the flame and meters air into the combustion process. *Fuel nozzle* — The nozzle that atomises fuel into a fine spray matched to the combustor airflow. *Swirler* — Vanes around the fuel nozzle that spin the primary air to create the recirculation zone anchoring the flame. *Duplex nozzle* — A fuel nozzle with pilot and main spray circuits, giving a good spray pattern across a wide flow range. *Hot streak* — A localised stream of overheated gas from a distorted spray or damaged liner, which overheats the turbine downstream.
 
-<img 
 
 <img src="/figures/originals/duplex-nozzle-fig2-65-easa-m15-5-2.jpg" alt="Duplex nozzle spray pattern" width="720" loading="lazy" decoding="async">
 
@@ -61,7 +59,7 @@ Combustion must be **complete and stable** across the envelope: at altitude, rel
 <img src="/figures/originals/fuel-nozzle-fig2-38-easa-m15-5-2.jpg" alt="Fuel nozzle assembly" width="720" loading="lazy" decoding="async">
 
 *Figure — Fuel nozzle assembly — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-38 (U.S. Government work, public domain).*
-src="/figures/originals/duplex-fuel-fig2-66-easa-m15-5-2.jpg" alt="Duplex fuel nozzle" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/duplex-fuel-fig2-66-easa-m15-5-2.jpg" alt="Duplex fuel nozzle" width="720" loading="lazy" decoding="async">
 
 *Figure — Duplex fuel nozzle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-66 (U.S. Government work, public domain).*
 

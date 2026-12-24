@@ -34,12 +34,11 @@ Por fim, **Nivelamento**: o ajuste da atitude da aeronave aos pontos de referên
 **On the ramp:** A balança não aceita pressa: aeronave limpa, equipada conforme a ficha e nivelada — ou o número nasce errado.
 **Key terms:** *Pesagem* — a determinação do peso real da aeronave em balanças ou células de carga, nas condições prescritas pelo fabricante. *Peso vazio* — o peso da aeronave com os equipamentos fixos e os fluidos não utilizáveis, conforme a definição do fabricante. *Nivelamento* — o ajuste da atitude da aeronave aos pontos de referência do fabricante para que a pesagem e os braços sejam corretos. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/determining-cg-fig3-7-ancbas1-12-2.jpg" alt="A caixa da fórmula com o exemplo resolvido" width="720" loading="lazy" decoding="async">
 
 *Figure — A caixa da fórmula com o exemplo resolvido — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/standard-fuels-fig3-4-ancbas1-12-2.jpg" alt="Tabela de pesos-padrão por galão americano conforme a temperatura" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/standard-fuels-fig3-4-ancbas1-12-2.jpg" alt="Tabela de pesos-padrão por galão americano conforme a temperatura" width="720" loading="lazy" decoding="async">
 
 *Figure — Tabela de pesos-padrão por galão americano conforme a temperatura — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-4 (obra do Governo dos EUA, domínio público).*
 

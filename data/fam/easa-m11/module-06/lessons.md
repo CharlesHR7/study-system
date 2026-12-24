@@ -30,7 +30,6 @@ The lesson closes with the humble instruments the syllabus lists alongside: **di
 
 **Key terms:** *Rigidity (gyroscopic)* — The property of a spinning rotor to maintain its axis direction in space. *Precession* — The movement of a gyro's axis at right angles to an applied force. *Artificial horizon* — The attitude indicator, showing pitch and roll against a gyro-held reference. *Flux valve* — A remote magnetic sensor that detects the Earth's field direction for a slaved compass system. *Deviation* — The compass error caused by the aircraft's own magnetism, corrected by swinging and recorded on a deviation card.
 
-<img 
 
 <img src="/figures/originals/flux-gate-fig10-84-easa-m11-6-2.jpg" alt="A simplified schematic of a flux gate, or slaved gyro, compass system" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ The lesson closes with the humble instruments the syllabus lists alongside: **di
 <img src="/figures/originals/vertical-magnetic-fig10-81-easa-m11-6-2.jpg" alt="A vertical magnetic direction indicator provides a realistic reference of headings" width="720" loading="lazy" decoding="async">
 
 *Figure — A vertical magnetic direction indicator provides a realistic reference of headings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-81 (U.S. Government work, public domain).*
-src="/figures/originals/magnetic-compass-fig10-79-easa-m11-6-2.jpg" alt="The parts of a typical magnetic compass" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/magnetic-compass-fig10-79-easa-m11-6-2.jpg" alt="The parts of a typical magnetic compass" width="720" loading="lazy" decoding="async">
 
 *Figure — The parts of a typical magnetic compass — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-79 (U.S. Government work, public domain).*
 

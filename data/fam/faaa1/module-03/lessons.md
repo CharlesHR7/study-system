@@ -52,7 +52,6 @@ Finally, **Spoiler**: a surface that, when raised, disrupts lift on the wing and
 **On the ramp:** run the trim from stop to stop and watch the tab answer: a trim system that hesitates is a control problem found on the ground.
 **Key terms:** *Trim tab* — a small adjustable surface on a primary control that relieves control force by aerodynamic balance, set by the pilot in flight. *Trailing-edge flap* — a hinged surface at the wing trailing edge that increases lift and drag for takeoff and landing when extended. *Spoiler* — a surface that, when raised, disrupts lift on the wing and adds drag, used for roll assistance, speed control and lift dumping on landing. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/datum-aft-fig3-10-faaa1-3-3.jpg" alt="The datum is aft of the main wheels at the wing trailing edge" width="720" loading="lazy" decoding="async">
 
@@ -72,7 +71,7 @@ Finally, **Spoiler**: a surface that, when raised, disrupts lift on the wing and
 <img src="/figures/originals/trim-tab-fig2-13-faaa1-3-3.jpg" alt="Types of trim tabs" width="720" loading="lazy" decoding="async">
 
 *Figure — Types of trim tabs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-13 (U.S. Government work, public domain).*
-src="/figures/originals/trim-tab-fig1-70-faaa1-3-3.jpg" alt="Example of a trim tab" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/trim-tab-fig1-70-faaa1-3-3.jpg" alt="Example of a trim tab" width="720" loading="lazy" decoding="async">
 
 *Figure — Example of a trim tab — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-70 (U.S. Government work, public domain).*
 

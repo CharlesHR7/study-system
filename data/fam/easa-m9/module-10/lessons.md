@@ -70,7 +70,6 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 
 **Key terms:** *Resources* — the tools, parts, data, time and personnel a task requires; their absence is a precondition for error. *Pressure* — the real or self-imposed urgency to complete work within a time or expectation, capable of bending standards. *Assertiveness* — the skill of stating a safety concern clearly and persistently, regardless of hierarchy. *Stress* — the physical and mental response to demands, from work or life, that degrades performance when unmanaged. *Norms* — the unwritten, customary practices of a group, which may drift away from the approved procedure without being noticed.
 
-<img 
 
 <img src="/figures/originals/bearing-stress-fig4-2-easa-m9-10-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
 
@@ -85,7 +84,7 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 <img src="/figures/originals/stress-corrosion-fig6-12-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-src="/figures/originals/stress-corrosion-fig8-16-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 

@@ -16,7 +16,6 @@ Between the two systems the layout teaches its lesson: the crew system is about 
 
 **Key terms:** *Diluter-demand regulator* — A crew oxygen regulator mixing cabin air with oxygen in proportion to altitude, delivering on demand. *Pressure-demand regulator* — A regulator delivering oxygen under positive pressure, used at high altitude and against smoke. *Quick-donning mask* — A crew mask designed to be put on with one hand within five seconds. *Chemical oxygen generator* — A canister producing oxygen by chemical reaction for a rated duration, started by pulling a mask. *Continuous-flow system* — A passenger oxygen system supplying a constant flow to simple masks.
 
-<img 
 
 <img src="/figures/originals/demand-regulator-fig16-19-easa-m11-16-1.jpg" alt="A demand regulator and demand-type mask work together to control flow and conserve oxygen…" width="720" loading="lazy" decoding="async">
 
@@ -26,7 +25,7 @@ Between the two systems the layout teaches its lesson: the crew system is about 
 <img src="/figures/originals/chemical-oxygen-fig16-7-easa-m11-16-1.jpg" alt="A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator" width="720" loading="lazy" decoding="async">
 
 *Figure — A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-7 (U.S. Government work, public domain).*
-src="/figures/originals/continuous-flow-fig16-13-easa-m11-16-1.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/continuous-flow-fig16-13-easa-m11-16-1.jpg" alt="Continuous flow oxygen system found on small to medium size aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Continuous flow oxygen system found on small to medium size aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-13 (U.S. Government work, public domain).*
 
@@ -45,12 +44,11 @@ Storage has its own discipline: cylinders secured, protected from heat, their hy
 
 **Key terms:** *Oxygen cylinder* — A high-pressure vessel storing gaseous oxygen, with valve, gauge and burst disc protection. *Burst disc* — A disc that ruptures at a set pressure to vent a cylinder before it can burst. *Aviation breathing oxygen* — Oxygen of the specified purity and dryness for aircraft use. *Oxygen cleanliness* — The scrupulous freedom of oxygen components from oil, grease and contamination, which can ignite in high-pressure oxygen. *Charging* — The refilling of oxygen storage from a ground source to a temperature-corrected pressure.
 
-<img 
 
 <img src="/figures/originals/demand-flow-fig16-18-easa-m11-16-2.jpg" alt="Location of demand-flow oxygen components on a transport category aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Location of demand-flow oxygen components on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-18 (U.S. Government work, public domain).*
-src="/figures/originals/battery-charging-fig12-196-easa-m11-16-2.jpg" alt="Battery charging methods" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/battery-charging-fig12-196-easa-m11-16-2.jpg" alt="Battery charging methods" width="720" loading="lazy" decoding="async">
 
 *Figure — Battery charging methods — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (U.S. Government work, public domain).*
 

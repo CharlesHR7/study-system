@@ -10,7 +10,6 @@ Por fim, **Sistema pitot-estático**: o conjunto de tomadas e tubagens que forne
 **On the ramp:** O altímetro lê pressão e chama-lhe altitude; o velocímetro lê pressão e chama-lhe velocidade. Quem sabe o que o instrumento mede entende quando ele mente.
 **Key terms:** *Altímetro barométrico* — o instrumento que indica altitude a partir da pressão estática, por cápsulas aneroides que se deformam com a pressão, ajustável pela janela de referência barométrica. *Velocímetro (ASI)* — o instrumento que indica a velocidade do ar a partir da diferença entre a pressão total do tubo de Pitot e a pressão estática. *Sistema pitot-estático* — o conjunto de tomadas e tubagens que fornece pressão total e pressão estática aos instrumentos de pressão, cuja obstrução corrompe várias indicações ao mesmo tempo. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/airspeed-indicator-fig10-42-ancavi1-4-1.jpg" alt="Corte do velocímetro aneroide" width="720" loading="lazy" decoding="async">
 
@@ -20,7 +19,7 @@ Por fim, **Sistema pitot-estático**: o conjunto de tomadas e tubagens que forne
 <img src="/figures/originals/diaphragm-aneroid-fig10-11-ancavi1-4-1.jpg" alt="Diafragma de pressão e aneróide (cápsula evacuada) com a acção de mola e a alavanca que transfere o movimento ao ponteiro" width="720" loading="lazy" decoding="async">
 
 *Figure — Diafragma de pressão e aneróide (cápsula evacuada) com a acção de mola e a alavanca que transfere o movimento ao ponteiro — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-11 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/pitot-static-fig10-22-ancavi1-4-1.jpg" alt="Esquema do sistema pitot-estático simples" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pitot-static-fig10-22-ancavi1-4-1.jpg" alt="Esquema do sistema pitot-estático simples" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do sistema pitot-estático simples — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (obra do Governo dos EUA, domínio público).*
 

@@ -36,7 +36,6 @@ Finally, **Discharge nozzle**: the calibrated outlet at each cylinder through wh
 **On the ramp:** uneven nozzles make uneven cylinders: one lean and hot, one rich and fouling — distribution is mixture control at the level of the single cylinder.
 **Key terms:** *Fuel injection system* — a metering system that delivers fuel under pressure to the intake ports or cylinders, metered in proportion to airflow and engine demand. *Flow divider* — the component that distributes metered fuel evenly among the cylinders' discharge nozzles in a continuous-flow injection system. *Discharge nozzle* — the calibrated outlet at each cylinder through which metered fuel is sprayed into the intake port airstream. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/float-chamber-fig2-9-faap1-4-3.jpg" alt="Float chamber discharge nozzle and float" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +55,7 @@ Finally, **Discharge nozzle**: the calibrated outlet at each cylinder through wh
 <img src="/figures/originals/flow-divider-fig2-36-faap1-4-3.jpg" alt="Flow divider" width="720" loading="lazy" decoding="async">
 
 *Figure — Flow divider — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-36 (U.S. Government work, public domain).*
-src="/figures/originals/air-fuel-fig10-46-faap1-4-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-fuel-fig10-46-faap1-4-3.jpg" alt="Air-fuel curve for a water-injection engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air-fuel curve for a water-injection engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (U.S. Government work, public domain).*
 

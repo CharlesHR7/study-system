@@ -60,12 +60,11 @@ The pattern to carry away is that springs rarely provide the main force of a sys
 
 **Key terms:** *Valve spring* — the spring that closes an engine valve and keeps the valve train in contact, cycling under the severest fatigue duty on the aircraft. *Feel spring* — a spring, often in a cartridge, that provides artificial control feel increasing with deflection. *Spring bungee* — a spring unit in a control run that transmits force up to a limit, then yields so the pilot can override it. *Downlock spring* — a spring that holds a landing-gear lock link in its locked, over-centre position. *Cowling latch* — a spring-loaded fastener that secures a cowling or access panel and shows visibly when not fully latched.
 
-<img 
 
 <img src="/figures/originals/valve-springs-fig1-26-easa-m6-12-3.jpg" alt="A typical set of valve springs used to dampen oscillations" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical set of valve springs used to dampen oscillations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-26 (U.S. Government work, public domain).*
-src="/figures/originals/valve-spring-fig1-22-easa-m6-12-3.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/valve-spring-fig1-22-easa-m6-12-3.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
 
 *Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
 

@@ -36,7 +36,6 @@ Finally, **APU igniter**: the ignition device that lights the APU combustor duri
 **On the ramp:** service the APU like an engine, not an accessory: its oil level, its filter and its fuel nozzle decide whether the aircraft is self-sufficient or waiting for a ground cart.
 **Key terms:** *APU fuel pump* — the pump that delivers aircraft fuel at the pressure the APU fuel control requires for starting and running. *APU oil system* — the self-contained lubrication system of the APU, with its own reservoir, pump, filter and cooling arrangement. *APU igniter* — the ignition device that lights the APU combustor during its automatic starting sequence. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/fuel-pump-fig2-40-faap1-11-3.jpg" alt="Fuel pump" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +55,7 @@ Finally, **APU igniter**: the ignition device that lights the APU combustor duri
 <img src="/figures/originals/vane-pump-fig14-54-faap1-11-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
-src="/figures/originals/pulsating-electric-fig14-52-faap1-11-3.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pulsating-electric-fig14-52-faap1-11-3.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
 

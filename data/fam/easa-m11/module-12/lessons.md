@@ -30,7 +30,6 @@ Sub-module 11.11(b) starts the system working. **Pressure generation** comes fro
 
 **Key terms:** *Variable-displacement pump* — A pump that varies its output to match demand while holding system pressure constant. *Power transfer unit (PTU)* — A motor-pump pair transferring power between hydraulic systems without transferring fluid. *Priority valve* — A valve that restricts supply to non-essential services to preserve pressure for essential ones. *Relief valve* — A valve limiting system pressure by returning fluid to the reservoir at a set pressure. *Compensator* — The pump control that adjusts displacement to hold the set outlet pressure.
 
-<img 
 
 <img src="/figures/originals/pressure-relief-fig6-38-easa-m11-12-2.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
 
@@ -50,7 +49,7 @@ Sub-module 11.11(b) starts the system working. **Pressure generation** comes fro
 <img src="/figures/originals/parallel-power-fig9-105-easa-m11-12-2.jpg" alt="Parallel power distribution system" width="720" loading="lazy" decoding="async">
 
 *Figure — Parallel power distribution system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-105 (U.S. Government work, public domain).*
-src="/figures/originals/power-distribution-fig9-101-easa-m11-12-2.jpg" alt="Diagram of the power distribution system for a twin-engine turboprop aircraft" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/power-distribution-fig9-101-easa-m11-12-2.jpg" alt="Diagram of the power distribution system for a twin-engine turboprop aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Diagram of the power distribution system for a twin-engine turboprop aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-101 (U.S. Government work, public domain).*
 
@@ -69,7 +68,6 @@ The lesson's closing rule unites the two halves: emergency systems are maintaine
 
 **Key terms:** *Air-driven pump* — A hydraulic pump powered by bleed air, independent of engine-driven and electric pumps. *Ram air turbine (hydraulic)* — The emergency turbine driving a hydraulic pump to keep primary flight controls powered. *Filter clogging indicator* — A device showing that a filter element is bypassing due to contamination. *Fluid cleanliness* — The control of particulate contamination in hydraulic fluid and components, essential at fine clearances. *Stored energy (hydraulic)* — The pressure remaining in a system or accumulator after shutdown, a hazard during maintenance.
 
-<img 
 
 <img src="/figures/originals/pressure-created-fig5-43-easa-m11-12-3.jpg" alt="Pressure created in a hydraulic system" width="720" loading="lazy" decoding="async">
 
@@ -84,7 +82,7 @@ The lesson's closing rule unites the two halves: emergency systems are maintaine
 <img src="/figures/originals/air-turbine-fig5-22-easa-m11-12-3.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
 
 *Figure — Air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-22 (U.S. Government work, public domain).*
-src="/figures/originals/air-turbine-fig5-21-easa-m11-12-3.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-turbine-fig5-21-easa-m11-12-3.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
 
 *Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
 

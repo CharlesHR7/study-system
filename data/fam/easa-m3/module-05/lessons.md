@@ -30,7 +30,6 @@ In service the cell's enemies are this lesson's chemistry neglected: left discha
 
 **Key terms:** *Lead-acid cell* — A secondary cell with lead peroxide and spongy lead plates in sulphuric acid, giving about 2 volts. *Specific gravity* — The density of a liquid compared with water; for battery acid it indicates the state of charge. *Sulphation* — The hardening of lead sulphate on plates left discharged, permanently reducing capacity. *Gassing* — The electrolysis of water in a charging cell, releasing hydrogen and oxygen when charge continues beyond full charge. *Separator* — The insulating, porous sheet between adjacent plates that prevents contact while allowing ion flow.
 
-<img 
 
 <img src="/figures/originals/lead-acid-fig9-32-easa-m3-5-2.jpg" alt="Lead-acid battery installation" width="720" loading="lazy" decoding="async">
 
@@ -50,7 +49,7 @@ In service the cell's enemies are this lesson's chemistry neglected: left discha
 <img src="/figures/originals/hydrometer-battery-fig5-2-easa-m3-5-2.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
-src="/figures/originals/lead-acid-fig12-191-easa-m3-5-2.jpg" alt="Lead-acid cell construction" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/lead-acid-fig12-191-easa-m3-5-2.jpg" alt="Lead-acid cell construction" width="720" loading="lazy" decoding="async">
 
 *Figure — Lead-acid cell construction — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-191 (U.S. Government work, public domain).*
 
@@ -69,12 +68,11 @@ The **other alkaline cells** of the syllabus extend the family: nickel-metal-hyd
 
 **Key terms:** *Nickel-cadmium cell* — A secondary alkaline cell of nickel and cadmium electrodes in potassium hydroxide, giving about 1.2 volts. *Potassium hydroxide* — The alkaline electrolyte of NiCd cells; a carrier whose strength does not change with discharge. *Memory effect* — A NiCd capacity loss after repeated shallow discharges, cured by controlled deep cycling. *Thermal runaway* — The self-accelerating overheating of a cell on charge, in which rising temperature raises current and temperature together. *Alkaline cell* — Any cell with an alkaline electrolyte, including NiCd and nickel-metal-hydride types.
 
-<img 
 
 <img src="/figures/originals/nickel-cadmium-fig12-198-easa-m3-5-3.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
 
 *Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
-src="/figures/originals/thermal-runaway-fig9-35-easa-m3-5-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m3-5-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
 
 *Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
 

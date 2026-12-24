@@ -14,7 +14,6 @@ The mechanic's interests are the tap's consequences: bleed air is an engine perf
 
 **Key terms:** *Bleed air* — Hot compressed air tapped from an engine compressor for heating, air conditioning and other air services. *Ground cart* — Ground equipment supplying conditioned or pneumatic air to the aircraft on the ground for servicing and testing. *Air supply* — The sources and ducting that furnish air for the helicopter's heating, cooling and ventilation. *Bleed valve* — The valve regulating extraction of bleed air from the engine and its delivery to the air system. *Ram air* — Air taken from the airstream in flight for ventilation or cooling.
 
-<img 
 
 <img src="/figures/originals/air-bleed-fig2-13-easa-m12-6-1.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
 
@@ -29,7 +28,7 @@ The mechanic's interests are the tap's consequences: bleed air is an engine perf
 <img src="/figures/originals/regulating-and-fig5-23-easa-m12-6-1.jpg" alt="Regulating and shutoff bleed valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Regulating and shutoff bleed valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-23 (U.S. Government work, public domain).*
-src="/figures/originals/air-turbine-fig5-20-easa-m12-6-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-turbine-fig5-20-easa-m12-6-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
 
@@ -46,7 +45,6 @@ The maintenance of vapour-cycle systems is a licensed-craft subject in miniature
 
 **Key terms:** *Vapour-cycle system* — A refrigerant air-conditioning system: compressor, condenser, expansion device and evaporator circulating refrigerant to remove cabin heat. *Air-cycle machine* — Air-conditioning equipment that cools bleed air by expansion through a turbine. *Condenser* — The heat exchanger rejecting the refrigerant's heat to the outside air. *Evaporator* — The heat exchanger in which refrigerant absorbs heat from the cabin air. *Receiver-drier* — The refrigerant reservoir/filter-drier protecting the vapour-cycle system from moisture and debris.
 
-<img 
 
 <img src="/figures/originals/air-cycle-fig16-69-easa-m12-6-2.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +54,7 @@ The maintenance of vapour-cycle systems is a licensed-craft subject in miniature
 <img src="/figures/originals/air-cycle-fig16-63-easa-m12-6-2.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
 
 *Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain).*
-src="/figures/originals/air-cycle-fig16-67-easa-m12-6-2.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-cycle-fig16-67-easa-m12-6-2.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
 
 *Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
 

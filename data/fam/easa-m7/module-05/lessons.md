@@ -18,7 +18,6 @@ Finally, the drawing must flatten a three-dimensional object onto a sheet, and i
 
 **Key terms:** *Detail drawing* — a drawing describing a single part completely enough for manufacture or inspection. *Assembly drawing* — a drawing showing how parts fit together and their relationship in the assembly. *Tolerance* — the permitted variation from a stated dimension within which a part remains acceptable. *First-angle projection* — the projection convention placing each view on the side opposite the viewing direction; the European convention. *Section* — a view showing the object cut on a stated plane, exposing internal features, with cut material hatched.
 
-<img 
 
 <img src="/figures/originals/pictorial-drawing-fig4-15-easa-m7-5-1.jpg" alt="Pictorial drawing" width="720" loading="lazy" decoding="async">
 
@@ -33,7 +32,7 @@ Finally, the drawing must flatten a three-dimensional object onto a sheet, and i
 <img src="/figures/originals/installation-drawing-fig4-5-easa-m7-5-1.jpg" alt="Installation drawing" width="720" loading="lazy" decoding="async">
 
 *Figure — Installation drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-5 (U.S. Government work, public domain).*
-src="/figures/originals/detail-drawing-fig4-3-easa-m7-5-1.jpg" alt="Detail drawing" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/detail-drawing-fig4-3-easa-m7-5-1.jpg" alt="Detail drawing" width="720" loading="lazy" decoding="async">
 
 *Figure — Detail drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-3 (U.S. Government work, public domain).*
 

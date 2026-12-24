@@ -10,7 +10,6 @@ Por fim, **Unidade de controlo do gerador (GCU)**: a unidade que regula a tensã
 **On the ramp:** Siga um fio do gerador à carga e atravessou a arquitetura inteira: geração, barramento, proteção, carga — sempre nesta ordem.
 **Key terms:** *Barramento (bus)* — o ponto de distribuição elétrica do qual partem os circuitos, alimentado pelas fontes conforme a configuração do sistema. *Bateria e geradores* — a bateria fornece energia de arranque e de emergência; os geradores ou alternadores alimentam o sistema em operação normal. *Unidade de controlo do gerador (GCU)* — a unidade que regula a tensão do gerador e o protege e liga ao barramento conforme as condições do sistema. *Elétrica da célula na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/simple-generator-fig9-10-anccel1-10-1.jpg" alt="Gerador elementar" width="720" loading="lazy" decoding="async">
 
@@ -20,7 +19,7 @@ Por fim, **Unidade de controlo do gerador (GCU)**: a unidade que regula a tensã
 <img src="/figures/originals/split-bus-fig9-104-anccel1-10-1.jpg" alt="Esquemático split-bus" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquemático split-bus — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-104 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/parallel-power-fig9-105-anccel1-10-1.jpg" alt="Sistema de distribuição em paralelo (geradores ligados ao mesmo barramento via BPCU)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/parallel-power-fig9-105-anccel1-10-1.jpg" alt="Sistema de distribuição em paralelo (geradores ligados ao mesmo barramento via BPCU)" width="720" loading="lazy" decoding="async">
 
 *Figure — Sistema de distribuição em paralelo (geradores ligados ao mesmo barramento via BPCU) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-105 (obra do Governo dos EUA, domínio público).*
 

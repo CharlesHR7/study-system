@@ -46,12 +46,11 @@ Fluid quality is the quiet half of fuelling discipline. The grade is verified ag
 
 **Key terms:** *Bonding* — electrically connecting the aircraft and the fuelling vehicle so both are at the same potential, preventing a static discharge spark during fuelling. *Overwing fuelling* — fuelling through the tank filler opening with a hand-held nozzle, requiring particular care with bonding and splashing. *Holdover time* — the estimated time an anti-icing fluid will protect the aircraft, counted from the start of the final application. *De-icing* — removing frost, ice and snow already adhering to the aircraft's surfaces. *Anti-icing* — applying fluid to a clean aircraft to protect it against contamination for a limited time.
 
-<img 
 
 <img src="/figures/originals/no-direct-fig15-39-easa-m7-18-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-easa-m7-18-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m7-18-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 

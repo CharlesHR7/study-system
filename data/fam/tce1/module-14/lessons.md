@@ -11,7 +11,6 @@ Finally, **Water separator**: the unit that removes moisture from air-cycle air 
 **On the ramp:** pressurization faults are valve-and-sensor faults before they are structure faults — read the mode logic first: what is selected, what is the outflow valve doing, and which mode should the system be in at this altitude?
 **Key terms:** *Isobaric mode* — the pressurization control mode that holds the cabin at a single selected cabin altitude while the aircraft's altitude changes, until the maximum differential pressure approaches. *Air cycle machine* — the refrigeration unit of an air-cycle system in which bleed air, cooled in two heat exchangers, gives up its greatest temperature drop expanding through the expansion turbine. *Water separator* — the unit that removes moisture from air-cycle air by forcing it through a fiberglass sock, where the water condenses and coalesces, collects and drains away. *Standard Practices VIII in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/air-cycle-fig16-69-tce1-14-1.jpg" alt="The air cycle air conditioning system of a DC-10 transport category aircraft uses only one heat exchanger per ACM" width="720" loading="lazy" decoding="async">
 
@@ -21,7 +20,7 @@ Finally, **Water separator**: the unit that removes moisture from air-cycle air 
 <img src="/figures/originals/air-cycle-fig16-63-tce1-14-1.jpg" alt="The air cycle air conditioning system on a Boeing 737" width="720" loading="lazy" decoding="async">
 
 *Figure — The air cycle air conditioning system on a Boeing 737 — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-63 (U.S. Government work, public domain).*
-src="/figures/originals/air-cycle-fig16-67-tce1-14-1.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-cycle-fig16-67-tce1-14-1.jpg" alt="A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings" width="720" loading="lazy" decoding="async">
 
 *Figure — A cutaway diagram of an air cycle machine. The main housing supports the single shaft to which the compressor and turbine are attached. Oil lubricates and cools the shaft bearings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (U.S. Government work, public domain).*
 

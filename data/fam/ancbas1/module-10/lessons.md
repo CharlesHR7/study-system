@@ -10,7 +10,6 @@ Por fim, **Lei de Ohm**: a relação entre tensão, corrente e resistência num 
 **On the ramp:** Tensão empurra, resistência segura, corrente passa: a lei de Ohm é a conta que explica o circuito inteiro.
 **Key terms:** *Tensão elétrica* — a diferença de potencial que impulsiona a corrente através de um circuito, medida em volts. *Corrente elétrica* — o fluxo de cargas elétricas por um condutor, medido em ampères. *Lei de Ohm* — a relação entre tensão, corrente e resistência num circuito: a tensão é o produto da corrente pela resistência. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/basic-parallel-fig12-96-ancbas1-10-1.jpg" alt="Fonte E_S com dois ramos em paralelo (R1 e R2) entre os nós A e B, setas de corrente a dividir-se e a recombinar-se" width="720" loading="lazy" decoding="async">
 
@@ -30,7 +29,7 @@ Por fim, **Lei de Ohm**: a relação entre tensão, corrente e resistência num 
 <img src="/figures/originals/radio-waves-fig11-76-ancbas1-10-1.jpg" alt="Painel de seis passos" width="720" loading="lazy" decoding="async">
 
 *Figure — Painel de seis passos — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-76 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/reverse-current-fig9-62-ancbas1-10-1.jpg" alt="Relé de corrente inversa em esquema" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/reverse-current-fig9-62-ancbas1-10-1.jpg" alt="Relé de corrente inversa em esquema" width="720" loading="lazy" decoding="async">
 
 *Figure — Relé de corrente inversa em esquema — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-62 (obra do Governo dos EUA, domínio público).*
 
@@ -44,7 +43,6 @@ Por fim, **Multímetro**: o instrumento que mede tensão, corrente e resistênci
 **On the ramp:** Em série, uma lâmpada apaga todas; em paralelo, cada ramo vive a sua vida: saber onde você está muda o diagnóstico.
 **Key terms:** *Circuito em série* — o circuito em que os componentes são percorridos pela mesma corrente, um após o outro. *Circuito em paralelo* — o circuito em que os componentes estão ligados entre os mesmos dois pontos, sob a mesma tensão. *Multímetro* — o instrumento que mede tensão, corrente e resistência, ferramenta básica da pesquisa de panes elétricas. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/battery-charging-fig12-196-ancbas1-10-2.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
 
@@ -59,7 +57,7 @@ Por fim, **Multímetro**: o instrumento que mede tensão, corrente e resistênci
 <img src="/figures/originals/current-voltage-fig12-170-ancbas1-10-2.jpg" alt="Símbolos dos medidores (A / V / Ω) e o uso simplificado de cada um" width="720" loading="lazy" decoding="async">
 
 *Figure — Símbolos dos medidores (A / V / Ω) e o uso simplificado de cada um — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-170 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/starter-generator-fig9-55-ancbas1-10-2.jpg" alt="Esquema do gerador-arranque" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/starter-generator-fig9-55-ancbas1-10-2.jpg" alt="Esquema do gerador-arranque" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do gerador-arranque — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-55 (obra do Governo dos EUA, domínio público).*
 

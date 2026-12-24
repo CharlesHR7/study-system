@@ -35,7 +35,6 @@ A **slat** is a small aerofoil at the leading edge that moves forward and down, 
 
 **Key terms:** *Slat* — A movable leading-edge aerofoil that opens a slot and delays stall to a higher angle of attack. *Slot* — The gap between a slat and the wing (or within a slotted flap) that ducts energised air over the upper surface. *Fowler flap* — A trailing-edge flap that moves aft as well as down, increasing wing area and opening slots — the greatest lift increase of the common flap types. *Lift augmentation* — The use of leading- and trailing-edge devices to increase the wing's maximum lift at low speed. *Boundary layer* — The thin layer of air next to a surface, slowed by friction, whose separation causes the stall.
 
-<img 
 
 <img src="/figures/originals/wing-flap-fig2-14-easa-m11-1-2.jpg" alt="Types of wing flaps" width="720" loading="lazy" decoding="async">
 
@@ -50,7 +49,7 @@ A **slat** is a small aerofoil at the leading edge that moves forward and down, 
 <img src="/figures/originals/leading-edge-fig1-65-easa-m11-1-2.jpg" alt="Leading edge flaps" width="720" loading="lazy" decoding="async">
 
 *Figure — Leading edge flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-65 (U.S. Government work, public domain).*
-src="/figures/originals/small-aircraft-fig6-54-easa-m11-1-2.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/small-aircraft-fig6-54-easa-m11-1-2.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
 
 *Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
 

@@ -11,7 +11,6 @@ Finally, **Extinguishing system**: the stored agent and distribution that discha
 **On the ramp:** the fuel sample drained at dawn is a system speaking: water, sediment and wrong fuel all introduce themselves there first.
 **Key terms:** *Fuel venting and sumps* — the vent system that keeps tank pressure safe, and the low points where contamination is drained and checked. *Fire detection* — the sensing loops and detectors that warn of fire or overheat in the zones they guard. *Extinguishing system* — the stored agent and distribution that discharge into a fire zone on crew command. *Airframe V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/cargo-extinguishing-fig17-21-tcm1-11-1.jpg" alt="Cargo and baggage compartment extinguishing system" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ Finally, **Extinguishing system**: the stored agent and distribution that discha
 <img src="/figures/originals/optical-fire-fig9-3-tcm1-11-1.jpg" alt="Optical fire detection system circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Optical fire detection system circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-3 (U.S. Government work, public domain).*
-src="/figures/originals/lavatory-extinguishing-fig17-24-tcm1-11-1.jpg" alt="Lavatory fire extinguishing bottle" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/lavatory-extinguishing-fig17-24-tcm1-11-1.jpg" alt="Lavatory fire extinguishing bottle" width="720" loading="lazy" decoding="async">
 
 *Figure — Lavatory fire extinguishing bottle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 17-24 (U.S. Government work, public domain).*
 
@@ -60,12 +59,11 @@ Finally, **Battery servicing**: the electrolyte, charge, capacity and safety dis
 **On the ramp:** the schematic is the map and the symptom is the address: troubleshooting is walking from one to the other without shortcuts through the parts store.
 **Key terms:** *Troubleshooting method* — the disciplined isolation of a fault by evidence: schematic, symptom, division of the system and proof at each step. *Wiring installation* — the routing, support, protection and identification of conductors as installed in the airframe. *Battery servicing* — the electrolyte, charge, capacity and safety discipline of the aircraft battery as a maintained component. *Airframe V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/troubleshooting-flowchart-fig4-22-tcm1-11-2.jpg" alt="Troubleshooting flowchart" width="720" loading="lazy" decoding="async">
 
 *Figure — Troubleshooting flowchart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-22 (U.S. Government work, public domain).*
-src="/figures/originals/battery-troubleshooting-fig9-39-tcm1-11-2.jpg" alt="Battery troubleshooting guide" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/battery-troubleshooting-fig9-39-tcm1-11-2.jpg" alt="Battery troubleshooting guide" width="720" loading="lazy" decoding="async">
 
 *Figure — Battery troubleshooting guide — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-39 (U.S. Government work, public domain).*
 

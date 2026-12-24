@@ -14,12 +14,11 @@ Operation is measurement: capacity is a tested quantity, not a hope — the work
 
 **Key terms:** *Nickel-cadmium battery* — The classic aircraft battery chemistry: high power, requiring capacity checks, cell balancing and thermal-runaway awareness. *Thermal runaway* — The self-accelerating overheating of a battery (classically NiCd) under charge abuse, destroying the battery and endangering the bay. *Capacity check* — The workshop test discharging a battery against a defined load to verify the charge it actually holds. *Battery bus* — The bus fed directly by the battery, alive whenever the battery is connected, carrying the always-on essential loads. *Emergency endurance* — The rated time the battery (and standby generation) can carry the essential loads after total generation failure.
 
-<img 
 
 <img src="/figures/originals/nickel-cadmium-fig12-198-easa-m13-6-1.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
 
 *Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
-src="/figures/originals/thermal-runaway-fig9-35-easa-m13-6-1.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m13-6-1.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
 
 *Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
 
@@ -36,7 +35,6 @@ Generation follows the engine. **DC generation** — generators and **starter-ge
 
 **Key terms:** *Integrated drive generator (IDG)* — The combined constant-speed drive and AC generator supplying constant-frequency 115 V/400 Hz power. *Starter-generator* — A DC machine that starts the engine/APU and then generates DC power. *Ram air turbine (RAT)* — The emergency generator (and pump) driven by a propeller deployed into the airflow after generation failure. *Generator control unit (GCU)* — The unit regulating a generator's voltage/frequency and controlling its connection, protection and load sharing. *Load shedding* — The automatic disconnection of lower-priority loads when generation capacity is insufficient.
 
-<img 
 
 <img src="/figures/originals/starter-generator-fig9-55-easa-m13-6-2.jpg" alt="Starter-generator" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +54,7 @@ Generation follows the engine. **DC generation** — generators and **starter-ge
 <img src="/figures/originals/typical-starter-fig5-16-easa-m13-6-2.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig9-78-easa-m13-6-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig9-78-easa-m13-6-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
 

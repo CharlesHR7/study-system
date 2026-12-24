@@ -36,7 +36,6 @@ Finally, **Patch repair**: the fabric repair that restores covering and finish o
 **On the ramp:** fabric fails by ageing as much as by damage: test the strength you cannot see before you trust the surface you can.
 **Key terms:** *Fabric inspection* — the assessment of covering strength and finish condition by the methods the system specifies. *Finishing schedule* — the sequence and materials of coatings a fabric system requires, in order. *Patch repair* — the fabric repair that restores covering and finish over damage within the limits the data allows. *Airframe III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/stringer-repair-fig4-184-tcm1-9-3.jpg" alt="Stringer repair by patching" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +55,7 @@ Finally, **Patch repair**: the fabric repair that restores covering and finish o
 <img src="/figures/originals/patch-repair-fig3-36-tcm1-9-3.jpg" alt="A patch over this small hole on a polyurethane top coat is repaired in accordance with the repair instructions in the STC under which the aircraft was re-covered…" width="720" loading="lazy" decoding="async">
 
 *Figure — A patch over this small hole on a polyurethane top coat is repaired in accordance with the repair instructions in the STC under which the aircraft was re-covered… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-36 (U.S. Government work, public domain).*
-src="/figures/originals/inspection-ring-fig3-31-tcm1-9-3.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/inspection-ring-fig3-31-tcm1-9-3.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
 
 *Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
 

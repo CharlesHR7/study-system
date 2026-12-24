@@ -36,7 +36,6 @@ For the maintaining technician, the construction method decides the inspection: 
 
 **Key terms:** *Spar* — the principal spanwise beam of a wing, carrying bending loads in its flanges and shear in its web. *Rib* — a light built-up member giving the wing its aerofoil shape and transferring air loads to the spars. *Plywood* — sheet material of thin wood veneers glued with grains crossed, giving strength in both directions. *Monocoque* — a structure in which the outer skin carries a major share of the loads. *Scarf joint* — a glued joint in which the members are tapered and overlapped so the joint approaches the strength of the solid wood.
 
-<img 
 
 <img src="/figures/originals/wood-wing-fig1-31-easa-m6-4-2.jpg" alt="Examples of wing ribs constructed of wood" width="720" loading="lazy" decoding="async">
 
@@ -56,7 +55,7 @@ For the maintaining technician, the construction method decides the inspection: 
 <img src="/figures/originals/making-scarf-fig6-25-easa-m6-4-2.jpg" alt="Making a scarf joint" width="720" loading="lazy" decoding="async">
 
 *Figure — Making a scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-25 (U.S. Government work, public domain).*
-src="/figures/originals/beveled-scarf-fig6-24-easa-m6-4-2.jpg" alt="Beveled scarf joint" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/beveled-scarf-fig6-24-easa-m6-4-2.jpg" alt="Beveled scarf joint" width="720" loading="lazy" decoding="async">
 
 *Figure — Beveled scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-24 (U.S. Government work, public domain).*
 

@@ -11,7 +11,6 @@ Finally, **Kirchhoff's laws**: the rules that the currents at a junction sum to 
 **On the ramp:** learn the laws until they are reflexes: troubleshooting is Ohm's law asked in the right order.
 **Key terms:** *Voltage* — the electrical pressure — the potential difference — that drives current through a circuit. *Ohm's law* — the relation V = I × R among voltage, current and resistance in a circuit. *Kirchhoff's laws* — the rules that the currents at a junction sum to zero and the voltages around a loop sum to zero — the bookkeeping of every circuit. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/phase-of-fig12-124-faag1-10-1.jpg" alt="Phase of current and voltage" width="720" loading="lazy" decoding="async">
 
@@ -21,7 +20,7 @@ Finally, **Kirchhoff's laws**: the rules that the currents at a junction sum to 
 <img src="/figures/originals/current-voltage-fig12-170-faag1-10-1.jpg" alt="Current, voltage, and resistance measurement" width="720" loading="lazy" decoding="async">
 
 *Figure — Current, voltage, and resistance measurement — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-170 (U.S. Government work, public domain).*
-src="/figures/originals/ohms-law-fig12-40-faag1-10-1.jpg" alt="Ohm's law chart" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ohms-law-fig12-40-faag1-10-1.jpg" alt="Ohm's law chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Ohm's law chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-40 (U.S. Government work, public domain).*
 

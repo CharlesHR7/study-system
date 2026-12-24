@@ -43,7 +43,6 @@ Errors here have a signature: the part is the right shape and the wrong size, co
 
 **Key terms:** *Bend allowance* — the length of material consumed by a bend, measured along the neutral axis through the bend. *Neutral axis* — the layer within a bend that neither stretches nor compresses, whose length is unchanged by bending. *Setback* — the distance from the tangent point of a bend to the mould point where the extended flat faces would meet. *Inside bend radius* — the radius of the inner face of a bend, one of the factors deciding bend allowance. *Mould point* — the point where the extended planes of two flat faces of a bent part would intersect.
 
-<img 
 
 <img src="/figures/originals/neutral-axis-fig4-126-easa-m7-14-2.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
 
@@ -63,7 +62,7 @@ Errors here have a signature: the part is the right shape and the wrong size, co
 <img src="/figures/originals/bend-allowance-fig4-127-easa-m7-14-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
-src="/figures/originals/bend-allowance-fig4-120-easa-m7-14-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bend-allowance-fig4-120-easa-m7-14-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
 

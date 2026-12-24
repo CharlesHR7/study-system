@@ -22,7 +22,6 @@ Together the four models form one argument: errors are produced by systems of pe
 
 **Key terms:** *PEAR model* — a human factors model organizing a task into People, Environment, Actions and Resources. *SHEL model* — a model of the fit between the human (Liveware) at the centre and Software, Hardware, Environment and other Liveware around. *Swiss cheese model* — Reason's model in which an event occurs when holes in successive defensive layers align. *MEDA* — the Maintenance Error Decision Aid, an investigation process that identifies contributing factors to a maintenance error rather than assigning blame.
 
-<img 
 
 <img src="/figures/originals/pear-actions-fig14-14-str1-7-1.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
 
@@ -32,7 +31,7 @@ Together the four models form one argument: errors are produced by systems of pe
 <img src="/figures/originals/pear-resources-fig14-15-str1-7-1.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
 
 *Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
-src="/figures/originals/shel-model-fig14-16-str1-7-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/shel-model-fig14-16-str1-7-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
 
 *Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
 

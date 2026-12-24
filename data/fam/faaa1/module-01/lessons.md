@@ -26,7 +26,6 @@ Finally, **Minimum bend radius**: the smallest inside radius to which a sheet ma
 **On the ramp:** measure a bend twice on the flat pattern before you touch the brake: the metal you save is the part you do not scrap.
 **Key terms:** *Bend allowance* — the amount of material consumed in a bend, calculated from the thickness, the bend radius and the angle of bend. *Setback* — the distance from the bend tangent line to the mold point, used to position the bend in the flat layout. *Minimum bend radius* — the smallest inside radius to which a sheet may be bent without cracking, taken from the approved data for the alloy and thickness. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/bend-allowance-fig4-129-faaa1-1-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
 
@@ -41,7 +40,7 @@ Finally, **Minimum bend radius**: the smallest inside radius to which a sheet ma
 <img src="/figures/originals/bend-allowance-fig4-127-faaa1-1-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
-src="/figures/originals/bend-allowance-fig4-120-faaa1-1-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bend-allowance-fig4-120-faaa1-1-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
 

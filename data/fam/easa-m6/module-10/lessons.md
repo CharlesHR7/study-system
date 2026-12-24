@@ -50,7 +50,6 @@ Not all rivets live by this clock. The softer rivet alloys — the ones used for
 
 **Key terms:** *Precipitation hardening (age hardening)* — the progressive hardening of a quenched alloy as fine particles precipitate within it over time. *Solution heat treatment* — heating an alloy to a specified temperature and quenching it, placing it in the soft condition from which age hardening proceeds. *Working window* — the limited period after quenching during which an age-hardening rivet remains soft enough to drive. *Refrigerated storage* — holding quenched rivets at low temperature to retard age hardening and extend their drivable life. *Re-solution treatment* — repeating the solution heat treatment and quench on rivets that have aged, restoring the drivable condition under the governing specification.
 
-<img 
 
 <img src="/figures/originals/heat-treatment-fig7-8-easa-m6-10-3.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
 
@@ -60,7 +59,7 @@ Not all rivets live by this clock. The softer rivet alloys — the ones used for
 <img src="/figures/originals/soaking-times-fig7-7-easa-m6-10-3.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
-src="/figures/originals/heat-treatment-fig7-6-easa-m6-10-3.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/heat-treatment-fig7-6-easa-m6-10-3.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
 
 *Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
 

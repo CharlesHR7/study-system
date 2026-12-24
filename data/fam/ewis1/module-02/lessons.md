@@ -55,7 +55,6 @@
 
 **Key terms:** *Corrosion* — chemical or electrochemical attack on metal, degrading conductivity and strength. *Dissimilar-metal (galvanic) corrosion* — accelerated attack where different metals meet in the presence of moisture. *Bonding* — the deliberate electrical connection of parts to keep them at the same potential. *Pitting* — localised corrosion producing small deep holes in a metal surface.
 
-<img 
 
 <img src="/figures/originals/pitting-corrosion-fig6-5-ewis1-2-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
 
@@ -75,7 +74,7 @@
 <img src="/figures/originals/galvanic-corrosion-fig6-11-ewis1-2-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-src="/figures/originals/galvanic-corrosion-fig8-18-ewis1-2-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/galvanic-corrosion-fig8-18-ewis1-2-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
 

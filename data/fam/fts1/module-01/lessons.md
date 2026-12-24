@@ -18,12 +18,11 @@
 
 **Key terms:** *Fire triangle* — the three elements required for combustion: fuel, oxygen and ignition energy. *Minimum ignition energy* — the smallest energy input capable of igniting a given flammable mixture. *Combustion* — a self-sustaining chemical reaction of fuel with oxygen, releasing heat. *Oxygen concentration* — the proportion of oxygen in the ullage gas, central to inerting.
 
-<img 
 
 <img src="/figures/originals/three-elements-fig1-3-fts1-1-1.jpg" alt="Three elements of fire" width="720" loading="lazy" decoding="async">
 
 *Figure — Three elements of fire — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-3 (U.S. Government work, public domain).*
-src="/figures/originals/oxygen-concentration-fig8-12-fts1-1-1.jpg" alt="Oxygen concentration cell" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/oxygen-concentration-fig8-12-fts1-1-1.jpg" alt="Oxygen concentration cell" width="720" loading="lazy" decoding="async">
 
 *Figure — Oxygen concentration cell — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-12 (U.S. Government work, public domain).*
 

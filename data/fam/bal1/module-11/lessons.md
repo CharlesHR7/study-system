@@ -42,7 +42,6 @@ The **symptoms** of hypoxia are treacherous because the first of them feel good.
 
 **Key terms:** *Spatial disorientation* — loss of orientation as to the aircraft's position, attitude or movement in space, arising when the eyes, kinesthetic sense and vestibular system feed the brain conflicting information. *Stressor* — any element that causes stress: physical, physiological or psychological. *Skill fatigue* — a form of acute fatigue marked by timing disruption and narrowing of the perceptual field. *Chronic fatigue* — long-term fatigue, usually psychologically rooted, not relieved by rest or diet and requiring medical treatment. *The bends* — the painful, potentially incapacitating condition caused by nitrogen bubbles forming in body tissues when pressure falls too fast after scuba diving.
 
-<img 
 
 <img src="/figures/originals/bearing-stress-fig4-2-bal1-11-2.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
 
@@ -57,7 +56,7 @@ The **symptoms** of hypoxia are treacherous because the first of them feel good.
 <img src="/figures/originals/stress-corrosion-fig8-16-bal1-11-2.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
-src="/figures/originals/bend-allowance-fig4-129-bal1-11-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bend-allowance-fig4-129-bal1-11-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
 
 *Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
 

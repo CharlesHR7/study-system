@@ -36,7 +36,6 @@ Finally, **Fretting corrosion**: surface damage where two parts rub under load, 
 **On the ramp:** open the low places and the lap joints: corrosion keeps the aircraft's water map, and the inspector reads the same map.
 **Key terms:** *Corrosion* — the electrochemical deterioration of a metal by reaction with its environment. *Exfoliation* — an advanced form of intergranular corrosion that lifts the surface layers of the metal like the leaves of a book. *Fretting corrosion* — surface damage where two parts rub under load, producing fine dark debris — smoking rivets are its classic signature on structure. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/exfoliation-corrosion-fig6-10-faaa1-4-3.jpg" alt="Exfoliation corrosion" width="720" loading="lazy" decoding="async">
 
@@ -46,7 +45,7 @@ Finally, **Fretting corrosion**: surface damage where two parts rub under load, 
 <img src="/figures/originals/exfoliation-corrosion-fig8-15-faaa1-4-3.jpg" alt="Exfoliation corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Exfoliation corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-15 (U.S. Government work, public domain).*
-src="/figures/originals/fretting-corrosion-fig8-17-faaa1-4-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/fretting-corrosion-fig8-17-faaa1-4-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
 

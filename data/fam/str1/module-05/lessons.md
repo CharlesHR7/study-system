@@ -34,7 +34,6 @@ The designation system writes this history after the alloy number. For aluminium
 
 **Key terms:** *Temper* — the condition of an alloy produced by heat treatment and cold work, designated by the suffix to the alloy number, such as -T4 or -T6. *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve uniformly, followed by quenching to trap them in solution. *Precipitation (age) hardening* — the strengthening that follows solution treatment as fine particles precipitate, naturally or by controlled heating. *Hardness test* — a standardized indentation test (Rockwell, Brinell) whose reading verifies temper and detects softening.
 
-<img 
 
 <img src="/figures/originals/brinell-hardness-fig7-9-str1-5-2.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
 
@@ -54,7 +53,7 @@ The designation system writes this history after the alloy number. For aluminium
 <img src="/figures/originals/soaking-times-fig7-7-str1-5-2.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
-src="/figures/originals/heat-treatment-fig7-6-str1-5-2.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/heat-treatment-fig7-6-str1-5-2.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
 
 *Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
 
@@ -75,7 +74,6 @@ Where it hides follows from the mechanism: anywhere water collects and stays, an
 
 **Key terms:** *Galvanic corrosion* — accelerated attack on the more anodic of two dissimilar metals in contact, in the presence of an electrolyte. *Pitting* — localized corrosion forming small, deep cavities, dangerous beyond its surface appearance. *Exfoliation* — intergranular corrosion that lifts metal in layers, splitting thick sections apart. *Stress corrosion cracking* — cracking produced by sustained tensile stress combined with a corrosive environment in a susceptible alloy and temper.
 
-<img 
 
 <img src="/figures/originals/galvanic-corrosion-fig6-11-str1-5-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
@@ -95,7 +93,7 @@ Where it hides follows from the mechanism: anywhere water collects and stays, an
 <img src="/figures/originals/stress-corrosion-fig6-12-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-src="/figures/originals/stress-corrosion-fig8-16-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/stress-corrosion-fig8-16-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 

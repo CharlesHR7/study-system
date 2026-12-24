@@ -44,12 +44,11 @@ Chemical action also works uninvited. Any two dissimilar metals with an electrol
 
 **Key terms:** *Voltaic cell* — A device producing EMF by chemical action between two electrodes in an electrolyte. *Electrode* — A conductor by which current enters or leaves an electrolyte or device. *Primary cell* — A cell whose chemical action is not practically reversible; it is used once and discarded. *Secondary cell* — A rechargeable cell whose chemical action is reversed by charging. *Galvanic corrosion* — Corrosion driven by the voltaic cell formed between dissimilar metals in an electrolyte.
 
-<img 
 
 <img src="/figures/originals/galvanic-corrosion-fig6-11-easa-m3-4-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-src="/figures/originals/galvanic-corrosion-fig8-18-easa-m3-4-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/galvanic-corrosion-fig8-18-easa-m3-4-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
 

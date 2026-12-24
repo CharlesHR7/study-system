@@ -11,7 +11,6 @@ Finally, **Rain removal**: wipers and chemical repellent systems that keep the w
 **On the ramp:** ice protection is timed equipment: the boot cycled too early bridges, the anti-ice started too late chases — the system's logic is part of its maintenance.
 **Key terms:** *Anti-ice and de-ice* — anti-icing prevents ice forming on protected surfaces; de-icing removes ice after it has formed, as boots do by inflating. *Ice detection* — the sensing and indication that tell the crew ice is accreting, so protection is used in time. *Rain removal* — wipers and chemical repellent systems that keep the windshield usable in heavy rain. *Airframe IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/windshield-rain-fig15-43-tcm1-10-1.jpg" alt="Windshield rain and frost removal system" width="720" loading="lazy" decoding="async">
 
@@ -21,7 +20,7 @@ Finally, **Rain removal**: wipers and chemical repellent systems that keep the w
 <img src="/figures/originals/ice-and-fig15-3-tcm1-10-1.jpg" alt="Ice and rain protection systems" width="720" loading="lazy" decoding="async">
 
 *Figure — Ice and rain protection systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-3 (U.S. Government work, public domain).*
-src="/figures/originals/wing-anti-fig15-10-tcm1-10-1.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/wing-anti-fig15-10-tcm1-10-1.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
 
 *Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
 
@@ -50,7 +49,6 @@ Finally, **Emergency extension**: the alternate means — free-fall, blow-down o
 **On the ramp:** tyres and brakes keep the aircraft's appointment with the runway: pressures, wear and heat are read daily, not discovered at the threshold.
 **Key terms:** *Oleo strut* — the shock strut that absorbs landing energy by metering fluid through an orifice against a gas spring. *Anti-skid* — the system that senses impending wheel lock and modulates brake pressure to keep maximum effective braking. *Emergency extension* — the alternate means — free-fall, blow-down or manual — that puts the gear down when the normal system cannot. *Airframe IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img 
 
 <img src="/figures/originals/anti-skid-fig13-111-tcm1-10-3.jpg" alt="An anti-skid control valve uses a torque motor controlled flapper in the first stage of the valve to adjust pressure on a spool in the second stage of the valve to build or relieve pressure to the brake" width="720" loading="lazy" decoding="async">
 
@@ -60,7 +58,7 @@ Finally, **Emergency extension**: the alternate means — free-fall, blow-down o
 <img src="/figures/originals/anti-skid-fig13-108-tcm1-10-3.jpg" alt="The stator of an anti-skid wheel sensor is mounted in the axle, and the rotor is coupled to the wheel hub spider that rotates with the wheel" width="720" loading="lazy" decoding="async">
 
 *Figure — The stator of an anti-skid wheel sensor is mounted in the axle, and the rotor is coupled to the wheel hub spider that rotates with the wheel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-108 (U.S. Government work, public domain).*
-src="/figures/originals/anti-skid-fig13-107-tcm1-10-3.jpg" alt="A wheel sensor (left), a control unit (center), and a control valve (right) are components of an anti-skid system. A sensor is located on each wheel equipped with a brake assembly. An anti-skid control valve for each brake assembly is controlled from a single central control unit" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/anti-skid-fig13-107-tcm1-10-3.jpg" alt="A wheel sensor (left), a control unit (center), and a control valve (right) are components of an anti-skid system. A sensor is located on each wheel equipped with a brake assembly. An anti-skid control valve for each brake assembly is controlled from a single central control unit" width="720" loading="lazy" decoding="async">
 
 *Figure — A wheel sensor (left), a control unit (center), and a control valve (right) are components of an anti-skid system. A sensor is located on each wheel equipped with a brake assembly. An anti-skid control valve for each brake assembly is controlled from a single central control unit — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-107 (U.S. Government work, public domain).*
 

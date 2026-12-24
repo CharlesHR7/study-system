@@ -91,7 +91,6 @@ Finally, **Propeller synchronization**: the matching of the rpm of propellers on
 **On the ramp:** a propeller that will not feather on the check is not a paperwork item: on the day the engine quits, that function is the difference between a glide and a drag anchor.
 **Key terms:** *Feathering* — the turning of propeller blades to a high angle parallel to the airflow, minimizing drag and windmilling from a stopped engine. *Reverse pitch* — a blade angle beyond the low-pitch stop that produces thrust opposite to the normal direction, used to slow the aircraft after landing. *Propeller synchronization* — the matching of the rpm of propellers on a multi-engine aircraft to eliminate the beating noise and vibration of unsynchronized blades. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/feathering-installation-fig7-57-faap1-9-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
 
@@ -101,7 +100,7 @@ Finally, **Propeller synchronization**: the matching of the rpm of propellers on
 <img src="/figures/originals/constant-speed-fig7-24-faap1-9-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig7-25-faap1-9-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig7-25-faap1-9-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
 

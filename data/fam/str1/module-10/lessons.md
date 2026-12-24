@@ -18,7 +18,6 @@ Inspection is hands-on: sight along the piece for grain run-out, flex and listen
 
 **Key terms:** *Sitka spruce* — the reference aircraft wood species, against which substitutes and their strength reductions are measured. *Grain slope* — the angle at which grain runs out of a piece, limited by ratio in the references; excessive slope rejects the piece. *Moisture content* — the water in wood as a percentage of its dry weight, which must lie in the accepted range for aircraft work. *Decay* — rot in wood; any decay rejects the piece outright, with no repair permitted.
 
-<img 
 
 <img src="/figures/originals/tiedown-knots-fig1-10-str1-10-1.jpg" alt="Knots commonly used for aircraft tie-down" width="720" loading="lazy" decoding="async">
 
@@ -33,7 +32,7 @@ Inspection is hands-on: sight along the piece for grain run-out, flex and listen
 <img src="/figures/originals/scarf-slope-fig6-18-str1-10-1.jpg" alt="Relationship of scarf slope to grain slope" width="720" loading="lazy" decoding="async">
 
 *Figure — Relationship of scarf slope to grain slope — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-18 (U.S. Government work, public domain).*
-src="/figures/originals/rib-lacing-fig3-28-str1-10-1.jpg" alt="In this example of rib lacing, modified seine knots are used and shown above the fabric surface" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/rib-lacing-fig3-28-str1-10-1.jpg" alt="In this example of rib lacing, modified seine knots are used and shown above the fabric surface" width="720" loading="lazy" decoding="async">
 
 *Figure — In this example of rib lacing, modified seine knots are used and shown above the fabric surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-28 (U.S. Government work, public domain).*
 
@@ -54,7 +53,6 @@ Glue is the structure. Aircraft wood work uses **approved adhesives** — histor
 
 **Key terms:** *Scarf joint* — a joint of two long, matching shallow tapers glued face to face, transferring load gradually through a long glue line. *Spar splice* — a repair joining a new spar section between scarfed ends, reinforced with glued plywood plates as the data specifies. *Approved adhesive* — a glue system accepted by the references for aircraft wood, used exactly to its maker's instructions. *Aircraft plywood* — specification plywood of thin crossed-grain veneers, used for webs, ribs and stressed skin.
 
-<img 
 
 <img src="/figures/originals/making-scarf-fig6-25-str1-10-2.jpg" alt="Making a scarf joint" width="720" loading="lazy" decoding="async">
 
@@ -74,7 +72,7 @@ Glue is the structure. Aircraft wood work uses **approved adhesives** — histor
 <img src="/figures/originals/splice-repair-fig6-21-str1-10-2.jpg" alt="Typical splice repair of solid rectangular spar" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical splice repair of solid rectangular spar — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-21 (U.S. Government work, public domain).*
-src="/figures/originals/typical-scarf-fig3-7-str1-10-2.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/typical-scarf-fig3-7-str1-10-2.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*
 
@@ -95,7 +93,6 @@ Coatings follow, and they are the subject of the next lesson; but the covering l
 
 **Key terms:** *Polyester fabric* — the modern covering fabric, heat-shrunk and finished with its own approved coating systems. *Rib lacing* — cord attachment of fabric through the structure at each rib, with specified knots and spacing. *Surface tape* — pinked tape finished into the coating over ribs, seams and edges to protect and fair them. *Covering system* — fabric, tapes, attachments and coatings approved and used together as one system.
 
-<img 
 
 <img src="/figures/originals/rib-lacing-fig3-27-str1-10-3.jpg" alt="A starter knot for rib lacing can be a square knot with a half hitch on each side" width="720" loading="lazy" decoding="async">
 
@@ -115,7 +112,7 @@ Coatings follow, and they are the subject of the next lesson; but the covering l
 <img src="/figures/originals/splice-knot-fig3-30-str1-10-3.jpg" alt="The splice knot can be used to join two pieces of rib lacing cord" width="720" loading="lazy" decoding="async">
 
 *Figure — The splice knot can be used to join two pieces of rib lacing cord — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-30 (U.S. Government work, public domain).*
-src="/figures/originals/covering-systems-fig3-9-str1-10-3.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/covering-systems-fig3-9-str1-10-3.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
 
 *Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
 

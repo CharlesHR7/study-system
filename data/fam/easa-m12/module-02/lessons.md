@@ -26,12 +26,11 @@ Sub-module 12.2 names yaw control as *anti-torque control, tail rotor, bleed air
 
 **Key terms:** *Anti-torque control* — The yaw control system — pedals acting on the tail rotor, bleed-air thruster or differential rotor thrust — that counters main-rotor torque. *Jet thruster* — The rotating nozzle at the end of a NOTAR tailboom whose directed jet provides pedal-controlled yaw force. *Differential collective* — Yaw control in tandem/coaxial helicopters, obtained by unbalancing the torque of the two rotors. *Tail-rotor pitch change* — The mechanism (spider, links and bearings) that varies all tail-rotor blade pitches together under the pedals. *Fenestron* — A shrouded multi-blade fan in the tail fin performing the tail rotor's function, with the duct as part of the structure.
 
-<img 
 
 <img src="/figures/originals/air-bleed-fig2-13-easa-m12-2-2.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
 
 *Figure — Air bleed principle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-13 (U.S. Government work, public domain).*
-src="/figures/originals/pitch-change-fig7-49-easa-m12-2-2.jpg" alt="Pitch change mechanism" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/pitch-change-fig7-49-easa-m12-2-2.jpg" alt="Pitch change mechanism" width="720" loading="lazy" decoding="async">
 
 *Figure — Pitch change mechanism — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-49 (U.S. Government work, public domain).*
 
@@ -48,7 +47,6 @@ The **main-rotor head** is the most highly worked assembly on the aircraft: it m
 
 **Key terms:** *Main-rotor head* — The hub assembly that drives the blades and provides their flapping, feathering and lead-lag freedoms. *Blade damper* — A hydraulic or elastomeric unit controlling lead-lag movement of a blade, preventing damaging resonance. *Fully articulated head* — A rotor head giving each blade its own flap, lead-lag and feathering hinges or bearings. *Teetering head* — A two-blade head in which the blades seesaw on a single central bolt, with underslinging to manage Coriolis effects. *Blade root* — The inboard end of the blade and its attachment fitting to the hub grip — the most highly loaded section of the blade.
 
-<img 
 
 <img src="/figures/originals/main-rotor-fig4-20-easa-m12-2-3.jpg" alt="The main rotor transmission reduces engine output rpm to optimum rotor rpm" width="720" loading="lazy" decoding="async">
 
@@ -68,7 +66,7 @@ The **main-rotor head** is the most highly worked assembly on the aircraft: it m
 <img src="/figures/originals/semirigid-rotor-fig4-2-easa-m12-2-3.jpg" alt="The teetering hinge allows the main rotor hub to tilt, and the feathering hinge enables the pitch angle of the blades to change" width="720" loading="lazy" decoding="async">
 
 *Figure — The teetering hinge allows the main rotor hub to tilt, and the feathering hinge enables the pitch angle of the blades to change — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-2 (U.S. Government work, public domain).*
-src="/figures/originals/dissymmetry-of-fig5-94-easa-m12-2-3.jpg" alt="Dissymmetry of lift for rotor blades" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dissymmetry-of-fig5-94-easa-m12-2-3.jpg" alt="Dissymmetry of lift for rotor blades" width="720" loading="lazy" decoding="async">
 
 *Figure — Dissymmetry of lift for rotor blades — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-94 (U.S. Government work, public domain).*
 

@@ -26,12 +26,11 @@ Because the three variables move together, aviation works with two derived altit
 
 **Key terms:** *Pressure altitude* — The altitude in the ISA corresponding to the ambient pressure; indicated altitude with 1013.25 hPa set. *Density altitude* — Pressure altitude corrected for non-standard temperature: the ISA altitude having the actual air density; the altitude the aircraft 'feels' for performance. *Static pressure* — The pressure of the undisturbed air at a point — the pressure a static port senses, used by altimeters and airspeed indicators. *Gas law (density relation)* — Density rises with pressure and falls with temperature: ρ = p / (R·T) for air — the chain linking the three variables.
 
-<img 
 
 <img src="/figures/originals/extinguisher-pressure-fig9-18-easa-m8-1-2.jpg" alt="Fire extinguisher container pressure-temperature chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Fire extinguisher container pressure-temperature chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-18 (U.S. Government work, public domain).*
-src="/figures/originals/bourdon-tube-fig10-10-easa-m8-1-2.jpg" alt="The Bourdon tube mechanism can be used to measure pressure or temperature…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/bourdon-tube-fig10-10-easa-m8-1-2.jpg" alt="The Bourdon tube mechanism can be used to measure pressure or temperature…" width="720" loading="lazy" decoding="async">
 
 *Figure — The Bourdon tube mechanism can be used to measure pressure or temperature… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-10 (U.S. Government work, public domain).*
 

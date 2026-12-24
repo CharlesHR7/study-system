@@ -14,7 +14,6 @@ Two consequences of rotation dominate the aerodynamics. First, blade speed varie
 
 **Key terms:** *Rotor disc* — The circular area swept by the rotating blades. *Tip-path plane* — The plane in which the blade tips travel; it tilts in response to cyclic control. *Flapping* — The up-and-down movement of a blade about its flapping hinge, in response to lift variations. *Feathering* — Rotation of a blade about its own longitudinal (pitch-change) axis, varying its pitch angle. *Coning* — The upward inclination of the blades under lift, opposed by centrifugal force.
 
-<img 
 
 <img src="/figures/originals/feathering-installation-fig7-57-easa-m12-1-1.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Two consequences of rotation dominate the aerodynamics. First, blade speed varie
 <img src="/figures/originals/compressor-blade-fig1-49-easa-m12-1-1.jpg" alt="Common designs of compressor blade attachment to the rotor disc" width="720" loading="lazy" decoding="async">
 
 *Figure — Common designs of compressor blade attachment to the rotor disc — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-49 (U.S. Government work, public domain).*
-src="/figures/originals/constant-speed-fig7-24-easa-m12-1-1.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/constant-speed-fig7-24-easa-m12-1-1.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
 

@@ -54,12 +54,11 @@ The examination tests this mathematics directly, because the hangar does. Work t
 
 **Key terms:** *Ratio* — a comparison of two quantities of the same kind, used in repair data to express dimensions such as pitch in terms of rivet diameters. *Cross-sectional area* — the area of the section through a member, which determines the load it can carry; for a circle, π r². *Pitch* — the spacing between fasteners in a row, commonly specified as a multiple of the fastener's diameter. *Conversion* — restating a quantity in different units without changing its value, such as inches to millimetres at 25.4 mm per inch.
 
-<img 
 
 <img src="/figures/originals/landing-gear-fig8-20-str1-2-3.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
 
 *Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
-src="/figures/originals/blade-airfoil-fig7-2-str1-2-3.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/blade-airfoil-fig7-2-str1-2-3.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
 
 *Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
 

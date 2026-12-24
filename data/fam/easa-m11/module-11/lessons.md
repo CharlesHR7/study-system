@@ -16,7 +16,6 @@ For the piston aeroplane the same map is drawn smaller: gravity or a single engi
 
 **Key terms:** *Integral tank* — A fuel tank formed by sealing part of the aircraft's structure, such as the wing torsion box. *Boost pump* — A submerged electric pump in a tank that supplies fuel under pressure to the feed system. *Jet (ejector) pump* — A pump with no moving parts that uses motive fuel flow to move or scavenge fuel. *Vent system* — The tank venting that holds tank pressure near ambient during fuelling, flight and fuel use. *Surge baffle* — A baffle or door in a tank that keeps fuel at the pump pickups during manoeuvres.
 
-<img 
 
 <img src="/figures/originals/boost-pump-fig14-50-easa-m11-11-1.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
 
@@ -31,7 +30,7 @@ For the piston aeroplane the same map is drawn smaller: gravity or a single engi
 <img src="/figures/originals/centrifugal-boost-fig14-49-easa-m11-11-1.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
-src="/figures/originals/ejector-pump-fig14-51-easa-m11-11-1.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/ejector-pump-fig14-51-easa-m11-11-1.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
 
 *Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
 
@@ -64,7 +63,6 @@ Servicing the indication system is a calibration discipline: probe and harness c
 
 **Key terms:** *Capacitance probe* — A tank unit measuring fuel level by the change in capacitance as fuel replaces air between its plates. *Fuel quantity computer* — The unit that processes probe signals, compensating for density and attitude, to indicate fuel mass. *Magnetic level indicator (drip stick)* — A manual tank gauge read by withdrawing a stick until its magnet aligns with the tank float. *Low-pressure warning* — The warning of low boost-pump outlet pressure, indicating pump failure or an empty pickup. *Fuel imbalance* — An excessive difference between the fuel quantities in symmetric tanks, warned and limited.
 
-<img 
 
 <img src="/figures/originals/tank-unit-fig14-74-easa-m11-11-3.jpg" alt="A fuel quantity tank unit and compensator unit installed inside a wing tank" width="720" loading="lazy" decoding="async">
 
@@ -79,7 +77,7 @@ Servicing the indication system is a calibration discipline: probe and harness c
 <img src="/figures/originals/capacitance-tank-fig14-71-easa-m11-11-3.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
 
 *Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
-src="/figures/originals/float-sight-fig14-67-easa-m11-11-3.jpg" alt="A float-type sight gauge fuel quantity indicator" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/float-sight-fig14-67-easa-m11-11-3.jpg" alt="A float-type sight gauge fuel quantity indicator" width="720" loading="lazy" decoding="async">
 
 *Figure — A float-type sight gauge fuel quantity indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-67 (U.S. Government work, public domain).*
 

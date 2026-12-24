@@ -26,12 +26,11 @@ Finally, **Pressure pump**: the engine-driven pump that draws oil from the suppl
 **On the ramp:** a dry-sump engine checked cold after sitting will lie about its oil quantity — oil hides in the case; the manual's checking procedure exists precisely because of that.
 **Key terms:** *Wet sump* — a lubrication system in which the oil supply is carried in the engine's crankcase sump, below the crankshaft. *Dry sump* — a lubrication system in which oil is stored in a separate tank and scavenged from the engine by pumps back to the tank. *Pressure pump* — the engine-driven pump that draws oil from the supply and delivers it under pressure to the engine's bearings. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/dry-sump-fig6-46-faap1-8-2.jpg" alt="Typical turbine dry-sump variable pressure lubrication system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical turbine dry-sump variable pressure lubrication system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-46 (U.S. Government work, public domain).*
-src="/figures/originals/dry-sump-fig6-45-faap1-8-2.jpg" alt="Typical turbine dry-sump pressure regulated lubrication system" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/dry-sump-fig6-45-faap1-8-2.jpg" alt="Typical turbine dry-sump pressure regulated lubrication system" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical turbine dry-sump pressure regulated lubrication system — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-45 (U.S. Government work, public domain).*
 
@@ -46,7 +45,6 @@ Finally, **Oil pressure**: the pressure at which oil is delivered to the engine'
 **On the ramp:** cut the old filter open at every change: the pleats hold the engine's diary — metal there is a chapter nobody wants, and the earliest one is the cheapest.
 **Key terms:** *Oil filter* — the element that removes solid contaminants from the circulating oil before it reaches the bearings. *Pressure relief valve* — the valve that limits lubrication system pressure by returning excess oil to the pump inlet or sump. *Oil pressure* — the pressure at which oil is delivered to the engine's bearings, indicated in the cockpit and limited by the approved data. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/housing-filter-fig6-7-faap1-8-3.jpg" alt="Housing filter element type oil filter" width="720" loading="lazy" decoding="async">
 
@@ -66,7 +64,7 @@ Finally, **Oil pressure**: the pressure at which oil is delivered to the engine'
 <img src="/figures/originals/pressure-relief-fig6-38-faap1-8-3.jpg" alt="Pressure relief valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Pressure relief valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-38 (U.S. Government work, public domain).*
-src="/figures/originals/analog-oil-fig10-13-faap1-8-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/analog-oil-fig10-13-faap1-8-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
 
 *Figure — An analog oil pressure gauge is driven by a Bourdon tube… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-13 (U.S. Government work, public domain).*
 

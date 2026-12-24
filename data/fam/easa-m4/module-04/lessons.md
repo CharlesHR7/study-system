@@ -49,7 +49,6 @@ The **differential amplifier** deserves its name in lights: two transistors shar
 
 **Key terms:** *Class A amplifier* — An amplifier biased so its device conducts for the whole input cycle — linear but inefficient. *Class B amplifier* — An amplifier biased at cut-off so each device conducts for half the cycle, usually in push-pull pairs — efficient, with some crossover distortion. *Class C amplifier* — An amplifier conducting for less than half the cycle, used with tuned circuits at radio frequencies. *Differential amplifier* — An amplifier that amplifies the difference between two inputs while rejecting signals common to both.
 
-<img 
 
 <img src="/figures/originals/third-class-fig5-9-easa-m4-4-3.jpg" alt="Third class lever" width="720" loading="lazy" decoding="async">
 
@@ -59,7 +58,7 @@ The **differential amplifier** deserves its name in lights: two transistors shar
 <img src="/figures/originals/second-class-fig5-8-easa-m4-4-3.jpg" alt="Second class lever" width="720" loading="lazy" decoding="async">
 
 *Figure — Second class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-8 (U.S. Government work, public domain).*
-src="/figures/originals/first-class-fig5-7-easa-m4-4-3.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/first-class-fig5-7-easa-m4-4-3.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
 
 *Figure — First class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-7 (U.S. Government work, public domain).*
 

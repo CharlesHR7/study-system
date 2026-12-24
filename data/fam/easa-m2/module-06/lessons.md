@@ -16,7 +16,6 @@ Density is not constant — it answers to temperature and, for gases, to pressur
 
 **Key terms:** *Density* — Mass per unit volume: ρ = m ÷ V, in kg/m³. *Specific gravity (relative density)* — The ratio of a substance's density to the density of water; a pure number with no units. *Hydrometer* — The floating instrument that reads specific gravity directly from the depth at which it floats.
 
-<img 
 
 <img src="/figures/originals/specific-gravity-fig5-1-easa-m2-6-1.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
 
@@ -26,7 +25,7 @@ Density is not constant — it answers to temperature and, for gases, to pressur
 <img src="/figures/originals/hydrometer-readings-fig12-195-easa-m2-6-1.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
-src="/figures/originals/hydrometer-battery-fig5-2-easa-m2-6-1.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/hydrometer-battery-fig5-2-easa-m2-6-1.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
 

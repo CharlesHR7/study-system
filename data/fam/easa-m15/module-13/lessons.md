@@ -14,7 +14,6 @@ Other types complete the picture: **hydraulic starters** where a hydraulic suppl
 
 **Key terms:** *Air turbine starter* — A starter in which a small air-driven turbine, geared to the accessory gearbox, rotates the engine for starting. *Starter clutch* — The clutch that engages the starter drive for cranking and disengages as the engine accelerates. *Starter-generator* — An electrical machine that cranks the engine for starting and then operates as a generator. *Duty cycle* — The permitted pattern of cranking time and cooling intervals for a starter. *Self-sustaining speed* — The rotational speed at which a turbine can continue accelerating without starter assistance.
 
-<img 
 
 <img src="/figures/originals/starter-generator-fig5-17-easa-m15-13-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
 
@@ -34,7 +33,7 @@ Other types complete the picture: **hydraulic starters** where a hydraulic suppl
 <img src="/figures/originals/air-turbine-fig5-21-easa-m15-13-1.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
 
 *Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
-src="/figures/originals/air-turbine-fig5-20-easa-m15-13-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-turbine-fig5-20-easa-m15-13-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
 

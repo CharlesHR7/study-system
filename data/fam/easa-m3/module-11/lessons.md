@@ -30,7 +30,6 @@ The hangar meets mutual induction wearing several nameplates: the transformer (3
 
 **Key terms:** *Mutual inductance* — The property by which a changing current in one coil induces an EMF in another coil linked by the same flux. *Primary coil* — The coil receiving energy from the supply in a transformer arrangement. *Secondary coil* — The coil in which an EMF is induced by the primary's changing flux. *Coupling* — The fraction of one coil's flux that links the other coil; near 1 in a good transformer. *Leakage flux* — Flux from one coil that fails to link the other, wasting coupling.
 
-<img 
 
 <img src="/figures/originals/flux-leakage-fig10-27-easa-m3-11-2.jpg" alt="Flux leakage at longitudinal discontinuity" width="720" loading="lazy" decoding="async">
 
@@ -50,7 +49,7 @@ The hangar meets mutual induction wearing several nameplates: the transformer (3
 <img src="/figures/originals/impulse-coupling-fig4-33-easa-m3-11-2.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
 
 *Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
-src="/figures/originals/impulse-coupling-fig4-34-easa-m3-11-2.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/impulse-coupling-fig4-34-easa-m3-11-2.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
 
 *Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*
 

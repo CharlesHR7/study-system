@@ -14,12 +14,11 @@ Applications follow the physics. Axial machines dominate wherever frontal area a
 
 **Key terms:** *Axial compressor* — A compressor of successive rows of rotating and stationary blades, each stage adding a modest pressure rise along the axis. *Centrifugal compressor* — A compressor in which an impeller accelerates air outward and a diffuser converts velocity into pressure. *Impeller* — The rotating component of a centrifugal compressor that accelerates the air outward. *Diffuser* — The passage that slows the air leaving an impeller or stage, converting velocity into pressure. *Fan balancing* — The matching of fan blade weights and positions so the rotating assembly runs without unacceptable vibration.
 
-<img 
 
 <img src="/figures/originals/centrifugal-compressor-fig1-46-easa-m15-4-1.jpg" alt="(A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor" width="720" loading="lazy" decoding="async">
 
 *Figure — (A) Components of a centrifugal-flow compressor. (B) Air outlet elbow with turning vanes for reducing air pressure losses. (C) Components of a double-entry centrifugal-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-46 (U.S. Government work, public domain).*
-src="/figures/originals/axial-compressor-fig1-48-easa-m15-4-1.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/axial-compressor-fig1-48-easa-m15-4-1.jpg" alt="Rotor and stator elements of a typical axial-flow compressor" width="720" loading="lazy" decoding="async">
 
 *Figure — Rotor and stator elements of a typical axial-flow compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-48 (U.S. Government work, public domain).*
 

@@ -19,7 +19,6 @@ Por fim, **Válvula seletora**: a válvula que permite selecionar o tanque que a
 **On the ramp:** Do tanque à câmara, cada componente tem uma função: conhecer o caminho é metade da pesquisa de pane.
 **Key terms:** *Tanque de combustível* — o reservatório — integral, flexível ou rígido — que armazena o combustível da aeronave. *Bomba de combustível* — o componente que entrega combustível sob pressão ao motor — acionada pelo motor ou elétrica, como bomba de reforço. *Válvula seletora* — a válvula que permite selecionar o tanque que alimenta o motor e cortar o fornecimento em emergência. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/apu-fuel-fig2-52-ancbas1-9-2.jpg" alt="Esquema do sistema de combustível da APU" width="720" loading="lazy" decoding="async">
 
@@ -39,7 +38,7 @@ Por fim, **Válvula seletora**: a válvula que permite selecionar o tanque que a
 <img src="/figures/originals/centrifugal-boost-fig14-49-ancbas1-9-2.jpg" alt="Corte completo da bomba" width="720" loading="lazy" decoding="async">
 
 *Figure — Corte completo da bomba — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/gravity-feed-fig14-24-ancbas1-9-2.jpg" alt="Sistema por gravidade completo" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/gravity-feed-fig14-24-ancbas1-9-2.jpg" alt="Sistema por gravidade completo" width="720" loading="lazy" decoding="async">
 
 *Figure — Sistema por gravidade completo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-24 (obra do Governo dos EUA, domínio público).*
 

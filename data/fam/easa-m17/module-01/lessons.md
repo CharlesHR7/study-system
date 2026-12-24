@@ -31,12 +31,11 @@ Rotational speed ties the family together. The faster the propeller turns, the m
 
 **Key terms:** *Blade angle* — The angle between a blade section's chord line and the plane of rotation of the propeller, measured at a stated blade station. *Angle of attack* — The angle between a blade section's chord line and the relative airflow meeting it, always less than the blade angle in forward flight. *High blade angle* — A coarse blade setting taking a large bite of air per revolution, suited to high-speed flight. *Low blade angle* — A fine blade setting taking a small bite of air per revolution, suited to take-off and climb. *Reverse angle* — A negative blade angle, beyond fine pitch, at which the propeller produces forward, braking thrust.
 
-<img 
 
 <img src="/figures/originals/effect-increasing-fig2-6-easa-m17-1-2.jpg" alt="Effect on increasing angle of attack" width="720" loading="lazy" decoding="async">
 
 *Figure — Effect on increasing angle of attack — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-6 (U.S. Government work, public domain).*
-src="/figures/originals/blade-angle-fig7-35-easa-m17-1-2.jpg" alt="Blade angle measurement" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/blade-angle-fig7-35-easa-m17-1-2.jpg" alt="Blade angle measurement" width="720" loading="lazy" decoding="async">
 
 *Figure — Blade angle measurement — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-35 (U.S. Government work, public domain).*
 

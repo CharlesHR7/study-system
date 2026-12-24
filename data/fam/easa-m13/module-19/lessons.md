@@ -31,7 +31,6 @@ The starting interface deserves its sentence: the **air turbine starter** conver
 
 **Key terms:** *Air turbine starter* — The pneumatic motor starting the engine, driven by manifold air through its start valve. *Bleed trip-off* — The automatic shut-down of a bleed source on over-temperature or over-pressure. *Valve disagreement* — The fault state where a valve's sensed position contradicts its commanded position. *Duct leak detection* — The loop system detecting hot-air leaks from the pneumatic ducts (see 13.11). *Start valve* — The valve admitting manifold air to the starter for engine starting.
 
-<img 
 
 <img src="/figures/originals/air-turbine-fig5-22-easa-m13-19-2.jpg" alt="Air turbine starter" width="720" loading="lazy" decoding="async">
 
@@ -41,7 +40,7 @@ The starting interface deserves its sentence: the **air turbine starter** conver
 <img src="/figures/originals/air-turbine-fig5-21-easa-m13-19-2.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
 
 *Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
-src="/figures/originals/air-turbine-fig5-20-easa-m13-19-2.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-turbine-fig5-20-easa-m13-19-2.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
 
@@ -58,12 +57,11 @@ The failure teaching is classic: a vacuum pump fails progressively (vanes wear, 
 
 **Key terms:** *Vacuum pump* — The engine-driven dry pump generating suction for pneumatic gyro instruments. *Suction relief valve* — The regulator holding gyro system vacuum within its specified band. *Suction gauge* — The instrument displaying gyro system vacuum to the crew. *Dry (carbon vane) pump* — An oil-free vacuum pump with carbon vanes, life-limited and rotation-sensitive. *Low-vacuum warning* — The annunciation that gyro drive vacuum has fallen below the instruments' needs.
 
-<img 
 
 <img src="/figures/originals/vane-pump-fig14-54-easa-m13-19-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
-src="/figures/originals/vacuum-suction-fig10-19-easa-m13-19-3.jpg" alt="Vacuum suction gauge" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/vacuum-suction-fig10-19-easa-m13-19-3.jpg" alt="Vacuum suction gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Vacuum suction gauge — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-19 (U.S. Government work, public domain).*
 

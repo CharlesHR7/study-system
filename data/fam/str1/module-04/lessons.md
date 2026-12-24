@@ -38,7 +38,6 @@ It is worth stating why this lesson sits in a structures course at all. Weight a
 
 **Key terms:** *Datum* — the fixed reference plane from which all arms and stations for balance purposes are measured. *Moment* — weight multiplied by arm; the measure of an item's effect on balance, combining its size and its position. *Centre of gravity (CG)* — total moment divided by total weight; the balance point that must remain within the certified range. *Negligible weight change* — a change below the threshold defined in the aircraft's documentation, which does not require revision of the weight and balance figures.
 
-<img 
 
 <img src="/figures/originals/balance-point-fig2-2-str1-4-2.jpg" alt="Balance point locations" width="720" loading="lazy" decoding="async">
 
@@ -48,7 +47,7 @@ It is worth stating why this lesson sits in a structures course at all. Weight a
 <img src="/figures/originals/large-aircraft-fig3-17-str1-4-2.jpg" alt="Large aircraft weight and balance calculation diagram" width="720" loading="lazy" decoding="async">
 
 *Figure — Large aircraft weight and balance calculation diagram — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-17 (U.S. Government work, public domain).*
-src="/figures/originals/sample-cg-fig6-4-str1-4-2.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/sample-cg-fig6-4-str1-4-2.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Sample CG range chart — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (U.S. Government work, public domain).*
 

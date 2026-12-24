@@ -26,12 +26,11 @@ The maintenance of electro-thermal blade systems is a world of its own: heater m
 
 **Key terms:** *Anti-icing* — Protection that prevents ice forming on a surface, operated before and during icing exposure. *De-icing* — Protection that allows ice to accrete and removes it cyclically. *Heater mat* — The electrical heating element in or on a blade leading edge, energised for anti/de-icing. *Slip ring* — The rotating electrical contact assembly (rings and brushes) carrying power across to the rotor system. *Cycle sequencing* — The controlled order and timing in which de-ice zones are energised so shedding stays symmetrical.
 
-<img 
 
 <img src="/figures/originals/no-direct-fig15-39-easa-m12-13-2.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-src="/figures/originals/probes-thermal-fig15-14-easa-m12-13-2.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m12-13-2.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
 *Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 

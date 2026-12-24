@@ -41,7 +41,6 @@ Finally, **Current limiter**: a heavy-duty fuse-like device that protects a majo
 **On the ramp:** a breaker that trips twice has told you twice: find the fault before the third telling is smoke.
 **Key terms:** *Circuit breaker* — a resettable protective device that opens a circuit on overcurrent and can be reset after the fault is found and corrected. *Fuse* — a one-time protective device whose element melts to open the circuit on overcurrent, replaced only with the same rating. *Current limiter* — a heavy-duty fuse-like device that protects a major power feeder, opening only on a major fault. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/current-limiter-fig9-61-faaa1-11-3.jpg" alt="Current limiter" width="720" loading="lazy" decoding="async">
 
@@ -61,7 +60,7 @@ Finally, **Current limiter**: a heavy-duty fuse-like device that protects a majo
 <img src="/figures/originals/circuit-breaker-fig9-173-faaa1-11-3.jpg" alt="Circuit breaker panel" width="720" loading="lazy" decoding="async">
 
 *Figure — Circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-173 (U.S. Government work, public domain).*
-src="/figures/originals/schematic-symbol-fig12-68-faaa1-11-3.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/schematic-symbol-fig12-68-faaa1-11-3.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic symbol for circuit breaker — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-68 (U.S. Government work, public domain).*
 

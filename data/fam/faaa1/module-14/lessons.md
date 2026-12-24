@@ -26,12 +26,11 @@ Finally, **Ground resonance**: a destructive oscillation that can occur on the g
 **On the ramp:** track and balance are measurements, not opinions: the strobe and the accelerometer tell you what the seat of the pants argues about.
 **Key terms:** *Fully articulated rotor* — a rotor system in which each blade flaps, leads and lags, and feathers on its own hinges or bearings. *Blade tracking* — the adjustment that brings all blade tips into the same plane of rotation, verified in flight or by approved ground methods. *Ground resonance* — a destructive oscillation that can occur on the ground when rotor lead-lag motion couples with the aircraft on its gear. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/fully-articulated-fig4-8-faaa1-14-2.jpg" alt="Fully articulated rotor blade with flapping hinge" width="720" loading="lazy" decoding="async">
 
 *Figure — Fully articulated rotor blade with flapping hinge — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-8 (U.S. Government work, public domain).*
-src="/figures/originals/propeller-blade-fig7-34-faaa1-14-2.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/propeller-blade-fig7-34-faaa1-14-2.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
 
@@ -46,12 +45,11 @@ Finally, **Chip detector**: a magnetic plug or electric sensor in a gearbox or e
 **On the ramp:** a chip detector is a gearbox writing its diary: read it at every inspection and trend what it says.
 **Key terms:** *Main gearbox* — the transmission that reduces engine speed to rotor speed and drives the main and tail rotors and the accessories. *Freewheeling unit* — the one-way clutch that lets the rotor drive train turn free of the engine in autorotation. *Chip detector* — a magnetic plug or electric sensor in a gearbox or engine oil system that collects or signals metallic debris from internal wear. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
-<img 
 
 <img src="/figures/originals/chip-detector-fig6-44-faaa1-14-3.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
 
 *Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
-src="/figures/originals/freewheeling-unit-fig4-12-faaa1-14-3.jpg" alt="Freewheeling unit in normal drive position and freewheeling position…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/freewheeling-unit-fig4-12-faaa1-14-3.jpg" alt="Freewheeling unit in normal drive position and freewheeling position…" width="720" loading="lazy" decoding="async">
 
 *Figure — Freewheeling unit in normal drive position and freewheeling position… — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-12 (U.S. Government work, public domain).*
 

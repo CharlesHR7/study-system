@@ -10,7 +10,6 @@ Por fim, **Filtro de ar de admissão**: o elemento que retém partículas do ar 
 **On the ramp:** Siga com a mão o caminho do ar, da tomada ao cilindro: cada curva, filtro e válvula desse caminho é potência ganha ou perdida.
 **Key terms:** *Sistema de indução* — o conjunto que conduz o ar do exterior aos cilindros — tomada, filtro, carburador ou corpo de borboleta e coletor de admissão. *Coletor de admissão* — a tubagem que distribui o ar, ou a mistura ar-combustível, da entrada para cada cilindro. *Filtro de ar de admissão* — o elemento que retém partículas do ar admitido, protegendo cilindros e anéis do desgaste abrasivo, com limpeza e troca definidas pelos dados aprovados. *Admissão e escapamento na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-<img 
 
 <img src="/figures/originals/air-fuel-fig14-65-ancgmp1-3-1.jpg" alt="Corte do permutador ar-combustível" width="720" loading="lazy" decoding="async">
 
@@ -30,7 +29,7 @@ Por fim, **Filtro de ar de admissão**: o elemento que retém partículas do ar 
 <img src="/figures/originals/pneumatic-deicing-fig15-18-ancgmp1-3-1.jpg" alt="Sistema GA completo" width="720" loading="lazy" decoding="async">
 
 *Figure — Sistema GA completo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-18 (obra do Governo dos EUA, domínio público).*
-src="/figures/originals/air-fuel-fig10-46-ancgmp1-3-1.jpg" alt="Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem 'seca') com a mistura" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/air-fuel-fig10-46-ancgmp1-3-1.jpg" alt="Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem 'seca') com a mistura" width="720" loading="lazy" decoding="async">
 
 *Figure — Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem "seca") com a mistura — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (obra do Governo dos EUA, domínio público).*
 

@@ -20,7 +20,6 @@ Identification matters before any repair. The technician establishes what the me
 
 **Key terms:** *Welded steel tube structure* — a primary structure of thin-walled steel tubes joined by welding at clusters, carrying load axially through the members. *Truss fuselage* — a fuselage built as a braced framework of longerons, uprights and diagonals, covered by a non-structural covering. *Chromium-molybdenum steel (4130)* — the alloy steel most used for welded aircraft tube structure, valued for strength and weldability. *Engine mount* — the welded truss that attaches the engine to the airframe and carries thrust, torque and weight loads.
 
-<img 
 
 <img src="/figures/originals/landing-gear-fig8-20-str1-9-1.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
 
@@ -40,7 +39,7 @@ Identification matters before any repair. The technician establishes what the me
 <img src="/figures/originals/streamline-landing-fig5-52-str1-9-1.jpg" alt="Streamline landing gear repair using round tube" width="720" loading="lazy" decoding="async">
 
 *Figure — Streamline landing gear repair using round tube — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-52 (U.S. Government work, public domain).*
-src="/figures/originals/servicing-shock-fig13-25-str1-9-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/servicing-shock-fig13-25-str1-9-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
 
 *Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
 
@@ -65,7 +64,6 @@ Two professional points close the lesson. First, welding on an aircraft structur
 
 **Key terms:** *TIG welding* — gas tungsten arc welding; an inert-gas-shielded arc process giving precise, narrow welds well suited to thin-wall 4130 tube. *Gas welding* — joining with an oxy-acetylene flame, the traditional method for steel tube airframes. *Undercut* — a groove melted into the parent metal at the toe of a weld, weakening the joint and raising stress. *Fusion* — the actual melting together of filler and parent metal; its absence leaves a joint that looks welded but is not.
 
-<img 
 
 <img src="/figures/originals/good-bad-fig5-31-str1-9-2.jpg" alt="Examples of good and bad stick welds" width="720" loading="lazy" decoding="async">
 
@@ -90,7 +88,7 @@ Two professional points close the lesson. First, welding on an aircraft structur
 <img src="/figures/originals/mig-welding-fig5-4-str1-9-2.jpg" alt="Metal inert gas (MIG) welding process" width="720" loading="lazy" decoding="async">
 
 *Figure — Metal inert gas (MIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-4 (U.S. Government work, public domain).*
-src="/figures/originals/tig-welding-fig5-7-str1-9-2.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/tig-welding-fig5-7-str1-9-2.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
 
 *Figure — Tungsten inert gas (TIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-7 (U.S. Government work, public domain).*
 

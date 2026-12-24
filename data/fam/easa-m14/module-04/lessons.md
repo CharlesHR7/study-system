@@ -31,12 +31,11 @@ Each store has its own maintenance personality, and the syllabus expects the con
 
 **Key terms:** *Permanent-magnet motor* — An electric motor using permanent magnets in its rotor, favoured in propulsion for its high power density. *Battery management system* — The electronic system that monitors and protects an energy-storage pack — cell voltages, temperatures, state of charge and isolation. *Fuel cell* — A device that generates electricity electrochemically from hydrogen and oxygen, producing water as its main by-product. *Supercapacitor* — An energy store of very high power but low energy density, used for brief power bursts and regenerative capture. *Thermal runaway* — The self-accelerating exothermic failure of a battery cell that can propagate through a pack and vent hot, flammable gases.
 
-<img 
 
 <img src="/figures/originals/motor-driven-fig14-44-easa-m14-4-2.jpg" alt="An electric motor-driven gate valve commonly used in large aircraft fuel systems" width="720" loading="lazy" decoding="async">
 
 *Figure — An electric motor-driven gate valve commonly used in large aircraft fuel systems — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-44 (U.S. Government work, public domain).*
-src="/figures/originals/thermal-runaway-fig9-35-easa-m14-4-2.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m14-4-2.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
 
 *Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
 
