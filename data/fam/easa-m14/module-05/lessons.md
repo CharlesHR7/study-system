@@ -20,19 +20,21 @@ Around the EEC sits a hierarchy the syllabus names. A **supervisory controller (
 
 Before electronics — and still inside every FADEC system as its hands — lies **hydromechanical fuel control**: the art of metering fuel with cams, bellows, governors and servo pressures. The classic **fuel control unit** schedules fuel flow as a function of lever position, compressor delivery pressure, temperatures and speed, using a flyweight governor for speed control and pressure signals for acceleration limiting. Its failure modes are mechanical — wear, contamination, drift — and its adjustments are physical. The FADEC engine keeps the metering but changes the master: the **fuel metering unit** becomes an actuator — a metering valve positioned by a torque motor under EEC command, with fuel pressure doing the work and electronics doing the thinking.
 
+<img src="/figures/originals/fuel-metering-fig2-34-easa-m14-5-2.jpg" alt="Fuel metering section of the injector" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel metering section of the injector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-34 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fuel-control-fig2-49-easa-m14-5-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
+
+*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
+
+
 **Fuel metering and scheduling** is the function both architectures share: deliver exactly the fuel flow the moment requires — enough to light and accelerate without over-temperature or surge, no more in cruise than economy allows, cut instantly on shutdown or fire handle. Around the metering sit the supporting actuators the control system commands: variable stator vanes, bleed valves, cooling and clearance controls — the engine's variable geometry, all scheduled by the same logic that schedules fuel.
 
 **On the ramp:** fuel is the one engine input that can destroy the engine in seconds if mis-metered. Every layer of the control system — schedule, limit, overshoot protection — exists because of that fact.
 
 **Key terms:** *Hydromechanical fuel control* — Fuel scheduling by mechanical and pneumatic/hydraulic means — cams, bellows, governors and servo pressures. *Fuel metering unit* — The unit whose metering valve, positioned under control-system command, sets the fuel flow delivered to the combustors. *Fuel scheduling* — The determination of fuel flow as a function of demand and engine conditions across starting, acceleration, steady running and deceleration. *Variable stator vanes* — Compressor stator rows whose angle is scheduled by the control system to preserve surge margin at part speed. *Surge margin* — The distance between the compressor's operating line and its surge line, protected by control scheduling and bleed valves.
-
-
-<img src="/figures/originals/fuel-metering-fig2-34-easa-m14-5-2.jpg" alt="Fuel metering section of the injector" width="720" loading="lazy" decoding="async">
-
-*Figure — Fuel metering section of the injector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-34 (U.S. Government work, public domain).*
-<img src="/figures/originals/fuel-control-fig2-49-easa-m14-5-2.jpg" alt="Fuel control assembly schematic — hydromechanical/electronic" width="720" loading="lazy" decoding="async">
-
-*Figure — Fuel control assembly schematic — hydromechanical/electronic — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-49 (U.S. Government work, public domain).*
 
 
 ---

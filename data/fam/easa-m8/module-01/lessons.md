@@ -20,19 +20,21 @@ Three properties of this fluid decide almost everything in aerodynamics: **press
 
 **Pressure** at a point is the weight of the column of air above it, so it falls as you climb — fast at first (about 1 hPa per 27–30 ft near sea level), ever more slowly as the air above thins. **Temperature** falls too, in the troposphere, at roughly 2 °C per 1,000 ft. **Density** falls fastest of all, because it is hit twice: less pressure squeezing and — partially offsetting — colder air. By 18,000 ft the density is about half its sea-level value; by 40,000 ft, about a quarter. Every aerodynamic force is proportional to density, so these are not meteorological curiosities: they are the coefficients of flight.
 
+<img src="/figures/originals/extinguisher-pressure-fig9-18-easa-m8-1-2.jpg" alt="Fire extinguisher container pressure-temperature chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Fire extinguisher container pressure-temperature chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-18 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bourdon-tube-fig10-10-easa-m8-1-2.jpg" alt="The Bourdon tube mechanism can be used to measure pressure or temperature…" width="720" loading="lazy" decoding="async">
+
+*Figure — The Bourdon tube mechanism can be used to measure pressure or temperature… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-10 (U.S. Government work, public domain).*
+
+
 Because the three variables move together, aviation works with two derived altitudes. **Pressure altitude** is the altitude in the standard atmosphere that has your actual pressure — what an altimeter set to 1013.25 hPa reads. **Density altitude** is the altitude in the standard atmosphere that has your actual density — pressure altitude corrected for temperature. Density altitude is the honest one for performance: on a hot day it can be thousands of feet above the airfield's elevation, and the aeroplane performs as if it were there — longer take-off, weaker climb, higher true speeds for the same indicated speed.
 
 **On the ramp:** an altimeter is a pressure gauge with altitude written on the dial. When you test one, you are calibrating a barometer — treat its readings as pressure statements, not as geography.
 
 **Key terms:** *Pressure altitude* — The altitude in the ISA corresponding to the ambient pressure; indicated altitude with 1013.25 hPa set. *Density altitude* — Pressure altitude corrected for non-standard temperature: the ISA altitude having the actual air density; the altitude the aircraft 'feels' for performance. *Static pressure* — The pressure of the undisturbed air at a point — the pressure a static port senses, used by altimeters and airspeed indicators. *Gas law (density relation)* — Density rises with pressure and falls with temperature: ρ = p / (R·T) for air — the chain linking the three variables.
-
-
-<img src="/figures/originals/extinguisher-pressure-fig9-18-easa-m8-1-2.jpg" alt="Fire extinguisher container pressure-temperature chart" width="720" loading="lazy" decoding="async">
-
-*Figure — Fire extinguisher container pressure-temperature chart — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-18 (U.S. Government work, public domain).*
-<img src="/figures/originals/bourdon-tube-fig10-10-easa-m8-1-2.jpg" alt="The Bourdon tube mechanism can be used to measure pressure or temperature…" width="720" loading="lazy" decoding="async">
-
-*Figure — The Bourdon tube mechanism can be used to measure pressure or temperature… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-10 (U.S. Government work, public domain).*
 
 
 ---
@@ -53,6 +55,11 @@ Everything calibrated or guaranteed in aviation is calibrated or guaranteed agai
 
 Apply the standard and the applications follow. **Take-off and climb** live on density: lift at a given speed, engine thrust (a jet breathes mass, a propeller bites it, a piston engine inhales it) and propeller efficiency all scale with the air's density, so high, hot and humid — the three H's — is the worst combination an aeroplane meets, each one thinning the air further. **True airspeed** grows away from indicated airspeed as density falls: at 40,000 ft the same indicated speed is roughly twice the true speed, because the wing and the pitot both feel dynamic pressure, not velocity.
 
+<img src="/figures/originals/true-airspeed-fig10-43-easa-m8-1-4.jpg" alt="An analog true airspeed indicator. The pilot manually aligns the outside air temperature with the pressure altitude scale, resulting in an indication of true airspeed" width="720" loading="lazy" decoding="async">
+
+*Figure — An analog true airspeed indicator. The pilot manually aligns the outside air temperature with the pressure altitude scale, resulting in an indication of true airspeed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-43 (U.S. Government work, public domain).*
+
+
 **Application to aerodynamics** — the official phrase — also means the instruments: the altimeter's ISA gearing is why a cold day makes true altitude lower than indicated (the air column contracts, pressure levels crowd together — 'from high to low, look out below' applies to temperature as well as pressure). And it means the maintainer's test equipment: air data test sets simulate pressure altitudes, and every leak check and calibration you sign is a statement that the aircraft's picture of the atmosphere matches the standard the instruments were built on.
 
 **Licence bridge:** this module teaches **sub-module 8.1, Physics of the Atmosphere**, of Appendix I to Part-66. Its official levels are: **Category A — level 1; Category B3 — level 1; Category B1 — level 2; Category B2 and B2L — level 2**. The Module 8 examination, under Appendix II, is identical for every category: **24 multiple-choice questions in 30 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 8 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
@@ -60,10 +67,6 @@ Apply the standard and the applications follow. **Take-off and climb** live on d
 **On the ramp:** before a performance-related defect investigation, write down the day's pressure, temperature and elevation and compute the density altitude. Half of 'the aircraft underperformed' is the atmosphere performing exactly as modelled.
 
 **Key terms:** *Dynamic pressure (q)* — ½ρV² — the pressure equivalent of motion through air; the quantity pitot systems measure and aerodynamic forces scale with. *Indicated airspeed (IAS)* — Airspeed read from an instrument calibrated to ISA sea-level density, uncorrected for position and compressibility errors. *True airspeed (TAS)* — The aircraft's actual speed through the air mass; exceeds IAS as density falls with altitude. *High, hot and humid* — The three conditions that each reduce air density and therefore aircraft performance.
-
-<img src="/figures/originals/true-airspeed-fig10-43-easa-m8-1-4.jpg" alt="An analog true airspeed indicator. The pilot manually aligns the outside air temperature with the pressure altitude scale, resulting in an indication of true airspeed" width="720" loading="lazy" decoding="async">
-
-*Figure — An analog true airspeed indicator. The pilot manually aligns the outside air temperature with the pressure altitude scale, resulting in an indication of true airspeed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-43 (U.S. Government work, public domain).*
 
 
 ---

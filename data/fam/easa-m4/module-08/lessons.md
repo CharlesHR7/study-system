@@ -8,6 +8,11 @@
 
 An **open-loop** system gives an order and hopes: a simple heater control sets a power level and trusts the result; nothing reports back. A **closed-loop** system — a **servomechanism** — measures its own result and corrects it: the demanded position (the **input**) is compared with the actual position (the **output**) reported by a sensor, and the difference — the **error signal** — drives the output until the error is zero. The loop, not the motor, is the invention: demand, measure, compare, correct, forever.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m4-8-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 The vocabulary is the syllabus's own: **feedback** is the return path carrying the output's measurement back to the comparison; the system is **closed-loop** because that path closes the circle. Every closed loop inherits the same character: it corrects disturbances it was never told about (a gust on a control surface, a load on a shaft), it can be made accurate beyond the accuracy of its parts — and it can **oscillate** if its corrections arrive too late or too strong, a failure mode open loops never suffer because they never correct anything.
 
 Aircraft are full of both. A landing-light switch is open loop. An autopilot holding a heading, a fuel valve servo holding a scheduled position, a cabin-temperature control holding a sensed temperature — closed loops all, each with a sensor, a comparison and a drive. Naming the loop in a system is the first act of understanding it: where is the demand, where is the measurement, where do they meet?
@@ -15,10 +20,6 @@ Aircraft are full of both. A landing-light switch is open loop. An autopilot hol
 **On the ramp:** for any servo fault, draw the loop before touching the hardware: demand, sensor, comparison, drive, feedback. A fault is a break or a lie somewhere on that circle, and the drawing tells you the five places it can live.
 
 **Key terms:** *Servomechanism* — A closed-loop control system that drives an output to a demanded value using feedback of the output's actual state. *Open-loop system* — A control system with no feedback: the output is not measured or corrected. *Error signal* — The difference between the demanded value and the measured actual value, which drives a servo's correction. *Feedback* — The return of a measurement of the output to the input comparison point of a control system.
-
-<img src="/figures/originals/analog-autopilot-fig10-111-easa-m4-8-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
-
-*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
 
 
 ---
@@ -29,15 +30,16 @@ Aircraft are full of both. A landing-light switch is open loop. An autopilot hol
 
 A **follow-up** is the feedback element's mechanical form in classic servos: as the output moves, the follow-up moves the sensor (or the valve, or the reference) with it, so the error shrinks as the output approaches the demand — the output literally follows up its own order until the order is fulfilled. In the old autopilot servos the follow-up was a cable and pulley re-centring the valve; in modern ones it is the position transducer's signal. The word survives because the idea is identical.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m4-8-2.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 The **analogue transducer** is the translator between the physical world and the loop: a device converting position, pressure or temperature into a proportional electrical signal — analogue, continuous, every value meaningful. The synchro and the LVDT of the next lessons are position transducers; the tachogenerator of the final module transduces speed. A servo is only as honest as its transducer: the loop will drive the output faithfully to wherever the transducer **says** it is, true or false.
 
 **On the ramp:** a servo driving hard against a stop with zero indicated error is usually believing a lying transducer. The loop is innocent; it achieved exactly the position it was told it had. Test the witness before the muscle.
 
 **Key terms:** *Negative feedback (servo)* — Feedback that opposes the demand, so the loop settles when measurement cancels demand. *Follow-up* — The feedback arrangement by which the output's movement reduces the error signal as the demand is approached. *Analogue transducer* — A device converting a physical quantity (position, pressure, temperature) into a proportional continuous electrical signal. *Summing point* — The point in a control loop where demand and feedback are compared to produce the error signal.
-
-<img src="/figures/originals/analog-autopilot-fig10-111-easa-m4-8-2.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
-
-*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
 
 
 ---

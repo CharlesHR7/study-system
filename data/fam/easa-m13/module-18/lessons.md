@@ -8,19 +8,21 @@
 
 Oxygen is two systems wearing one name. The **crew system** serves the flight deck on demand: stored **gaseous oxygen** in high-pressure cylinders, regulated down, delivered to **diluter-demand** masks (mixing cabin air with oxygen as altitude demands) or **pressure-demand** masks (forcing oxygen under pressure at the altitudes where lungs alone cannot draw it), with quick-donning masks stowed at each pilot's hand — five seconds, one hand, a certification stopwatch behind the design. The **passenger system** serves the cabin in the emergency only: masks that **drop automatically** when cabin altitude exceeds its threshold (about 14,000 ft), fed by **chemical generators** or a gaseous distribution, flowing continuously for the minutes of the emergency descent.
 
+<img src="/figures/originals/demand-regulator-fig16-19-easa-m13-18-1.jpg" alt="A demand regulator and demand-type mask work together to control flow and conserve oxygen…" width="720" loading="lazy" decoding="async">
+
+*Figure — A demand regulator and demand-type mask work together to control flow and conserve oxygen… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-19 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/chemical-oxygen-fig16-7-easa-m13-18-1.jpg" alt="A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator" width="720" loading="lazy" decoding="async">
+
+*Figure — A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-7 (U.S. Government work, public domain).*
+
+
 The layout's logic is time: the passenger system is sized for the descent to breathable air, the crew system for the whole flight's worst case including smoke protection (masks with goggles, 100% oxygen, the flight deck's fire-fighting breath). Indication — cylinder pressure, system armed state, passenger oxygen deployed/passed — and the control panel's test and reset functions complete the map the next lessons detail.
 
 **On the ramp:** quick-donning means five seconds with one hand while the other hand flies. A mask stowage found tangled or a hose trapped is a certification failure discovered by inspection — the stopwatch is always running.
 
 **Key terms:** *Diluter-demand mask* — A crew mask mixing cabin air with oxygen on the wearer's demand, the proportion rising with altitude. *Pressure-demand mask* — A mask delivering oxygen under pressure, required at altitudes where demand breathing is insufficient. *Quick-donning mask* — A crew oxygen mask designed to be donned within five seconds with one hand. *Chemical oxygen generator* — A device producing oxygen by chemical reaction (chlorate candle) once activated, for a fixed duration. *Drop-out masks* — Passenger masks deployed automatically from the PSUs when cabin altitude exceeds its threshold.
-
-
-<img src="/figures/originals/demand-regulator-fig16-19-easa-m13-18-1.jpg" alt="A demand regulator and demand-type mask work together to control flow and conserve oxygen…" width="720" loading="lazy" decoding="async">
-
-*Figure — A demand regulator and demand-type mask work together to control flow and conserve oxygen… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-19 (U.S. Government work, public domain).*
-<img src="/figures/originals/chemical-oxygen-fig16-7-easa-m13-18-1.jpg" alt="A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator" width="720" loading="lazy" decoding="async">
-
-*Figure — A sodium chlorate solid oxygen candle is at the core of a chemical oxygen generator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-7 (U.S. Government work, public domain).*
 
 
 ---

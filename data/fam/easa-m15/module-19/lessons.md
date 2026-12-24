@@ -20,15 +20,16 @@ The installed engine lives in a compartment built around three duties, and the s
 
 The **engine mounts** carry everything the engine does into the airframe: its weight, its thrust, its torque, its gyroscopic and manoeuvre loads, and the crash cases of the certification basis. Forged or fabricated mount structures pick up the engine at its mount points and deliver the loads to the pylon or airframe through defined load paths, with **fail-safe** provision — no single failure may release the engine. Between engine and structure, **anti-vibration mounts** (elastomeric or spring-damper units) isolate the airframe from the engine's vibration and the engine from the airframe's flexing; their condition — cracking, sagging, fluid loss in damped types — sets how much vibration the whole installation lives with.
 
+<img src="/figures/originals/fail-safe-fig1-30-easa-m15-19-2.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
+
 Mount inspection is dimensional and patient: cracks at welds and lugs, corrosion under fittings, elongation of bolt holes, torque and security of the great bolts themselves, and the condition of the electrical bonding that crosses the mount (the engine must not be electrically isolated from the airframe — lightning and static demand the bond). An engine change is, at its centre, a mount operation: the engine is lifted, offered, aligned and secured exactly as the manual's sequence writes it.
 
 **On the ramp:** never let an engine hang on part of its mounts 'for a moment' outside the manual's procedure. The load paths are designed for the states the manual describes — improvised states have improvised strengths.
 
 **Key terms:** *Engine mount* — The structure that attaches the engine to the airframe and carries its weight, thrust, torque and inertia loads. *Anti-vibration mount* — A resilient mounting unit that isolates engine and airframe vibration from each other. *Fail-safe* — A design principle by which no single failure causes loss of the function — here, retention of the engine. *Bonding* — The electrical connection of parts to equalise potential, protecting against lightning and static. *Pylon* — The structure that carries a wing- or fuselage-mounted engine and joins it to the airframe.
-
-<img src="/figures/originals/fail-safe-fig1-30-easa-m15-19-2.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
-
-*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
 
 
 ---

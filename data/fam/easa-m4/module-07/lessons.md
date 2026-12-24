@@ -36,6 +36,11 @@ Construction decides repairability. A lifted pad on a single-sided board is a nu
 
 Two mounting generations share the modern board. **Through-hole** components pass their leads through plated holes and are soldered on the far side — mechanically strong, easy to probe and to replace, and still the choice for connectors, heavy parts and high-power devices. **Surface-mount** components (SMD) sit on pads on the same face, held by solder paste reflowed in an oven: far smaller, mountable on both faces, placed by machine at speed — and correspondingly harder to probe, to rework and to identify, their values often coded in digits or not marked at all.
 
+<img src="/figures/originals/premarked-lacing-fig3-25-easa-m4-7-3.jpg" alt="A premarked location for a lacing hole, which is punched through the fabric with a pencil" width="720" loading="lazy" decoding="async">
+
+*Figure — A premarked location for a lacing hole, which is punched through the fabric with a pencil — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-25 (U.S. Government work, public domain).*
+
+
 Soldering is the joint's whole story. A good joint is wetted — solder flowed onto pad and lead, bright and concave; a **dry (cold) joint** is grainy and dull, a connection in appearance only, and the classic source of intermittents. **Solder bridges** short adjacent pads; insufficient solder starves the joint mechanically. The board's enemies at rework are heat and force: pads lift, barrels crack, and an SMD removed carelessly takes its pads with it.
 
 Identification discipline closes the lesson: components are located by **reference designators** (R12, C7, Q3, U2) silk-screened on the board and used by the schematic and the manual alike. Work is specified by designator, not by 'the small black one near the edge' — and a board returned with components in each other's places is a board whose designators were not read.
@@ -43,10 +48,6 @@ Identification discipline closes the lesson: components are located by **referen
 **On the ramp:** photograph or sketch the board before rework, designators visible. Memory is not a configuration record, and the second hour of a repair is a bad time to discover which way round the unmarked SMD came off.
 
 **Key terms:** *Through-hole mounting* — Mounting in which component leads pass through plated holes in the board and are soldered on the opposite face. *Surface-mount device (SMD)* — A component mounted directly on surface pads, without leads through the board. *Dry joint* — A defective soldered joint that appears connected but makes poor or intermittent contact; dull and grainy in appearance. *Reference designator* — The code (R, C, Q, U + number) identifying a component's position on the board and in the schematic.
-
-<img src="/figures/originals/premarked-lacing-fig3-25-easa-m4-7-3.jpg" alt="A premarked location for a lacing hole, which is punched through the fabric with a pencil" width="720" loading="lazy" decoding="async">
-
-*Figure — A premarked location for a lacing hole, which is punched through the fabric with a pencil — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-25 (U.S. Government work, public domain).*
 
 
 ---

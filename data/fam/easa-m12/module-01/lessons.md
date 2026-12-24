@@ -8,18 +8,6 @@
 
 A helicopter rotor is an aerofoil system that carries its own propulsion with it. The vocabulary of sub-module 12.1 is the working language of every later module, so it is fixed first. The **rotor disc** is the circle swept by the blade tips; the **tip-path plane** is the plane in which the tips actually travel, which tilts as the controls move. Each blade rotates about three axes at the hub: it **flaps** (up and down), **feathers** (changes pitch about its own long axis) and **leads and lags** (swings fore and aft in the plane of rotation). **Coning** is the upward angle the blades assume under lift, balanced against centrifugal force; **solidity** is the ratio of total blade area to disc area.
 
-Two consequences of rotation dominate the aerodynamics. First, blade speed varies along the span and, in forward flight, from one side of the disc to the other — the seed of dissymmetry of lift, taken up in Lesson 1.3. Second, a spinning rotor is a gyroscope, and it answers control inputs with **gyroscopic precession**: a force applied at one point of the disc shows its maximum effect about 90 degrees later in the direction of rotation. That single fact explains why pitch links act where they do on the swashplate, and why the controls of Lesson 12.2 are rigged the way they are.
-
-**On the ramp:** learn the three blade motions as three hinges in your hand: flap up-down, feather twist, lead-lag swing. Every rotor head you will ever inspect is a different mechanical answer to those same three freedoms.
-
-**Key terms:** *Rotor disc* — The circular area swept by the rotating blades. *Tip-path plane* — The plane in which the blade tips travel; it tilts in response to cyclic control. *Flapping* — The up-and-down movement of a blade about its flapping hinge, in response to lift variations. *Feathering* — Rotation of a blade about its own longitudinal (pitch-change) axis, varying its pitch angle. *Coning* — The upward inclination of the blades under lift, opposed by centrifugal force.
-
-
-<img src="/figures/originals/feathering-installation-fig7-57-easa-m12-1-1.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
-
-*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
-
-
 <img src="/figures/originals/fully-articulated-fig4-8-easa-m12-1-1.jpg" alt="Fully articulated rotor blade with flapping hinge" width="720" loading="lazy" decoding="async">
 
 *Figure — Fully articulated rotor blade with flapping hinge — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-8 (U.S. Government work, public domain).*
@@ -33,9 +21,13 @@ Two consequences of rotation dominate the aerodynamics. First, blade speed varie
 <img src="/figures/originals/compressor-blade-fig1-49-easa-m12-1-1.jpg" alt="Common designs of compressor blade attachment to the rotor disc" width="720" loading="lazy" decoding="async">
 
 *Figure — Common designs of compressor blade attachment to the rotor disc — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-49 (U.S. Government work, public domain).*
-<img src="/figures/originals/constant-speed-fig7-24-easa-m12-1-1.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
 
-*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+Two consequences of rotation dominate the aerodynamics. First, blade speed varies along the span and, in forward flight, from one side of the disc to the other — the seed of dissymmetry of lift, taken up in Lesson 1.3. Second, a spinning rotor is a gyroscope, and it answers control inputs with **gyroscopic precession**: a force applied at one point of the disc shows its maximum effect about 90 degrees later in the direction of rotation. That single fact explains why pitch links act where they do on the swashplate, and why the controls of Lesson 12.2 are rigged the way they are.
+
+**On the ramp:** learn the three blade motions as three hinges in your hand: flap up-down, feather twist, lead-lag swing. Every rotor head you will ever inspect is a different mechanical answer to those same three freedoms.
+
+**Key terms:** *Rotor disc* — The circular area swept by the rotating blades. *Tip-path plane* — The plane in which the blade tips travel; it tilts in response to cyclic control. *Flapping* — The up-and-down movement of a blade about its flapping hinge, in response to lift variations. *Feathering* — Rotation of a blade about its own longitudinal (pitch-change) axis, varying its pitch angle. *Coning* — The upward inclination of the blades under lift, opposed by centrifugal force.
 
 
 ---
@@ -44,15 +36,16 @@ Two consequences of rotation dominate the aerodynamics. First, blade speed varie
 
 A single main rotor turning one way tries to turn the fuselage the other way — **torque reaction**, Newton's third law applied to the whole aircraft. Directional control is the business of opposing it. The classic answer is the **tail rotor**: a small rotor on the tailboom whose thrust, varied by the pedals, balances torque and yaws the aircraft. Alternatives the syllabus names alongside it include **bleed-air systems** (the NOTAR concept, using fan air and the Coandă effect along the tailboom, with a jet thruster for yaw) and, by design, tandem and coaxial rotors whose torques cancel. Whatever the device, its demand follows main-rotor torque: more power, more anti-torque required — which is why tail-rotor thrust is a power bill the aircraft pays on every flight.
 
+<img src="/figures/originals/tail-rotor-fig4-16-easa-m12-1-2.jpg" alt="The tail rotor driveshaft is connected to both the main transmission and the tail rotor transmission" width="720" loading="lazy" decoding="async">
+
+*Figure — The tail rotor driveshaft is connected to both the main transmission and the tail rotor transmission — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-16 (U.S. Government work, public domain).*
+
+
 The tail rotor's thrust does not only yaw; it also pushes the whole aircraft sideways. Uncorrected, a helicopter in the hover drifts in the direction of tail-rotor thrust — the **translating tendency**. Designers correct it in built-in ways: the main-rotor mast may be tilted slightly, the cyclic rigged with a lateral offset, or the controls arranged so the hover attitude sits with a slight slope. The mechanic's interest is practical: these corrections are rigging and geometry, set in the approved data, and a helicopter that hangs noticeably crooked or drifts against its correction is telling you something about its rigging or its anti-torque system.
 
 **On the ramp:** power and anti-torque are one conversation: any snag report about yaw behaviour must be read together with the power that was being used when it appeared.
 
 **Key terms:** *Torque reaction* — The tendency of the fuselage to rotate opposite to the main rotor, in reaction to the torque driving the rotor. *Tail rotor* — A small rotor at the tail whose variable thrust counters torque and provides yaw control. *Translating tendency* — The sideways drift of the helicopter caused by tail-rotor thrust, corrected by built-in rigging or mast tilt. *Anti-torque control* — The pilot's yaw control (pedals) varying the thrust of the tail rotor or equivalent device. *Coandă effect* — The tendency of a jet of air to follow a curved surface, used by bleed-air (NOTAR) anti-torque systems along the tailboom.
-
-<img src="/figures/originals/tail-rotor-fig4-16-easa-m12-1-2.jpg" alt="The tail rotor driveshaft is connected to both the main transmission and the tail rotor transmission" width="720" loading="lazy" decoding="async">
-
-*Figure — The tail rotor driveshaft is connected to both the main transmission and the tail rotor transmission — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-16 (U.S. Government work, public domain).*
 
 
 ---
@@ -61,15 +54,16 @@ The tail rotor's thrust does not only yaw; it also pushes the whole aircraft sid
 
 In forward flight the two halves of the disc live in different winds. The **advancing blade**, moving into the airflow, sees its rotational speed plus the aircraft's speed; the **retreating blade** sees rotational speed minus aircraft speed. Lift would therefore be far greater on the advancing side — **dissymmetry of lift** — were it not compensated. The compensation is flapping: the advancing blade, lifting more, flaps up, which reduces its angle of attack; the retreating blade flaps down, increasing its angle. Blade flapping (or its equivalent in hingeless heads) equalises lift across the disc, at the price of the retreating blade working ever closer to the stall as speed rises.
 
+<img src="/figures/originals/dissymmetry-of-fig5-94-easa-m12-1-3.jpg" alt="Dissymmetry of lift for rotor blades" width="720" loading="lazy" decoding="async">
+
+*Figure — Dissymmetry of lift for rotor blades — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-94 (U.S. Government work, public domain).*
+
+
 That limit is **blade tip stall** — retreating-blade stall: at high forward speed, high weight, high altitude or abrupt manoeuvre, the retreating blade's outer section exceeds its stalling angle, lift collapses on that side, and the helicopter pitches and rolls in the classic warning pattern. The second compensation in this lesson is the **Coriolis effect**: as a blade flaps up it moves closer to the mast, its mass concentrates, and — like a skater pulling in her arms — it tries to speed up; flapping down, it tries to slow down. Fully articulated heads absorb this with lead-lag hinges and dampers; the effect is also why **compensation** by geometry (delta hinges, underslinging) appears in rotor head design.
 
 **On the ramp:** retreating-blade stall is a speed-and-loading limit, not a defect — but its symptoms in a snag report (pitch-up, roll, vibration at speed) must never be written off without checking blade condition and rigging first.
 
 **Key terms:** *Dissymmetry of lift* — The unequal lift between the advancing and retreating sides of the disc in forward flight, compensated by blade flapping. *Advancing blade* — The blade moving forward into the relative airflow, experiencing rotational speed plus flight speed. *Retreating blade* — The blade moving rearward, experiencing rotational speed minus flight speed, working at higher angles of attack. *Blade tip stall* — Stalling of the retreating blade's tip region when its angle of attack exceeds the stalling angle — the practical forward-speed limit of the rotor. *Coriolis effect* — The tendency of a flapping blade to speed up as it flaps up (mass moving inboard) and slow down as it flaps down, absorbed by lead-lag hinges, dampers or geometry.
-
-<img src="/figures/originals/dissymmetry-of-fig5-94-easa-m12-1-3.jpg" alt="Dissymmetry of lift for rotor blades" width="720" loading="lazy" decoding="async">
-
-*Figure — Dissymmetry of lift for rotor blades — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-94 (U.S. Government work, public domain).*
 
 
 ---

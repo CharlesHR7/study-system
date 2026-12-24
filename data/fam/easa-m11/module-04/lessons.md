@@ -36,20 +36,6 @@ The **control surface attachment** half of the sub-module is the hinge story: su
 
 Sub-module 11.3.4 takes the surfaces that Module 11.1 animated — ailerons, elevators, rudders, spoilers, flaps and their tabs — and asks how they are **built, attached and balanced**. Their construction is a study in stiffness per kilogram: a surface must be light (it hangs at the extremity of the structure) yet torsionally stiff (a flexible surface flutters and loses effectiveness). The classic answer is a small torsion box of its own: a spar at the hinge line, ribs, and skin — metal, or increasingly composite sandwich — closed at the trailing edge, with the whole surface sealed against water ingress and drained against the water that gets in anyway.
 
-**Attachment** is by hinges designed in depth: several hinge brackets along the span, bearings that can be inspected for play, and attachment bolts whose failure is contained by the remaining hinges. Wear at hinges shows as **free play** at the trailing edge, and every surface has a free-play limit in the manual — because free play is not slack, it is a flutter invitation and a loss of control precision measured in millimetres.
-
-**Balancing** closes the sub-module, and it is the practical form of Module 11.1(b)'s mass-balance lesson: surfaces are balanced **aerodynamically** — by area ahead of the hinge, by balance panels and tabs — and by **mass**, with balance weights in the nose of the surface ahead of the hinge line. After manufacture, repair or repaint, the surface's balance is checked by weighing and moment measurement against the manual's limits, and adjusted by adding or removing balance weight — never by guesswork, and the record of the check is part of the release.
-
-**On the ramp:** measure free play the way the manual says, at the place the manual says. 'Feels fine' is not a limit; the dial gauge is.
-
-**Key terms:** *Free play* — Lost motion at a control surface's trailing edge due to wear in hinges and linkages, limited by the manual because of flutter risk. *Balance weight* — Mass fitted ahead of a control surface's hinge line to achieve the required mass balance. *Hinge line* — The axis about which a control surface rotates. *Composite sandwich* — A construction of two skins bonded to a light core, giving high stiffness for low weight. *Aerodynamic balance* — Reduction of hinge moment by surface area or panels ahead of the hinge line.
-
-
-<img src="/figures/originals/large-aircraft-fig3-17-easa-m11-4-3.jpg" alt="Large aircraft weight and balance calculation diagram" width="720" loading="lazy" decoding="async">
-
-*Figure — Large aircraft weight and balance calculation diagram — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-17 (U.S. Government work, public domain).*
-
-
 <img src="/figures/originals/transport-flight-fig1-56-easa-m11-4-3.jpg" alt="Typical flight control surfaces on a transport category aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical flight control surfaces on a transport category aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-56 (U.S. Government work, public domain).*
@@ -58,9 +44,20 @@ Sub-module 11.3.4 takes the surfaces that Module 11.1 animated — ailerons, ele
 <img src="/figures/originals/flight-control-fig1-49-easa-m11-4-3.jpg" alt="Flight control surfaces move the aircraft around the three axes of flight" width="720" loading="lazy" decoding="async">
 
 *Figure — Flight control surfaces move the aircraft around the three axes of flight — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-49 (U.S. Government work, public domain).*
+
+
+**Attachment** is by hinges designed in depth: several hinge brackets along the span, bearings that can be inspected for play, and attachment bolts whose failure is contained by the remaining hinges. Wear at hinges shows as **free play** at the trailing edge, and every surface has a free-play limit in the manual — because free play is not slack, it is a flutter invitation and a loss of control precision measured in millimetres.
+
 <img src="/figures/originals/servo-tab-fig1-72-easa-m11-4-3.jpg" alt="Servo tabs can be used to position flight control surfaces in case of hydraulic failure" width="720" loading="lazy" decoding="async">
 
 *Figure — Servo tabs can be used to position flight control surfaces in case of hydraulic failure — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-72 (U.S. Government work, public domain).*
+
+
+**Balancing** closes the sub-module, and it is the practical form of Module 11.1(b)'s mass-balance lesson: surfaces are balanced **aerodynamically** — by area ahead of the hinge, by balance panels and tabs — and by **mass**, with balance weights in the nose of the surface ahead of the hinge line. After manufacture, repair or repaint, the surface's balance is checked by weighing and moment measurement against the manual's limits, and adjusted by adding or removing balance weight — never by guesswork, and the record of the check is part of the release.
+
+**On the ramp:** measure free play the way the manual says, at the place the manual says. 'Feels fine' is not a limit; the dial gauge is.
+
+**Key terms:** *Free play* — Lost motion at a control surface's trailing edge due to wear in hinges and linkages, limited by the manual because of flutter risk. *Balance weight* — Mass fitted ahead of a control surface's hinge line to achieve the required mass balance. *Hinge line* — The axis about which a control surface rotates. *Composite sandwich* — A construction of two skins bonded to a light core, giving high stiffness for low weight. *Aerodynamic balance* — Reduction of hinge moment by surface area or panels ahead of the hinge line.
 
 
 ---

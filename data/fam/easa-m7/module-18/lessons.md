@@ -40,19 +40,21 @@ Two of the most consequential ground operations involve putting fluids onto the 
 
 **De-icing and anti-icing** protect the aircraft's aerodynamics, and the syllabus insists on the distinction this module's questions will test. **De-icing removes** the frost, ice and snow already adhering to the aircraft. **Anti-icing protects** the clean aircraft against further accumulation for a limited time, using fluids whose protection is measured by the **holdover time** — the estimated period the fluid will keep working under the prevailing precipitation, counted **from the start of the final application**. The sequence is therefore fixed: clean first, then protect; protection sprayed over contamination merely seals the contamination in. Fluids are type-specific, applied heated and at the specified concentration and coverage, with intakes, probes, sensors and windows protected from both the contamination and the treatment. If the holdover time expires before take-off, the aircraft is not "probably still fine" — it is re-inspected and, if necessary, treated again, because frozen contamination on a wing destroys lift out of all proportion to its thickness.
 
+<img src="/figures/originals/no-direct-fig15-39-easa-m7-18-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
+
+*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m7-18-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
+
 Fluid quality is the quiet half of fuelling discipline. The grade is verified against the aircraft's requirement — a turbine aircraft fuelled with the wrong fuel, or a piston aircraft given turbine fuel, may run just long enough to get airborne — and the fuel is checked for **water and contamination** by the sampling and drain checks the procedures require, because water settles, microbes grow at the fuel-water interface in stored fuel, and the bowser's filters are a defence, not a guarantee. Quantity is likewise verified by more than the uplift figure: the gauges, the calculation and the paperwork must agree before the aircraft departs.
 
 **On the ramp:** in fuelling, respect the vapour you cannot see; in de-icing, respect the clock you can. Bonding leads and holdover times are both cheap protections that only fail when somebody decides they are formalities.
 
 **Key terms:** *Bonding* — electrically connecting the aircraft and the fuelling vehicle so both are at the same potential, preventing a static discharge spark during fuelling. *Overwing fuelling* — fuelling through the tank filler opening with a hand-held nozzle, requiring particular care with bonding and splashing. *Holdover time* — the estimated time an anti-icing fluid will protect the aircraft, counted from the start of the final application. *De-icing* — removing frost, ice and snow already adhering to the aircraft's surfaces. *Anti-icing* — applying fluid to a clean aircraft to protect it against contamination for a limited time.
-
-
-<img src="/figures/originals/no-direct-fig15-39-easa-m7-18-3.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
-
-*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-<img src="/figures/originals/probes-thermal-fig15-14-easa-m7-18-3.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
-
-*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 
 
 ---

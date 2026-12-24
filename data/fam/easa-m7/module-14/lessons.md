@@ -8,6 +8,11 @@
 
 Every sheet-metal part begins flat, and it is right or wrong before the first bend is made. **Marking out is the transfer of the part's finished shape onto the flat sheet** — its outline, its holes, its bend lines — laid out so that when the bends are made, every flange, hole and edge arrives where the drawing intended it. The craft looks like drawing on metal. It is actually arithmetic done with a scriber, and its errors are permanent: metal removed in the wrong place cannot be put back.
 
+<img src="/figures/originals/flat-pattern-fig4-130-easa-m7-14-1.jpg" alt="Flat pattern layout" width="720" loading="lazy" decoding="async">
+
+*Figure — Flat pattern layout — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-130 (U.S. Government work, public domain).*
+
+
 Work from the approved data, always: the drawing or repair scheme gives the finished dimensions, the material, its thickness and temper, and the bend radii permitted. From those, the flat pattern is developed — the subject of Lesson 14.2 — and marking out transfers that pattern to the sheet. The tools are chosen to inform without injuring. Layout lines are scribed lightly or marked with the markers the practice allows; **a deep scribe line is a stress raiser and a crack starter**, and on many materials and parts a pencil or approved marker is specified instead of a scriber for exactly that reason. Centre lines and hole centres are marked with the precision the part's function needs, and holes near a bend are positioned remembering that **material near a bend stretches and moves**: a hole laid out too close to a bend line will distort into an oval when the bend is made, so the data's minimum distances from bend to hole and bend to edge are part of the layout, not details to discover afterwards.
 
 Accuracy in marking out is protected by method, not by eyesight alone. Measure from a datum — one true edge or line from which all dimensions are taken — rather than chaining measurement from feature to feature, because chained measurements add their errors at every step. Check the layout against the drawing before any cutting: dimensions, hole positions, bend lines and, critically, **which side of each bend line the flange lies on and in which direction it will fold**. A part marked as the mirror image of itself is the classic marking-out failure, and it is made entirely at this stage, with the sheet still flat and the mistake still cheap — if it is caught. Handedness is checked against the drawing, against the part it replaces where that part is available, and by thinking the bends through in sequence before metal is cut.
@@ -20,10 +25,6 @@ Finally, marking out includes the allowances that are not part of the finished p
 
 **Key terms:** *Marking out* — transferring a part's flat pattern — outline, holes and bend lines — onto the sheet before cutting and forming. *Datum* — the single true edge or line from which all layout dimensions are measured. *Flat pattern* — the developed flat shape of a part, including the material its bends will consume. *Grain direction* — the direction imparted to sheet metal by rolling, affecting how it may be bent without cracking. *Stress raiser* — a notch, scratch or sharp feature that concentrates stress and can start a crack.
 
-<img src="/figures/originals/flat-pattern-fig4-130-easa-m7-14-1.jpg" alt="Flat pattern layout" width="720" loading="lazy" decoding="async">
-
-*Figure — Flat pattern layout — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-130 (U.S. Government work, public domain).*
-
 
 ---
 
@@ -31,7 +32,32 @@ Finally, marking out includes the allowances that are not part of the finished p
 
 When a sheet is bent, the outside of the bend stretches and the inside compresses, and somewhere between the two faces lies a layer that does neither: the **neutral axis**. The length of the finished part along that neutral layer is the same before and after bending — and that single fact is the whole basis of the flat-pattern calculation. **Bend allowance is the length of material consumed by one bend, measured along the neutral axis through the bend.** Add the flat lengths of the legs, add the bend allowance for each bend, and you have the length of flat sheet the part needs. Leave it out, or calculate it wrongly, and the finished part is short or long by exactly your error, however beautifully it is bent.
 
+<img src="/figures/originals/neutral-axis-fig4-126-easa-m7-14-2.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-128-easa-m7-14-2.jpg" alt="Bend allowance" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-127-easa-m7-14-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bend-allowance-fig4-120-easa-m7-14-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
+
+
 What decides the allowance? Three things, and the examination expects you to name them rather than to recite a universal number: **the material thickness, the inside bend radius, and the angle of the bend**. A thicker sheet, bent to a larger radius, through a greater angle, consumes more material along its neutral axis. The position of the neutral axis itself shifts slightly with radius and thickness — it lies not exactly at mid-thickness but somewhat towards the inside of the bend, and the standard tables and formulae account for that shift. This is the point at which this course teaches the discipline the syllabus intends: **there is no single bend allowance figure to memorise, because the value depends on thickness, radius, angle and material**. The approved data, the structural repair manual and the standard bend-allowance tables and formulae give the value or the means of calculating it for the case in hand; the technician's competence is knowing what the allowance is, what drives it, and where its value comes from — never inventing a number and calling it standard.
+
+<img src="/figures/originals/bend-allowance-fig4-129-easa-m7-14-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
+
+*Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
+
 
 The companion idea is **setback**: the distance from the bend's tangent point — where the bend actually begins — to the mould point where the two flat faces, extended, would meet. Setback is how the allowance is used at the bench: it positions the bend line on the flat sheet so that the flange, after bending, measures what the drawing says. In practical layout the sequence is: take the finished dimensions from the drawing; for each bend, determine the setback and the bend allowance from the tables or formula for that thickness, radius and angle; lay out the flat lengths between bend lines accordingly; and mark the bend lines where the brake or folder must grip the sheet.
 
@@ -44,29 +70,6 @@ Errors here have a signature: the part is the right shape and the wrong size, co
 **Key terms:** *Bend allowance* — the length of material consumed by a bend, measured along the neutral axis through the bend. *Neutral axis* — the layer within a bend that neither stretches nor compresses, whose length is unchanged by bending. *Setback* — the distance from the tangent point of a bend to the mould point where the extended flat faces would meet. *Inside bend radius* — the radius of the inner face of a bend, one of the factors deciding bend allowance. *Mould point* — the point where the extended planes of two flat faces of a bent part would intersect.
 
 
-<img src="/figures/originals/neutral-axis-fig4-126-easa-m7-14-2.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
-
-*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/bend-allowance-fig4-129-easa-m7-14-2.jpg" alt="Bend allowance for bends less than 90°" width="720" loading="lazy" decoding="async">
-
-*Figure — Bend allowance for bends less than 90° — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-129 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/bend-allowance-fig4-128-easa-m7-14-2.jpg" alt="Bend allowance" width="720" loading="lazy" decoding="async">
-
-*Figure — Bend allowance — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/bend-allowance-fig4-127-easa-m7-14-2.jpg" alt="Bend allowance for a 90° bend" width="720" loading="lazy" decoding="async">
-
-*Figure — Bend allowance for a 90° bend — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-127 (U.S. Government work, public domain).*
-<img src="/figures/originals/bend-allowance-fig4-120-easa-m7-14-2.jpg" alt="Bend allowance terminology" width="720" loading="lazy" decoding="async">
-
-*Figure — Bend allowance terminology — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-120 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 14.3 — Bending and Forming Sheet Metal
@@ -74,6 +77,11 @@ Errors here have a signature: the part is the right shape and the wrong size, co
 Forming turns the flat pattern into the part, and its governing rule is that **metal remembers abuse**. Every bend stretches the outside fibres; bend too sharply, or bend and rebend the same line, and the material work-hardens, thins and finally cracks — sometimes at once, sometimes later in service, which is worse. The approved data protects against this with the **minimum bend radius for the material and thickness**: the smallest inside radius to which that sheet may be bent without cracking. The radius is not a suggestion to be traded against convenience. If the tooling available cannot form the required radius, the part is not formed until tooling that can is found.
 
 The common bench machines divide the work by geometry. The **folding machine (brake)** clamps the sheet and folds a straight bend along a line — the workhorse for flanges and brackets — with the bend line positioned from the marking out and the setback calculation of the previous lessons. **Forming over a block or die**, by hand tools and mallet, shapes curves and local features. **Shrinking and stretching** change a flange's length at its edge to curve a part, and each is used knowing what it does to thickness and surface. Whatever the method, the sequence is planned before the first bend: bends are made in the order that keeps the part accessible to the machine — a flange folded early can block the clamping of a later bend — and the part is checked against the drawing as forming proceeds, not only at the end.
+
+<img src="/figures/originals/shrinking-stretching-fig4-66-easa-m7-14-3.jpg" alt="Shrinking and stretching tools" width="720" loading="lazy" decoding="async">
+
+*Figure — Shrinking and stretching tools — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-66 (U.S. Government work, public domain).*
+
 
 Two defects dominate forming, and both are prevented rather than repaired. **Cracking at the bend** announces that the radius was too small, the grain ran the wrong way, the material or temper was wrong, or the bend line carried a scribe mark or edge damage that started the split. A cracked bend is a scrapped part: cracks are not dressed out of a bend and passed. **Springback** is the quieter fault: the metal, released from the tool, relaxes part-way back towards flat, so the angle formed is less than the angle set. The craft answer is to overbend by the amount experience and trial on a test piece establish for that material, thickness and radius — proved on scrap of the same stock, never first on the part itself.
 
@@ -85,10 +93,6 @@ The formed part is then checked as Lesson 14.4 describes — but the forming han
 
 **Key terms:** *Minimum bend radius* — the smallest inside radius to which a given material and thickness may be bent without cracking, as given in the approved data. *Springback* — the partial return of formed metal towards its flat state when the forming force is released. *Brake* — a folding machine that clamps sheet and folds a straight bend along a line. *Work hardening* — the increase in hardness and brittleness of metal caused by cold working such as bending. *Cladding* — a thin surface layer on sheet metal, applied for corrosion protection, which forming must not damage.
 
-<img src="/figures/originals/shrinking-stretching-fig4-66-easa-m7-14-3.jpg" alt="Shrinking and stretching tools" width="720" loading="lazy" decoding="async">
-
-*Figure — Shrinking and stretching tools — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-66 (U.S. Government work, public domain).*
-
 
 ---
 
@@ -99,6 +103,11 @@ Inspection of sheet metal work closes the loop this sub-module opened: a part la
 Begin with identity and dimensions. The material is confirmed as the specified alloy, temper and thickness — measured, not assumed from the rack it came from. The finished dimensions are checked against the drawing: flange lengths, hole positions and diameters, edge distances, and the angles and radii of the bends. Radii are checked with radius gauges against the minimum the data allows; angles with the appropriate protractor or template. A part outside dimensional tolerance is dispositioned by the data or by an approved repair scheme — **the inspector does not invent a tolerance because the part looks strong**.
 
 Condition comes next, and the bends get the closest look, under good light and magnification where the task requires it. **Any crack at a bend is cause for rejection of the part.** Look for the forming faults of Lesson 14.3 in their finished form: cracks and incipient cracking at bend lines, thinning or distortion at stretched areas, tool marks and scoring deep enough to be stress raisers, damaged cladding, and corrosion protection disturbed and not restored. Holes are checked for roundness — a hole distorted by a too-close bend is a finding, not a curiosity — for burrs, and for correct edge distance. Surface finish and protective treatment are verified as the data requires: the part leaves inspection with its specified protection complete, because corrosion protection applied "later" has a way of being applied never.
+
+<img src="/figures/originals/single-lap-fig4-5-easa-m7-14-4.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
+
 
 Where the part is a repair to structure, inspection extends to the installation: the repair fitted as the scheme drawings show, fastener types, sizes, spacing and edge distances as specified, fasteners correctly formed or torqued as their type requires, and the surrounding structure undisturbed beyond what the scheme permits. The structural repair manual's scheme is the authority for every one of those values; where damage or a proposed repair falls outside the manual's published schemes, the disposition comes from the design organisation through the approved channels — never from the bench, however experienced the bench.
 
@@ -129,6 +138,4 @@ The record is the last act of inspection: material and batch where required, the
 | Edge distance | The distance from a hole centre to the sheet edge, which must meet the specified minimum |
 | Structural repair manual (SRM) | The manufacturer's approved data giving repair schemes and limits for structure |
 
-<img src="/figures/originals/single-lap-fig4-5-easa-m7-14-4.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
 
-*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*

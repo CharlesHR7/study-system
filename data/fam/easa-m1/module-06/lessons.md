@@ -8,15 +8,6 @@
 
 A **graph** is a picture of a relationship: as one quantity changes, another changes with it, and the graph draws that dependence so the eye can take in at once what a table gives one row at a time. The quantity placed under control — the one chosen or measured first — is the **independent variable**, plotted on the horizontal **x-axis**; the quantity that responds is the **dependent variable**, on the vertical **y-axis**. Each pair of values is a **point**, fixed by its two **coordinates**, and the line or curve through the points is the relationship made visible.
 
-Graphs are used for three distinct jobs, and confusing them is the beginner's error. A graph can **display** — show a trend, a limit, a comparison, as a performance chart shows take-off distance growing with temperature. It can **convert** — carry a value from one quantity to another, as a correction curve carries an indicated reading to a corrected one. And it can **interpolate and predict** — give values between measured points, and cautiously beyond them. What a graph can never do is be more accurate than the data or the scale behind it: a small chart read carelessly is an estimate wearing a graph's authority.
-
-The first reading skill is orientation: title, axis labels, units, and the range of each scale, before any value is taken. The second is suspicion of shape: a curve that bends is telling you the relationship is not proportional, and a straight line through the origin is telling you it is. Everything else in this module is technique in service of those two habits.
-
-**On the ramp:** before you read any value off a manual chart, say out loud what each axis is and in what units. Most chart errors are axis errors — the right line read against the wrong scale — and they are prevented in the five seconds before the reading, not after.
-
-**Key terms:** *Graph* — a drawing of the relationship between two quantities. *Axis* — a reference line of a graph, scaled and labelled with its quantity and unit. *Independent variable* — the quantity plotted on the x-axis, chosen or measured first. *Dependent variable* — the quantity plotted on the y-axis, responding to the independent variable. *Coordinates* — the pair of values fixing a point on a graph. *Scale* — the relation between distance on an axis and the quantity it represents.
-
-
 <img src="/figures/originals/bent-axis-fig12-55-easa-m1-6-1.jpg" alt="Bent axis piston motor" width="720" loading="lazy" decoding="async">
 
 *Figure — Bent axis piston motor — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-55 (U.S. Government work, public domain).*
@@ -25,9 +16,20 @@ The first reading skill is orientation: title, axis labels, units, and the range
 <img src="/figures/originals/wing-leveler-fig10-107-easa-m1-6-1.jpg" alt="The wing leveler system on a small aircraft is a vacuum-operated single-axis autopilot. Only the ailerons are controlled…" width="720" loading="lazy" decoding="async">
 
 *Figure — The wing leveler system on a small aircraft is a vacuum-operated single-axis autopilot. Only the ailerons are controlled… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-107 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/neutral-axis-fig4-126-easa-m1-6-1.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
 
 *Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
+
+Graphs are used for three distinct jobs, and confusing them is the beginner's error. A graph can **display** — show a trend, a limit, a comparison, as a performance chart shows take-off distance growing with temperature. It can **convert** — carry a value from one quantity to another, as a correction curve carries an indicated reading to a corrected one. And it can **interpolate and predict** — give values between measured points, and cautiously beyond them. What a graph can never do is be more accurate than the data or the scale behind it: a small chart read carelessly is an estimate wearing a graph's authority.
+
+The first reading skill is orientation: title, axis labels, units, and the range of each scale, before any value is taken. The second is suspicion of shape: a curve that bends is telling you the relationship is not proportional, and a straight line through the origin is telling you it is. Everything else in this module is technique in service of those two habits.
+
+**On the ramp:** before you read any value off a manual chart, say out loud what each axis is and in what units. Most chart errors are axis errors — the right line read against the wrong scale — and they are prevented in the five seconds before the reading, not after.
+
+**Key terms:** *Graph* — a drawing of the relationship between two quantities. *Axis* — a reference line of a graph, scaled and labelled with its quantity and unit. *Independent variable* — the quantity plotted on the x-axis, chosen or measured first. *Dependent variable* — the quantity plotted on the y-axis, responding to the independent variable. *Coordinates* — the pair of values fixing a point on a graph. *Scale* — the relation between distance on an axis and the quantity it represents.
 
 
 ---
@@ -66,6 +68,11 @@ Real manual charts combine everything in this module. A typical performance or c
 
 Two chart families deserve naming. **Correction charts** carry an instrument's or a system's known error and return the corrected value — the graph as conversion, Lesson 6.1's second job. **Limit charts** draw a boundary rather than a value: the permitted region on one side, the prohibited on the other, as an engine's temperature is limited as a function of pressure altitude. Reading a limit chart is a yes-or-no act — the point is inside or outside — and interpolating a boundary to make an outside point come inside is the one graph error that is also a safety error.
 
+<img src="/figures/originals/cg-limits-fig5-5-easa-m1-6-4.jpg" alt="CG limits chart from a typical POH" width="720" loading="lazy" decoding="async">
+
+*Figure — CG limits chart from a typical POH — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (U.S. Government work, public domain).*
+
+
 The closing discipline is recording: a value taken from a chart is recorded with the chart's identity — document, figure, revision — because a graph, like any data, is only valid in its current issue. The number alone, detached from the chart that produced it, cannot be checked later; and an unchecked number, in maintenance, is an unfinished task.
 
 **On the ramp:** trace every chart path physically — ruler on the page, finger on the curve — and say each leg's value as you go. The chart you have traced aloud is a chart you have actually read; the one you glanced at has only been seen.
@@ -97,6 +104,4 @@ The closing discipline is recording: a value taken from a chart is recorded with
 | Correction chart | A graph converting an indicated value to its corrected value |
 | Limit chart | A graph drawing a permitted boundary as a function of another quantity |
 
-<img src="/figures/originals/cg-limits-fig5-5-easa-m1-6-4.jpg" alt="CG limits chart from a typical POH" width="720" loading="lazy" decoding="async">
 
-*Figure — CG limits chart from a typical POH — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (U.S. Government work, public domain).*

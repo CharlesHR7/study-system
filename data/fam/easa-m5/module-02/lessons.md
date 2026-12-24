@@ -32,15 +32,16 @@ You will meet octal in an honoured place: the **ARINC 429 label** — the addres
 
 The AMC1 verb is *demonstration*: you must be able to do these, in either direction, without a converter. **Binary → decimal:** add the weights of the 1 bits. **Decimal → binary:** subtract the largest power that fits, mark the bit, repeat (or divide by 2, reading remainders upwards). **Binary ↔ octal:** group in threes from the right. **Binary ↔ hexadecimal:** group in fours. **Octal/hex → decimal:** go through binary, or multiply out by powers of the base — 2A₁₆ = 2×16 + 10 = 42; 57₈ = 5×8 + 7 = 47.
 
+<img src="/figures/originals/conversion-from-fig3-36-easa-m5-2-3.jpg" alt="Conversion from decimal number to binary number" width="720" loading="lazy" decoding="async">
+
+*Figure — Conversion from decimal number to binary number — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-36 (U.S. Government work, public domain).*
+
+
 Worked: decimal 100. Largest power ≤ 100 is 64 (bit 6); remainder 36; 32 fits (bit 5); remainder 4 (bit 2). So 100 = 1100100₂. Grouped in threes: 1 100 100 = 144₈; in fours: 110 0100 = 64₁₆. Check by weights: 64+32+4 = 100. Every conversion in the examination is this size or smaller — the skill is care, not cleverness: group from the **right**, pad with leading zeros, and check by converting back.
 
 **On the ramp:** in the examination, convert back as your check. Ten seconds of reverse conversion has saved more Module 5 marks than any other habit in this sub-module.
 
 **Key terms:** *Conversion* — Re-expressing the same value in a different number base without changing the value. *Weight (positional value)* — The value a digit contributes by its position — powers of the base, increasing to the left. *Two's complement* — The standard binary representation of negative numbers: invert the bits and add 1; used by aircraft computers for signed values. *Binary coded decimal (BCD)* — A representation in which each decimal digit is stored as its own 4-bit binary group — used in some bus word formats.
-
-<img src="/figures/originals/conversion-from-fig3-36-easa-m5-2-3.jpg" alt="Conversion from decimal number to binary number" width="720" loading="lazy" decoding="async">
-
-*Figure — Conversion from decimal number to binary number — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-36 (U.S. Government work, public domain).*
 
 
 ---

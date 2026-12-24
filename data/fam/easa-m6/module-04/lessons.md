@@ -26,17 +26,6 @@ A wooden airframe is built the way its material asks to be built: **long members
 
 The **spar** is the principal member of the wing: a beam, running spanwise, carrying the bending loads of flight in its top and bottom flanges and the shear in the web between them. Wooden spars take several classic forms — solid rectangular sections machined from selected planks, laminated spars built up from glued strips, box spars with flange members joined by plywood webs, and I-section spars. In each form the principle is identical: the best, straightest-grained material goes into the flanges, where the bending stress lives. **Ribs** give the wing its aerofoil shape and transfer air loads from the skin to the spars; they are light built-up structures — cap strips following the aerofoil curve, joined by vertical and diagonal web members, often as a truss — strong in their plane, delicate out of it, and handled accordingly during maintenance.
 
-The fuselage and the wing are skinned in two traditions. In **plywood-covered construction**, sheet plywood — thin veneers glued with their grains crossed, so the sheet has strength in both directions — is glued and often pinned or screwed to the framework, and works structurally: a plywood skin over a frame of longerons and formers makes a **monocoque or semi-monocoque shell**, in which the skin itself carries a large share of the load. This is the construction of some of the most successful wooden aircraft ever flown — stiff, smooth and aerodynamically clean. In **fabric-covered construction**, the wooden framework carries all the load and the fabric — the subject of the next module — provides the aerodynamic surface. Between the two stands the wooden box structure: wings built as a torsion box around one or two spars, with plywood skin closing the box and giving the wing its resistance to twisting.
-
-Joining is by glue first and mechanical fastening second. Joints are designed so the glue lines are loaded in shear rather than in peel or tension across the joint, and the classic joint of wooden construction is the **scarf joint**, in which two members are tapered and glued over a long overlap, so the joint approaches the strength of the parent wood — the same joint used to repair a spar and to build one. Metal fittings appear where loads concentrate — at wing attachments, undercarriage and engine mounts — bolted or screwed through the wood with the bearing area and protection the data specifies, because a bolt is far stronger than the wood around its hole, and the design respects the weaker partner.
-
-For the maintaining technician, the construction method decides the inspection: a monocoque plywood shell is inspected as a skin that works; a fabric-covered frame is inspected by getting access to the wood inside; a box spar hides its interior from view, and its condition is judged by the access the design provides and by indirect evidence. **Know how the structure carries its load before you judge its condition.**
-
-**On the ramp:** before inspecting a wooden structure, name its load path — spar flanges for bending, plywood skin for torsion and shear, glue lines joining all of it. Then inspect along that path, because that is where failure would matter.
-
-**Key terms:** *Spar* — the principal spanwise beam of a wing, carrying bending loads in its flanges and shear in its web. *Rib* — a light built-up member giving the wing its aerofoil shape and transferring air loads to the spars. *Plywood* — sheet material of thin wood veneers glued with grains crossed, giving strength in both directions. *Monocoque* — a structure in which the outer skin carries a major share of the loads. *Scarf joint* — a glued joint in which the members are tapered and overlapped so the joint approaches the strength of the solid wood.
-
-
 <img src="/figures/originals/wood-wing-fig1-31-easa-m6-4-2.jpg" alt="Examples of wing ribs constructed of wood" width="720" loading="lazy" decoding="async">
 
 *Figure — Examples of wing ribs constructed of wood — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-31 (U.S. Government work, public domain).*
@@ -47,6 +36,10 @@ For the maintaining technician, the construction method decides the inspection: 
 *Figure — Reinforcing tape the same width as the wing ribs is applied over all wing ribs — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-24 (U.S. Government work, public domain).*
 
 
+The fuselage and the wing are skinned in two traditions. In **plywood-covered construction**, sheet plywood — thin veneers glued with their grains crossed, so the sheet has strength in both directions — is glued and often pinned or screwed to the framework, and works structurally: a plywood skin over a frame of longerons and formers makes a **monocoque or semi-monocoque shell**, in which the skin itself carries a large share of the load. This is the construction of some of the most successful wooden aircraft ever flown — stiff, smooth and aerodynamically clean. In **fabric-covered construction**, the wooden framework carries all the load and the fabric — the subject of the next module — provides the aerodynamic surface. Between the two stands the wooden box structure: wings built as a torsion box around one or two spars, with plywood skin closing the box and giving the wing its resistance to twisting.
+
+Joining is by glue first and mechanical fastening second. Joints are designed so the glue lines are loaded in shear rather than in peel or tension across the joint, and the classic joint of wooden construction is the **scarf joint**, in which two members are tapered and glued over a long overlap, so the joint approaches the strength of the parent wood — the same joint used to repair a spar and to build one. Metal fittings appear where loads concentrate — at wing attachments, undercarriage and engine mounts — bolted or screwed through the wood with the bearing area and protection the data specifies, because a bolt is far stronger than the wood around its hole, and the design respects the weaker partner.
+
 <img src="/figures/originals/typical-scarf-fig3-7-easa-m6-4-2.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*
@@ -55,9 +48,18 @@ For the maintaining technician, the construction method decides the inspection: 
 <img src="/figures/originals/making-scarf-fig6-25-easa-m6-4-2.jpg" alt="Making a scarf joint" width="720" loading="lazy" decoding="async">
 
 *Figure — Making a scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-25 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/beveled-scarf-fig6-24-easa-m6-4-2.jpg" alt="Beveled scarf joint" width="720" loading="lazy" decoding="async">
 
 *Figure — Beveled scarf joint — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 6-24 (U.S. Government work, public domain).*
+
+
+For the maintaining technician, the construction method decides the inspection: a monocoque plywood shell is inspected as a skin that works; a fabric-covered frame is inspected by getting access to the wood inside; a box spar hides its interior from view, and its condition is judged by the access the design provides and by indirect evidence. **Know how the structure carries its load before you judge its condition.**
+
+**On the ramp:** before inspecting a wooden structure, name its load path — spar flanges for bending, plywood skin for torsion and shear, glue lines joining all of it. Then inspect along that path, because that is where failure would matter.
+
+**Key terms:** *Spar* — the principal spanwise beam of a wing, carrying bending loads in its flanges and shear in its web. *Rib* — a light built-up member giving the wing its aerofoil shape and transferring air loads to the spars. *Plywood* — sheet material of thin wood veneers glued with grains crossed, giving strength in both directions. *Monocoque* — a structure in which the outer skin carries a major share of the loads. *Scarf joint* — a glued joint in which the members are tapered and overlapped so the joint approaches the strength of the solid wood.
 
 
 ---

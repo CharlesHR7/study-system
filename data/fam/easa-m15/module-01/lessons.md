@@ -8,15 +8,16 @@
 
 A gas turbine is a machine for converting the chemical energy of fuel first into the energy of a hot, high-pressure gas and then into useful work. Two forms of energy frame the subject: **potential energy**, stored by position, pressure or chemistry, and **kinetic energy**, the energy of motion. **Newton's laws** describe the exchange: the engine accelerates a mass of air and gas rearwards, and the reaction — the third law — drives the aircraft forwards; the second law prices it, because thrust depends on the mass flow and on how much its velocity is increased. Force, work, power, energy, velocity and acceleration are one family of ideas, and the examiner expects you to move between them without hesitation.
 
+<img src="/figures/originals/kinetic-energy-fig5-3-easa-m15-1-1.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
+
+*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
+
+
 The thermodynamic script is the **Brayton cycle**: compression, heat addition at (nearly) constant pressure, expansion, and exhaust. Unlike the piston engine, whose four processes take turns in one cylinder, the gas turbine performs all four **continuously and simultaneously**, each in its own part of the engine — which is why it is sometimes called the continuous combustion engine. Compressing the air raises its pressure and temperature before any fuel is burned; burning fuel at constant pressure raises temperature and volume enormously; expansion through the turbine and the exhaust nozzle converts that energy into shaft work and jet velocity.
 
 **On the ramp:** every engine defect you will ever chase is this cycle misbehaving somewhere — a pressure too low, a temperature too high, a flow disturbed. Learn the cycle as a map of where things can go wrong.
 
 **Key terms:** *Brayton cycle* — The continuous thermodynamic cycle of the gas turbine: compression, constant-pressure combustion, expansion through the turbine, and exhaust. *Potential energy* — Energy stored by position, pressure or chemical state, available to be converted into work. *Kinetic energy* — The energy of motion — in the jet engine, the energy of the accelerated exhaust stream that produces thrust. *Newton's third law* — For every action there is an equal and opposite reaction — the principle by which accelerating gas rearwards produces forward thrust. *Thrust* — The forward force produced by accelerating air and exhaust gas rearwards.
-
-<img src="/figures/originals/kinetic-energy-fig5-3-easa-m15-1-1.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
-
-*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
 
 
 ---
@@ -37,15 +38,16 @@ The shaft engines spend the turbine's work on a shaft. The **turboshaft** drives
 
 Walk the engine from front to back, as the air does. The **inlet** delivers air to the **compressor** — axial, centrifugal, or a combination — which raises its pressure many times over, stage by stage. In the **combustion section**, fuel is sprayed into that high-pressure air and burned continuously; only part of the air takes part in combustion, the rest cooling the liner and diluting the gas to a temperature the turbine can survive. The **turbine** extracts work from the hot gas: first to drive the compressor on the same shaft — a **spool** — and, on multi-spool engines, through further concentric shafts to the fan or the output shaft.
 
+<img src="/figures/originals/dual-rotor-fig1-71-easa-m15-1-3.jpg" alt="Dual-rotor turbine for split-spool compressor" width="720" loading="lazy" decoding="async">
+
+*Figure — Dual-rotor turbine for split-spool compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-71 (U.S. Government work, public domain).*
+
+
 What remains of the gas leaves through the **exhaust**, which shapes the jet. Around this gas path sits the machinery that serves it: the **accessory gearbox**, driven from a spool, carrying the fuel and oil pumps, the generator and the starter; the bearings that support the spools; and the cases and ducts that contain the whole. Two-spool and three-spool arrangements exist because the fan, the intermediate compressor and the high-pressure compressor each have a different optimum speed — separate spools let each run near its own.
 
 **On the ramp:** most of your engine work lives on this walk: probes in the gas path, pumps on the gearbox, harnesses across the cases. Learn the arrangement once and every engine type you meet afterwards is a variation, not a stranger.
 
 **Key terms:** *Spool* — A compressor and the turbine that drives it, joined by a shaft, rotating as one assembly. *Compressor* — The engine section that raises the pressure of the incoming air before combustion. *Combustion section* — The part of the engine where fuel is burned continuously in compressed air, raising the gas temperature before the turbine. *Turbine* — The engine section that extracts work from the hot gas to drive the compressor and the accessories or output shaft. *Accessory gearbox* — The gearbox, driven from an engine spool, that drives the fuel and oil pumps, generator, starter and other accessories.
-
-<img src="/figures/originals/dual-rotor-fig1-71-easa-m15-1-3.jpg" alt="Dual-rotor turbine for split-spool compressor" width="720" loading="lazy" decoding="async">
-
-*Figure — Dual-rotor turbine for split-spool compressor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-71 (U.S. Government work, public domain).*
 
 
 ---

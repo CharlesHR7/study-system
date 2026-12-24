@@ -22,11 +22,6 @@ Retractable helicopter gears (the wheeled minority, typically larger and faster 
 
 **Wheels, tyres and brakes** complete the rolling stock: tyre condition and pressures (pressure is a ground-resonance and landing-loads item, as Lesson 3.4 established), wheel bearings and security, and **brakes** — disc brakes on the main wheels of wheeled types, with parking brake provision, used for ground restraint and (on some types) rotor-running ground handling rather than landing roll stopping, helicopters landing at near-zero ground speed. **Steering** — nosewheel steering or differential/castering arrangements by type — governs ground manoeuvre, with its own centring and shimmy disciplines.
 
-**On the ramp:** a gear is where its locks say it is — never where the selector sits. Rig and test to the locks and their indications; the handle is a request, not a report.
-
-**Key terms:** *Downlock* — The mechanical lock holding an extended gear in the down position, whose engagement the indication senses. *Emergency extension* — The alternative means (free-fall, stored gas, manual) of extending the gear after a normal-system failure. *Uplock* — The lock retaining the gear in the retracted position. *Parking brake* — The provision holding the wheel brakes applied for parking and ground running. *Shimmy* — A violent self-excited oscillation of a castering wheel, controlled by geometry, tyre state and shimmy dampers.
-
-
 <img src="/figures/originals/nose-wheel-fig13-53-easa-m12-14-2.jpg" alt="Hydraulic system flow diagram of large aircraft nose wheel steering system" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydraulic system flow diagram of large aircraft nose wheel steering system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-53 (U.S. Government work, public domain).*
@@ -40,9 +35,16 @@ Retractable helicopter gears (the wheeled minority, typically larger and faster 
 <img src="/figures/originals/nose-wheel-fig13-7-easa-m12-14-2.jpg" alt="A nose wheel steering tiller located on the flight deck" width="720" loading="lazy" decoding="async">
 
 *Figure — A nose wheel steering tiller located on the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-7 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/large-aircraft-fig13-52-easa-m12-14-2.jpg" alt="Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units" width="720" loading="lazy" decoding="async">
 
 *Figure — Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-52 (U.S. Government work, public domain).*
+
+
+**On the ramp:** a gear is where its locks say it is — never where the selector sits. Rig and test to the locks and their indications; the handle is a request, not a report.
+
+**Key terms:** *Downlock* — The mechanical lock holding an extended gear in the down position, whose engagement the indication senses. *Emergency extension* — The alternative means (free-fall, stored gas, manual) of extending the gear after a normal-system failure. *Uplock* — The lock retaining the gear in the retracted position. *Parking brake* — The provision holding the wheel brakes applied for parking and ground running. *Shimmy* — A violent self-excited oscillation of a castering wheel, controlled by geometry, tyre state and shimmy dampers.
 
 
 ---

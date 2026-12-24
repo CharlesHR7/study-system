@@ -44,21 +44,23 @@ Aircraft sequential logic is everywhere once recognised: the debounce that refus
 
 The last reading skill is leaving the page: every logic diagram maps to hardware through **pin numbers and reference designators**. The gate you have been reading lives inside an LRU (or a relay, or a programmed logic device), its inputs arrive on named connector pins, and the wiring diagram — the other half of the manual's story — carries each signal from its source pin to its destination pin. Competent interpretation moves between the two documents without friction: logic page for *what should be true*, wiring page for *where to measure it*, and the analyser or multimeter for *what is true*.
 
+<img src="/figures/originals/wiring-diagram-fig4-21-easa-m5-6-4.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
+
+
 Programmed devices blur the page — a PLD or a microcontroller executes logic that no gate diagram fully shows — and then the manual's functional description and the BITE take the diagram's place. But the reading discipline survives intact: conditions, permissions, alarms, memory. Whether drawn in gates or described in words, aircraft logic is the same four patterns from part (a), and the maintainer who can name the pattern can find its inputs — on a pin, on a bus, or in a BITE message.
+
+<img src="/figures/originals/fire-detection-fig9-21-easa-m5-6-4.jpg" alt="Engine fire detection system functional description" width="720" loading="lazy" decoding="async">
+
+*Figure — Engine fire detection system functional description — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-21 (U.S. Government work, public domain).*
+
 
 **Licence bridge:** this module teaches **sub-module 5.5(b), Logic Circuits (b)**, of Appendix I to Part-66. Its official levels are: **Category A — not required (—); Category B3 — not required (—); Category B1 — not required (—); Category B2 and B2L — level 2**. The Module 5 examination, under Appendix II, is: **Category A — 20 multiple-choice questions in 25 minutes; Category B1 — 40 in 50 minutes; Category B2 and B2L — 72 in 90 minutes; Category B3 — 20 in 25 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 5 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
 
 **On the ramp:** keep the two pages open together — logic and wiring. Most 'mystery' faults are simply a signal proven on one page and never located on the other.
 
 **Key terms:** *Wiring diagram* — The manual diagram showing interconnection: wires, pins, connectors and grounds between units — the physical companion to the logic diagram. *Programmable logic device (PLD)* — An integrated circuit whose logic function is set by programming rather than by manufacture — its 'diagram' is a file, described functionally in the manual. *Functional description* — The manual's prose account of what a system does — the reading source for logic that is programmed rather than drawn.
-
-<img src="/figures/originals/fire-detection-fig9-21-easa-m5-6-4.jpg" alt="Engine fire detection system functional description" width="720" loading="lazy" decoding="async">
-
-*Figure — Engine fire detection system functional description — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 9-21 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/wiring-diagram-fig4-21-easa-m5-6-4.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
-
-*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
 
 
 ---

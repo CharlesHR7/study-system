@@ -14,19 +14,21 @@ Three electrical virtues decide whether a wiring installation can be trusted: ev
 
 **Bonding** is the equalising of potential. Bonding straps and jumpers connect structure, components and systems so that fault currents have a deliberate low-resistance path, lightning energy is conducted without sparking across joints, static cannot accumulate to a discharge, and electrical systems have the return paths their design assumes. A bonding connection is a piece of engineering, not a wire thrown between two bolts: clean metal-to-metal contact, correct hardware, protection against corrosion after assembly, and a **measured resistance within the limit the data states** — verified with the low-resistance measurement described above, because a strap that looks sound can be insulated by paint, sealant or corrosion at exactly the interface that matters.
 
+<img src="/figures/originals/bolt-nut-fig9-146-easa-m7-7-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-7-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
 Together the three form the EWIS technician's first diagnostic triangle: a circuit misbehaving is a continuity fault, an insulation fault or a bonding fault until the tests say otherwise, and the tests are done in that order — path, separation, potential — with the circuit safe before hands or instruments touch it.
 
 **On the ramp:** clean the bonding interface to bright metal, assemble it correctly, then measure it. A bonding strap you have not measured is a hope with two bolts in it.
 
 **Key terms:** *Continuity* — the unbroken electrical path through a conductor or circuit, verified by resistance measurement. *Insulation resistance* — the resistance between a conductor and other conductors or structure, measuring the separating quality of its insulation. *Bonding* — the interconnection of structure and components to equalise potential and provide paths for fault, lightning and static currents. *Low-resistance ohmmeter* — an instrument measuring very small resistances accurately, used for bonding and continuity checks. *Bonding strap* — a conductor fitted between components or structure to maintain the bonding path.
-
-
-<img src="/figures/originals/bolt-nut-fig9-146-easa-m7-7-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
-
-*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
-<img src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-7-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
-
-*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 
 
 ---
@@ -45,10 +47,6 @@ Then comes the syllabus's second half: **testing of crimp joints**. Beyond visua
 
 **Key terms:** *Crimping* — forming an electrical joint by controlled deformation of a terminal barrel around a conductor. *Ratchet crimp tool* — a hand tool that cannot release until the full crimp cycle is completed. *Hydraulic crimp tool* — a tool applying crimping force hydraulically, for large terminals and lugs. *Pull test* — a tensile test of a crimped joint to the specified value, proving its mechanical strength. *Positioner* — the tool part that locates a contact correctly in the crimp tool for the wire size in use.
 
-<img src="/figures/originals/crimping-pliers-fig9-156-easa-m7-7-2.jpg" alt="Crimping pliers" width="720" loading="lazy" decoding="async">
-
-*Figure — Crimping pliers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-156 (U.S. Government work, public domain).*
-
 
 ---
 
@@ -58,21 +56,23 @@ This lesson gathers the components the circuits are built from: the connectors t
 
 **Connectors** are the deliberate breaks in EWIS — the points where systems are separated for maintenance — and their pins and sockets are serviced with the same discipline as any other joint. **Pin removal and insertion** is done with the **correct extraction tool for that connector and contact size**: the tool releases the contact's locking feature from the front or rear as the connector's design dictates, and the contact is withdrawn by its wire, never levered or forced. A contact forced past its lock damages the connector's retention for every contact that follows. Insertion is complete only when the contact is seated and proved — the gentle **tug test** on the wire confirms the lock has engaged — and a contact that will not lock is a defect to be investigated, not a problem to be glued. Unused positions are sealed with the specified sealing plugs, connector backshells and strain reliefs are refitted as designed, and the whole connector is left able to keep its environment out.
 
+<img src="/figures/originals/safety-wiring-fig7-73-easa-m7-7-3.jpg" alt="Safety wiring attachment for plug connectors" width="720" loading="lazy" decoding="async">
+
+*Figure — Safety wiring attachment for plug connectors — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-73 (U.S. Government work, public domain).*
+
+
 **Coaxial cables** carry radio-frequency signals and are built as a system in themselves: centre conductor, dielectric, braided or foil shield and jacket, of controlled dimensions that set the cable's electrical character. Their installation precautions follow from that construction. **Do not kink, crush or bend a coax beyond its minimum bend radius**; do not let terminations hang by the cable; support it as the data directs. A crushed coax may carry a signal today and lie about the antenna system tomorrow. Testing is by the methods the data specifies for the installation — continuity and insulation checks as a minimum, and RF performance testing with the proper equipment where the system requires it. A coax termination is a crimped or clamped piece of precision, made with its own specified tooling, and judged by the same rule as Lesson 7.2: right tool, full process, inspected result.
+
+<img src="/figures/originals/coaxial-cable-fig11-94-easa-m7-7-3.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
+
+*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
 
 **Wire types** are specified by their conductor, their insulation system and their rating — temperature, voltage, abrasion and fluid resistance, smoke and toxicity behaviour — and the aircraft's wiring data identifies the type for every run. Replacement wire is the **same type and gauge the data specifies**; a wire of equal thickness in a lesser insulation is not a substitute but a modification nobody approved. Inspection criteria and **damage tolerance** complete the lesson: the wiring data states what damage is acceptable — the depth of insulation scuffing, the number of broken strands, the condition of the jacket — and what demands repair or replacement. The technician inspects against those criteria, in good light, with the loom opened where the criteria require, and judges by the book: **damage within tolerance is recorded and monitored; damage beyond it is repaired by an approved scheme or the wire is replaced**. Opinion does not widen a tolerance.
 
 **On the ramp:** extraction tools are connector-specific for a reason. If the pin is fighting you, you have the wrong tool or the wrong technique — force only ever wins against the connector.
 
 **Key terms:** *Extraction tool* — the connector-specific tool that releases a contact's lock for removal without damage. *Tug test* — a gentle pull on a wire after insertion to prove the contact has locked in the connector. *Coaxial cable* — a cable of centre conductor, dielectric, shield and jacket, of controlled dimensions, carrying radio-frequency signals. *Minimum bend radius* — the smallest radius to which a cable may be bent without damage to its construction or performance. *Damage tolerance* — the approved limits within which wiring damage may remain in service, beyond which repair or replacement is required.
-
-
-<img src="/figures/originals/safety-wiring-fig7-73-easa-m7-7-3.jpg" alt="Safety wiring attachment for plug connectors" width="720" loading="lazy" decoding="async">
-
-*Figure — Safety wiring attachment for plug connectors — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-73 (U.S. Government work, public domain).*
-<img src="/figures/originals/coaxial-cable-fig11-94-easa-m7-7-3.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
-
-*Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
 
 
 ---

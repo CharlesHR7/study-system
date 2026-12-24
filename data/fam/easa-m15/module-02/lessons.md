@@ -34,13 +34,14 @@ Three efficiencies divide the engine's losses between them. **Thermal efficiency
 
 Two ratios summarise an engine's design. The **bypass ratio** — bypass flow divided by core flow — runs from zero in a pure turbojet to ten or more in a modern fan. The **engine pressure ratio (EPR)**, in its performance sense, compares total pressure at the exhaust with total pressure at the inlet: a measure of the whole engine's pressure work, and — on engines so fitted — the cockpit's primary thrust-setting parameter, studied again in sub-module 15.14. Behind both ratios sit the **pressure, temperature and velocity of the gas flow** at each station of the engine, the station-by-station picture every performance calculation uses.
 
-**On the ramp:** the station picture is what your probes measure — P and T at defined points. A performance shift is a station value that moved; know the stations and the trend plot reads itself.
-
-**Key terms:** *Thermal efficiency* — The proportion of the fuel's energy converted into kinetic energy of the gas stream. *Propulsive efficiency* — The proportion of the gas stream's kinetic energy converted into useful propulsive work; highest when jet velocity is close to flight velocity. *Engine pressure ratio (EPR)* — The ratio of total pressure at the turbine exhaust to total pressure at the engine inlet, used as a thrust-setting parameter on engines so fitted. *Overall efficiency* — The product of thermal and propulsive efficiency — the proportion of fuel energy that becomes propulsive work. *Gas station* — A defined measurement plane in the engine (inlet, compressor delivery, turbine exhaust and so on) at which pressure, temperature and velocity are stated.
-
 <img src="/figures/originals/engine-pressure-fig10-72-easa-m15-2-3.jpg" alt="Engine pressure ratio indications" width="720" loading="lazy" decoding="async">
 
 *Figure — Engine pressure ratio indications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-72 (U.S. Government work, public domain).*
+
+
+**On the ramp:** the station picture is what your probes measure — P and T at defined points. A performance shift is a station value that moved; know the stations and the trend plot reads itself.
+
+**Key terms:** *Thermal efficiency* — The proportion of the fuel's energy converted into kinetic energy of the gas stream. *Propulsive efficiency* — The proportion of the gas stream's kinetic energy converted into useful propulsive work; highest when jet velocity is close to flight velocity. *Engine pressure ratio (EPR)* — The ratio of total pressure at the turbine exhaust to total pressure at the engine inlet, used as a thrust-setting parameter on engines so fitted. *Overall efficiency* — The product of thermal and propulsive efficiency — the proportion of fuel energy that becomes propulsive work. *Gas station* — A defined measurement plane in the engine (inlet, compressor delivery, turbine exhaust and so on) at which pressure, temperature and velocity are stated.
 
 
 ---

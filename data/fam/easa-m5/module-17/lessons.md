@@ -8,15 +8,16 @@
 
 The capstone sub-module assembles everything. **EFIS** — the electronic flight instrument system — is 5.1's arrangement wearing its working name: air data and inertial sources, symbol generators, PFD and ND (5.11). **ECAM** (Airbus) and **EICAS** (Boeing) are the centralised alerting philosophy made glass: engine parameters primary, system synoptics on demand, and warnings computed by flight warning computers that watch hundreds of parameters and present the crew not raw failures but **procedures** — the fault, its consequences, and the actions in order. The **FMS** — flight management system — is the aircraft's navigator-clerk: position from its sensors, the route from its database (5.13), guidance for the autopilot, predictions of time and fuel — the system that turned navigation from an art of fixes into the management of a plan.
 
+<img src="/figures/originals/eicas-schematic-fig4-29-easa-m5-17-1.jpg" alt="Schematic of an engine indicating and crew alerting system (EICAS)" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic of an engine indicating and crew alerting system (EICAS) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-29 (U.S. Government work, public domain).*
+
+
 For the maintainer, these are not three systems but one ecology: they share sensors (an ADC fault is an EFIS, ECAM and FMS event simultaneously), share buses, and cross-feed their BITE through the central maintenance system. Troubleshooting at this level is ecology work: find the shared ancestor of the symptoms — source, bus or power — before treating any of the descendants.
 
 **On the ramp:** three systems complaining together are one system complaining: their common ancestor — sensor, bus, power — is the fault. Treat ancestors, not descendants.
 
 **Key terms:** *EFIS* — Electronic flight instrument system: the sensors, symbol generators and displays presenting PFD and ND formats. *Flight warning computer* — The computer that monitors aircraft systems and generates ECAM/EICAS warnings, cautions and procedures. *FMS (flight management system)* — The system that computes position, holds the route and database, and provides guidance and predictions for the flight.
-
-<img src="/figures/originals/eicas-schematic-fig4-29-easa-m5-17-1.jpg" alt="Schematic of an engine indicating and crew alerting system (EICAS)" width="720" loading="lazy" decoding="async">
-
-*Figure — Schematic of an engine indicating and crew alerting system (EICAS) — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-29 (U.S. Government work, public domain).*
 
 
 ---
@@ -37,15 +38,16 @@ The **IRS** — inertial reference system — is GPS's opposite temperament: ent
 
 The last systems are the aircraft's outward senses and its memory. **TCAS** — the traffic alert and collision avoidance system — interrogates other aircraft's transponders, computes collision geometry, and commands resolution advisories: a safety net that talks to its counterpart in the other aircraft so the two manoeuvres agree. **Integrated modular avionics (IMA)** is an architectural idea as much as a system: instead of one box per function, shared computing cabinets host many functions as software applications on common processors and networks (AFDX, 5.4) — the stored-program principle at aircraft scale, with 5.13's control as its constitution. **ACARS** is the aircraft's telegraph: data link messages to and from the airline — OOOI times, reports, weather, maintenance snapshots snapped automatically at the interesting moments and sent ahead of the aircraft.
 
+<img src="/figures/originals/tcas-advisory-fig11-131-easa-m5-17-3.jpg" alt="Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity…" width="720" loading="lazy" decoding="async">
+
+*Figure — Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-131 (U.S. Government work, public domain).*
+
+
 **Cabin systems** and **information systems** complete the AMC1 list: the cabin intercommunication and entertainment networks, and the electronic flight bag and connectivity world — lower criticality, enormous data, and a maintenance frontier where the avionics and IT disciplines meet under the same configuration law. The central maintenance system watches over all of it, gathering BITE from every LRU into one interrogation point — the capstone's own tool, and the maintainer's front door to the whole module.
 
 **On the ramp:** the central maintenance system is the module's confession booth: every system in this lesson reports there. Learn its menus before you learn any single system's — it is the index to the whole book.
 
 **Key terms:** *TCAS* — Traffic alert and collision avoidance system: interrogates transponders, computes collision risk and issues coordinated resolution advisories. *Integrated modular avionics (IMA)* — An architecture hosting many avionics functions as software applications on shared computing and network resources. *ACARS* — The aircraft communications addressing and reporting system: data link messaging between aircraft and airline operations. *Central maintenance system* — The system that collects BITE and fault data from the aircraft's systems into a single interrogation point for maintenance.
-
-<img src="/figures/originals/tcas-advisory-fig11-131-easa-m5-17-3.jpg" alt="Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity…" width="720" loading="lazy" decoding="async">
-
-*Figure — Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-131 (U.S. Government work, public domain).*
 
 
 ---

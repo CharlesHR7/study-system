@@ -10,13 +10,6 @@
 
 **Specific gravity (relative density)** is density made portable: the ratio of a substance's density to the density of water (1,000 kg/m³, or 1 g/cm³). It is a pure number — jet fuel around 0.78–0.84, oils around 0.9, mercury 13.6 — and it is what the hydrometer reads directly, floating higher in a denser liquid, lower in a lighter one, by the Archimedes principle of Lesson 2.4. Specific gravity and density are the same information in two dialects: multiply SG by water's density and you have the density; forget which dialect a document is speaking and you are wrong by a factor of a thousand.
 
-Density is not constant — it answers to temperature and, for gases, to pressure. Warm fuel is lighter fuel: the same litres uplifted on a hot afternoon carry less mass and less energy than on a cold morning, which is why range calculations, tank-capacity limits by mass and engine performance all carry a temperature with them. The technician's rule: **a density without a temperature is a rumour**.
-
-**On the ramp:** every fuel figure you record — uplift, SG, temperature — is one leg of a triangle the load sheet stands on. Record all three, from the instrument in front of you, never from habit: yesterday's 0.79 is not today's fuel.
-
-**Key terms:** *Density* — Mass per unit volume: ρ = m ÷ V, in kg/m³. *Specific gravity (relative density)* — The ratio of a substance's density to the density of water; a pure number with no units. *Hydrometer* — The floating instrument that reads specific gravity directly from the depth at which it floats.
-
-
 <img src="/figures/originals/specific-gravity-fig5-1-easa-m2-6-1.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
 
 *Figure — Specific gravity of various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-1 (U.S. Government work, public domain).*
@@ -25,9 +18,18 @@ Density is not constant — it answers to temperature and, for gases, to pressur
 <img src="/figures/originals/hydrometer-readings-fig12-195-easa-m2-6-1.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/hydrometer-battery-fig5-2-easa-m2-6-1.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
+
+
+Density is not constant — it answers to temperature and, for gases, to pressure. Warm fuel is lighter fuel: the same litres uplifted on a hot afternoon carry less mass and less energy than on a cold morning, which is why range calculations, tank-capacity limits by mass and engine performance all carry a temperature with them. The technician's rule: **a density without a temperature is a rumour**.
+
+**On the ramp:** every fuel figure you record — uplift, SG, temperature — is one leg of a triangle the load sheet stands on. Record all three, from the instrument in front of you, never from habit: yesterday's 0.79 is not today's fuel.
+
+**Key terms:** *Density* — Mass per unit volume: ρ = m ÷ V, in kg/m³. *Specific gravity (relative density)* — The ratio of a substance's density to the density of water; a pure number with no units. *Hydrometer* — The floating instrument that reads specific gravity directly from the depth at which it floats.
 
 
 ---
@@ -66,6 +68,26 @@ Three pressures, and the whole of air data hangs on keeping them apart. **Static
 
 **Bernoulli's principle** is the conservation of energy wearing a pressure gauge: along a streamline in steady, incompressible flow, where the flow speeds up, its pressure falls, and where it slows, its pressure rises — the sum of pressure energy and kinetic energy stays constant. It is not magic and it is not the whole story of lift, but it is the working law of every device in this lesson: the venturi, the carburettor jet, the low pressure over a wing's upper surface all read from it.
 
+<img src="/figures/originals/bernoulli-venturi-fig5-46-easa-m2-6-4.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's principle and a venturi — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-46 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bernoulli-converging-fig5-54-easa-m2-6-4.jpg" alt="Bernoulli's principle and a converging duct" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's principle and a converging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-54 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bernoulli-diverging-fig5-55-easa-m2-6-4.jpg" alt="Bernoulli's principle and a diverging duct" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's principle and a diverging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-55 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/bernoullis-principle-fig2-2-easa-m2-6-4.jpg" alt="Bernoulli's Principle" width="720" loading="lazy" decoding="async">
+
+*Figure — Bernoulli's Principle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-2 (U.S. Government work, public domain).*
+
+
 The **venturi** is Bernoulli machined in metal: a duct that narrows and widens again. In the throat the flow must speed up to pass — continuity: the same mass per second through a smaller area means a higher velocity — and by Bernoulli its pressure falls. That pressure drop, proportional to the flow, drives carburettor fuel metering, venturi suction instruments and flow measurement. Block the throat's sensing line or ice the venturi and the instrument it feeds lies with a clear conscience: it is reporting a pressure faithfully — the wrong one.
 
 **On the ramp:** pitot and static are a pair: the airspeed indicator subtracts one from the other. A blocked static port or a taped pitot corrupts the subtraction, not the instrument — which is why covers and tape are removed and logged with religious care.
@@ -73,22 +95,6 @@ The **venturi** is Bernoulli machined in metal: a duct that narrows and widens a
 **Key terms:** *Static pressure* — The pressure of a fluid at rest, acting equally in all directions; sensed by the static port. *Dynamic pressure* — The pressure equivalent of the flow's kinetic energy per unit volume: q = ½ρv². *Total pressure* — Static + dynamic pressure; the pressure where flow is brought to rest, sensed by the pitot tube. *Bernoulli's principle* — Along a streamline in steady incompressible flow, pressure falls where velocity rises and rises where velocity falls; total energy is conserved. *Venturi* — A duct with a converging throat and diverging exit: flow speeds up and pressure falls in the throat.
 
 **Licence bridge:** this module teaches **sub-module 2.2.4, Fluid dynamics**, of Appendix I to Part-66. Its official levels are: **(a) gravity and density — level 2 for EVERY category (A, B3, B1 and B2 alike); (b) viscosity, compressibility and pressures — Category A level 1, B3 level 1, B1 level 2, B2 level 2** (the B2L column follows the B values). The Module 2 examination, under Appendix II, is: **Category A — 32 multiple-choice questions in 40 minutes; Category B1 — 52 in 65 minutes; Category B2 — 52 in 65 minutes; Category B3 — 32 in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 2 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-<img src="/figures/originals/bernoulli-venturi-fig5-46-easa-m2-6-4.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
-
-*Figure — Bernoulli's principle and a venturi — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-46 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/bernoulli-converging-fig5-54-easa-m2-6-4.jpg" alt="Bernoulli's principle and a converging duct" width="720" loading="lazy" decoding="async">
-
-*Figure — Bernoulli's principle and a converging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-54 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/bernoulli-diverging-fig5-55-easa-m2-6-4.jpg" alt="Bernoulli's principle and a diverging duct" width="720" loading="lazy" decoding="async">
-
-*Figure — Bernoulli's principle and a diverging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-55 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/bernoullis-principle-fig2-2-easa-m2-6-4.jpg" alt="Bernoulli's Principle" width="720" loading="lazy" decoding="async">
-
-*Figure — Bernoulli's Principle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-2 (U.S. Government work, public domain).*
 
 
 ---

@@ -22,26 +22,28 @@ Hence the servicing discipline: pitot and static lines are leak-tested with spec
 
 The second family of 11.5.1 flies on a different principle: the **gyroscope**. A spinning rotor resists changes to its axis in space (**rigidity**) and reacts to applied forces by moving at right angles to them (**precession**). From those two properties come the **artificial horizon (attitude indicator)**, whose gyro holds the reference against which the aircraft's pitch and roll are shown; the **directional gyro**, a free gyro the crew aligns with the compass and reads heading from; the **turn and slip indicators**, whose rate gyro and ball show the rate and quality of a turn; and the standby instruments that keep these indications alive when the main systems fail. Gyros are driven by air (vacuum or pressure) on light aircraft or electrically on larger ones — which is why the vacuum pumps of Module 11.16 exist.
 
+<img src="/figures/originals/vertical-magnetic-fig10-81-easa-m11-6-2.jpg" alt="A vertical magnetic direction indicator provides a realistic reference of headings" width="720" loading="lazy" decoding="async">
+
+*Figure — A vertical magnetic direction indicator provides a realistic reference of headings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-81 (U.S. Government work, public domain).*
+
+
 **Compass systems** answer the heading question the gyro cannot answer alone. The **direct-reading compass** is a magnetised card in a fluid-filled bowl, self-contained and error-prone (acceleration and turning errors, deviation from the aircraft's own magnetism, corrected by a compass swing and recorded on a deviation card). **Remote-reading compass systems** put the magnetic sensor — a flux valve — in a wingtip away from electrical disturbance, and slave the directional gyro to it, so the heading indicator stays aligned with magnetic north without the crew's periodic resetting.
-
-The lesson closes with the humble instruments the syllabus lists alongside: **direct-reading pressure and temperature gauges** (bourdon tube and capsule gauges, bimetal and resistance thermometers), **temperature indicating systems** for exhaust gas and cylinder head, and **fuel quantity indicating systems** — capacitance probes in the tanks measuring fuel by its dielectric, the full treatment of which belongs to Module 11.10. The mechanical candidate meets these as line-replaceable instruments with power, lighting and case-bonding to check.
-
-**On the ramp:** a compass swing is done on a surveyed base, engines and electrics in their flight state, and recorded on the deviation card. A compass 'adjusted' on the ramp outside the hangar is a story, not a calibration.
-
-**Key terms:** *Rigidity (gyroscopic)* — The property of a spinning rotor to maintain its axis direction in space. *Precession* — The movement of a gyro's axis at right angles to an applied force. *Artificial horizon* — The attitude indicator, showing pitch and roll against a gyro-held reference. *Flux valve* — A remote magnetic sensor that detects the Earth's field direction for a slaved compass system. *Deviation* — The compass error caused by the aircraft's own magnetism, corrected by swinging and recorded on a deviation card.
-
 
 <img src="/figures/originals/flux-gate-fig10-84-easa-m11-6-2.jpg" alt="A simplified schematic of a flux gate, or slaved gyro, compass system" width="720" loading="lazy" decoding="async">
 
 *Figure — A simplified schematic of a flux gate, or slaved gyro, compass system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-84 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/vertical-magnetic-fig10-81-easa-m11-6-2.jpg" alt="A vertical magnetic direction indicator provides a realistic reference of headings" width="720" loading="lazy" decoding="async">
-
-*Figure — A vertical magnetic direction indicator provides a realistic reference of headings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-81 (U.S. Government work, public domain).*
 <img src="/figures/originals/magnetic-compass-fig10-79-easa-m11-6-2.jpg" alt="The parts of a typical magnetic compass" width="720" loading="lazy" decoding="async">
 
 *Figure — The parts of a typical magnetic compass — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-79 (U.S. Government work, public domain).*
+
+
+The lesson closes with the humble instruments the syllabus lists alongside: **direct-reading pressure and temperature gauges** (bourdon tube and capsule gauges, bimetal and resistance thermometers), **temperature indicating systems** for exhaust gas and cylinder head, and **fuel quantity indicating systems** — capacitance probes in the tanks measuring fuel by its dielectric, the full treatment of which belongs to Module 11.10. The mechanical candidate meets these as line-replaceable instruments with power, lighting and case-bonding to check.
+
+**On the ramp:** a compass swing is done on a surveyed base, engines and electrics in their flight state, and recorded on the deviation card. A compass 'adjusted' on the ramp outside the hangar is a story, not a calibration.
+
+**Key terms:** *Rigidity (gyroscopic)* — The property of a spinning rotor to maintain its axis direction in space. *Precession* — The movement of a gyro's axis at right angles to an applied force. *Artificial horizon* — The attitude indicator, showing pitch and roll against a gyro-held reference. *Flux valve* — A remote magnetic sensor that detects the Earth's field direction for a slaved compass system. *Deviation* — The compass error caused by the aircraft's own magnetism, corrected by swinging and recorded on a deviation card.
 
 
 ---

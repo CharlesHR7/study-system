@@ -36,21 +36,23 @@ Set the two side by side and the pattern of this sub-module appears: **each meth
 
 Electricity from **chemical action** is the battery's principle, and it is the first of the two methods that matter at aircraft scale. Put two different electrodes into an electrolyte and the chemistry does the rest: at one electrode the reactions release electrons, at the other they consume them, and the imbalance is an EMF — about two volts for lead-acid chemistry, about 1.2 volts for nickel-cadmium. The device is the **voltaic (galvanic) cell**, named for Volta, and every battery on the aircraft is cells of this kind packaged and connected.
 
+<img src="/figures/originals/galvanic-corrosion-fig8-18-easa-m3-4-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+
 The chemistry decides everything practical about the source: its voltage per cell (fixed by the electrode pair and electrolyte), its capacity (set by the amount of active material), and its behaviour in service (the electrolyte changes as the cell discharges — in lead-acid, the acid weakens, which is why a hydrometer can read the state of charge). **Primary** cells spend their chemistry once and are discarded; **secondary** cells run the reaction backwards on charge and are used again — the distinction 3.5 builds the whole DC-sources lesson on.
 
 Chemical action also works uninvited. Any two dissimilar metals with an electrolyte between them — a steel fastener in an aluminium skin with rain water in the joint — form a voltaic cell, and the current it generates is **corrosion**: one metal is consumed as the cell's anode. The battery and the corrosion pit are the same device with different intentions, which is why Module 6's corrosion teaching and this lesson are one piece of physics wearing two hats.
 
-**On the ramp:** when you find corrosion between dissimilar metals, you have found a battery that nobody ordered — and it discharges day and night. The cures are all ways of breaking the cell: separate the metals, exclude the electrolyte, or protect the anode deliberately.
-
-**Key terms:** *Voltaic cell* — A device producing EMF by chemical action between two electrodes in an electrolyte. *Electrode* — A conductor by which current enters or leaves an electrolyte or device. *Primary cell* — A cell whose chemical action is not practically reversible; it is used once and discarded. *Secondary cell* — A rechargeable cell whose chemical action is reversed by charging. *Galvanic corrosion* — Corrosion driven by the voltaic cell formed between dissimilar metals in an electrolyte.
-
-
 <img src="/figures/originals/galvanic-corrosion-fig6-11-easa-m3-4-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-<img src="/figures/originals/galvanic-corrosion-fig8-18-easa-m3-4-3.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
 
-*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+**On the ramp:** when you find corrosion between dissimilar metals, you have found a battery that nobody ordered — and it discharges day and night. The cures are all ways of breaking the cell: separate the metals, exclude the electrolyte, or protect the anode deliberately.
+
+**Key terms:** *Voltaic cell* — A device producing EMF by chemical action between two electrodes in an electrolyte. *Electrode* — A conductor by which current enters or leaves an electrolyte or device. *Primary cell* — A cell whose chemical action is not practically reversible; it is used once and discarded. *Secondary cell* — A rechargeable cell whose chemical action is reversed by charging. *Galvanic corrosion* — Corrosion driven by the voltaic cell formed between dissimilar metals in an electrolyte.
 
 
 ---
@@ -63,27 +65,31 @@ Why does this method win? Because it is **continuous, controllable and scalable*
 
 The sub-module's list is now complete, and it deserves a final sorting by role. **Power**: chemical action (batteries — stored, finite) and magnetism with motion (generators — continuous, engine-fed). **Signals**: light (photocells and sensors), heat (thermocouples), pressure (piezoelectric transducers). **Hazards**: friction (static). Seven methods, three roles — and a technician who can sort any device he meets into its method and its role has understood 3.4 as the syllabus intends.
 
-**Licence bridge:** this module teaches **sub-module 3.4, Generation of electricity**, of Appendix I to Part-66. Its official levels are: **Category A — level 1; Category B1 — level 1; Category B2 — level 1; Category B3 — level 1** (the B2L column follows the B values). The Module 3 examination, under Appendix II, is: **Category A — 20 multiple-choice questions in 25 minutes; Category B1 — 52 in 65 minutes; Category B2 — 52 in 65 minutes; Category B3 — 24 in 30 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 3 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-**On the ramp:** sort every electrical device you meet by its generation method and you will rarely be surprised by its failure modes: chemical sources run down, magnetic machines fail with their drive or their field, signal devices fail with their stimulus. The method predicts the maintenance.
-
-**Key terms:** *Electromagnetic induction* — The production of an EMF in a conductor by a changing magnetic flux linking it — motion between conductor and field. *Faraday's Law* — The law stating that the induced EMF is proportional to the rate of change of flux linkage. *Magneto* — A self-contained generator using a permanent magnet, producing ignition sparks independently of the aircraft's electrical system. *Regulator* — A device controlling a generator's output, typically by governing its field current.
-
 <img src="/figures/originals/glideslope-antenna-fig11-112-easa-m3-4-4.jpg" alt="A glideslope antenna broadcasts radio signals to guide an aircraft vertically to the runway" width="720" loading="lazy" decoding="async">
 
 *Figure — A glideslope antenna broadcasts radio signals to guide an aircraft vertically to the runway — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-112 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/standard-taxi-fig1-22-easa-m3-4-4.jpg" alt="Standard taxi light signals" width="720" loading="lazy" decoding="async">
 
 *Figure — Standard taxi light signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-22 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/standard-faa-fig1-24-easa-m3-4-4.jpg" alt="Standard FAA hand taxi signals" width="720" loading="lazy" decoding="async">
 
 *Figure — Standard FAA hand taxi signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-24 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/helicopter-operating-fig1-25-easa-m3-4-4.jpg" alt="Helicopter operating signals" width="720" loading="lazy" decoding="async">
 
 *Figure — Helicopter operating signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-25 (U.S. Government work, public domain).*
+
+
+**Licence bridge:** this module teaches **sub-module 3.4, Generation of electricity**, of Appendix I to Part-66. Its official levels are: **Category A — level 1; Category B1 — level 1; Category B2 — level 1; Category B3 — level 1** (the B2L column follows the B values). The Module 3 examination, under Appendix II, is: **Category A — 20 multiple-choice questions in 25 minutes; Category B1 — 52 in 65 minutes; Category B2 — 52 in 65 minutes; Category B3 — 24 in 30 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 3 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+**On the ramp:** sort every electrical device you meet by its generation method and you will rarely be surprised by its failure modes: chemical sources run down, magnetic machines fail with their drive or their field, signal devices fail with their stimulus. The method predicts the maintenance.
+
+**Key terms:** *Electromagnetic induction* — The production of an EMF in a conductor by a changing magnetic flux linking it — motion between conductor and field. *Faraday's Law* — The law stating that the induced EMF is proportional to the rate of change of flux linkage. *Magneto* — A self-contained generator using a permanent magnet, producing ignition sparks independently of the aircraft's electrical system. *Regulator* — A device controlling a generator's output, typically by governing its field current.
 
 
 ---

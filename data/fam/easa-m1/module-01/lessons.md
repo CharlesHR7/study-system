@@ -42,13 +42,14 @@ No measurement is exact, so arithmetic with measurements is governed by **roundi
 
 The examination tests the traps, not the theory. **Leading zeros are never significant** (0.0046 — the zeros only place the point), but a trailing zero after the point is significant because someone measured it. A clearance of 0.05 mm and one of 0.050 mm are the same gap but different statements: the second claims a finer measurement. Reading which is meant is part of reading the manual.
 
-**On the ramp:** record measurements with the figures the instrument actually gives — no more, no fewer. An extra invented digit is a false statement in the records; a dropped one can hide a part that is out of limits.
-
-**Key terms:** *Decimal* — a fraction with a denominator that is a power of ten, written using a decimal point. *Decimal place* — a position to the right of the decimal point. *Rounding* — shortening a number to a stated number of places or figures, up or down by the digit discarded. *Significant figures* — the digits of a number that carry measured information, counted from the first non-zero digit. *Place value* — the value a digit carries by its position relative to the decimal point.
-
 <img src="/figures/originals/place-value-fig3-35-easa-m1-1-3.jpg" alt="Place value chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Place value chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-35 (U.S. Government work, public domain).*
+
+
+**On the ramp:** record measurements with the figures the instrument actually gives — no more, no fewer. An extra invented digit is a false statement in the records; a dropped one can hide a part that is out of limits.
+
+**Key terms:** *Decimal* — a fraction with a denominator that is a power of ten, written using a decimal point. *Decimal place* — a position to the right of the decimal point. *Rounding* — shortening a number to a stated number of places or figures, up or down by the digit discarded. *Significant figures* — the digits of a number that carry measured information, counted from the first non-zero digit. *Place value* — the value a digit carries by its position relative to the decimal point.
 
 
 ---

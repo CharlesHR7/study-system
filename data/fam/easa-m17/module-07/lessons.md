@@ -10,13 +10,14 @@ A propeller at rest is not a propeller at peace. Moisture condenses on blades an
 
 The threats differ by material, as construction taught: wood fears moisture movement and rot, metal fears corrosion pitting in stressed sections, composite fears impact and ultraviolet degradation of its resin and finish. The hub fears for its bearings — a propeller left in one position for months loads the same bearing points and invites false brinelling — and for its seals, which take a set and leak on return. Preservation answers each threat deliberately, which is why it is a procedure with steps and records, not a wipe with an oily rag.
 
-**On the ramp:** the propeller you preserve is a promise to a mechanic you may never meet: preserve it as if your own release to service depended on its condition — one day it may.
-
-**Key terms:** *Preservation* — The procedures that protect a propeller against corrosion, moisture and deterioration for a defined period out of service. *Storage period* — The period for which a stated preservation procedure protects the propeller, after which represervation or inspection falls due. *False brinelling* — Wear of bearing surfaces caused by vibration or load while stationary, marking the races at the contact points. *Corrosion protection* — The coatings, oils and coverings applied to prevent corrosion of metal propeller parts during storage and service.
-
 <img src="/figures/originals/organic-film-fig6-2-easa-m17-7-1.jpg" alt="Elimination of corrosion by application of an organic film to metal surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Elimination of corrosion by application of an organic film to metal surface — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-2 (U.S. Government work, public domain).*
+
+
+**On the ramp:** the propeller you preserve is a promise to a mechanic you may never meet: preserve it as if your own release to service depended on its condition — one day it may.
+
+**Key terms:** *Preservation* — The procedures that protect a propeller against corrosion, moisture and deterioration for a defined period out of service. *Storage period* — The period for which a stated preservation procedure protects the propeller, after which represervation or inspection falls due. *False brinelling* — Wear of bearing surfaces caused by vibration or load while stationary, marking the races at the contact points. *Corrosion protection* — The coatings, oils and coverings applied to prevent corrosion of metal propeller parts during storage and service.
 
 
 ---

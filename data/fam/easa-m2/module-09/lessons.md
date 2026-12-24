@@ -22,6 +22,11 @@ The maintenance stake in this lesson is instrumentation and inspection: light is
 
 When light meets a surface it can be reflected, and the **laws of reflection** govern the bounce exactly. First law: the incident ray, the reflected ray and the **normal** — the line perpendicular to the surface at the point of incidence — all lie in the same plane. Second law: the **angle of incidence equals the angle of reflection**, both measured from the normal, never from the surface. Two lines of law, and every mirror, periscope and reflected indication on the aircraft obeys them without exception.
 
+<img src="/figures/originals/angle-of-fig2-4-easa-m2-9-2.jpg" alt="Angle of incidence" width="720" loading="lazy" decoding="async">
+
+*Figure — Angle of incidence — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-4 (U.S. Government work, public domain).*
+
+
 A **plane mirror** forms an image as far behind its surface as the object is in front, upright, the same size, and **laterally inverted** — left and right exchanged, which is why mirror writing reads correctly only in a mirror. The image is **virtual**: the rays do not actually pass through it; it exists where their backward extensions meet, which is why it cannot be caught on a screen placed there. Inspection mirrors — the dentist's-style mirror on a handle in every toolbox — exploit exactly this geometry to show the far side of a fitting to an eye that cannot go there.
 
 Reflection divides by surface character. A smooth surface gives **regular (specular)** reflection — the mirror case, one clean bounce. A rough surface gives **diffuse** reflection, scattering the rays in all directions — which is why a matt panel is visible from every angle and a polished one only from some. The two are the same law applied ray by ray; the surface decides whether the answers agree.
@@ -29,10 +34,6 @@ Reflection divides by surface character. A smooth surface gives **regular (specu
 **On the ramp:** angles in optics are measured from the normal, not from the surface — the single most common slip in the examination and in alignment work alike. When a figure looks wrong, check which line the angle was measured from before you check anything else.
 
 **Key terms:** *Normal* — The line perpendicular to a surface at the point where a ray strikes it; optical angles are measured from it. *Angle of incidence* — The angle between the incident ray and the normal. *Angle of reflection* — The angle between the reflected ray and the normal; equal to the angle of incidence. *Virtual image* — An image formed where reflected rays' backward extensions meet; it cannot be projected on a screen. *Diffuse reflection* — Reflection from a rough surface, scattering rays in many directions.
-
-<img src="/figures/originals/angle-of-fig2-4-easa-m2-9-2.jpg" alt="Angle of incidence" width="720" loading="lazy" decoding="async">
-
-*Figure — Angle of incidence — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-4 (U.S. Government work, public domain).*
 
 
 ---

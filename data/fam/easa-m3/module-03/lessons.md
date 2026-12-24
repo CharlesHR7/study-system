@@ -50,6 +50,11 @@ Resistance is also the module's first controlled quantity: unlike voltage and cu
 
 The last terminology pair is a matter of direction, and it confuses more candidates than any formula in the module. **Electron flow** is what physically happens in a metal: electrons, being negative, drift from the negative terminal of the source, through the external circuit, to the positive terminal. **Conventional current flow** is the older convention, fixed before the electron was understood: current is treated as flowing from **positive to negative** in the external circuit. The two arrows point opposite ways around the same circuit, and both describe the same events.
 
+<img src="/figures/originals/inducing-a-fig12-104-easa-m3-3-4.jpg" alt="Inducing a current flow" width="720" loading="lazy" decoding="async">
+
+*Figure — Inducing a current flow — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-104 (U.S. Government work, public domain).*
+
+
 Why does the convention survive? Because nearly all of circuit theory, every circuit diagram convention, and the hand rules of 3.10 were built on it, and because for almost every calculation the direction convention cancels out — heating, voltage drops and power are identical under either arrow. Where direction genuinely matters — semiconductor devices, electrolytic cells, the deflection of an electron beam — the physics must be used, and Module 4 will say so. For Module 3's circuits, **conventional flow is the working arrow**: diagrams, meters and laws all assume it.
 
 Inside the source itself, both arrows reverse: within the battery or generator, the source's action drives charge from its negative side to its positive side, against the external direction — which is exactly what 'source' means. Hold the complete picture: **outside, conventional current leaves the positive terminal and returns to the negative; inside, the source lifts it back up**. A candidate who can walk that loop in words will never lose marks to a direction question again.
@@ -59,10 +64,6 @@ Inside the source itself, both arrows reverse: within the battery or generator, 
 **On the ramp:** when a diagram, a meter or a colleague uses the other arrow, translate before you argue. Most 'direction' disagreements on the hangar floor are two conventions describing one circuit — name which arrow you are using and the disagreement usually evaporates.
 
 **Key terms:** *Conventional current flow* — The convention that current flows from positive to negative in the external circuit. *Electron flow* — The physical drift of electrons, from negative to positive in the external circuit. *External circuit* — The part of the circuit outside the source, where current is driven by the source's EMF. *Source* — A device (cell, battery, generator) that converts another form of energy into electrical energy.
-
-<img src="/figures/originals/inducing-a-fig12-104-easa-m3-3-4.jpg" alt="Inducing a current flow" width="720" loading="lazy" decoding="async">
-
-*Figure — Inducing a current flow — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-104 (U.S. Government work, public domain).*
 
 
 ---

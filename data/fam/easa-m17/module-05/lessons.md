@@ -10,17 +10,19 @@ Ice forms on a propeller for the same reason it forms on a wing — supercooled 
 
 Ice protection on the propeller is therefore not a refinement: on an aircraft approved for flight in icing conditions it is part of what makes that approval true. The syllabus names the two equipment families that do the work — **fluid** and **electrical** — and the mechanic's part is to keep whichever is fitted actually capable of doing it: a de-icing system that has silently failed is worse than none, because the crew's plan assumes it works.
 
-**On the ramp:** propeller ice is a balance emergency in the making, not just a performance loss — any report of vibration in icing conditions is a report about this sub-module.
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m17-5-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
-**Key terms:** *Propeller icing* — The accretion of ice on the blades and spinner in icing conditions, destroying section shape and thrust. *Asymmetric shedding* — The throwing off of ice from the blades at different moments, producing sudden severe imbalance. *De-icing* — The removal of ice after it has formed, by cyclical mechanical, fluid or electrical action. *Anti-icing* — The prevention of ice formation by keeping a surface protected before and during exposure to icing conditions.
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 
 
 <img src="/figures/originals/no-direct-fig15-39-easa-m17-5-1.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
 
 *Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-<img src="/figures/originals/probes-thermal-fig15-14-easa-m17-5-1.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
 
-*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
+**On the ramp:** propeller ice is a balance emergency in the making, not just a performance loss — any report of vibration in icing conditions is a report about this sub-module.
+
+**Key terms:** *Propeller icing* — The accretion of ice on the blades and spinner in icing conditions, destroying section shape and thrust. *Asymmetric shedding* — The throwing off of ice from the blades at different moments, producing sudden severe imbalance. *De-icing* — The removal of ice after it has formed, by cyclical mechanical, fluid or electrical action. *Anti-icing* — The prevention of ice formation by keeping a surface protected before and during exposure to icing conditions.
 
 
 ---

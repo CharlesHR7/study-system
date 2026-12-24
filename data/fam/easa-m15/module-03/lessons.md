@@ -8,11 +8,9 @@
 
 The inlet is not a hole; it is a working duct with three jobs. It must deliver air to the compressor face **at the right velocity** — slower than flight speed for a subsonic engine, so the duct is divergent, trading velocity for pressure in what is called ram recovery. It must deliver that air **uniformly**, because distortion at the compressor face — uneven pressure or swirling flow — is a direct cause of compressor stall. And it must do both across the whole flight envelope: at take-off, when the engine sucks air from almost still surroundings, and in cruise, when it must swallow a fast stream without spilling or shock loss.
 
-Construction follows the jobs. The intake lip is rounded and smooth so the flow stays attached at high angles of attack and high suction; the duct walls are shaped to diffuse the flow gently; the whole is kept as short and straight as the installation allows, because every bend costs pressure and uniformity. On many engines the front bearing support and the inlet guide vanes live in this duct, straightening the flow before the first rotating row.
+<img src="/figures/originals/inlet-duct-fig3-26-easa-m15-3-1.jpg" alt="An inlet duct acts as a diffuser" width="720" loading="lazy" decoding="async">
 
-**On the ramp:** inlet damage is compressor damage waiting to happen — a dented lip or a rough patch disturbs the very flow the compressor depends on. Inspect the duct as a working aerodynamic surface, not as bodywork.
-
-**Key terms:** *Inlet duct* — The duct that delivers air from the intake to the compressor face at the required velocity and uniformity. *Ram recovery* — The conversion of the incoming air's velocity into pressure as the divergent inlet duct slows it before the compressor. *Flow distortion* — Uneven or swirling flow at the compressor face, a direct cause of compressor stall and vibration. *Intake lip* — The rounded entry of the inlet, shaped to keep the flow attached at high suction and angles of attack. *Inlet guide vanes* — Stationary vanes ahead of the first compressor rotor that straighten and direct the incoming flow.
+*Figure — An inlet duct acts as a diffuser — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-26 (U.S. Government work, public domain).*
 
 
 <img src="/figures/originals/inlet-duct-fig3-27-easa-m15-3-1.jpg" alt="The aft section of an inlet duct acting as a subsonic diffuser" width="720" loading="lazy" decoding="async">
@@ -20,12 +18,16 @@ Construction follows the jobs. The intake lip is rounded and smooth so the flow 
 *Figure — The aft section of an inlet duct acting as a subsonic diffuser — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-27 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/inlet-duct-fig3-26-easa-m15-3-1.jpg" alt="An inlet duct acts as a diffuser" width="720" loading="lazy" decoding="async">
+Construction follows the jobs. The intake lip is rounded and smooth so the flow stays attached at high angles of attack and high suction; the duct walls are shaped to diffuse the flow gently; the whole is kept as short and straight as the installation allows, because every bend costs pressure and uniformity. On many engines the front bearing support and the inlet guide vanes live in this duct, straightening the flow before the first rotating row.
 
-*Figure — An inlet duct acts as a diffuser — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-26 (U.S. Government work, public domain).*
 <img src="/figures/originals/turbine-inlet-fig1-60-easa-m15-3-1.jpg" alt="Turbine inlet guide vanes" width="720" loading="lazy" decoding="async">
 
 *Figure — Turbine inlet guide vanes — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-60 (U.S. Government work, public domain).*
+
+
+**On the ramp:** inlet damage is compressor damage waiting to happen — a dented lip or a rough patch disturbs the very flow the compressor depends on. Inspect the duct as a working aerodynamic surface, not as bodywork.
+
+**Key terms:** *Inlet duct* — The duct that delivers air from the intake to the compressor face at the required velocity and uniformity. *Ram recovery* — The conversion of the incoming air's velocity into pressure as the divergent inlet duct slows it before the compressor. *Flow distortion* — Uneven or swirling flow at the compressor face, a direct cause of compressor stall and vibration. *Intake lip* — The rounded entry of the inlet, shaped to keep the flow attached at high suction and angles of attack. *Inlet guide vanes* — Stationary vanes ahead of the first compressor rotor that straighten and direct the incoming flow.
 
 
 ---
@@ -48,17 +50,14 @@ Ice forms in inlets for the same reason it forms anywhere on the airframe — su
 
 Protection is by **hot air** on most turbine engines: air bled from the compressor is ducted into the intake lip (and often the inlet guide vanes and the front support) and exhausted overboard or into the stream, keeping the surfaces above freezing whenever icing conditions threaten. Control is by valve — manual or automatic with ice detection — and the bleed costs performance, so it is selected when conditions require it, not left running. Electrical heating protects smaller inlets and probes. The maintenance points are the valve, the ducting and the seals: a failed anti-ice valve shows up as ice where ice should never be, or as a performance loss that follows the bleed.
 
-**On the ramp:** test the anti-ice valve's operation at the checks the manual prescribes and treat any 'anti-ice on' performance complaint as a bleed problem first — the system spends engine air, and a valve stuck open spends it all the time.
-
-**Key terms:** *Inlet icing* — Ice accretion on the intake lip and inlet surfaces, restricting flow and threatening the compressor with shed ice. *Anti-ice bleed air* — Hot compressor air ducted to the inlet lip and guide vanes to prevent ice formation. *Ice shedding* — The release of accreted ice from inlet surfaces into the engine, a form of internal foreign object damage. *Anti-ice valve* — The valve controlling hot bleed air to the inlet anti-icing system, manually or automatically operated. *Icing conditions* — The combinations of temperature and visible moisture in which ice can form on inlet and airframe surfaces.
-
-
-<img src="/figures/originals/slat-anti-fig15-9-easa-m15-3-3.jpg" alt="Wing leading edge slat anti-ice system" width="720" loading="lazy" decoding="async">
-
-*Figure — Wing leading edge slat anti-ice system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-9 (U.S. Government work, public domain).*
 <img src="/figures/originals/wing-anti-fig15-10-easa-m15-3-3.jpg" alt="A wing anti-ice valve" width="720" loading="lazy" decoding="async">
 
 *Figure — A wing anti-ice valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-10 (U.S. Government work, public domain).*
+
+
+**On the ramp:** test the anti-ice valve's operation at the checks the manual prescribes and treat any 'anti-ice on' performance complaint as a bleed problem first — the system spends engine air, and a valve stuck open spends it all the time.
+
+**Key terms:** *Inlet icing* — Ice accretion on the intake lip and inlet surfaces, restricting flow and threatening the compressor with shed ice. *Anti-ice bleed air* — Hot compressor air ducted to the inlet lip and guide vanes to prevent ice formation. *Ice shedding* — The release of accreted ice from inlet surfaces into the engine, a form of internal foreign object damage. *Anti-ice valve* — The valve controlling hot bleed air to the inlet anti-icing system, manually or automatically operated. *Icing conditions* — The combinations of temperature and visible moisture in which ice can form on inlet and airframe surfaces.
 
 
 ---

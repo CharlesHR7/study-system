@@ -36,6 +36,11 @@ The examination's traps are consistent: 2³ × 2² is 2⁵ = 32, not 4⁵; (2³)
 
 Decimal is one **numbering system** among several, chosen by habit, not by nature. **Binary** counts in twos, using only the digits 0 and 1, each place worth a power of two: 1011₂ = 8 + 0 + 2 + 1 = 11 in decimal. It is the system digital aircraft systems actually compute in — every data-bus word, every fault code's underlying value, is binary at root. **Hexadecimal** counts in sixteens, with digits 0–9 and letters A–F for ten to fifteen; it survives because one hexadecimal digit is exactly four binary digits, so 1011₂ is B₁₆ — long binary values compressed into a readable form, which is why addresses and codes in avionics documentation wear it. Converting is place-value work: expand in powers of the base to reach decimal; divide repeatedly by the base, reading remainders backwards, to leave it.
 
+<img src="/figures/originals/place-value-fig3-35-easa-m1-4-3.jpg" alt="Place value chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Place value chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-35 (U.S. Government work, public domain).*
+
+
 Two equations in two unknowns are **simultaneous equations**, solved together because neither alone has a single answer. The two standard methods are **elimination** — adding or subtracting the equations (after scaling) to remove one unknown — and **substitution** — expressing one unknown from one equation and substituting it into the other. x + y = 10 with x − y = 4 eliminates y by adding: 2x = 14, x = 7, and then y = 3. Load-sharing and mixture problems, where a total and a difference are both known, are this pattern in uniform.
 
 A **second-degree (quadratic) equation** contains the unknown squared: x² − 5x + 6 = 0. At this syllabus level it is solved with **one unknown** by factorising — (x − 2)(x − 3) = 0 — which gives the two solutions x = 2 and x = 3, since a product is zero only when one of its factors is. Two solutions are not an error: a trajectory, an area condition or a resonance can genuinely be met at two values, and the practical question is which solution the physical situation admits — a negative length, for instance, is usually the mathematics offering a value the aircraft cannot use.
@@ -43,10 +48,6 @@ A **second-degree (quadratic) equation** contains the unknown squared: x² − 5
 **On the ramp:** when a digital system shows a hexadecimal code, remember it is binary in shorthand — the value is a count in another base, not a label. And when an equation offers two solutions, do not discard one silently: state why the rejected value is physically impossible.
 
 **Key terms:** *Binary* — the base-2 numbering system, digits 0 and 1. *Hexadecimal* — the base-16 numbering system, digits 0–9 and A–F. *Place value* — the worth of a digit's position, a power of the system's base. *Simultaneous equations* — two or more equations in the same unknowns, true together. *Elimination* — solving simultaneous equations by adding or subtracting them to remove an unknown. *Quadratic equation* — a second-degree equation, containing the unknown squared, with one unknown at this level.
-
-<img src="/figures/originals/place-value-fig3-35-easa-m1-4-3.jpg" alt="Place value chart" width="720" loading="lazy" decoding="async">
-
-*Figure — Place value chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-35 (U.S. Government work, public domain).*
 
 
 ---

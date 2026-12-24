@@ -8,6 +8,16 @@
 
 The battery is the aircraft's first and last power source: it starts the APU (or an engine), backs the buses when generation fails, and carries the essential loads to the ground in the worst minute of the flight. The syllabus asks the chemistries by their behaviour — **lead-acid** (simple, heavy, tolerant), **nickel-cadmium** (powerful, the classic aircraft battery, with its vices: thermal runaway if abused, memory effects managed by workshop capacity checks and cell balancing) and the newer **lithium** installations with their electronic guardians. Installation is a system: venting of gases, temperature sensing, the battery charger or TRU that maintains it, and the contactor logic that ties it to the bus.
 
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m13-6-1.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/nickel-cadmium-fig12-198-easa-m13-6-1.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
+
+*Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
+
+
 Operation is measurement: capacity is a tested quantity, not a hope — the workshop capacity check discharges the battery against a load and times it, because a battery that shows full voltage and holds no charge is the classic electrical trap. On the aircraft, the battery's state is read through bus voltage under load, charge current behaviour and the BITE of its charger; in the emergency electrical configuration the battery's rated endurance (typically 30 minutes of essential loads, more where ETOPS-like rules demand) is the clock the crew flies against.
 
 **On the ramp:** voltage is not capacity. A battery can show a beautiful open-circuit voltage and collapse under the starter's load — the capacity check exists because the voltmeter lies politely.
@@ -15,26 +25,11 @@ Operation is measurement: capacity is a tested quantity, not a hope — the work
 **Key terms:** *Nickel-cadmium battery* — The classic aircraft battery chemistry: high power, requiring capacity checks, cell balancing and thermal-runaway awareness. *Thermal runaway* — The self-accelerating overheating of a battery (classically NiCd) under charge abuse, destroying the battery and endangering the bay. *Capacity check* — The workshop test discharging a battery against a defined load to verify the charge it actually holds. *Battery bus* — The bus fed directly by the battery, alive whenever the battery is connected, carrying the always-on essential loads. *Emergency endurance* — The rated time the battery (and standby generation) can carry the essential loads after total generation failure.
 
 
-<img src="/figures/originals/nickel-cadmium-fig12-198-easa-m13-6-1.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
-
-*Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
-<img src="/figures/originals/thermal-runaway-fig9-35-easa-m13-6-1.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
-
-*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 6.2 — DC and AC Generation; Emergency Generation
 
 Generation follows the engine. **DC generation** — generators and **starter-generators** on smaller aircraft and APUs — delivers 28 V-class power regulated by its voltage regulator and paralleled or isolated by its control unit. **AC generation** is the transport aircraft's backbone: engine-driven generators, classically through a **constant-speed drive** or an **integrated drive generator (IDG)** holding **115 V, 400 Hz** constant-frequency output; newer types use variable-frequency generation with electronic conversion. The APU generator is the same machine with a different driver — the reason the aircraft is electrically whole on the ground with engines stopped.
-
-**Emergency generation** answers the day everything else fails: the **ram air turbine (RAT)** that deploys into the slipstream and drives a generator (and often a hydraulic pump), static inverters feeding AC essentials from the battery, and on some types a dedicated emergency generator driven from a hydraulic motor. Regulation and control — the generator control units — hold voltage and frequency, parallel or split the system, protect against faults (overvoltage, underfrequency, differential current) and shed load in the defined order when generation is short. The syllabus's 'voltage regulation' is this whole discipline: power of the right quality, defended automatically.
-
-**On the ramp:** an IDG disconnected for high oil temperature is a generator protecting itself; the defect is in the oil system or the drive, and re-engaging it 'to see' is how a protected machine becomes a burnt one.
-
-**Key terms:** *Integrated drive generator (IDG)* — The combined constant-speed drive and AC generator supplying constant-frequency 115 V/400 Hz power. *Starter-generator* — A DC machine that starts the engine/APU and then generates DC power. *Ram air turbine (RAT)* — The emergency generator (and pump) driven by a propeller deployed into the airflow after generation failure. *Generator control unit (GCU)* — The unit regulating a generator's voltage/frequency and controlling its connection, protection and load sharing. *Load shedding* — The automatic disconnection of lower-priority loads when generation capacity is insufficient.
-
 
 <img src="/figures/originals/starter-generator-fig9-55-easa-m13-6-2.jpg" alt="Starter-generator" width="720" loading="lazy" decoding="async">
 
@@ -54,9 +49,18 @@ Generation follows the engine. **DC generation** — generators and **starter-ge
 <img src="/figures/originals/typical-starter-fig5-16-easa-m13-6-2.jpg" alt="Typical starter generator" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical starter generator — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-16 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/constant-speed-fig9-78-easa-m13-6-2.jpg" alt="Constant-speed drive (top) and integrated drive generator (bottom)" width="720" loading="lazy" decoding="async">
 
 *Figure — Constant-speed drive (top) and integrated drive generator (bottom) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (U.S. Government work, public domain).*
+
+
+**Emergency generation** answers the day everything else fails: the **ram air turbine (RAT)** that deploys into the slipstream and drives a generator (and often a hydraulic pump), static inverters feeding AC essentials from the battery, and on some types a dedicated emergency generator driven from a hydraulic motor. Regulation and control — the generator control units — hold voltage and frequency, parallel or split the system, protect against faults (overvoltage, underfrequency, differential current) and shed load in the defined order when generation is short. The syllabus's 'voltage regulation' is this whole discipline: power of the right quality, defended automatically.
+
+**On the ramp:** an IDG disconnected for high oil temperature is a generator protecting itself; the defect is in the oil system or the drive, and re-engaging it 'to see' is how a protected machine becomes a burnt one.
+
+**Key terms:** *Integrated drive generator (IDG)* — The combined constant-speed drive and AC generator supplying constant-frequency 115 V/400 Hz power. *Starter-generator* — A DC machine that starts the engine/APU and then generates DC power. *Ram air turbine (RAT)* — The emergency generator (and pump) driven by a propeller deployed into the airflow after generation failure. *Generator control unit (GCU)* — The unit regulating a generator's voltage/frequency and controlling its connection, protection and load sharing. *Load shedding* — The automatic disconnection of lower-priority loads when generation capacity is insufficient.
 
 
 ---
@@ -79,31 +83,36 @@ Aircraft run two electrical worlds, and conversion joins them: **transformer-rec
 
 **Circuit protection** defends the wiring — the syllabus's quiet truth is that breakers protect wires, not boxes: **circuit breakers** (thermal and electronic), **fuses and current limiters**, and the modern **solid-state power controllers** of the electrical load management systems, which switch, protect and report in software. Protection coordination — the device nearest the fault opens, the bus survives — and the discipline of the tripped breaker (a breaker that trips twice is a message, not an inconvenience) close the technical lesson. **Power quality** — voltage transients, harmonics, frequency discipline — is the modern footnote: sensitive avionics live or die by the cleanliness of their supply.
 
-**On the ramp:** a tripped circuit breaker is a witness, not a nuisance. Reset once per the manual if it allows; a second trip is the wiring telling you where the fault lives.
-
-**Key terms:** *Transformer-rectifier unit (TRU)* — The converter supplying DC bus power from the AC system, often also charging the battery. *Inverter* — The converter supplying AC power from a DC source, classically for standby/emergency AC loads. *Circuit breaker* — A resettable protective device that opens a circuit on overcurrent to protect the wiring. *Solid-state power controller* — An electronic switch/protector that controls a load circuit and reports its state to the load management system. *Protection coordination* — The arrangement by which the protective device nearest a fault operates, leaving the rest of the system alive.
-
-**Licence bridge:** Appendix I assigns **sub-module 13.5, Electrical power (ATA 24), Level 3 for Category B2 and Level 3 in the B2L basic requirements**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L basic-requirements paper (sub-modules 13.1, 13.2, 13.5 and 13.9) is **32 questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
-
 <img src="/figures/originals/wired-and-fig9-171-easa-m13-6-4.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/schematic-symbol-fig12-68-easa-m13-6-4.jpg" alt="Schematic symbol for circuit breaker" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic symbol for circuit breaker — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-68 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/circuit-breaker-fig9-173-easa-m13-6-4.jpg" alt="Circuit breaker panel" width="720" loading="lazy" decoding="async">
 
 *Figure — Circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-173 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/circuit-breaker-fig12-69-easa-m13-6-4.jpg" alt="Circuit breaker assembly for aircraft electrical system" width="720" loading="lazy" decoding="async">
 
 *Figure — Circuit breaker assembly for aircraft electrical system — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-69 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/light-aircraft-fig9-83-easa-m13-6-4.jpg" alt="Light aircraft circuit breaker panel" width="720" loading="lazy" decoding="async">
 
 *Figure — Light aircraft circuit breaker panel — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-83 (U.S. Government work, public domain).*
+
+
+**On the ramp:** a tripped circuit breaker is a witness, not a nuisance. Reset once per the manual if it allows; a second trip is the wiring telling you where the fault lives.
+
+**Key terms:** *Transformer-rectifier unit (TRU)* — The converter supplying DC bus power from the AC system, often also charging the battery. *Inverter* — The converter supplying AC power from a DC source, classically for standby/emergency AC loads. *Circuit breaker* — A resettable protective device that opens a circuit on overcurrent to protect the wiring. *Solid-state power controller* — An electronic switch/protector that controls a load circuit and reports its state to the load management system. *Protection coordination* — The arrangement by which the protective device nearest a fault operates, leaving the rest of the system alive.
+
+**Licence bridge:** Appendix I assigns **sub-module 13.5, Electrical power (ATA 24), Level 3 for Category B2 and Level 3 in the B2L basic requirements**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L basic-requirements paper (sub-modules 13.1, 13.2, 13.5 and 13.9) is **32 questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
 
 
 ---

@@ -50,7 +50,22 @@ The lesson's rule generalises across the module: every system that carries water
 
 The module closes with the working discipline that unites its halves. **Leaks** in water and waste are triaged by fluid and place: a potable leak is a quantity and freezing problem today and a corrosion problem tomorrow; a waste leak is a corrosion problem already. Both are found by the evidence chain — quantity loss, damp insulation, staining, smell — and both are repaired at the source: a valve, a clamp, a chafed line, a perished seal, never by tightening the whole neighbourhood in hope. Insulation blankets that have soaked up fluid are removed, dried or replaced, because a wet blanket is a corrosion poultice held against the skin.
 
+<img src="/figures/originals/exhaust-insulation-fig1-74-easa-m11-18-4.jpg" alt="Exhaust system insulation blanket" width="720" loading="lazy" decoding="async">
+
+*Figure — Exhaust system insulation blanket — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-74 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/insulation-blanket-fig1-75-easa-m11-18-4.jpg" alt="Insulation blanket with the temperatures obtained at the various locations shown" width="720" loading="lazy" decoding="async">
+
+*Figure — Insulation blanket with the temperatures obtained at the various locations shown — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-75 (U.S. Government work, public domain).*
+
+
 **Freezing** is the seasonal discipline: drain the systems the manual lists when the aircraft will cold-soak, protect the drain masts and lines, and treat a burst line found at the first fill as a report on the draining that did not happen. **Servicing panels** — their doors, seals and drains — are part of the aircraft's skin: a waste panel left unsealed after servicing is a leak path installed by the servicer.
+
+<img src="/figures/originals/electrolyte-freezing-fig9-36-easa-m11-18-4.jpg" alt="Lead-acid battery electrolyte freezing points" width="720" loading="lazy" decoding="async">
+
+*Figure — Lead-acid battery electrolyte freezing points — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-36 (U.S. Government work, public domain).*
+
 
 End with the standing order of the wet areas: water is patient, structure is honest, and the interval between a drip and a repair scheme is measured by whoever bothers to look. Be the one who looks.
 
@@ -59,18 +74,6 @@ End with the standing order of the wet areas: water is patient, structure is hon
 **Key terms:** *Insulation blanket* — The thermal/acoustic blanket lining the fuselage, which can trap leaked fluid against the structure. *Cold soak* — The chilling of the whole aircraft during standing in cold conditions, freezing un-drained systems. *Leak triage* — The assessment of a leak by fluid, rate and place to decide its airworthiness effect. *Service panel sealing* — The restoration of ground service panels and their seals after servicing. *Drain path* — The designed route by which leaked fluid reaches the bilge drains and leaves the aircraft.
 
 **Licence bridge:** — **Sub-module 11.17, Water/waste (ATA 38)** — (a) Systems and (b) Corrosion aspects are each examined at **Level 2 for A1, A2 and B3, and Level 3 for B1.1, B1.2 and B1.E**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
-
-<img src="/figures/originals/exhaust-insulation-fig1-74-easa-m11-18-4.jpg" alt="Exhaust system insulation blanket" width="720" loading="lazy" decoding="async">
-
-*Figure — Exhaust system insulation blanket — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-74 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/insulation-blanket-fig1-75-easa-m11-18-4.jpg" alt="Insulation blanket with the temperatures obtained at the various locations shown" width="720" loading="lazy" decoding="async">
-
-*Figure — Insulation blanket with the temperatures obtained at the various locations shown — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-75 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/electrolyte-freezing-fig9-36-easa-m11-18-4.jpg" alt="Lead-acid battery electrolyte freezing points" width="720" loading="lazy" decoding="async">
-
-*Figure — Lead-acid battery electrolyte freezing points — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-36 (U.S. Government work, public domain).*
 
 
 ---

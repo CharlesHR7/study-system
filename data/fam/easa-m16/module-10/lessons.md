@@ -20,13 +20,6 @@ Using a fuel outside the approved list is not a technicality: lower octane invit
 
 The properties that matter are examinable one by one. **Octane (anti-knock) value** heads the list. **Volatility** must balance: volatile enough to vaporise for starting and distribution, not so volatile it boils in lines and locks pumps — vapour pressure is specified for exactly this reason. **Specific gravity** (about 0.72) converts tank volume to mass and energy. **Calorific value** sets the energy per unit fuel. And freezing and storage behaviour bound where and how long the fuel may serve.
 
-**Fuel additives** complete the sub-module's list: tetraethyl lead itself; antioxidants protecting stored fuel; icing inhibitors (in turbine fuel practice, and some avgas approvals) preventing fuel-system ice; anti-static and corrosion inhibitors in the wider fuel world. Dyes identify grades by colour — 100LL is blue, the older 100 green, 80 red — because a misfuelling prevented by colour is cheaper than one caught by detonation. Sampling for water and sediment before flight remains the operator's daily additive-free precaution.
-
-**On the ramp:** colour, smell, feel, sample: the fuel checks are sensory because the properties in this lesson are physical.
-
-**Key terms:** *Volatility* — A fuel's readiness to vaporise, specified to balance easy starting against vapour-lock tendency. *Vapour pressure* — The pressure exerted by a fuel's vapour, limited by specification to control boiling in fuel systems. *Specific gravity (fuel)* — The ratio of fuel density to water density — about 0.72 for avgas — used to convert volume to mass. *Fuel additive* — A substance added to fuel in small proportion for a specific purpose — anti-knock, anti-icing, antioxidant or anti-static. *Fuel grade colour* — The dye identifying an avgas grade: blue for 100LL, green for 100, red for 80.
-
-
 <img src="/figures/originals/specific-gravity-fig5-1-easa-m16-10-2.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
 
 *Figure — Specific gravity of various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-1 (U.S. Government work, public domain).*
@@ -35,9 +28,18 @@ The properties that matter are examinable one by one. **Octane (anti-knock) valu
 <img src="/figures/originals/hydrometer-readings-fig12-195-easa-m16-10-2.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/hydrometer-battery-fig5-2-easa-m16-10-2.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
+
+
+**Fuel additives** complete the sub-module's list: tetraethyl lead itself; antioxidants protecting stored fuel; icing inhibitors (in turbine fuel practice, and some avgas approvals) preventing fuel-system ice; anti-static and corrosion inhibitors in the wider fuel world. Dyes identify grades by colour — 100LL is blue, the older 100 green, 80 red — because a misfuelling prevented by colour is cheaper than one caught by detonation. Sampling for water and sediment before flight remains the operator's daily additive-free precaution.
+
+**On the ramp:** colour, smell, feel, sample: the fuel checks are sensory because the properties in this lesson are physical.
+
+**Key terms:** *Volatility* — A fuel's readiness to vaporise, specified to balance easy starting against vapour-lock tendency. *Vapour pressure* — The pressure exerted by a fuel's vapour, limited by specification to control boiling in fuel systems. *Specific gravity (fuel)* — The ratio of fuel density to water density — about 0.72 for avgas — used to convert volume to mass. *Fuel additive* — A substance added to fuel in small proportion for a specific purpose — anti-knock, anti-icing, antioxidant or anti-static. *Fuel grade colour* — The dye identifying an avgas grade: blue for 100LL, green for 100, red for 80.
 
 
 ---

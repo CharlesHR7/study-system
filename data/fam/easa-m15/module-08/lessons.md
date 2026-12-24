@@ -8,15 +8,16 @@
 
 Every spool in the engine turns on **rolling-element bearings**: **ball bearings**, whose point contact suits them to carry the axial (thrust) load that locates each spool, and **roller bearings**, whose line contact carries heavy radial load while allowing the shaft to grow axially with heat. A typical spool is located by one ball bearing and floated by rollers — because a shaft fixed axially at both ends would fight its own thermal expansion to destruction. Bearings run in **bearing chambers (sumps)** at the front, centre and rear of the engine, supported by housings engineered with a calculated flexibility.
 
+<img src="/figures/originals/turbine-main-fig1-76-easa-m15-8-1.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of main bearings used for gas turbine rotor support — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-76 (U.S. Government work, public domain).*
+
+
 That flexibility is deliberate: many main-shaft bearings sit in **squeeze-film** housings, where a thin film of oil between the housing and its support damps vibration and absorbs the shock of manoeuvre and unbalance loads. Construction details the syllabus expects: races and rolling elements of high-grade bearing steels (and ceramics in some modern applications), cages that keep the elements spaced, and fits — the bearing is located positively on one race and allowed its designed freedom on the other. Bearing failure announces itself early to those who listen: chip detectors, oil debris, vibration and temperature all report it, which is why this sub-module stands next to the oil system in the syllabus.
 
 **On the ramp:** bearings are life-and-death parts fitted once, correctly, or not at all. Cleanliness at build is absolute — a fingerprint's worth of grit in a main bearing is a failure scheduled.
 
 **Key terms:** *Ball bearing* — A rolling-element bearing using balls, suited to carrying axial thrust load and locating a spool. *Roller bearing* — A rolling-element bearing using rollers, suited to heavy radial load while allowing axial movement. *Bearing chamber (sump)* — The enclosed housing around a group of main bearings, supplied with oil and vented. *Squeeze-film damper* — A thin oil film in the bearing support that damps vibration and absorbs shock loads. *Cage* — The component that separates and spaces the rolling elements of a bearing.
-
-<img src="/figures/originals/turbine-main-fig1-76-easa-m15-8-1.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
-
-*Figure — Types of main bearings used for gas turbine rotor support — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-76 (U.S. Government work, public domain).*
 
 
 ---
@@ -27,13 +28,14 @@ Where a rotating shaft passes between the oil world of a bearing chamber and the
 
 Where leakage must be near zero, contacting seals serve: the **carbon seal**, a ring of carbon running against a polished face, used at main bearing positions on many engines, and the **brush seal**, a dense pack of fine wires that combs the shaft and tolerates growth and eccentricity better than a labyrinth. Seal failure has a signature vocabulary — oil in the compressor or the cabin air (smell and smoke), high oil consumption, oil in the exhaust — and the diagnosis starts from knowing which seal guards which border. Intershaft seals, between concentric spools, do the same duty in the hardest access in the engine.
 
-**On the ramp:** oil where oil should not be is a seal speaking. Find which chamber borders that space before you blame the bearing inside it.
-
-**Key terms:** *Labyrinth seal* — A non-contact seal of successive restrictions that limits leakage along a rotating shaft. *Carbon seal* — A contacting seal in which a carbon ring runs against a polished face, giving very low leakage. *Brush seal* — A seal of densely packed fine wires that combs the shaft, tolerating growth and movement. *Abradable seal* — A seal land designed to be cut into by the rotating part to establish a minimal running clearance. *Intershaft seal* — A seal between two concentric rotating shafts.
-
 <img src="/figures/originals/carbon-oil-fig1-77-easa-m15-8-2.jpg" alt="Carbon oil seal" width="720" loading="lazy" decoding="async">
 
 *Figure — Carbon oil seal — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-77 (U.S. Government work, public domain).*
+
+
+**On the ramp:** oil where oil should not be is a seal speaking. Find which chamber borders that space before you blame the bearing inside it.
+
+**Key terms:** *Labyrinth seal* — A non-contact seal of successive restrictions that limits leakage along a rotating shaft. *Carbon seal* — A contacting seal in which a carbon ring runs against a polished face, giving very low leakage. *Brush seal* — A seal of densely packed fine wires that combs the shaft, tolerating growth and movement. *Abradable seal* — A seal land designed to be cut into by the rotating part to establish a minimal running clearance. *Intershaft seal* — A seal between two concentric rotating shafts.
 
 
 ---
@@ -42,15 +44,16 @@ Where leakage must be near zero, contacting seals serve: the **carbon seal**, a 
 
 Bearings rarely fail silently and never fail politely. The sequence is usually written in the oil: **spalling** — flakes of race material fatigued from the rolling surfaces — sheds debris that the scavenge system carries to the **chip detectors** and filters; vibration rises as the damage grows; the bearing runs hot; and if the warnings are ignored the end is seizure or shaft failure, with secondary damage out of all proportion to the original flake. This is why oil-system debris monitoring (sub-modules 15.10 and 15.21) is bearing surveillance by other means, and why the manual's debris classification — what quantity and type of particle is serviceable, monitorable, or grounding — is applied exactly as written.
 
+<img src="/figures/originals/chip-detector-fig6-44-easa-m15-8-3.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+
+
 Seals fail more quietly: a worn carbon face or a damaged labyrinth raises oil consumption and contaminates neighbouring spaces by degrees. The common maintenance causes of both families of failure are human: contamination introduced at build or at servicing, wrong fits, mishandling of precision parts, and missed debris findings. The sub-module's construction knowledge exists so that the engineer recognises the parts, their duties and their limits before being asked to judge their condition.
 
 **On the ramp:** never wash debris off a chip detector before it has been recorded and assessed. The particles are the bearing's testimony — destroying them destroys the diagnosis.
 
 **Key terms:** *Spalling* — The flaking of material from a bearing race or rolling element under rolling-contact fatigue. *Chip detector* — A magnetic plug or sensor in the oil system that collects ferrous debris and signals bearing or gear wear. *Seizure* — The welding and locking of a bearing through loss of lubrication or overheating. *Oil consumption* — The rate at which an engine uses oil in service, a primary indicator of seal and bearing health. *Debris monitoring* — The scheduled examination of oil filters, chip detectors and oil samples to detect component wear.
-
-<img src="/figures/originals/chip-detector-fig6-44-easa-m15-8-3.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
-
-*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
 
 
 ---

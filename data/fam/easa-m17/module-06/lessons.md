@@ -20,12 +20,12 @@ A propeller out of balance shakes everything it is bolted to — engine mounts, 
 
 **Blade tracking** asks whether all the blades travel in the same plane. With the propeller turned by hand and a fixed reference — a pointer, a block on the floor, a mark on the cowling — each blade tip is brought to the reference in turn and its position compared: the tips must track within the manual's tolerance of one another, commonly a small fraction of an inch. A blade out of track is a blade whose angle, or whose seating in the hub, differs from its fellows — it works at a different angle of attack, and the propeller runs rough in proportion.
 
+<img src="/figures/originals/propeller-blade-fig7-34-easa-m17-6-2.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+
 Tracking points at the deeper measurement behind it: **blade angle at the reference station**, checked with a propeller protractor with the pitch-change mechanism set as the manual directs — against a stop, in feather, or at a stated angle, according to type. Out-of-track and out-of-angle are recorded per blade, by blade number and position, because the correction differs: reseating a blade, correcting its angle, or condemning a hub fault are three different jobs that one honest measurement distinguishes.
-
-**On the ramp:** identify blades by their serial and hub position in every tracking record — 'one blade out' without a position is a measurement nobody can act on.
-
-**Key terms:** *Blade tracking* — The check that all blade tips travel in the same plane of rotation, within the tolerance stated in the manual. *Track tolerance* — The maximum permitted difference between the paths of the blade tips, stated in the propeller manual. *Propeller protractor* — The instrument used to measure blade angle at a stated station against the plane of rotation. *Reference station* — The blade station, commonly near three-quarters radius, at which blade angle is specified and checked.
-
 
 <img src="/figures/originals/universal-propeller-fig2-90-easa-m17-6-2.jpg" alt="Universal propeller protractor" width="720" loading="lazy" decoding="async">
 
@@ -35,9 +35,11 @@ Tracking points at the deeper measurement behind it: **blade angle at the refere
 <img src="/figures/originals/universal-propeller-fig7-37-easa-m17-6-2.jpg" alt="Universal propeller protractor" width="720" loading="lazy" decoding="async">
 
 *Figure — Universal propeller protractor — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-37 (U.S. Government work, public domain).*
-<img src="/figures/originals/propeller-blade-fig7-34-easa-m17-6-2.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
 
-*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+**On the ramp:** identify blades by their serial and hub position in every tracking record — 'one blade out' without a position is a measurement nobody can act on.
+
+**Key terms:** *Blade tracking* — The check that all blade tips travel in the same plane of rotation, within the tolerance stated in the manual. *Track tolerance* — The maximum permitted difference between the paths of the blade tips, stated in the propeller manual. *Propeller protractor* — The instrument used to measure blade angle at a stated station against the plane of rotation. *Reference station* — The blade station, commonly near three-quarters radius, at which blade angle is specified and checked.
 
 
 ---

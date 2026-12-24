@@ -8,13 +8,6 @@
 
 A gas turbine cannot start itself from rest: the compressor must be rotated fast enough for the engine to breathe before fuel and ignition can do their work. The **air turbine starter** is the transport-aircraft standard — a small turbine, fed with bleed air from the APU, a ground cart or a running engine, geared to the accessory gearbox through a **starter clutch** that disengages as the engine accelerates past it. It is light, powerful and simple, and its air supply valve and ducting are part of the starting system. **Electric starters** — increasingly starter-generators that crank the engine and then generate — serve smaller engines and the newest architectures, drawing heavy current through dedicated contactors and control.
 
-Other types complete the picture: **hydraulic starters** where a hydraulic supply is convenient, **cartridge and combustion starters** in older and military practice, and direct hand or inertia starting only in history. Whatever the energy, the duties are the same: rotate the correct spool (always the high-pressure spool, whose compressor must breathe first), at the required rate, for a duty cycle the starter can survive — starters are rated for limited cranking time and cooling intervals, and abusing the duty cycle burns them out in a smell every propulsion engineer knows.
-
-**On the ramp:** respect the starter duty cycle as a hard limit, and record every start attempt. A starter that has been cranked past its duty is a defect you created, not one you found.
-
-**Key terms:** *Air turbine starter* — A starter in which a small air-driven turbine, geared to the accessory gearbox, rotates the engine for starting. *Starter clutch* — The clutch that engages the starter drive for cranking and disengages as the engine accelerates. *Starter-generator* — An electrical machine that cranks the engine for starting and then operates as a generator. *Duty cycle* — The permitted pattern of cranking time and cooling intervals for a starter. *Self-sustaining speed* — The rotational speed at which a turbine can continue accelerating without starter assistance.
-
-
 <img src="/figures/originals/starter-generator-fig5-17-easa-m15-13-1.jpg" alt="Starter generator internal circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Starter generator internal circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-17 (U.S. Government work, public domain).*
@@ -33,9 +26,18 @@ Other types complete the picture: **hydraulic starters** where a hydraulic suppl
 <img src="/figures/originals/air-turbine-fig5-21-easa-m15-13-1.jpg" alt="Cutaway view of an air turbine starter" width="720" loading="lazy" decoding="async">
 
 *Figure — Cutaway view of an air turbine starter — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-21 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/air-turbine-fig5-20-easa-m15-13-1.jpg" alt="Air turbine starters are supplied by ground cart, APU, or another operating onboard engine" width="720" loading="lazy" decoding="async">
 
 *Figure — Air turbine starters are supplied by ground cart, APU, or another operating onboard engine — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-20 (U.S. Government work, public domain).*
+
+
+Other types complete the picture: **hydraulic starters** where a hydraulic supply is convenient, **cartridge and combustion starters** in older and military practice, and direct hand or inertia starting only in history. Whatever the energy, the duties are the same: rotate the correct spool (always the high-pressure spool, whose compressor must breathe first), at the required rate, for a duty cycle the starter can survive — starters are rated for limited cranking time and cooling intervals, and abusing the duty cycle burns them out in a smell every propulsion engineer knows.
+
+**On the ramp:** respect the starter duty cycle as a hard limit, and record every start attempt. A starter that has been cranked past its duty is a defect you created, not one you found.
+
+**Key terms:** *Air turbine starter* — A starter in which a small air-driven turbine, geared to the accessory gearbox, rotates the engine for starting. *Starter clutch* — The clutch that engages the starter drive for cranking and disengages as the engine accelerates. *Starter-generator* — An electrical machine that cranks the engine for starting and then operates as a generator. *Duty cycle* — The permitted pattern of cranking time and cooling intervals for a starter. *Self-sustaining speed* — The rotational speed at which a turbine can continue accelerating without starter assistance.
 
 
 ---

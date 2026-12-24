@@ -26,15 +26,6 @@ Spring inspection begins, as all inspection does, with the spring clean and in g
 
 The surface is the second examination, and it is the one that condemns most springs. **Corrosion is the spring's particular enemy because the wire's surface is its most highly stressed region**: the outer fibres of the wire carry the greatest load, and a corrosion pit is a notch cut exactly where the stress is highest, a ready-made origin for a fatigue crack. Any pitting on a spring is therefore serious in a way that pitting on a bracket is not, and the common instinct — clean it up and refit it — is precisely wrong, because dressing the surface cannot restore the section the pit has removed and may hide the crack already growing from it. The data's limits govern, and where the data is silent on a pitted spring, the spring is replaced; springs are cheap and their failures are not.
 
-Cracks themselves are hunted with the spring's working in mind. They appear where the stress and the movement concentrate: **at the end coils where the spring meets its seat, at the hooks and loops of tension springs where the wire is bent tightest, and at any point where the coils have been striking each other or a guide**. A magnifier and good light serve for most; where the data requires it, the crack-detection methods of the wider syllabus — dye penetrant on a properly cleaned spring — are applied. Nicks, scores and tool marks are read as what they are: artificial pits, stress raisers placed by handling, and a spring damaged in the stores or on the bench is unserviceable before it is ever fitted.
-
-Finally the spring is checked in its context: the seats it bears on, the guides it runs in, the hooks and anchor points it pulls on. A spring found failed beside a worn seat or a misaligned guide has told the inspector where to look for the cause, and Lesson 10.4 takes up exactly that reading. Inspection ends with a decision recorded like any other: serviceable, or replaced — and for springs, **replacement is the default remedy**, because a spring cannot be repaired back to a known rate and length by any process available in the maintenance hangar.
-
-**On the ramp:** hold the spring up and turn it slowly under the light, looking along the wire. Pitting shows as roughness your eye catches before your fingers do — and on a spring, surface roughness is a structural finding.
-
-**Key terms:** *Pitting* — localised corrosion eating small cavities into the wire's surface, acting as stress raisers where the stress is highest. *Stress raiser* — a notch, pit, score or sharp change of section that concentrates stress and can originate a fatigue crack. *End coil* — the coil at the end of a spring, formed to seat against its abutment; a common site of cracking. *Dye penetrant inspection* — a crack-detection method using penetrating dye and developer to reveal surface-breaking defects. *Set (taking a set)* — the permanent shortening or deformation a spring acquires when overstressed, seen as lost free length.
-
-
 <img src="/figures/originals/pitting-corrosion-fig6-5-easa-m7-10-2.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
@@ -43,9 +34,15 @@ Finally the spring is checked in its context: the seats it bears on, the guides 
 <img src="/figures/originals/types-of-fig8-9-easa-m7-10-2.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
-<img src="/figures/originals/dye-penetrant-fig10-9-easa-m7-10-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
 
-*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
+Cracks themselves are hunted with the spring's working in mind. They appear where the stress and the movement concentrate: **at the end coils where the spring meets its seat, at the hooks and loops of tension springs where the wire is bent tightest, and at any point where the coils have been striking each other or a guide**. A magnifier and good light serve for most; where the data requires it, the crack-detection methods of the wider syllabus — dye penetrant on a properly cleaned spring — are applied. Nicks, scores and tool marks are read as what they are: artificial pits, stress raisers placed by handling, and a spring damaged in the stores or on the bench is unserviceable before it is ever fitted.
+
+Finally the spring is checked in its context: the seats it bears on, the guides it runs in, the hooks and anchor points it pulls on. A spring found failed beside a worn seat or a misaligned guide has told the inspector where to look for the cause, and Lesson 10.4 takes up exactly that reading. Inspection ends with a decision recorded like any other: serviceable, or replaced — and for springs, **replacement is the default remedy**, because a spring cannot be repaired back to a known rate and length by any process available in the maintenance hangar.
+
+**On the ramp:** hold the spring up and turn it slowly under the light, looking along the wire. Pitting shows as roughness your eye catches before your fingers do — and on a spring, surface roughness is a structural finding.
+
+**Key terms:** *Pitting* — localised corrosion eating small cavities into the wire's surface, acting as stress raisers where the stress is highest. *Stress raiser* — a notch, pit, score or sharp change of section that concentrates stress and can originate a fatigue crack. *End coil* — the coil at the end of a spring, formed to seat against its abutment; a common site of cracking. *Dye penetrant inspection* — a crack-detection method using penetrating dye and developer to reveal surface-breaking defects. *Set (taking a set)* — the permanent shortening or deformation a spring acquires when overstressed, seen as lost free length.
 
 
 ---
@@ -69,6 +66,16 @@ The lesson generalises beyond the bench. **Any elastic component whose force is 
 ## Lesson 10.4 — Spring Failures and Their Causes
 
 Springs reach the inspector failed in a handful of recognisable ways, and each way points back to a cause the technician can act on. The plainest is **fracture**: the spring in two or more pieces, usually broken through the wire at a coil or at an end hook. Fracture is almost never the first event. It is the last stage of a **fatigue crack** that grew cycle by cycle from a stress raiser — a corrosion pit, a nick, a sharp bend at the hook — until the remaining section could no longer carry the load. A broken spring should therefore be read, not just replaced: where it broke and what its surface shows at the break say whether the cause was condition, which the replacement solves, or duty, which it does not.
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m7-10-4.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m7-10-4.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
 
 **Loss of force without fracture** is the second failure: the spring whole, but set — free length gone, rate down, the mechanism it serves working weakly or late. Its causes are overstress: the spring compressed solid, extended beyond its design, or worked at a temperature that let the material relax. A spring found set beside an over-travelled mechanism is reporting the mechanism's fault; fitting a new spring into the same over-travel without correcting it writes the same failure into the calendar. The third failure is **corrosion damage short of fracture** — the pitted, roughened spring of Lesson 10.2, condemned on inspection because the crack it is growing has not yet finished the job.
 
@@ -101,10 +108,4 @@ The module's teaching closes where it opened. The official topic was only ever i
 | Hydrogen embrittlement | Loss of ductility from absorbed hydrogen, leading to brittle fracture of high-strength steel |
 | Beach marks | Curved lines on a fatigue fracture face marking successive positions of the crack front |
 
-<img src="/figures/originals/stress-corrosion-fig6-12-easa-m7-10-4.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
-*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/stress-corrosion-fig8-16-easa-m7-10-4.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
-
-*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*

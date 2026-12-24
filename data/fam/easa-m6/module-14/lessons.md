@@ -10,30 +10,32 @@ A gear is a toothed wheel that transmits rotation by positive meshing: tooth dri
 
 The **spur gear** is the foundation: straight teeth cut parallel to the shaft axis, meshing between parallel shafts. It is simple to make, efficient, and imposes no axial load on its bearings. Its weakness is manners — each tooth pair takes up the load abruptly, so spur gears are noisier and less smooth than their helical cousins, especially at speed. Spur gears fill gearboxes, accessory drives, starter drives and reduction gears wherever parallel shafts and honest, efficient transmission are what the duty asks.
 
+<img src="/figures/originals/spur-gears-fig5-13-easa-m6-14-1.jpg" alt="Spur gears" width="720" loading="lazy" decoding="async">
+
+*Figure — Spur gears — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-13 (U.S. Government work, public domain).*
+
+
 The **helical gear** cuts its teeth at an angle to the axis, so engagement is progressive: tooth contact begins at one end of the tooth and sweeps across, with more than one pair sharing the load. The result is smoother, quieter running and higher load capacity at speed — the choice for main gearboxes and high-speed drives. The price is **axial thrust**: the angled teeth push the gear along its shaft, and the bearings and housing must be built to take that thrust. Herringbone gears, with opposed helices on one blank, cancel the thrust within the gear itself where the design justifies their cost.
 
 Where shafts meet at an angle — most often at right angles — the **bevel gear** answers: teeth cut on a cone, transmitting between intersecting shafts. Bevel pairs turn the drive around corners in accessory gearboxes, in tail-rotor drives and in countless right-angle drives; their spiral-toothed form runs smoother than the straight form, on the same principle as the helical gear.
-
-The **worm gear** pairs a screw-like worm with a toothed wheel. One turn of the worm advances the wheel by one tooth, so a single stage gives a very large reduction in a compact space — and the sliding contact that produces it usually means the drive **cannot be back-driven**: the wheel cannot drive the worm. That irreversibility is a defect in a gearbox and a virtue in a jack or a hoist, where the load must not run back when the drive stops. Worm drives serve actuators, jacks and winches on exactly that basis, accepting lower efficiency as the price.
-
-Finally, the **rack and pinion** converts between rotation and straight-line motion: a pinion gear meshing with a straight toothed bar, the rack. Turn the pinion and the rack travels; push the rack and the pinion turns. Steering systems, control runs and actuator outputs use it wherever rotary drive must end as a push or a pull.
-
-**On the ramp:** name a gear by its teeth and its shafts — straight or angled teeth, parallel or intersecting shafts — and you have named both its type and the duty it was chosen for.
-
-**Key terms:** *Spur gear* — a gear with straight teeth parallel to its axis, meshing between parallel shafts with no axial thrust. *Helical gear* — a gear with teeth cut at an angle to its axis, running smoother and quieter than a spur gear but producing axial thrust. *Bevel gear* — a gear with teeth cut on a cone, transmitting between shafts that meet at an angle. *Worm gear* — a screw-like gear meshing with a toothed wheel, giving a large single-stage reduction and usually resisting back-driving. *Rack and pinion* — a gear meshing with a straight toothed bar, converting between rotation and linear motion.
-
 
 <img src="/figures/originals/bevel-gears-fig5-14-easa-m6-14-1.jpg" alt="Bevel gears" width="720" loading="lazy" decoding="async">
 
 *Figure — Bevel gears — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-14 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/spur-gears-fig5-13-easa-m6-14-1.jpg" alt="Spur gears" width="720" loading="lazy" decoding="async">
+The **worm gear** pairs a screw-like worm with a toothed wheel. One turn of the worm advances the wheel by one tooth, so a single stage gives a very large reduction in a compact space — and the sliding contact that produces it usually means the drive **cannot be back-driven**: the wheel cannot drive the worm. That irreversibility is a defect in a gearbox and a virtue in a jack or a hoist, where the load must not run back when the drive stops. Worm drives serve actuators, jacks and winches on exactly that basis, accepting lower efficiency as the price.
 
-*Figure — Spur gears — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-13 (U.S. Government work, public domain).*
 <img src="/figures/originals/worm-gear-fig5-15-easa-m6-14-1.jpg" alt="Worm gear" width="720" loading="lazy" decoding="async">
 
 *Figure — Worm gear — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-15 (U.S. Government work, public domain).*
+
+
+Finally, the **rack and pinion** converts between rotation and straight-line motion: a pinion gear meshing with a straight toothed bar, the rack. Turn the pinion and the rack travels; push the rack and the pinion turns. Steering systems, control runs and actuator outputs use it wherever rotary drive must end as a push or a pull.
+
+**On the ramp:** name a gear by its teeth and its shafts — straight or angled teeth, parallel or intersecting shafts — and you have named both its type and the duty it was chosen for.
+
+**Key terms:** *Spur gear* — a gear with straight teeth parallel to its axis, meshing between parallel shafts with no axial thrust. *Helical gear* — a gear with teeth cut at an angle to its axis, running smoother and quieter than a spur gear but producing axial thrust. *Bevel gear* — a gear with teeth cut on a cone, transmitting between shafts that meet at an angle. *Worm gear* — a screw-like gear meshing with a toothed wheel, giving a large single-stage reduction and usually resisting back-driving. *Rack and pinion* — a gear meshing with a straight toothed bar, converting between rotation and linear motion.
 
 
 ---

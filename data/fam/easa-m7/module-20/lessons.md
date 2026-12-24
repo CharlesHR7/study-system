@@ -46,16 +46,12 @@ Turbulence is ordinary weather until it is not. Flight through **severe turbulen
 
 The report again comes first. The flight crew records the encounter: intensity, altitude, duration, any unusual noises, control difficulties or visible damage, and any injuries or loose equipment in the cabin that testify to the severity. Maintenance reads that report the way it reads a heavy landing report — as data, not drama. Where the aircraft records exceedance or load data, it is downloaded and compared with the thresholds in the manufacturer's instructions. **The severity of the inspection follows the data and the defined criteria**, which protects the aircraft twice: severe events are not waved through, and moderate events are not torn down beyond what the data requires.
 
+<img src="/figures/originals/transferring-control-fig1-55-easa-m7-20-3.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+
 The inspection itself looks where turbulence loads the aircraft. Externally: the wing surfaces, tips and attachments, control surfaces and their hinges, trim tabs, the empennage and its attachment structure, engine nacelles and pylons, radome and antennae — looking for wrinkled skin, popped or loose fasteners, cracked fairings, displaced panels and any sign that structure has moved or yielded. Control surfaces are checked for freedom of movement and for damage at hinges and actuators, because a surface that has been slammed by gusts or by its own stops may be bent in ways a static look misses. Inside, the inspection follows the manufacturer's directions into accessible structure where signs of overstress — cracked frames, distorted fittings, chafed or pulled wiring and ducting where structure flexed — may be found. Loose equipment, galley and cabin damage are recorded too: they are evidence of the loads the airframe took.
-
-Two cautions define good practice here. First, **absence of visible damage is a finding of the inspection, not a reason to skip it**: overstress can leave structure weakened without a single wrinkle, which is exactly why the data may require checks beyond the visual. Second, hail, lightning and turbulence often arrive together in the same weather system; an aircraft inspected for one event on the same arrival should be checked for the others the conditions suggest — radome and leading-edge hail damage being the classic companion finding.
-
-When the inspection is complete, its result — nil findings included — is recorded, any damage is repaired or assessed within the structural repair manual's limits, and only then is the aircraft released. The turbulence encounter also feeds the operator's safety system, because repeated events on a route or in a season are operational information, not just maintenance history.
-
-**On the ramp:** after a turbulence report, walk the aircraft slowly with the report in your hand: surfaces, hinges, fasteners, tail. Look for the skin that wrinkles when you press it and the fastener line that has shifted — and if the data says look deeper, look deeper, however clean the walkaround looked.
-
-**Key terms:** *Severe turbulence* — turbulence of an intensity defined by the operator and the manufacturer's criteria as an abnormal event requiring inspection. *Overstress* — loading of structure beyond its intended case, which may weaken it without visible deformation. *Control surface* — a movable aerodynamic surface such as an aileron, elevator or rudder, checked after turbulence for damage and freedom of movement. *Empennage* — the tail unit of the aircraft, whose surfaces and attachments take significant turbulence loads. *Structural repair manual* — the manufacturer's manual giving allowable damage limits and approved repairs for structure.
-
 
 <img src="/figures/originals/control-surface-fig2-62-easa-m7-20-3.jpg" alt="Establishing a neutral position of the control surface" width="720" loading="lazy" decoding="async">
 
@@ -65,9 +61,15 @@ When the inspection is complete, its result — nil findings included — is rec
 <img src="/figures/originals/drain-grommets-fig3-32-easa-m7-20-3.jpg" alt="Drain grommets cemented into place on the bottom side of a control surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Drain grommets cemented into place on the bottom side of a control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-32 (U.S. Government work, public domain).*
-<img src="/figures/originals/transferring-control-fig1-55-easa-m7-20-3.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
 
-*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+Two cautions define good practice here. First, **absence of visible damage is a finding of the inspection, not a reason to skip it**: overstress can leave structure weakened without a single wrinkle, which is exactly why the data may require checks beyond the visual. Second, hail, lightning and turbulence often arrive together in the same weather system; an aircraft inspected for one event on the same arrival should be checked for the others the conditions suggest — radome and leading-edge hail damage being the classic companion finding.
+
+When the inspection is complete, its result — nil findings included — is recorded, any damage is repaired or assessed within the structural repair manual's limits, and only then is the aircraft released. The turbulence encounter also feeds the operator's safety system, because repeated events on a route or in a season are operational information, not just maintenance history.
+
+**On the ramp:** after a turbulence report, walk the aircraft slowly with the report in your hand: surfaces, hinges, fasteners, tail. Look for the skin that wrinkles when you press it and the fastener line that has shifted — and if the data says look deeper, look deeper, however clean the walkaround looked.
+
+**Key terms:** *Severe turbulence* — turbulence of an intensity defined by the operator and the manufacturer's criteria as an abnormal event requiring inspection. *Overstress* — loading of structure beyond its intended case, which may weaken it without visible deformation. *Control surface* — a movable aerodynamic surface such as an aileron, elevator or rudder, checked after turbulence for damage and freedom of movement. *Empennage* — the tail unit of the aircraft, whose surfaces and attachments take significant turbulence loads. *Structural repair manual* — the manufacturer's manual giving allowable damage limits and approved repairs for structure.
 
 
 ---

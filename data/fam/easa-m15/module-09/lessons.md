@@ -8,19 +8,21 @@
 
 Turbine engines burn kerosene-type fuels, and the syllabus now names three families. **Standard fuels** are the certified kerosenes of everyday service — Jet A and Jet A-1 (the latter with a lower freezing point for long, cold routes), and wide-cut fuels such as Jet B for extreme cold. Their specification controls the properties that matter: energy content, freezing point, flash point, viscosity at low temperature, cleanliness and water content. **Alternate fuels** are other approved fuels an engine may use under stated conditions and limitations in its manual — avgas in an emergency for some types, for example, with strict hour limits because its lead and volatility punish hot-section and fuel-system parts.
 
+<img src="/figures/originals/electrolyte-freezing-fig9-36-easa-m15-9-1.jpg" alt="Lead-acid battery electrolyte freezing points" width="720" loading="lazy" decoding="async">
+
+*Figure — Lead-acid battery electrolyte freezing points — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-36 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/standard-fuels-fig3-4-easa-m15-9-1.jpg" alt="Standard fuels and weights with temperatures of 32 °F and 59 °F" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard fuels and weights with temperatures of 32 °F and 59 °F — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-4 (U.S. Government work, public domain).*
+
+
 **Drop-in fuels** are the new family: sustainable aviation fuels (SAF) and synthetics that meet the same specification envelope as the kerosene they replace, so they can be blended and used in the same aircraft, engines and infrastructure without modification — 'drop-in' is a compatibility claim certified against the specification, not a marketing word. The engineer's duties are unchanged in kind: uplift only fuel of the grade the aircraft and engine are approved for, keep it clean and water-free, and record what was uplifted — because fuel identity is now part of the aircraft's records, blend and all.
 
 **On the ramp:** the bowser's paperwork and the aircraft's fuel slip must agree with the approved grades in the manual. A wrong-grade uplift discovered late is a defuel, a flush and an investigation — discovered early, it is a conversation.
 
 **Key terms:** *Jet A-1* — The standard turbine kerosene for international operations, with a freezing point of −47 °C. *Jet A* — The standard turbine kerosene used mainly in North America, with a freezing point of −40 °C. *Drop-in fuel* — A certified fuel, such as sustainable aviation fuel, that meets the standard specification and can replace kerosene without modification to aircraft or infrastructure. *Alternate fuel* — Another fuel approved for use in an engine under stated conditions and limitations in its manual. *Freezing point* — The temperature at which wax crystals first form in the fuel, limiting cold-weather operation.
-
-
-<img src="/figures/originals/electrolyte-freezing-fig9-36-easa-m15-9-1.jpg" alt="Lead-acid battery electrolyte freezing points" width="720" loading="lazy" decoding="async">
-
-*Figure — Lead-acid battery electrolyte freezing points — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-36 (U.S. Government work, public domain).*
-<img src="/figures/originals/standard-fuels-fig3-4-easa-m15-9-1.jpg" alt="Standard fuels and weights with temperatures of 32 °F and 59 °F" width="720" loading="lazy" decoding="async">
-
-*Figure — Standard fuels and weights with temperatures of 32 °F and 59 °F — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-4 (U.S. Government work, public domain).*
 
 
 ---

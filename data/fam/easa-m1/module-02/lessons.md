@@ -12,16 +12,6 @@ The safe method is the **unit-cancellation method**: write the quantity with its
 
 Fuel is where conversions earn their keep. Fuel is uplifted by volume and burned by mass, and the bridge between them is **density (specific gravity)**: mass = volume × density. 1 000 litres of jet fuel at a density of 0.79 kg/litre is 790 kg; the same volume at 0.84 is 840 kg — which is why the actual density of the day, not a remembered one, goes into the calculation. Temperature, pressure and torque each carry their own standard factors (degrees Celsius and Fahrenheit, psi and bar, newton-metres and pound-feet), and the rule is the same for all of them: use the approved factor, in the direction the units demand, and sanity-check the size of the answer — a converted value wildly larger or smaller than expected is a conversion gone wrong.
 
-**On the ramp:** never convert in your head by "about". Write the quantity, the factor and the cancelling units; the thirty seconds that takes is cheaper than the one conversion in a career that goes the wrong way at full tanks.
-
-**Key terms:** *Conversion factor* — the fixed multiplier expressing the equivalence between two units of the same quantity. *Unit cancellation* — arranging conversion fractions so unwanted units divide out, leaving the target unit. *Density* — mass per unit volume; for fuel, the bridge between litres uplifted and kilograms burned. *Specific gravity* — the ratio of a substance's density to that of water. *SI unit* — a unit of the International System: metre, kilogram, litre, newton-metre.
-
-
-<img src="/figures/originals/conversion-factors-fig3-23-easa-m1-2-1.jpg" alt="Applied mathematics formula sheet" width="720" loading="lazy" decoding="async">
-
-*Figure — Applied mathematics formula sheet — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-23 (U.S. Government work, public domain).*
-
-
 <img src="/figures/originals/specific-gravity-fig5-1-easa-m1-2-1.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
 
 *Figure — Specific gravity of various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-1 (U.S. Government work, public domain).*
@@ -30,9 +20,16 @@ Fuel is where conversions earn their keep. Fuel is uplifted by volume and burned
 <img src="/figures/originals/hydrometer-readings-fig12-195-easa-m1-2-1.jpg" alt="Hydrometer (specific gravity readings)" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer (specific gravity readings) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-195 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/hydrometer-battery-fig5-2-easa-m1-2-1.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
+
+
+**On the ramp:** never convert in your head by "about". Write the quantity, the factor and the cancelling units; the thirty seconds that takes is cheaper than the one conversion in a career that goes the wrong way at full tanks.
+
+**Key terms:** *Conversion factor* — the fixed multiplier expressing the equivalence between two units of the same quantity. *Unit cancellation* — arranging conversion fractions so unwanted units divide out, leaving the target unit. *Density* — mass per unit volume; for fuel, the bridge between litres uplifted and kilograms burned. *Specific gravity* — the ratio of a substance's density to that of water. *SI unit* — a unit of the International System: metre, kilogram, litre, newton-metre.
 
 
 ---

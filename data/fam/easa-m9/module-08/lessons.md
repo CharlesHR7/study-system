@@ -10,6 +10,11 @@ If error is to be prevented, it first has to be understood, and understanding re
 
 The **SHEL model**, developed by Edwards and extended by Hawkins, describes aviation work as a fit — or misfit — between four elements. **Software** covers procedures, manuals, checklists and computer programs. **Hardware** covers tools, equipment and the aircraft itself. **Environment** covers the physical and organisational surroundings: noise, light, temperature, time pressure and culture. **Liveware** is the human at the centre — and, in the extended model, the other humans around him. The model's insight is in the edges: error grows where the liveware does not fit its surroundings, where a procedure is unusable (liveware–software), a tool is unsuited (liveware–hardware), conditions defeat concentration (liveware–environment), or communication breaks down (liveware–liveware). Improve the fit, and the same person makes fewer errors.
 
+<img src="/figures/originals/shel-model-fig14-16-easa-m9-8-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
+
+*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
+
+
 **Reason's organisational accident model** — widely known through the image of slices of Swiss cheese — takes the view from the organisation downward. In this picture, accidents occur when holes in successive defensive layers line up. Some holes are **active failures**: the errors and violations committed at the sharp end, close in time to the event. Others are **latent conditions**: weaknesses built into the system long before — poor task design, inadequate training, missing tools, unrealistic scheduling, ambiguous procedures — created by decisions taken far from the hangar floor. Latent conditions lie dormant, sometimes for years, until they combine with local circumstances and an active failure to let an accident through every layer at once.
 
 The two models complement each other. SHEL examines the workplace around the individual and asks where the fit is poor. Reason examines the organisation across time and asks which latent weaknesses made the individual's error possible, and likely. Used together, they move an investigation past the last person who touched the aircraft toward the conditions that shaped his work — which is where prevention actually lives.
@@ -21,10 +26,6 @@ A final caution belongs to every model: it is a simplification. Real events are 
 **On the ramp:** when something goes wrong, resist the first and easiest explanation — a person. Ask what in the procedure, the tools, the conditions or the organisation made that error easy to make and hard to catch. That question, asked early, is the models doing their job.
 
 **Key terms:** *SHEL model* — a model describing work as the fit between Liveware and Software, Hardware, Environment and other Liveware. *Liveware* — the human element in the SHEL model: the person at the centre, and the people around him. *Latent condition* — a weakness built into a system by earlier decisions, lying dormant until it combines with other factors. *Active failure* — an error or violation at the operational level, with effects close in time to the event. *Organisational accident model* — Reason's model in which accidents occur when holes in successive defensive layers align.
-
-<img src="/figures/originals/shel-model-fig14-16-easa-m9-8-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
-
-*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
 
 
 ---

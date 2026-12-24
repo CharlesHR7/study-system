@@ -10,6 +10,11 @@ Some lists are invented at a desk. This one was assembled from wreckage and near
 
 The twelve, **in the official order**, are: **lack of communication, complacency, lack of knowledge, distraction, lack of teamwork, fatigue, lack of resources, pressure, lack of assertiveness, stress, lack of awareness, and norms**. Learn them in that order and learn them whole, because the examination may test any of them and because, in practice, you will need to recognise each one quickly, in yourself and in the job in front of you. They are usually posted as a dozen short warnings, each with its countermeasure implied: communicate, stay alert, know the task, and so on through the set.
 
+<img src="/figures/originals/dirty-dozen-fig14-18-easa-m9-10-1.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
+
 The most important thing about the list is what the twelve items **are**. They are **preconditions for error, not moral failings**. A precondition is a condition that makes an error more likely before any hand touches the aircraft: the tired technician, the missing torque wrench, the handover that never happened. Naming a precondition is not an accusation. The fatigued mechanic is not a bad mechanic; he is a good mechanic working inside a condition that reliably degrades human performance. This framing matters because it decides the response. Moral failings get lectures. Preconditions get engineering: rest, resources, procedures, checks — controls that change the condition rather than scold the person caught in it.
 
 Notice also how the twelve **combine**. They rarely arrive alone. A night shift under departure pressure (pressure, fatigue) with a borrowed tool (lack of resources) and a handover taken verbally in a noisy hangar (lack of communication) is not four separate problems; it is one job in which the preconditions have stacked, and the probability of error has multiplied accordingly. Accident reports read this way again and again: no single dramatic cause, but a quiet accumulation of ordinary conditions, each survivable alone, together defeating a competent person's defences. The practical skill is not spotting one of the dozen. It is noticing when several are present at once and treating that combination as a warning in itself.
@@ -20,16 +25,17 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 
 **Key terms:** *Dirty Dozen* — the twelve common preconditions for maintenance error, developed by Gordon Dupont at Transport Canada in 1993 and now in the Part-66 syllabus. *Precondition* — a condition present before work that makes an error more likely, such as fatigue or missing resources. *Gordon Dupont* — the Transport Canada specialist who developed the Dirty Dozen from accident and incident experience. *Norms* — the twelfth item of the list: the unwritten, customary way work is done in a group, treated fully in Lesson 10.3. *Countermeasure* — a habit, check or control adopted to counteract a specific precondition for error.
 
-<img src="/figures/originals/dirty-dozen-fig14-18-easa-m9-10-1.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
-
-*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
-
 
 ---
 
 ## Lesson 10.2 — The First Six: Communication, Complacency, Knowledge, Distraction, Teamwork, Fatigue
 
 **Lack of communication** opens the list because maintenance is work done by many hands across many shifts, and the aircraft cannot tell the next crew what the last crew did. It looks like this: a task left half-finished at shift end, its state described in a sentence at the door instead of in the written handover; an assumption that the other technician torqued the bolts because he usually does. The counter-habit is to **communicate in writing and confirm understanding**: use the log and the handover sheet, say what was done, what remains, and what state the aircraft is in — and when you receive a handover, read it back and ask the question that feels too obvious to ask.
+
+<img src="/figures/originals/dirty-dozen-fig14-18-easa-m9-10-2.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
 
 **Complacency** is the quiet confidence that grows from repetition: the task done a hundred times without incident, signed off the hundred-and-first time with the attention of the first forgotten. It looks like the inspection item glanced at rather than examined, the torque assumed because it has never yet been found wrong. Complacency is not laziness; it is the human brain economising on a task it believes it has mastered, which is why it hunts experienced staff hardest. The counter-habit is to **expect to find the fault**: inspect as if the defect is there and your job is to catch it, follow the task card step by step even — especially — on the routine job, and treat "it has always been fine" as a reason for care, not for speed.
 
@@ -45,10 +51,6 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 
 **Key terms:** *Complacency* — the reduced vigilance that grows from repeated success with a familiar task. *Distraction* — the diversion of attention during a task, with the risk of resuming beyond the point actually reached. *Handover* — the formal transfer of task state and information between technicians or shifts, normally written. *Fatigue* — the degraded physical and mental state produced by insufficient rest, impairing attention, memory and judgement. *Counter-habit* — a practised routine behaviour adopted specifically to neutralise one of the Dirty Dozen preconditions.
 
-<img src="/figures/originals/dirty-dozen-fig14-18-easa-m9-10-2.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
-
-*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
-
 
 ---
 
@@ -56,11 +58,31 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 
 **Lack of resources** is the precondition that arrives as a practical problem and leaves as an airworthiness one. It looks like the correct tool unavailable and a substitute improvised, the part on back order while the departure is not, the manual access expired, the second pair of hands rostered elsewhere. Every improvisation feels small and reasonable at the time. The counter-habit is to **stop rather than improvise around airworthiness**: escalate the shortage, record it, and let the delay be the organisation's decision rather than your private workaround. A missing resource is a planning failure to be reported, not a personal challenge to be heroically absorbed — the heroics are how unapproved parts and wrong tools get onto aircraft.
 
+<img src="/figures/originals/pear-resources-fig14-15-easa-m9-10-3.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
+
+*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
+
+
 **Pressure** is the force that bends all the others. It comes from the departure board, the waiting passengers, the phone call from operations — and, most effectively, from inside: the technician's own wish not to be the one who delayed the flight. Pressure rarely orders anyone to cut a corner. It simply makes every corner look smaller. The counter-habit is to **let pressure change the conversation, not the standard**: state the time the job actually needs, ask for help or a revised plan early, and remember that a delay is recoverable while an accident is not. The schedule is real, but it is not an instruction to certify unfinished work.
 
 **Lack of assertiveness** is the failure to speak when speaking is the job. It looks like the technician who doubts the reading but defers to the senior man, the concern raised so softly it can be ignored, the signature given because refusing felt like confrontation. The counter-habit is to **state the concern clearly, factually and as many times as needed**: name what you observed, name the risk, and if the concern is not answered, escalate it through the chain. Assertiveness is not aggression and not rank. It is the professional skill of making a safety fact impossible to unhear — and organisations with a just culture, as Lesson 9.3 showed, are built to receive it.
 
 **Stress** differs from pressure: pressure comes from the situation, stress is the body's and mind's response, fed as much by life outside the hangar — money, family, health, conflict — as by the task itself. It looks like narrowed attention, irritability, the rushing to be finished. The counter-habit is **recognition and management**: know your own signs, pause before the critical step, share the load where the crew allows it, and treat chronic stress as a fitness-for-duty matter to be raised, not a private shame to be concealed.
+
+<img src="/figures/originals/bearing-stress-fig4-2-easa-m9-10-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
 
 **Lack of awareness** is the failure to build a picture of the whole situation: the technician absorbed in his own task who does not register that the aircraft is about to be powered, or that another crew has opened the system he is about to test. It looks like surprise — and surprise on the ramp means the picture was missing before the event supplied it. The counter-habit is to **keep looking up from the task**: brief and re-brief the aircraft's state, announce your intentions, and ask what else is happening on the aircraft before you energise, move or test anything.
 
@@ -69,24 +91,6 @@ Why has this particular list lasted three decades? Because it is **memorable, ho
 **On the ramp:** hold the second six the same way as the first — escalate shortages instead of improvising, let pressure change the plan and never the standard, speak the concern until it is answered, manage your own stress openly, keep the whole aircraft in view, and audit your habits against the manual, not against the crew's custom.
 
 **Key terms:** *Resources* — the tools, parts, data, time and personnel a task requires; their absence is a precondition for error. *Pressure* — the real or self-imposed urgency to complete work within a time or expectation, capable of bending standards. *Assertiveness* — the skill of stating a safety concern clearly and persistently, regardless of hierarchy. *Stress* — the physical and mental response to demands, from work or life, that degrades performance when unmanaged. *Norms* — the unwritten, customary practices of a group, which may drift away from the approved procedure without being noticed.
-
-
-<img src="/figures/originals/bearing-stress-fig4-2-easa-m9-10-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
-
-*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/pear-resources-fig14-15-easa-m9-10-3.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
-
-*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/stress-corrosion-fig6-12-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
-
-*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-<img src="/figures/originals/stress-corrosion-fig8-16-easa-m9-10-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
-
-*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 
 
 ---

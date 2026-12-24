@@ -26,17 +26,6 @@ One characteristic governs daily work: a cable's rating is not a property of the
 
 Two cable families break the ordinary rules of the previous lesson because of what they carry. **High-tension cables** carry the ignition pulses of piston engines — thousands of volts, delivered in sharp pulses to the spark plugs. **Coaxial cables** carry radio-frequency signals, where the cable is not just a path for current but part of the tuned circuit itself. Each demands its own construction, and its own installation care.
 
-The **high-tension (HT) ignition cable** is built around insulation, because its problem is containment: a conductor carrying ignition voltage will discharge through ordinary insulation, through damp, and through any crack or chafe that gives the pulse a shorter path to earth than the spark plug gap. HT cable therefore has **thick, high-grade insulation** rated for the voltage and for engine-compartment heat, and in modern installations the leads run in a **shielded harness** — a metallic conduit or braid that contains interference, since every ignition pulse is also a radio transmitter trying to jam the aircraft's receivers. The installation cares follow from the physics: leads are kept as the harness design routes them, supported against chafing and vibration, kept clear of exhaust heat beyond their rating, and never bent sharply, kinked or crushed, because **a damaged point in HT insulation becomes the spark's preferred path** — the engine misfires, and the misfire is often worst exactly when humidity gives the pulse its easiest escape. A lead suspected of breaking down is not repaired with tape; it is replaced or tested and dealt with as the approved data directs.
-
-The **coaxial cable** is a different geometry altogether: a **central conductor, surrounded by a dielectric insulator, surrounded by a concentric outer conductor — braid, foil, or both — and an outer jacket**. The signal travels in the space between the two conductors, and the geometry is not packaging: the spacing and the dielectric fix the cable's **characteristic impedance**, expressed in ohms — commonly 50 ohms in aircraft radio installations — and the whole system, transmitter, cable and antenna, is built to one impedance. **Impedance is not resistance**: it cannot be measured with an ohmmeter, and it is destroyed locally by anything that changes the geometry — a kink, a crush, a bend tighter than the minimum radius, a poorly made connector — each of which reflects part of the signal back instead of delivering it. The outer conductor is also the **shield**, confining the signal and excluding interference, and it must be continuous and properly terminated at the connectors for the shielding to exist at all.
-
-Installation care for coaxial cable is therefore a short list with no exceptions: observe the **minimum bend radius**; never kink, crush, stretch or step on the cable; support it without pinching; keep it clear of heat and chafe; and terminate it only with the **connector and method specified for that cable type**, made with the correct tools. A coaxial run is also never extended, spliced or repaired with ordinary electrical joints — a break in a coaxial line is dealt with by replacement of the run or by the approved in-line connectors the data provides. The technician who treats a coaxial cable as "a wire with a screen" will pass every continuity check and still deliver a radio that barely works; the one who respects its geometry delivers both.
-
-**On the ramp:** if a radio or navigation system performs badly after wiring work nearby, suspect the coaxial run you touched — a kink you would forgive in any other cable is a fault in this one.
-
-**Key terms:** *High-tension cable* — heavily insulated cable carrying ignition pulses at thousands of volts from magneto or ignition unit to spark plug. *Coaxial cable* — a cable with a central conductor, dielectric, and a concentric outer conductor, whose geometry fixes its impedance. *Characteristic impedance* — the radio-frequency property of a coaxial cable, in ohms, fixed by its dimensions and dielectric; the system is matched to it. *Dielectric* — the insulating material between a coaxial cable's conductors, part of what determines its impedance. *Minimum bend radius* — the tightest bend permitted for a cable without damaging its insulation or, in coaxial cable, its impedance.
-
-
 <img src="/figures/originals/magneto-circuit-fig4-6-easa-m6-16-2.jpg" alt="Components of a high-tension magneto circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — Components of a high-tension magneto circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-6 (U.S. Government work, public domain).*
@@ -45,9 +34,22 @@ Installation care for coaxial cable is therefore a short list with no exceptions
 <img src="/figures/originals/high-tension-fig4-37-easa-m6-16-2.jpg" alt="High-tension retard breaker magneto and starting vibrator circuit" width="720" loading="lazy" decoding="async">
 
 *Figure — High-tension retard breaker magneto and starting vibrator circuit — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-37 (U.S. Government work, public domain).*
+
+
+The **high-tension (HT) ignition cable** is built around insulation, because its problem is containment: a conductor carrying ignition voltage will discharge through ordinary insulation, through damp, and through any crack or chafe that gives the pulse a shorter path to earth than the spark plug gap. HT cable therefore has **thick, high-grade insulation** rated for the voltage and for engine-compartment heat, and in modern installations the leads run in a **shielded harness** — a metallic conduit or braid that contains interference, since every ignition pulse is also a radio transmitter trying to jam the aircraft's receivers. The installation cares follow from the physics: leads are kept as the harness design routes them, supported against chafing and vibration, kept clear of exhaust heat beyond their rating, and never bent sharply, kinked or crushed, because **a damaged point in HT insulation becomes the spark's preferred path** — the engine misfires, and the misfire is often worst exactly when humidity gives the pulse its easiest escape. A lead suspected of breaking down is not repaired with tape; it is replaced or tested and dealt with as the approved data directs.
+
+The **coaxial cable** is a different geometry altogether: a **central conductor, surrounded by a dielectric insulator, surrounded by a concentric outer conductor — braid, foil, or both — and an outer jacket**. The signal travels in the space between the two conductors, and the geometry is not packaging: the spacing and the dielectric fix the cable's **characteristic impedance**, expressed in ohms — commonly 50 ohms in aircraft radio installations — and the whole system, transmitter, cable and antenna, is built to one impedance. **Impedance is not resistance**: it cannot be measured with an ohmmeter, and it is destroyed locally by anything that changes the geometry — a kink, a crush, a bend tighter than the minimum radius, a poorly made connector — each of which reflects part of the signal back instead of delivering it. The outer conductor is also the **shield**, confining the signal and excluding interference, and it must be continuous and properly terminated at the connectors for the shielding to exist at all.
+
 <img src="/figures/originals/coaxial-cable-fig11-94-easa-m6-16-2.jpg" alt="Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver" width="720" loading="lazy" decoding="async">
 
 *Figure — Coaxial cable is used as the transmission line between an antenna and its transmitters and/or receiver — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-94 (U.S. Government work, public domain).*
+
+
+Installation care for coaxial cable is therefore a short list with no exceptions: observe the **minimum bend radius**; never kink, crush, stretch or step on the cable; support it without pinching; keep it clear of heat and chafe; and terminate it only with the **connector and method specified for that cable type**, made with the correct tools. A coaxial run is also never extended, spliced or repaired with ordinary electrical joints — a break in a coaxial line is dealt with by replacement of the run or by the approved in-line connectors the data provides. The technician who treats a coaxial cable as "a wire with a screen" will pass every continuity check and still deliver a radio that barely works; the one who respects its geometry delivers both.
+
+**On the ramp:** if a radio or navigation system performs badly after wiring work nearby, suspect the coaxial run you touched — a kink you would forgive in any other cable is a fault in this one.
+
+**Key terms:** *High-tension cable* — heavily insulated cable carrying ignition pulses at thousands of volts from magneto or ignition unit to spark plug. *Coaxial cable* — a cable with a central conductor, dielectric, and a concentric outer conductor, whose geometry fixes its impedance. *Characteristic impedance* — the radio-frequency property of a coaxial cable, in ohms, fixed by its dimensions and dielectric; the system is matched to it. *Dielectric* — the insulating material between a coaxial cable's conductors, part of what determines its impedance. *Minimum bend radius* — the tightest bend permitted for a cable without damaging its insulation or, in coaxial cable, its impedance.
 
 
 ---
@@ -68,10 +70,6 @@ The classic errors are worth listing because the examination loves them and the 
 
 **Key terms:** *Crimping* — joining a terminal or splice to a conductor by compressing a metal barrel around the strands with a calibrated tool. *Crimp terminal* — a termination — ring, spade, pin or socket — with a barrel designed to be crimped onto a wire of a specified gauge range. *Splice* — a crimped in-line joint connecting two or more conductors. *Inspection window* — a hole or window in a terminal barrel through which the inserted conductor must be visible after crimping. *Pull test* — a tensile check proving a crimped joint withstands the specified force without the wire pulling out.
 
-<img src="/figures/originals/crimping-pliers-fig9-156-easa-m6-16-3.jpg" alt="Crimping pliers" width="720" loading="lazy" decoding="async">
-
-*Figure — Crimping pliers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-156 (U.S. Government work, public domain).*
-
 
 ---
 
@@ -81,9 +79,24 @@ Where a cable run must be separable — at a line-replaceable unit, at an engine
 
 The anatomy first. Each half carries **contacts**: **pins** (male contacts) in one half and **sockets** (female contacts) in the other, each contact crimped — or in older types soldered — to its wire and locked into the **insert**, the insulating block that holds the contacts in their pattern and insulates each from its neighbours and from the shell. The **shell** is the metal or composite body giving the connector its strength, its sealing where fitted, and its polarising features. In the common circular families, one half is the **plug**, usually on the cable, and the other the **receptacle**, usually mounted on the structure or equipment. Contacts are removable with the specified extraction tools in serviceable types — a damaged pin is replaced, not the whole connector — and unused holes are sealed as the data directs, because an empty hole is a door for moisture.
 
+<img src="/figures/originals/flyweight-contacts-fig4-36-easa-m6-16-4.jpg" alt="Flyweight contacts body, releasing impulse coupling to spin" width="720" loading="lazy" decoding="async">
+
+*Figure — Flyweight contacts body, releasing impulse coupling to spin — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-36 (U.S. Government work, public domain).*
+
+
 Every contact and every connector carries **ratings**: each contact size has a **maximum current** it may carry, set by its cross-section and the heating of the joint, and the connector has a **voltage rating** set by the spacing of its contacts and the properties of its insert. Exceeding a contact's current rating overheats the one point in the circuit least able to lose heat; mixing contact sizes or fitting a contact to a wire outside its crimp range defeats the rating even when the connector is within its voltage class. Ratings are read from the connector's specification and the aircraft data — never inferred from size alone.
 
 **Coupling** is how the halves join and stay joined: threaded coupling rings that draw the halves together and lock, bayonet couplings that engage with a part-turn, and push-pull and rack-and-panel forms for drawers and boxes. Whatever the mechanism, three things must be true when the job is done: the halves are **fully mated** — a connector nearly home has contacts barely touching, arcing and fretting under vibration; the coupling is **locked or safetied** where the design provides for it; and the **polarising keys and keyways** have done their work — ensuring a connector mates only with its correct partner, correctly oriented. Forcing a connector that will not mate defeats the keying; the correct response is to stop and identify, never to push harder.
+
+<img src="/figures/originals/impulse-coupling-fig4-33-easa-m6-16-4.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
+
+*Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/impulse-coupling-fig4-34-easa-m6-16-4.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
+
+*Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*
+
 
 Identification closes the lesson. Connectors and contacts are governed by **identification codes**: the part-number systems of the connector specifications encode shell size, insert arrangement, contact type and size, finish and keying position, so that the correct replacement is selected by reading its code against the aircraft's wiring data; on the aircraft, each connector carries its **reference designator** — the identifier shown in the wiring diagrams and marked at the installation — tying the physical plug in your hand to its place in the manual. Wires, too, carry identification printed along them, linking wire, connector and diagram into one traceable system. The technician's discipline is simple: **replace like with like, identified by code, and record what was changed** — because the next technician will trust the codes you left behind.
 
@@ -117,14 +130,4 @@ Identification closes the lesson. Connectors and contacts are governed by **iden
 | Current rating | Maximum current a contact or connector may carry continuously without overheating |
 | Keying (polarising) | Shaped features ensuring a connector mates only with its correct partner, correctly oriented |
 
-<img src="/figures/originals/flyweight-contacts-fig4-36-easa-m6-16-4.jpg" alt="Flyweight contacts body, releasing impulse coupling to spin" width="720" loading="lazy" decoding="async">
 
-*Figure — Flyweight contacts body, releasing impulse coupling to spin — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-36 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/impulse-coupling-fig4-33-easa-m6-16-4.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
-
-*Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/impulse-coupling-fig4-34-easa-m6-16-4.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
-
-*Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*

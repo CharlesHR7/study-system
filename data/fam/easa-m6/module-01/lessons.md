@@ -42,6 +42,21 @@ A specification is a promise about properties, and testing is how the promise is
 
 **Hardness** asks how strongly the surface resists indentation — a quick, almost non-destructive indication that correlates broadly with strength and wear resistance and, above all, with whether heat treatment produced the condition intended. The common methods differ in indenter and load. **Brinell** presses a hardened ball into the surface and measures the diameter of the impression; it suits larger areas and coarser structures. **Rockwell** measures the depth of penetration of a diamond cone or ball under load and reads directly from a dial or display; it is fast and the everyday method of the shop and the inspection bench. **Vickers** uses a diamond pyramid, measures the impression's diagonals, and serves small areas, thin sections and case-depth work. The scales are not interchangeable by casual conversion, and a hardness value quoted without its scale is not a value at all.
 
+<img src="/figures/originals/knoop-vickers-fig4-1-easa-m6-1-3.jpg" alt="Comparison of indentation made by Knoop and Vickers indenters in the same work metal and at the same loads" width="720" loading="lazy" decoding="async">
+
+*Figure — Comparison of indentation made by Knoop and Vickers indenters in the same work metal and at the same loads — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-1 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/rockwell-hardness-fig7-10-easa-m6-1-3.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/brinell-hardness-fig7-9-easa-m6-1-3.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
+
+
 **Tensile testing** asks the larger question: how does the material behave under a steadily increasing pull, up to breaking? A prepared specimen is drawn in a testing machine while load and extension are recorded. The test yields the material's **yield strength** — the stress at which permanent deformation begins — its **ultimate tensile strength**, the maximum stress before fracture, and its **elongation**, the measure of ductility. Together these three numbers describe how a structural material carries load and how it warns before failing: a ductile steel stretches and necks visibly; a brittle one gives almost no such warning.
 
 **Fatigue testing** asks about the load that is not steady. Most structural failures in service are not single overloads but cracks grown by **repeated loading** far below the ultimate strength. Fatigue testing subjects specimens to cyclic stress and establishes the stress a material can endure for a given number of cycles — and, for some steels, an endurance range below which life is effectively unlimited under the test conditions. **Impact testing** asks the opposite question of speed: how much energy does the material absorb under a sudden blow, especially as temperature falls? In the **Charpy** and **Izod** tests a notched specimen is broken by a swinging pendulum and the energy absorbed is measured. The notch is the point of the test: it reveals **notch toughness**, the material's resistance to brittle fracture where a stress concentration and a sudden load meet — the combination that cold, embrittled steel fails by without warning.
@@ -51,19 +66,6 @@ None of these tests is performed casually on a finished aircraft part — tensil
 **On the ramp:** when a test result reaches you, ask which failure it is standing guard against — indentation, overload, repetition or shock. A number without its failure mode is only half a result.
 
 **Key terms:** *Hardness* — a material's resistance to indentation, measured by the Brinell, Rockwell or Vickers methods and quoted on the scale of the method used. *Tensile strength* — the maximum stress a material withstands under a steadily increasing tensile load before fracture. *Yield strength* — the stress at which a material begins to deform permanently under load. *Fatigue strength* — the cyclic stress a material can endure for a stated number of load cycles without failing. *Impact resistance* — the energy a material absorbs under sudden loading, measured by notched-specimen tests such as Charpy and Izod.
-
-
-<img src="/figures/originals/knoop-vickers-fig4-1-easa-m6-1-3.jpg" alt="Comparison of indentation made by Knoop and Vickers indenters in the same work metal and at the same loads" width="720" loading="lazy" decoding="async">
-
-*Figure — Comparison of indentation made by Knoop and Vickers indenters in the same work metal and at the same loads — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-1 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/rockwell-hardness-fig7-10-easa-m6-1-3.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
-
-*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
-<img src="/figures/originals/brinell-hardness-fig7-9-easa-m6-1-3.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
-
-*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
 
 
 ---

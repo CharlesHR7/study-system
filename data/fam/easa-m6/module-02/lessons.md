@@ -32,17 +32,19 @@ Beyond aluminium, the airframe and its systems use a supporting cast of non-ferr
 
 The pattern across the whole lesson is the pattern of the module: **no metal is best; each is best at something, at a price**. The examination asks the pairings — lightest with magnesium, hot strength and corrosion resistance with titanium, conductivity and bearing service with the copper family — and the ramp asks the same pairings with the weaknesses attached: protect magnesium's finish, respect its swarf, handle titanium as the costly, contamination-sensitive material it is, and never let a dissimilar-metal joint go together without the protection the approved data specifies, because several of these metals corrode fastest precisely where they touch each other.
 
-**On the ramp:** when you meet an unfamiliar light casting, think magnesium before you grind, file or store its swarf with the general waste — and check its finish twice. Magnesium rewards light weight and punishes casual handling, in the shop as much as in the air.
-
-**Key terms:** *Magnesium* — the lightest common structural metal, used mainly in castings; corrodes readily and is flammable in finely divided form. *Titanium* — a strong, corrosion-resistant metal retaining strength at temperature, used where its high cost is justified. *Brass* — an alloy of copper and zinc, used for fittings and bushings. *Bronze* — a copper alloy, classically with tin, used for bearings and bushings for its low friction and wear properties. *Dissimilar-metal corrosion* — accelerated corrosion occurring where metals of different electrochemical character are in contact in the presence of moisture.
-
-
 <img src="/figures/originals/dissimilar-metal-fig8-30-easa-m6-2-2.jpg" alt="Dissimilar metal contacts that will result in electrolytic corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Dissimilar metal contacts that will result in electrolytic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-30 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/dissimilar-metal-fig8-10-easa-m6-2-2.jpg" alt="Dissimilar metal corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Dissimilar metal corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-10 (U.S. Government work, public domain).*
+
+
+**On the ramp:** when you meet an unfamiliar light casting, think magnesium before you grind, file or store its swarf with the general waste — and check its finish twice. Magnesium rewards light weight and punishes casual handling, in the shop as much as in the air.
+
+**Key terms:** *Magnesium* — the lightest common structural metal, used mainly in castings; corrodes readily and is flammable in finely divided form. *Titanium* — a strong, corrosion-resistant metal retaining strength at temperature, used where its high cost is justified. *Brass* — an alloy of copper and zinc, used for fittings and bushings. *Bronze* — a copper alloy, classically with tin, used for bearings and bushings for its low friction and wear properties. *Dissimilar-metal corrosion* — accelerated corrosion occurring where metals of different electrochemical character are in contact in the presence of moisture.
 
 
 ---
@@ -50,15 +52,6 @@ The pattern across the whole lesson is the pattern of the module: **no metal is 
 ## Lesson 2.3 — Heat Treatment and Testing of Non-Ferrous Materials
 
 Non-ferrous alloys are heat treated on a different principle from steel, and confusing the two is a classic examination trap. There is no quench-hardening transformation of the steel kind in aluminium. Instead, the high-strength aluminium alloys gain their strength by **precipitation hardening**, a two-stage process the technician must be able to describe in order. First, **solution heat treatment**: the alloy is heated to a temperature at which the alloying elements dissolve into the aluminium, then quenched rapidly to hold them in solution. Second, **ageing**: over time — naturally at room temperature, or artificially at a controlled elevated temperature — the dissolved elements precipitate as extremely fine particles that obstruct deformation and give the alloy its strength. The temper designations of Lesson 2.1 record exactly where in this story a given piece of metal stands, which is why forming operations are scheduled around treatment: **heavily formed parts are shaped soft, then treated; a fully aged part bent sharply will crack where the same alloy, freshly quenched or annealed, would form willingly**.
-
-**Annealing** serves the non-ferrous shop as it serves steel, but in its own way: heating aluminium alloy to a specified temperature and cooling it removes the effects of cold work and previous treatment, restoring the soft, ductile **-O condition** for forming — with the warning that heating a heat-treated part for a local job, without authorisation, quietly returns that part to a fraction of its design strength. Magnesium and copper alloys are likewise annealed to restore workability. The governing rule is the module's rule: **heat applied to a finished part is a change of material, and only the approved data may authorise it**.
-
-Testing follows the same four questions as for ferrous materials — hardness, tensile strength, fatigue strength and impact resistance — with the methods adapted to softer, non-magnetic metals. **Hardness** is read on Brinell or Rockwell scales appropriate to the material, or by superficial scales for thin sheet; it serves the same master as on steel — verifying condition and temper. **Tensile testing** yields the same yield, ultimate and elongation story, and on aluminium it carries an extra lesson: aluminium alloys show no sharp yield point of the mild-steel kind, so yield is taken by the standard proof-stress convention the specification states. **Fatigue** deserves particular respect in this family, because aluminium alloys do not display the clear endurance limit associated with some steels: **keep cycling an aluminium part and, given enough cycles, even modest stress will grow a crack** — which is why life limits, inspection intervals and surface finish matter so much on aluminium structure. **Impact testing** is applied where the specification requires it, read with the same understanding as in Module 1: energy absorbed under sudden, notched loading.
-
-**On the ramp:** never put a torch, a heat gun or a welding arc near a finished aluminium part to "make the job easier" unless the approved data tells you to. You will not see the strength leave — the part will look better formed and be quietly weaker.
-
-**Key terms:** *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve, then quenching to hold them in solution. *Ageing* — the precipitation stage, natural or artificial, in which fine particles form and give a solution-treated alloy its strength. *Precipitation hardening* — strengthening of an alloy by solution treatment followed by ageing. *Proof stress* — the conventional stress at which a stated permanent strain is produced, used as the yield measure for alloys without a sharp yield point. *Endurance limit* — a cyclic stress below which some steels endure indefinitely; aluminium alloys show no such clear limit.
-
 
 <img src="/figures/originals/heat-treatment-fig7-8-easa-m6-2-3.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
 
@@ -75,12 +68,23 @@ Testing follows the same four questions as for ferrous materials — hardness, t
 *Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
 
 
+**Annealing** serves the non-ferrous shop as it serves steel, but in its own way: heating aluminium alloy to a specified temperature and cooling it removes the effects of cold work and previous treatment, restoring the soft, ductile **-O condition** for forming — with the warning that heating a heat-treated part for a local job, without authorisation, quietly returns that part to a fraction of its design strength. Magnesium and copper alloys are likewise annealed to restore workability. The governing rule is the module's rule: **heat applied to a finished part is a change of material, and only the approved data may authorise it**.
+
+Testing follows the same four questions as for ferrous materials — hardness, tensile strength, fatigue strength and impact resistance — with the methods adapted to softer, non-magnetic metals. **Hardness** is read on Brinell or Rockwell scales appropriate to the material, or by superficial scales for thin sheet; it serves the same master as on steel — verifying condition and temper. **Tensile testing** yields the same yield, ultimate and elongation story, and on aluminium it carries an extra lesson: aluminium alloys show no sharp yield point of the mild-steel kind, so yield is taken by the standard proof-stress convention the specification states. **Fatigue** deserves particular respect in this family, because aluminium alloys do not display the clear endurance limit associated with some steels: **keep cycling an aluminium part and, given enough cycles, even modest stress will grow a crack** — which is why life limits, inspection intervals and surface finish matter so much on aluminium structure. **Impact testing** is applied where the specification requires it, read with the same understanding as in Module 1: energy absorbed under sudden, notched loading.
+
 <img src="/figures/originals/rockwell-hardness-fig7-10-easa-m6-2-3.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
 
 *Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/brinell-hardness-fig7-9-easa-m6-2-3.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
 
 *Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
+
+
+**On the ramp:** never put a torch, a heat gun or a welding arc near a finished aluminium part to "make the job easier" unless the approved data tells you to. You will not see the strength leave — the part will look better formed and be quietly weaker.
+
+**Key terms:** *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve, then quenching to hold them in solution. *Ageing* — the precipitation stage, natural or artificial, in which fine particles form and give a solution-treated alloy its strength. *Precipitation hardening* — strengthening of an alloy by solution treatment followed by ageing. *Proof stress* — the conventional stress at which a stated permanent strain is produced, used as the yield measure for alloys without a sharp yield point. *Endurance limit* — a cyclic stress below which some steels endure indefinitely; aluminium alloys show no such clear limit.
 
 
 ---
@@ -90,6 +94,11 @@ Testing follows the same four questions as for ferrous materials — hardness, t
 Non-ferrous structure — above all aluminium structure — is where most structural inspection and repair in daily maintenance actually happens: skins, frames, stringers, brackets and housings. Its characteristic enemies are **corrosion, fatigue cracking and mechanical damage**, and the family's inspection begins with the fact that aluminium corrosion often announces itself differently from rust. Instead of red scale, look for **white or grey powdery deposits, blistered or lifted paint, pillowing between rivets as corrosion product expands in a lap joint, and the thread-like tracks of filiform corrosion under a paint film**. Intergranular attack and exfoliation — corrosion splitting the metal along its grain into leaf-like layers — are the serious hidden forms, and they are hunted where the approved data directs, with joints opened and bores examined when the signs demand it.
 
 Method follows defect. **Visual inspection** with proper cleaning, lighting and magnification remains the foundation, and on this family **dye penetrant** takes the crack-detection role that magnetic particle inspection cannot, because these metals are non-magnetic. Eddy current inspection serves the search for cracks around fastener holes and under surfaces, and dimensional and straightness checks answer for distortion and wear. Magnesium parts add their own urgency: corrosion on a magnesium casting is attacked promptly and completely, finishes restored meticulously, because the metal's corrosion, once established, progresses fast and the part's margins are thin.
+
+<img src="/figures/originals/dye-penetrant-fig10-9-easa-m6-2-4.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
 
 Repair obeys the module's strict principle: **repairable exactly as far as the approved data says**. The structural repair manual gives, for each area, the damage classifications, the allowable-damage limits, and the repair schemes — the doubler sizes, rivet patterns, materials and tempers from which a repair may be built. The disciplines inside every such repair are consistent: corrosion and cracks are **removed completely to sound metal** before any patch covers the site, because a repair over live corrosion is a hiding place, not a repair; replacement material matches the specified **alloy and temper**, with any permitted substitution taken from the data, not from the shelf; edges, radii and fastener spacing follow the scheme, since a repair is a new piece of structure and concentrates stress exactly where it ends. Welding deserves its specific caution on this family: many high-strength aluminium alloys **lose their heat-treated strength in and near a weld**, and structural welding on them is permitted only where the data authorises it and the process restores or accounts for the lost condition. Titanium and magnesium repairs are narrower still — specialised processes, authorised schemes only.
 
@@ -124,6 +133,4 @@ As with steel, **protection and records close the job**: conversion coatings, pr
 | Dye penetrant inspection | NDT in which penetrant drawn into surface cracks is revealed by a developer |
 | Doubler | A reinforcing plate fitted over a damaged area to restore the load path, to an approved scheme |
 
-<img src="/figures/originals/dye-penetrant-fig10-9-easa-m6-2-4.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
 
-*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*

@@ -22,19 +22,17 @@ The families divide the hangar between them. Primary cells serve the expendable 
 
 The **lead-acid cell** is the senior aircraft battery chemistry, and its construction is three named things: plates of **lead peroxide** (positive, chocolate-brown when charged) and **spongy lead** (negative, grey), immersed in an electrolyte of **sulphuric acid diluted with water**. The plates are grids pasted with the active materials, grouped in interleaved sets with separators between them, and the cell delivers about **2 volts**. Twelve cells in series make the familiar 24-volt aircraft battery (nominal), each cell in its own compartment of the one case.
 
-The chemical action is a double sulphation, and it explains every servicing rule. On **discharge**, both plates convert toward **lead sulphate**, and the acid is consumed — the electrolyte's specific gravity falls from about 1.275–1.300 charged toward 1.150 discharged, which is why the hydrometer reads the state of charge honestly. On **charge**, the reactions reverse: sulphate is driven back off the plates, acid is regenerated, specific gravity rises — and if charging continues after the chemistry is restored, the surplus energy electrolyses the water, **gassing** off hydrogen and oxygen, which is why electrolyte level falls and why battery bays are ventilated and flames forbidden.
-
-In service the cell's enemies are this lesson's chemistry neglected: left discharged, the sulphate hardens (**sulphation**) and capacity dies; overcharged, it gases, loses water and overheats; deep-discharged and reversed, a weak cell in a series string can be driven through zero by its neighbours. The lead-acid battery is heavy and its energy density modest, but it is honest, tolerant of abuse within limits, and readable with a hydrometer — which is why it still starts engines decades after cleverer chemistries arrived.
-
-**On the ramp:** the hydrometer does not lie: specific gravity is the lead-acid battery's fuel gauge. Check it cell by cell — one low cell in a row of good ones is the battery telling you exactly which cell will fail the next cold start.
-
-**Key terms:** *Lead-acid cell* — A secondary cell with lead peroxide and spongy lead plates in sulphuric acid, giving about 2 volts. *Specific gravity* — The density of a liquid compared with water; for battery acid it indicates the state of charge. *Sulphation* — The hardening of lead sulphate on plates left discharged, permanently reducing capacity. *Gassing* — The electrolysis of water in a charging cell, releasing hydrogen and oxygen when charge continues beyond full charge. *Separator* — The insulating, porous sheet between adjacent plates that prevents contact while allowing ion flow.
-
-
 <img src="/figures/originals/lead-acid-fig9-32-easa-m3-5-2.jpg" alt="Lead-acid battery installation" width="720" loading="lazy" decoding="async">
 
 *Figure — Lead-acid battery installation — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-32 (U.S. Government work, public domain).*
 
+
+<img src="/figures/originals/lead-acid-fig12-191-easa-m3-5-2.jpg" alt="Lead-acid cell construction" width="720" loading="lazy" decoding="async">
+
+*Figure — Lead-acid cell construction — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-191 (U.S. Government work, public domain).*
+
+
+The chemical action is a double sulphation, and it explains every servicing rule. On **discharge**, both plates convert toward **lead sulphate**, and the acid is consumed — the electrolyte's specific gravity falls from about 1.275–1.300 charged toward 1.150 discharged, which is why the hydrometer reads the state of charge honestly. On **charge**, the reactions reverse: sulphate is driven back off the plates, acid is regenerated, specific gravity rises — and if charging continues after the chemistry is restored, the surplus energy electrolyses the water, **gassing** off hydrogen and oxygen, which is why electrolyte level falls and why battery bays are ventilated and flames forbidden.
 
 <img src="/figures/originals/specific-gravity-fig5-1-easa-m3-5-2.jpg" alt="Specific gravity of various substances" width="720" loading="lazy" decoding="async">
 
@@ -49,9 +47,13 @@ In service the cell's enemies are this lesson's chemistry neglected: left discha
 <img src="/figures/originals/hydrometer-battery-fig5-2-easa-m3-5-2.jpg" alt="Hydrometer for checking battery specific gravity" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydrometer for checking battery specific gravity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-2 (U.S. Government work, public domain).*
-<img src="/figures/originals/lead-acid-fig12-191-easa-m3-5-2.jpg" alt="Lead-acid cell construction" width="720" loading="lazy" decoding="async">
 
-*Figure — Lead-acid cell construction — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-191 (U.S. Government work, public domain).*
+
+In service the cell's enemies are this lesson's chemistry neglected: left discharged, the sulphate hardens (**sulphation**) and capacity dies; overcharged, it gases, loses water and overheats; deep-discharged and reversed, a weak cell in a series string can be driven through zero by its neighbours. The lead-acid battery is heavy and its energy density modest, but it is honest, tolerant of abuse within limits, and readable with a hydrometer — which is why it still starts engines decades after cleverer chemistries arrived.
+
+**On the ramp:** the hydrometer does not lie: specific gravity is the lead-acid battery's fuel gauge. Check it cell by cell — one low cell in a row of good ones is the battery telling you exactly which cell will fail the next cold start.
+
+**Key terms:** *Lead-acid cell* — A secondary cell with lead peroxide and spongy lead plates in sulphuric acid, giving about 2 volts. *Specific gravity* — The density of a liquid compared with water; for battery acid it indicates the state of charge. *Sulphation* — The hardening of lead sulphate on plates left discharged, permanently reducing capacity. *Gassing* — The electrolysis of water in a charging cell, releasing hydrogen and oxygen when charge continues beyond full charge. *Separator* — The insulating, porous sheet between adjacent plates that prevents contact while allowing ion flow.
 
 
 ---
@@ -60,21 +62,23 @@ In service the cell's enemies are this lesson's chemistry neglected: left discha
 
 The **nickel-cadmium (NiCd) cell** is the second aircraft battery chemistry, and nearly everything about it is the lead-acid lesson with the signs changed. The electrolyte is **potassium hydroxide (KOH)** — an alkali, not an acid — and it is a carrier, not a reactant: it does not change its strength during discharge, so **no hydrometer reading can tell a NiCd's state of charge**. The electrodes are nickel compounds (positive) and cadmium (negative); the cell gives about **1.2 volts**, so a 24-volt battery needs twenty cells, not twelve.
 
+<img src="/figures/originals/nickel-cadmium-fig12-198-easa-m3-5-3.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
+
+*Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
+
+
 The chemistry's character follows. NiCd tolerates high discharge and charge rates, works well cold, and delivers its voltage flatly through most of the discharge — then falls off a cliff at the end. Its vices are equally characteristic: a **memory effect** (repeated shallow discharge teaches it a false capacity, cured by deep cycling), and **thermal runaway** — on constant-voltage charge, a hot cell draws more current, gets hotter, and can destroy itself and its neighbours, which is why NiCd installations carry temperature monitoring and charge control that lead-acid never needed.
+
+<img src="/figures/originals/thermal-runaway-fig9-35-easa-m3-5-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
+
 
 The **other alkaline cells** of the syllabus extend the family: nickel-metal-hydride and, in modern fleets, **lithium** chemistries — higher energy density still, with their own protection electronics and their own fire discipline, type-certified as complete systems. The servicing rule across the family is absolute: **alkaline and acid batteries are never mixed in the same shop processes** — different chargers, different tools, different hydrometers (there is none for alkaline), because a trace of acid in an alkaline cell, or the reverse, ruins it. Separate benches, separate records, separate respect.
 
 **On the ramp:** two chemistries, two religions: never let acid tools touch an alkaline battery or vice versa, never trust a NiCd's voltage to tell you its charge, and never ignore a hot NiCd on charge — thermal runaway announces itself to those who check temperature, and to no one else.
 
 **Key terms:** *Nickel-cadmium cell* — A secondary alkaline cell of nickel and cadmium electrodes in potassium hydroxide, giving about 1.2 volts. *Potassium hydroxide* — The alkaline electrolyte of NiCd cells; a carrier whose strength does not change with discharge. *Memory effect* — A NiCd capacity loss after repeated shallow discharges, cured by controlled deep cycling. *Thermal runaway* — The self-accelerating overheating of a cell on charge, in which rising temperature raises current and temperature together. *Alkaline cell* — Any cell with an alkaline electrolyte, including NiCd and nickel-metal-hydride types.
-
-
-<img src="/figures/originals/nickel-cadmium-fig12-198-easa-m3-5-3.jpg" alt="Nickel-Cadmium aircraft battery" width="720" loading="lazy" decoding="async">
-
-*Figure — Nickel-Cadmium aircraft battery — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-198 (U.S. Government work, public domain).*
-<img src="/figures/originals/thermal-runaway-fig9-35-easa-m3-5-3.jpg" alt="Thermal runaway damage" width="720" loading="lazy" decoding="async">
-
-*Figure — Thermal runaway damage — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-35 (U.S. Government work, public domain).*
 
 
 ---

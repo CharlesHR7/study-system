@@ -10,13 +10,6 @@ Sub-module 11.10(a) draws the map. Fuel lives in **tanks** placed where the stru
 
 From the tanks, **supply** runs through **boost pumps** — usually submerged electric pumps in each tank, backed by jet (ejector) pumps that use motive fuel flow to scavenge the tank's corners — to the engine feed lines. **Distribution** is the valved network that decides which tank feeds which engine: feed valves, the crossfeed manifold of the next lessons, pressure and suction feed provisions for pump failures, and the non-return valves that keep a failed pump or a leaking line from draining a tank through its neighbour. The layout is drawn, on every type, so that fuel management is a series of deliberate valve states — each shown on the fuel panel's synoptic — and never a mystery inside a wing.
 
-For the piston aeroplane the same map is drawn smaller: gravity or a single engine-driven pump, a selector valve, a gascolator at the low point — the layout principles identical, the scale domestic.
-
-**On the ramp:** a fuel vent is a structural fitting. A blocked vent does not announce itself until the tank is damaged or the engine stops — vents, drains and access panels are fuel-system structure, inspected as such.
-
-**Key terms:** *Integral tank* — A fuel tank formed by sealing part of the aircraft's structure, such as the wing torsion box. *Boost pump* — A submerged electric pump in a tank that supplies fuel under pressure to the feed system. *Jet (ejector) pump* — A pump with no moving parts that uses motive fuel flow to move or scavenge fuel. *Vent system* — The tank venting that holds tank pressure near ambient during fuelling, flight and fuel use. *Surge baffle* — A baffle or door in a tank that keeps fuel at the pump pickups during manoeuvres.
-
-
 <img src="/figures/originals/boost-pump-fig14-50-easa-m11-11-1.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-50 (U.S. Government work, public domain).*
@@ -30,9 +23,18 @@ For the piston aeroplane the same map is drawn smaller: gravity or a single engi
 <img src="/figures/originals/centrifugal-boost-fig14-49-easa-m11-11-1.jpg" alt="The internal workings of a centrifugal fuel boost pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The internal workings of a centrifugal fuel boost pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/ejector-pump-fig14-51-easa-m11-11-1.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
 
 *Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
+
+
+For the piston aeroplane the same map is drawn smaller: gravity or a single engine-driven pump, a selector valve, a gascolator at the low point — the layout principles identical, the scale domestic.
+
+**On the ramp:** a fuel vent is a structural fitting. A blocked vent does not announce itself until the tank is damaged or the engine stops — vents, drains and access panels are fuel-system structure, inspected as such.
+
+**Key terms:** *Integral tank* — A fuel tank formed by sealing part of the aircraft's structure, such as the wing torsion box. *Boost pump* — A submerged electric pump in a tank that supplies fuel under pressure to the feed system. *Jet (ejector) pump* — A pump with no moving parts that uses motive fuel flow to move or scavenge fuel. *Vent system* — The tank venting that holds tank pressure near ambient during fuelling, flight and fuel use. *Surge baffle* — A baffle or door in a tank that keeps fuel at the pump pickups during manoeuvres.
 
 
 ---
@@ -55,15 +57,6 @@ Fuel handling is where the technician most often stands next to tonnes of flamma
 
 Sub-module 11.10(c) is the system's voice. **Fuel quantity indication** on modern aircraft is by **capacitance probes**: a tank unit whose capacitance changes with the fuel level and fuel's dielectric constant, compensated for density and attitude, summed by the fuel quantity computer into the mass the crew reads — kilograms, not litres, because the engine burns mass and the aircraft's weight is mass. Against the electronic system stand the independent checks: **magnetic level indicators (drip sticks)** under the wings, read by pulling a stick until its magnet meets the float's, giving a volume to convert by the manual's tables — the proof, after a gauge failure, that the fuel the panel claims is the fuel the wing holds.
 
-**Warnings** complete the row: **low-pressure warnings** from each boost pump's outlet, telling the crew a pump has failed or a tank is empty at its pickup; **valve disagreement warnings** where a valve is not where it was commanded; **fuel temperature** indication where cold-soaked fuel approaches its freezing (waxing) limits on long polar sectors; and the configuration warnings of the fuel panel itself — crossfeed open where the procedure wants it shut, imbalance beyond limits between symmetric tanks. Each warning is a sentence in the system's grammar: pump, valve, quantity, temperature, balance.
-
-Servicing the indication system is a calibration discipline: probe and harness capacitance checks, tank calibration after probe replacement, drip-stick tables for the type — and the standing rule that a fuel quantity discrepancy is resolved on the ground, by measurement, never in the air by optimism.
-
-**On the ramp:** when the gauges and the sticks disagree, believe the measurement you can repeat. Fuel state is proved on the ground with a stick and a table, not argued from a display.
-
-**Key terms:** *Capacitance probe* — A tank unit measuring fuel level by the change in capacitance as fuel replaces air between its plates. *Fuel quantity computer* — The unit that processes probe signals, compensating for density and attitude, to indicate fuel mass. *Magnetic level indicator (drip stick)* — A manual tank gauge read by withdrawing a stick until its magnet aligns with the tank float. *Low-pressure warning* — The warning of low boost-pump outlet pressure, indicating pump failure or an empty pickup. *Fuel imbalance* — An excessive difference between the fuel quantities in symmetric tanks, warned and limited.
-
-
 <img src="/figures/originals/tank-unit-fig14-74-easa-m11-11-3.jpg" alt="A fuel quantity tank unit and compensator unit installed inside a wing tank" width="720" loading="lazy" decoding="async">
 
 *Figure — A fuel quantity tank unit and compensator unit installed inside a wing tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-74 (U.S. Government work, public domain).*
@@ -77,9 +70,20 @@ Servicing the indication system is a calibration discipline: probe and harness c
 <img src="/figures/originals/capacitance-tank-fig14-71-easa-m11-11-3.jpg" alt="A fuel tank transmitter for a capacitance-type fuel quantity indicating system" width="720" loading="lazy" decoding="async">
 
 *Figure — A fuel tank transmitter for a capacitance-type fuel quantity indicating system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-71 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/float-sight-fig14-67-easa-m11-11-3.jpg" alt="A float-type sight gauge fuel quantity indicator" width="720" loading="lazy" decoding="async">
 
 *Figure — A float-type sight gauge fuel quantity indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-67 (U.S. Government work, public domain).*
+
+
+**Warnings** complete the row: **low-pressure warnings** from each boost pump's outlet, telling the crew a pump has failed or a tank is empty at its pickup; **valve disagreement warnings** where a valve is not where it was commanded; **fuel temperature** indication where cold-soaked fuel approaches its freezing (waxing) limits on long polar sectors; and the configuration warnings of the fuel panel itself — crossfeed open where the procedure wants it shut, imbalance beyond limits between symmetric tanks. Each warning is a sentence in the system's grammar: pump, valve, quantity, temperature, balance.
+
+Servicing the indication system is a calibration discipline: probe and harness capacitance checks, tank calibration after probe replacement, drip-stick tables for the type — and the standing rule that a fuel quantity discrepancy is resolved on the ground, by measurement, never in the air by optimism.
+
+**On the ramp:** when the gauges and the sticks disagree, believe the measurement you can repeat. Fuel state is proved on the ground with a stick and a table, not argued from a display.
+
+**Key terms:** *Capacitance probe* — A tank unit measuring fuel level by the change in capacitance as fuel replaces air between its plates. *Fuel quantity computer* — The unit that processes probe signals, compensating for density and attitude, to indicate fuel mass. *Magnetic level indicator (drip stick)* — A manual tank gauge read by withdrawing a stick until its magnet aligns with the tank float. *Low-pressure warning* — The warning of low boost-pump outlet pressure, indicating pump failure or an empty pickup. *Fuel imbalance* — An excessive difference between the fuel quantities in symmetric tanks, warned and limited.
 
 
 ---

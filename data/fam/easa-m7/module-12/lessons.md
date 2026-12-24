@@ -60,6 +60,11 @@ Lubrication is part of the inspection, not an afterthought. A dry screw wears fa
 
 A **push–pull rod** carries force in both directions along its length: it pushes and it pulls, which is why it can move a control, a lever or a mechanism positively in both senses where a cable can only pull. A rod system is a chain of parts — rod tubes or bars, **rod ends** with their bearings, bolts, levers and brackets — and its airworthiness is the airworthiness of every joint in that chain, because a single failed joint disconnects the whole run.
 
+<img src="/figures/originals/attached-rod-fig2-80-easa-m7-12-4.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
+
+*Figure — Attached rod end — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-80 (U.S. Government work, public domain).*
+
+
 Inspect the rod itself first. It must be **straight, undented and free of corrosion and cracks**. A bent rod is not a cosmetic defect: under the push half of its work a bent rod is a column already started towards buckling, and its effective length and geometry have changed. Dents concentrate stress in the same way. Look along the rod against the light, roll a long tube on a flat surface where the task allows, and treat any visible bow as a finding to disposition against the data, not as character.
 
 The **rod ends** carry the inspection's centre of gravity. Most are threaded into the rod and locked, with a bearing — plain, ball or roller — at the eye. Check the bearing for **play, roughness, brinelling and corrosion**, moving it through its working angle: a bearing smooth in the middle of its travel and notchy at the angle it actually works at has told you where it is worn. Check the thread engagement: rod ends are commonly provided with an **inspection hole in the rod end or tube** so that a wire or gauge check can confirm the threaded shank is engaged deeply enough — use it where it is fitted, because thread engagement hidden inside a tube is exactly the kind of fact this syllabus teaches you to verify rather than assume. Check the **locking**: locknut tight and correctly secured, locking devices present as the data requires, and alignment marks, where used, unbroken.
@@ -95,6 +100,4 @@ Finally, security of the whole run: rods supported or guided where the design pr
 | Lost motion | Output movement lost to the sum of clearances and play in a system of joints |
 | Brinelling | Indentation of a bearing race by the rolling elements under load or impact |
 
-<img src="/figures/originals/attached-rod-fig2-80-easa-m7-12-4.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
 
-*Figure — Attached rod end — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-80 (U.S. Government work, public domain).*

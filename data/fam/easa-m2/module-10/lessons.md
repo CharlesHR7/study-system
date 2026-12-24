@@ -36,6 +36,16 @@ Interference also measures. The pattern of reinforcement and cancellation maps w
 
 **Sound** is the mechanical, longitudinal wave the ear detects — a travelling pattern of compressions and rarefactions in a material medium, and emphatically not in a vacuum: no medium, no sound. Its **speed** depends on the medium: in air at sea level about **340 m/s** (343 m/s at 20 °C), rising with temperature; far faster in liquids (about 1,500 m/s in water) and faster still in solids (about 5,000 m/s in steel) — the denser medium's particles, being closer, hand the disturbance on more quickly, up to the limits of their stiffness. The aircraft exploits the spread of speeds daily: structure-borne vibration arrives through the metal long before its airborne echo reaches the ear, which is why a mechanic's stethoscope on the casing hears the bearing the room cannot.
 
+<img src="/figures/originals/machmeter-fig10-45-easa-m2-10-3.jpg" alt="A Machmeter indicates aircraft speed relative to the speed of sound" width="720" loading="lazy" decoding="async">
+
+*Figure — A Machmeter indicates aircraft speed relative to the speed of sound — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-45 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/speed-of-fig10-44-easa-m2-10-3.jpg" alt="As temperatures fall at higher altitudes, the speed of sound is reduced" width="720" loading="lazy" decoding="async">
+
+*Figure — As temperatures fall at higher altitudes, the speed of sound is reduced — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-44 (U.S. Government work, public domain).*
+
+
 Sound is **produced** wherever a surface vibrates in contact with a medium: the loudspeaker cone, the vocal cords, the reed, the turbine blade passing a stator vane — that last one being the aircraft's loudest deliberate accident, the blade-pass tone that dominates engine noise. The vibrating source sets the frequency; the medium carries it unchanged; the ear and the microphone receive it. Production, transmission, reception — sound's chain has the same three links as light's, with a medium standing where light needed none.
 
 Sound's quantities are the wave lesson's quantities wearing acoustic names, and the next lesson takes them in turn: the frequency will be called **pitch**, the amplitude's measure **intensity**, and the harmonic recipe **quality**. This lesson's residue is the speed table and the medium's necessity — the two facts every acoustic question quietly assumes.
@@ -43,14 +53,6 @@ Sound's quantities are the wave lesson's quantities wearing acoustic names, and 
 **On the ramp:** the stethoscope works because sound outruns itself through solids: the bearing's complaint reaches the probe through metal at steel's speed, isolated from the room's airborne noise. Listen through the structure when the air is too loud to hear in — the physics routes the signal for you.
 
 **Key terms:** *Sound* — A mechanical longitudinal wave in a material medium, detected by the ear; it cannot travel in a vacuum. *Speed of sound* — About 340 m/s in air at sea level, rising with temperature; about 1,500 m/s in water and about 5,000 m/s in steel. *Compression and rarefaction* — The crowded and thinned regions of a longitudinal wave, alternating as the wave passes.
-
-
-<img src="/figures/originals/machmeter-fig10-45-easa-m2-10-3.jpg" alt="A Machmeter indicates aircraft speed relative to the speed of sound" width="720" loading="lazy" decoding="async">
-
-*Figure — A Machmeter indicates aircraft speed relative to the speed of sound — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-45 (U.S. Government work, public domain).*
-<img src="/figures/originals/speed-of-fig10-44-easa-m2-10-3.jpg" alt="As temperatures fall at higher altitudes, the speed of sound is reduced" width="720" loading="lazy" decoding="async">
-
-*Figure — As temperatures fall at higher altitudes, the speed of sound is reduced — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-44 (U.S. Government work, public domain).*
 
 
 ---

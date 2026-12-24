@@ -63,6 +63,16 @@ Inspection finds condition; **testing proves function and measurement**. For con
 
 **Cable tension** answers: is the installed system rigged as designed? Cable tension is measured with a **tensiometer** — an instrument that measures the force needed to deflect the cable by a set amount, read against the cable size. The reading is only meaningful under the conditions the data states, because **cable tension changes with temperature**: the airframe and the steel cable expand at different rates, so a system rigged correctly on a cold morning reads differently on a hot afternoon, and rigging data provides the temperature correction or the chart to apply. Tension matters in both directions. Too slack, and the system gains lost motion, the surface may not reach full travel against air loads, and cables can jump pulley grooves; too taut, and bearing and pulley loads rise, friction rises, controls feel heavy and components wear for no benefit. Tension is set to the chart, at the measured temperature — not to the feel of the last aircraft.
 
+<img src="/figures/originals/cable-rigging-fig2-89-easa-m7-13-3.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/sulfuric-acid-fig9-37-easa-m7-13-3.jpg" alt="Sulfuric acid temperature correction" width="720" loading="lazy" decoding="async">
+
+*Figure — Sulfuric acid temperature correction — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-37 (U.S. Government work, public domain).*
+
+
 The **functional test** answers: does the whole system do what it must? After any cable work: full and free movement of the control through its whole range, in the correct sense, with the surface reaching the travels the data specifies, measured with the appropriate protractor, template or rigging equipment, and with no fouling, rubbing or stiffness at any point. Controls are moved slowly enough to feel a tight spot and quickly enough to prove freedom, and the check includes the extremities — trim systems, stops, and any secondary runs disturbed by the work. Where the data requires an independent inspection of a disturbed primary control, it is carried out before the aircraft is released, by the second qualified person the requirement intends, while the evidence is still visible.
 
 Record what you measured: the tension found and set, the temperature, the travels achieved. A test that leaves no numbers behind it cannot be audited, repeated or trusted later — and in a system whose failure gives no second chance, the record is part of the test.
@@ -70,14 +80,6 @@ Record what you measured: the tension found and set, the temperature, the travel
 **On the ramp:** rig to the chart at the day's temperature, not to memory. A tensiometer reading taken without its temperature correction is a number about a different aircraft on a different day.
 
 **Key terms:** *Tensiometer* — an instrument that measures cable tension by the force required to deflect the cable a set amount. *Proof load test* — loading a finished assembly to a stated load for a stated time to prove its terminations. *Rigging* — the adjustment of a control system to give the specified tensions, travels and positions. *Temperature correction* — the adjustment of a rigging value for the difference in thermal expansion between cable and airframe. *Full and free movement* — the functional requirement that a control moves through its whole range, in the correct sense, without fouling or stiffness.
-
-
-<img src="/figures/originals/cable-rigging-fig2-89-easa-m7-13-3.jpg" alt="Typical cable rigging chart" width="720" loading="lazy" decoding="async">
-
-*Figure — Typical cable rigging chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-89 (U.S. Government work, public domain).*
-<img src="/figures/originals/sulfuric-acid-fig9-37-easa-m7-13-3.jpg" alt="Sulfuric acid temperature correction" width="720" loading="lazy" decoding="async">
-
-*Figure — Sulfuric acid temperature correction — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-37 (U.S. Government work, public domain).*
 
 
 ---

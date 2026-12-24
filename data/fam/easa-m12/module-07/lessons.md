@@ -8,19 +8,21 @@
 
 Sub-module 12.7.1 opens with the **pitot-static** family — **altimeter, airspeed indicator, vertical speed indicator** — fed by the helicopter's pitot and static sources, with the helicopter's own caveats: rotor downwash disturbs the static field in the hover and at low speed, so low-speed airspeed indication is inherently approximate and static ports are positioned and tested with that understood. Pitot/static system maintenance — leak checks, moisture drainage, port condition, heated pitot function — is B1 work with B2 neighbours, and a blocked or leaking system lies to the crew in chorus, which is why its tests are scheduled and its blanks/caps discipline absolute.
 
+<img src="/figures/originals/vertical-speed-fig10-38-easa-m12-7-1.jpg" alt="A typical vertical speed indicator" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical vertical speed indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-38 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pitot-static-fig10-22-easa-m12-7-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
+
+*Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
+
+
 The **gyroscopic** family follows: **artificial horizon, attitude director, direction indicator, horizontal situation indicator, turn and slip indicator, turn coordinator** — vacuum, air-driven or electric gyros presenting attitude and heading, on an aircraft that vibrates for a living. Helicopter gyro installation is a study in mounting and damping; erection, drift and vibration-induced errors are read against that installation. **Compasses — direct reading and remote reading** complete the classic panel: the standby direct-reading compass (with its deviation card, earned by a compass swing) and remote-reading systems slaving a gyro to a magnetic detector.
 
 **On the ramp:** cap pitot and static openings the moment a task opens them, and account for every blank at the end. More pitot-static defects are maintenance-made than weather-made.
 
 **Key terms:** *Pitot-static system* — The pressure-sensing system (pitot and static sources and lines) feeding altimeter, airspeed and vertical speed indicators. *Vertical speed indicator* — The instrument presenting rate of climb or descent from the rate of change of static pressure. *Turn coordinator* — A gyro instrument presenting rate of turn and roll information, with an inclinometer for balance. *Remote-reading compass* — A compass system in which a remote magnetic detector slaves a gyro-stabilised heading indicator. *Compass swing* — The procedure of determining and compensating compass deviation and producing its correction card.
-
-
-<img src="/figures/originals/vertical-speed-fig10-38-easa-m12-7-1.jpg" alt="A typical vertical speed indicator" width="720" loading="lazy" decoding="async">
-
-*Figure — A typical vertical speed indicator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-38 (U.S. Government work, public domain).*
-<img src="/figures/originals/pitot-static-fig10-22-easa-m12-7-1.jpg" alt="A simple pitot-static system is connected to the primary flight instruments" width="720" loading="lazy" decoding="async">
-
-*Figure — A simple pitot-static system is connected to the primary flight instruments — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (U.S. Government work, public domain).*
 
 
 ---
@@ -43,13 +45,14 @@ Sub-module 12.7.2 is a Level 1 survey for every Module 12 candidate: **fundament
 
 **Navigation systems (ATA 34)** complete the survey: **VOR, ADF, ILS, MLS, flight director systems, DME, RNAV systems, FMS, satellite navigation systems, INS, the ATC transponder and secondary surveillance radar, TCAS, weather avoidance radar, radio altimeter, and ARINC communication and reporting**. The radio altimeter earns a helicopter emphasis: height above the surface, not altitude above the sea, is the working dimension of rotorcraft flight, and the radio altimeter feeds displays, warnings and autoflight accordingly. Level 1 means the layout and the purpose of each system — what it does, what it connects to, what its failure removes — not its internal design, which belongs to the B2 modules.
 
-**On the ramp:** at Level 1, learn each avionics system as a sentence: what it senses or carries, what it feeds, and what the crew loses when it fails. That sentence is what fault isolation starts from.
-
-**Key terms:** *Autoflight (ATA 22)* — Automatic flight control functions — stability augmentation, autopilot and flight director — fitted to the helicopter. *ELT* — Emergency locator transmitter: the beacon that transmits a distress signal after an accident or on activation. *CVR* — Cockpit voice recorder: the crash-protected recorder of flight-deck audio. *Radio altimeter* — The instrument measuring height above the surface directly by radio reflection — a primary height source in helicopter operations. *TCAS* — Traffic alert and collision avoidance system, presenting traffic and resolution advisories from transponder interrogations.
-
 <img src="/figures/originals/tcas-advisory-fig11-131-easa-m12-7-3.jpg" alt="Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity…" width="720" loading="lazy" decoding="async">
 
 *Figure — Traffic collision and avoidance system (TCAS) uses an aircraft's transponder to interrogate and receive replies from other aircraft in close proximity… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-131 (U.S. Government work, public domain).*
+
+
+**On the ramp:** at Level 1, learn each avionics system as a sentence: what it senses or carries, what it feeds, and what the crew loses when it fails. That sentence is what fault isolation starts from.
+
+**Key terms:** *Autoflight (ATA 22)* — Automatic flight control functions — stability augmentation, autopilot and flight director — fitted to the helicopter. *ELT* — Emergency locator transmitter: the beacon that transmits a distress signal after an accident or on activation. *CVR* — Cockpit voice recorder: the crash-protected recorder of flight-deck audio. *Radio altimeter* — The instrument measuring height above the surface directly by radio reflection — a primary height source in helicopter operations. *TCAS* — Traffic alert and collision avoidance system, presenting traffic and resolution advisories from transponder interrogations.
 
 
 ---

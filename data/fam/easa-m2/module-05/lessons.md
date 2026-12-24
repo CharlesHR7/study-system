@@ -22,6 +22,11 @@ F = m × a is the bridge between the statics and kinetics already learned: stati
 
 **Work** is done when a force moves its point of application: W = F × s, force times distance moved in the force's direction, in joules. Lift a 20 kg component 1.5 m onto a stand and you have done about 294 joules of work against gravity — and stored it: the component now holds **potential energy**, mgh, the energy of position, ready to return as motion if it falls. A body in motion holds **kinetic energy**, ½mv² — note the square: double the speed, four times the energy, the same tyranny as the centripetal law, and the reason overspeed and overrun energies grow so brutally.
 
+<img src="/figures/originals/kinetic-energy-fig5-3-easa-m2-5-2.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
+
+*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
+
+
 **Total energy** is the sum, and in any closed exchange it is conserved: potential becomes kinetic in the fall, kinetic becomes heat in the brake, chemical becomes all three in the engine — energy is never created or destroyed, only converted, and **efficiency** is the audit of how much of it arrived where you wanted. **Heat** appears in the dynamics list precisely here: it is energy in transit, the form every inefficiency pays its tax in, and Module 7–8 will give it a module of its own.
 
 **Power** is the rate of doing work — P = W ÷ t, in watts — the difference between doing a job and doing it **quickly**. The same work of raising the aircraft on jacks is done by the hand pump and the powered rig; the powered rig's distinction is power. Engines are sold by it, brakes are sized by the power they must absorb as heat, and the kilowatt and the horsepower (1 hp ≈ 746 W) are its two currencies in the hangar.
@@ -29,10 +34,6 @@ F = m × a is the bridge between the statics and kinetics already learned: stati
 **On the ramp:** brake energy is this lesson with a temperature gauge: a rejected take-off asks the brakes to convert the aircraft's ½mv² into heat in seconds. The square on the velocity is why the high-speed case, not the heavy case alone, writes the brake's limit.
 
 **Key terms:** *Work* — Force multiplied by the distance moved in the force's direction: W = F × s, in joules. *Potential energy* — Energy stored by position: PE = m × g × h. *Kinetic energy* — Energy stored by motion: KE = ½ × m × v². *Power* — The rate of doing work: P = W ÷ t, in watts. *Conservation of energy* — Energy is neither created nor destroyed, only converted between forms; total energy in a closed exchange is constant.
-
-<img src="/figures/originals/kinetic-energy-fig5-3-easa-m2-5-2.jpg" alt="Kinetic energy (Airbus A380 taking off)" width="720" loading="lazy" decoding="async">
-
-*Figure — Kinetic energy (Airbus A380 taking off) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-3 (U.S. Government work, public domain).*
 
 
 ---

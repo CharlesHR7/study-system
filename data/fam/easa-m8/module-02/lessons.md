@@ -8,13 +8,6 @@
 
 Air approaching a body divides around it in **streamlines** — paths that, in steady flow, air particles follow. Where streamlines crowd together the flow speeds up; where they spread, it slows. Two laws run the show: **continuity** (mass is conserved: squeeze the streamtube and the flow must speed up — the Venturi effect) and **Bernoulli's principle** (along a streamline, faster flow means lower static pressure: pressure energy and speed trade against each other). A wing is a machine for exploiting both: it speeds the air over its upper surface and slows it beneath, and the pressure difference is most of lift's story — with the downwash, the air deflected downward behind the wing, as the other half of the same truth.
 
-Touching the surface itself is a different world: the **boundary layer**. Air at the skin is dragged to rest by viscosity (the no-slip condition), and the flow grows from zero at the surface to full speed across a layer millimetres to centimetres thick. It begins **laminar** — smooth sheets sliding over each other, low skin friction — and, as it travels, typically transitions to **turbulent** — mixed, energetic, higher friction but far better at clinging to the surface against an adverse pressure gradient. Where the gradient wins, the layer **separates**: flow leaves the surface, lift collapses locally and drag jumps. Stall, buffet and much of practical aerodynamics are boundary-layer stories.
-
-**On the ramp:** a rough, dented or insect-splattered leading edge trips the boundary layer early and can cost measurable lift and drag — which is why leading-edge condition is an inspection item, not a cosmetic one.
-
-**Key terms:** *Streamline* — The path followed by a particle of air in steady flow; streamlines crowd where flow accelerates. *Bernoulli's principle* — Along a streamline, an increase in flow speed is accompanied by a decrease in static pressure (for incompressible, steady flow). *Boundary layer* — The thin layer of air next to a surface in which viscosity slows the flow from full speed to zero at the skin. *Flow separation* — The detachment of the boundary layer from the surface under an adverse pressure gradient, causing loss of lift and rise in drag.
-
-
 <img src="/figures/originals/bernoullis-principle-fig2-2-easa-m8-2-1.jpg" alt="Bernoulli's Principle" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's Principle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-2 (U.S. Government work, public domain).*
@@ -28,9 +21,18 @@ Touching the surface itself is a different world: the **boundary layer**. Air at
 <img src="/figures/originals/bernoulli-converging-fig5-54-easa-m8-2-1.jpg" alt="Bernoulli's principle and a converging duct" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's principle and a converging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-54 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/bernoulli-venturi-fig5-46-easa-m8-2-1.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's principle and a venturi — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-46 (U.S. Government work, public domain).*
+
+
+Touching the surface itself is a different world: the **boundary layer**. Air at the skin is dragged to rest by viscosity (the no-slip condition), and the flow grows from zero at the surface to full speed across a layer millimetres to centimetres thick. It begins **laminar** — smooth sheets sliding over each other, low skin friction — and, as it travels, typically transitions to **turbulent** — mixed, energetic, higher friction but far better at clinging to the surface against an adverse pressure gradient. Where the gradient wins, the layer **separates**: flow leaves the surface, lift collapses locally and drag jumps. Stall, buffet and much of practical aerodynamics are boundary-layer stories.
+
+**On the ramp:** a rough, dented or insect-splattered leading edge trips the boundary layer early and can cost measurable lift and drag — which is why leading-edge condition is an inspection item, not a cosmetic one.
+
+**Key terms:** *Streamline* — The path followed by a particle of air in steady flow; streamlines crowd where flow accelerates. *Bernoulli's principle* — Along a streamline, an increase in flow speed is accompanied by a decrease in static pressure (for incompressible, steady flow). *Boundary layer* — The thin layer of air next to a surface in which viscosity slows the flow from full speed to zero at the skin. *Flow separation* — The detachment of the boundary layer from the surface under an adverse pressure gradient, causing loss of lift and rise in drag.
 
 
 ---

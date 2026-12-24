@@ -10,6 +10,11 @@ A bearing has two duties that pull against each other: **support and guide a mov
 
 Bearings are classified first by the loads they carry. A **radial load** acts at right angles to the shaft's axis — the weight of a wheel on its axle, the pull of a belt on a pulley shaft. An **axial load**, also called a thrust load, acts along the shaft's axis — the push that tries to slide the shaft endwise through its support. Most real installations combine both, and the combination, its size and its direction decide which bearing type belongs there, as Lesson 13.2 will show. A bearing loaded beyond its design, or loaded in a direction it was never built to carry, fails by the same physics whatever the catalogue said: the contact surfaces are overstressed, and overstressed surfaces wear, pit and flake.
 
+<img src="/figures/originals/radial-thrust-fig1-32-easa-m6-13-1.jpg" alt="Radial and thrust loads" width="720" loading="lazy" decoding="async">
+
+*Figure — Radial and thrust loads — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-32 (U.S. Government work, public domain).*
+
+
 A rolling-element bearing is built from four functional parts. The **inner and outer races** are hardened steel rings whose ground tracks — the raceways — the rolling elements run in; one race turns with the shaft, the other is held in the housing. Between them, the **rolling elements** — balls or rollers — carry the load across the moving interface by rolling instead of sliding, which is where the friction saving comes from. The **cage**, or separator, spaces the elements evenly around the raceway, stopping them rubbing against each other and bunching together. Some bearings add shields or seals, covered in the next lesson.
 
 Materials follow the duty. Races and rolling elements are made from **hardened bearing steels**, through-hardened or case-hardened to give a surface that resists the enormous contact stresses where a ball or roller meets its raceway — stresses high enough that ordinary structural steel would dent and flake in short order. Cages are made lighter: pressed steel, machined brass or engineered polymer, according to speed and temperature. Plain bearings, by contrast, deliberately use a **softer bearing material** — bronze, or a soft alloy lining on a steel backing — so that the cheap, replaceable bush wears in preference to the expensive shaft, and so that small particles of dirt embed in the lining instead of scoring the journal.
@@ -20,16 +25,17 @@ Two ideas complete the foundation. First, a rolling bearing's races must be **fi
 
 **Key terms:** *Radial load* — a load acting at right angles to the axis of a shaft or bearing. *Axial load* — a load acting along the axis of a shaft, also called a thrust load. *Race* — a hardened ring of a rolling bearing whose ground track, the raceway, the rolling elements run in. *Rolling element* — a ball or roller that carries load between the races by rolling instead of sliding. *Cage* — the separator that spaces the rolling elements evenly around the raceway.
 
-<img src="/figures/originals/radial-thrust-fig1-32-easa-m6-13-1.jpg" alt="Radial and thrust loads" width="720" loading="lazy" decoding="async">
-
-*Figure — Radial and thrust loads — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-32 (U.S. Government work, public domain).*
-
 
 ---
 
 ## Lesson 13.2 — Types of Bearings
 
 Bearings divide first into two great families, and the technician should be able to place any bearing he meets into one of them at sight. **Plain bearings** carry the load on sliding contact across a lubricated surface; **rolling bearings** carry it on balls or rollers. Each family has its territory.
+
+<img src="/figures/originals/bearings-fig1-33-easa-m6-13-2.jpg" alt="Bearings" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearings — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-33 (U.S. Government work, public domain).*
+
 
 The plain bearing in aircraft practice is usually a **bush** — a sleeve of bearing material pressed into a housing, in which a pin or shaft slides or oscillates — or a flat thrust washer taking end load. Its virtues are simplicity, compactness, quietness and a high load capacity for its size, especially under the slow, oscillating movement of a control hinge or a linkage joint, where a rolling bearing would barely turn and would dent its races at the contact points. Its price is friction: sliding always costs more friction than rolling, so plain bearings belong where motion is slow, intermittent or oscillating, and where the lubricant supply the design provides can maintain the film the surfaces need.
 
@@ -45,10 +51,6 @@ The rule that ties the lesson together: **the type is chosen by load, speed, spa
 
 **Key terms:** *Plain bearing* — a bearing, such as a bush, that carries load on sliding contact across a lubricated surface. *Ball bearing* — a rolling bearing using balls as its elements, suited to high speed and combined radial and moderate axial loads. *Tapered roller bearing* — a roller bearing with cone-shaped elements and raceways, carrying heavy radial and axial loads together. *Needle bearing* — a roller bearing using many thin rollers, giving high load capacity in very small radial space. *Sealed bearing* — a bearing closed by seals with its lubricant packed in at manufacture, normally replaced rather than serviced.
 
-<img src="/figures/originals/bearings-fig1-33-easa-m6-13-2.jpg" alt="Bearings" width="720" loading="lazy" decoding="async">
-
-*Figure — Bearings — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-33 (U.S. Government work, public domain).*
-
 
 ---
 
@@ -57,19 +59,6 @@ The rule that ties the lesson together: **the type is chosen by load, speed, spa
 Types become knowledge only when they are matched to service. This lesson walks the aircraft and notes which bearing does which job — and why that bearing, and not another, holds the position.
 
 **Wheels** are the textbook case. A wheel bearing must carry the aircraft's weight radially, the side loads of cornering and crosswind landings axially, survive shock loads at touchdown, and be removable for tyre changes. The answer, almost universally, is the **tapered roller bearing in opposed pairs**: heavy combined-load capacity, and an adjustment — set at installation exactly as the approved data directs — that controls the wheel's end play. Too loose and the wheel wobbles and the rollers skid and hammer the races; too tight and the bearing runs hot and destroys itself. Wheel bearings are also the bearings a technician handles most, which makes them the front line of Lesson 13.4's handling discipline.
-
-**Flight controls** use bearings everywhere motion must stay free and lost motion must stay small. **Rod-end bearings** — a ball swivelling in a housing, threaded onto a pushrod — connect control runs while allowing the small angular misalignments that real installations always have. Ball bearings support pulleys, bellcranks and torque tubes; plain bushes serve hinges and slow-moving joints; spherical bearings in control surface horns take combined load and misalignment together. A worn control bearing announces itself as free play — slop at the surface — which is why bearing condition in control runs is an airworthiness matter, not a comfort one: excessive free play invites flutter and degrades control feel.
-
-**Engines and accessories** run bearings at the highest speeds and temperatures on the aircraft. Crankshafts and propeller shafts of piston engines turn on plain bearings fed with pressurised oil, and on rolling bearings where the design places them; turbine engine main shafts are carried on ball and roller bearings in oil-fed compartments, where a bearing failure is an engine failure and the oil system carries the evidence — which is why chip detectors and oil filter inspection are, among other things, bearing inspections. Gearboxes and accessory drives mix the families by position: rollers where radial load is heavy, ball bearings where axial location matters, needle bearings where space is thin.
-
-**Rotors** close the tour. Helicopter rotor heads concentrate enormous combined loads in bearings that oscillate rather than rotate — pitch-change and flapping bearings that live under high load through small angles, the classic duty for large plain, spherical and specially designed rolling bearings, with lubrication and inspection to match. Even the tail rotor and the drive shaft supports repeat the same lesson at smaller scale.
-
-The pattern: **heavy combined load and adjustment — tapered rollers; high speed and location — ball bearings; heavy radial load — cylindrical rollers; thin space — needles; slow oscillation — plain and spherical bearings**. When a bearing in service fails early, run this pattern backwards and ask whether the bearing in the position is the type the duty demands.
-
-**On the ramp:** at any bearing you are about to disturb, ask two questions — what loads does this position carry, and is this the type built for them? If the answers do not match, the defect may be the selection, not the part.
-
-**Key terms:** *Rod-end bearing* — a bearing with a swivelling ball in a threaded housing, connecting control rods while allowing angular misalignment. *Angular-contact bearing* — a ball bearing whose races meet the balls at an angle, built to carry axial load and locate a shaft precisely. *Wheel bearing* — in aircraft practice, usually a tapered roller bearing fitted in opposed pairs and adjusted as the approved data directs. *Accessory drive* — the gearbox and shafts taking power from an engine to drive accessories such as generators, pumps and magnetos. *Spherical bearing* — a bearing whose inner member is a ball free to swivel in its housing, taking combined load with misalignment.
-
 
 <img src="/figures/originals/datum-aft-fig3-14-easa-m6-13-3.jpg" alt="The datum is aft of the main wheels, at the intersection of the wing trailing edge and the fuselage" width="720" loading="lazy" decoding="async">
 
@@ -89,9 +78,24 @@ The pattern: **heavy combined load and adjustment — tapered rollers; high spee
 <img src="/figures/originals/determining-cg-fig3-11-easa-m6-13-3.jpg" alt="Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear" width="720" loading="lazy" decoding="async">
 
 *Figure — Determining the CG with datum aft of the main wheels of an airplane with nosewheel landing gear — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-11 (U.S. Government work, public domain).*
+
+
+**Flight controls** use bearings everywhere motion must stay free and lost motion must stay small. **Rod-end bearings** — a ball swivelling in a housing, threaded onto a pushrod — connect control runs while allowing the small angular misalignments that real installations always have. Ball bearings support pulleys, bellcranks and torque tubes; plain bushes serve hinges and slow-moving joints; spherical bearings in control surface horns take combined load and misalignment together. A worn control bearing announces itself as free play — slop at the surface — which is why bearing condition in control runs is an airworthiness matter, not a comfort one: excessive free play invites flutter and degrades control feel.
+
 <img src="/figures/originals/attached-rod-fig2-80-easa-m6-13-3.jpg" alt="Attached rod end" width="720" loading="lazy" decoding="async">
 
 *Figure — Attached rod end — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-80 (U.S. Government work, public domain).*
+
+
+**Engines and accessories** run bearings at the highest speeds and temperatures on the aircraft. Crankshafts and propeller shafts of piston engines turn on plain bearings fed with pressurised oil, and on rolling bearings where the design places them; turbine engine main shafts are carried on ball and roller bearings in oil-fed compartments, where a bearing failure is an engine failure and the oil system carries the evidence — which is why chip detectors and oil filter inspection are, among other things, bearing inspections. Gearboxes and accessory drives mix the families by position: rollers where radial load is heavy, ball bearings where axial location matters, needle bearings where space is thin.
+
+**Rotors** close the tour. Helicopter rotor heads concentrate enormous combined loads in bearings that oscillate rather than rotate — pitch-change and flapping bearings that live under high load through small angles, the classic duty for large plain, spherical and specially designed rolling bearings, with lubrication and inspection to match. Even the tail rotor and the drive shaft supports repeat the same lesson at smaller scale.
+
+The pattern: **heavy combined load and adjustment — tapered rollers; high speed and location — ball bearings; heavy radial load — cylindrical rollers; thin space — needles; slow oscillation — plain and spherical bearings**. When a bearing in service fails early, run this pattern backwards and ask whether the bearing in the position is the type the duty demands.
+
+**On the ramp:** at any bearing you are about to disturb, ask two questions — what loads does this position carry, and is this the type built for them? If the answers do not match, the defect may be the selection, not the part.
+
+**Key terms:** *Rod-end bearing* — a bearing with a swivelling ball in a threaded housing, connecting control rods while allowing angular misalignment. *Angular-contact bearing* — a ball bearing whose races meet the balls at an angle, built to carry axial load and locate a shaft precisely. *Wheel bearing* — in aircraft practice, usually a tapered roller bearing fitted in opposed pairs and adjusted as the approved data directs. *Accessory drive* — the gearbox and shafts taking power from an engine to drive accessories such as generators, pumps and magnetos. *Spherical bearing* — a bearing whose inner member is a ball free to swivel in its housing, taking combined load with misalignment.
 
 
 ---

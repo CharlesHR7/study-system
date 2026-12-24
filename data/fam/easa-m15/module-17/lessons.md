@@ -20,15 +20,16 @@ Arrangement details matter to the maintainer: engines mount in pairs or singly a
 
 Between the power turbine and the rotor head stands a drive system of gearboxes and shafts, and the engine's part of it is this lesson. Turboshaft output speeds run in the tens of thousands of rpm; the **main gearbox** needs a few hundred. Reduction happens in stages — an engine or accessory-stage reduction, then the aircraft's main gearbox — through spur, helical and epicyclic gears. The **freewheel (sprag) coupling** in the drive lets the rotor turn without the engine: in autorotation the rotor drives on, the engine is disconnected automatically, and a restarted engine re-engages when its speed catches up — a coupling whose correct operation is a flight-safety item checked by procedure.
 
+<img src="/figures/originals/freewheeling-unit-fig4-12-easa-m15-17-2.jpg" alt="Freewheeling unit in normal drive position and freewheeling position…" width="720" loading="lazy" decoding="async">
+
+*Figure — Freewheeling unit in normal drive position and freewheeling position… — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-12 (U.S. Government work, public domain).*
+
+
 **Couplings and shafting** absorb the installation's movement: flexible couplings and carefully aligned shafts join engine to gearbox across structures that flex in flight, and their condition — fretting, misalignment wear, coupling bolt security — is scheduled inspection. Torque is measured in the drive (the torquemeter of 15.14) and limited by the gearbox's rating, which is often the real limit of the installation: the engine may be capable of more than the drive may take, and the control's torque limiting enforces the gearbox's number, not the engine's.
 
 **On the ramp:** drive-system findings — coupling fretting, shaft runout, freewheel behaviour — are reported with the same seriousness as engine findings. The drive is the engine's handshake with the aircraft; a failing grip fails both.
 
 **Key terms:** *Freewheel unit* — A one-way coupling that lets the rotor turn without driving the engine, as in autorotation. *Main gearbox* — The helicopter gearbox that reduces engine output speed to rotor speed and distributes drive to the rotors and accessories. *Flexible coupling* — A coupling that joins shafts while absorbing small misalignment and movement. *Autorotation* — The state in which the rotor is driven by the airflow, with the engines disconnected by the freewheel units. *Torque limit* — The maximum torque the drive system may transmit, enforced by the engine control.
-
-<img src="/figures/originals/freewheeling-unit-fig4-12-easa-m15-17-2.jpg" alt="Freewheeling unit in normal drive position and freewheeling position…" width="720" loading="lazy" decoding="async">
-
-*Figure — Freewheeling unit in normal drive position and freewheeling position… — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-12 (U.S. Government work, public domain).*
 
 
 ---

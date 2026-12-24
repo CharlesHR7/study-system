@@ -44,6 +44,11 @@ Protective shutdowns are **recorded, not just reset**: the control unit stores t
 
 APU maintenance mirrors main-engine practice at small scale: oil servicing and consumption records, chip and filter findings, borescope inspection of compressor and turbine through its ports, fuel nozzle and igniter servicing, and trend reading of its start times and EGT. Its specialities are its own: the **intake and exhaust doors** and their actuators, the compartment's fire seals and drains (a fuel leak in the tail cone is found by the drain or by the fire loop — aim for the drain), the cooling-air path that keeps the compartment alive, and the starter whose duty cycle is spent in daily starts.
 
+<img src="/figures/originals/chip-detector-fig6-44-easa-m15-18-4.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
+
+*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
+
+
 Because the APU is a gas turbine, every earlier sub-module applies in miniature — combustion faults, bearing debris, fuel control, indication. The engineer who has understood Module 15 owns the APU already; only its scale and its automation are new.
 
 **On the ramp:** treat the tail cone as an engine bay, because it is one: hot, fuelled, oiled and fire-watched. The APU's small size has never reduced a fire's size.
@@ -51,10 +56,6 @@ Because the APU is a gas turbine, every earlier sub-module applies in miniature 
 **Key terms:** *Borescope inspection* — The inspection of internal engine parts with a rigid or flexible optical probe through access ports. *Fire seal* — A seal that prevents fire spreading from a fire zone to adjacent structure for the required time. *Start time trend* — The monitoring of APU or engine start duration as an indicator of starter, fuel and control health. *Compartment cooling* — The airflow that keeps an APU or engine compartment within temperature limits in operation. *Chip detector* — A magnetic plug or sensor in the oil system that collects ferrous debris and signals bearing or gear wear.
 
 **Licence bridge:** sub-module **15.18 Auxiliary Power Units (APUs)** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-<img src="/figures/originals/chip-detector-fig6-44-easa-m15-18-4.jpg" alt="Chip detector" width="720" loading="lazy" decoding="async">
-
-*Figure — Chip detector — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-44 (U.S. Government work, public domain).*
 
 
 ---

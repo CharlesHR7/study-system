@@ -32,15 +32,16 @@ Its inspection is a safety ritual, because its failure modes are fire and carbon
 
 Most aircraft piston engines are **air-cooled**: the cylinders wear deep **cooling fins** multiplying their surface, and the cowling is a duct, not a cover. Air enters the front openings at pressure, is forced by **baffles** and flexible seals to pass *through* the fin passages — across the cylinders and the oil cooler — and exits at the low-pressure rear, its flow adjusted by **cowl flaps**. The system works on a pressure difference of a few inches of water; anything that lets air bypass the fins — a torn baffle seal, a missing baffle — steals cooling from the hottest parts while the cockpit gauge, reading one cylinder, may still look content.
 
+<img src="/figures/originals/small-aircraft-fig6-54-easa-m16-8-3.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
+
+*Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
+
+
 Cooling management is a flight discipline and a maintenance one: climb at speeds that keep air flowing, open cowl flaps for ground running and climb, close them in the descent to avoid shock-cooling, and keep fins clean and unbroken — a fin is not decoration, and a bent or oily fin field is lost cooling area. Cylinder head temperature limits are the system's report card, and Lesson 12.2 returns to reading them.
 
 **On the ramp:** baffle seals are cooling components, not trim: a curled seal at the back of the cowling can overheat the rear cylinders on every climb.
 
 **Key terms:** *Cooling fins* — The thin radial fins cast around cylinders and heads, multiplying surface area for air cooling. *Baffles* — The sheet-metal guides inside the cowling forcing cooling air through the cylinder fin passages. *Baffle seal* — The flexible strip sealing baffles against the cowling so air cannot bypass the cylinders. *Cowl flaps* — Adjustable doors at the cowling exit controlling cooling airflow, opened for climb and ground running, closed in cruise and descent. *Shock cooling* — Rapid cylinder cooling in a fast descent with low power, risking thermal stress and cracked heads.
-
-<img src="/figures/originals/small-aircraft-fig6-54-easa-m16-8-3.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
-
-*Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
 
 
 ---

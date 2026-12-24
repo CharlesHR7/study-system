@@ -16,13 +16,14 @@ Structure is built from these materials in two great forms. A **laminate** is a 
 
 Around the composites sit the other non-metallics of this sub-module: **plastics**, transparent and structural, used for windows, canopies, interior panels and mouldings; and **rubbers**, used for seals, hoses, tyres, mounts and vibration isolation, chosen for flexibility and sealing rather than strength. Identification in practice is by the approved data — part number, material specification and the repair manual's material identification for that component — supported by appearance: the woven pattern of a laminate visible at an edge or under damaged paint, the colour of aramid, the honeycomb revealed at a cut edge. **Never identify a structural material by guesswork**: the repair that follows depends on the fibre, the matrix and the lay-up being exactly what the data says they are.
 
-**On the ramp:** read a composite part the way its designer built it — which fibre, which matrix, which direction do the plies run, and is it solid laminate or sandwich? Answer those four from the data before you touch it.
-
-**Key terms:** *Composite material* — a material made by combining a reinforcing fibre with a matrix resin so the combination has properties neither has alone. *Matrix* — the resin, commonly epoxy, that binds the fibres, transfers load between them and protects them. *Anisotropy* — having properties that differ with direction; a laminate is strong along its fibres and much weaker across them. *Laminate* — a structure built from layers (plies) of fibre reinforcement laid at chosen angles and cured together. *Honeycomb core* — a lightweight cellular core bonded between two skins to form a stiff, light sandwich panel.
-
 <img src="/figures/originals/sine-wave-fig1-29-easa-m6-3-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
 
 *Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
+
+
+**On the ramp:** read a composite part the way its designer built it — which fibre, which matrix, which direction do the plies run, and is it solid laminate or sandwich? Answer those four from the data before you touch it.
+
+**Key terms:** *Composite material* — a material made by combining a reinforcing fibre with a matrix resin so the combination has properties neither has alone. *Matrix* — the resin, commonly epoxy, that binds the fibres, transfers load between them and protects them. *Anisotropy* — having properties that differ with direction; a laminate is strong along its fibres and much weaker across them. *Laminate* — a structure built from layers (plies) of fibre reinforcement laid at chosen angles and cured together. *Honeycomb core* — a lightweight cellular core bonded between two skins to form a stiff, light sandwich panel.
 
 
 ---
@@ -53,13 +54,14 @@ The characteristic defects are these. **Delamination** is the separation of plie
 
 Detection is layered, from the hand to the instrument. **Visual inspection** remains the first tool: look for paint cracking, surface distortion, discolouration, edge damage and fluid staining, using light at an angle to reveal dents the eye would otherwise pass. The **tap test** — tapping the surface with a coin or a purpose-made tap hammer and listening — exploits the fact that sound structure rings clear and solid while delaminated or disbonded structure answers dull and flat; it is simple, genuinely useful on thin laminates and sandwich panels, and limited: it finds damage near the surface, within the area actually tapped, and its verdict depends on the ear and experience of the person tapping. Beyond the tap test, the approved data directs **non-destructive inspection** — principally ultrasonic methods, which can map delamination and disbond through the thickness of a part, and radiography or thermography where specified. The principle to carry into the examination is one of escalation: **the inspection method must match the damage suspected and the structure involved, and it is chosen by the approved data, not by convenience**. A tap test does not clear a primary structure after a known heavy impact; it tells you where to look harder.
 
-**On the ramp:** on composite structure, treat every mark as a question, not an answer. Tap around it, compare with sound structure nearby, and if the event that caused it was energetic, escalate to the inspection the manual specifies — the surface is the worst witness of what happened inside.
-
-**Key terms:** *Delamination* — separation of the plies within a laminate, destroying the load-sharing the layers were cured to provide. *Disbond* — separation at a bonded interface, such as a skin detaching from its honeycomb core. *Barely visible impact damage (BVID)* — impact damage at the threshold of visual detectability that may conceal extensive internal failure. *Tap test* — tapping a composite surface with a coin or tap hammer and judging soundness by the sound: clear and solid, or dull and flat. *Moisture ingress* — entry of water into a composite structure, typically into honeycomb cells, causing weight gain and progressive degradation.
-
 <img src="/figures/originals/coin-tap-fig7-33-easa-m6-3-3.jpg" alt="Coin-tap test to check for debonds and delaminations" width="720" loading="lazy" decoding="async">
 
 *Figure — Coin-tap test to check for debonds and delaminations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (U.S. Government work, public domain).*
+
+
+**On the ramp:** on composite structure, treat every mark as a question, not an answer. Tap around it, compare with sound structure nearby, and if the event that caused it was energetic, escalate to the inspection the manual specifies — the surface is the worst witness of what happened inside.
+
+**Key terms:** *Delamination* — separation of the plies within a laminate, destroying the load-sharing the layers were cured to provide. *Disbond* — separation at a bonded interface, such as a skin detaching from its honeycomb core. *Barely visible impact damage (BVID)* — impact damage at the threshold of visual detectability that may conceal extensive internal failure. *Tap test* — tapping a composite surface with a coin or tap hammer and judging soundness by the sound: clear and solid, or dull and flat. *Moisture ingress* — entry of water into a composite structure, typically into honeycomb cells, causing weight gain and progressive degradation.
 
 
 ---
@@ -69,6 +71,11 @@ Detection is layered, from the hand to the instrument. **Visual inspection** rem
 A composite repair does not restore a part by filling a hole. It **rebuilds the original structure — fibre by fibre, ply by ply, bond by bond** — so that the repaired area carries load as the designer intended. That single idea governs everything in this lesson: the repair scheme comes from the structural repair manual for that aircraft and that component, it specifies materials, ply orientation, overlap dimensions and cure, and the technician's skill lies in executing it exactly, in a controlled environment, with materials in life.
 
 Repairs divide by size and seriousness. Minor damage within stated limits may be repaired by published standard schemes: remove the damaged material, prepare a stepped or tapered recess, and lay in replacement plies in the original orientations with the specified resin or adhesive. Larger damage follows the same logic at greater extent, and damage beyond the manual's limits goes to the manufacturer's repair design or an approved design organisation. **The first step of every repair is therefore an assessment against the allowable damage limits** — damage beyond limits must be repaired structurally or the part replaced; flying on with it is not among the options.
+
+<img src="/figures/originals/typical-scarf-fig3-7-easa-m6-3-4.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*
+
 
 Preparation and process decide whether the scheme on paper becomes strength in fact. Damaged material is removed completely — a repair laid over delamination inherits the delamination. The area is dried where moisture is present, because **curing resin over wet structure seals the water in and the bond to a damp surface is weak from birth**; drying cycles before repair are specified for exactly this reason. The work is done clean: dust, oil and hand contamination are enemies of every bond line in the repair, and the repair area is protected from them as a bonded joint is. Replacement materials must match the original — same fibre type, same fabric or tape form, same resin system — because a patch of the wrong material has the wrong stiffness and redistributes load into structure that was not designed for it. Ply orientation is copied from the original lay-up or the scheme, never approximated: in an anisotropic material, **a ply laid at the wrong angle is a ply largely absent**.
 
@@ -103,6 +110,4 @@ In service, composite structure is inspected to the maintenance programme: sched
 | Tap test | Judging composite soundness by the sound produced when the surface is tapped |
 | Scarf repair | Repair restoring a laminate by tapering out damaged plies and laying in replacements |
 
-<img src="/figures/originals/typical-scarf-fig3-7-easa-m6-3-4.jpg" alt="Typical scarf joint repair" width="720" loading="lazy" decoding="async">
 
-*Figure — Typical scarf joint repair — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 3-7 (U.S. Government work, public domain).*

@@ -10,13 +10,6 @@ Sub-module 11.13(a) is the gear described as a machine. **Construction** begins 
 
 **Wheels, brakes and tyres** form the ground-running set. Wheels are forged, split for tyre fitting, with **fusible plugs** that melt to deflate a tyre before an overheated wheel can burst it explosively, and thermal fuses' companion: the brake itself — multi-disc packs, steel or **carbon**, squeezed by hydraulic pistons, cooled by fans or by patience, and watched by brake temperature indication because a hot brake is a fire and a wheel-well fire risk after retraction. The **tyre** is a certified component with a speed and load rating, creep marks that betray its movement on the rim, and a pressure that is checked against the day's weight and temperature — under-inflation destroys tyres by flexing, and the debris of a failed tyre damages everything in the wheel well and the bay behind it. **Steering** — nosewheel steering by hydraulic actuator, commanded by tiller and pedals in different ranges — closes the description.
 
-Every item here has a number: strut extension, tyre pressure, brake wear pin, torque-link play. The gear is maintained by measurement more than by any other system in this module.
-
-**On the ramp:** strut pressure is read against the aircraft's weight and the chart, never by eye. A strut that 'looks right' at the wrong weight is a hard landing stored for later.
-
-**Key terms:** *Oleo-pneumatic strut* — A shock strut absorbing energy by oil metered through an orifice compressing a gas charge. *Torque links* — The hinged links keeping a strut's piston aligned with its barrel while allowing it to stroke. *Fusible plug* — A wheel plug that melts at a set temperature to deflate the tyre safely before it can burst. *Carbon brake* — A brake whose disc pack is carbon composite, light and heat-tolerant, with its own wear and oxidation care. *Creep mark* — The aligned marks on tyre and wheel showing whether the tyre has slipped around the rim.
-
-
 <img src="/figures/originals/nose-wheel-fig13-53-easa-m11-14-1.jpg" alt="Hydraulic system flow diagram of large aircraft nose wheel steering system" width="720" loading="lazy" decoding="async">
 
 *Figure — Hydraulic system flow diagram of large aircraft nose wheel steering system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-53 (U.S. Government work, public domain).*
@@ -30,9 +23,18 @@ Every item here has a number: strut extension, tyre pressure, brake wear pin, to
 <img src="/figures/originals/nose-wheel-fig13-7-easa-m11-14-1.jpg" alt="A nose wheel steering tiller located on the flight deck" width="720" loading="lazy" decoding="async">
 
 *Figure — A nose wheel steering tiller located on the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-7 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/large-aircraft-fig13-52-easa-m11-14-1.jpg" alt="Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units" width="720" loading="lazy" decoding="async">
 
 *Figure — Example of a large aircraft hydraulic nose wheel steering system with hydraulic and mechanical units — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-52 (U.S. Government work, public domain).*
+
+
+Every item here has a number: strut extension, tyre pressure, brake wear pin, torque-link play. The gear is maintained by measurement more than by any other system in this module.
+
+**On the ramp:** strut pressure is read against the aircraft's weight and the chart, never by eye. A strut that 'looks right' at the wrong weight is a hard landing stored for later.
+
+**Key terms:** *Oleo-pneumatic strut* — A shock strut absorbing energy by oil metered through an orifice compressing a gas charge. *Torque links* — The hinged links keeping a strut's piston aligned with its barrel while allowing it to stroke. *Fusible plug* — A wheel plug that melts at a set temperature to deflate the tyre safely before it can burst. *Carbon brake* — A brake whose disc pack is carbon composite, light and heat-tolerant, with its own wear and oxidation care. *Creep mark* — The aligned marks on tyre and wheel showing whether the tyre has slipped around the rim.
 
 
 ---

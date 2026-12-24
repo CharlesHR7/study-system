@@ -12,23 +12,9 @@ The historic fabrics are **cotton and linen (flax)**. Irish linen was the premiu
 
 The modern fabrics are **synthetic, principally polyester**, woven specifically for aircraft covering. Polyester changes the maintenance picture in kind, not just in degree: it does not rot, it is largely indifferent to mildew, it is stronger for its weight, and its life is governed by the durability of its coating system rather than by the decay of the fibre. It is applied by heat — the fabric is shrunk and tensioned with a calibrated iron or heat source at temperatures the system specifies — where natural fabrics were tensioned by the shrinking action of the dope applied to them. Covering systems built around polyester fabric, with their matched adhesives, tapes and coatings, are approved as systems: **the fabric, the cement, the tapes and the topcoats of one system are used together**, and mixing components between systems is not maintenance but experiment.
 
-The finish that clothes the fabric is traditionally **dope**: a lacquer — classically cellulose-based — brushed or sprayed into and over the fabric. Dope does three things: it fills and seals the weave, it tautens natural fabric as it dries and shrinks, and it provides the base for the protective and coloured coats that follow, including the coats carrying aluminium pigment that shield the fabric from ultraviolet light. Modern systems add their own coating families performing the same functions — sealing, protecting, finishing — by their own chemistry and procedure. Whichever the era, the principle is constant: **fabric alone is not a covering; fabric plus its finish system is**, and the finish's condition is as much a part of airworthiness as the cloth beneath it.
-
-The fabric itself is specified by grade and strength for its application: heavier grades for higher-performance aircraft and for surfaces under greater air loads, lighter grades for light and slow aircraft, with tapes, cords and threads of the covering system completing the material set — surface tapes over ribs and seams, reinforcing tapes where chafing threatens, and the stitching or fastening materials of the next lesson. Identification in practice is by the aircraft's records and the covering system's documentation: what fabric, what system, when applied — because the inspection criteria and repair methods of the next lessons depend on knowing which era of covering is on the aircraft.
-
-**On the ramp:** before judging any fabric covering, answer two questions from the records — natural or synthetic, and which covering system? The tests, the defects and the repairs all follow from those answers.
-
-**Key terms:** *Linen* — the historic premium aircraft fabric woven from flax, strong but subject to rot and ultraviolet degradation. *Cotton fabric* — natural aircraft covering fabric, widely used historically, with the same organic vulnerability to rot. *Polyester fabric* — the modern synthetic aircraft fabric: strong, rot-proof and heat-shrunk, used with an approved covering system. *Dope* — the traditional lacquer finish applied to fabric to seal the weave, tauten it and carry protective coats. *Covering system* — an approved combination of fabric, adhesives, tapes and coatings designed and used together.
-
-
 <img src="/figures/originals/fabric-overlap-fig3-20-easa-m6-5-1.jpg" alt="For appearance, fabric can be overlapped differently on high wing and low wing aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — For appearance, fabric can be overlapped differently on high wing and low wing aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-20 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/blanket-method-fig3-12-easa-m6-5-1.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
-
-*Figure — Laying out fabric during a blanket method re-covering job — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-12 (U.S. Government work, public domain).*
 
 
 <img src="/figures/originals/approved-fabrics-fig3-4-easa-m6-5-1.jpg" alt="Approved fabrics for covering aircraft" width="720" loading="lazy" decoding="async">
@@ -36,12 +22,28 @@ The fabric itself is specified by grade and strength for its application: heavie
 *Figure — Approved fabrics for covering aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-4 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/covering-systems-fig3-9-easa-m6-5-1.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
-
-*Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
 <img src="/figures/originals/inspection-ring-fig3-31-easa-m6-5-1.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
 
 *Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
+
+
+The finish that clothes the fabric is traditionally **dope**: a lacquer — classically cellulose-based — brushed or sprayed into and over the fabric. Dope does three things: it fills and seals the weave, it tautens natural fabric as it dries and shrinks, and it provides the base for the protective and coloured coats that follow, including the coats carrying aluminium pigment that shield the fabric from ultraviolet light. Modern systems add their own coating families performing the same functions — sealing, protecting, finishing — by their own chemistry and procedure. Whichever the era, the principle is constant: **fabric alone is not a covering; fabric plus its finish system is**, and the finish's condition is as much a part of airworthiness as the cloth beneath it.
+
+<img src="/figures/originals/blanket-method-fig3-12-easa-m6-5-1.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
+
+*Figure — Laying out fabric during a blanket method re-covering job — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/covering-systems-fig3-9-easa-m6-5-1.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
+
+*Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
+
+
+The fabric itself is specified by grade and strength for its application: heavier grades for higher-performance aircraft and for surfaces under greater air loads, lighter grades for light and slow aircraft, with tapes, cords and threads of the covering system completing the material set — surface tapes over ribs and seams, reinforcing tapes where chafing threatens, and the stitching or fastening materials of the next lesson. Identification in practice is by the aircraft's records and the covering system's documentation: what fabric, what system, when applied — because the inspection criteria and repair methods of the next lessons depend on knowing which era of covering is on the aircraft.
+
+**On the ramp:** before judging any fabric covering, answer two questions from the records — natural or synthetic, and which covering system? The tests, the defects and the repairs all follow from those answers.
+
+**Key terms:** *Linen* — the historic premium aircraft fabric woven from flax, strong but subject to rot and ultraviolet degradation. *Cotton fabric* — natural aircraft covering fabric, widely used historically, with the same organic vulnerability to rot. *Polyester fabric* — the modern synthetic aircraft fabric: strong, rot-proof and heat-shrunk, used with an approved covering system. *Dope* — the traditional lacquer finish applied to fabric to seal the weave, tauten it and carry protective coats. *Covering system* — an approved combination of fabric, adhesives, tapes and coatings designed and used together.
 
 
 ---
@@ -52,14 +54,14 @@ Covering an aircraft is a sequence in which each stage prepares the next, and th
 
 It begins before the fabric: **the structure is inspected, repaired and prepared first**, because covering seals the structure away from view. Corrosion is treated, wood is verified sound, sharp edges that would chafe the fabric are faired and protected, and anti-chafe tape is applied where fabric will rest on structure. The fabric is then cut and fitted by one of two broad methods — as sewn envelopes that slip over the component, or as separate panels cemented or sewn along the structure's seams — following the covering system's instructions for seam type, seam position and overlap, because a seam is a joint and its strength and placement are specified like any other joint.
 
+<img src="/figures/originals/anti-chafe-fig3-18-easa-m6-5-2.jpg" alt="Anti-chafe tape is applied to all features that might cut or wear through the fabric" width="720" loading="lazy" decoding="async">
+
+*Figure — Anti-chafe tape is applied to all features that might cut or wear through the fabric — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-18 (U.S. Government work, public domain).*
+
+
 Attachment is where the covering becomes part of the aircraft. Along the ribs, the fabric is secured so that air loads pulling the fabric away from the rib are carried into the structure: traditionally by **rib stitching** — a cord passed through the wing and around the rib in a series of knots at specified spacing, tying fabric to rib — and in modern practice also by screws, clips or cementing where the approved system and the aircraft's speed and structure permit. Over every rib and seam go **surface tapes** — strips of fabric, their edges pinked so they lie flat and resist lifting — doped or cemented down to protect the stitching and fair the surface. Reinforcing patches protect the places the world will touch: around inspection openings, at drain grommets, at handles and steps and fittings.
 
 Tensioning and finishing transform the fitted cloth into the taut skin. Polyester is shrunk progressively with controlled heat — evenly, in stages, at the temperatures the system specifies, because overheating weakens the fabric and uneven shrinking wrinkles it — until the surface is uniformly taut without distorting the structure beneath. Natural fabric is tautened by the dope itself. Then the coating system is built up: the first coats worked into the weave to lock the fabric and tapes, successive coats filling and sealing, the ultraviolet-protective coats, and the finish coats giving colour and the final surface — each coat applied as the system directs, with the total kept as light as the protection allows, because **a covering is weight the aircraft carries on every flight, and excess dope is excess weight that also cracks sooner**. Drain grommets are opened, inspection rings fitted, and the finished covering is inspected overall: tautness, adhesion, tape edges, coating continuity. The covering is complete when it is a single, sealed, tensioned skin — and it will be judged, for the rest of its life, against the standard of this day.
-
-**On the ramp:** covering hides the structure, so the last inspection before the fabric goes on is the most important one the structure will get for years. Cover nothing you have not examined.
-
-**Key terms:** *Rib stitching* — securing fabric to each rib with a lacing cord passed through the surface and around the rib at specified spacing. *Surface tape* — a strip of fabric, usually with pinked edges, applied over ribs, seams and stitching to protect and fair them. *Pinked edge* — a serrated, zig-zag cut edge on tape that lies flat and resists lifting. *Shrinking* — tensioning polyester fabric by controlled application of heat at the temperature the system specifies. *Anti-chafe tape* — tape applied to structure under the fabric to prevent the fabric wearing against edges and fittings.
-
 
 <img src="/figures/originals/shrinking-fig4-152-easa-m6-5-2.jpg" alt="Shrinking" width="720" loading="lazy" decoding="async">
 
@@ -69,9 +71,11 @@ Tensioning and finishing transform the fitted cloth into the taut skin. Polyeste
 <img src="/figures/originals/shrinking-stretching-fig4-66-easa-m6-5-2.jpg" alt="Shrinking and stretching tools" width="720" loading="lazy" decoding="async">
 
 *Figure — Shrinking and stretching tools — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-66 (U.S. Government work, public domain).*
-<img src="/figures/originals/anti-chafe-fig3-18-easa-m6-5-2.jpg" alt="Anti-chafe tape is applied to all features that might cut or wear through the fabric" width="720" loading="lazy" decoding="async">
 
-*Figure — Anti-chafe tape is applied to all features that might cut or wear through the fabric — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-18 (U.S. Government work, public domain).*
+
+**On the ramp:** covering hides the structure, so the last inspection before the fabric goes on is the most important one the structure will get for years. Cover nothing you have not examined.
+
+**Key terms:** *Rib stitching* — securing fabric to each rib with a lacing cord passed through the surface and around the rib at specified spacing. *Surface tape* — a strip of fabric, usually with pinked edges, applied over ribs, seams and stitching to protect and fair them. *Pinked edge* — a serrated, zig-zag cut edge on tape that lies flat and resists lifting. *Shrinking* — tensioning polyester fabric by controlled application of heat at the temperature the system specifies. *Anti-chafe tape* — tape applied to structure under the fabric to prevent the fabric wearing against edges and fittings.
 
 
 ---
@@ -84,15 +88,16 @@ Surface examination comes first and finds most of what matters. Look over the wh
 
 The decisive question — how much strength remains in the fabric itself — is answered by **fabric strength testing**. The traditional field instrument is a punch-type tester, pressed against the fabric over a structure-free area: it measures the force needed to push a small plunger toward the fabric, and gives an indication of condition against the criteria the approved data sets. It is an indication, not a proof: the punch tester can mislead on modern coated synthetics and on heavily doped surfaces, and where its verdict is doubtful or the covering is critical, the definitive test is laboratory testing of a cut sample to the fabric's specification. The governing principle is the one the examination expects: **fabric that tests below the minimum strength in the approved data is not airworthy, whatever its appearance** — and a handsome finish over weak cloth is the classic trap, because fresh dope can make dying fabric look new for exactly as long as it takes to sell the aeroplane.
 
+<img src="/figures/originals/strength-testers-fig3-11-easa-m6-5-3.jpg" alt="Seyboth and Maule fabric strength testers" width="720" loading="lazy" decoding="async">
+
+*Figure — Seyboth and Maule fabric strength testers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-11 (U.S. Government work, public domain).*
+
+
 The defects behind the findings form a short list. **Ultraviolet degradation** is the master defect: sunlight breaks down both natural fibre and the dope protecting it, fastest on the upper surfaces that face the sky, which is why the aluminium-pigmented protective coats exist and why their condition is inspected as a strength item, not a cosmetic one. **Rot and mildew** attack natural fabrics from within, in damp and unventilated service. **Dope deterioration** — embrittlement, cracking and loss of adhesion — exposes the fabric and loosens its tension. **Mechanical damage** — tears, stone cuts, hangar rash, chafe — is local but can propagate in a tensioned skin. And beneath all of them, the covering may be hiding the structure's own defects, which the inspection must reach through access panels and by feel wherever the covering's findings raise a suspicion.
 
 **On the ramp:** inspect fabric in two passes — eyes over the finish, then a strength verdict on the cloth. A covering is retired by its test result, not by its looks; never let new paint argue with a weak punch test.
 
 **Key terms:** *Fabric tester* — a punch-type instrument giving an indication of fabric strength by the force needed to press a plunger against the fabric. *Ultraviolet degradation* — breakdown of fabric and its finish by sunlight, the principal ageing mechanism of coverings. *Ringworm* — a pattern of curved cracks in a brittle dope finish, named for its appearance. *Crazing* — a network of fine cracks in a coating or finish. *Loss of tension* — slackening of the fabric from its taut state, indicating deterioration of fabric or finish.
-
-<img src="/figures/originals/strength-testers-fig3-11-easa-m6-5-3.jpg" alt="Seyboth and Maule fabric strength testers" width="720" loading="lazy" decoding="async">
-
-*Figure — Seyboth and Maule fabric strength testers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-11 (U.S. Government work, public domain).*
 
 
 ---
@@ -101,9 +106,19 @@ The defects behind the findings form a short list. **Ultraviolet degradation** i
 
 Fabric repairs succeed or fail on one distinction: **is the repair restoring the finish, or restoring the covering?** The two have different methods, different limits, and confusing them — patching structure with paint, or recovering an aircraft for a blemish — is the error this lesson exists to prevent.
 
+<img src="/figures/originals/fabric-overlap-fig3-20-easa-m6-5-4.jpg" alt="For appearance, fabric can be overlapped differently on high wing and low wing aircraft" width="720" loading="lazy" decoding="async">
+
+*Figure — For appearance, fabric can be overlapped differently on high wing and low wing aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-20 (U.S. Government work, public domain).*
+
+
 Damage confined to the finish — cracked, peeling or locally failed dope or coating over sound, strong fabric — is repaired as a finish repair: the failed coating is removed back to sound, adherent material, the area is prepared and **rejuvenated** where the system provides a rejuvenator to soften and restore the old finish's flexibility, and new coats are built up to match the surrounding system. The limits are honesty about what lies beneath: a finish repair is only valid over fabric that tests sound, and the repair begins with that test.
 
 Damage to the fabric itself — tears, punctures, chafed-through areas, locally deteriorated cloth — is repaired with a **patch**: the damaged material is cut away to a clean, regular shape reaching sound fabric, and a patch of the same fabric and system is applied over it, sized and shaped as the approved data directs — larger for larger damage, with edges pinked or finished so they lie flat and do not lift — and cemented or sewn by the method the system specifies for that size and location of repair. The patch is then built into the covering: tapes over its edges where required, and the coating system applied over the whole repair to seal, protect and finish it, so the repaired area rejoins the covering's single skin. Where the damage crosses a rib or a seam, the repair must restore the attachment as well as the cloth — stitching or fastening renewed to the original standard — because the patch will be loaded by the same air forces that tore the original fabric.
+
+<img src="/figures/originals/drain-grommets-fig3-32-easa-m6-5-4.jpg" alt="Drain grommets cemented into place on the bottom side of a control surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Drain grommets cemented into place on the bottom side of a control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-32 (U.S. Government work, public domain).*
+
 
 Beyond patching lie the limits. Damage or deterioration that is extensive, that affects large areas of a surface, that involves seams and structure beyond stated sizes, or fabric that generally tests below minimum strength, is not repaired piecemeal: the component — or the aircraft — is **recovered**, stripped and covered anew, with the structure inspected in the open before the new fabric closes it again. Recovering is also the opportunity the maintenance programme intends: the one time in a fabric aircraft's life when every rib, spar and fitting stands visible. The repair records close the work as always: the damage, the test results, the materials and system used, and the finish applied — the history the next inspector will read before judging the covering again.
 
@@ -134,10 +149,4 @@ Beyond patching lie the limits. Damage or deterioration that is extensive, that 
 | Rejuvenator | A preparation softening an aged dope finish and restoring its flexibility |
 | Recovering | Stripping a component or aircraft and applying a complete new covering |
 
-<img src="/figures/originals/fabric-overlap-fig3-20-easa-m6-5-4.jpg" alt="For appearance, fabric can be overlapped differently on high wing and low wing aircraft" width="720" loading="lazy" decoding="async">
 
-*Figure — For appearance, fabric can be overlapped differently on high wing and low wing aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-20 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/drain-grommets-fig3-32-easa-m6-5-4.jpg" alt="Drain grommets cemented into place on the bottom side of a control surface" width="720" loading="lazy" decoding="async">
-
-*Figure — Drain grommets cemented into place on the bottom side of a control surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-32 (U.S. Government work, public domain).*

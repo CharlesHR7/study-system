@@ -8,15 +8,16 @@
 
 An autopilot is a **closed control loop** flown by machine: sensors measure the aircraft's state, a computer compares it with what was commanded, and **servomotors** move the controls until the error is nulled — then keep nulling it against every gust. The syllabus's architecture separates the **inner loop** (fast, holding attitude against disturbances, through the servos) from the **outer loop** (slow, steering the flight path — heading, altitude, navigation — by commanding the inner). **Command signal processing** turns the pilot's selections and the navigation data into those commands, limited and monitored so the machine's authority is always less than the pilot's ability to overpower or disconnect it.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m13-3-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 The channels are named by the axis they serve — **roll, pitch and yaw** — and the modes by what they hold: heading, altitude, vertical speed, airspeed/Mach, and the navigation modes that couple the autopilot to the flight management system's path. Engagement is interlocked (power, validity, hydraulic and sensor health), disengagement is instant and annunciated — the quick-release on the control wheel, the instinctive disconnect, exists because the first rule of autoflight is that the human can always take the aircraft back. **Autopilot BITE and monitoring** watch the watchers: comparators between duplicate channels vote a failed lane out before it can command a hardover.
 
 **On the ramp:** an autopilot defect is never 'just a box'. Trace the loop — sensor, computer, servo, surface — and test the disconnects first: a system that cannot be trusted to let go must not be allowed to hold on.
 
 **Key terms:** *Closed loop* — A control system that measures its own output and corrects itself toward the commanded state. *Inner loop* — The fast attitude-holding loop of the autopilot, acting through the control servos. *Outer loop* — The slower guidance loop that commands the inner loop to follow a flight path (heading, altitude, navigation). *Servomotor* — The actuator — electric or hydraulic — by which the autopilot moves a flight control. *Comparator monitoring* — The continuous comparison of duplicate autopilot channels that disconnects or isolates a channel that disagrees.
-
-<img src="/figures/originals/analog-autopilot-fig10-111-easa-m13-3-1.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
-
-*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
 
 
 ---

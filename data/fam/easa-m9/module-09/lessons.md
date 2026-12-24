@@ -68,6 +68,11 @@ None of this is only management's business. Culture is built at crew level, in h
 
 Everything in the previous lessons — risk management, reporting, culture — has to be organised, or it depends on the enthusiasm of individuals and dies when they change jobs. The **organisational human factors programme** is the structure that keeps it alive. It is the organisation's deliberate system for managing the human side of maintenance: training people, gathering what they report, investigating errors without blame-hunting, and keeping safety visible in daily work. A programme is not a binder. It is a set of recurring activities with owners, schedules and outputs, reviewed like any other part of the management system.
 
+<img src="/figures/originals/list-of-fig14-5-easa-m9-9-4.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
+
+*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*
+
+
 The first element is **training: initial and recurrent**. Initial human factors training gives new staff the shared language of this module — error types, limitations, communication, the Dirty Dozen — before habit teaches them a private version. But people forget, drift and absorb local norms, so training must be **recurrent**: refreshed at intervals, fed with the organisation's own recent events rather than generic examples, and treated as calibration rather than ceremony. The recurrent session where a crew works through a real occurrence from their own hangar teaches more than any imported case study, because nobody in the room can say it could not happen here.
 
 The second element is **reporting and feedback**, already met in Lesson 9.2, now seen as programme machinery: the internal reporting system, the analysis of what arrives, the feedback to reporters, and the tracking of actions to completion. The third element is **error investigation** — the structured examination of maintenance errors to find their contributing causes. One established method is **MEDA, the Maintenance Error Decision Aid**: a structured investigation approach that interviews those involved and classifies the factors that contributed to the error — information, equipment, job design, communication, individual and organisational factors among them — so that corrective action attacks causes rather than symptoms. An investigation done in the MEDA spirit assumes the error made sense to the person at the time and asks why, which is the only question that produces fixable answers.
@@ -104,6 +109,4 @@ After people are safe, two duties remain. The first is to **preserve evidence**:
 | MEDA | Maintenance Error Decision Aid — a structured method for investigating maintenance errors and their contributing factors |
 | Safety promotion | Communication activities keeping safety lessons and priorities visible in daily work |
 
-<img src="/figures/originals/list-of-fig14-5-easa-m9-9-4.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
 
-*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*

@@ -24,15 +24,16 @@ Position is only half of a loop's knowledge; many loops also need **speed**. The
 
 The **servo motor** is built for the loop's peculiar life: not continuous running but constant starting, stopping and reversing, often stalled against a load while holding. AC servo motors are typically **two-phase induction** machines — one phase fed constantly, the control phase fed by the amplifier with the error signal, its phase deciding direction; torque is roughly proportional to control voltage, and the rotor is made light and often drag-cup, for minimal inertia. DC servo motors use permanent magnets and low-inertia armatures to the same end. Both are judged by response, not by horsepower: a servo motor's specification is a promise about obedience.
 
+<img src="/figures/originals/autopilot-servo-fig10-109-easa-m4-9-2.jpg" alt="A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right)" width="720" loading="lazy" decoding="async">
+
+*Figure — A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-109 (U.S. Government work, public domain).*
+
+
 Construction details carry the maintenance story: tachogenerators whose brushes (DC type) wear and whose output ripples with age, servo motors whose bearings carry the loop's every tremor, gearboxes whose backlash the loop cannot see. A servo that has grown sluggish or oscillatory in service is often mechanically old before it is electrically faulty — the loop reports the sum of its parts.
 
 **On the ramp:** rate feedback is why a healthy servo decelerates into its target instead of crashing through it. A servo that suddenly overshoots after years of manners may have lost nothing but its tachogenerator's honest report.
 
 **Key terms:** *Tachogenerator* — A small generator coupled to a shaft, producing a voltage proportional to rotational speed, used for rate feedback. *Rate feedback* — Feedback of the output's speed, used to damp a servo's approach and prevent overshoot and hunting. *Servo motor* — A motor designed for servo duty — rapid starting, stopping and reversing with fast response and low inertia. *Two-phase induction motor* — An AC servo motor with a reference phase and a control phase; the control phase's magnitude and phase set torque and direction.
-
-<img src="/figures/originals/autopilot-servo-fig10-109-easa-m4-9-2.jpg" alt="A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right)" width="720" loading="lazy" decoding="async">
-
-*Figure — A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-109 (U.S. Government work, public domain).*
 
 
 ---
@@ -55,6 +56,11 @@ Fault-finding the assembled loop is systematic, and the loop rewards system: bre
 
 The **autopilot** is the servo's public face: flight director or pilot demand, attitude and position transducers, servo amplifiers, and actuators on the control runs — each axis a loop, pitch, roll and yaw, holding attitudes and capturing modes with the manners rate feedback gives. The **air-conditioning** system is the same architecture in a quieter key: a selected temperature is the demand, a duct sensor the transducer, a servo-driven valve or actuator the muscle, mixing hot and cold air until the sensed temperature nulls the error. **Flight controls** in their powered and fly-by-wire forms close the pattern: surface position demanded electrically, RVDTs reporting, actuators driving, loops nested inside loops — the inner loop holding actuator position, the outer holding the aircraft's path.
 
+<img src="/figures/originals/autopilot-servo-fig10-109-easa-m4-9-4.jpg" alt="A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right)" width="720" loading="lazy" decoding="async">
+
+*Figure — A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-109 (U.S. Government work, public domain).*
+
+
 The use-lesson the syllabus intends is recognition across costumes. Valve, surface or trim motor — the questions never change: what is demanded, what is measured, where compared, what drives, what follows up, what damps. A technician who can ask them of an unfamiliar system owns that system already; the manual then merely supplies values.
 
 And so Module 4 closes where it began: inside the boxes. Diodes rectified and protected, transistors amplified and switched, integrated circuits decided and compared, boards carried it all, and servomechanisms turned the results into movement the aircraft could feel. The examination ahead samples exactly this arc — twenty questions for B1 and B3, forty for B2 — and the bank on this site rehearses it under the clock. The course's work is done; the loop, as always, now waits for your demand.
@@ -64,10 +70,6 @@ And so Module 4 closes where it began: inside the boxes. Diodes rectified and pr
 **On the ramp:** carry the five questions to every new system you meet in service — demand, measurement, comparison, drive, follow-up. They are the whole of servo literacy, and they work on systems that have not been invented yet.
 
 **Key terms:** *Autopilot servo* — The closed-loop actuator chain that moves flight controls to hold the attitudes and modes the autopilot demands. *Inner loop* — The actuator-position loop nested inside a larger (outer) control loop, e.g. surface position inside a flight-path loop. *Outer loop* — The loop that commands a variable (flight path, temperature) by setting the demand of an inner loop. *Fly-by-wire* — A control system in which surface demands are transmitted electrically and executed by servo actuators with position feedback.
-
-<img src="/figures/originals/autopilot-servo-fig10-109-easa-m4-9-4.jpg" alt="A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right)" width="720" loading="lazy" decoding="async">
-
-*Figure — A reversible motor with capstan and bridle cable (left), and a single-direction constant motor with clutches that drive the output shafts and control cable in opposite directions (right) — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-109 (U.S. Government work, public domain).*
 
 
 ---

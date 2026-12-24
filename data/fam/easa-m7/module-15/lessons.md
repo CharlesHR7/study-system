@@ -8,7 +8,17 @@
 
 A bonded joint is a structure made by chemistry, and **bonding practice is the set of controls that makes the chemistry happen as designed**. In composite and non-metallic work, bonding joins plies into a laminate, attaches fittings and core, and makes repairs — and in every case the strength of the result is created at the bench, by surface preparation, correct materials, correct mixing and application, and correct curing. There is no ingot to trust. The process is the material.
 
+<img src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-15-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
 It begins with **surface preparation**, the step on which bonded strength principally depends. A surface to be bonded must be clean, dry and prepared as the approved data specifies — typically by abrasion to a defined finish, followed by cleaning that removes every trace of the abrasion debris, grease, release agents and moisture, and then protected from recontamination until the adhesive is applied. The enemies are invisible: a fingerprint's oil, silicone from a spray used across the hangar, dust settled during a delay, moisture absorbed from humid air. Hence the working rules the data builds in: prepare as close to bonding as the procedure allows, touch prepared surfaces only with clean gloves or not at all, and **if a prepared surface is contaminated or the permitted time before bonding expires, prepare it again** — a doubtful surface bonded anyway makes a joint whose weakness is built in and invisible.
+
+<img src="/figures/originals/bolt-nut-fig9-146-easa-m7-15-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
+
+*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+
 
 The adhesive itself is controlled as strictly. Resins, adhesives and pre-impregnated materials are used **within their shelf life and their out-life** — the permitted time out of cold storage — mixed in the proportions the data states, by weight or volume as specified, for the stated time, and applied within their **pot life**, the working time after mixing before the material begins to cure beyond use. Ratios are not approximated: an off-ratio mix may cure to a part that looks hard and never reaches its strength, and no inspection after the fact can measure the error out of it. Batch numbers and times are recorded as the organisation's procedures require, because traceability is the only retrospective control a bonded joint has.
 
@@ -19,14 +29,6 @@ Lesson 15.4 returns to the care and storage that surround this work. The lesson 
 **On the ramp:** treat a prepared bonding surface like a sterile field — gloves on, no touching, no delays beyond the data's limit, and re-prepare without argument if it is contaminated. The joint will be exactly as good as the surface you buried inside it.
 
 **Key terms:** *Bonding* — joining materials with an adhesive so that the cured joint carries structural load. *Surface preparation* — the specified cleaning and abrasion of a surface before bonding, on which bonded strength principally depends. *Pot life* — the working time of a mixed adhesive or resin before curing makes it unusable. *Shelf life* — the permitted storage period of a material, after which it must not be used. *Curing* — the controlled hardening of a resin or adhesive under the specified conditions of temperature, pressure and time.
-
-
-<img src="/figures/originals/bolt-nut-fig9-146-easa-m7-15-1.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
-
-*Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
-<img src="/figures/originals/bonding-jumpers-fig9-145-easa-m7-15-1.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
-
-*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
 
 
 ---
@@ -57,6 +59,11 @@ The first method is still the eye, properly used. **Visual inspection** under go
 
 The oldest of those methods is the **tap test**: the surface is tapped systematically with a coin, a tap hammer or the instrument the data specifies, and the inspector listens. Sound, well-bonded laminate answers with a sharp, clear ring; material over a delamination or disbond answers dull and flat. The tap test is simple, genuinely useful for near-surface separations — and honestly limited: it depends on the inspector's ear and experience, it reaches only so deep, and its findings are mapped and dispositioned as indications, not verdicts. It screens; where the data requires more, more is done.
 
+<img src="/figures/originals/coin-tap-fig7-33-easa-m7-15-3.jpg" alt="Coin-tap test to check for debonds and delaminations" width="720" loading="lazy" decoding="async">
+
+*Figure — Coin-tap test to check for debonds and delaminations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (U.S. Government work, public domain).*
+
+
 The deeper methods are the non-destructive testing family, used on composites by qualified personnel as the data requires. **Ultrasonic inspection** sends sound through the laminate and reads its reflections, revealing delaminations and voids at depth and allowing their extent to be mapped — the principal method for sizing internal damage. **Thermography** images the part's surface temperature pattern to reveal near-surface separations; radiography and other methods have their defined places for particular constructions and cores. The B1/B3 technician's duty at this level is not to perform every method but to know what each is for, to recognise when visual and tap findings exceed their competence, and to **ensure the required NDT is called for and its results dispositioned before the part returns to service** — never to clear internal damage on the strength of a good-looking surface.
 
 Disposition follows the structural repair manual and the approved repair schemes: damage is classified within allowable limits, repairable by a published scheme, or beyond repair, and the classification uses the **measured extent of the damage — including its hidden extent as the inspection established it** — against the manual's limits. A repair scheme is then followed as written, with the bonding and environmental discipline of the previous lessons, and the repair is inspected and recorded like the original structure it restores.
@@ -64,10 +71,6 @@ Disposition follows the structural repair manual and the approved repair schemes
 **On the ramp:** in composites, a small surface mark is a question, not an answer. Establish the damage's real extent by the methods the data prescribes before you disposition anything — the surface is the least informative part of a laminate.
 
 **Key terms:** *Delamination* — separation between the plies of a laminate, often hidden beneath an unmarked surface. *Disbond* — separation between bonded elements, such as skin and core or a bonded fitting and its parent structure. *Tap test* — tapping a surface systematically and judging internal separation by the change from a clear ring to a dull response. *Ultrasonic inspection* — an NDT method sending sound through a part and reading reflections to find and size internal separations and voids. *Allowable damage* — damage within the limits the approved data permits to remain in service, as classified by the inspection's measured findings.
-
-<img src="/figures/originals/coin-tap-fig7-33-easa-m7-15-3.jpg" alt="Coin-tap test to check for debonds and delaminations" width="720" loading="lazy" decoding="async">
-
-*Figure — Coin-tap test to check for debonds and delaminations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (U.S. Government work, public domain).*
 
 
 ---

@@ -38,15 +38,16 @@ A data sheet speaks in **parameters**, and part (b) names the set: **peak invers
 
 The classic circuits follow. A **clipping circuit** uses a diode to cut a waveform at a chosen level — everything above the diode's conduction point is passed to a load or shorted away, protecting a sensitive input. A **clamping circuit** uses a diode with a capacitor to shift a waveform's whole level, pinning its peak to a reference — the DC restorer of older instruments. **Rectifiers** are the heavy industry: **half-wave** (one diode, one half-cycle used), **full-wave** (two diodes with a centre-tapped transformer, or four in a **bridge**, both halves used), and **voltage multipliers** — doubler and tripler ladders of diodes and capacitors that build high DC from modest AC, as ignition and older CRT circuits did.
 
+<img src="/figures/originals/full-wave-fig12-216-easa-m4-2-3.jpg" alt="Full-wave bridge rectifier" width="720" loading="lazy" decoding="async">
+
+*Figure — Full-wave bridge rectifier — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-216 (U.S. Government work, public domain).*
+
+
 Read each circuit by following one half-cycle at a time and asking of every diode: forward or reverse, right now? The waveform at the output is simply the sum of those answers. That discipline — bias first, waveform second — is the entire method of diode circuit analysis, and the examination's circuits all yield to it.
 
 **On the ramp:** in the hangar these circuits appear as power supplies, surge clippers at box inputs and clamp networks in instruments. The names differ by manual; the bias question never does.
 
 **Key terms:** *Peak inverse voltage (PIV)* — The maximum reverse voltage a diode is rated to withstand without breakdown. *Clipping circuit* — A diode circuit that removes the part of a waveform above or below a chosen level. *Clamping circuit* — A diode-and-capacitor circuit that shifts a waveform so its peak is held at a chosen (usually zero) level. *Bridge rectifier* — A four-diode arrangement that rectifies both half-cycles of an AC input without a centre-tapped transformer.
-
-<img src="/figures/originals/full-wave-fig12-216-easa-m4-2-3.jpg" alt="Full-wave bridge rectifier" width="720" loading="lazy" decoding="async">
-
-*Figure — Full-wave bridge rectifier — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-216 (U.S. Government work, public domain).*
 
 
 ---
@@ -54,6 +55,11 @@ Read each circuit by following one half-cycle at a time and asking of every diod
 ## Lesson 2.4 — Special Diodes in Detail: Zener, Tunnel, Varactor, Schottky and the Controlled Rectifiers
 
 The **Zener diode** is built to live at breakdown: heavily doped, with a sharp, stable reverse breakdown at its marked Zener voltage, it is run deliberately in reverse breakdown with current limited by a series resistor, holding its voltage nearly constant — the reference and regulator of simple power supplies. The **tunnel diode** is doped harder still, until its forward curve grows a region of **negative resistance** — current falling as voltage rises — once prized in oscillators and fast switches. The **varactor (varicap)** is a junction used as a voltage-controlled capacitor: reverse bias widens the depletion region and lowers capacitance, so a voltage tunes a circuit, as in electronic tuning and frequency control.
+
+<img src="/figures/originals/zener-diode-fig9-72-easa-m4-2-4.jpg" alt="Zener diode" width="720" loading="lazy" decoding="async">
+
+*Figure — Zener diode — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-72 (U.S. Government work, public domain).*
+
 
 The **hot-carrier (Schottky) diode** replaces one side of the junction with metal: no minority-carrier storage, so it switches extremely fast and drops only about 0.3 V forward — the rectifier of high-frequency and low-voltage power circuits. The **current-carrier diode** family and the **light-activated SCR (LASCR)** complete the official list: the LASCR is a thyristor whose gate is a window — light, not a wire, triggers it — isolating control from power in high-voltage switching. And the two devices part (b) previews for the next modules: the **bipolar transistor** and the **field-effect transistor** both grow from this same junction physics, which is why they are named here.
 
@@ -64,10 +70,6 @@ One line unites the family: every special diode is the plain junction with one p
 **On the ramp:** a Zener found hot in service is usually doing its job — breakdown with limited current is its working state. Check the limiting resistor and the load before condemning the diode that is holding its voltage exactly as designed.
 
 **Key terms:** *Zener diode* — A diode designed to operate in reverse breakdown at a sharp, stable voltage, used for voltage reference and regulation. *Tunnel diode* — A heavily doped diode whose forward characteristic has a negative-resistance region, used in oscillators and fast switches. *Varactor diode* — A diode used as a voltage-controlled capacitor; reverse bias changes its junction capacitance. *Schottky (hot-carrier) diode* — A metal-semiconductor diode with very fast switching and a low forward drop of about 0.3 V.
-
-<img src="/figures/originals/zener-diode-fig9-72-easa-m4-2-4.jpg" alt="Zener diode" width="720" loading="lazy" decoding="async">
-
-*Figure — Zener diode — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-72 (U.S. Government work, public domain).*
 
 
 ---

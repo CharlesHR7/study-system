@@ -22,6 +22,11 @@ Operation is two junctions with opposite orders. The **base-emitter junction is 
 
 An amplifier transistor must be parked, before any signal arrives, at a **working point (Q point)** — a steady collector current and voltage in the middle of the active region, so the signal can swing both ways without hitting saturation or cut-off. Setting that point is **bias**: a resistor from supply to base is the crude way; a **voltage divider** feeding the base, with an emitter resistor, is the proper way, because the divider holds the base voltage steady against device variation.
 
+<img src="/figures/originals/bias-ply-fig13-129-easa-m4-4-2.jpg" alt="A bias ply tire has the fabric bias oriented with and across the direction of rotation and the sidewall. Since fabric can stretch on the bias, the tire is flexible, and can absorb loads. Strength is obtained by adding plies" width="720" loading="lazy" decoding="async">
+
+*Figure — A bias ply tire has the fabric bias oriented with and across the direction of rotation and the sidewall. Since fabric can stretch on the bias, the tire is flexible, and can absorb loads. Strength is obtained by adding plies — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-129 (U.S. Government work, public domain).*
+
+
 The emitter resistor earns its place through **stabilisation**: if collector current tries to rise (a hotter device, a higher-gain replacement), the emitter voltage rises with it, the base-emitter voltage — divider voltage minus emitter voltage — falls, and the transistor throttles itself back. That is **negative feedback** applied to DC, and it is why divider bias with an emitter resistor is the standard stage. The emitter resistor would also feed back the AC signal and kill the gain, so a **decoupling (bypass) capacitor** is placed across it: DC sees the resistor and is stabilised; AC sees the capacitor's near-short and passes unopposed.
 
 Hold the trio together — bias sets the point, the emitter resistor holds it against drift, the bypass capacitor exempts the signal from the holding. Almost every 'amplifier works cold, distorts hot' or 'gain vanished after repair' story is one of the three missing: a drifted bias resistor, a dry bypass capacitor (its capacitance gone, feedback returned, gain halved), a divider joint gone resistive. The stage's DC voltages, measured against the manual, tell which.
@@ -30,25 +35,12 @@ Hold the trio together — bias sets the point, the emitter resistor holds it ag
 
 **Key terms:** *Bias* — The steady DC voltages and currents applied to a transistor to set its working point before signal is applied. *Working point (Q point)* — The steady operating values of collector current and voltage around which the signal swings. *Stabilisation* — Circuit arrangements (notably the emitter resistor with divider bias) that hold the working point steady against temperature and device variation. *Decoupling (bypass) capacitor* — A capacitor that provides a low-impedance path for AC around a component (e.g. the emitter resistor) while leaving DC conditions unchanged.
 
-<img src="/figures/originals/bias-ply-fig13-129-easa-m4-4-2.jpg" alt="A bias ply tire has the fabric bias oriented with and across the direction of rotation and the sidewall. Since fabric can stretch on the bias, the tire is flexible, and can absorb loads. Strength is obtained by adding plies" width="720" loading="lazy" decoding="async">
-
-*Figure — A bias ply tire has the fabric bias oriented with and across the direction of rotation and the sidewall. Since fabric can stretch on the bias, the tire is flexible, and can absorb loads. Strength is obtained by adding plies — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-129 (U.S. Government work, public domain).*
-
 
 ---
 
 ## Lesson 4.3 — Amplifiers: Classes, Coupling and Multistage Circuits
 
 **Classes of amplifier** describe how much of the cycle the device conducts. **Class A**: biased mid-way, conducting the whole cycle — faithful, and hot: efficiency is poor (25–50 percent at best) because current flows even in silence. **Class B**: biased at cut-off, each device conducting half the cycle — used in **push-pull** pairs, one device per half, efficient (toward 78 percent) but with a crossover notch where neither device is quite on. **Class C**: biased beyond cut-off, conducting in short pulses — useless for audio, excellent for radio-frequency power where a tuned circuit rebuilds the sine wave from the pulses.
-
-One stage rarely gives enough gain, so stages are **coupled**. **RC coupling** — capacitor between stages — is cheap and flat across audio frequencies, blocking DC so each stage keeps its own bias. **Transformer coupling** matches impedances (a loudspeaker's few ohms to a transistor's kilohms) and can step voltage, at the price of weight and a narrower band. **LC coupling** belongs to radio frequencies, the tuned circuit selecting the wanted band. **Direct coupling** joins stages with no capacitor at all — DC included — the only way to amplify very slow signals, and the principle inside the differential amplifier and the op-amp of the next modules.
-
-The **differential amplifier** deserves its name in lights: two transistors sharing an emitter resistor, output taken as the **difference** between their collectors. Identical interference arriving at both inputs cancels; a difference between the inputs is amplified. It is the input stage of every operational amplifier and of instrumentation amplifiers across the aircraft — the reason sensor signals survive electrically filthy journeys.
-
-**On the ramp:** class is a fingerprint on a waveform: whole-cycle conduction and heat say A; a notch at the crossing says B; pulses into a tuned circuit say C. Read the waveform and the class names itself.
-
-**Key terms:** *Class A amplifier* — An amplifier biased so its device conducts for the whole input cycle — linear but inefficient. *Class B amplifier* — An amplifier biased at cut-off so each device conducts for half the cycle, usually in push-pull pairs — efficient, with some crossover distortion. *Class C amplifier* — An amplifier conducting for less than half the cycle, used with tuned circuits at radio frequencies. *Differential amplifier* — An amplifier that amplifies the difference between two inputs while rejecting signals common to both.
-
 
 <img src="/figures/originals/third-class-fig5-9-easa-m4-4-3.jpg" alt="Third class lever" width="720" loading="lazy" decoding="async">
 
@@ -58,9 +50,20 @@ The **differential amplifier** deserves its name in lights: two transistors shar
 <img src="/figures/originals/second-class-fig5-8-easa-m4-4-3.jpg" alt="Second class lever" width="720" loading="lazy" decoding="async">
 
 *Figure — Second class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-8 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/first-class-fig5-7-easa-m4-4-3.jpg" alt="First class lever" width="720" loading="lazy" decoding="async">
 
 *Figure — First class lever — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-7 (U.S. Government work, public domain).*
+
+
+One stage rarely gives enough gain, so stages are **coupled**. **RC coupling** — capacitor between stages — is cheap and flat across audio frequencies, blocking DC so each stage keeps its own bias. **Transformer coupling** matches impedances (a loudspeaker's few ohms to a transistor's kilohms) and can step voltage, at the price of weight and a narrower band. **LC coupling** belongs to radio frequencies, the tuned circuit selecting the wanted band. **Direct coupling** joins stages with no capacitor at all — DC included — the only way to amplify very slow signals, and the principle inside the differential amplifier and the op-amp of the next modules.
+
+The **differential amplifier** deserves its name in lights: two transistors sharing an emitter resistor, output taken as the **difference** between their collectors. Identical interference arriving at both inputs cancels; a difference between the inputs is amplified. It is the input stage of every operational amplifier and of instrumentation amplifiers across the aircraft — the reason sensor signals survive electrically filthy journeys.
+
+**On the ramp:** class is a fingerprint on a waveform: whole-cycle conduction and heat say A; a notch at the crossing says B; pulses into a tuned circuit say C. Read the waveform and the class names itself.
+
+**Key terms:** *Class A amplifier* — An amplifier biased so its device conducts for the whole input cycle — linear but inefficient. *Class B amplifier* — An amplifier biased at cut-off so each device conducts for half the cycle, usually in push-pull pairs — efficient, with some crossover distortion. *Class C amplifier* — An amplifier conducting for less than half the cycle, used with tuned circuits at radio frequencies. *Differential amplifier* — An amplifier that amplifies the difference between two inputs while rejecting signals common to both.
 
 
 ---

@@ -20,13 +20,6 @@ Tank maintenance is an entry discipline: ventilation of the space, bonding, the 
 
 The **supply system** moves fuel from tank to engine: **boost pumps** in or at the tanks (electric, typically, giving positive pressure to the engine-driven pump and suppressing vapour formation at altitude), **filters** protecting the engine fuel system, **shut-off valves** (including the fire-handle-operated valve of Lesson 10.2), selector arrangements where the type has them, and the lines and non-return valves that keep the path one-way and primed. Engine-driven pumps draw the final stage; the boost system exists so they never have to suck against a long, warm, low-pressure line.
 
-Failure thinking in supply is symmetrical: a failed boost pump may be invisible at low altitude and decisive at height; a filter approaching bypass is trading cleanliness for flow on a countdown; a valve that indicates open but is not (or the reverse) is the worst liar in the system. Indications — pump pressure warnings, filter bypass warnings, valve position lights — are the system's testimony, and the functional tests after any supply-system work prove the path end to end, not component by component.
-
-**On the ramp:** after fuel-system work, prove the whole path: tank to engine, pump on and off, valve travel against its indication. Components pass bench tests; systems fail at interfaces.
-
-**Key terms:** *Boost pump* — A tank or line pump giving positive fuel pressure to the engine-driven pump, suppressing vapour formation. *Shut-off valve* — The valve isolating fuel supply, including the fire-operated engine fuel shut-off. *Filter bypass* — The relief path allowing fuel flow past a clogged filter, with warning — flow preserved at the price of cleanliness. *Non-return valve* — A valve permitting flow in one direction only, keeping lines primed and systems separated. *Vapour formation* — The boiling of fuel in lines at low pressure/high temperature, which can interrupt supply (vapour lock).
-
-
 <img src="/figures/originals/boost-pump-fig14-50-easa-m12-11-2.jpg" alt="A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical fuel boost pump inlet screen installation for a centrifugal pump mounted outside of the bottom of the tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-50 (U.S. Government work, public domain).*
@@ -45,9 +38,18 @@ Failure thinking in supply is symmetrical: a failed boost pump may be invisible 
 <img src="/figures/originals/filter-bypass-fig12-18-easa-m12-11-2.jpg" alt="Filter bypass valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Filter bypass valve — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-18 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/ejector-pump-fig14-51-easa-m12-11-2.jpg" alt="An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank" width="720" loading="lazy" decoding="async">
 
 *Figure — An ejector pump uses a venturi to draw fuel into the boost pump sump area of the fuel tank — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-51 (U.S. Government work, public domain).*
+
+
+Failure thinking in supply is symmetrical: a failed boost pump may be invisible at low altitude and decisive at height; a filter approaching bypass is trading cleanliness for flow on a countdown; a valve that indicates open but is not (or the reverse) is the worst liar in the system. Indications — pump pressure warnings, filter bypass warnings, valve position lights — are the system's testimony, and the functional tests after any supply-system work prove the path end to end, not component by component.
+
+**On the ramp:** after fuel-system work, prove the whole path: tank to engine, pump on and off, valve travel against its indication. Components pass bench tests; systems fail at interfaces.
+
+**Key terms:** *Boost pump* — A tank or line pump giving positive fuel pressure to the engine-driven pump, suppressing vapour formation. *Shut-off valve* — The valve isolating fuel supply, including the fire-operated engine fuel shut-off. *Filter bypass* — The relief path allowing fuel flow past a clogged filter, with warning — flow preserved at the price of cleanliness. *Non-return valve* — A valve permitting flow in one direction only, keeping lines primed and systems separated. *Vapour formation* — The boiling of fuel in lines at low pressure/high temperature, which can interrupt supply (vapour lock).
 
 
 ---

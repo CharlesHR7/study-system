@@ -10,13 +10,14 @@ The engine speaks first in temperature. **Exhaust gas temperature (EGT)** — me
 
 Thrust is indicated by proxy. On fan engines the proxy is **N1**, fan speed, which correlates tightly with thrust. On engines so designed, the proxy is **engine pressure ratio (EPR)**: the ratio of total pressure at the turbine discharge (or **jet pipe pressure**) to total pressure at the inlet, sensed by probes and rakes and computed or pneumatically compared in the indicator. EPR reads the engine's whole pressure work in one number; its failure modes are sensing failures — blocked or leaking probe lines, iced rakes — which is why EPR systems carry comparison checks against N1 and fuel flow.
 
-**On the ramp:** an EGT that disagrees with its stablemate is a finding, whether the cause is in the engine or in the harness. Test the measuring system with the same respect you test the engine — the gauge is part of the machine.
-
-**Key terms:** *Exhaust gas temperature (EGT)* — The temperature of the gas in the exhaust or low-pressure turbine, the primary hot-section indication. *Interstage turbine temperature (ITT)* — Temperature measured between turbine stages, used as the primary temperature indication on some engines. *Thermocouple* — A junction of dissimilar metals (chromel–alumel in EGT systems) that generates a voltage proportional to temperature. *Engine pressure ratio (EPR)* — The ratio of total pressure at the turbine exhaust to total pressure at the engine inlet, used as a thrust-setting parameter on engines so fitted. *Jet pipe pressure* — The total pressure in the exhaust jet pipe, the numerator of the EPR measurement.
-
 <img src="/figures/originals/engine-pressure-fig10-72-easa-m15-14-1.jpg" alt="Engine pressure ratio indications" width="720" loading="lazy" decoding="async">
 
 *Figure — Engine pressure ratio indications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-72 (U.S. Government work, public domain).*
+
+
+**On the ramp:** an EGT that disagrees with its stablemate is a finding, whether the cause is in the engine or in the harness. Test the measuring system with the same respect you test the engine — the gauge is part of the machine.
+
+**Key terms:** *Exhaust gas temperature (EGT)* — The temperature of the gas in the exhaust or low-pressure turbine, the primary hot-section indication. *Interstage turbine temperature (ITT)* — Temperature measured between turbine stages, used as the primary temperature indication on some engines. *Thermocouple* — A junction of dissimilar metals (chromel–alumel in EGT systems) that generates a voltage proportional to temperature. *Engine pressure ratio (EPR)* — The ratio of total pressure at the turbine exhaust to total pressure at the engine inlet, used as a thrust-setting parameter on engines so fitted. *Jet pipe pressure* — The total pressure in the exhaust jet pipe, the numerator of the EPR measurement.
 
 
 ---
@@ -37,13 +38,6 @@ Shaft engines speak in **torque**: the turboprop's and turboshaft's output is me
 
 The supporting parameters complete the picture the crew flies by. **Oil pressure and temperature** — sensed at the delivery line and in the tank or scavenge — carry the warnings and the limits of sub-module 15.10, with low-pressure warning switches independent of the indicating system. **Fuel pressure and flow**: delivery pressure confirms the pumping chain; **fuel flow**, measured by a mass-flow transmitter in the high-pressure line, is both a handling parameter and the raw material of SFC trending — a rising flow for the same thrust is the engine's economy deteriorating in plain figures.
 
-**Vibration measurement and indication** closes the list and deserves its weight: **accelerometers (velocity transducers)** mounted on the engine's cases feed a system that indicates vibration by spool — typically fan and core — in the cockpit and to the monitoring unit. Vibration is the rotating machinery's confession: unbalance, bearing distress, blade damage and rubs all raise it, each with its own pattern by spool and by phase of flight. The indicating system's own health — sensor mounting torque, cable condition, connector security — decides whether the confession is heard.
-
-**On the ramp:** never dismiss a vibration step-change as 'indication'. Prove the sensor chain good, and until then treat the engine as having spoken. Rotating machinery rarely lies in that direction.
-
-**Key terms:** *Fuel flow transmitter* — The device that measures the mass flow of fuel to the engine for indication and trending. *Oil pressure warning* — An independent low-oil-pressure warning, separate from the indicating gauge. *Accelerometer* — A vibration sensor mounted on the engine case that converts vibration into an electrical signal. *Vibration indication* — The display of engine vibration level by spool, in the cockpit and to the monitoring system. *Mass flow* — The mass of air (or gas) passing a point in the engine per unit time, the quantity at the heart of the thrust equation.
-
-
 <img src="/figures/originals/analog-fuel-fig10-17-easa-m15-14-3.jpg" alt="A typical analog fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — A typical analog fuel pressure gauge — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-17 (U.S. Government work, public domain).*
@@ -52,9 +46,18 @@ The supporting parameters complete the picture the crew flies by. **Oil pressure
 <img src="/figures/originals/psig-fuel-fig5-34-easa-m15-14-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/analog-oil-fig10-13-easa-m15-14-3.jpg" alt="An analog oil pressure gauge is driven by a Bourdon tube…" width="720" loading="lazy" decoding="async">
 
 *Figure — An analog oil pressure gauge is driven by a Bourdon tube… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-13 (U.S. Government work, public domain).*
+
+
+**Vibration measurement and indication** closes the list and deserves its weight: **accelerometers (velocity transducers)** mounted on the engine's cases feed a system that indicates vibration by spool — typically fan and core — in the cockpit and to the monitoring unit. Vibration is the rotating machinery's confession: unbalance, bearing distress, blade damage and rubs all raise it, each with its own pattern by spool and by phase of flight. The indicating system's own health — sensor mounting torque, cable condition, connector security — decides whether the confession is heard.
+
+**On the ramp:** never dismiss a vibration step-change as 'indication'. Prove the sensor chain good, and until then treat the engine as having spoken. Rotating machinery rarely lies in that direction.
+
+**Key terms:** *Fuel flow transmitter* — The device that measures the mass flow of fuel to the engine for indication and trending. *Oil pressure warning* — An independent low-oil-pressure warning, separate from the indicating gauge. *Accelerometer* — A vibration sensor mounted on the engine case that converts vibration into an electrical signal. *Vibration indication* — The display of engine vibration level by spool, in the cockpit and to the monitoring system. *Mass flow* — The mass of air (or gas) passing a point in the engine per unit time, the quantity at the heart of the thrust equation.
 
 
 ---

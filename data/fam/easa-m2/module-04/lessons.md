@@ -22,6 +22,11 @@ One case of constant acceleration outranks all others: **motion under gravity**.
 
 Motion in a circle at constant speed is not uniform motion, however steady it feels: the direction changes continuously, so the velocity changes continuously, so the body is **accelerating** — toward the centre. That centre-seeking acceleration, v² ÷ r, is provided by a real, centre-seeking force: the **centripetal force**, F = mv² ÷ r. The rim of a spinning wheel, a propeller blade, a turbine disc and a planet all live under this law: something must pull each particle inward, or it flies off at a tangent.
 
+<img src="/figures/originals/circular-motion-fig5-26-easa-m2-4-2.jpg" alt="Circular motion" width="720" loading="lazy" decoding="async">
+
+*Figure — Circular motion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-26 (U.S. Government work, public domain).*
+
+
 The **centrifugal force** of everyday speech is the apparent outward force felt in the rotating frame — the pull you feel on your arms swinging a weight around. It is not a second real force acting on the body; it is the body's inertia experienced from inside the rotation. The distinction is more than pedantry: engineering calculations are done with the real centripetal requirement — double the speed and the required force **quadruples**, because v is squared; double the radius and it halves. Rotational speed is therefore the tyrant variable of rotating machinery, and overspeed limits are written in its honour.
 
 Aircraft turn on this lesson. In a banked turn the lift vector tilts and its horizontal component is the centripetal force that curves the flight path; the load factor grows as the turn tightens. Inside the engine, every blade root is a centripetal calculation with a temperature attached. And in the workshop, the grinding wheel's maximum rpm is printed on its blotter because v² ÷ r at the rim is a stress the wheel either survives or does not.
@@ -29,10 +34,6 @@ Aircraft turn on this lesson. In a banked turn the lift vector tilts and its hor
 **On the ramp:** respect every rpm limit on rotating equipment as a v² law in disguise: 10 percent overspeed is 21 percent more force at the rim. The wheel, the disc and the blade do not negotiate.
 
 **Key terms:** *Centripetal force* — The real, centre-seeking force required to keep a body moving in a circle: F = mv² ÷ r. *Centripetal acceleration* — The centre-seeking acceleration of circular motion: a = v² ÷ r. *Centrifugal force* — The apparent outward force experienced in a rotating frame; the effect of inertia, not a separate applied force. *Load factor* — The ratio of lift to weight in manoeuvring flight; it grows as a turn tightens because of the centripetal requirement.
-
-<img src="/figures/originals/circular-motion-fig5-26-easa-m2-4-2.jpg" alt="Circular motion" width="720" loading="lazy" decoding="async">
-
-*Figure — Circular motion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-26 (U.S. Government work, public domain).*
 
 
 ---

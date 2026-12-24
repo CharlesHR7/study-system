@@ -44,6 +44,11 @@ Where does the aircraft use DACs? Everywhere the digital world must move somethi
 
 Converters are specified by their edges as much as by their cores. **Inputs** may be single-ended (measured against ground — simple, noise-prone) or **differential** (measured between two wires — rejecting the noise both wires share, the aircraft's preference for long runs). Ranges may be unipolar (0 to +full scale) or bipolar (centred on zero, for quantities that swing both ways, carried in two's complement from 5.2). **Outputs** have drive limits, update rates and failure behaviours — a converter that freezes its last value is a different hazard from one that rails to zero, and the system design chooses which failure it prefers.
 
+<img src="/figures/originals/transferring-control-fig1-55-easa-m5-3-4.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
+
+*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
+
+
 The **limitations** the AMC1 names are the honest list: quantisation error (the value is a step, never the exact point — ±½ LSB at best), aliasing if a changing input is sampled too slowly (the sample rate must exceed twice the highest frequency present — the Nyquist rule), reference drift with temperature, and the plain fact that conversion takes time, so every digital value is a little historical. Good systems budget for all four; good maintainers remember them when a value is 'almost right'.
 
 **Licence bridge:** this module teaches **sub-module 5.3, Data Conversion**, of Appendix I to Part-66. Its official levels are: **Category A — not required (—); Category B3 — not required (—); Category B1 — level 1; Category B2 and B2L — level 2**. The Module 5 examination, under Appendix II, is: **Category A — 20 multiple-choice questions in 25 minutes; Category B1 — 40 in 50 minutes; Category B2 and B2L — 72 in 90 minutes; Category B3 — 20 in 25 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 5 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
@@ -51,10 +56,6 @@ The **limitations** the AMC1 names are the honest list: quantisation error (the 
 **On the ramp:** sampled too slowly, a vibrating signal can alias into a calm lie. When a digital parameter looks implausibly smooth for a vibrating engine or a gusty approach, ask for the sample rate before you bless the sensor.
 
 **Key terms:** *Differential input* — An input measured between two conductors, rejecting noise common to both — preferred for long aircraft runs. *Aliasing* — The false low-frequency pattern produced when a signal is sampled at less than twice its highest frequency. *Nyquist rate* — The minimum sampling rate — twice the highest frequency present — needed to represent a signal faithfully. *Quantisation error* — The inherent ±½ LSB uncertainty of conversion: the true value lies somewhere within one step.
-
-<img src="/figures/originals/transferring-control-fig1-55-easa-m5-3-4.jpg" alt="Transferring control surface inputs from the flight deck" width="720" loading="lazy" decoding="async">
-
-*Figure — Transferring control surface inputs from the flight deck — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-55 (U.S. Government work, public domain).*
 
 
 ---

@@ -32,6 +32,16 @@ The nut is the bolt's working partner, and it is specified with the same rigour:
 
 The **self-locking nut** carries its locking device within itself, and it comes in two great families. The **fibre-insert nut** has a collar of resilient material — a nylon-type insert — of slightly smaller diameter than the thread; as the bolt enters, the insert is displaced and grips the thread, producing a prevailing friction that resists vibration loosening. Its limits are written by its material: the insert softens with heat, so these nuts are barred from hot zones, and the insert wears with use, so the nut's locking action is finite. The **all-metal self-locking nut** achieves the same grip by controlled distortion — a thread section slightly out of round or out of phase, or a slotted spring form — and tolerates the temperatures the fibre insert cannot, at higher cost and with its own wear limits. Both families share the governing measure, **prevailing torque**: the torque needed to run the nut along the bolt before any clamping begins, which is the direct evidence that the locking feature still works. The approved data sets minimum values; a self-locking nut that spins freely to the seat has already failed, however new it looks, and **re-use is permitted only while the locking feature demonstrably still functions** — in many applications the practice is stricter and the nut is renewed as a matter of course.
 
+<img src="/figures/originals/self-locking-fig7-26-easa-m6-8-2.jpg" alt="Self-locking nuts" width="720" loading="lazy" decoding="async">
+
+*Figure — Self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-26 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/non-self-fig7-25-easa-m6-8-2.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
+
+*Figure — Non-self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-25 (U.S. Government work, public domain).*
+
+
 The third family solves an access problem. An **anchor nut** — a nut plate — is fixed to the structure itself, riveted, bolted or clipped in place, so that a bolt can be fitted and removed from one side only, the back of the panel being unreachable or blind. In its **fixed** form the nut is rigid in its plate; in its **floating** form the nut is held loosely in a cage so it can shift slightly and align itself with a bolt arriving through a hole whose position is not perfectly predictable — the standard solution behind removable panels, fairings and cowlings all over the aircraft. Anchor nuts are made in self-locking and plain versions, in one-lug, two-lug and corner forms, and their replacement — drilling out rivets, setting a new plate to the approved data — is ordinary structural work that must restore the original specification, not merely fill the hole.
 
 Across all three families the discipline is the one this module keeps repeating: nuts are matched to bolts by system, size, class and material; plating and finish are part of the specification, guarding against the galvanic couples of Module 6; and a nut whose identity or locking action is in doubt is replaced, because nuts are cheap and joints are not.
@@ -39,14 +49,6 @@ Across all three families the discipline is the one this module keeps repeating:
 **On the ramp:** check the lock, not the look. A self-locking nut must resist your fingers before it ever resists vibration — if it runs down freely, it is scrap wearing a nut's shape.
 
 **Key terms:** *Castellated nut* — a nut with slots in its crown allowing a split pin through a drilled bolt to lock it positively. *Self-locking nut* — a nut with a built-in locking feature, fibre-insert or all-metal, that resists loosening by prevailing friction. *Prevailing torque* — the torque required to run a self-locking nut along a bolt before clamping; the measure of its locking action. *Anchor nut* — a nut fixed to structure in a plate, allowing a bolt to be fitted from one side only. *Floating anchor nut* — an anchor nut held loosely in a cage so it can move slightly and align with its bolt.
-
-
-<img src="/figures/originals/self-locking-fig7-26-easa-m6-8-2.jpg" alt="Self-locking nuts" width="720" loading="lazy" decoding="async">
-
-*Figure — Self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-26 (U.S. Government work, public domain).*
-<img src="/figures/originals/non-self-fig7-25-easa-m6-8-2.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
-
-*Figure — Non-self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-25 (U.S. Government work, public domain).*
 
 
 ---

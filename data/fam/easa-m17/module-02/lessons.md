@@ -15,24 +15,6 @@ Wood's virtues are its light weight, its forgiving fatigue behaviour and its kin
 **Key terms:** *Wooden propeller* — A propeller whose blades are built up from glued timber laminations, shaped to the aerofoil section and protected by fabric, coating and leading-edge sheathing. *Lamination* — One of the timber boards glued face to face to form a wooden blade blank, its grain arranged for strength and stability. *Leading-edge sheathing* — The metal or plastic strip protecting the leading edge of a wooden or composite blade against stone impact and rain erosion. *Fabric covering* — The fabric layer doped or bonded over a wooden blade to protect the timber from moisture and erosion.
 
 
-<img src="/figures/originals/blanket-method-fig3-12-easa-m17-2-1.jpg" alt="Laying out fabric during a blanket method re-covering job" width="720" loading="lazy" decoding="async">
-
-*Figure — Laying out fabric during a blanket method re-covering job — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-12 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/approved-fabrics-fig3-4-easa-m17-2-1.jpg" alt="Approved fabrics for covering aircraft" width="720" loading="lazy" decoding="async">
-
-*Figure — Approved fabrics for covering aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-4 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/covering-systems-fig3-9-easa-m17-2-1.jpg" alt="Examples of FAA-approved fabric covering processes" width="720" loading="lazy" decoding="async">
-
-*Figure — Examples of FAA-approved fabric covering processes — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-9 (U.S. Government work, public domain).*
-<img src="/figures/originals/inspection-ring-fig3-31-easa-m17-2-1.jpg" alt="This inspection ring was cemented into place on the fabric covering" width="720" loading="lazy" decoding="async">
-
-*Figure — This inspection ring was cemented into place on the fabric covering — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-31 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 2.2 — Metal and Composite Propellers
@@ -51,6 +33,10 @@ The **composite propeller** is the modern answer: blades built from carbon or gl
 
 Precision about a propeller starts with naming its parts exactly. Distance along the blade is measured in **blade stations**, numbered in inches or centimetres from the centre of the hub, and every angle, chord and thickness in the manual is quoted at a station — the **reference station**, commonly around three-quarters of the radius, is where blade angle is set and checked. The blade's surfaces have names too: the **blade face** is the flat-ish rear surface, the side the pilot sees from the cockpit, which works as the blade's pressure side in the sense of the aerofoil analogy; the **blade back** is the cambered front surface, the thrust side of the section. The **blade shank** is the thickened root portion that enters the hub, shaped for retention rather than for thrust, and the **hub assembly** — barrel, retention and pitch-change mechanism — holds the shanks against the enormous centrifugal pull and, in a variable-pitch propeller, turns them.
 
+<img src="/figures/originals/lead-lag-fig4-6-easa-m17-2-3.jpg" alt="Lead/lag hinge allows the rotor blade to move back and forth in plane" width="720" loading="lazy" decoding="async">
+
+*Figure — Lead/lag hinge allows the rotor blade to move back and forth in plane — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-6 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/pa-estacoes-fig7-6-easa-m17-2-3.jpg" alt="Propeller blade stations: measured from the centre of the hub in 6-inch increments, each station with its own airfoil section" width="720" loading="lazy" decoding="async">
 
@@ -67,16 +53,21 @@ Around the hub sits the **spinner**, the streamlined fairing over the hub assemb
 
 **Key terms:** *Blade station* — A distance measured along the blade from the hub centreline, in inches or centimetres, at which dimensions and angles are specified. *Blade face* — The rear surface of the blade, facing the pilot, approximately flat across the chord. *Blade back* — The cambered front surface of the blade, the thrust side of the aerofoil section. *Blade shank* — The thickened root portion of the blade that is gripped and retained by the hub assembly. *Hub assembly* — The central assembly — barrel, blade retention and, where fitted, pitch-change mechanism — that carries the blades on the propeller shaft.
 
-<img src="/figures/originals/lead-lag-fig4-6-easa-m17-2-3.jpg" alt="Lead/lag hinge allows the rotor blade to move back and forth in plane" width="720" loading="lazy" decoding="async">
-
-*Figure — Lead/lag hinge allows the rotor blade to move back and forth in plane — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-6 (U.S. Government work, public domain).*
-
 
 ---
 
 ## Lesson 2.4 — Propeller Types and Propeller/Spinner Installation
 
 The syllabus closes construction with the family tree. A **fixed-pitch propeller** has its blade angle set at manufacture — or, in the ground-adjustable type, set on the ground with the propeller stopped — and accepts the compromise that follows. A **controllable-pitch propeller** lets the pilot select blade angle in flight, in its simplest form between two positions. A **constant-speed propeller** goes the whole way: the pilot selects rotational speed, and a governor moves the blade angle continuously to hold it — strictly a controllable-pitch propeller with an automatic brain, and the standard fit on serious piston and turboprop aircraft.
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m17-2-4.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/fixed-pitch-fig7-11-easa-m17-2-4.jpg" alt="Fixed-pitch propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Fixed-pitch propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-11 (U.S. Government work, public domain).*
 
 
 <img src="/figures/originals/cubo-fig7-24-easa-m17-2-4.jpg" alt="The constant-speed non-feathering hub in cutaway: blade retention, pitch-change cylinder, piston and spring" width="720" loading="lazy" decoding="async">
@@ -91,14 +82,6 @@ Installation is construction knowledge because it is done by hand, to the manual
 **Key terms:** *Fixed-pitch propeller* — A propeller whose blade angle is fixed at manufacture, or adjustable only on the ground, accepting a compromise between take-off and cruise performance. *Controllable-pitch propeller* — A propeller whose blade angle can be changed in flight, in the simplest form between two selected positions. *Constant-speed propeller* — A controllable-pitch propeller whose blade angle is varied automatically by a governor to hold the rotational speed selected by the pilot. *Spinner* — The streamlined fairing fitted over the hub assembly, rotating with the propeller, improving airflow and protecting the hub.
 
 **Licence bridge:** this module teaches sub-module **17.2 Propeller Construction** of Appendix I to Part-66, at **Level 1 for Category A (A1/A2)**, **Level 2 for Category B1 (B1.1/B1.2)** and **Level 2 for Category B3**. The Module 17 examinations, under Appendix II to Part-66, are **Category A — 20 multiple-choice questions in 25 minutes, Category B1 — 32 multiple-choice questions in 40 minutes and Category B3 — 32 multiple-choice questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 17 exists only in the Category A, Category B1 and Category B3 tracks (aeroplane subcategories A1/A2 and B1.1/B1.2). There is no Module 17 question bank on this site yet — the course questions above are the course's own; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-<img src="/figures/originals/constant-speed-fig7-25-easa-m17-2-4.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
-
-*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/fixed-pitch-fig7-11-easa-m17-2-4.jpg" alt="Fixed-pitch propeller" width="720" loading="lazy" decoding="async">
-
-*Figure — Fixed-pitch propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-11 (U.S. Government work, public domain).*
 
 
 ---

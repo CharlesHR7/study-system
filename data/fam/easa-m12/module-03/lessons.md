@@ -8,15 +8,16 @@
 
 **Tracking** asks a simple question with a demanding answer: do all the blades fly in the same tip-path plane? A blade flying high or low of its companions — *out of track* — beats the air unevenly, and the aircraft answers with a once-per-revolution vertical vibration. Before tracking comes **rotor alignment**: the static geometry of the rotating system — mast, head and controls set so that the disc the pilot commands is the disc the rotor flies, with rigging and phasing correct per the AMM. Tracking is then checked by the means the type provides: historically flag-and-pole or strobe methods on the ground, today typically electronic track-and-balance equipment and on-board HUMS data in flight.
 
+<img src="/figures/originals/propeller-blade-fig7-34-easa-m12-3-1.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+
 Corrections are made where the design allows: **pitch-link adjustments** change a blade's pitch (and so its flight path) in fine increments; **trim tabs** on the blades bend the blade's behaviour at speed; blade **sweep and balance** adjustments address the in-plane side. Every correction is small, recorded and re-checked — track is chased in sequence (ground track, hover, forward flight) because a rotor in track on the ground can split at speed as aerodynamic and centrifugal loads redistribute. The discipline is the lesson: measure, adjust one variable, re-measure — never guess a rotor into smoothness.
 
 **On the ramp:** change one thing, then measure again. The technician who adjusts two pitch links and a tab between runs has not fixed a vibration; he has lost the evidence of what caused it.
 
 **Key terms:** *Tracking* — The condition (and the task of achieving it) in which all blades fly in the same tip-path plane. *Out of track* — The state of a blade flying above or below the common tip-path plane, producing once-per-revolution vibration. *Pitch-link adjustment* — The fine length adjustment of a blade's pitch link used to bring that blade into track. *Rotor alignment* — The static setting of mast, head and control geometry to approved data before dynamic tracking and balancing. *Trim tab (blade)* — A small adjustable tab on a rotor blade used to correct its flight path at speed.
-
-<img src="/figures/originals/propeller-blade-fig7-34-easa-m12-3-1.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
-
-*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
 
 
 ---

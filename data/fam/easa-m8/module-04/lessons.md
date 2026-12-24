@@ -8,19 +8,21 @@
 
 Sound is a pressure wave, and its speed in air depends on one thing only: **temperature**. In the ISA it is about **340 m/s (661 knots) at sea level**, falling as temperature falls to about **295 m/s (573 knots) at the tropopause**, where the temperature stops falling and so does the speed of sound. The ratio of an aircraft's true speed — or of a local airflow's speed — to that local speed of sound is the **Mach number**: M = V ÷ a. Mach 0.8 is not a speed; it is a proportion, which is why high-altitude aircraft are flown by Mach: the aerodynamic effects that limit them scale with the proportion, not with the knots.
 
+<img src="/figures/originals/machmeter-fig10-45-easa-m8-4-1.jpg" alt="A Machmeter indicates aircraft speed relative to the speed of sound" width="720" loading="lazy" decoding="async">
+
+*Figure — A Machmeter indicates aircraft speed relative to the speed of sound — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-45 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/speed-of-fig10-44-easa-m8-4-1.jpg" alt="As temperatures fall at higher altitudes, the speed of sound is reduced" width="720" loading="lazy" decoding="async">
+
+*Figure — As temperatures fall at higher altitudes, the speed of sound is reduced — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-44 (U.S. Government work, public domain).*
+
+
 Why the proportion matters is **compressibility**. Below about Mach 0.3, air can be treated as incompressible — density changes are negligible, and everything in 8.2 and 8.3 stands unmodified. Faster, and the air begins to pile up ahead of the body: density changes become real, pressure relationships shift, and by the transonic range the flow starts writing new rules — shocks, buffet, control changes. The air data system knows this: Machmeters and the Mach outputs of air data computers exist because indicated airspeed alone stops telling the truth that matters at altitude.
 
 **On the ramp:** a Machmeter is an airspeed instrument corrected for altitude (pressure) — when you calibrate air data, you are calibrating the aircraft's sense of both density and compressibility.
 
 **Key terms:** *Speed of sound (a)* — The speed at which pressure disturbances propagate through air; depends only on temperature — about 340 m/s at ISA sea level. *Mach number* — The ratio of true airspeed (or local flow speed) to the local speed of sound: M = V/a. *Compressibility* — The change of air density under pressure changes at higher speeds; negligible below about Mach 0.3, dominant in the transonic range. *Machmeter* — An instrument displaying Mach number, derived from pitot and static pressures.
-
-
-<img src="/figures/originals/machmeter-fig10-45-easa-m8-4-1.jpg" alt="A Machmeter indicates aircraft speed relative to the speed of sound" width="720" loading="lazy" decoding="async">
-
-*Figure — A Machmeter indicates aircraft speed relative to the speed of sound — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-45 (U.S. Government work, public domain).*
-<img src="/figures/originals/speed-of-fig10-44-easa-m8-4-1.jpg" alt="As temperatures fall at higher altitudes, the speed of sound is reduced" width="720" loading="lazy" decoding="async">
-
-*Figure — As temperatures fall at higher altitudes, the speed of sound is reduced — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-44 (U.S. Government work, public domain).*
 
 
 ---
@@ -57,13 +59,14 @@ Two more high-speed citizens complete the sub-module. **Intakes** for fast jets 
 
 **Licence bridge:** this module teaches **sub-module 8.4, High-Speed Airflow**, of Appendix I to Part-66. Its official levels are: **Category A — level 1; Category B3 — level 1; Category B1 — level 2; Category B2 and B2L — level 2**. The Module 8 examination, under Appendix II, is identical for every category: **24 multiple-choice questions in 30 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 8 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
 
-**On the ramp:** intake lips are aerodynamic surfaces with engine consequences: a dented or eroded lip distorts the shock and diffusion pattern and can cost surge margin — report lip damage as an aerodynamic defect, not a cosmetic one.
-
-**Key terms:** *Sweepback* — The backward angle of a wing's leading edge; raises critical Mach by reducing the flow component normal to the leading edge. *Area rule* — The design principle of smoothing an aircraft's total cross-sectional area distribution along its length to minimise transonic wave drag. *Intake (high-speed)* — An inlet that decelerates supersonic air to subsonic speed for the engine, using ramps or cones and their shock systems. *Aerodynamic heating* — Heating of the airframe skin by friction and compression at high speed, significant in supersonic flight.
-
 <img src="/figures/originals/f18-vapor-fig5-52-easa-m8-4-4.jpg" alt="F-18 high-speed fly-by and a vapor cloud" width="720" loading="lazy" decoding="async">
 
 *Figure — F-18 high-speed fly-by and a vapor cloud — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-52 (U.S. Government work, public domain).*
+
+
+**On the ramp:** intake lips are aerodynamic surfaces with engine consequences: a dented or eroded lip distorts the shock and diffusion pattern and can cost surge margin — report lip damage as an aerodynamic defect, not a cosmetic one.
+
+**Key terms:** *Sweepback* — The backward angle of a wing's leading edge; raises critical Mach by reducing the flow component normal to the leading edge. *Area rule* — The design principle of smoothing an aircraft's total cross-sectional area distribution along its length to minimise transonic wave drag. *Intake (high-speed)* — An inlet that decelerates supersonic air to subsonic speed for the engine, using ramps or cones and their shock systems. *Aerodynamic heating* — Heating of the airframe skin by friction and compression at high speed, significant in supersonic flight.
 
 
 ---

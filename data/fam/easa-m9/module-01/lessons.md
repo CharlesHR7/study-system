@@ -12,6 +12,11 @@ The turning point was a change in the question investigators asked. The older ha
 
 **Human factors is the discipline built to answer that question.** It brings together what is known about human performance — perception, memory, attention, fatigue, communication, decision-making — and applies it to the design of work. Its premise is unsentimental: human error is not a moral failure to be scolded out of people, but a **predictable feature of human performance** that can be reduced by shaping conditions, and caught by arranging defences. An industry that designs its aircraft around the known limits of materials, but designs its maintenance around the fiction of a tireless, infallible technician, has understood only half of its own system.
 
+<img src="/figures/originals/list-of-fig14-5-easa-m9-1-1.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
+
+*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*
+
+
 Maintenance gave the discipline particular urgency. Flight crew errors happen in a cockpit designed, to a large degree, around the human operator, and they happen in real time, often with the chance to recover. **Maintenance errors are typically latent**: they are built into the aircraft quietly, may sleep through many flights, and reveal themselves far from the person who made them, in circumstances he never sees. A panel closed on a disconnected connector does not announce itself. That combination — errors made by hand, in the dark, under time pressure, with delayed consequences — is why maintenance could not borrow the flight-deck's human factors work and call it done. It needed its own.
 
 The European system answered by **embedding human factors in the structure of maintenance itself**. In the approved-organisation world, Part-145 requires maintenance organisations to give their staff human factors training, initial and recurrent, because the organisation's safety depends on it. In the licensing world, Part-66 places Module 9 in the basic knowledge every candidate must demonstrate before a licence is issued. The two requirements are the same judgement made twice: the individual must understand the human component, and the organisation must keep that understanding alive.
@@ -21,10 +26,6 @@ For the student, the practical conclusion of this lesson is the foundation of th
 **On the ramp:** when you hear "human error" given as the whole explanation of an event, treat it as the start of the investigation, not the end of it. The useful question is always the next one: error produced by what conditions, and caught by which defence that was missing?
 
 **Key terms:** *Human factors* — the discipline that applies knowledge of human performance and limitations to the design of tasks, tools, environments and organisations. *Latent error* — an error built into the aircraft or the system that may remain hidden until it combines with other conditions, often much later. *Accident record* — the accumulated evidence of investigations, from which the need for human factors in maintenance was established. *Part-145* — Annex II to Regulation (EU) No 1321/2014, covering approved maintenance organisations, which requires human factors training for staff. *Human error* — an action or omission by a person that departs from what the task required.
-
-<img src="/figures/originals/list-of-fig14-5-easa-m9-1-1.jpg" alt="A list of human factors that affect AMTs" width="720" loading="lazy" decoding="async">
-
-*Figure — A list of human factors that affect AMTs — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-5 (U.S. Government work, public domain).*
 
 
 ---
@@ -77,6 +78,11 @@ The requirement does not sit in the licence alone. **In the organisation, Part-1
 
 What the licence is really certifying, through Module 9, is a specific professional competence: **knowing your own limits and working inside them**. The competent certifying engineer is not the one who never tires, never forgets and never misjudges — no such person is available for rostering. He is the one who knows that he tires, forgets and misjudges in recognisable ways, and who has built his working habits around that knowledge: written records instead of memory, checks instead of confidence, rest instead of heroics, and the willingness to say that he is not fit, not current or not certain — before the signature, not after the event.
 
+<img src="/figures/originals/cg-limits-fig5-5-easa-m9-1-4.jpg" alt="CG limits chart from a typical POH" width="720" loading="lazy" decoding="async">
+
+*Figure — CG limits chart from a typical POH — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (U.S. Government work, public domain).*
+
+
 There is a professional dignity in this that the student should not miss. The modules on structures and systems teach you to respect the limits of the aircraft: its load factors, its temperatures, its life limits. Module 9 teaches the same respect applied to the engineer. **Exceeding your own limits is not dedication; it is an unairworthy condition in the person certifying airworthiness.** The industry learned, through the incidents this sub-module opened with, that it could no longer afford to treat the human as the one component exempt from limits, inspection and scheduled renewal of knowledge. The licence examination is simply where that lesson is enforced first.
 
 So study this module as the authority intends it: not as a soft hurdle between you and the technical papers, but as the examination of the component you will bring to every task for the whole of your career. Every sub-module that follows — performance and limitations, the environment, error, communication, procedures, safety management — is one part of that component's manual. You are, in the most literal sense the syllabus allows, studying the equipment you know best and understand least.
@@ -106,6 +112,4 @@ So study this module as the authority intends it: not as a soft hurdle between y
 | Professional competence | The combination of knowledge, skill, experience and self-knowledge required to perform and certify work safely |
 | Teaching case | A real event used in training, in general terms, to illustrate a human-factors pattern |
 
-<img src="/figures/originals/cg-limits-fig5-5-easa-m9-1-4.jpg" alt="CG limits chart from a typical POH" width="720" loading="lazy" decoding="async">
 
-*Figure — CG limits chart from a typical POH — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (U.S. Government work, public domain).*

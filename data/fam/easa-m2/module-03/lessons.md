@@ -8,6 +8,16 @@
 
 A solid keeps its shape because its particles are locked in a structured arrangement, and everything the syllabus calls the **properties** of a solid follows from that locking. A solid has definite volume and shape; it resists tension, compression, shear and torsion with the elastic answer of the last module; and it conducts the loads put into it along paths the designer chose. Its measurable properties — **density** (mass per unit volume), **hardness** (resistance to surface indentation), **strength** (the stress it carries before yielding or breaking) and **stiffness** (its modulus of elasticity) — are the four numbers by which Module 6 will choose one alloy over another.
 
+<img src="/figures/originals/rockwell-hardness-fig7-10-easa-m2-3-1.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/brinell-hardness-fig7-9-easa-m2-3-1.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
+
+*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
+
+
 Solids also differ in how they fail, and the difference is a property too. A **ductile** solid stretches visibly before it breaks — it necks, bends and warns. A **brittle** solid gives almost no warning: little deformation, then fracture. Temperature moves a material between the two behaviours, which is why a composite or a casting that is trustworthy on a warm ramp deserves a second thought at −50 °C, and why impact damage is hunted so carefully in brittle structures.
 
 Finally, a solid **expands** when heated and contracts when cooled — a small effect per degree that becomes large over metres of structure: the airframe grows measurably between a cold morning and a hot afternoon, fuel-system components change their clearances, and a bearing fit designed at room temperature is a different fit at altitude cold. The statics of solids is never quite static; it is equilibrium at a stated temperature.
@@ -15,14 +25,6 @@ Finally, a solid **expands** when heated and contracts when cooled — a small e
 **On the ramp:** when you judge a solid part, ask for its four numbers — density, hardness, strength, stiffness — and its failure style, ductile or brittle. A part that warns before it breaks and a part that does not are handled, inspected and trusted differently.
 
 **Key terms:** *Density* — Mass per unit volume, ρ = m ÷ V, in kg/m³. *Hardness* — A solid's resistance to surface indentation, measured by a standardised test. *Ductile* — Describing a material that deforms visibly — stretches or bends — before fracturing. *Brittle* — Describing a material that fractures with little prior deformation and little warning. *Thermal expansion (solid)* — The increase in a solid's dimensions as its temperature rises; small per degree, significant over large structures.
-
-
-<img src="/figures/originals/rockwell-hardness-fig7-10-easa-m2-3-1.jpg" alt="Rockwell hardness tester" width="720" loading="lazy" decoding="async">
-
-*Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
-<img src="/figures/originals/brinell-hardness-fig7-9-easa-m2-3-1.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
-
-*Figure — Brinell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (U.S. Government work, public domain).*
 
 
 ---

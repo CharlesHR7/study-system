@@ -10,13 +10,14 @@ The hottest truth about an engine is told by a junction of two wires. A **thermo
 
 The same thermoelectric principle, in different alloys and ranges, measures **cylinder head temperature** on piston engines — a probe under a spark plug or in the head of the hottest cylinder — while **engine coolant temperature** on liquid-cooled engines uses resistance sensors. For the B2 the fault physics is the lesson: the thermocouple circuit is a *loop of specific metals from probe to indicator*, and any wrong wire, corroded junction or reversed connection in that loop falsifies the reading — an EGT that reads low is not a cool engine, it is an engine whose limit protection is lying.
 
-**On the ramp:** EGT harness work is indication work at its purest: the metals are the message. A repair with the wrong extension wire does not fix a gauge — it recalibrates it, wrongly, in secret.
-
-**Key terms:** *Thermocouple* — A temperature sensor of two dissimilar conductors joined at a measuring junction, generating a voltage proportional to the temperature difference along it. *Exhaust gas temperature (EGT)* — The temperature of the exhaust gas measured downstream of the turbine, the primary hot-section limit and health parameter. *Interstage turbine temperature (ITT)* — Turbine temperature measured between turbine stages, used as the limiting temperature on many turboprops and turboshafts. *Cold-junction compensation* — Correction of a thermocouple reading for the temperature at the circuit's reference junction. *Cylinder head temperature (CHT)* — The temperature of a piston engine's cylinder head, measured by thermocouple or resistance probe, indicating cooling and mixture health.
-
 <img src="/figures/originals/cylinder-head-fig10-39-easa-m14-6-1.jpg" alt="Cylinder head temperature gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Cylinder head temperature gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-39 (U.S. Government work, public domain).*
+
+
+**On the ramp:** EGT harness work is indication work at its purest: the metals are the message. A repair with the wrong extension wire does not fix a gauge — it recalibrates it, wrongly, in secret.
+
+**Key terms:** *Thermocouple* — A temperature sensor of two dissimilar conductors joined at a measuring junction, generating a voltage proportional to the temperature difference along it. *Exhaust gas temperature (EGT)* — The temperature of the exhaust gas measured downstream of the turbine, the primary hot-section limit and health parameter. *Interstage turbine temperature (ITT)* — Turbine temperature measured between turbine stages, used as the limiting temperature on many turboprops and turboshafts. *Cold-junction compensation* — Correction of a thermocouple reading for the temperature at the circuit's reference junction. *Cylinder head temperature (CHT)* — The temperature of a piston engine's cylinder head, measured by thermocouple or resistance probe, indicating cooling and mixture health.
 
 
 ---
@@ -27,13 +28,14 @@ Speed is the engine's pulse, and it is sensed magnetically. A **tachometer syste
 
 Thrust itself cannot be weighed in flight, so it is indicated by proxy. On the turbofan the proxy is usually **N1** — fan speed tracks thrust closely. On other engines it is **engine pressure ratio (EPR)**: the ratio of **engine turbine discharge pressure** (or jet pipe pressure) to intake pressure, sensed by two pressure transmitters and computed in the indicator or EEC. EPR reads the engine's own pressure bookkeeping — what the jet pipe holds against what the intake offered — and it is set, limited and cross-checked as a thrust number in its own right on the types that use it.
 
-**On the ramp:** a speed indication fault is a frequency fault until proven otherwise: probe gap, harness screening and connector condition are the suspects, in that order, before any LRU is condemned.
-
-**Key terms:** *N1* — The rotational speed of the low-pressure spool and fan, expressed as a percentage of its reference value; the usual thrust-setting parameter on turbofans. *N2* — The rotational speed of the high-pressure (core) spool, expressed as a percentage of its reference value. *Pulse probe (speed sensor)* — A magnetic sensor generating a pulse for each passing tooth or blade, whose frequency is proportional to rotational speed. *Engine pressure ratio (EPR)* — The ratio of turbine discharge (jet pipe) pressure to intake pressure, used as a thrust indication on engines so equipped. *Tachometer generator* — An engine-driven generator whose output frequency is proportional to shaft speed, used in classic tachometer systems.
-
 <img src="/figures/originals/engine-pressure-fig10-72-easa-m14-6-2.jpg" alt="Engine pressure ratio indications" width="720" loading="lazy" decoding="async">
 
 *Figure — Engine pressure ratio indications — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-72 (U.S. Government work, public domain).*
+
+
+**On the ramp:** a speed indication fault is a frequency fault until proven otherwise: probe gap, harness screening and connector condition are the suspects, in that order, before any LRU is condemned.
+
+**Key terms:** *N1* — The rotational speed of the low-pressure spool and fan, expressed as a percentage of its reference value; the usual thrust-setting parameter on turbofans. *N2* — The rotational speed of the high-pressure (core) spool, expressed as a percentage of its reference value. *Pulse probe (speed sensor)* — A magnetic sensor generating a pulse for each passing tooth or blade, whose frequency is proportional to rotational speed. *Engine pressure ratio (EPR)* — The ratio of turbine discharge (jet pipe) pressure to intake pressure, used as a thrust indication on engines so equipped. *Tachometer generator* — An engine-driven generator whose output frequency is proportional to shaft speed, used in classic tachometer systems.
 
 
 ---
@@ -42,12 +44,12 @@ Thrust itself cannot be weighed in flight, so it is indicated by proxy. On the t
 
 The supporting parameters each have their sensor, and the syllabus lists them as one family. **Oil pressure and temperature**: pressure by a transmitter — a variable-resistance or capacitive element in a bridge, or a direct-reading Bourdon gauge on light aircraft — temperature by a resistance bulb whose changing resistance the indicator reads. **Fuel pressure, temperature and flow**: flow is the worked example — a transmitter in the fuel line, classically an impeller or turbine whose rotation is sensed and converted to a flow rate, integrated by the system into fuel used. Each of these indications guards a limit the engine control also watches; a disagreement between the cockpit indication and the EEC's own value is itself a diagnosis, pointing at the sensor or circuit that one chain has and the other has not.
 
+<img src="/figures/originals/psig-fuel-fig5-34-easa-m14-6-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
+
+*Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
+
+
 Two parameters belong to the shaft and piston worlds. **Manifold pressure** on the piston engine is a simple aneroid gauge reading induction pressure against a sealed vacuum reference — the power gauge of 14.1(c), electrical only in its lighting. **Engine torque** on turboprops and turboshafts is measured where the power leaves: **torquemeters** read the twist of a shaft under load — by phase displacement between two toothed wheels, or by the pressure of oil metered to resist the reaction torque of the reduction gearbox — and display it as percentage torque or shaft horsepower, the primary power indication of the propeller and rotor worlds.
-
-**On the ramp:** torque and manifold pressure are the power gauges of their worlds, as N1 is of the fan's. Know which parameter a type sets power by, and you know which indication failure grounds it.
-
-**Key terms:** *Fuel flow transmitter* — A sensor in the fuel feed line that converts fuel flow into an electrical signal for indication and totalising. *Manifold pressure gauge* — An aneroid instrument indicating induction manifold pressure, the piston engine's primary power reference. *Torquemeter* — A system measuring shaft torque — by shaft twist (phase displacement) or gearbox reaction oil pressure — for power indication. *Resistance bulb* — A temperature sensor whose electrical resistance changes predictably with temperature, used for oil and coolant temperature. *Pressure transmitter* — A sensor converting fluid pressure into an electrical signal, by variable resistance, capacitance or strain effect.
-
 
 <img src="/figures/originals/turbofan-torsion-fig5-21-easa-m14-6-3.jpg" alt="Turbofan engine, torque creating torsion in the shaft" width="720" loading="lazy" decoding="async">
 
@@ -67,9 +69,11 @@ Two parameters belong to the shaft and piston worlds. **Manifold pressure** on t
 <img src="/figures/originals/manifold-pressure-fig5-35-easa-m14-6-3.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
 
 *Figure — Manifold pressure gauge indicating absolute pressure — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-35 (U.S. Government work, public domain).*
-<img src="/figures/originals/psig-fuel-fig5-34-easa-m14-6-3.jpg" alt="Psig read on a fuel pressure gauge" width="720" loading="lazy" decoding="async">
 
-*Figure — Psig read on a fuel pressure gauge — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-34 (U.S. Government work, public domain).*
+
+**On the ramp:** torque and manifold pressure are the power gauges of their worlds, as N1 is of the fan's. Know which parameter a type sets power by, and you know which indication failure grounds it.
+
+**Key terms:** *Fuel flow transmitter* — A sensor in the fuel feed line that converts fuel flow into an electrical signal for indication and totalising. *Manifold pressure gauge* — An aneroid instrument indicating induction manifold pressure, the piston engine's primary power reference. *Torquemeter* — A system measuring shaft torque — by shaft twist (phase displacement) or gearbox reaction oil pressure — for power indication. *Resistance bulb* — A temperature sensor whose electrical resistance changes predictably with temperature, used for oil and coolant temperature. *Pressure transmitter* — A sensor converting fluid pressure into an electrical signal, by variable resistance, capacitance or strain effect.
 
 
 ---

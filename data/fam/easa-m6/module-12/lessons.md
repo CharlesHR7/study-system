@@ -48,6 +48,16 @@ Springs are easy to overlook precisely because they are everywhere and rarely dr
 
 In the engine, the hardest-working springs on the aircraft are the **valve springs** of the piston engine: one or two concentric springs per valve, closing the valve and keeping the valve train in contact through the whole speed range, cycling millions of times at high temperature — the severest fatigue and relaxation duty on the aircraft, which is why valve spring condition and fitted load are checked exactly as the approved data directs. Springs also govern fuel and oil pressure relief valves, hold carburettor and control linkages against their stops, and return mechanisms to their datum positions throughout the powerplant.
 
+<img src="/figures/originals/valve-springs-fig1-26-easa-m6-12-3.jpg" alt="A typical set of valve springs used to dampen oscillations" width="720" loading="lazy" decoding="async">
+
+*Figure — A typical set of valve springs used to dampen oscillations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-26 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/valve-spring-fig1-22-easa-m6-12-3.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
+
+*Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
+
+
 In the flight controls, springs shape what the pilot feels and what the system does when hands come off. **Feel springs** and spring cartridges give artificial feel — a control force that grows with deflection — in powered and boosted control runs. **Spring bungees** in control runs connect a trim or an autopilot servo to the circuit with a force that the pilot can override: push hard enough and the bungee yields, which is exactly the behaviour the design intends. Trim systems use springs and bungee tension to hold a trimmed state and to bias controls toward it. A weakened bungee does not usually announce itself as a failure; it announces itself as a trim that will not quite hold, or a feel that is subtly wrong — defects a pilot reports in words a good technician translates back to a spring.
 
 Around the landing gear, springs hold the geometry honest. **Downlock and uplock springs** pull lock links over-centre and keep them there against vibration; springs retract brake components clear of the discs, return parking-brake and steering mechanisms, and power the emergency extension systems of some types, where a spring — sometimes backed by a free-fall design — is the last means of getting the gear down. A downlock spring that has lost force may still pass a casual hangar check and fail its one real test in turbulence or a hard landing.
@@ -61,14 +71,6 @@ The pattern to carry away is that springs rarely provide the main force of a sys
 **Key terms:** *Valve spring* — the spring that closes an engine valve and keeps the valve train in contact, cycling under the severest fatigue duty on the aircraft. *Feel spring* — a spring, often in a cartridge, that provides artificial control feel increasing with deflection. *Spring bungee* — a spring unit in a control run that transmits force up to a limit, then yields so the pilot can override it. *Downlock spring* — a spring that holds a landing-gear lock link in its locked, over-centre position. *Cowling latch* — a spring-loaded fastener that secures a cowling or access panel and shows visibly when not fully latched.
 
 
-<img src="/figures/originals/valve-springs-fig1-26-easa-m6-12-3.jpg" alt="A typical set of valve springs used to dampen oscillations" width="720" loading="lazy" decoding="async">
-
-*Figure — A typical set of valve springs used to dampen oscillations — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-26 (U.S. Government work, public domain).*
-<img src="/figures/originals/valve-spring-fig1-22-easa-m6-12-3.jpg" alt="Stem keys forming a lock ring to hold valve spring retaining washers in place" width="720" loading="lazy" decoding="async">
-
-*Figure — Stem keys forming a lock ring to hold valve spring retaining washers in place — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-22 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 12.4 — Springs in Service: Failure, Inspection and Stored Energy
@@ -78,6 +80,16 @@ Springs seldom fail dramatically in service. They fail by **losing force, by cra
 Loss of force comes first, because it is the commonest and the quietest failure. A spring held at working deflection relaxes over time, faster if it lives hot; a spring overloaded even once takes a permanent set. Both show the same way: the spring's **free length** — its unloaded length, measured as the approved data specifies — has shrunk, and its load at a specified length has fallen. Where the approved data gives a free-length or load limit, that limit is the verdict: measure, compare, and replace a spring that falls outside it. A spring is not stretched back, re-tempered on the bench, or "given a bit more" by any local art. Restoration of a spring is manufacture, and manufacture belongs to the maker.
 
 Cracking comes second. Fatigue cracks begin at the surface, typically at a corrosion pit, a scratch, a nick from careless handling, or the sharp bend where an extension spring meets its hook. **Corrosion is therefore a structural defect on a spring, not a cosmetic one**: pitting concentrates stress exactly where the wire is most highly worked. Inspection is visual and tactile — coils examined for pitting, cracks, distortion, chafing between coils and loss of protective finish, ends examined hardest of all. A cracked spring is a failed spring, full stop; a heavily corroded spring is a spring already on its way, and the approved data's limits decide its fate. Clean springs only by the methods the data permits, protect them as the data directs, and handle them as what they are — highly stressed components, not bent wire for the scrap bin of the bench.
+
+<img src="/figures/originals/pitting-corrosion-fig6-5-easa-m6-12-4.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/types-of-fig8-9-easa-m6-12-4.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*
+
 
 Third, and the one that injures people: **stored energy**. A spring under load is energy waiting for a path, and the path is often the technician's hands when the last restraint is removed. Large springs — gear and door springs, bungee units, spring cartridges — are removed and installed with the restraint, sequence and tooling the approved data specifies, with the load relieved in the controlled order the procedure sets out. The rules of thumb are absolute: never let a compressed or extended spring be the only thing holding a mechanism you are unbolting; never position your body in line with a spring's release path; never heat a spring to free a seized fitting; and treat an unfamiliar spring assembly as loaded until the data proves it is not. More than one technician has been hurt by a spring that "was only small".
 
@@ -110,10 +122,4 @@ Disposition closes the lesson. Springs are replaced, not repaired, unless the ap
 | Free length | The unloaded length of a spring, used as an inspection check of its condition |
 | Stored energy | The energy held in a deflected spring, released suddenly if restraint is removed uncontrolled |
 
-<img src="/figures/originals/pitting-corrosion-fig6-5-easa-m6-12-4.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
 
-*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/types-of-fig8-9-easa-m6-12-4.jpg" alt="Types of pitting corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Types of pitting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-9 (U.S. Government work, public domain).*

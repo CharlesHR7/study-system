@@ -8,6 +8,11 @@
 
 A bearing's condition is judged by hand and eye before it is judged by any instrument, and the first test is the oldest: **a clean, lubricated bearing, held by one race and turned slowly by the other, must rotate smoothly, freely and quietly**, without roughness, catching, or tight spots through the whole revolution. The fingertips are the instrument — roughness felt through the race is damage on the rolling surfaces, and a bearing that feels gritty, notchy or dry-and-rattly has already given its evidence. Spinning a bearing fast — and never with compressed air, which can overspeed an unloaded bearing to destruction and throws its lubricant out as it goes — tells nothing that slow rotation does not tell better, and risks the bearing and the examiner together.
 
+<img src="/figures/originals/bearing-stress-fig4-2-easa-m7-11-1.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
+
+*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
+
+
 Before any of that, the bearing must be **cleaned**, and cleaning is a controlled process, not a wash. The bearing is cleaned in the approved solvent or cleaning method for its type, worked gently so the rolling elements move through the solution, dried without spinning it on an air jet, and protected from the moment it is clean — because **a clean bearing is at its most vulnerable**: no lubricant film, bare precision surfaces, and every particle of shop dirt a potential defect pressed into a raceway at the first rotation. Bearings are cleaned and inspected in a clean area, handled with clean hands or gloves, and if they are not to be fitted at once, they are lubricated and wrapped again. Sealed and shielded bearings are a separate case: they are not opened, soaked or re-greased unless the approved data provides for it — their lubricant is sealed in for their life, and the shop's cleaning enthusiasm ends their life early.
 
 Inspection follows cleaning immediately, under good light and magnification. The examiner works around the bearing systematically: **raceways for scoring, pitting, discoloration and indentation; rolling elements for flats, chips and corrosion; cages for cracks, distortion and worn pockets; races for cracks, fretting on their seating faces and damage to bores and outside diameters**. Each surface is read against the defect catalogue of Lesson 11.3, and the bearing is turned slowly as it is examined so that every element passes through the loaded zone of the inspection. Bearings that can be measured are measured where the data requires — internal clearance, run-out, dimensions against limits — because some condemnations are numerical and not visible at all.
@@ -17,10 +22,6 @@ The handling rules that surround all of this are part of the lesson: bearings ar
 **On the ramp:** test a bearing slowly, in a quiet moment, with clean dry hands before lubrication and again after. Roughness you can feel at walking pace is damage; speed only hides it and air only adds to it.
 
 **Key terms:** *Bearing* — a component that supports a rotating or moving part on rolling or sliding contact, carrying load with low friction. *Raceway* — the hardened track on the inner or outer race on which the rolling elements run. *Cage* — the component that separates and spaces the rolling elements around the raceway; also called a separator or retainer. *Internal clearance* — the total movement possible between the races of an unmounted bearing, measured against the data's limits. *Sealed bearing* — a bearing with its lubricant enclosed by seals for its service life, not opened or re-greased unless the data provides for it.
-
-<img src="/figures/originals/bearing-stress-fig4-2-easa-m7-11-1.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
-
-*Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
 
 
 ---
@@ -47,15 +48,16 @@ The defect catalogue of a bearing is a record of its life written on its surface
 
 Wear and fatigue give the next entries. **Spalling — also called flaking** — is the breaking away of material from the raceway or rolling element surface: the end stage of rolling-contact fatigue, in which cracks grown beneath the surface finally release a fragment, leaving a rough crater that sheds debris into the rest of the bearing. **Scoring and scratching** run in the direction of rotation and speak of debris or a failed lubricant film. **Pitting and corrosion** mark the surfaces where moisture or corrosive fluids reached bare metal — a stored bearing unprotected, a seal failed in service. **Discoloration** — the straw, blue or dark tempering colours on races and elements — is the bearing's own thermometer record: it has overheated, from starvation, over-filling, overload or a failing neighbour, and overheated steel has lost hardness as surely as it has changed colour.
 
+<img src="/figures/originals/pitting-corrosion-fig6-5-easa-m7-11-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
+
+
 Mechanical damage completes the catalogue: **cracked or distorted cages**, which let the elements bunch and skew; **fractured races**, from mounting forces applied through the rolling elements or from a shaft or housing out of true; **fretting on the seating surfaces**, where a loose fit has let the race creep and rub; and **electrical pitting**, a fine cratering or fluting of the raceway where current has passed through the bearing — a defect of certain electrical machines that the inspector must know exists to recognise. None of these defects is repairable at the bench. **A defective bearing is replaced**, and the catalogue's purpose is not to grade how much longer it might last, but to identify what it suffered — because Lesson 11.4's causes are read directly off this lesson's defects, and replacing the bearing without reading it invites the cause to consume the new one.
 
 **On the ramp:** photograph or keep a condemned bearing until its defect has been read and recorded. The bearing is evidence: once it is in the bin, the cause it was carrying is gone with it.
 
 **Key terms:** *True brinelling* — indentations in the raceway at rolling-element spacing, pressed in by impact or excessive static load. *False brinelling* — wear depressions at rolling-element spacing caused by vibration while the bearing is stationary. *Spalling* — the breaking away of surface material as the end stage of rolling-contact fatigue; also called flaking. *Scoring* — lines worn in the direction of rotation by debris or a failed lubricant film. *Discoloration* — tempering colours on bearing steel indicating overheating and loss of hardness.
-
-<img src="/figures/originals/pitting-corrosion-fig6-5-easa-m7-11-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — pitting corrosion — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-5 (U.S. Government work, public domain).*
 
 
 ---

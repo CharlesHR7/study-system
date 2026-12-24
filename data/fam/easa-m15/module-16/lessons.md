@@ -32,24 +32,26 @@ Gearbox health is oil-system health: it has its own chip detectors, its own filt
 
 The turboprop's pilot works one lever per engine, and behind it the **integrated control** does two jobs at once: the **fuel control** schedules the gas generator, and the **propeller control (governor)** schedules blade angle to hold the demanded propeller speed — in the air, the lever demands power and the propeller governor holds rpm by varying pitch (the constant-speed principle); on the ground, the lever passes into the **beta range**, where it controls blade angle directly for taxi thrust and reverse. The two controls are coordinated mechanically or electronically so that fuel and pitch always agree: pitch without fuel is drag, fuel without pitch is overspeed.
 
+<img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-24-easa-m15-16-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+
 On FADEC turboprops the integration is electronic and total — one control unit governing gas generator, propeller and protection together. Either way, the rigging and functional checks of the coordination are the sub-module's maintenance core: lever travels, governor response, beta and reverse operation, and the feathering system (manual and automatic) proved end-to-end. Propeller overspeed and underspeed behaviour is tested against the manual's numbers, not against feel.
-
-**On the ramp:** after any control work on a turboprop, the proof is a ground run through the lever's whole travel — flight range, beta, reverse, feather — each doing exactly what the manual says, in order.
-
-**Key terms:** *Propeller governor* — The control that varies blade angle to hold a demanded propeller speed. *Beta range* — The ground operating range in which the power lever controls blade angle directly, including reverse. *Constant-speed propeller* — A propeller whose governor holds selected rpm by varying blade angle. *Feathering* — Turning the blades to the angle of minimum drag and rotation, used after shutdown of an engine in flight. *Integrated control* — The coordination of fuel control and propeller control so power and pitch always agree.
-
 
 <img src="/figures/originals/feathering-installation-fig7-57-easa-m15-16-3.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-3.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+**On the ramp:** after any control work on a turboprop, the proof is a ground run through the lever's whole travel — flight range, beta, reverse, feather — each doing exactly what the manual says, in order.
 
-*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
-<img src="/figures/originals/constant-speed-fig7-24-easa-m15-16-3.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
-
-*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+**Key terms:** *Propeller governor* — The control that varies blade angle to hold a demanded propeller speed. *Beta range* — The ground operating range in which the power lever controls blade angle directly, including reverse. *Constant-speed propeller* — A propeller whose governor holds selected rpm by varying blade angle. *Feathering* — Turning the blades to the angle of minimum drag and rotation, used after shutdown of an engine in flight. *Integrated control* — The coordination of fuel control and propeller control so power and pitch always agree.
 
 
 ---
@@ -58,6 +60,16 @@ On FADEC turboprops the integration is electronic and total — one control unit
 
 A propeller released from its load — a failed shaft, a governor failure at fine pitch — will overspeed in seconds toward destruction, so the turboprop carries **overspeed safety devices** in layers, and the syllabus names the family. The **overspeed governor** is an independent governor that, above its set speed, drives the blades toward coarse pitch (or dumps the oil that holds them fine) regardless of the main governor's demand. **Negative torque sensing (NTS)** detects the propeller driving the engine — the failed-engine case, where windmilling drag is enormous — and drives the blades toward feather to cut the drag. **Auto-feather** systems, armed for take-off, feather a failed engine's propeller automatically when torque collapses, while the crew's hands are fullest.
 
+<img src="/figures/originals/constant-speed-fig7-24-easa-m15-16-4.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-4.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
+
+*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
+
+
 Each device has a ground test, and the tests are flown on the ground exactly as the manual writes them — NTS and auto-feather checks are scheduled items whose passing is recorded, because a protection that has never been proved is a hope, not a system. The devices also explain the turboprop's accident history: the accidents happened when a layer was absent, unarmed, or untested.
 
 **On the ramp:** never sign an overspeed-protection test you did not watch pass. The test is the only time the device speaks; believe it only when you have heard it.
@@ -65,18 +77,6 @@ Each device has a ground test, and the tests are flown on the ground exactly as 
 **Key terms:** *Overspeed governor* — An independent governor that drives the blades toward coarse pitch if propeller speed exceeds its setting. *Negative torque sensing (NTS)* — A system that detects the propeller driving the engine and moves the blades toward feather to reduce drag. *Auto-feather* — A system that automatically feathers the propeller of an engine whose torque collapses, typically armed for take-off. *Feathering* — Turning the blades to the angle of minimum drag and rotation, used after shutdown of an engine in flight. *Windmilling* — Rotation of an engine or propeller driven by the airflow rather than by power.
 
 **Licence bridge:** sub-module **15.16 Turboprop Engines** is examined at **Level 2** for **Category B1 (B1.1/B1.3)** (general knowledge, applicable in practice) and at **Level 1** for **Category A (A1/A3)** (familiarisation). The Module 15 examinations, under Appendix II to Part-66, are **Category A — 60 multiple-choice questions in 75 minutes** and **Category B1 — 92 multiple-choice questions in 115 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 15 exists only in the Category A and Category B1 tracks. The Module 15 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-<img src="/figures/originals/constant-speed-fig7-24-easa-m15-16-4.jpg" alt="Constant speed non-feathering propeller" width="720" loading="lazy" decoding="async">
-
-*Figure — Constant speed non-feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-24 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/constant-speed-fig7-25-easa-m15-16-4.jpg" alt="Constant-speed feathering propeller" width="720" loading="lazy" decoding="async">
-
-*Figure — Constant-speed feathering propeller — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-25 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/feathering-installation-fig7-57-easa-m15-16-4.jpg" alt="Typical feathering installation" width="720" loading="lazy" decoding="async">
-
-*Figure — Typical feathering installation — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-57 (U.S. Government work, public domain).*
 
 
 ---

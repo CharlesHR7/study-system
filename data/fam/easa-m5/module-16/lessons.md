@@ -20,13 +20,6 @@ Protection is layered into the aircraft's bones: the metal airframe as a **Farad
 
 Energy from outside reaches electronics by four roads, and naming them is the diagnostic skill. **Conducted**: along wires — power lines and signal looms carry transients straight to pins. **Inductive/capacitive coupling**: a loom running beside a struck or noisy run picks up its neighbour's energy — the reason looms are segregated and shields earthed as drawn. **Radiated**: fields entering through apertures — windows, composite panels, seams — onto internal wiring or boards. **Electrostatic discharge in flight**: precipitation static and its corona discharges, whose noise once plagued radios and whose control (static wicks, conductive coatings) is the airframe's quiet housekeeping.
 
-Design answers each road: **shielding** against radiated and coupled energy, **filtering and surge suppression** at the conducted door, **segregation** of looms by sensitivity, **composite airframes'** embedded conductive mesh restoring the cage that carbon fibre alone does not provide. Maintenance preserves each answer or silently repeals it — the shield drain left off, the loom re-routed against its segregation, the mesh repair made without its conductive layer. The environment notices every repeal, on its own schedule.
-
-**On the ramp:** re-route nothing casually. A loom's path is an EMC design decision; the 'neater' route you invent may marry a victim loom to a lightning path for the life of the aircraft.
-
-**Key terms:** *Coupling* — The transfer of electromagnetic energy from a source to a victim circuit — conducted, inductive, capacitive or radiated. *Shielding (cable)* — A conductive screen around cables, bonded to structure, that intercepts coupled energy and returns it without entering the signal conductors. *Segregation (looms)* — The designed separation of wiring by category and sensitivity, preventing coupling between sources and victims. *Static wick* — A discharge point fitted to trailing edges that bleeds precipitation static quietly into the air, preventing noisy corona discharge.
-
-
 <img src="/figures/originals/flyweight-contacts-fig4-36-easa-m5-16-2.jpg" alt="Flyweight contacts body, releasing impulse coupling to spin" width="720" loading="lazy" decoding="async">
 
 *Figure — Flyweight contacts body, releasing impulse coupling to spin — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-36 (U.S. Government work, public domain).*
@@ -35,9 +28,18 @@ Design answers each road: **shielding** against radiated and coupled energy, **f
 <img src="/figures/originals/impulse-coupling-fig4-33-easa-m5-16-2.jpg" alt="Parts of an impulse coupling" width="720" loading="lazy" decoding="async">
 
 *Figure — Parts of an impulse coupling — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-33 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/impulse-coupling-fig4-34-easa-m5-16-2.jpg" alt="Impulse coupling on a magneto" width="720" loading="lazy" decoding="async">
 
 *Figure — Impulse coupling on a magneto — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-34 (U.S. Government work, public domain).*
+
+
+Design answers each road: **shielding** against radiated and coupled energy, **filtering and surge suppression** at the conducted door, **segregation** of looms by sensitivity, **composite airframes'** embedded conductive mesh restoring the cage that carbon fibre alone does not provide. Maintenance preserves each answer or silently repeals it — the shield drain left off, the loom re-routed against its segregation, the mesh repair made without its conductive layer. The environment notices every repeal, on its own schedule.
+
+**On the ramp:** re-route nothing casually. A loom's path is an EMC design decision; the 'neater' route you invent may marry a victim loom to a lightning path for the life of the aircraft.
+
+**Key terms:** *Coupling* — The transfer of electromagnetic energy from a source to a victim circuit — conducted, inductive, capacitive or radiated. *Shielding (cable)* — A conductive screen around cables, bonded to structure, that intercepts coupled energy and returns it without entering the signal conductors. *Segregation (looms)* — The designed separation of wiring by category and sensitivity, preventing coupling between sources and victims. *Static wick* — A discharge point fitted to trailing edges that bleeds precipitation static quietly into the air, preventing noisy corona discharge.
 
 
 ---

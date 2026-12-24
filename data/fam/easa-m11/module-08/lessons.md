@@ -50,6 +50,16 @@ The **galley** is the cabin's industrial corner: ovens, boilers, coffee makers a
 
 The furnishing module closes in the hold and at the door. **Cargo handling and retention equipment** is the furnishing face of Module 11.3's loading system: the **side guides, locks, nets and tie-downs** of the passenger aircraft's bulk and containerised holds, the **cargo barrier net** that separates hold from pressure bulkhead, and the restraint of loose items — each with the same philosophy as the freighter's system: cargo stays where it was put, under flight and crash loads, because a shifting load changes the centre of gravity, damages structure and systems, and can jam controls and doors. Retention equipment is inspected for the wear its daily use guarantees: bent locks, frayed nets, missing tie-down rings are airworthiness findings.
 
+<img src="/figures/originals/tiedown-points-fig1-11-easa-m11-8-4.jpg" alt="Common tie-down points" width="720" loading="lazy" decoding="async">
+
+*Figure — Common tie-down points — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/tiedown-knots-fig1-10-easa-m11-8-4.jpg" alt="Knots commonly used for aircraft tie-down" width="720" loading="lazy" decoding="async">
+
+*Figure — Knots commonly used for aircraft tie-down — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-10 (U.S. Government work, public domain).*
+
+
 **Airstairs** — the self-contained stair carried in or under the door of some types — close the syllabus row: a structural door and a stair in one, with its own extension mechanism, handrails, locks and the interlocks that prove it stowed for flight. The airstair's servicing belongs with the doors of Module 11.3: latches, indication and the structural condition of a component that is both entrance and airframe.
 
 Together the two topics state 11.7's closing principle: on an aeroplane, everything carried is either restrained, attached or stowed — and the equipment that does the restraining is itself equipment, with a maintenance life.
@@ -59,14 +69,6 @@ Together the two topics state 11.7's closing principle: on an aeroplane, everyth
 **Key terms:** *Barrier net* — The net separating a cargo hold from the adjacent structure, restraining cargo against forward loads. *Tie-down* — A fitting and strap system securing loose cargo to the hold floor structure. *Cargo retention* — The equipment and arrangements holding cargo in position under flight and crash loads. *Airstair* — A self-contained stair integral with an aircraft door, stowed for flight. *Unit load device restraint* — The locks and guides holding containers and pallets in the loading system.
 
 **Licence bridge:** — **Sub-module 11.7, Equipment and furnishings (ATA 25)** — (a) Emergency equipment at **Level 2 for every subcategory (A1, A2, B1.1, B1.2, B1.E and B3)**; (b) Cabin and cargo layout at **Level 1 for A1, A2, B1.1, B1.2 and B1.E, and not required for B3**. The Module 11 examination is: **A1 (11A) 108 questions in 135 minutes · A2 (11B) 72 in 90 minutes · B1.1 (11A) 140 in 175 minutes · B1.2 (11B) 100 in 125 minutes · B3 (11C) 60 in 75 minutes**, pass mark **75 percent**, **no essays**. The Module 11 bank on this site is preparation, not the examination.
-
-<img src="/figures/originals/tiedown-points-fig1-11-easa-m11-8-4.jpg" alt="Common tie-down points" width="720" loading="lazy" decoding="async">
-
-*Figure — Common tie-down points — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-11 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/tiedown-knots-fig1-10-easa-m11-8-4.jpg" alt="Knots commonly used for aircraft tie-down" width="720" loading="lazy" decoding="async">
-
-*Figure — Knots commonly used for aircraft tie-down — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-10 (U.S. Government work, public domain).*
 
 
 ---

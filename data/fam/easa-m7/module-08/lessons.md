@@ -14,13 +14,14 @@ Rivets themselves divide by how they are installed and by the head they present.
 
 Spacing is where the joint is won or lost, and the syllabus names its terms precisely. **Pitch is the distance between the centres of adjacent rivets in the same row.** Transverse pitch — row spacing — is the distance between parallel rows. **Edge distance, sometimes called margin, is the distance from the centre of a rivet hole to the nearest edge of the sheet.** Each has a failure hiding behind it. Pitch too close, and the sheet tears from hole to hole like a postage stamp. Pitch too wide, and the sheets gap between rivets, fret, and let the weather in. Edge distance too small, and the rivet shears out through the edge of the sheet under load. The actual minimum and maximum values for a given repair are the manufacturer's figures, given in the structural repair manual and approved data; the general practice taught from standard references such as AC 43.13 is that pitch commonly runs at roughly three to eight times the rivet diameter, and the technician's duty is to understand why those limits exist and to take the exact numbers from the data for the job in front of him.
 
-**On the ramp:** before you drill a single hole on a repair, read the spacing off the approved data and mark it out — pitch, row spacing and edge distance — in full, on the metal. A joint laid out wrong cannot be driven right.
-
-**Key terms:** *Riveted joint* — a permanent joint in which sheets are clamped between the manufactured and driven heads of upset rivets, carrying load mainly in shear. *Pitch* — the distance between the centres of adjacent rivets in the same row. *Edge distance* — the distance from the centre of a rivet hole to the nearest edge of the sheet; also called margin. *Lap joint* — a joint in which the sheets overlap and the rivets pass through the overlap, working in single shear. *Blind rivet* — a rivet designed to be set from one side only, used where the back of the joint is inaccessible and the approved data permits it.
-
 <img src="/figures/originals/single-lap-fig4-5-easa-m7-8-1.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
 
 *Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
+
+
+**On the ramp:** before you drill a single hole on a repair, read the spacing off the approved data and mark it out — pitch, row spacing and edge distance — in full, on the metal. A joint laid out wrong cannot be driven right.
+
+**Key terms:** *Riveted joint* — a permanent joint in which sheets are clamped between the manufactured and driven heads of upset rivets, carrying load mainly in shear. *Pitch* — the distance between the centres of adjacent rivets in the same row. *Edge distance* — the distance from the centre of a rivet hole to the nearest edge of the sheet; also called margin. *Lap joint* — a joint in which the sheets overlap and the rivets pass through the overlap, working in single shear. *Blind rivet* — a rivet designed to be set from one side only, used where the back of the joint is inaccessible and the approved data permits it.
 
 
 ---
@@ -29,23 +30,25 @@ Spacing is where the joint is won or lost, and the syllabus names its terms prec
 
 Riveting is a two-sided trade, and its tools divide by which side of the sheet they work on. On the head side, the **rivet gun** — a pneumatic hammer — drives the rivet through a **rivet set** whose cup matches the manufactured head. On the back side, the **bucking bar**, a shaped mass of steel held by the second technician (or by the same pair of hands on small work), provides the reaction against which the shank upsets to form the driven head. Gun, set and bar are a matched system: the set must fit the head form, the bar must be heavy enough and shaped to reach the rivet, and the gun's power must suit the rivet's size and material. Too light a blow pattern leaves the rivet under-driven; too heavy, and the sheet is damaged around the hole.
 
+<img src="/figures/originals/bucking-bars-fig4-83-easa-m7-8-2.jpg" alt="Bucking bars" width="720" loading="lazy" decoding="async">
+
+*Figure — Bucking bars — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-83 (U.S. Government work, public domain).*
+
+
 Where access and size allow, the **rivet squeezer** replaces gun and bar altogether. Hand and pneumatic squeezers close on the rivet like pliers, compressing the shank in one controlled stroke. Squeezed rivets are the most consistent rivets a shop produces — the upset is even, the heads are undistorted and the sheet takes no hammering — which is why the squeezer is the first choice wherever its throat can reach and the rivet size is within its capacity. Its limits are reach and force: deep inside a structure, or on the largest rivets, the gun and bar still rule.
 
 Flush work adds its own tooling. A countersunk rivet needs a recess for its head, and thin sheet cannot be machined with a countersink without cutting the hole into a knife edge. The answer is **dimpling**: a pair of matched dies — a punch and a die — pressed or struck into the sheet to form a neat conical depression that receives the rivet head. **Dimpling dies must match the rivet's head angle and size**, and the dimple must be formed fully, without cracking the sheet at its rim — a risk that grows with harder alloys and tight radii, and one reason some materials are dimpled warm or not at all, exactly as the approved data directs. Where the sheet is thick enough, the recess is instead machined with a countersink cutter, run in a cage that controls depth so every hole in the row matches.
+
+<img src="/figures/originals/dimpling-techniques-fig4-95-easa-m7-8-2.jpg" alt="Dimpling techniques" width="720" loading="lazy" decoding="async">
+
+*Figure — Dimpling techniques — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-95 (U.S. Government work, public domain).*
+
 
 Around these headline tools sits the supporting kit the lesson expects you to know: drills and drill stops to make holes of the correct size without breaking through into structure behind; a **rivet cutter** to trim rivet shanks to the correct protrusion before driving; cleco-type temporary fasteners to hold the joint assembled and aligned while it is drilled and before it is riveted; deburring tools, because a burr between the sheets becomes a gap in the joint; and files and gauges to check the result. None of this is decoration. Each tool exists because one specific way of spoiling a joint was met often enough to deserve a defence.
 
 **On the ramp:** match the set to the rivet head and test-drive on scrap of the same thickness and material before you touch the aircraft. The first rivet of the day should never be the one that counts.
 
 **Key terms:** *Rivet gun* — the pneumatic hammer that drives the rivet through a fitted set against the bucking bar. *Bucking bar* — the shaped steel mass held against the rivet shank to form the driven head as the gun drives. *Rivet set* — the interchangeable gun attachment whose cup matches the form of the rivet's manufactured head. *Rivet squeezer* — a hand or pneumatic tool that upsets the rivet by compression in one stroke, used where its throat can reach. *Dimpling* — forming a conical depression in thin sheet with matched dies to receive a flush rivet head, where the sheet is too thin to countersink.
-
-
-<img src="/figures/originals/bucking-bars-fig4-83-easa-m7-8-2.jpg" alt="Bucking bars" width="720" loading="lazy" decoding="async">
-
-*Figure — Bucking bars — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-83 (U.S. Government work, public domain).*
-<img src="/figures/originals/dimpling-techniques-fig4-95-easa-m7-8-2.jpg" alt="Dimpling techniques" width="720" loading="lazy" decoding="async">
-
-*Figure — Dimpling techniques — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-95 (U.S. Government work, public domain).*
 
 
 ---
@@ -62,6 +65,11 @@ A riveted joint is inspected twice: rivet by rivet as it is driven, and as a fin
 
 The defect list is short enough to memorise and specific enough to act on. A **clinched rivet** has its driven head tipped over to one side instead of formed squarely — the bucking bar slipped or the gun was not held square, and the head bears on an edge rather than across the hole. **Cut or marked heads** show where the set has bitten into the manufactured head or the sheet, and cuts in the sheet around the hole are worse than marks on the rivet: they are stress raisers in the structure itself. Gaps between the sheets, checked with a thin feeler gauge at the joint's edge, mean the parts were not held together as they were driven, and a joint with a gap has lost both strength and sealing. **Cracked dimples and countersinks** — small radial cracks at the rim — condemn the hole, not just the rivet. And a rivet loose in its hole, which may show as a dark fretting ring around the head — the hangar calls it a **smoking rivet** — has already begun to fail in service and is a defect of the joint, not a cosmetic blemish.
 
+<img src="/figures/originals/smoking-rivet-fig4-172-easa-m7-8-3.jpg" alt="Smoking rivet" width="720" loading="lazy" decoding="async">
+
+*Figure — Smoking rivet — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-172 (U.S. Government work, public domain).*
+
+
 Inspection is by eye first, with good light and the joint clean, supplemented by touch — a loose rivet can often be felt — and by the simple gauges of the trade: the rivet gauge that checks driven-head proportions, the feeler blade for gaps, and the light tap test by which an experienced ear separates a tight rivet's ring from a loose one's thud. What inspection must never be is a negotiation. **A defective rivet is drilled out and replaced** — carefully, with the drill centred on the head so the hole is not enlarged or elongated — because a hole damaged by careless removal has quietly changed the repair: the next rivet size up is a decision for the approved data, not for the drill hand. Where the data gives limits — how many defective rivets in a row or a joint may be replaced, what oversize is permitted — those limits govern, and they are read, not remembered approximately.
 
 Finally, the finished joint is read as a whole. Rows should run true, pitch and edge distance as laid out, flush heads sitting neither proud nor sunken beyond the limits the data allows, and no drill wander, tool marks or distortion in the surrounding skin. **The inspector is looking for a joint that looks inevitable** — as if it could not have been made any other way. Anything that draws the eye is a question, and the question is answered against the data before the panel is closed over it.
@@ -69,10 +77,6 @@ Finally, the finished joint is read as a whole. Rows should run true, pitch and 
 **On the ramp:** inspect while the bucking bar is still in your other hand, rivet by rivet. A defect found at driving costs one rivet; the same defect found after the panel is closed costs the panel, the access and the shift.
 
 **Key terms:** *Driven head* — the head formed on the rivet shank during installation, judged by its proportions against the shank diameter; also called the shop head. *Clinched rivet* — a rivet whose driven head has tipped over to one side instead of forming squarely over the hole. *Smoking rivet* — a loose rivet showing a dark fretting deposit around its head, indicating movement in the joint. *Rivet gauge* — a simple gauge used to check the diameter and height of a driven head against standard proportions. *Feeler gauge* — a set of thin blades of known thickness, used here to check for gaps between the sheets of a joint.
-
-<img src="/figures/originals/smoking-rivet-fig4-172-easa-m7-8-3.jpg" alt="Smoking rivet" width="720" loading="lazy" decoding="async">
-
-*Figure — Smoking rivet — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-172 (U.S. Government work, public domain).*
 
 
 ---

@@ -12,13 +12,14 @@ What the eye is looking for is the syllabus's catalogue of **defect types**: cra
 
 Where the defect is **corrosion**, the syllabus names the full treatment cycle and this lesson teaches it as one indivisible sequence. **Removal**: all corrosion products are removed by the method the data approves for that material and location — mechanical blending, abrasion or chemical treatment — until clean parent metal remains, because corrosion left in the bottom of a pit is corrosion still working. **Assessment**: the depth of metal lost is measured and compared with the limits in the approved data; within limits, the repair proceeds; beyond them, the part is repaired to an approved scheme or replaced, and Lesson 19.2 takes up that road. **Reprotection**: the cleaned, blended area — bare metal at its most vulnerable — receives the specified protective treatment and coating system promptly, restoring the barrier whose failure allowed the attack. Skip any step and the cycle fails: removal without assessment may certify a part already too thin; assessment without reprotection guarantees the defect's return.
 
-**On the ramp:** clean before you inspect and light what you clean. The majority of "suddenly discovered" serious defects were visible for months to anyone who opened the panel, washed the area and shone a torch across it at the right angle.
-
-**Key terms:** *Visual inspection* — the systematic examination of a surface by eye, aided by light, mirrors and magnification, under conditions of access and cleanliness that give defects a chance to be seen. *Defect* — any condition — crack, corrosion, damage, wear, leakage or insecurity — that departs from the approved state of the item. *Corrosion* — the deterioration of a metal by chemical or electrochemical attack from its environment. *Blend-out* — the smooth, gradual removal of material to eliminate damage or corrosion without creating a stress concentration. *Reprotection* — restoring the protective treatment and coating system to an area after corrosion removal or repair.
-
 <img src="/figures/originals/blend-multiple-fig8-25-easa-m7-19-1.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
 
 *Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
+
+**On the ramp:** clean before you inspect and light what you clean. The majority of "suddenly discovered" serious defects were visible for months to anyone who opened the panel, washed the area and shone a torch across it at the right angle.
+
+**Key terms:** *Visual inspection* — the systematic examination of a surface by eye, aided by light, mirrors and magnification, under conditions of access and cleanliness that give defects a chance to be seen. *Defect* — any condition — crack, corrosion, damage, wear, leakage or insecurity — that departs from the approved state of the item. *Corrosion* — the deterioration of a metal by chemical or electrochemical attack from its environment. *Blend-out* — the smooth, gradual removal of material to eliminate damage or corrosion without creating a stress concentration. *Reprotection* — restoring the protective treatment and coating system to an area after corrosion removal or repair.
 
 
 ---
@@ -43,6 +44,11 @@ When the eye cannot reach the defect — because it is inside the material, unde
 
 **Penetrant inspection** finds defects **open to the surface**. The cleaned surface is coated with a penetrant — in the colour-contrast method this course's practical training uses, a vivid red dye — which seeps into any surface-breaking crack; the excess is removed, and a developer draws the trapped penetrant back out, spreading it into an indication far wider and more visible than the crack itself. It works on any non-porous material, metal or not, and it is cheap and portable; its limits are absolute — a defect that does not break the surface is invisible to it, and a dirty or painted surface defeats it before it starts. **Magnetic particle inspection** magnetises a **ferromagnetic** part — steel, never aluminium or titanium — so that a crack distorts the magnetic field and gathers applied magnetic particles into a visible line; it finds surface and shallow sub-surface cracks in steels with great sensitivity, and is physically impossible on non-magnetic materials.
 
+<img src="/figures/originals/dye-penetrant-fig10-9-easa-m7-19-3.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
+
 **Eddy current inspection** induces small circulating currents in a **conductive** material and reads their disturbance: a crack crossing the current's path changes the signal, which makes the method the specialist for small cracks around fastener holes, for sub-surface cracks in layered structure, and for conductivity checks that reveal heat damage or material mix-ups — with the depth of inspection limited and the interpretation demanding a trained operator. **Ultrasonic inspection** sends high-frequency sound into the material and reads the echoes: it measures thickness, finds internal flaws and laminar defects, and inspects bonds, reaching depths no other portable method matches, at the price of needing couplant, access and skill to read its traces. **Radiographic inspection** passes X-rays or gamma rays through the part onto film or a detector: internal voids, inclusions, trapped water and hidden corrosion appear as an image — powerful, genuinely volumetric, and fenced about with radiation safety that governs where and how it may be used. The **borescope** closes the list and returns to the eye: a rigid or flexible optical instrument that carries vision inside engines, gearboxes and closed structure through existing apertures, finding damage, corrosion and foreign objects in places that would otherwise demand complete disassembly to see.
 
 The professional rule binding the six together: **the maintenance data specifies the method**. The AMM, the SRM and the NDT manual choose the technique, the procedure and the acceptance criteria for each inspection task, and the person performing it must be trained and, where the system requires, approved for that method. Improvising a different method because the specified one is inconvenient produces a result that means nothing.
@@ -50,10 +56,6 @@ The professional rule binding the six together: **the maintenance data specifies
 **On the ramp:** match the method to the defect you are hunting before you reach for the kit. Penetrant will never find a sub-surface void, ultrasonics will never be hurried by optimism, and a borescope finding is only as good as the access route and the light at its tip.
 
 **Key terms:** *Penetrant inspection* — NDT using a dye drawn into surface-breaking defects and developed into visible indications; finds only defects open to the surface. *Eddy current inspection* — NDT reading disturbances in currents induced in conductive material; detects surface and near-surface cracks, notably at fastener holes. *Ultrasonic inspection* — NDT reading echoes of high-frequency sound in the material; measures thickness and finds internal and laminar flaws. *Magnetic particle inspection* — NDT magnetising a ferromagnetic part so cracks gather magnetic particles into visible indications. *Radiographic inspection* — NDT imaging the interior of a part with X-rays or gamma rays; reveals voids, inclusions and hidden corrosion.
-
-<img src="/figures/originals/dye-penetrant-fig10-9-easa-m7-19-3.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
-
-*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
 
 
 ---
@@ -67,6 +69,16 @@ The last lesson of the sub-module is where the others are cashed in, because alm
 **Reassembly** reverses the process under the same discipline: parts clean and verified as the correct items, new seals and consumables, fasteners torqued and locked by the specified methods, rigging and clearances set to the manual's figures rather than to "about where it was", and independent inspection where the task requires it. It closes, always, with the **functional or operational test the data specifies** — the system run, the control travelled stop to stop, the leak check made under pressure — and with the record of that test, because an untested reassembly is a hypothesis, not a repair.
 
 **Troubleshooting**, part (e) of the syllabus, is the diagnostic discipline that decides what gets disassembled in the first place. Its method is the opposite of the parts-swapping it replaces: **confirm the symptom** first, since a defect misreported is a defect mis-hunted; gather the evidence — built-in test results, history, the circumstances of the failure; then work the **fault isolation data**, whose logic trees and charts narrow the system to the faulty element by test and measurement, one hypothesis at a time. The faulty unit is replaced or repaired, and the cure is **verified by test** under the conditions that produced the symptom. Where the fault will not reproduce, the honest entries are made and the monitoring the data allows is set up — "no fault found" is a finding to record, never a licence to change parts until the paperwork looks better. Diagnosis, done this way, is the maintainer's highest skill: it is the difference between the engineer the fleet trusts with its difficult defects and the one who merely services them.
+
+<img src="/figures/originals/troubleshooting-flowchart-fig4-22-easa-m7-19-4.jpg" alt="Troubleshooting flowchart" width="720" loading="lazy" decoding="async">
+
+*Figure — Troubleshooting flowchart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/battery-troubleshooting-fig9-39-easa-m7-19-4.jpg" alt="Battery troubleshooting guide" width="720" loading="lazy" decoding="async">
+
+*Figure — Battery troubleshooting guide — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-39 (U.S. Government work, public domain).*
+
 
 **On the ramp:** label it, blank it, count it. Ten minutes of discipline at disassembly buys the whole of a clean reassembly — and when you troubleshoot, change one thing at a time and test, or you will fix the defect and never know what it was.
 
@@ -95,10 +107,4 @@ The last lesson of the sub-module is where the others are cashed in, because alm
 | Borescope | An optical instrument carrying vision inside enclosed components through existing apertures |
 | Fault isolation | The structured narrowing of a symptom to its faulty element by logic and test |
 
-<img src="/figures/originals/troubleshooting-flowchart-fig4-22-easa-m7-19-4.jpg" alt="Troubleshooting flowchart" width="720" loading="lazy" decoding="async">
 
-*Figure — Troubleshooting flowchart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-22 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/battery-troubleshooting-fig9-39-easa-m7-19-4.jpg" alt="Battery troubleshooting guide" width="720" loading="lazy" decoding="async">
-
-*Figure — Battery troubleshooting guide — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-39 (U.S. Government work, public domain).*

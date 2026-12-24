@@ -8,6 +8,11 @@
 
 A **magnet** is a body that attracts iron and certain other materials and that, free to turn, settles pointing roughly north-south — the behaviour that made it the first electrical instrument, the compass. Its influence is pictured as a **magnetic field** of flux lines leaving the **north pole** and entering the **south pole** outside the magnet, continuous through the magnet itself. The laws of poles mirror those of charges: **like poles repel, unlike poles attract**. Break a magnet and you do not isolate poles — each fragment is a complete magnet, because magnetism lives in the material's aligned **domains**, not in detachable ends.
 
+<img src="/figures/originals/magnetic-flux-fig4-3-easa-m3-10-1.jpg" alt="Magnetic flux at three positions of the rotating magnet" width="720" loading="lazy" decoding="async">
+
+*Figure — Magnetic flux at three positions of the rotating magnet — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-3 (U.S. Government work, public domain).*
+
+
 A magnetisable material — iron, steel, nickel, cobalt and their alloys — becomes a magnet when its domains are aligned, by stroking, by hammering in a field, or, the practical method, by placing it inside a current-carrying coil. **Magnetisation** is easy in soft iron and the effect vanishes when the field is removed; in hard steel it is harder to achieve and hard to remove — **demagnetisation** needs a decaying alternating field, heat above the Curie point, or hammering, to scramble the domains again. Between the extremes lie the engineered materials of modern permanent magnets, holding enormous fields in tiny volumes inside motors and sensors.
 
 Two practical arts complete the lesson. **Magnetic shielding**: because flux prefers an easy path, a soft-iron enclosure offers stray flux a route around the space it guards — the compass and sensitive instruments are shielded or compensated this way, and the reason a magnet near a compass is a navigation fault, not a curiosity. And the **Earth's own field**: a magnet suspended freely aligns with it, dipping as well as pointing — the field the compass reads, the field that magnetises airframes slowly over their lives, and the background against which deviation cards are written.
@@ -15,10 +20,6 @@ Two practical arts complete the lesson. **Magnetic shielding**: because flux pre
 **On the ramp:** treat every magnet as a compass fault looking for somewhere to happen: keep magnets and magnetised tools away from compasses and magnetometers, and remember a steel structure can itself become a weak magnet over years of sitting in the Earth's field on one heading.
 
 **Key terms:** *Magnet* — A body producing a magnetic field, attracting ferromagnetic materials and aligning with the Earth's field when free. *Magnetic flux* — The total field of a magnet, pictured as lines from north to south outside the magnet; measured in webers. *Domain* — A microscopic region of a magnetic material whose atoms' magnetism is aligned; magnetisation aligns the domains. *Magnetic shielding* — Diverting magnetic flux around a protected space using a high-permeability enclosure. *Curie point* — The temperature above which a magnetic material loses its magnetism.
-
-<img src="/figures/originals/magnetic-flux-fig4-3-easa-m3-10-1.jpg" alt="Magnetic flux at three positions of the rotating magnet" width="720" loading="lazy" decoding="async">
-
-*Figure — Magnetic flux at three positions of the rotating magnet — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-3 (U.S. Government work, public domain).*
 
 
 ---
@@ -31,13 +32,14 @@ Four quantities describe the electromagnet's effort, and the syllabus names them
 
 The payoff is force. A current-carrying conductor lying in a magnetic field experiences a **force** — the motor principle — with direction given by **Fleming's Left-Hand Rule**: first finger Field, second finger Current, thumb gives the thuMb force (Motion). Reverse either the field or the current and the force reverses; reverse both and it stands unchanged. Every DC motor in 3.12 is this force applied to a coil that keeps turning to follow it, and every moving-coil meter is this force deflecting a pointer against a spring.
 
-**On the ramp:** left hand for motors (force out), and remember the contactor on the bench: a coil, a spring and a pair of contacts are an electromagnet doing one honest job. When a relay chatters or a solenoid is weak, think ampere-turns and air gap before electronics — magnetism first, then circuitry.
-
-**Key terms:** *Electromagnet* — A magnet produced by current in a coil, usually on a soft-iron core; strength follows current and turns. *Magnetomotive force (MMF)* — The magnetic circuit's driving quantity: current × turns, in ampere-turns. *Field strength (H)* — MMF per unit length of the magnetic path. *Flux density (B)* — Magnetic flux per unit area, measured in teslas. *Fleming's Left-Hand Rule* — The rule giving the direction of force on a current-carrying conductor in a field: First finger Field, seCond finger Current, thuMb Motion.
-
 <img src="/figures/originals/generator-left-fig12-106-easa-m3-10-2.jpg" alt="An application of the generator left-hand rule" width="720" loading="lazy" decoding="async">
 
 *Figure — An application of the generator left-hand rule — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-106 (U.S. Government work, public domain).*
+
+
+**On the ramp:** left hand for motors (force out), and remember the contactor on the bench: a coil, a spring and a pair of contacts are an electromagnet doing one honest job. When a relay chatters or a solenoid is weak, think ampere-turns and air gap before electronics — magnetism first, then circuitry.
+
+**Key terms:** *Electromagnet* — A magnet produced by current in a coil, usually on a soft-iron core; strength follows current and turns. *Magnetomotive force (MMF)* — The magnetic circuit's driving quantity: current × turns, in ampere-turns. *Field strength (H)* — MMF per unit length of the magnetic path. *Flux density (B)* — Magnetic flux per unit area, measured in teslas. *Fleming's Left-Hand Rule* — The rule giving the direction of force on a current-carrying conductor in a field: First finger Field, seCond finger Current, thuMb Motion.
 
 
 ---

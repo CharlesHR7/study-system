@@ -20,19 +20,21 @@ Sub-module 12.13 begins with the phenomenon: **ice formation** — supercooled w
 
 Protection divides by timing, and the syllabus names both families and their three energies. **Anti-icing** prevents accretion on the protected surface — run continuously (or automatically) in icing conditions: **electrical** heating of blade leading edges, intake lips, windscreens and probes; **hot-air** heating of intake and engine-facing surfaces from bleed air; **chemical** systems are less typical on helicopters but appear in the syllabus's triad principally through fluid-based ground and some airborne applications. **De-icing** permits accretion and removes it cyclically — on rotor blades, electro-thermal de-icing is the classic: leading-edge heater mats energised in sequence, zone by zone, heating the bond layer so the ice sheds by centrifugal and aerodynamic force, the cycle timed so each blade sheds symmetrically in turn.
 
+<img src="/figures/originals/no-direct-fig15-39-easa-m12-13-2.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
+
+*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/probes-thermal-fig15-14-easa-m12-13-2.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
+
+*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
+
+
 The maintenance of electro-thermal blade systems is a world of its own: heater mat continuity and resistance checks, slip-ring and brush condition (the power crosses into the rotating system there), controller cycling proof, and blade repair limits where mats live under the surface. Hot-air anti-icing brings the bleed disciplines of Lesson 6.1 — duct condition, leakage, overheat. In both families the limitation lesson stands: protection extends the envelope only as far as the type's approval says, and a partially failed system may be worse than none, because asymmetric protection makes asymmetric ice.
 
 **On the ramp:** test blade de-icing by the book's full cycle and watch the sequence complete. Half a cycle is half a system — and asymmetric ice is the failure it would create.
 
 **Key terms:** *Anti-icing* — Protection that prevents ice forming on a surface, operated before and during icing exposure. *De-icing* — Protection that allows ice to accrete and removes it cyclically. *Heater mat* — The electrical heating element in or on a blade leading edge, energised for anti/de-icing. *Slip ring* — The rotating electrical contact assembly (rings and brushes) carrying power across to the rotor system. *Cycle sequencing* — The controlled order and timing in which de-ice zones are energised so shedding stays symmetrical.
-
-
-<img src="/figures/originals/no-direct-fig15-39-easa-m12-13-2.jpg" alt="No direct application of deicing/anti-icing fluid allowed" width="720" loading="lazy" decoding="async">
-
-*Figure — No direct application of deicing/anti-icing fluid allowed — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-39 (U.S. Government work, public domain).*
-<img src="/figures/originals/probes-thermal-fig15-14-easa-m12-13-2.jpg" alt="Probes with thermal electric anti-icing on one commercial airliner" width="720" loading="lazy" decoding="async">
-
-*Figure — Probes with thermal electric anti-icing on one commercial airliner — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-14 (U.S. Government work, public domain).*
 
 
 ---
@@ -41,15 +43,16 @@ The maintenance of electro-thermal blade systems is a world of its own: heater m
 
 The wet-weather half of the sub-module: **rain repellent and removal**. Repellent is the chemical treatment (applied to the windscreen, by type) that makes rain bead and blow clear; removal is the mechanical system — the **wiper system** of the next lesson — and the aerodynamic clearing of a curved screen at speed. On helicopters, working low and slow, rain removal is not a cruise convenience: the wiper system and screen condition decide whether the crew can see to land in rain, and repellent application is a servicing task with its own materials and intervals.
 
+<img src="/figures/originals/rain-repellent-fig15-41-easa-m12-13-3.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
+
+*Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
+
+
 **Probe and drain heating** is the small-print family with flight-safety teeth: pitot heads, static ports where heated, angle-of-attack and temperature probes, and the drains (fuel, water, mast and bay drains by type) whose heating or protection keeps them open in icing and cold. A frozen pitot is a lying airspeed/attitude story (Lesson 7.1); a frozen drain is a trapped-fluid and corrosion story; both are prevented by heater elements whose function is proven by test — current draw, heat check by the book's method — because a dead probe heater announces itself only in the weather it existed for.
 
 **On the ramp:** prove probe heaters by the book's test before the season that needs them. A heater element is another dormant system: its silence in summer is not evidence.
 
 **Key terms:** *Rain repellent* — A chemical windscreen treatment causing rain to bead and clear aerodynamically, applied as a servicing task. *Probe heating* — Electrical heating of pitot, static and sensor probes to prevent icing blockage. *Drain heating* — Heating or protection of drain paths to prevent freezing blockage and trapped fluid. *Heater element* — The resistive element providing anti-ice heat to a probe, screen or surface. *Windscreen clearing* — The combined effect of wipers, repellent and airflow keeping the screen transparent in rain.
-
-<img src="/figures/originals/rain-repellent-fig15-41-easa-m12-13-3.jpg" alt="Flight deck rain repellent canister and reservoir" width="720" loading="lazy" decoding="async">
-
-*Figure — Flight deck rain repellent canister and reservoir — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-41 (U.S. Government work, public domain).*
 
 
 ---

@@ -22,15 +22,6 @@ Together the laws frame every thermal machine the technician will ever meet: the
 
 A gas's state is fixed by three quantities — pressure (p), volume (V) and absolute temperature (T) — and the **fundamental gas laws** tie them in pairs. **Boyle's law** (constant temperature): p × V is constant — squeeze the gas to half its volume and its pressure doubles. **Charles's law** (constant pressure): V ÷ T is constant — the volumetric expansion of the last module, stated as law. **The pressure law** (constant volume): p ÷ T is constant — the sealed bottle warming in the sun. Combined, they give the general gas law, **pV ÷ T = constant**, from which any final state can be computed from any initial one.
 
-Heat a gas and the price of a degree depends on the conditions — the syllabus asks for both prices. The **specific heat at constant volume (cv)** pays only for the temperature rise: no expansion, no work done. The **specific heat at constant pressure (cp)** pays for the rise **and** for the expansion work the gas does pushing its surroundings back as it grows. cp is therefore always the larger, and their ratio, γ = cp ÷ cv (about 1.4 for air), is one of the governing numbers of gas-turbine and piston-engine thermodynamics.
-
-The three laws share one commandment, already met: **temperatures in Kelvin, always**. Pressures and volumes may use any consistent units; temperature ratios may not. Work the laws as ratios — write the constant, cancel what does not change, solve for the one unknown — and the gas problems of the examination become a single move repeated.
-
-**On the ramp:** a tyre serviced to pressure on a cold morning and checked hot will read high by the pressure law, not by over-servicing. Quote every gas pressure with its temperature, or expect the next shift to 'correct' your correct work.
-
-**Key terms:** *Boyle's law* — At constant temperature, a gas's pressure times its volume is constant: p × V = constant. *Charles's law* — At constant pressure, a gas's volume divided by its absolute temperature is constant: V ÷ T = constant. *Pressure law* — At constant volume, a gas's pressure divided by its absolute temperature is constant: p ÷ T = constant. *General gas law* — pV ÷ T = constant for a fixed mass of gas, combining Boyle's and Charles's laws. *Specific heat at constant pressure (cp)* — The heat to raise a gas's temperature allowing expansion; it exceeds cv by the expansion work done. *Specific heat at constant volume (cv)* — The heat to raise a gas's temperature at fixed volume; no expansion work is done.
-
-
 <img src="/figures/originals/turbine-main-fig1-76-easa-m2-8-2.jpg" alt="Types of main bearings used for gas turbine rotor support" width="720" loading="lazy" decoding="async">
 
 *Figure — Types of main bearings used for gas turbine rotor support — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-76 (U.S. Government work, public domain).*
@@ -39,9 +30,20 @@ The three laws share one commandment, already met: **temperatures in Kelvin, alw
 <img src="/figures/originals/boyles-law-fig5-37-easa-m2-8-2.jpg" alt="Boyle's law example" width="720" loading="lazy" decoding="async">
 
 *Figure — Boyle's law example — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-37 (U.S. Government work, public domain).*
+
+
+Heat a gas and the price of a degree depends on the conditions — the syllabus asks for both prices. The **specific heat at constant volume (cv)** pays only for the temperature rise: no expansion, no work done. The **specific heat at constant pressure (cp)** pays for the rise **and** for the expansion work the gas does pushing its surroundings back as it grows. cp is therefore always the larger, and their ratio, γ = cp ÷ cv (about 1.4 for air), is one of the governing numbers of gas-turbine and piston-engine thermodynamics.
+
 <img src="/figures/originals/specific-heat-fig5-30-easa-m2-8-2.jpg" alt="Specific heat value for various substances" width="720" loading="lazy" decoding="async">
 
 *Figure — Specific heat value for various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-30 (U.S. Government work, public domain).*
+
+
+The three laws share one commandment, already met: **temperatures in Kelvin, always**. Pressures and volumes may use any consistent units; temperature ratios may not. Work the laws as ratios — write the constant, cancel what does not change, solve for the one unknown — and the gas problems of the examination become a single move repeated.
+
+**On the ramp:** a tyre serviced to pressure on a cold morning and checked hot will read high by the pressure law, not by over-servicing. Quote every gas pressure with its temperature, or expect the next shift to 'correct' your correct work.
+
+**Key terms:** *Boyle's law* — At constant temperature, a gas's pressure times its volume is constant: p × V = constant. *Charles's law* — At constant pressure, a gas's volume divided by its absolute temperature is constant: V ÷ T = constant. *Pressure law* — At constant volume, a gas's pressure divided by its absolute temperature is constant: p ÷ T = constant. *General gas law* — pV ÷ T = constant for a fixed mass of gas, combining Boyle's and Charles's laws. *Specific heat at constant pressure (cp)* — The heat to raise a gas's temperature allowing expansion; it exceeds cv by the expansion work done. *Specific heat at constant volume (cv)* — The heat to raise a gas's temperature at fixed volume; no expansion work is done.
 
 
 ---

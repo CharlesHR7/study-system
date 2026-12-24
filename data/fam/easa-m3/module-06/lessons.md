@@ -8,6 +8,11 @@
 
 **Ohm's Law** states the relationship the whole DC story negotiates: the current through a conductor is proportional to the voltage across it and inversely proportional to its resistance — **I = V ÷ R**, with its two rearrangements, V = I × R and R = V ÷ I. The law holds for ohmic conductors at constant temperature, which covers the overwhelming majority of hangar arithmetic: cables, loads, heaters, lamps, coils. One volt across one ohm drives one ampere; the triangle (V over I and R) is the mnemonic every technician carries for life.
 
+<img src="/figures/originals/ohms-law-fig12-40-easa-m3-6-1.jpg" alt="Ohm's law chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Ohm's law chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-40 (U.S. Government work, public domain).*
+
+
 The law's power is that any one quantity betrays the other two. A landing light drawing 8 amperes from a 28-volt bus has a resistance of 3.5 ohms, whether or not anyone measures it. A cable run of 0.2 ohms carrying 40 amperes drops 8 volts before the load ever sees the bus voltage — the arithmetic behind wire sizing tables and the reason a distant load runs dim on an undersized cable. **Voltage drop is Ohm's Law applied to the wiring itself**: every conductor is a resistor, and every resistor in the path takes its share of the volts.
 
 Two working habits follow. First, estimate before you measure: a mental Ohm's Law calculation predicts what the meter should say, and a reading far from the prediction is itself the fault clue. Second, remember the law's condition — constant temperature. A cold lamp filament has a fraction of its hot resistance, which is why lamps draw a surge at switch-on and fail at that moment; a heater element's resistance is quoted hot. The law does not fail in these cases; the resistance moved, and the law followed it.
@@ -15,10 +20,6 @@ Two working habits follow. First, estimate before you measure: a mental Ohm's La
 **On the ramp:** V = I × R is the hangar's most-used sentence. Voltage drop in cables, current in loads, the resistance of a suspect coil — one triangle, three questions. Predict the reading before you connect the meter, and the meter becomes a check on your understanding, not a substitute for it.
 
 **Key terms:** *Ohm's Law* — The law relating current, voltage and resistance: I = V/R, V = IR, R = V/I. *Voltage drop* — The potential difference appearing across a resistance through which current flows: V = I × R. *Ohmic conductor* — A conductor whose resistance stays constant (at constant temperature), so current is proportional to voltage. *Bus voltage* — The nominal voltage of the aircraft's electrical distribution system, e.g. 28 volts DC.
-
-<img src="/figures/originals/ohms-law-fig12-40-easa-m3-6-1.jpg" alt="Ohm's law chart" width="720" loading="lazy" decoding="async">
-
-*Figure — Ohm's law chart — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-40 (U.S. Government work, public domain).*
 
 
 ---
@@ -48,10 +49,6 @@ For fault-finding, KVL turns the voltmeter into a tracking instrument. In a heal
 **On the ramp:** the voltmeter walk around a dead loop is the fastest diagnosis in DC work: the component holding the whole supply voltage is the open one; the joint holding a share it should not have is the resistive one. Let the loop's accounts find the fault.
 
 **Key terms:** *Kirchhoff's Voltage Law* — The sum of the voltages around any closed loop is zero: EMFs equal the sum of the drops. *Voltage divider* — A series arrangement in which voltage divides between resistances in proportion to their values. *Open circuit* — A break in the loop across which the full supply voltage appears. *Closed loop* — A complete conducting path around which KVL is applied.
-
-<img src="/figures/originals/analog-autopilot-fig10-111-easa-m3-6-3.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
-
-*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
 
 
 ---

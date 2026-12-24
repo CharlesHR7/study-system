@@ -8,6 +8,11 @@
 
 Feed a three-phase winding with three-phase current and the combined field does something no single coil can: it **rotates**, at a steady speed and constant strength, sweeping around the stator like a magnet on a turntable. The rotation is pure geometry — each phase's field pulsates in its own direction, and the three pulsations, 120 degrees apart in space and time, sum to a vector of constant size travelling in a circle. Its speed is the **synchronous speed**: n_s = 120f ÷ P revolutions per minute — at 400 Hz with 4 poles, 12,000 RPM; the field's speed is set by frequency and poles alone, before any rotor exists.
 
+<img src="/figures/originals/alternator-with-fig12-318-easa-m3-18-1.jpg" alt="Alternator with stationary armature and rotating field" width="720" loading="lazy" decoding="async">
+
+*Figure — Alternator with stationary armature and rotating field — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-318 (U.S. Government work, public domain).*
+
+
 Reverse any two supply phases and the field rotates the other way — 3.13's phase-sequence lesson returning as a direction control. A single-phase supply alone makes only a pulsating field, which is why single-phase motors need the artificial second phase of lesson 3. Every AC motor in this sub-module is a rotor chasing this rotating field, by one of two kinds of loyalty: locked to it exactly (synchronous) or following it closely but always slightly behind (induction).
 
 The rotating field is the AC counterpart of the DC machine's commutator: both exist to keep the force on the rotor pointing the productive way as the rotor turns. The commutator did it by switching; the polyphase field does it by rotation, with nothing to wear. **That is the deep reason AC motors dominate the aircraft**: the cleverness is in the supply's geometry, and the machine itself can be made nearly indestructible.
@@ -16,16 +21,17 @@ The rotating field is the AC counterpart of the DC machine's commutator: both ex
 
 **Key terms:** *Rotating field* — The constant-strength magnetic field produced by polyphase windings, rotating at synchronous speed. *Synchronous speed* — The speed of the rotating field: n_s = 120f/P RPM. *Stator* — The stationary part of an AC machine carrying the supply windings. *Rotor* — The rotating part of a machine, which the field drives.
 
-<img src="/figures/originals/alternator-with-fig12-318-easa-m3-18-1.jpg" alt="Alternator with stationary armature and rotating field" width="720" loading="lazy" decoding="async">
-
-*Figure — Alternator with stationary armature and rotating field — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-318 (U.S. Government work, public domain).*
-
 
 ---
 
 ## Lesson 18.2 — The Induction Motor: The Aircraft's Workhorse
 
 The **induction motor** puts a short-circuited rotor — the **squirrel cage** of bars and end rings, or a wound rotor — inside the rotating field. The field sweeping past the rotor bars induces currents in them (Faraday again), and those currents, in the field, produce force (Fleming again): the rotor is dragged after the field. It can never catch it — at synchronous speed there would be no relative motion, no induction, no force — so it runs with **slip**: a few percent behind the field, the slip growing with load exactly as the DC motor's speed dipped: more load, more slip, more induced current, more torque. Self-regulating, brushless, and with nothing to wear but bearings.
+
+<img src="/figures/originals/squirrel-cage-fig12-308-easa-m3-18-2.jpg" alt="Squirrel cage rotor for an AC induction motor" width="720" loading="lazy" decoding="async">
+
+*Figure — Squirrel cage rotor for an AC induction motor — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-308 (U.S. Government work, public domain).*
+
 
 Its characteristics follow. Starting torque is modest and starting current large (the stationary rotor is a short-circuited transformer secondary), so big motors start gently — reduced-voltage methods, of which 3.15's auto transformer starter is one. Running torque is strong and the speed nearly constant. The **polyphase** induction motor is the aircraft's default drive — fuel pumps, hydraulic pumps, fans, actuators — while **single-phase** versions, needing help to start, serve smaller duties.
 
@@ -34,10 +40,6 @@ Faults wear the theory's face: an open rotor bar raises slip and vibration; a lo
 **On the ramp:** a three-phase motor that hums but will not start has usually lost a phase; one that runs hot and slow has lost a phase, a rotor bar, or its load has grown teeth. Check supply phases first — single-phasing kills more motors than any internal fault.
 
 **Key terms:** *Induction motor* — An AC motor whose rotor currents are induced by the rotating field; it runs with slip below synchronous speed. *Squirrel cage* — A rotor of conducting bars shorted by end rings, forming a cage with no external connections. *Slip* — The difference between synchronous speed and rotor speed, as a fraction of synchronous speed. *Single-phasing* — The loss of one phase of a three-phase supply, leaving a motor unable to start or overheating as it runs.
-
-<img src="/figures/originals/squirrel-cage-fig12-308-easa-m3-18-2.jpg" alt="Squirrel cage rotor for an AC induction motor" width="720" loading="lazy" decoding="async">
-
-*Figure — Squirrel cage rotor for an AC induction motor — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-308 (U.S. Government work, public domain).*
 
 
 ---

@@ -76,6 +76,11 @@ The receiving end has duties too. Dissemination is not complete when a notice is
 
 The healthiest systems run information **in both directions**. Feedback loops — occurrence reports, defect reports, suggestions, questions back to the publisher of a notice — tell the organisation whether its dissemination worked and bring hangar-floor knowledge back to the centre. A technician who reports that a procedure cannot be followed as written, or that a notice contradicts the manual, is performing dissemination in reverse, and an organisation that thanks him for it will hear the next problem earlier.
 
+<img src="/figures/originals/analog-autopilot-fig10-111-easa-m9-7-4.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
+
+*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*
+
+
 For the individual, the lesson of this sub-module is twofold. Use the channels: read the notices for your fleet and trade, attend the briefings, check the board. And when you hold information others need — a defect you found, a trap you discovered, a workaround that is spreading — pass it onward through the proper channel promptly. In maintenance, information kept is information wasted, and sometimes worse.
 
 **On the ramp:** if you learn something on a job that would change how the next person does it — a hidden trap, a wrong figure, a defect trend starting — do not let it leave the hangar in your head. Write it, report it, brief it. Information protects aircraft only when it moves.
@@ -104,6 +109,4 @@ For the individual, the lesson of this sub-module is twofold. Use the channels: 
 | Feedback loop | The return path by which recipients report results, problems and questions |
 | Toolbox talk | A short, focused briefing to a work team on a single safety or technical topic |
 
-<img src="/figures/originals/analog-autopilot-fig10-111-easa-m9-7-4.jpg" alt="Basic function of an analog autopilot system including follow-up or feedback signal" width="720" loading="lazy" decoding="async">
 
-*Figure — Basic function of an analog autopilot system including follow-up or feedback signal — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-111 (U.S. Government work, public domain).*

@@ -8,6 +8,11 @@
 
 3.3 named resistance's four factors; this lesson puts them to work. The resistance of a uniform conductor is **R = ρL ÷ A**: proportional to its length L, inversely proportional to its cross-sectional area A, and scaled by **ρ (rho), the specific resistance or resistivity** of the material — the resistance of a unit cube of it, a property of the material itself. Copper's resistivity is about 1.7 × 10⁻⁸ ohm-metres; aluminium's about 2.8 × 10⁻⁸ — the 65-percent penalty behind 3.1's cable discussion, now with its number attached.
 
+<img src="/figures/originals/blade-airfoil-fig7-2-easa-m3-7-1.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
+
+
 The formula is the wire-sizing table turned inside out. Double a cable's length and its resistance — and its voltage drop at a given current — doubles; double its diameter and the area quadruples, quartering the resistance. This is why the run to a tail load is heavier cable than the same load beside the battery, and why a coiled extension lead, a corroded strand bundle or a partially broken conductor (full length, reduced area) all announce themselves as heat and dimness at the far end.
 
 The fourth factor, **temperature**, cuts both ways by material. Metals have a **positive temperature coefficient**: heat them and resistance rises (about 0.4 percent per degree for copper) — the cold-filament surge of 3.6 and the hot-element calculations of the trade. Carbon, semiconductors and electrolytes have **negative coefficients**: heat them and resistance falls. Devices are built from both behaviours — the thermistor of the next lessons is a deliberate negative-coefficient resistor used as a thermometer.
@@ -15,10 +20,6 @@ The fourth factor, **temperature**, cuts both ways by material. Metals have a **
 **On the ramp:** length, area, material, temperature — when a circuit's resistance is wrong, one of the four has changed: a longer run fitted, strands broken (area lost), a wrong material substituted, or heat doing its work. Name which factor moved before condemning the component.
 
 **Key terms:** *Specific resistance (resistivity)* — The resistance of a unit cube of a material; the material constant ρ in R = ρL/A. *Temperature coefficient* — The fractional change of resistance per degree of temperature change; positive for metals, negative for carbon and semiconductors. *Cross-sectional area* — The area of a conductor's cut face, to which resistance is inversely proportional. *Unit cube* — The standard specimen (unit length, unit area) by which resistivity is defined.
-
-<img src="/figures/originals/blade-airfoil-fig7-2-easa-m3-7-1.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
-
-*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
 
 
 ---

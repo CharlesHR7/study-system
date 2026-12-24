@@ -8,6 +8,11 @@
 
 A **force** is a push or a pull: it has a size (magnitude), a direction, and a point of application, and all three decide its effect. Quantities that carry magnitude and direction together are **vectors**, and the syllabus asks for forces to be represented as vectors — drawn as arrows whose length is the magnitude and whose line is the direction. Vectors can be **resolved**: any single force is equivalent to two component forces at right angles to each other, and the component along any chosen direction is the force multiplied by the cosine of the angle between them. Resolution is how a diagonal brace's load becomes a vertical and a horizontal load the structure can be checked against.
 
+<img src="/figures/originals/force-vectors-fig2-48-easa-m2-2-1.jpg" alt="Force vectors in vertical autorotation descent" width="720" loading="lazy" decoding="async">
+
+*Figure — Force vectors in vertical autorotation descent — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 2-48 (U.S. Government work, public domain).*
+
+
 Vectors also combine. Two forces acting at a point add by the **parallelogram of forces**: the resultant is the diagonal of the parallelogram built on the two, and it replaces both with a single equivalent force. When the resultant of all forces on a body is zero — and the resultant of all their turning effects is zero — the body is in **equilibrium**: it does not accelerate, which is the definition of the static case this whole sub-module studies. An aircraft on jacks, a beam on trestles, a parked aircraft in a wind: statics is the audit that the forces sum to nothing.
 
 Turn the force off-centre and a second effect appears: the **moment**, the turning effect of a force about a point, equal to the force multiplied by the **perpendicular distance** from the point to the force's line of action — moment = force × distance, in newton metres. Two equal, opposite, parallel forces separated by a distance form a **couple**: a pure turning effect with no resultant force, the same moment about every point — which is exactly what a torque wrench applies and what a pair of hands on a steering yoke produces. Weight and balance, torque loading, rigging tensions: all of them are this lesson's arithmetic.
@@ -15,10 +20,6 @@ Turn the force off-centre and a second effect appears: the **moment**, the turni
 **On the ramp:** every torque figure in a manual is a moment: force times distance. Double the wrench length and you double the moment at the same hand force — which is why extensions change the setting, and why the manual's figure assumes the wrench it assumes.
 
 **Key terms:** *Force* — A push or a pull, defined by magnitude, direction and point of application; measured in newtons. *Vector* — A quantity with both magnitude and direction, represented by an arrow; forces are vectors. *Resolution of forces* — Replacing a force by equivalent component forces, usually at right angles; the component along a direction is F × cos θ. *Resultant* — The single force equivalent to two or more forces combined, found by the parallelogram of forces. *Moment* — The turning effect of a force about a point: force × perpendicular distance from the point to the line of action, in newton metres. *Couple* — Two equal, opposite parallel forces separated by a distance, producing a pure turning effect with no resultant force. *Equilibrium* — The state in which the resultant force and the resultant moment on a body are both zero, so it does not accelerate.
-
-<img src="/figures/originals/force-vectors-fig2-48-easa-m2-2-1.jpg" alt="Force vectors in vertical autorotation descent" width="720" loading="lazy" decoding="async">
-
-*Figure — Force vectors in vertical autorotation descent — the original figure from FAA-H-8083-21B, Helicopter Flying Handbook, Figure 2-48 (U.S. Government work, public domain).*
 
 
 ---
@@ -41,19 +42,22 @@ Finding a CG is a moments problem. Hang a body from any point and the CG lies on
 
 Load a structure and the material answers internally. **Stress** is the internal force per unit area the material develops in response — load divided by cross-sectional area, in newtons per square metre (pascals) — and it, not the raw load, decides whether the material is near its limit: the same 10 kN that a thick spar carries easily will tear a thin strip. **Strain** is the deformation the stress produces, expressed as the change in length divided by the original length — a pure ratio, no units. Stress asks 'how hard is the material working?'; strain asks 'how much has it stretched to do it?'.
 
-The syllabus names four ways a member can be loaded. **Tension** pulls it apart (a tie-rod, a cable); **compression** pushes it together (a strut, a jack screw under load); **shear** slides one part of the material across the next (a bolt in a joint, loaded across its shank); **torsion** twists it (a torque tube, a crankshaft). Real members usually carry combinations — a spar flange in tension above and compression below is what bending is — but every combination is built from these four, and each has its own failure: tensile rupture, compressive buckling, shear tearing, torsional twisting.
-
-Within limits, materials answer stress **elastically**: strain proportional to stress — **Hooke's law** — and the deformation disappears when the load comes off. The ratio of stress to strain in that region is the material's stiffness, its **modulus of elasticity (Young's modulus)**. Pass the **elastic limit** and the material yields: it takes a permanent set and does not return. Pass the ultimate stress and it breaks. The whole of structural inspection lives in those three regions: elastic in service, yielded means damaged, and the margin between working stress and ultimate is the safety factor the designer built in.
-
-**On the ramp:** a bent bracket that did not spring back has been past its elastic limit — it has yielded, and it is scrap or a repair scheme, never 'straighten and refit' on your own authority. And a bolt in a joint is a shear member: the manual's bolt choice assumes the load crosses the shank, not the threads — which is why grip length matters.
-
-**Key terms:** *Stress* — The internal force per unit area developed in a material under load: load ÷ cross-sectional area, in pascals (N/m²). *Strain* — The deformation produced by stress: change in length ÷ original length, a pure ratio without units. *Tension* — Loading that pulls a member apart. *Compression* — Loading that pushes a member together; slender members fail by buckling. *Shear* — Loading that slides one part of a material across an adjacent part, as in a bolted joint. *Torsion* — Loading that twists a member about its own axis. *Hooke's law* — Within the elastic limit, strain is proportional to stress. *Modulus of elasticity* — The ratio of stress to strain in the elastic region; a measure of a material's stiffness (Young's modulus). *Elastic limit* — The stress beyond which a material takes a permanent set and no longer returns to its original shape.
-
-
 <img src="/figures/originals/bearing-stress-fig4-2-easa-m2-2-3.jpg" alt="Bearing stress" width="720" loading="lazy" decoding="async">
 
 *Figure — Bearing stress — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-2 (U.S. Government work, public domain).*
 
+
+<img src="/figures/originals/stress-corrosion-fig6-12-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/stress-corrosion-fig8-16-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+
+
+The syllabus names four ways a member can be loaded. **Tension** pulls it apart (a tie-rod, a cable); **compression** pushes it together (a strut, a jack screw under load); **shear** slides one part of the material across the next (a bolt in a joint, loaded across its shank); **torsion** twists it (a torque tube, a crankshaft). Real members usually carry combinations — a spar flange in tension above and compression below is what bending is — but every combination is built from these four, and each has its own failure: tensile rupture, compressive buckling, shear tearing, torsional twisting.
 
 <img src="/figures/originals/wing-tension-fig5-22-easa-m2-2-3.jpg" alt="Airplane on the ground, wing under tension and compression" width="720" loading="lazy" decoding="async">
 
@@ -65,12 +69,11 @@ Within limits, materials answer stress **elastically**: strain proportional to s
 *Figure — Torsion on a rotating shaft, made up of tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/stress-corrosion-fig6-12-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+Within limits, materials answer stress **elastically**: strain proportional to stress — **Hooke's law** — and the deformation disappears when the load comes off. The ratio of stress to strain in that region is the material's stiffness, its **modulus of elasticity (Young's modulus)**. Pass the **elastic limit** and the material yields: it takes a permanent set and does not return. Pass the ultimate stress and it breaks. The whole of structural inspection lives in those three regions: elastic in service, yielded means damaged, and the margin between working stress and ultimate is the safety factor the designer built in.
 
-*Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
-<img src="/figures/originals/stress-corrosion-fig8-16-easa-m2-2-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
+**On the ramp:** a bent bracket that did not spring back has been past its elastic limit — it has yielded, and it is scrap or a repair scheme, never 'straighten and refit' on your own authority. And a bolt in a joint is a shear member: the manual's bolt choice assumes the load crosses the shank, not the threads — which is why grip length matters.
 
-*Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
+**Key terms:** *Stress* — The internal force per unit area developed in a material under load: load ÷ cross-sectional area, in pascals (N/m²). *Strain* — The deformation produced by stress: change in length ÷ original length, a pure ratio without units. *Tension* — Loading that pulls a member apart. *Compression* — Loading that pushes a member together; slender members fail by buckling. *Shear* — Loading that slides one part of a material across an adjacent part, as in a bolted joint. *Torsion* — Loading that twists a member about its own axis. *Hooke's law* — Within the elastic limit, strain is proportional to stress. *Modulus of elasticity* — The ratio of stress to strain in the elastic region; a measure of a material's stiffness (Young's modulus). *Elastic limit* — The stress beyond which a material takes a permanent set and no longer returns to its original shape.
 
 
 ---

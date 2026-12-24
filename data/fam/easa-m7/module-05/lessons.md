@@ -8,17 +8,6 @@
 
 Before a technician can follow a drawing he must know **what kind of drawing he is holding**, because each type answers a different question. An **assembly drawing** shows how parts fit together and in what relationship; a **detail drawing** describes a single part completely enough for it to be manufactured or inspected; an **installation drawing** shows how a component sits in the aircraft, with its attachments, clearances and connections; and an **exploded view** separates the parts along their assembly axes so that order of assembly — and the identity of every washer and spacer in the stack — can be read at a glance. Choosing the wrong type for the question in hand wastes time; trusting an exploded view for a dimension it never carried is worse.
 
-Drawings speak in **symbols** because symbols are unambiguous in a way words are not. Section lines, centre lines, break lines, cutting-plane arrows, surface-finish marks, weld symbols and the conventional representations of threads, springs and gears all carry fixed meanings defined by drawing standards. The technician does not interpret them by intuition: a symbol means what the governing standard says it means, and where a symbol is unfamiliar the standard — or the drawing's own legend — is consulted before the metal is touched. The same discipline applies to **electrical and fluid symbols** on diagrams, which Lesson 5.4 takes up in their own setting.
-
-**Dimensions and tolerances** are the drawing's contract with the part. A dimension states the intended size; the **tolerance** states how far the actual size may depart from it and remain acceptable. Tolerances may be given directly against the dimension, as limits, or through general tolerance notes that apply where no specific tolerance appears. A part measured outside its tolerance is not "close enough": it is a non-conforming part, whatever the fitter's opinion of its appearance. Closely allied are the fits between mating parts — clearance, interference and transition — which Module 7's next sub-module develops in full; the drawing is where those fits are commanded.
-
-Finally, the drawing must flatten a three-dimensional object onto a sheet, and it does so by **projection**. In **first-angle projection**, long the European convention, the view is placed on the side opposite to the direction of viewing — imagine the object rolled away from the viewer. In **third-angle projection**, the convention of the United States, each view is placed on the side from which it is seen, as if projected onto a transparent box unfolded around the object. The two systems produce mirror-image arrangements of the same views, and **misreading one for the other reverses the part** — a left-hand bracket made right-handed. Drawings that follow the standards carry the projection symbol in or near the title block precisely so the reader never has to guess; Lesson 5.2 shows where to find it. Where views alone cannot show an internal feature, **sections** — views cut on a stated plane — expose the inside, with the cut material shown by hatching.
-
-**On the ramp:** name the drawing type and check the projection symbol before you read a single dimension. Most drawing misreads are not errors of measurement; they are errors of assumption made in the first ten seconds.
-
-**Key terms:** *Detail drawing* — a drawing describing a single part completely enough for manufacture or inspection. *Assembly drawing* — a drawing showing how parts fit together and their relationship in the assembly. *Tolerance* — the permitted variation from a stated dimension within which a part remains acceptable. *First-angle projection* — the projection convention placing each view on the side opposite the viewing direction; the European convention. *Section* — a view showing the object cut on a stated plane, exposing internal features, with cut material hatched.
-
-
 <img src="/figures/originals/pictorial-drawing-fig4-15-easa-m7-5-1.jpg" alt="Pictorial drawing" width="720" loading="lazy" decoding="async">
 
 *Figure — Pictorial drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-15 (U.S. Government work, public domain).*
@@ -32,9 +21,22 @@ Finally, the drawing must flatten a three-dimensional object onto a sheet, and i
 <img src="/figures/originals/installation-drawing-fig4-5-easa-m7-5-1.jpg" alt="Installation drawing" width="720" loading="lazy" decoding="async">
 
 *Figure — Installation drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-5 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/detail-drawing-fig4-3-easa-m7-5-1.jpg" alt="Detail drawing" width="720" loading="lazy" decoding="async">
 
 *Figure — Detail drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-3 (U.S. Government work, public domain).*
+
+
+Drawings speak in **symbols** because symbols are unambiguous in a way words are not. Section lines, centre lines, break lines, cutting-plane arrows, surface-finish marks, weld symbols and the conventional representations of threads, springs and gears all carry fixed meanings defined by drawing standards. The technician does not interpret them by intuition: a symbol means what the governing standard says it means, and where a symbol is unfamiliar the standard — or the drawing's own legend — is consulted before the metal is touched. The same discipline applies to **electrical and fluid symbols** on diagrams, which Lesson 5.4 takes up in their own setting.
+
+**Dimensions and tolerances** are the drawing's contract with the part. A dimension states the intended size; the **tolerance** states how far the actual size may depart from it and remain acceptable. Tolerances may be given directly against the dimension, as limits, or through general tolerance notes that apply where no specific tolerance appears. A part measured outside its tolerance is not "close enough": it is a non-conforming part, whatever the fitter's opinion of its appearance. Closely allied are the fits between mating parts — clearance, interference and transition — which Module 7's next sub-module develops in full; the drawing is where those fits are commanded.
+
+Finally, the drawing must flatten a three-dimensional object onto a sheet, and it does so by **projection**. In **first-angle projection**, long the European convention, the view is placed on the side opposite to the direction of viewing — imagine the object rolled away from the viewer. In **third-angle projection**, the convention of the United States, each view is placed on the side from which it is seen, as if projected onto a transparent box unfolded around the object. The two systems produce mirror-image arrangements of the same views, and **misreading one for the other reverses the part** — a left-hand bracket made right-handed. Drawings that follow the standards carry the projection symbol in or near the title block precisely so the reader never has to guess; Lesson 5.2 shows where to find it. Where views alone cannot show an internal feature, **sections** — views cut on a stated plane — expose the inside, with the cut material shown by hatching.
+
+**On the ramp:** name the drawing type and check the projection symbol before you read a single dimension. Most drawing misreads are not errors of measurement; they are errors of assumption made in the first ten seconds.
+
+**Key terms:** *Detail drawing* — a drawing describing a single part completely enough for manufacture or inspection. *Assembly drawing* — a drawing showing how parts fit together and their relationship in the assembly. *Tolerance* — the permitted variation from a stated dimension within which a part remains acceptable. *First-angle projection* — the projection convention placing each view on the side opposite the viewing direction; the European convention. *Section* — a view showing the object cut on a stated plane, exposing internal features, with cut material hatched.
 
 
 ---
@@ -79,9 +81,24 @@ The digital medium brings failure modes of its own, and the syllabus expects the
 
 The last lesson of the sub-module deals with the frameworks that let data written by one organisation be used by every other. The first is **ATA Specification 100**, the specification of the Air Transport Association — now Airlines for America — that standardised the **chapter system** by which aircraft technical publications are organised. Under it, every system of the aircraft has its chapter number, and the number means the same system on every type from every manufacturer that follows the spec: the technician who learns that one chapter covers electrical power and another covers the power plant carries that map to every new type he meets. Chapters divide into sections and subjects in a fixed numbering pattern, so a manual reference is not merely a page — it is an address, locating the information by system, subsystem and subject across the whole industry. Its successor arrangements for digital data build on the same chapter logic, which is why the spec remains a syllabus topic long after its paper age.
 
+<img src="/figures/originals/schematic-diagram-fig4-19-easa-m7-5-4.jpg" alt="Schematic diagram of an air conditioning system for a B737 NG" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic diagram of an air conditioning system for a B737 NG — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-19 (U.S. Government work, public domain).*
+
+
 The second framework is the world of **standards**, and the syllabus names the families the technician will actually meet. **ISO** standards come from the International Organization for Standardization and govern everything from drawing practice to thread forms and management systems. The American hardware standards dominate aircraft fasteners and fittings: **AN** (Air Force–Navy), **MS** (Military Standard), **NAS** (National Aerospace Standard) and the wider **MIL** specifications. These designations are not decorations on a part number: **the standard defines the part** — its material, dimensions, finish and strength — and a bolt of the right size from the wrong standard is the wrong part. Substitution is an engineering decision taken through approved data, never a stores convenience.
 
 The third framework is graphical: the **wiring diagram** and the **schematic diagram**, which answer different questions and must not be confused. A **wiring diagram** shows the physical installation: wires by number and gauge, routed between connectors shown with their pins, splices, grounds and shields — it is the diagram for finding, testing and repairing the actual harness in the aircraft. A **schematic diagram** shows how the system works: components drawn by symbol, arranged to explain the electrical logic of operation, with physical location deliberately ignored. Troubleshooting moves between the two — the schematic to understand what should happen, the wiring diagram to find where it is not happening — and confusing them wastes the one resource a defect never grants, which is time.
+
+<img src="/figures/originals/schematic-diagram-fig9-109-easa-m7-5-4.jpg" alt="Schematic diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Schematic diagram — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-109 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/wiring-diagram-fig4-21-easa-m7-5-4.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
+
 
 Both diagrams are read with their supporting conventions: wire identification codes that encode system, run and gauge; connector and terminal numbering; ground and splice symbols; and the revision and effectivity controls of Lesson 5.2 and 5.3, which apply to diagrams exactly as to drawings. Read with those conventions, the aircraft's electrical system stops being a mystery of coloured spaghetti and becomes what the diagrams promise: a system that can be followed, tested and repaired by method.
 
@@ -110,14 +127,4 @@ Both diagrams are read with their supporting conventions: wire identification co
 | Schematic diagram | A diagram of how a system functions electrically, ignoring physical location |
 | Parts list | The tabulation of an assembly's items with part numbers, quantities and materials |
 
-<img src="/figures/originals/schematic-diagram-fig9-109-easa-m7-5-4.jpg" alt="Schematic diagram" width="720" loading="lazy" decoding="async">
 
-*Figure — Schematic diagram — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-109 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/schematic-diagram-fig4-19-easa-m7-5-4.jpg" alt="Schematic diagram of an air conditioning system for a B737 NG" width="720" loading="lazy" decoding="async">
-
-*Figure — Schematic diagram of an air conditioning system for a B737 NG — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-19 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/wiring-diagram-fig4-21-easa-m7-5-4.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
-
-*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*

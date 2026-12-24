@@ -22,13 +22,14 @@ The second half of 12.9(a) joins the restraint system to the rescue system. **Se
 
 Both halves share a maintenance character: they are used rarely and must work perfectly on the day. Hoist cable condition (kinks, broken wires, corrosion), hook function and the emergency cable-cut capability are inspected and functionally proven to schedule; harness assemblies are life- and condition-controlled. The syllabus places lifting systems at Level 2 for all Module 12 candidates — the hoist is a helicopter signature system, and its failure modes (a cable that parts, a hook that will not release) are unforgiving in exactly the operations that need it most.
 
-**On the ramp:** inspect webbing and hoist cable by touch and light, the full length, every time the check falls due. Eyes skip what fingers catch — on restraint and lifting equipment, that difference is the whole job.
-
-**Key terms:** *Harness* — The multi-strap restraint (typically four or five point) securing an occupant to the seat. *Inertia reel* — The device allowing belt webbing to extend freely in normal use but locking under sudden deceleration. *Rescue hoist* — The powered winch installation for raising and lowering personnel outside the cabin, with cable, hook and emergency cut provisions. *Cargo hook* — The installation for carrying underslung external loads, with controlled and emergency release. *Cable cutter (hoist)* — The device provided to sever the hoist cable in an emergency.
-
 <img src="/figures/originals/slack-between-fig9-130-easa-m12-9-2.jpg" alt="Slack between supports of a cable harness" width="720" loading="lazy" decoding="async">
 
 *Figure — Slack between supports of a cable harness — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-130 (U.S. Government work, public domain).*
+
+
+**On the ramp:** inspect webbing and hoist cable by touch and light, the full length, every time the check falls due. Eyes skip what fingers catch — on restraint and lifting equipment, that difference is the whole job.
+
+**Key terms:** *Harness* — The multi-strap restraint (typically four or five point) securing an occupant to the seat. *Inertia reel* — The device allowing belt webbing to extend freely in normal use but locking under sudden deceleration. *Rescue hoist* — The powered winch installation for raising and lowering personnel outside the cabin, with cable, hook and emergency cut provisions. *Cargo hook* — The installation for carrying underslung external loads, with controlled and emergency release. *Cable cutter (hoist)* — The device provided to sever the hoist cable in an emergency.
 
 
 ---
@@ -39,13 +40,14 @@ Sub-module 12.9(b) opens with the helicopter's own survival system: **emergency 
 
 **Cabin layout and cargo retention** follow: the approved layouts (passenger, utility, medevac configurations) and the retention of everything in them — cargo nets, straps, floor fittings and tie-down points rated for the loads, baggage restrained against the crash and turbulence cases. On a helicopter, loose equipment is also a control hazard: an article that migrates under the seats can jam a control run, which is why cabin discipline and retention are flight-safety items and not tidiness. **Equipment layout** — where the required equipment lives in the cabin — closes the loop with Lesson 9.1's accessibility rule.
 
-**On the ramp:** treat an armed flotation system on the ground with the respect of any stored-energy device: know its state before you work around it, and control that state by the book.
-
-**Key terms:** *Emergency flotation system* — Inflatable floats, their bottles and deployment mechanisms, keeping a ditched helicopter upright and afloat for evacuation. *Cargo retention* — The nets, straps, fittings and tie-downs restraining cargo and baggage to their rated loads. *Tie-down point* — A rated floor or structure fitting to which retention equipment is attached. *Ditching* — A controlled emergency landing on water. *Cabin layout* — The approved arrangement of seats, equipment and provisions in the cabin for a given role.
-
 <img src="/figures/originals/tiedown-points-fig1-11-easa-m12-9-3.jpg" alt="Common tie-down points" width="720" loading="lazy" decoding="async">
 
 *Figure — Common tie-down points — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-11 (U.S. Government work, public domain).*
+
+
+**On the ramp:** treat an armed flotation system on the ground with the respect of any stored-energy device: know its state before you work around it, and control that state by the book.
+
+**Key terms:** *Emergency flotation system* — Inflatable floats, their bottles and deployment mechanisms, keeping a ditched helicopter upright and afloat for evacuation. *Cargo retention* — The nets, straps, fittings and tie-downs restraining cargo and baggage to their rated loads. *Tie-down point* — A rated floor or structure fitting to which retention equipment is attached. *Ditching* — A controlled emergency landing on water. *Cabin layout* — The approved arrangement of seats, equipment and provisions in the cabin for a given role.
 
 
 ---

@@ -32,15 +32,16 @@ The **parameters together** tell stories no single gauge can: EGT high with CHT 
 
 Inspection is measurement against the manufacturer's published **criteria, tolerances and data** — the syllabus's own words. The piston engine's signature measurement is the **differential compression test**: shop air at a regulated pressure (80 psi is the classic reference) is fed to the cylinder at top dead centre, and the retained pressure is read on the second gauge — 80 over 60, 80 over 45 — while the escaping air is *listened for*: at the exhaust pipe (exhaust valve), at the intake (inlet valve), at the breather (rings). The number grades the cylinder; the sound locates the leak.
 
+<img src="/figures/originals/differential-compression-fig10-53-easa-m16-14-3.jpg" alt="Differential compression tester diagrams" width="720" loading="lazy" decoding="async">
+
+*Figure — Differential compression tester diagrams — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-53 (U.S. Government work, public domain).*
+
+
 Around it stand the other instruments of the inspection: the **borescope** through the plug hole reading valves, crown and walls; plug condition per Lesson 7.3; filter contents per Lesson 11.4; valve clearances, magneto timing, control rigging — each with its figure in the manual and its record in the worksheet. The discipline is that the data, not habit, decides: a cylinder at the wear limit is unairworthy at the limit plus nothing, whatever the engine 'felt like' on the run.
 
 **On the ramp:** the compression gauge gives a number and the leak gives an address — record both, every cylinder, every time; the trend across inspections is the engine's medical file.
 
 **Key terms:** *Differential compression test* — The test feeding regulated air pressure to a cylinder at top dead centre and reading retained pressure to grade its sealing. *Borescope inspection* — Visual inspection of internal parts — valves, piston crown, cylinder walls — with a rigid or flexible optical instrument through an access hole. *Wear limit* — The manufacturer's maximum permitted dimension or measurement beyond which a part is unserviceable. *Tolerance* — The permitted variation from a specified dimension or value in the manufacturer's data. *Serviceable limit* — The boundary in the manufacturer's data between parts fit for continued service and parts requiring repair or replacement.
-
-<img src="/figures/originals/differential-compression-fig10-53-easa-m16-14-3.jpg" alt="Differential compression tester diagrams" width="720" loading="lazy" decoding="async">
-
-*Figure — Differential compression tester diagrams — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-53 (U.S. Government work, public domain).*
 
 
 ---
@@ -49,6 +50,11 @@ Around it stand the other instruments of the inspection: the **borescope** throu
 
 The closing lesson works the commonest case end to end. **Rough running** arrives with a context: at idle only, at power, on one magneto, on both, hot, cold. The **magneto check** splits the ignition system in half — roughness on one mag names that side's plugs, leads or magneto; roughness on both points away from ignition toward fuel, induction or compression. A **propeller** out of track or a failed mount can imitate engine roughness and must be eliminated as a cause, not assumed away.
 
+<img src="/figures/originals/propeller-blade-fig7-34-easa-m16-14-4.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
+
+*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
+
+
 Then the method of Lesson 14.2 runs: parameters first (which cylinder is cold?), plugs out and read in tray order, compression on the suspect cylinder, nozzle or lead swapped between cylinders to see whether the fault *moves* — the swap test, diagnosis by controlled experiment. What the method forbids is the parts cannon: components changed until the symptom tires. Every step is recorded, because the next mechanic — possibly at another station, possibly you in six months — inherits the reasoning, not just the result.
 
 **On the ramp:** make the fault move or make it confess: swap, measure, isolate — and write down what each test proved, including the ones that proved nothing.
@@ -56,10 +62,6 @@ Then the method of Lesson 14.2 runs: parameters first (which cylinder is cold?),
 **Key terms:** *Rough running* — Uneven engine operation from misfiring or unequal cylinder contribution, the commonest ground-operation fault presentation. *Swap test* — Moving a suspect component to another cylinder or position to see whether the fault follows it, isolating the cause. *Misfiring* — Failure of a cylinder's charge to ignite or burn properly on one or more cycles. *Propeller tracking* — The alignment of propeller blade tips in one plane of rotation; out-of-track blades cause vibration imitating engine roughness. *Fault isolation* — The structured process of narrowing a fault to its single cause by successive discriminating tests.
 
 **Licence bridge:** this module teaches sub-module **16.12 Engine Monitoring and Ground Operation** of Appendix I to Part-66, at **Level 1 for Category A (A2/A4)**, **Level 3 for Category B1 (B1.2/B1.4)** and **Level 3 for Category B3**. The Module 16 examinations, under Appendix II to Part-66, are **Category A — 52 multiple-choice questions in 65 minutes, Category B1 — 76 multiple-choice questions in 95 minutes and Category B3 — 76 multiple-choice questions in 95 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 16 exists only in the Category A, Category B1 and Category B3 tracks (piston subcategories). The Module 16 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-<img src="/figures/originals/propeller-blade-fig7-34-easa-m16-14-4.jpg" alt="Propeller blade tracking" width="720" loading="lazy" decoding="async">
-
-*Figure — Propeller blade tracking — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (U.S. Government work, public domain).*
 
 
 ---

@@ -42,26 +42,28 @@ Some of the strongest aluminium rivet alloys have an inconvenient property: in t
 
 The practical consequence is a **working window**. A rivet of such an alloy is solution heat-treated and quenched, and in the first period afterwards it can be driven cleanly. Left at room temperature it ages — the same precipitation that gives it strength in service makes it too hard to drive within a matter of hours to days, depending on the alloy. Two strategies manage the window. The first is simply to **drive the rivets promptly** after treatment, within the time the specification allows. The second is **refrigeration**: storing the quenched rivets at low temperature slows the precipitation almost to a stop, holding the rivets in the soft, drivable condition for days or weeks. Rivets kept this way are traditionally held in a freezer and taken out in small quantities as the work requires; once out and warmed, the clock runs again, and rivets that have stood too long warm are not returned to the freezer for a second chance at the same batch discipline — they are dealt with as the data directs, which may mean re-heat-treatment or scrap.
 
+<img src="/figures/originals/soaking-times-fig7-7-easa-m6-10-3.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/heat-treatment-fig7-6-easa-m6-10-3.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+
+*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+
+
 Where facilities exist, the alternative is to **re-solution-treat** rivets that have aged: heating them again to the solution temperature and quenching restores the freshly quenched condition and restarts the window. This is a controlled process with specified temperatures and times, carried out under the governing specification — never an improvisation with whatever heat source is at hand, because overheating an aluminium alloy damages it irreversibly in ways a driven head will not reveal.
 
 Not all rivets live by this clock. The softer rivet alloys — the ones used for lightly loaded and non-structural work — are supplied in a stable, soft condition, need no heat treatment and can be driven at any time; that convenience is precisely why they are chosen where their lower strength suffices. One further family deserves mention: some strong rivets are driven in the fully aged condition with **pneumatic equipment** whose greater power forms the head without cracking, where the approved data permits that practice. The examination point is the principle, not the recipe: **know which alloys age, know that cold delays ageing, and know that a rivet driven outside its condition gives a cracked, weakened head** — a defect that can hide under a coat of paint.
-
-**On the ramp:** treat refrigerated rivets like ice cream in reverse: take out only what the next short spell of work needs, keep the rest cold, and never put warm, aged rivets back in the box with the good ones.
-
-**Key terms:** *Precipitation hardening (age hardening)* — the progressive hardening of a quenched alloy as fine particles precipitate within it over time. *Solution heat treatment* — heating an alloy to a specified temperature and quenching it, placing it in the soft condition from which age hardening proceeds. *Working window* — the limited period after quenching during which an age-hardening rivet remains soft enough to drive. *Refrigerated storage* — holding quenched rivets at low temperature to retard age hardening and extend their drivable life. *Re-solution treatment* — repeating the solution heat treatment and quench on rivets that have aged, restoring the drivable condition under the governing specification.
-
 
 <img src="/figures/originals/heat-treatment-fig7-8-easa-m6-10-3.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
 
 *Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/soaking-times-fig7-7-easa-m6-10-3.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
+**On the ramp:** treat refrigerated rivets like ice cream in reverse: take out only what the next short spell of work needs, keep the rest cold, and never put warm, aged rivets back in the box with the good ones.
 
-*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
-<img src="/figures/originals/heat-treatment-fig7-6-easa-m6-10-3.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
-
-*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+**Key terms:** *Precipitation hardening (age hardening)* — the progressive hardening of a quenched alloy as fine particles precipitate within it over time. *Solution heat treatment* — heating an alloy to a specified temperature and quenching it, placing it in the soft condition from which age hardening proceeds. *Working window* — the limited period after quenching during which an age-hardening rivet remains soft enough to drive. *Refrigerated storage* — holding quenched rivets at low temperature to retard age hardening and extend their drivable life. *Re-solution treatment* — repeating the solution heat treatment and quench on rivets that have aged, restoring the drivable condition under the governing specification.
 
 
 ---
@@ -73,6 +75,16 @@ Selection begins from the joint, not from the rivet box. The approved data for t
 **Storage** protects rivets before they ever reach the aircraft. Rivets are stored identified — by part number and batch, in their containers, segregated by alloy, diameter and length — because a rivet's identity lives in its head marking and its paperwork, and a mixed handful of look-alike rivets is scrap, not stock. Age-hardening rivets carry the additional discipline of Lesson 10.3: refrigerated storage with the temperature and time limits the specification sets, and stock rotation so the oldest usable rivets are used first. All rivets are kept clean and dry; oily, dirty or corroded rivets are not driven, because what is on the shank goes into the hole and stays in the joint.
 
 **Corrosion and material mixing** deserve their own attention. Rivets are small parts with a large collective surface, installed in holes that pierce protective coatings, in structures that see condensation for decades. The defences are correct material pairing — avoiding combinations that set up a galvanic couple in the presence of moisture — the protective finishes the data specifies, and wet assembly with the sealant or primer the approved data calls for where it calls for it. A rivet showing corrosion before installation is rejected; corrosion found around installed rivets in service is a finding to be reported and assessed, since it can signal joint deterioration hidden below the surface.
+
+<img src="/figures/originals/galvanic-corrosion-fig6-11-easa-m6-10-4.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig8-18-easa-m6-10-4.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
 
 Finally, care in handling: rivets are counted and controlled like other hardware, kept out of structure cavities, and never swept up from the floor back into stock. A rivet that has been dropped, stepped on or mixed has lost its identity and its surface condition — the two things that made it an aircraft part.
 
@@ -103,10 +115,4 @@ Finally, care in handling: rivets are counted and controlled like other hardware
 | Galvanic corrosion | Accelerated corrosion where dissimilar metals are in contact in the presence of moisture |
 | Wet assembly | Installing fasteners with sealant or primer applied to exclude moisture from the joint |
 
-<img src="/figures/originals/galvanic-corrosion-fig6-11-easa-m6-10-4.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
-*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/galvanic-corrosion-fig8-18-easa-m6-10-4.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*

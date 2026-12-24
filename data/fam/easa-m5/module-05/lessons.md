@@ -8,15 +8,16 @@
 
 A **logic gate** is a circuit with a rule: its output is a definite function of its inputs, each input and output being one of two states — 1 or 0, true or false, voltage high or low. The elementary gates are few. **AND**: output 1 only when all inputs are 1. **OR**: output 1 when any input is 1. **NOT** (the inverter): output the opposite of its single input. From these, the working family: **NAND** (AND then NOT — output 0 only when all inputs are 1), **NOR** (OR then NOT), **XOR** (exclusive OR — output 1 when the inputs differ), and XNOR. Each gate has its standard symbol — the syllabus requires **identification** on sight — and its **truth table**, the complete list of input combinations and the resulting output.
 
+<img src="/figures/originals/and-gate-fig12-255-easa-m5-5-1.jpg" alt="AND gate logic symbol" width="720" loading="lazy" decoding="async">
+
+*Figure — AND gate logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-255 (U.S. Government work, public domain).*
+
+
 Two facts give gates their power. First, **NAND alone is universal**: any logic function can be built from NAND gates (likewise NOR), which is why integrated circuits are full of them. Second, gates compose without limit — the output of one feeds the inputs of others, and from a handful of gate types grow adders, comparators, decoders and, at the top of the hill, processors. The applications the AMC1 names are aircraft applications: gates are how hardware votes, inhibits, interlocks and annunciates.
 
 **On the ramp:** learn the symbols cold. On a schematic at 2 a.m., the gate shape is the sentence's verb — misread NAND for AND and the whole logic of the page inverts.
 
 **Key terms:** *Logic gate* — A circuit whose output is a defined Boolean function of its binary inputs. *Truth table* — The complete table of a logic function's outputs for every combination of its inputs. *NAND gate* — A gate giving AND followed by NOT: output 0 only when all inputs are 1; universal — any function can be built from NANDs alone. *XOR (exclusive OR) gate* — A gate whose output is 1 when its two inputs differ, 0 when they are the same — the core of comparison and addition.
-
-<img src="/figures/originals/and-gate-fig12-255-easa-m5-5-1.jpg" alt="AND gate logic symbol" width="720" loading="lazy" decoding="async">
-
-*Figure — AND gate logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-255 (U.S. Government work, public domain).*
 
 
 ---

@@ -50,6 +50,16 @@ Waveform purity is also a power-quality question. A distorted sine — flattened
 
 One loop in a field gives **single-phase** AC: one alternating voltage, its power pulsating — twice per cycle the instantaneous power falls to zero as voltage and current cross together. For lights and heaters that hardly matters; for motors and heavy loads it does, and it is why the aircraft's serious AC is **three-phase**: three windings spaced 120 degrees apart on the same machine, generating three voltages 120 degrees out of phase with each other, whose powers sum to a constant. A three-phase system delivers more power for its weight of copper than single-phase, and its rotating field — 3.18's subject — makes the simplest robust motor possible.
 
+<img src="/figures/originals/rotating-magnetic-fig12-307-easa-m3-13-4.jpg" alt="Rotating magnetic field developed by application of three-phase voltages" width="720" loading="lazy" decoding="async">
+
+*Figure — Rotating magnetic field developed by application of three-phase voltages — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-307 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/phase-of-fig12-124-easa-m3-13-4.jpg" alt="Phase of current and voltage" width="720" loading="lazy" decoding="async">
+
+*Figure — Phase of current and voltage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-124 (U.S. Government work, public domain).*
+
+
 The three phases are connected in **star (Y)** or **delta (Δ)** — 3.17 develops both — but the principle belongs here: in star, the three windings meet at a **neutral** point, and the system offers two voltages, phase voltage (line-to-neutral) and line voltage (line-to-line), related by √3. The aircraft's standard, 115/200 V, is exactly this pair: 115 V phase, 200 V line, three-phase, 400 Hz. A single-phase load connects line-to-neutral at 115 V; a three-phase motor takes the three lines at 200 V.
 
 Phase sequence — the order in which the three voltages peak, ABC or ACB — sounds like bookkeeping until a three-phase motor is connected: sequence decides its direction of rotation, and swapped phases after maintenance have run pumps and fans backwards since the first three-phase aircraft flew. **Single-phase for simplicity, three-phase for power and motors; sequence checked after any disturbance of the wiring** — the principles in one breath.
@@ -59,14 +69,6 @@ Phase sequence — the order in which the three voltages peak, ABC or ACB — so
 **On the ramp:** after any work that disturbs three-phase wiring, the functional check includes direction: a pump or fan running backwards delivers little and complains quietly. Phase sequence is a maintenance item, not a theory ornament.
 
 **Key terms:** *Single-phase* — An AC system of one alternating voltage, whose power pulsates to zero twice per cycle. *Three-phase* — An AC system of three voltages 120° apart, delivering constant total power and producing rotating fields. *Phase voltage* — The voltage between one line and neutral in a star system (115 V on the standard aircraft system). *Line voltage* — The voltage between two lines: √3 × phase voltage (200 V on the standard aircraft system). *Phase sequence* — The order (e.g. A-B-C) in which the phase voltages reach their peaks; it decides three-phase motor direction.
-
-<img src="/figures/originals/rotating-magnetic-fig12-307-easa-m3-13-4.jpg" alt="Rotating magnetic field developed by application of three-phase voltages" width="720" loading="lazy" decoding="async">
-
-*Figure — Rotating magnetic field developed by application of three-phase voltages — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-307 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/phase-of-fig12-124-easa-m3-13-4.jpg" alt="Phase of current and voltage" width="720" loading="lazy" decoding="async">
-
-*Figure — Phase of current and voltage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-124 (U.S. Government work, public domain).*
 
 
 ---

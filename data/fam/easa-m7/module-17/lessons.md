@@ -70,6 +70,11 @@ Finally, the paperwork is prepared with the same care as the aircraft: the weigh
 
 With the aircraft prepared, the weighing is an exercise in **measuring reactions and doing honest arithmetic**. Two methods dominate. In **platform weighing**, the aircraft is towed or taxied onto scales under each wheel, the simplest arrangement where the gear layout and scale capacity allow it. In **jack weighing**, the aircraft is raised on its jacking points with **load cells** interposed at the jacks, reading each reaction directly — the method that suits aircraft whose weight or geometry defeats platform scales. Whichever is used, the principle is identical: **every reaction point is measured**, the tare at each point is deducted, and the sum of the net reactions is the aircraft's weight in its prepared state.
 
+<img src="/figures/originals/airplane-on-fig6-20-easa-m7-17-4.jpg" alt="Airplane on jacks with load cells in use" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on jacks with load cells in use — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 6-20 (U.S. Government work, public domain).*
+
+
 Attitude is the silent partner in every reading. The aircraft is brought to its **reference attitude** with the levelling means before readings are taken, because the CG calculation converts reactions into a CG position using the geometry of the level aircraft — the known arms of the gear or jacking points from the datum. Weigh a nose-high aircraft and the arithmetic will faithfully compute the CG of a nose-high aircraft, which is not the aircraft anyone flies. Readings are taken carefully and, good practice, **repeated**: the aircraft is lowered and re-weighed or the readings re-checked, because a weighing that cannot repeat itself has measured an accident of the moment, not the aircraft.
 
 The calculation then follows Lesson 17.1 exactly. Each reaction, multiplied by its arm, gives its moment; the moments are summed; **total moment divided by total weight gives the CG arm**, converted where the type requires it into a percentage of the mean aerodynamic chord. The result is checked for sanity before it is believed — against the previous weight schedule, against the expected effect of any modifications since, and against the simple question of whether an aircraft that looks like this one can honestly weigh that much and balance there. A surprising result is not corrected to match expectations; it is **investigated**, because the surprise is either a discovery about the aircraft or an error in the weighing, and both matter.
@@ -102,10 +107,4 @@ The weighing closes in the records, which is where its whole value lives. The **
 | Load cell | A calibrated transducer measuring the reaction at a jack or wheel |
 | Weighing report | The record of readings, tare, state and calculation from a weighing |
 
-<img src="/figures/originals/airplane-on-fig6-20-easa-m7-17-4.jpg" alt="Airplane on jacks with load cells in use" width="720" loading="lazy" decoding="async">
 
-*Figure — Airplane on jacks with load cells in use — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 6-20 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/load-cell-fig3-3-easa-m7-17-4.jpg" alt="Load cell scales" width="720" loading="lazy" decoding="async">
-
-*Figure — Load cell scales — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-3 (U.S. Government work, public domain).*

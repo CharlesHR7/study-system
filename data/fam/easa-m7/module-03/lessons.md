@@ -16,6 +16,16 @@ Hand tools are the oldest technology in the hangar and still the ones that touch
 
 **Turning tools** work on fasteners. Spanners — open-ended, ring, and the socket sets that do most modern work — are sized to the fastener and chosen so the drive is full and square; a spanner that half-fits rounds the fastener and multiplies the job. Screwdrivers are matched to the drive and the blade to the slot or recess, because a mismatched driver cams out and damages the head. Torque wrenches belong to this family too, applying a measured tightening rather than a judged one, under the calibration regime of Lesson 2.4. **Gripping tools** — pliers in their types, from combination and long-nose to the locking and circlip pliers that exist because ordinary jaws cannot do their jobs — hold, form and manipulate; their standing temptation is misuse as substitute spanners, which damages fastener corners and is a workmanship defect, not a shortcut.
 
+<img src="/figures/originals/torque-wrench-fig7-2-easa-m7-3-1.jpg" alt="Torque wrench with various adapters" width="720" loading="lazy" decoding="async">
+
+*Figure — Torque wrench with various adapters — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/torque-wrench-fig5-24-easa-m7-3-1.jpg" alt="Deflecting beam torque wrench measures strain by distortion" width="720" loading="lazy" decoding="async">
+
+*Figure — Deflecting beam torque wrench measures strain by distortion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-24 (U.S. Government work, public domain).*
+
+
 **Cutting tools** remove material in controlled amounts: files, graded by cut and coarseness and used with a handle, always; hacksaws with the blade matched to the material and tooth pitch; drills and reamers for holes to size; snips for sheet; chisels for cutting and splitting under a hammer. **Striking tools** — hammers in their weights and faces, soft-faced mallets where a surface must survive the blow, punches to drive, drift and mark — deliver impulse, and are used with eye protection because their failures are fragments. **Shaping and other tools** complete the bench: scrapers, taps and dies for threads, riveting equipment, and the inspection aids — mirror, magnet, light — that extend the hand and the eye into the structure.
 
 Across every family run the same rules, and the examination tests the rules more than the catalogue. Use the tool **for its designed purpose and at its designed size**. Keep it in the condition Lesson 2.1 described. Never lengthen a handle for extra leverage the tool was not built for; never use a tool whose defect you have noticed and decided to tolerate. And match tool to fastener system — metric and imperial sizes are close enough to deceive and different enough to damage, which is Murphy's law from Module 9 wearing overalls.
@@ -25,19 +35,6 @@ The hand tool is where workmanship begins: the aircraft can usually tell, afterw
 **On the ramp:** choose the tool by the fastener and the data, not by what is already in your hand. Walking back to the box for the right spanner is faster than drilling out the fastener the wrong one ruined.
 
 **Key terms:** *Spanner* — a tool for turning nuts and bolt heads, in open-ended, ring and socket forms, sized exactly to the fastener. *Torque wrench* — a wrench that applies a measured tightening torque, set and read to the value the approved data specifies. *Pliers* — gripping tools with jaws, in types for holding, forming, cutting and fitting items such as circlips. *File* — a hardened cutting tool with rows of teeth, used with a handle to remove small amounts of material by hand. *Punch* — a struck tool used to drive pins, mark centres or align holes, in types for each purpose.
-
-
-<img src="/figures/originals/crimping-pliers-fig9-156-easa-m7-3-1.jpg" alt="Crimping pliers" width="720" loading="lazy" decoding="async">
-
-*Figure — Crimping pliers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-156 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/torque-wrench-fig5-24-easa-m7-3-1.jpg" alt="Deflecting beam torque wrench measures strain by distortion" width="720" loading="lazy" decoding="async">
-
-*Figure — Deflecting beam torque wrench measures strain by distortion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-24 (U.S. Government work, public domain).*
-<img src="/figures/originals/torque-wrench-fig7-2-easa-m7-3-1.jpg" alt="Torque wrench with various adapters" width="720" loading="lazy" decoding="async">
-
-*Figure — Torque wrench with various adapters — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-2 (U.S. Government work, public domain).*
 
 
 ---

@@ -10,15 +10,16 @@
 
 Three **scales** divide the thermometer's range, and the syllabus names all three. **Celsius (°C)** fixes 0 at water's freezing point and 100 at its boiling point (at standard pressure). **Fahrenheit (°F)** fixes 32 and 212 at the same two points: °F = °C × 9/5 + 32, and the scales cross at −40, the one temperature that reads the same on both. **Kelvin (K)** is the absolute scale: its zero is **absolute zero**, where particle motion reaches its minimum, and its degree is the Celsius degree — K = °C + 273. Kelvin has no negative numbers and no degree symbol's ambiguity, which is why every gas-law calculation in the next module must be done in it.
 
+<img src="/figures/originals/comparison-of-fig5-31-easa-m2-7-1.jpg" alt="Comparison of temperature scales" width="720" loading="lazy" decoding="async">
+
+*Figure — Comparison of temperature scales — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-31 (U.S. Government work, public domain).*
+
+
 The discipline is conversion without hesitation: a manual in Fahrenheit, a gauge in Celsius, a formula demanding Kelvin. Convert at the reading, in writing, and sanity-check against the anchors — water freezes at 0 °C = 32 °F = 273 K; a hot ramp day is 35 °C ≈ 95 °F; cruise air at altitude is near −55 °C. The technician who carries the anchors catches the conversion that went the wrong way before it reaches the aircraft.
 
 **On the ramp:** the −40 crossover is your pocket check: below it Fahrenheit reads lower than Celsius, above it higher. And any gas-law answer computed in Celsius is wrong before it starts — Kelvin first, always.
 
 **Key terms:** *Temperature* — The measure of a body's hotness; microscopically, the average kinetic energy of its particles. *Thermometer* — An instrument measuring temperature through a property that changes predictably with it. *Thermocouple* — A temperature sensor of two dissimilar metals whose junction generates a voltage depending on temperature; used for EGT and CHT. *Celsius scale* — The temperature scale fixing 0 °C at water's freezing point and 100 °C at its boiling point at standard pressure. *Fahrenheit scale* — The scale fixing 32 °F and 212 °F at water's freezing and boiling points; °F = °C × 9/5 + 32. *Kelvin scale* — The absolute temperature scale: zero at absolute zero, degree equal to the Celsius degree; K = °C + 273. *Absolute zero* — 0 K (−273 °C): the lowest possible temperature, where particle motion is at its minimum.
-
-<img src="/figures/originals/comparison-of-fig5-31-easa-m2-7-1.jpg" alt="Comparison of temperature scales" width="720" loading="lazy" decoding="async">
-
-*Figure — Comparison of temperature scales — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-31 (U.S. Government work, public domain).*
 
 
 ---
@@ -29,15 +30,16 @@ The syllabus's definition is short and worth learning exactly: **heat is a form 
 
 How much heat a body takes to warm is its **heat capacity**: the energy needed to raise its temperature by one degree. Divide by the mass and the property becomes portable: the **specific heat capacity** — energy per kilogram per degree — a property of the material itself. Water's is famously high (about 4,186 J/kg·K), metals' far lower, which is why the coolant carries the engine's heat away in modest quantity while a small metal part, given the same energy, glows. Q = m × c × ΔT is the arithmetic: mass times specific heat times temperature change equals the heat exchanged.
 
+<img src="/figures/originals/specific-heat-fig5-30-easa-m2-7-2.jpg" alt="Specific heat value for various substances" width="720" loading="lazy" decoding="async">
+
+*Figure — Specific heat value for various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-30 (U.S. Government work, public domain).*
+
+
 The distinction between heat and temperature is the lesson's examination heart. A sparkler's spark carries a fierce temperature and almost no heat — tiny mass, tiny energy — and lands harmlessly; a bath of warm water carries a mild temperature and a great deal of heat. Confuse the two and you misjudge both burns and cooling systems: **temperature is the level, heat is the quantity**, and engineering is mostly the management of the quantity.
 
 **On the ramp:** a component can be at a dangerous temperature and hold little heat — or at a modest temperature and hold a great deal. Judge cool-down times and burn risk by the mass and the material (the heat), not by the gauge alone (the temperature).
 
 **Key terms:** *Heat* — Energy in transit between bodies due to a temperature difference; measured in joules. *Heat capacity* — The energy required to raise a body's temperature by one degree. *Specific heat capacity* — The energy required to raise one kilogram of a substance by one degree; a property of the material. *Thermal (internal) energy* — The energy a body holds in the motion of its particles; heat is this energy in transit.
-
-<img src="/figures/originals/specific-heat-fig5-30-easa-m2-7-2.jpg" alt="Specific heat value for various substances" width="720" loading="lazy" decoding="async">
-
-*Figure — Specific heat value for various substances — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-30 (U.S. Government work, public domain).*
 
 
 ---

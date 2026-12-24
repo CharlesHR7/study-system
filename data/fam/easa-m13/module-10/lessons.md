@@ -44,6 +44,21 @@ The system is armed in flight (its switch's ARMED position is a departure-check 
 
 Control closes the sub-module. Switching is logical, not merely electrical: landing lights interlocked or advised with gear state on some types, beacons slaved to engine running and door logic, taxi lights that extinguish with gear retraction so they do not blind from the bays, cabin scenes commanded from attendant panels, and the flight deck's dimming architecture that keeps one failed rheostat from darkening a panel. **Testing** is built in where the system is electronic — the cabin system's light tests, the emergency system's self-test — and manual where it is not: the pre-flight external light check remains a walk-around item because no sensor sees a cracked lens.
 
+<img src="/figures/originals/standard-taxi-fig1-22-easa-m13-10-4.jpg" alt="Standard taxi light signals" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard taxi light signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pulse-echo-fig10-22-easa-m13-10-4.jpg" alt="Pulse-echo angle beam testing" width="720" loading="lazy" decoding="async">
+
+*Figure — Pulse-echo angle beam testing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/ultrasonic-testing-fig7-25-easa-m13-10-4.jpg" alt="Ultrasonic testing methods" width="720" loading="lazy" decoding="async">
+
+*Figure — Ultrasonic testing methods — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-25 (U.S. Government work, public domain).*
+
+
 The **LED generation** changed the failure book: no filaments to break, but drivers to fail, colour shift with age, and thermal management in sealed units; lives are counted in tens of thousands of hours, so lighting defects have moved from the lamp box to the data bus. Night-vision-compatible lighting on military and HEMS derivatives — lights that do not blind goggle users — completes the official list as a special case of the same discipline: the right light, of the right colour, in the right place, working on the worst night.
 
 **On the ramp:** a walk-around at dusk with the lights on is worth a shelf of test equipment for this ATA: lenses, aiming, colour and symmetry are judged by the only calibrated sensor for them — your eyes.
@@ -51,18 +66,6 @@ The **LED generation** changed the failure book: no filaments to break, but driv
 **Key terms:** *Dimming bus* — The controlled supply varying flight-deck lighting brightness in groups. *Light test* — The built-in or panel test that exercises a lighting system to verify its units and logic. *NVG-compatible lighting* — Lighting designed not to degrade night-vision goggle performance, used on military/HEMS aircraft. *Lamp life (LED)* — The long rated life of LED units, whose failures are typically electronic (driver) rather than emitter wear. *Taxi light interlock* — The logic extinguishing taxi lights on gear retraction on types so equipped.
 
 **Licence bridge:** Appendix I assigns **sub-module 13.9, Lights (ATA 33), Level 3 for Category B2 and Level 3 in the B2L basic requirements**. The Module 13 examination, under Appendix II to Part-66, is: **Category B2 — 188 multiple-choice questions in 235 minutes**; the B2L basic-requirements paper (sub-modules 13.1, 13.2, 13.5 and 13.9) is **32 questions in 40 minutes**, at a pass mark of **75 percent**, with **no essay questions**. Module 13 does not exist in the Category A, B1 or B3 tracks.
-
-<img src="/figures/originals/pulse-echo-fig10-22-easa-m13-10-4.jpg" alt="Pulse-echo angle beam testing" width="720" loading="lazy" decoding="async">
-
-*Figure — Pulse-echo angle beam testing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-22 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/ultrasonic-testing-fig7-25-easa-m13-10-4.jpg" alt="Ultrasonic testing methods" width="720" loading="lazy" decoding="async">
-
-*Figure — Ultrasonic testing methods — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-25 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/standard-taxi-fig1-22-easa-m13-10-4.jpg" alt="Standard taxi light signals" width="720" loading="lazy" decoding="async">
-
-*Figure — Standard taxi light signals — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-22 (U.S. Government work, public domain).*
 
 
 ---

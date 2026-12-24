@@ -22,6 +22,11 @@ The ideal transformer's accounts are exact: V_p × I_p = V_s × I_s, efficiency 
 
 A real transformer keeps a toll, in two currencies. **Iron (core) losses** are the flux's rent: hysteresis loss (3.10's loop area, paid every cycle) and eddy-current loss (fought by laminating the core), together roughly constant whenever the transformer is energised at rated voltage, loaded or not. **Copper losses** are the windings' I²R heating, zero at no load and rising with the square of the load current. Efficiency — output ÷ input — therefore peaks at the load where the two losses meet, typically designed near the transformer's normal working load, and even good aircraft transformers pay a few percent to the toll.
 
+<img src="/figures/originals/iron-core-fig12-142-easa-m3-15-2.jpg" alt="An iron-core transformer" width="720" loading="lazy" decoding="async">
+
+*Figure — An iron-core transformer — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-142 (U.S. Government work, public domain).*
+
+
 **No-load action** shows the iron account alone: energised with the secondary open, the primary draws a small **magnetising current** — largely reactive, lagging nearly 90 degrees — which establishes the flux and supplies the core losses. The flux in a transformer is set by the applied voltage (the primary's back EMF must balance it), not by the load: connect a load and the secondary current's flux is instantly countered by extra primary current, the core flux standing almost unchanged. That self-balancing act is why a transformer can be modelled as its ratios plus its losses, and why its voltage regulation — the small fall of secondary voltage from no load to full load — is a matter of winding resistance and leakage reactance.
 
 **Polarity markings** close the practical lesson: the dots or H/X markings state which terminals are at the same instantaneous polarity, and they matter the moment windings are paralleled or secondaries combined — connect two transformer secondaries in opposition and their voltages fight in a circulating current limited only by winding impedances. The markings are small; the consequences of ignoring them are not.
@@ -29,10 +34,6 @@ A real transformer keeps a toll, in two currencies. **Iron (core) losses** are t
 **On the ramp:** a transformer hot at no load is showing iron loss or a core fault; hot only under load, copper loss or overload. The temperature's timing names the loss — and paralleled windings demand the polarity dots be read before the contactor closes, not after the breaker trips.
 
 **Key terms:** *Iron losses* — Core losses: hysteresis plus eddy currents, roughly constant at rated voltage. *Copper losses* — Winding I²R losses, rising with the square of load current. *Magnetising current* — The small, largely reactive primary current that establishes core flux at no load. *Voltage regulation (transformer)* — The change in secondary voltage from no load to full load. *Polarity markings* — Dots or letter markings identifying terminals of the same instantaneous polarity.
-
-<img src="/figures/originals/iron-core-fig12-142-easa-m3-15-2.jpg" alt="An iron-core transformer" width="720" loading="lazy" decoding="async">
-
-*Figure — An iron-core transformer — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-142 (U.S. Government work, public domain).*
 
 
 ---

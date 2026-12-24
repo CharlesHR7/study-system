@@ -46,27 +46,31 @@ Draw speed against load factor and you draw the aircraft's legal universe: the *
 
 At the slow end of the envelope, designers cheat the stall honestly with **lift augmentation**. **Flaps** (plain, split, slotted, Fowler) increase camber — and Fowler flaps wing area too — raising CLmax and cutting stall speed, at the price of drag, which landing happily spends. **Slats and slots** at the leading edge re-energise the boundary layer and delay separation to a much higher angle of attack. **Vortex generators** do the same in miniature, mixing fast air into the lazy layer. Every one of these is a maintenance item: a slat that deploys asymmetrically, a flap out of rig, is an asymmetric CLmax — the envelope itself made lopsided.
 
-**Licence bridge:** this module teaches **sub-module 8.3, Theory of Flight**, of Appendix I to Part-66. Its official levels are: **Category A — level 1; Category B3 — level 1; Category B1 — level 2; Category B2 and B2L — level 2**. The Module 8 examination, under Appendix II, is identical for every category: **24 multiple-choice questions in 30 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 8 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
-
-**On the ramp:** after any flight-control or high-lift rigging, the question is never only 'does it move?' but 'does it move symmetrically, to the rigged angle, on both wings?' The envelope assumes yes.
-
-**Key terms:** *Flight envelope (V-n diagram)* — The plot of load factor against speed bounded by the stall line and the structural limits; the region within which the aircraft may be flown. *Limit load factor* — The maximum load factor of normal operation (typically +2.5 g for transport aeroplanes); beyond it, permanent deformation may occur. *Flap* — A trailing-edge high-lift device that increases camber (and, in the Fowler type, area), raising CLmax and lowering stall speed. *Slat* — A leading-edge high-lift device that opens a slot, re-energising the boundary layer and delaying the stall to a higher angle of attack.
-
 <img src="/figures/originals/small-aircraft-fig6-54-easa-m8-3-4.jpg" alt="Small aircraft cowl flaps" width="720" loading="lazy" decoding="async">
 
 *Figure — Small aircraft cowl flaps — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 6-54 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/leading-edge-fig1-65-easa-m8-3-4.jpg" alt="Leading edge flaps" width="720" loading="lazy" decoding="async">
 
 *Figure — Leading edge flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-65 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/flap-types-fig1-63-easa-m8-3-4.jpg" alt="Various types of flaps" width="720" loading="lazy" decoding="async">
 
 *Figure — Various types of flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-63 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/wing-flap-fig2-14-easa-m8-3-4.jpg" alt="Types of wing flaps" width="720" loading="lazy" decoding="async">
 
 *Figure — Types of wing flaps — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-14 (U.S. Government work, public domain).*
+
+
+**Licence bridge:** this module teaches **sub-module 8.3, Theory of Flight**, of Appendix I to Part-66. Its official levels are: **Category A — level 1; Category B3 — level 1; Category B1 — level 2; Category B2 and B2L — level 2**. The Module 8 examination, under Appendix II, is identical for every category: **24 multiple-choice questions in 30 minutes**, at a pass mark of **75 percent**, with **no essay questions**. The Module 8 bank on this site is preparation, not the examination; only a pass recorded through the competent authority's or a Part-147 organisation's examination counts toward the licence.
+
+**On the ramp:** after any flight-control or high-lift rigging, the question is never only 'does it move?' but 'does it move symmetrically, to the rigged angle, on both wings?' The envelope assumes yes.
+
+**Key terms:** *Flight envelope (V-n diagram)* — The plot of load factor against speed bounded by the stall line and the structural limits; the region within which the aircraft may be flown. *Limit load factor* — The maximum load factor of normal operation (typically +2.5 g for transport aeroplanes); beyond it, permanent deformation may occur. *Flap* — A trailing-edge high-lift device that increases camber (and, in the Fowler type, area), raising CLmax and lowering stall speed. *Slat* — A leading-edge high-lift device that opens a slot, re-energising the boundary layer and delaying the stall to a higher angle of attack.
 
 
 ---

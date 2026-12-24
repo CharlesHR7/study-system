@@ -20,24 +20,26 @@ The **air data computer (ADC)** — today the air data module of an **ADIRU** �
 
 The gyroscope's two properties — **rigidity** in space and **precession** under applied force — build the attitude family: the **attitude indicator** (the artificial horizon, gyro-held, against which pitch and roll are read), the **heading indicator** (a free gyro slaved to the compass), the **turn and slip indicators / turn coordinator** (rate gyro and inclinometer showing the turn's rate and quality). Drive is pneumatic on light aircraft (vacuum or pressure, from the systems of 13.18) or electrical on the line — and the syllabus keeps them because standby and light-aircraft instruments still fly on gyros, and because the IRS of 13.4 is their electronic heir, obeying the same physics with lasers instead of wheels.
 
+<img src="/figures/originals/vertical-magnetic-fig10-81-easa-m13-9-2.jpg" alt="A vertical magnetic direction indicator provides a realistic reference of headings" width="720" loading="lazy" decoding="async">
+
+*Figure — A vertical magnetic direction indicator provides a realistic reference of headings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-81 (U.S. Government work, public domain).*
+
+
 **Compass systems** answer heading absolutely. The **direct-reading compass** — magnetised needles in a fluid bowl — is self-contained and heir to deviation (the aircraft's own magnetism, corrected by the compass swing and recorded on the deviation card) and to dip errors in turns and acceleration. **Remote-reading systems** put the sensor (flux valve) in a quiet wingtip and slave the gyro, giving the flight deck a stable, corrected heading; today's magnetic heading is one output of the ADIRU's magnetometer-fed computation, but the swing — and the card — survive as the verification ritual.
-
-**On the ramp:** a compass swing is done engines-running in the flight electrical state, on a surveyed base — because deviation is the aircraft's magnetism as flown, not as parked in the hangar's steel shadow.
-
-**Key terms:** *Rigidity (gyroscopic)* — The property of a spinning rotor to hold its axis direction in space. *Precession* — The movement of a gyro's axis at right angles to an applied force. *Attitude indicator* — The instrument displaying pitch and roll against a gyro-stabilised horizon reference. *Flux valve* — The remote magnetic sensor detecting the Earth's field direction for a slaved compass system. *Deviation* — Compass error from the aircraft's own magnetism, corrected by swinging and recorded on the deviation card.
-
 
 <img src="/figures/originals/flux-gate-fig10-84-easa-m13-9-2.jpg" alt="A simplified schematic of a flux gate, or slaved gyro, compass system" width="720" loading="lazy" decoding="async">
 
 *Figure — A simplified schematic of a flux gate, or slaved gyro, compass system — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-84 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/vertical-magnetic-fig10-81-easa-m13-9-2.jpg" alt="A vertical magnetic direction indicator provides a realistic reference of headings" width="720" loading="lazy" decoding="async">
-
-*Figure — A vertical magnetic direction indicator provides a realistic reference of headings — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-81 (U.S. Government work, public domain).*
 <img src="/figures/originals/magnetic-compass-fig10-79-easa-m13-9-2.jpg" alt="The parts of a typical magnetic compass" width="720" loading="lazy" decoding="async">
 
 *Figure — The parts of a typical magnetic compass — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-79 (U.S. Government work, public domain).*
+
+
+**On the ramp:** a compass swing is done engines-running in the flight electrical state, on a surveyed base — because deviation is the aircraft's magnetism as flown, not as parked in the hangar's steel shadow.
+
+**Key terms:** *Rigidity (gyroscopic)* — The property of a spinning rotor to hold its axis direction in space. *Precession* — The movement of a gyro's axis at right angles to an applied force. *Attitude indicator* — The instrument displaying pitch and roll against a gyro-stabilised horizon reference. *Flux valve* — The remote magnetic sensor detecting the Earth's field direction for a slaved compass system. *Deviation* — Compass error from the aircraft's own magnetism, corrected by swinging and recorded on the deviation card.
 
 
 ---
