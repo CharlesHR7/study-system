@@ -10,6 +10,21 @@ Por fim, **Cilindrada**: o volume total varrido pelos pistões de todos os cilin
 **On the ramp:** Gire um motor a pistão à mão, com as velas fora, e sinta a compressão: cada volta conta os quatro tempos que a teoria descreve.
 **Key terms:** *Ciclo de quatro tempos* — a sequência admissão, compressão, combustão/expansão e escapamento, que se completa em duas voltas do virabrequim — 720 graus. *Ponto morto superior e inferior* — as posições extremas do pistão no cilindro: o ponto morto superior, mais próximo da cabeça, e o inferior, mais afastado, entre os quais se mede o curso. *Cilindrada* — o volume total varrido pelos pistões de todos os cilindros, calculado do diâmetro, do curso e do número de cilindros. *Teoria de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img 
+
+<img src="/figures/originals/belt-drive-fig4-21-ancgmp1-2-1.jpg" alt="Vista explodida do acionamento por correias" width="720" loading="lazy" decoding="async">
+
+*Figure — Vista explodida do acionamento por correias — a figura original de FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-21 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/four-stroke-fig1-36-ancgmp1-2-1.jpg" alt="Os quatro tempos do ciclo Otto em quatro painéis legendados — A Intake stroke (válvula de admissão aberta), B Compression stroke" width="720" loading="lazy" decoding="async">
+
+*Figure — Os quatro tempos do ciclo Otto em quatro painéis legendados — A Intake stroke (válvula de admissão aberta), B Compression stroke — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-36 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/valve-timing-fig1-37-ancgmp1-2-1.jpg" alt="Diagrama circular de um ciclo real completo de motor alternativo de quatro tempos" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagrama circular de um ciclo real completo de motor alternativo de quatro tempos — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-37 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 2.2 — Configurações e construção do motor a pistão
@@ -44,6 +59,30 @@ Por fim, **Cilindro, pistão e biela**: o cilindro guia o pistão e contém a co
 
 *Figure — Tipos de válvulas: cogumelo e tulipa, maciças e ocas — a cabeça oca guarda a câmara de sódio — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-20 (obra do Governo dos EUA, domínio público).*
 
+<img s
+
+<img src="/figures/originals/cutaway-view-fig12-297-ancgmp1-2-2.jpg" alt="Corte legendado de um motor DC real" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte legendado de um motor DC real — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-297 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/belt-drive-fig4-21-ancgmp1-2-2.jpg" alt="Vista explodida do acionamento por correias" width="720" loading="lazy" decoding="async">
+
+*Figure — Vista explodida do acionamento por correias — a figura original de FAA-H-8083-21B, Helicopter Flying Handbook, Figure 4-21 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/spur-gears-fig5-13-ancgmp1-2-2.jpg" alt="Par de engrenagens cilíndricas de dentes retos em engrenamento, com os sentidos de rotação opostos marcados" width="720" loading="lazy" decoding="async">
+
+*Figure — Par de engrenagens cilíndricas de dentes retos em engrenamento, com os sentidos de rotação opostos marcados — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-13 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/four-stroke-fig1-36-ancgmp1-2-2.jpg" alt="Os quatro tempos do ciclo Otto em quatro painéis legendados — A Intake stroke (válvula de admissão aberta), B Compression stroke" width="720" loading="lazy" decoding="async">
+
+*Figure — Os quatro tempos do ciclo Otto em quatro painéis legendados — A Intake stroke (válvula de admissão aberta), B Compression stroke — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-36 (obra do Governo dos EUA, domínio público).*
+rc="/figures/originals/piston-engine-fig5-6-ancgmp1-2-2.jpg" alt="Corte de cilindro com pistão, biela e cambota; força de 500 lb sobre o pistão e desfasamento de 4 in — Torque = F × d = 2 000" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte de cilindro com pistão, biela e cambota; força de 500 lb sobre o pistão e desfasamento de 4 in — Torque = F × d = 2 000 — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-6 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 
@@ -53,6 +92,21 @@ Em seguida, **Compressor, câmara e turbina**: o compressor eleva a pressão do 
 Por fim, **Turbojato e turboélice**: no turbojato o empuxo vem quase todo do jato de gases; no turboélice a turbina aciona uma hélice por caixa de redução, e o empuxo vem sobretudo da hélice. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Numa turbina, nada sobe e desce: tudo gira. Repare como admissão, compressão, combustão e escape acontecem ao mesmo tempo, em pontos diferentes do motor.
 **Key terms:** *Ciclo Brayton* — o ciclo contínuo da turbina a gás: compressão, adição de calor a pressão sensivelmente constante e expansão, com os processos a ocorrerem em simultâneo em secções distintas. *Compressor, câmara e turbina* — o compressor eleva a pressão do ar, a câmara de combustão adiciona o calor do combustível e a turbina extrai energia dos gases para mover o compressor e produzir trabalho. *Turbojato e turboélice* — no turbojato o empuxo vem quase todo do jato de gases; no turboélice a turbina aciona uma hélice por caixa de redução, e o empuxo vem sobretudo da hélice. *Teoria de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+<img 
+
+<img src="/figures/originals/gas-turbine-fig5-14-ancgmp1-2-3.jpg" alt="Gráfico da sequência de arranque de turbina" width="720" loading="lazy" decoding="async">
+
+*Figure — Gráfico da sequência de arranque de turbina — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-14 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/turbofan-torsion-fig5-21-ancgmp1-2-3.jpg" alt="Corte de um turbofan" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte de um turbofan — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-21 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/air-cycle-fig16-67-ancgmp1-2-3.jpg" alt="Corte da máquina de ciclo de ar (ACM)" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte da máquina de ciclo de ar (ACM) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-67 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

@@ -10,6 +10,11 @@ Por fim, **Desengorduramento**: a limpeza da superfície com solvente adequado p
 **On the ramp:** Nenhuma tinta salva uma superfície mal preparada: passe a mão antes da primeira demão e ela diz-lhe se o esquema vai durar.
 **Key terms:** *Decapagem* — a remoção química ou mecânica do esquema de pintura anterior até ao substrato, para inspeção e novo acabamento. *Tratamento de conversão* — o tratamento químico da superfície metálica — como a conversão por cromato nas ligas de alumínio — que cria a camada de aderência e proteção sob o primário. *Desengorduramento* — a limpeza da superfície com solvente adequado para remover óleos e contaminantes antes de qualquer camada de pintura. *Pintura na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/protective-paint-fig8-31-anccel1-4-1.jpg" alt="Par de fotografias BEFORE/AFTER da mesma fuselagem — o acabamento de pintura intacto como barreira entre o metal e o meio" width="720" loading="lazy" decoding="async">
+
+*Figure — Par de fotografias BEFORE/AFTER da mesma fuselagem — o acabamento de pintura intacto como barreira entre o metal e o meio — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-31 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 4.2 — Primários, tintas e esquemas de pintura

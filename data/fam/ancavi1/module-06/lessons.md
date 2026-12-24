@@ -10,6 +10,11 @@ Por fim, **Antenas de bordo**: os elementos que irradiam e captam as ondas de ca
 **On the ramp:** Cada sistema de bordo vive numa faixa de frequência e enxerga até onde a propagação deixa: o técnico de aviônicos pensa em espectro, não em caixas.
 **Key terms:** *Frequência e comprimento de onda* — a frequência é o número de ciclos por segundo, em hertz, e o comprimento de onda é a distância de um ciclo — grandezas inversamente ligadas pela velocidade da luz. *Faixas VHF e HF* — o VHF, de propagação essencialmente em linha de vista, serve as comunicações e ajudas de curto e médio alcance; o HF, refletido na ionosfera, serve o longo alcance. *Antenas de bordo* — os elementos que irradiam e captam as ondas de cada sistema, cuja posição, ligação à estrutura e cabo coaxial condicionam o desempenho. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/radio-waves-fig11-76-ancavi1-6-1.jpg" alt="Painel de seis passos" width="720" loading="lazy" decoding="async">
+
+*Figure — Painel de seis passos — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-76 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 6.2 — Comunicação: VHF, HF, intercom e gravação

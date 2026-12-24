@@ -15,6 +15,15 @@ Por fim, **Ângulo da pá**: o ângulo entre a corda da pá numa estação de re
 
 *Figure — Estações da pá da hélice: medidas do centro do cubo em incrementos de 6 polegadas, cada estação com a sua secção de aerofólio — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-6 (obra do Governo dos EUA, domínio público).*
 
+<img s
+
+<img src="/figures/originals/propeller-blade-fig7-34-ancgmp1-8-1.jpg" alt="A verificação do tracking das pás com bloco de madeira e cowling fixture" width="720" loading="lazy" decoding="async">
+
+*Figure — A verificação do tracking das pás com bloco de madeira e cowling fixture — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (obra do Governo dos EUA, domínio público).*
+rc="/figures/originals/pitch-change-fig7-49-ancgmp1-8-1.jpg" alt="Corte completo do mecanismo de mudança de passo turbo-hélice" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte completo do mecanismo de mudança de passo turbo-hélice — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-49 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 
@@ -52,6 +61,11 @@ Por fim, **Sincronização de hélices**: o ajuste que iguala a rotação das h�
 **On the ramp:** Embandeirar é pôr a pá de perfil ao vento: num multimotor com um motor parado, é a diferença entre arrasto mínimo e uma luta perdida.
 **Key terms:** *Embandeiramento (feathering)* — a rotação das pás até ao ângulo máximo, alinhadas com o vento relativo, para minimizar o arrasto de um motor parado em voo. *Passo reverso* — o ângulo negativo das pás que inverte a tração para travar a aeronave após a aterragem, usado em turboélices. *Sincronização de hélices* — o ajuste que iguala a rotação das hélices de um multimotor, reduzindo ruído e vibração por batimento. *Hélices na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/pitch-change-fig7-49-ancgmp1-8-3.jpg" alt="Corte completo do mecanismo de mudança de passo turbo-hélice" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte completo do mecanismo de mudança de passo turbo-hélice — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-49 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 8.4 — Inspeção e manutenção de hélices
@@ -62,6 +76,15 @@ Por fim, **Balanceamento da hélice**: a correção da distribuição de massa d
 **Key terms:** *Alinhamento das pás (tracking)* — a verificação de que as pontas das pás descrevem o mesmo plano de rotação, dentro da tolerância dos dados aprovados. *Danos na pá* — mossos, cortes e corrosão nas pás, avaliados por limites de profundidade, posição e reparo definidos pelo fabricante — nunca por apreciação livre. *Balanceamento da hélice* — a correção da distribuição de massa do conjunto para reduzir vibração, estático ou dinâmico, conforme o procedimento aprovado. *Hélices na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 **Licence bridge:** este módulo pertence à **habilitação Grupo Motopropulsor (GMP)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **GMP1 e GMP2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
 **Exam traps:** *Embandeirar para travar no solo (swapped concept)* — o embandeiramento minimiza o arrasto em voo com o motor parado; quem trava no solo é o passo reverso — a alternativa que os troca troca os conceitos. *Governador comandado pelo passo (inverting word)* — o governador sente a rotação e comanda o passo para a manter; a alternativa que inverte causa e efeito inverte o princípio da velocidade constante. *Mosso na pá julgado à vista (right rule/wrong exception)* — a regra é avaliar danos pelos limites do fabricante; a alternativa que dispensa a medição "por ser pequeno" cria uma exceção que a fadiga não reconhece. *Passo confundido com ângulo (mixed unit)* — o passo é uma distância por volta e o ângulo da pá mede-se em graus numa estação de referência; a alternativa que os apresenta como a mesma grandeza mistura as unidades.
+
+<img src="/figures/originals/propeller-blade-fig7-34-ancgmp1-8-4.jpg" alt="A verificação do tracking das pás com bloco de madeira e cowling fixture" width="720" loading="lazy" decoding="async">
+
+*Figure — A verificação do tracking das pás com bloco de madeira e cowling fixture — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-34 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/propeller-electrical-fig15-36-ancgmp1-8-4.jpg" alt="Esquema eléctrico do degelo da hélice" width="720" loading="lazy" decoding="async">
+
+*Figure — Esquema eléctrico do degelo da hélice — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-36 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

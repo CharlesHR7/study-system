@@ -19,6 +19,16 @@ Por fim, **Laminado sólido**: o empilhamento de camadas de fibra e resina curad
 **On the ramp:** Bata levemente num painel sanduíche e num laminado sólido: o som diferente é a geometria a trabalhar, não o material a faltar.
 **Key terms:** *Painel sanduíche* — a construção de duas faces finas resistentes separadas por um núcleo leve, que ganha rigidez pela distância entre as faces. *Núcleo em colmeia (honeycomb)* — o núcleo de células hexagonais — papel aramida, alumínio ou fibra — que separa as faces do sanduíche com peso mínimo. *Laminado sólido* — o empilhamento de camadas de fibra e resina curadas como uma só peça, sem núcleo. *Compostos na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img 
+
+<img src="/figures/originals/honeycomb-sandwich-fig7-17-anccel1-7-2.jpg" alt="Sanduíche explodido" width="720" loading="lazy" decoding="async">
+
+*Figure — Sanduíche explodido — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-17 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/scarf-patch-fig7-65-anccel1-7-2.jpg" alt="A execução do scarf em laminado sólido com disco de lixa" width="720" loading="lazy" decoding="async">
+
+*Figure — A execução do scarf em laminado sólido com disco de lixa — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-65 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 7.3 — Danos em compostos: detetar o que não se vê
@@ -37,6 +47,11 @@ Por fim, **Controlo de humidade e armazenamento**: a conservação dos materiais
 **On the ramp:** Reparar composto é reconstruir uma receita: camadas, direções e cura têm de repetir a peça original, não apenas tapar o buraco.
 **Key terms:** *Reparo colado (bonded repair)* — a restauração do laminado por remoção do dano em degraus ou bisel e colagem de camadas de reposição com a mesma orientação do original. *Cura* — o ciclo controlado de tempo, temperatura e pressão que endurece a resina e confere ao reparo as suas propriedades finais. *Controlo de humidade e armazenamento* — a conservação dos materiais de reparo — pré-impregnados congelados e vida útil controlada — sem a qual o reparo nasce condenado. *Compostos na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 **Licence bridge:** este módulo pertence à **habilitação Célula (CEL)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **CEL1 e CEL2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
+
+<img src="/figures/originals/precured-patch-fig7-64-anccel1-7-4.jpg" alt="Corte de um remendo pré-curado colado secundariamente sobre o laminado-pai scarfado, com a linha de adesivo entre as plies de" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte de um remendo pré-curado colado secundariamente sobre o laminado-pai scarfado, com a linha de adesivo entre as plies de — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 7-64 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

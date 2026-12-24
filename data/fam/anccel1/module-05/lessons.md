@@ -19,6 +19,11 @@ Por fim, **Retorno elástico (springback)**: a tendência da chapa de abrir parc
 **On the ramp:** Uma chapa bem dobrada conta a história do seu raio: dobre abaixo do mínimo e a fissura aparece semanas depois, não no dia da dobra.
 **Key terms:** *Raio mínimo de dobra* — o menor raio interno ao qual uma chapa pode ser dobrada sem fissurar, função da liga, do têmpera e da espessura — obtido dos dados aprovados. *Tolerância de dobra (bend allowance)* — o comprimento de material consumido pela curva de uma dobra, calculado para obter as dimensões finais da peça conformada. *Retorno elástico (springback)* — a tendência da chapa de abrir parcialmente após a dobra, compensada dobrando além do ângulo pretendido. *Reparos estruturais na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/bend-allowance-fig4-128-anccel1-5-2.jpg" alt="Tabela completa de bend allowance por espessura do material × raio de dobra (valores a 90° e por grau)" width="720" loading="lazy" decoding="async">
+
+*Figure — Tabela completa de bend allowance por espessura do material × raio de dobra (valores a 90° e por grau) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-128 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 5.3 — Rebitagem: rebites, espaçamentos e remoção
@@ -33,6 +38,10 @@ Por fim, **Remoção de rebites**: a extração do rebite danificado furando a c
 
 *Figure — Cabeças de rebite formadas, aceitáveis e defeituosas: cada defeito tem uma causa e uma acção — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-97 (obra do Governo dos EUA, domínio público).*
 
+<img src="/figures/originals/rivet-removal-fig4-98-anccel1-5-3.jpg" alt="Painel completo de remoção em 5 passos ilustrados com a lista de procedimento dentro da própria figura (limar, centrar, furar uma" width="720" loading="lazy" decoding="async">
+
+*Figure — Painel completo de remoção em 5 passos ilustrados com a lista de procedimento dentro da própria figura (limar, centrar, furar uma — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-98 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 
@@ -43,6 +52,15 @@ Por fim, **Remendo embutido (flush patch)**: o reparo que restaura a superfície
 **On the ramp:** Um remendo é uma promessa de caminho de carga: cada rebite dele deve saber dizer por onde a carga passa.
 **Key terms:** *Duplicador (doubler)* — a chapa de reforço aplicada sobre a área danificada ou enfraquecida para restaurar o caminho de carga, fixada por rebites ou parafusos. *Stop drill* — o furo de pequeno diâmetro executado na extremidade de uma fissura para interromper temporariamente a sua propagação, até ao reparo definitivo. *Remendo embutido (flush patch)* — o reparo que restaura a superfície ao nível original do revestimento, exigido onde a lisura aerodinâmica importa. *Reparos estruturais na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 **Licence bridge:** este módulo pertence à **habilitação Célula (CEL)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **CEL1 e CEL2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
+
+<img src="/figures/originals/bulkhead-repair-fig4-188-anccel1-5-4.jpg" alt="Reparo típico de antepara/former/frame section com doubler formado sobre o membro curvo" width="720" loading="lazy" decoding="async">
+
+*Figure — Reparo típico de antepara/former/frame section com doubler formado sobre o membro curvo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-188 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/repair-patch-fig4-177-anccel1-5-4.jpg" alt="Vista explodida insertion + doubler + pele, com os dois métodos em corte" width="720" loading="lazy" decoding="async">
+
+*Figure — Vista explodida insertion + doubler + pele, com os dois métodos em corte — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-177 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

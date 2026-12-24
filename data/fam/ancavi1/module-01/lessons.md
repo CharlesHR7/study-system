@@ -39,6 +39,11 @@ Por fim, **Referência cruzada**: a remissão do manual para outro capítulo, fi
 **Licence bridge:** este módulo pertence à **habilitação Aviônicos (AVI)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **AVI1 e AVI2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
 **Exam traps:** *Warning por caution (swapped concept)* — warning protege pessoas e caution protege o equipamento; a alternativa que troca os dois níveis troca o conceito e subestima o risco real. *Disconnect lido como connect (inverting word)* — um único prefixo inverte a ordem do procedimento; a alternativa que ignora o dis- transforma a instrução no seu contrário. *Note tratada como obrigatória ou como nada (right rule/wrong exception)* — a note destaca informação importante mas não é warning nem caution; a alternativa que a eleva a proibição — ou a apaga do procedimento — erra o nível do aviso. *Traduzir o termo técnico livremente (swapped concept)* — bus não é autocarro e pin não é alfinete no diagrama; a alternativa com a tradução do dicionário geral troca o termo técnico pelo sentido comum.
 
+<img src="/figures/originals/locating-cg-fig3-5-ancavi1-1-4.jpg" alt="A folha de pesagem completa do exemplo" width="720" loading="lazy" decoding="async">
+
+*Figure — A folha de pesagem completa do exemplo — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-5 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Module 1 Glossary

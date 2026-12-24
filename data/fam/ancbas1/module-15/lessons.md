@@ -19,6 +19,11 @@ Por fim, **Amarração**: a fixação da aeronave ao solo por cabos nos pontos p
 **On the ramp:** Rebocar é pilotar no solo: devagar, com vigias e com o caminho combinado antes de mover um metro.
 **Key terms:** *Reboque* — a movimentação da aeronave em terra com barra de reboque e trator, com limites de ângulo e velocidade definidos pelo fabricante. *Barra de reboque* — o equipamento que liga o trator ao trem de nariz ou principal, com pino de cisalhamento que protege a estrutura contra sobrecarga. *Amarração* — a fixação da aeronave ao solo por cabos nos pontos previstos, para resistir ao vento quando estacionada ao ar livre. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/tow-bar-fig1-20-ancbas1-15-2.jpg" alt="Fotografia de uma barra de reboque ligada ao trem de nariz de um avião de linha" width="720" loading="lazy" decoding="async">
+
+*Figure — Fotografia de uma barra de reboque ligada ao trem de nariz de um avião de linha — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 1-20 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 15.3 — Levantamento, escoramento e serviços

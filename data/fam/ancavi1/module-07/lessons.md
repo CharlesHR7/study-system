@@ -10,6 +10,21 @@ Por fim, **Equipamento de teste**: os instrumentos de ensaio — multímetros, g
 **On the ramp:** Inspecionar aviônicos é provar que o sistema faz o que promete: teste com critério de aprovação, não passeio pelo painel.
 **Key terms:** *Inspeção de aviônicos* — a verificação programada da condição e do funcionamento dos sistemas elétricos e eletrónicos, por exame visual, testes funcionais e equipamentos de ensaio. *Teste funcional e teste operacional* — o teste funcional mede parâmetros contra limites; o teste operacional confirma que o sistema cumpre a sua função, sem medição quantitativa completa. *Equipamento de teste* — os instrumentos de ensaio — multímetros, geradores de sinais e rampas de teste — usados com os procedimentos e limites dos dados aprovados. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img 
+
+<img src="/figures/originals/fabric-selection-fig3-10-ancavi1-7-1.jpg" alt="Critérios de desempenho do tecido por carga alar e VNE" width="720" loading="lazy" decoding="async">
+
+*Figure — Critérios de desempenho do tecido por carga alar e VNE — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 3-10 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/pear-resources-fig14-15-ancavi1-7-1.jpg" alt="Painel R do PEAR" width="720" loading="lazy" decoding="async">
+
+*Figure — Painel R do PEAR — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/coin-tap-fig7-33-ancavi1-7-1.jpg" alt="O teste da moeda ao longo do erosion shield (debonds) e sobre a superfície da pá compósita (delaminações)" width="720" loading="lazy" decoding="async">
+
+*Figure — O teste da moeda ao longo do erosion shield (debonds) e sobre a superfície da pá compósita (delaminações) — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-33 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 7.2 — Inspeção de fiação e conectores (práticas tipo EWIS)
@@ -27,6 +42,16 @@ Em seguida, **Teste de transponder**: a verificação periódica das respostas d
 Por fim, **Registos de inspeção**: os lançamentos que identificam o trabalho, os dados usados, o executante e o aprovador, sem os quais a inspeção não existe juridicamente. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Há testes que o regulamento marca no calendário: pitot-estático e transponder provam-se com equipamento próprio e registo completo.
 **Key terms:** *Teste do sistema pitot-estático* — a verificação periódica de fugas e de exatidão dos instrumentos ligados ao sistema pitot-estático, com equipamento de ensaio de pressão calibrado. *Teste de transponder* — a verificação periódica das respostas do transponder — potência, frequência e modos — com equipamento de rampa apropriado. *Registos de inspeção* — os lançamentos que identificam o trabalho, os dados usados, o executante e o aprovador, sem os quais a inspeção não existe juridicamente. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+<img 
+
+<img src="/figures/originals/adc-diagram-fig10-29-ancavi1-7-3.jpg" alt="Diagrama de blocos do computador digital de dados do ar" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagrama de blocos do computador digital de dados do ar — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-29 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/pitot-static-fig10-22-ancavi1-7-3.jpg" alt="Esquema do sistema pitot-estático simples" width="720" loading="lazy" decoding="async">
+
+*Figure — Esquema do sistema pitot-estático simples — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-22 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

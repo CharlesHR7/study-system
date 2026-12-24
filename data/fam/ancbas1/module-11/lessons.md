@@ -10,6 +10,11 @@ Por fim, **Comutador**: o conjunto de segmentos que, com as escovas, retifica a 
 **On the ramp:** O gerador transforma rotação em energia: cada escova e cada bobina tem um papel nessa conversão.
 **Key terms:** *Gerador CC* — a máquina que converte energia mecânica em energia elétrica contínua por indução eletromagnética. *Induzido* — a parte girante do gerador onde a tensão é induzida nas bobinas. *Comutador* — o conjunto de segmentos que, com as escovas, retifica a corrente alternada induzida no induzido, entregando corrente contínua. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/typical-24-fig12-277-ancbas1-11-1.jpg" alt="Vista explodida e corte legendados de um gerador de avião de 24 V" width="720" loading="lazy" decoding="async">
+
+*Figure — Vista explodida e corte legendados de um gerador de avião de 24 V — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-277 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 11.2 — Alternadores e regulação de tensão

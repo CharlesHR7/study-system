@@ -28,6 +28,21 @@ Por fim, **Torção e cisalhamento**: a torção roda o membro em torno do seu e
 **On the ramp:** Pegue numa régua metálica e dobre-a, torça-a, puxe-a: os cinco esforços básicos acabam de passar pelas suas mãos.
 **Key terms:** *Tração e compressão* — os esforços axiais opostos: a tração afasta as extremidades do membro; a compressão aproxima-as e pode provocar flambagem. *Flexão* — o esforço combinado que traciona um lado do membro e comprime o outro quando ele se curva sob carga. *Torção e cisalhamento* — a torção roda o membro em torno do seu eixo; o cisalhamento faz deslizar planos adjacentes um sobre o outro, como nas juntas rebitadas. *Estruturas na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img 
+
+<img src="/figures/originals/box-beam-fig1-24-anccel1-2-3.jpg" alt="Secção de asa em caixa" width="720" loading="lazy" decoding="async">
+
+*Figure — Secção de asa em caixa — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-24 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/five-stresses-fig1-14-anccel1-2-3.jpg" alt="Tensão, compressão, torção, corte e flexão aplicados a membros e painéis — a gramática dos caminhos de carga" width="720" loading="lazy" decoding="async">
+
+*Figure — Tensão, compressão, torção, corte e flexão aplicados a membros e painéis — a gramática dos caminhos de carga — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-14 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/torsion-rotating-fig5-20-anccel1-2-3.jpg" alt="Veio fixo a uma parede, rodado por uma manivela" width="720" loading="lazy" decoding="async">
+
+*Figure — Veio fixo a uma parede, rodado por uma manivela — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 2.4 — Superfícies de comando: primárias, secundárias e compensadores

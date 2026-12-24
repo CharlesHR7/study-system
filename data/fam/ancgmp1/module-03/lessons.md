@@ -10,6 +10,31 @@ Por fim, **Filtro de ar de admissão**: o elemento que retém partículas do ar 
 **On the ramp:** Siga com a mão o caminho do ar, da tomada ao cilindro: cada curva, filtro e válvula desse caminho é potência ganha ou perdida.
 **Key terms:** *Sistema de indução* — o conjunto que conduz o ar do exterior aos cilindros — tomada, filtro, carburador ou corpo de borboleta e coletor de admissão. *Coletor de admissão* — a tubagem que distribui o ar, ou a mistura ar-combustível, da entrada para cada cilindro. *Filtro de ar de admissão* — o elemento que retém partículas do ar admitido, protegendo cilindros e anéis do desgaste abrasivo, com limpeza e troca definidas pelos dados aprovados. *Admissão e escapamento na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img 
+
+<img src="/figures/originals/air-fuel-fig14-65-ancgmp1-3-1.jpg" alt="Corte do permutador ar-combustível" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte do permutador ar-combustível — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-65 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/nonsupercharged-induction-fig3-2-ancgmp1-3-1.jpg" alt="Sistema de indução sem sobrealimentação" width="720" loading="lazy" decoding="async">
+
+*Figure — Sistema de indução sem sobrealimentação — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-2 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/demand-regulator-fig16-19-ancgmp1-3-1.jpg" alt="Corte do regulador demand em inalação" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte do regulador demand em inalação — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-19 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/pneumatic-deicing-fig15-18-ancgmp1-3-1.jpg" alt="Sistema GA completo" width="720" loading="lazy" decoding="async">
+
+*Figure — Sistema GA completo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-18 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/air-fuel-fig10-46-ancgmp1-3-1.jpg" alt="Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem 'seca') com a mistura" width="720" loading="lazy" decoding="async">
+
+*Figure — Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem "seca") com a mistura — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 3.2 — Sobrealimentação: compressores e turbocompressores
@@ -18,6 +43,11 @@ Em seguida, **Turbocompressor**: o compressor de admissão acionado por uma turb
 Por fim, **Compressor mecânico (supercharger)**: o compressor de admissão acionado mecanicamente pelo próprio motor, por correia ou engrenagens. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Em altitude o ar afina e o motor atmosférico perde fôlego; a sobrealimentação é o pulmão artificial que repõe a pressão de admissão.
 **Key terms:** *Sobrealimentação* — a compressão do ar de admissão acima da pressão atmosférica local, para manter ou aumentar a massa de ar admitida e a potência. *Turbocompressor* — o compressor de admissão acionado por uma turbina movida pelos gases de escapamento, ligado ao motor só pelo fluxo de gases. *Compressor mecânico (supercharger)* — o compressor de admissão acionado mecanicamente pelo próprio motor, por correia ou engrenagens. *Admissão e escapamento na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+<img src="/figures/originals/compensated-vane-fig14-56-ancgmp1-3-2.jpg" alt="Corte da bomba de palhetas compensada" width="720" loading="lazy" decoding="async">
+
+*Figure — Corte da bomba de palhetas compensada — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-56 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

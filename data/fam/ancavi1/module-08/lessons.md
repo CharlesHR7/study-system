@@ -34,6 +34,11 @@ Por fim, **Limites de partida**: os limites de temperatura, rotação e tempo qu
 **On the ramp:** Na turbina, a ignição acende quando há ar e combustível a passar: centelha fora de tempo é partida falhada ou partida quente.
 **Key terms:** *Sistema de ignição de turbina* — o sistema de alta energia que produz centelhas nas velas ignitoras durante a partida e quando selecionado em voo, com excitatadores e cabos próprios. *Partida pneumática* — o arranque da turbina por motor de partida a ar, alimentado por fonte de solo, APU ou outro motor, controlado por válvula de partida. *Limites de partida* — os limites de temperatura, rotação e tempo que governam cada tentativa de arranque e o arrefecimento entre tentativas, definidos nos dados aprovados. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/pneumatic-control-fig12-72-ancavi1-8-3.jpg" alt="Válvula de controlo pneumática (travões de emergência) em corte nos dois estados — 'off' (A) e 'on' (B)" width="720" loading="lazy" decoding="async">
+
+*Figure — Válvula de controlo pneumática (travões de emergência) em corte nos dois estados — "off" (A) e "on" (B) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-72 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 8.4 — Proteção elétrica de motores e sistemas

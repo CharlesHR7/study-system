@@ -10,6 +10,11 @@ Por fim, **Barramentos e distribuição**: a organização da energia em barrame
 **On the ramp:** A bateria começa, o gerador sustenta, o barramento distribui: três papéis que a prova adora trocar.
 **Key terms:** *Bateria de bordo* — a fonte de energia de arranque e de emergência, que alimenta os barramentos essenciais por tempo limitado quando a geração falha. *Gerador e alternador de bordo* — a máquina acionada pelo motor que produz a energia elétrica em voo, com regulação de tensão para manter o barramento dentro dos limites. *Barramentos e distribuição* — a organização da energia em barramentos — principal, essencial e de bateria — para que uma falha não apague os sistemas vitais. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/split-parallel-fig9-106-ancavi1-5-1.jpg" alt="Arquitectura split-parallel" width="720" loading="lazy" decoding="async">
+
+*Figure — Arquitectura split-parallel — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-106 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 5.2 — Corrente contínua e corrente alternada de bordo
@@ -18,6 +23,11 @@ Em seguida, **Sistema de corrente alternada**: o sistema de bordo em corrente al
 Por fim, **Inversor e TRU**: o inversor converte contínua em alternada e a unidade transformadora-retificadora (TRU) converte alternada em contínua, ligando os dois mundos de bordo. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** 28 volts contínuos num lado, alternada trifásica no outro: cada sistema alimenta o que lhe pertence, e o inversor faz a ponte.
 **Key terms:** *Sistema de corrente contínua* — o sistema de baixa tensão — tipicamente 28 V CC em aeronaves com esse arranjo — alimentado por bateria, geradores e retificadores. *Sistema de corrente alternada* — o sistema de bordo em corrente alternada, com frequência e tensão definidas pelo tipo, que alimenta cargas maiores e instrumentos específicos. *Inversor e TRU* — o inversor converte contínua em alternada e a unidade transformadora-retificadora (TRU) converte alternada em contínua, ligando os dois mundos de bordo. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+<img src="/figures/originals/capacitor-in-fig12-123-ancavi1-5-2.jpg" alt="Gerador AC, interruptor e condensador (placas X/Y) com setas de corrente nos dois sentidos — a corrente 'atravessa' o circuito" width="720" loading="lazy" decoding="async">
+
+*Figure — Gerador AC, interruptor e condensador (placas X/Y) com setas de corrente nos dois sentidos — a corrente "atravessa" o circuito — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-123 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

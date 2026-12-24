@@ -39,6 +39,11 @@ Por fim, **Nota de procedimento (note)**: a informação complementar de um proc
 **Licence bridge:** este módulo pertence à **habilitação Grupo Motopropulsor (GMP)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **GMP1 e GMP2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
 **Exam traps:** *Warning lido como caution (swapped concept)* — warning trata de lesão ou morte e caution de dano ao equipamento; a alternativa que troca os dois níveis de aviso troca o conceito e inverte a gravidade. *Traduzir o verbo pela semelhança (inverting word)* — verbos como "check" (verificar) e "replace" (substituir) não são intercambiáveis; a alternativa que suaviza o verbo do passo inverte a ação exigida pelo procedimento. *Ignorar a referência cruzada (extra/missing step)* — a remissão para outra publicação faz parte do passo; a alternativa que a trata como opcional omite um passo do procedimento. *Powerplant lido como só o motor (swapped concept)* — powerplant inclui os sistemas do motor e a hélice quando instalada; a alternativa que o reduz ao bloco do motor troca o conjunto por uma parte.
 
+<img src="/figures/originals/locating-cg-fig3-5-ancgmp1-1-4.jpg" alt="A folha de pesagem completa do exemplo" width="720" loading="lazy" decoding="async">
+
+*Figure — A folha de pesagem completa do exemplo — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-5 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Module 1 Glossary

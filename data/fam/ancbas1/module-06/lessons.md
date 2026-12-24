@@ -10,6 +10,11 @@ Por fim, **Liga metálica**: a combinação de dois ou mais elementos, sendo pel
 **On the ramp:** Identificar o metal antes de trabalhar nele: o processo certo no material errado destrói os dois.
 **Key terms:** *Metal ferroso* — o metal cuja constituição principal é o ferro, como os aços usados em estrutura, ferragens e trens de pouso. *Metal não ferroso* — o metal sem ferro como constituinte principal, como o alumínio e suas ligas, o magnésio e o titânio. *Liga metálica* — a combinação de dois ou mais elementos, sendo pelo menos um metal, para obter propriedades que nenhum deles tem sozinho. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/marconi-antenna-fig11-92-ancbas1-6-1.jpg" alt="Antena Marconi de λ/4 sobre pele metálica (plano de terra = a própria pele) vs" width="720" loading="lazy" decoding="async">
+
+*Figure — Antena Marconi de λ/4 sobre pele metálica (plano de terra = a própria pele) vs — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-92 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 6.2 — Propriedades e tratamento térmico
@@ -18,6 +23,16 @@ Em seguida, **Tenacidade**: a capacidade de um material absorver energia e defor
 Por fim, **Tratamento térmico**: o aquecimento e resfriamento controlados de um metal para alterar suas propriedades — têmpera, revenimento e recozimento. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Dureza sem tenacidade quebra; tenacidade sem dureza desgasta: o tratamento térmico é o ajuste fino entre as duas.
 **Key terms:** *Dureza* — a resistência de um material à penetração e ao risco, aumentada por tratamentos térmicos e mecânicos. *Tenacidade* — a capacidade de um material absorver energia e deformar-se antes de romper, sem fraturar de forma frágil. *Tratamento térmico* — o aquecimento e resfriamento controlados de um metal para alterar suas propriedades — têmpera, revenimento e recozimento. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+<img 
+
+<img src="/figures/originals/temperature-chart-fig7-5-ancbas1-6-2.jpg" alt="O termómetro-gráfico completo" width="720" loading="lazy" decoding="async">
+
+*Figure — O termómetro-gráfico completo — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-5 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/brinell-hardness-fig7-9-ancbas1-6-2.jpg" alt="O durómetro Brinell anotado" width="720" loading="lazy" decoding="async">
+
+*Figure — O durómetro Brinell anotado — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-9 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

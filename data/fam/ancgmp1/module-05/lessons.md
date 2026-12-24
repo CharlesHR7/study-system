@@ -48,6 +48,11 @@ Por fim, **Sensores do motor**: os elementos que informam rotação, temperatura
 **On the ramp:** Na ignição eletrónica o ponto deixa de ser um ajuste de bancada e passa a ser um mapa calculado: o mecânico verifica sensores, alimentação e registos.
 **Key terms:** *Ignição eletrónica* — o sistema que comanda a centelha por unidade eletrónica e sensores, ajustando o ponto em função do regime e da carga, sem magneto clássico. *FADEC* — o controlo digital de autoridade total do motor, que gere combustível, ignição e limites a partir dos comandos e dos sensores — em inglês, Full Authority Digital Engine Control. *Sensores do motor* — os elementos que informam rotação, temperaturas, pressões e posição dos comandos à unidade de controlo, e cuja falha altera o comportamento de todo o sistema. *Ignição na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/engine-control-fig2-51-ancgmp1-5-3.jpg" alt="Diagrama do sistema de controlo do motor centrado na EFCU" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagrama do sistema de controlo do motor centrado na EFCU — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-51 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 5.4 — Sistema elétrico do motor: geração e apoio à partida
@@ -58,6 +63,27 @@ Por fim, **Ligação à massa do motor**: a ligação elétrica entre o motor e 
 **Key terms:** *Alternador acionado pelo motor* — o gerador que alimenta o sistema elétrico da aeronave e carrega a bateria em operação, acionado pelo motor por correia ou engrenagem. *Solenóide e relé de partida* — os interruptores eletromagnéticos que ligam a corrente forte da bateria ao motor de partida sob comando de um circuito leve. *Ligação à massa do motor* — a ligação elétrica entre o motor e a estrutura, que fecha os circuitos e evita diferenças de potencial — a sua falha imita avarias de quase todos os sistemas. *Ignição na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 **Licence bridge:** este módulo pertence à **habilitação Grupo Motopropulsor (GMP)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **GMP1 e GMP2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
 **Exam traps:** *Magneto dependente da bateria (swapped concept)* — o magneto é autónomo e gera a própria energia; a alternativa que o faz depender da bateria troca a ignição do motor a pistão pelo sistema elétrico da aeronave. *Um magneto chega (right rule/wrong exception)* — a regra da ignição dupla é dois magnetos e duas velas por cilindro; a alternativa que apresenta um só como arranjo normal cria uma exceção que não existe no arranjo descrito. *Folga da vela de memória (mixed unit)* — a folga verifica-se com calibre contra o valor dos dados aprovados, na unidade neles indicada; a alternativa que aplica um valor decorado noutra unidade mistura unidades e memória. *FADEC sem autoridade (inverting word)* — o FADEC tem autoridade total sobre os parâmetros que gere; a alternativa que o descreve como mero conselheiro do piloto inverte o conceito.
+
+<img src="/figures/originals/constant-speed-fig9-78-ancgmp1-5-4.jpg" alt="Em cima, um CSD; em baixo, um IDG legendado (válvulas, bloco de terminais, conector eléctrico, solenóide de desconexão)" width="720" loading="lazy" decoding="async">
+
+*Figure — Em cima, um CSD; em baixo, um IDG legendado (válvulas, bloco de terminais, conector eléctrico, solenóide de desconexão) — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-78 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/valve-timing-fig1-37-ancgmp1-5-4.jpg" alt="Diagrama circular de um ciclo real completo de motor alternativo de quatro tempos" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagrama circular de um ciclo real completo de motor alternativo de quatro tempos — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-37 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/engine-control-fig2-51-ancgmp1-5-4.jpg" alt="Diagrama do sistema de controlo do motor centrado na EFCU" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagrama do sistema de controlo do motor centrado na EFCU — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-51 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/deice-boot-fig15-20-ancgmp1-5-4.jpg" alt="Esquema pneumático completo das botas de degelo do lado direito" width="720" loading="lazy" decoding="async">
+
+*Figure — Esquema pneumático completo das botas de degelo do lado direito — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 15-20 (obra do Governo dos EUA, domínio público).*
+
+<img src="/figures/originals/wing-leveler-fig10-107-ancgmp1-5-4.jpg" alt="Sistema wing leveler completo sobre o avião" width="720" loading="lazy" decoding="async">
+
+*Figure — Sistema wing leveler completo sobre o avião — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-107 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

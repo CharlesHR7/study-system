@@ -19,6 +19,11 @@ Por fim, **Partida pendurada (hung start)**: a partida em que a rotação estagn
 **On the ramp:** Numa partida de turbina o mecânico vigia dois ponteiros: a rotação que sobe e a temperatura que não pode disparar — a sequência é uma corrida vigiada.
 **Key terms:** *Sequência de partida da turbina* — a ordem comandada de eventos: o arranque gira o eixo, a ignição acende, o combustível entra e o motor acelera até ao regime de marcha lenta. *Partida quente (hot start)* — a partida em que a temperatura dos gases excede o limite durante o arranque, impondo o corte imediato — causa típica: combustível a mais para a rotação disponível. *Partida pendurada (hung start)* — a partida em que a rotação estagna abaixo da marcha lenta sem acelerar, impondo o corte — causa típica: arranque fraco ou ar insuficiente. *Partida na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/gas-turbine-fig5-14-ancgmp1-6-2.jpg" alt="Gráfico da sequência de arranque de turbina" width="720" loading="lazy" decoding="async">
+
+*Figure — Gráfico da sequência de arranque de turbina — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 5-14 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 6.3 — Sistemas de partida pneumática e elétrica

@@ -39,6 +39,11 @@ Por fim, **Barramento de dados**: o canal partilhado por onde computadores e uni
 **Licence bridge:** este módulo pertence à **habilitação Aviônicos (AVI)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **AVI1 e AVI2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
 **Exam traps:** *1010 lido como mil e dez (neighbour number)* — em binário, 1010 vale dez; a alternativa que o lê em decimal troca a base e erra o valor por ordens de grandeza. *AND que basta uma entrada (swapped concept)* — quem basta uma entrada é a OR; a AND exige todas — a alternativa trocou as duas portas mais básicas. *ADC a fazer o caminho inverso (inverting word)* — o ADC converte analógico em digital; a alternativa que o usa para gerar o sinal analógico descreve o DAC. *Flip-flop sem memória (extra/missing step)* — o circuito sequencial depende do estado guardado; a alternativa que o trata como combinatório apaga a memória da definição.
 
+<img src="/figures/originals/adc-diagram-fig10-29-ancavi1-3-4.jpg" alt="Diagrama de blocos do computador digital de dados do ar" width="720" loading="lazy" decoding="async">
+
+*Figure — Diagrama de blocos do computador digital de dados do ar — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 10-29 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Module 3 Glossary

@@ -19,6 +19,11 @@ Por fim, **Tendência de parâmetros**: o acompanhamento registado de temperatur
 **On the ramp:** O teste de compressão diferencial é a auscultação do cilindro: o ar que escapa conta onde a vedação falha — anéis, válvulas ou cabeça.
 **Key terms:** *Teste de compressão diferencial* — a medição da capacidade de cada cilindro de reter pressão de ar, comparada entre cilindros, que revela o estado de anéis, válvulas e vedação. *Queda de rotações no teste de magnetos* — a diferença de regime entre trabalhar com os dois magnetos e com cada um só, verificada no ensaio e comparada com o limite dos dados aprovados. *Tendência de parâmetros* — o acompanhamento registado de temperaturas, pressões e consumos ao longo do tempo, cuja deriva anuncia a falha antes do sintoma. *Inspeção de motores na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img src="/figures/originals/differential-compression-fig10-53-ancgmp1-10-2.jpg" alt="O esquema completo do aparelho de compressão diferencial ligado ao cilindro" width="720" loading="lazy" decoding="async">
+
+*Figure — O esquema completo do aparelho de compressão diferencial ligado ao cilindro — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-53 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 10.3 — Operação no solo e limites

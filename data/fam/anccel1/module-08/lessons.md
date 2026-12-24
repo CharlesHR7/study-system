@@ -19,6 +19,16 @@ Por fim, **Torção da asa (washout)**: a variação construída do ângulo de i
 **On the ramp:** Uma aeronave torta voa a corrigir-se sozinha o tempo todo: o alinhamento é a geometria a concordar com o projeto.
 **Key terms:** *Ângulo de incidência* — o ângulo entre a corda da asa e o eixo longitudinal da aeronave, fixado na montagem conforme o projeto. *Diedro* — o ângulo para cima das asas a partir da horizontal, que confere estabilidade lateral à aeronave. *Torção da asa (washout)* — a variação construída do ângulo de incidência ao longo da envergadura, menor na ponta, para que o estol comece na raiz. *Montagem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+<img 
+
+<img src="/figures/originals/angle-of-fig2-4-anccel1-8-2.jpg" alt="Avião de perfil com o ângulo entre a chord line of wing e o longitudinal axis assinalado — o ângulo de incidência, montado de" width="720" loading="lazy" decoding="async">
+
+*Figure — Avião de perfil com o ângulo entre a chord line of wing e o longitudinal axis assinalado — o ângulo de incidência, montado de — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-4 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/checking-dihedral-fig2-84-anccel1-8-2.jpg" alt="Vista frontal com a dihedral board especial (com nível de bolha incorporado) sobre uma asa e a régua recta com nível ajustável" width="720" loading="lazy" decoding="async">
+
+*Figure — Vista frontal com a dihedral board especial (com nível de bolha incorporado) sobre uma asa e a régua recta com nível ajustável — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-84 (obra do Governo dos EUA, domínio público).*
+
+
 ---
 
 ## Lesson 8.3 — Rigging de comandos: curso, tensão e batentes
@@ -33,6 +43,10 @@ Por fim, **Batentes de comando**: os limites mecânicos que param o movimento da
 
 *Figure — O tensiómetro de cabos: o cabo assenta entre as bigornas sobre o riser, e o pointer lock guarda a leitura — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (obra do Governo dos EUA, domínio público).*
 
+<img src="/figures/originals/control-surface-fig2-62-anccel1-8-3.jpg" alt="Superfície apoiada em suporte, linha de corda horizontal, linha central da dobradiça e bubble protractor para estabelecer o" width="720" loading="lazy" decoding="async">
+
+*Figure — Superfície apoiada em suporte, linha de corda horizontal, linha central da dobradiça e bubble protractor para estabelecer o — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-62 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 
@@ -43,6 +57,11 @@ Por fim, **Folha de montagem e alinhamento**: o registo das medições e ajustes
 **On the ramp:** A última verificação de montagem faz-se com a aeronave inteira diante dos olhos — prumo, nível e papel a concordarem entre si.
 **Key terms:** *Verificação de simetria* — a medição comparada de pontos simétricos da aeronave para confirmar que a geometria montada corresponde ao projeto. *Nivelamento da aeronave* — a colocação da aeronave na atitude de referência, por pontos e níveis definidos, para medições e pesagem. *Folha de montagem e alinhamento* — o registo das medições e ajustes executados na montagem, que acompanha a aeronave como evidência do trabalho aprovado. *Montagem na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 **Licence bridge:** este módulo pertence à **habilitação Célula (CEL)** do exame teórico do **MMA**, sob o **RBAC 65** e a **IS 00-003** da ANAC, com as provas específicas **CEL1 e CEL2 de 20 questões em 30 minutos** cada uma e aprovação com **70 por cento (nota 7,0) em cada prova**. O curso cobre a matéria como um mecânico deve conhecê-la; o exame cobra a ementa oficial, e nada nestas lições é o exame nem substitui as suas referências. No chão do hangar, nenhum dos dois governa o trabalho: **governam os dados aprovados** — os manuais do fabricante e os dados aprovados da aeronave diante de você.
+
+<img src="/figures/originals/determining-cg-fig3-7-anccel1-8-4.jpg" alt="A caixa da fórmula com o exemplo resolvido" width="720" loading="lazy" decoding="async">
+
+*Figure — A caixa da fórmula com o exemplo resolvido — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 

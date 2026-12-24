@@ -15,6 +15,15 @@ Por fim, **Momento**: o produto do peso de um item pelo seu braço: o efeito de 
 
 *Figure — Peso e balanceamento na alavanca: braço, momento e datum — 100 lb a −50 in equilibram 200 lb a +25 in — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-1 (obra do Governo dos EUA, domínio público).*
 
+<img s
+
+<img src="/figures/originals/locating-cg-fig3-5-ancbas1-12-1.jpg" alt="A folha de pesagem completa do exemplo" width="720" loading="lazy" decoding="async">
+
+*Figure — A folha de pesagem completa do exemplo — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-5 (obra do Governo dos EUA, domínio público).*
+rc="/figures/originals/determining-cg-fig3-7-ancbas1-12-1.jpg" alt="A caixa da fórmula com o exemplo resolvido" width="720" loading="lazy" decoding="async">
+
+*Figure — A caixa da fórmula com o exemplo resolvido — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 
@@ -24,6 +33,16 @@ Em seguida, **Peso vazio**: o peso da aeronave com os equipamentos fixos e os fl
 Por fim, **Nivelamento**: o ajuste da atitude da aeronave aos pontos de referência do fabricante para que a pesagem e os braços sejam corretos. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** A balança não aceita pressa: aeronave limpa, equipada conforme a ficha e nivelada — ou o número nasce errado.
 **Key terms:** *Pesagem* — a determinação do peso real da aeronave em balanças ou células de carga, nas condições prescritas pelo fabricante. *Peso vazio* — o peso da aeronave com os equipamentos fixos e os fluidos não utilizáveis, conforme a definição do fabricante. *Nivelamento* — o ajuste da atitude da aeronave aos pontos de referência do fabricante para que a pesagem e os braços sejam corretos. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+<img 
+
+<img src="/figures/originals/determining-cg-fig3-7-ancbas1-12-2.jpg" alt="A caixa da fórmula com o exemplo resolvido" width="720" loading="lazy" decoding="async">
+
+*Figure — A caixa da fórmula com o exemplo resolvido — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (obra do Governo dos EUA, domínio público).*
+src="/figures/originals/standard-fuels-fig3-4-ancbas1-12-2.jpg" alt="Tabela de pesos-padrão por galão americano conforme a temperatura" width="720" loading="lazy" decoding="async">
+
+*Figure — Tabela de pesos-padrão por galão americano conforme a temperatura — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-4 (obra do Governo dos EUA, domínio público).*
+
 
 ---
 
@@ -42,6 +61,20 @@ Por fim, **Ficha de peso e balanceamento**: o documento que registra o peso vazi
 <img src="/figures/originals/formula-cg-fig3-7-ancbas1-12-3.jpg" alt="O cálculo do CG trabalhado do princípio ao fim: CG = momento total ÷ peso total = 65.756 ÷ 2.006 = 32,8 in atrás do datum" width="720" loading="lazy" decoding="async">
 
 *Figure — O cálculo do CG trabalhado do princípio ao fim: CG = momento total ÷ peso total = 65.756 ÷ 2.006 = 32,8 in atrás do datum — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-7 (obra do Governo dos EUA, domínio público).*
+
+<img s
+
+<img src="/figures/originals/sample-cg-fig6-4-ancbas1-12-3.jpg" alt="O CG range chart de exemplo do manual" width="720" loading="lazy" decoding="async">
+
+*Figure — O CG range chart de exemplo do manual — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (obra do Governo dos EUA, domínio público).*
+
+
+<img src="/figures/originals/large-aircraft-fig3-17-ancbas1-12-3.jpg" alt="Jato com datum, estações (Station 144″/206″), LEMAC, TEMAC, a MAC entre eles e o CG a 27,4% MAC (station 161)" width="720" loading="lazy" decoding="async">
+
+*Figure — Jato com datum, estações (Station 144″/206″), LEMAC, TEMAC, a MAC entre eles e o CG a 27,4% MAC (station 161) — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-17 (obra do Governo dos EUA, domínio público).*
+rc="/figures/originals/cg-limits-fig5-5-ancbas1-12-3.jpg" alt="O gráfico de limites do CG tal como vem num POH típico" width="720" loading="lazy" decoding="async">
+
+*Figure — O gráfico de limites do CG tal como vem num POH típico — a figura original de FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 5-5 (obra do Governo dos EUA, domínio público).*
 
 
 ---
