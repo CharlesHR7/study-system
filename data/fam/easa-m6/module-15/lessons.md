@@ -53,6 +53,20 @@ A control cable rarely travels in a straight line. Between the cockpit and the c
 
 **Pulleys** make the changes of direction. An aircraft pulley is a grooved wheel on a bearing, made of **phenolic resin (a hard composite) or metal** according to its duty, turning on a bracket fixed to the structure. Three points decide whether a pulley serves the cable or eats it. **Diameter**: a pulley too small for the cable bends the wires too sharply at every pass, and fatigue follows — pulley size is matched to cable size and construction by the design, with the more flexible 7×19 cable tolerating smaller pulleys than 7×7. **Groove condition and profile**: the groove must support the cable without pinching or letting it ride the flange; a worn, chipped or rough groove damages wires. **Freedom and alignment**: the pulley must turn freely on its bearing and be aligned so the cable enters and leaves in the plane of the groove — a cable arriving at an angle scrubs the flange and wears itself and the pulley. Every pulley is fitted with a **guard** — a close-fitting pin, strap or cover across the groove — whose single purpose is to **keep the cable in the groove if it goes slack**, so that a slack cable cannot jump off, jam between pulley and bracket, and lock a control. A missing guard pin is therefore a control-system defect, not a cosmetic one.
 
+See it in the manual's own figure: slack between supports of a cable harness.
+
+<img src="/figures/originals/slack-between-fig9-130-easa-m6-15-3.jpg" alt="Slack between supports of a cable harness" width="720" loading="lazy" decoding="async">
+
+*Figure — Slack between supports of a cable harness — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-130 (U.S. Government work, public domain).*
+
+
+See it in the manual's own figure: slack between supports.
+
+<img src="/figures/originals/slack-between-fig11-9a-easa-m6-15-3.jpg" alt="Slack between supports" width="720" loading="lazy" decoding="async">
+
+*Figure — Slack between supports — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 11-9a (U.S. Government work, public domain).*
+
+
 Where a cable passes through structure without changing direction, it runs through a **fairlead** — a guide of low-friction, non-metallic material, or a grommet in a lightening hole — that supports the cable and prevents chafing. Fairleads guide; they must not deflect the cable significantly or grip it, and a fairlead worn through or missing leaves the cable sawing against raw structure. Pressure seals at pressure bulkheads belong to the same family: the cable must be protected everywhere it touches anything.
 
 At the ends of runs and at autopilot and trim interfaces sit the **quadrants and sectors** — grooved wheels or part-wheels, fixed to control shafts, around which the cable wraps and is anchored. A quadrant converts the cable's straight pull into rotation of a shaft; a sector does the same over a limited arc. Their grooves, cable anchor points and stops are inspected like pulleys, with the added point that the cable's wrap and anchorage on a quadrant set the geometry of the whole run.

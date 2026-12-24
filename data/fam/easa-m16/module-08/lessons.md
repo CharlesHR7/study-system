@@ -20,6 +20,13 @@ Induction leaks are the quiet fault of this system: a cracked intake pipe or fai
 
 The **exhaust system** collects each cylinder's discharge through individual stacks into a collector and tailpipe, usually with a muffler that doubles as the heat source for carburettor and cabin heat muffs. It is built of stainless steel or Inconel thin enough to grow and shrink with every flight — slip joints and ball joints let sections move, and support clamps carry the weight without restraining the expansion. Temperatures at the port reach 700 °C and more; the system glows dull red in the dark of a run-up.
 
+See it in the manual's own figure: exhaust collector with welded support struts.
+
+<img src="/figures/originals/exhaust-collector-fig1-73-easa-m16-8-2.jpg" alt="Exhaust collector with welded support struts" width="720" loading="lazy" decoding="async">
+
+*Figure — Exhaust collector with welded support struts — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-73 (U.S. Government work, public domain).*
+
+
 Its inspection is a safety ritual, because its failure modes are fire and carbon monoxide: cracks at welds and flange faces, bulging and thinning, slipped joints, failed muffler baffles. A leak upstream of a heat muff feeds exhaust gas — and its CO — into cabin heat air; a leak inside the cowling plays hot gas on structure, hoses and wiring. Exhaust work is torque, anti-seize and patience with corroded nuts, and a pressure or visual check after any disturbance.
 
 **On the ramp:** treat every exhaust crack as a CO and fire defect, not a cosmetic one — the muff you cannot see inside is the one the inspection exists for.

@@ -26,6 +26,13 @@ Measure at more than one position around the gear. Backlash that is correct in o
 
 Belts, chains and their wheels transmit motion over distance, around corners and between shafts that do not mesh directly. They are simple, tolerant and widely used — for drives, for timing, for actuation — and their inspection follows one principle: **examine the flexible element and the wheel together, because each writes its wear pattern onto the other.**
 
+See it in the manual's own figure: pulley wear patterns.
+
+<img src="/figures/originals/pulley-wear-fig2-73-easa-m7-12-2.jpg" alt="Pulley wear patterns" width="720" loading="lazy" decoding="async">
+
+*Figure — Pulley wear patterns — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-73 (U.S. Government work, public domain).*
+
+
 Start with the **belt**. Run it slowly, or remove it where the data requires, and look along its whole length. Cracks across the working face, fraying at the edges, glazing — a hard, shiny surface that has lost its grip — exposed cord, missing chunks and oil contamination are all reject evidence, each with its own story. Oil on a belt is never just a belt defect: find the leak, because a new belt fitted into the same oil will die the same death. Check **tension by the method the data specifies** — a deflection under a stated force, a frequency or gauge method on some installations — and remember what tension does. Too slack, and the belt slips, overheats and wears its pulleys; too tight, and it loads the bearings at both ends and shortens the life of everything it connects. A belt is tensioned to a value, not to a feel.
 
 The **pulley** is inspected as a working surface, not as scenery. Look for wear in the groove that changes its profile, cracks — particularly at the hub and around lightening holes — corrosion, and a rim that runs true. A wobbling pulley makes a good belt work badly. Check alignment between pulleys: a belt driven at an angle wears one edge, climbs the groove and tells you, in its fraying, that the shafts are not parallel or the pulleys are not in line.

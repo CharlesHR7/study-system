@@ -46,6 +46,13 @@ Two meshed gears trade speed for torque, and the exchange rate is fixed by one t
 
 Work it once with real numbers and the idea is yours for life. A driving pinion of **20 teeth** drives a gear of **60 teeth**. The ratio is 60 ÷ 20 = **3:1** — a **reduction gearing**, because the output turns slower than the input. If the pinion turns at 3,000 rpm, the driven gear turns at 3,000 ÷ 3 = **1,000 rpm**. What the transmission loses in speed it gains in **torque**: neglecting friction losses, power in equals power out, so one third of the speed means **three times the torque** at the output shaft. That trade is the whole reason reduction gears exist. A turbine or a piston engine makes its power at speeds far too high for a propeller, so a reduction gearbox trades the surplus speed for the torque that turns a large propeller efficiently. Helicopter rotors, winches and flap jacks all live on the same exchange: the load needs force, not speed, and the gearbox is where force is bought with speed.
 
+See it in the manual's own figure: reduction gears.
+
+<img src="/figures/originals/reduction-gears-fig1-34-easa-m6-14-2.jpg" alt="Reduction gears" width="720" loading="lazy" decoding="async">
+
+*Figure — Reduction gears — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-34 (U.S. Government work, public domain).*
+
+
 Reverse the tooth counts and the trade reverses. A driving gear of 60 teeth driving a pinion of 20 gives a ratio of 20 ÷ 60 = **1:3** — a **multiplication gearing**, or step-up drive. The output turns at three times the input speed and delivers one third of the torque. Multiplication serves the accessories that must spin faster than the shaft that drives them: certain generators, pumps, governors and supercharger drives are stepped up in exactly this way, accepting less torque because their loads are light and their need is speed.
 
 Two cautions complete the principle. First, meshed external gears **reverse the direction of rotation**: input clockwise, output anticlockwise — a fact that matters whenever a drive's rotation is specified, and the reason for the idler gear of the next lesson. Second, real transmissions are built in stages: ratios multiply stage by stage, so a 3:1 stage followed by a 4:1 stage gives 12:1 overall. When the approved data states a ratio, it states the whole train's ratio, and checking an output speed against an input speed is a legitimate first test of a drive's health: a ratio that does not match the tooth counts means something in the train is slipping, broken or wrongly assembled — gears, unlike belts, do not slip politely.

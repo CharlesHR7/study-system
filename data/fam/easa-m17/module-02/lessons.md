@@ -21,6 +21,13 @@ Wood's virtues are its light weight, its forgiving fatigue behaviour and its kin
 
 Metal took over as powers rose. A **metal propeller** blade is typically forged from aluminium alloy, machined to the section and finished against corrosion; steel appears where strength at the root demands it. The metal blade is thinner, more efficient and far more resistant to erosion than wood, and it repairable within published limits by blending and polishing — but it is **unforgiving of nicks**: a sharp dent in a highly stressed, fatigue-loaded blade is a stress raiser that can start a crack, which is why metal blade damage is dressed out promptly and to the manual's shapes, never left sharp.
 
+See it in the manual's own figure: cross-section of a propeller blade.
+
+<img src="/figures/originals/blade-cross-fig7-7-easa-m17-2-2.jpg" alt="Cross-section of a propeller blade" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-section of a propeller blade — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-7 (U.S. Government work, public domain).*
+
+
 The **composite propeller** is the modern answer: blades built from carbon or glass fibre in a resin matrix, often over a foam or spar core, with a metal or polyurethane erosion shield on the leading edge. Composite blades are light — which reduces the loads on the hub and the engine — can be moulded to wide, swept, efficient shapes no forging could make, and do not corrode. Their characteristic damage is different: impact that barely marks the surface can **delaminate** the layers beneath it, so composite inspection leans on tap testing, and increasingly on approved non-destructive methods, rather than on the eye alone.
 
 **On the ramp:** treat the three materials as three inspection philosophies: wood rots, metal cracks from nicks, composite hides its damage inside — the eye alone is not enough for any of them.

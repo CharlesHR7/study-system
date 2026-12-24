@@ -26,6 +26,13 @@
 
 **Limits live on splices too.** The data limits how many splices a wire or bundle section may carry, their spacing, and where they may not be placed at all — not at flex points, not inside clamps, not where they would chafe. A repair that solves today's break by creating a stiff, heavy cluster of splices at a bend has moved the failure, not removed it.
 
+See it in the manual's own figure: staggered splices in wire bundle.
+
+<img src="/figures/originals/staggered-splices-fig9-132-ewis1-5-2.jpg" alt="Staggered splices in wire bundle" width="720" loading="lazy" decoding="async">
+
+*Figure — Staggered splices in wire bundle — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-132 (U.S. Government work, public domain).*
+
+
 **Terminations carry the current across the joint.** Ring terminals, pins and sockets must match the wire size and the stud or contact they serve, crimped with calibrated tooling to the specified setting. A crimp is verified by its appearance and, where the data requires, by pull or inspection criteria — never by a hopeful tug. Stacked terminals, hardware order and torque on stud connections follow the data; a loose power termination is a heater wired into the aircraft.
 
 **Heat-shrink and sealing finish the joint.** Many terminations and splices rely on adhesive-lined heat-shrink or boots to seal against moisture and provide strain relief. The specified material, fully recovered with adhesive flow where required, is part of the electrical joint's survival in its zone — omitting it in a dry-zone hurry borrows trouble from the first wet season.

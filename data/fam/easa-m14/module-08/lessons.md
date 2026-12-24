@@ -76,6 +76,13 @@ Turbine ignition must light a high-velocity, high-pressure spray of fuel — and
 
 The **igniter plug** itself differs from the spark plug of the piston engine: its spark does not jump a small air gap between close electrodes, but tracks across a semiconductor surface at the plug's end, erupting into the combustor from a shrouded tip designed to sit in the spray without being quenched by it. Plugs erode in service — their firing end is consumed spark by spark — and exciters carry a stored-energy warning the syllabus underlines: the capacitor that makes the spark can hold its charge after the unit is switched off, and it does not care whether the engine is running when it discharges.
 
+See it in the manual's own figure: spark plug gap erosion.
+
+<img src="/figures/originals/spark-plug-fig4-57-easa-m14-8-3.jpg" alt="Spark plug gap erosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Spark plug gap erosion — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-57 (U.S. Government work, public domain).*
+
+
 **On the ramp:** an exciter on the bench is a charged capacitor in a box. Discharge it by the book before handling — the spark you cannot hear coming is the one that teaches the lesson permanently.
 
 **Key terms:** *High-energy ignition* — Ignition delivering sparks of several joules, able to ignite the fuel spray of a turbine engine in adverse conditions. *Capacitor discharge ignition* — Ignition in which a capacitor is charged and then discharged across the igniter plug to produce each spark. *Ignition exciter* — The unit that converts aircraft power into the high-energy pulses delivered to the igniter plugs. *Igniter plug* — The turbine engine's spark device, whose discharge tracks across a semiconductor surface at its firing end. *Ignition duty* — The permitted operating time and selection (single/dual, continuous) of an ignition system.

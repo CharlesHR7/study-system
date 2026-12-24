@@ -8,6 +8,13 @@
 
 The **geared turbofan** answers a mismatch as old as the turbofan itself: the fan wants to turn slowly (its huge blades must keep their tips subsonic) while the low-pressure turbine that drives it wants to turn fast (small, light turbines are efficient turbines). Bolted to one shaft, they compromise; separated by a **reduction gearbox** — typically an epicyclic (planetary) gear of around 3:1 — each runs at its optimum: the fan slower and larger, the turbine faster and smaller, and the bypass ratio climbs past 12:1 with the fuel burn falling to match. The geared fan is already in the 15.1 family list; this sub-module studies the construction itself.
 
+See it in the manual's own figure: reduction gears.
+
+<img src="/figures/originals/reduction-gears-fig1-34-easa-m15-15-1.jpg" alt="Reduction gears" width="720" loading="lazy" decoding="async">
+
+*Figure — Reduction gears — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 1-34 (U.S. Government work, public domain).*
+
+
 For the engineer, the gearbox is the new citizen: a highly loaded, precisely made epicyclic unit living in the fan drive, fed and scavenged by the oil system, carrying its own chip detection and health monitoring, and accessible only as the manual allows — it is not a line-strip item. Its arrival changes the engine's sound, its spool speeds (the fan is no longer 'the LP spool' in the old simple sense) and its failure conversations, while everything aft of it remains the gas turbine of the previous sub-modules.
 
 **On the ramp:** a GTF is maintained as a system whose gearbox health is read in oil and vibration data. The line task is monitoring and access discipline — the gearbox's insides belong to the shop.

@@ -37,6 +37,13 @@ A control cable wears from the inside as well as the outside, works in places yo
 
 Begin by knowing where cables die. **Wear concentrates where the cable works hardest**: where it passes over pulleys, through fairleads and guides, around quadrants, and where it changes direction. At a pulley, each wire bends and straightens on every pass, and the strands rub against each other inside the rope — internal wear that produces no external sign until wires begin to break. That is why the classic technique is to **examine the cable at its working points with the system moved so that the section that normally sits on the pulley is brought into view**, and to pass a cloth along the cable: broken external wires snag the cloth and announce themselves to the hand before the eye finds them.
 
+See it in the manual's own figure: insertion of cable into terminal.
+
+<img src="/figures/originals/cable-insertion-fig7-10-easa-m7-13-2.jpg" alt="Insertion of cable into terminal" width="720" loading="lazy" decoding="async">
+
+*Figure — Insertion of cable into terminal — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 7-10 (U.S. Government work, public domain).*
+
+
 The rejection evidence is specific. **Broken wires** are counted as the data directs — their number, distribution and location decide, and broken wires concentrated in one short length are a graver finding than the same count spread along a run. Look also for **flattening and distortion** where the rope has been crushed or kinked — a kinked cable is permanently damaged at the kink, whatever it looks like after straightening — for corrosion, which may appear as surface roughness or discolouration outside and may be far worse inside, and for wear that has reduced the rope's diameter. Where the data requires it, a cable may be relaxed or removed so that it can be bent and the strands opened slightly to judge internal condition; internal corrosion, once established, is a rejection finding because it cannot be arrested or measured in place.
 
 The fittings and the run are inspected with the cable. Terminals for cracks, corrosion, security and the condition of the swage; **pulleys for groove wear, cracks, seized bearings and correct guards**; fairleads for wear that has cut through to a hard edge; cable guards and seals where fitted. Check **tension and rigging** as part of the same task family — Lesson 13.3 treats the measurement properly — and check the whole run for chafing against structure, pipes and wiring: a cable is a moving part, and anywhere it touches something stationary it is manufacturing a defect in one of them.

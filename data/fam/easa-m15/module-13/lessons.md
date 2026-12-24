@@ -58,7 +58,21 @@ The crew and the ground engineer watch the same parameters with different hands:
 
 Turbine ignition is a **high-energy** system built to light a fire in a cold, fast wind — and to relight it in flight. The **ignition exciter** takes aircraft or FADEC-controlled power and stores energy (classically in a capacitor, discharged at a controlled rate) to deliver a fat, hot spark of several joules at the **igniter plug** — a spark that would be dangerous nonsense in a piston engine and is exactly what a turbine's dilute, high-velocity mixture demands. Two independent systems (A and B) with separate exciters, leads and plugs are fitted, selected alternately for starts and together for the duties that demand both: take-off in heavy rain, continuous ignition selections, and relight.
 
+See it in the manual's own figure: hot and cold spark plugs.
+
+<img src="/figures/originals/hot-cold-fig4-41-easa-m15-13-3.jpg" alt="Hot and cold spark plugs" width="720" loading="lazy" decoding="async">
+
+*Figure — Hot and cold spark plugs — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-41 (U.S. Government work, public domain).*
+
+
 The **igniter plug** differs from the spark plug: its spark dances across the surface of a semiconductor or shunted tip, it sits retracted from the flame's full fury, and it erodes measurably in service — plug condition and gap are inspection items, and a plug's clicking at the exciter's rate is the ground test's music. **High-tension leads** are cooled, shielded and routed with care; their failure modes are chafing, moisture and heat. The system is only live when selected — but 'selected' includes automatic FADEC starts, which is the bridge to the safety lesson that follows.
+
+See it in the manual's own figure: spark plug gap erosion.
+
+<img src="/figures/originals/spark-plug-fig4-57-easa-m15-13-3.jpg" alt="Spark plug gap erosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Spark plug gap erosion — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 4-57 (U.S. Government work, public domain).*
+
 
 **On the ramp:** an ignition system that is 'off' at the switch can still be armed by an automatic start sequence. The exciter's stored energy does not care what you intended — treat every igniter circuit as live until you have isolated it by the manual.
 
