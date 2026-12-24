@@ -511,7 +511,7 @@ export default function StudySheetView({
                     <div dangerouslySetInnerHTML={{ __html: sheet.diagram }} />
                     <p
                       aria-hidden
-                      className="pointer-events-none absolute -bottom-3 right-3 max-w-[240px] rotate-[-2deg] text-right text-[19px] font-semibold leading-tight text-[#1d4ed8]"
+                      className="pointer-events-none mt-2 rotate-[-2deg] pr-3 text-right text-[19px] font-semibold leading-tight text-[#1d4ed8]"
                       style={{ fontFamily: 'var(--h101-hand)' }}
                     >
                       {sheet.hook}
