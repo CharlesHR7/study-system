@@ -30,9 +30,24 @@ Two classic methods hunt the same quarry — the small surface crack — by oppo
 
 **Liquid penetrant inspection** works by **capillary action**. The part is first cleaned thoroughly, because the method lives or dies on surface condition. A low-viscosity **penetrant** — a liquid carrying a visible dye or a fluorescent dye — is applied to the surface and left for a prescribed **dwell time**, during which capillary action draws it into any defect that breaks the surface: a fatigue crack, a grinding crack, porosity open to the surface. The excess penetrant is then removed from the surface without washing it out of the defects, and a **developer** is applied. The developer draws the trapped penetrant back out and spreads it, producing an indication larger and far more visible than the defect itself — a coloured line against a contrasting background, or a glowing line under ultraviolet light in the fluorescent method.
 
+<img src="/figures/originals/dye-penetrant-fig10-9-str1-6-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
+
+*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
+
 Penetrant inspection has three virtues: it is portable, it is inexpensive, and it works on any non-porous material — aluminium, steel, titanium, magnesium, even composites and plastics within their limits. Its limit is absolute, though: it finds only defects **open to the surface**. A subsurface crack that has not yet broken through gives the penetrant nothing to enter, and the method reports a sound part. It also fails on porous surfaces, which soak up penetrant everywhere and drown the indications, and it is defeated by its own first step — a part that is not genuinely clean, or a crack filled with oil, paint or corrosion product, will not accept the penetrant, and the inspection certifies the dirt instead of the part.
 
 **Magnetic particle inspection** answers a different question on a different family of materials. It works only on **ferromagnetic materials** — iron and most steels — which can be strongly magnetized. The part is **magnetized**, and fine magnetic particles, dry or suspended in liquid, visible or fluorescent, are applied. Where the magnetic field crosses a defect at or near the surface, the field leaks out of the part, and the particles gather at that **flux leakage**, outlining the defect. A crack, a seam, a lap, an inclusion breaking the surface — each draws its line of particles for the inspector to read.
+
+<img src="/figures/originals/flux-leakage-fig10-27-str1-6-2.jpg" alt="Flux leakage at longitudinal discontinuity" width="720" loading="lazy" decoding="async">
+
+*Figure — Flux leakage at longitudinal discontinuity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-27 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/flux-leakage-fig10-26-str1-6-2.jpg" alt="Flux leakage at transverse discontinuity" width="720" loading="lazy" decoding="async">
+
+*Figure — Flux leakage at transverse discontinuity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-26 (U.S. Government work, public domain).*
+
 
 The governing principle of the method is direction. Flux leakage is strongest when the defect lies **across** the magnetic field — roughly perpendicular to the field lines — and weakest to invisible when the defect runs along them. A single magnetization therefore cannot clear a part: the inspector magnetizes in at least two directions, or uses a method that produces fields in more than one direction, so that cracks of any orientation cross a field somewhere. Miss this, and the method's silence means nothing. Two further disciplines complete the method: the indications must be interpreted — some particle patterns are non-relevant, produced by geometry or changes in permeability rather than defects — and the part is normally **demagnetized** afterwards, so that residual magnetism does not attract debris in service or disturb instruments.
 
@@ -43,19 +58,6 @@ Set side by side, the two methods divide the hangar neatly. Penetrant goes anywh
 **Key terms:** *Liquid penetrant inspection* — a method that uses capillary action to draw a dye into surface-breaking defects, revealed by a developer. *Dwell time* — the period the penetrant is left on the surface to enter defects before excess removal. *Magnetic particle inspection* — a method for ferromagnetic materials in which particles gather at flux leakage over defects in a magnetized part. *Flux leakage* — the magnetic field escaping a magnetized part at a defect, which attracts the inspection particles.
 
 
-<img src="/figures/originals/flux-leakage-fig10-27-str1-6-2.jpg" alt="Flux leakage at longitudinal discontinuity" width="720" loading="lazy" decoding="async">
-
-*Figure — Flux leakage at longitudinal discontinuity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-27 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/flux-leakage-fig10-26-str1-6-2.jpg" alt="Flux leakage at transverse discontinuity" width="720" loading="lazy" decoding="async">
-
-*Figure — Flux leakage at transverse discontinuity — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-26 (U.S. Government work, public domain).*
-<img src="/figures/originals/dye-penetrant-fig10-9-str1-6-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
-
-*Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 6.3 — Eddy Current and Ultrasonic Inspection
@@ -63,6 +65,16 @@ Set side by side, the two methods divide the hangar neatly. Penetrant goes anywh
 The two electronic methods of this module reach where dyes and particles cannot: below the surface, into the material itself. They are the methods the structures shop calls when the question is not "is there a crack I can see?" but "is there a crack I cannot?"
 
 **Eddy current inspection** begins with a coil. An alternating current in the probe coil produces an alternating magnetic field, which induces circulating **eddy currents** in the surface of a **conductive material** placed near it. Those currents generate their own field, which reacts back on the coil and changes its electrical behaviour — and anything that disturbs the flow of the eddy currents disturbs the signal: a crack forcing the currents to detour, a change in conductivity from alloy or heat treatment differences, corrosion thinning the material from the far side, a change in thickness or in the probe's distance from the surface. The instrument displays the disturbance; the trained inspector interprets it.
+
+<img src="/figures/originals/detecting-eddy-fig10-12-str1-6-3.jpg" alt="Detecting an eddy current" width="720" loading="lazy" decoding="async">
+
+*Figure — Detecting an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-12 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/generating-eddy-fig10-11-str1-6-3.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
+
+*Figure — Generating an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-11 (U.S. Government work, public domain).*
+
 
 This gives eddy current a remarkable structural résumé. It finds surface and near-surface cracks in conductive materials — aluminium structure above all — including cracks around fastener holes, using specialized **bolt-hole probes** that rotate inside the hole and read its wall. It detects corrosion and thinning hidden under intact surface layers, measures non-conductive coating thickness over a conductive base, and verifies material condition. It does all this through paint in many applications, quickly, with no couplant and no consumables. Its depth is its limit: eddy currents concentrate at the surface and weaken with depth, so the method is a near-surface tool — superb in its layer, silent below it. It also demands discipline in **calibration**: the instrument is set up on reference standards of the same material containing known, artificial defects, because the signal means nothing until it has been compared against a known answer.
 
@@ -75,14 +87,6 @@ Between them, these two methods cover the structures technician's hidden-defect 
 **On the ramp:** when an eddy current or ultrasonic task lands on your bench, check the unglamorous items first: correct reference standard, current calibration, the procedure revision named in the task. The electronics will do their part precisely; the setup is where these inspections are won or lost.
 
 **Key terms:** *Eddy current inspection* — a method inducing circulating currents in a conductive material and reading the disturbances caused by cracks, thinning or conductivity changes. *Bolt-hole probe* — a rotating eddy current probe that inspects the wall of a fastener hole for cracks. *Ultrasonic inspection* — a method sending high-frequency sound into a material and interpreting returning echoes to find internal defects and measure thickness. *Couplant* — a liquid or gel applied between transducer and part to transmit sound by excluding air.
-
-
-<img src="/figures/originals/detecting-eddy-fig10-12-str1-6-3.jpg" alt="Detecting an eddy current" width="720" loading="lazy" decoding="async">
-
-*Figure — Detecting an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-12 (U.S. Government work, public domain).*
-<img src="/figures/originals/generating-eddy-fig10-11-str1-6-3.jpg" alt="Generating an eddy current" width="720" loading="lazy" decoding="async">
-
-*Figure — Generating an eddy current — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-11 (U.S. Government work, public domain).*
 
 
 ---
@@ -127,6 +131,4 @@ And above the technician's judgement stands the rule that governs all real work:
 | Borescope | A rigid or flexible optical instrument for remote visual inspection inside closed structure |
 | Specialized maintenance | Maintenance the CARs reserve to approved organizations and certified personnel; NDT is an example |
 
-<img src="/figures/originals/stresses-aircraft-fig4-1-str1-6-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
 
-*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*

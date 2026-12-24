@@ -46,6 +46,16 @@ Structures work is measured work, and the measurements run on a small, definite 
 
 **Areas** govern loads and materials. The load a fastener can carry depends on the **cross-sectional area** of its shank; the load a sheet carries depends on the area of its cross-section — width times thickness — which is why a repair that restores a damaged section must restore its area, not merely cover it. The technician therefore needs the working set: the area of a rectangle (length times width), of a triangle (half base times height), and of a circle, **π r²** — pi times the radius squared — from which come fastener areas, hole areas and the net section remaining after a hole is drilled. Areas also price and plan the work: sheet material is ordered, and patches are cut, by the area they must cover, with the waste of cutting allowed for.
 
+<img src="/figures/originals/landing-gear-fig8-20-str1-2-3.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
+
+*Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/blade-airfoil-fig7-2-str1-2-3.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
+
+*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
+
+
 **Conversions** are where the two measurement worlds of aviation collide, because aircraft data arrives in both imperial and metric units and the technician must be at home in each. The anchor facts are few and must be certain: one inch equals **25.4 millimetres**, exactly; a foot is twelve inches; torque is expressed in inch-pounds or foot-pounds — twelve inch-pounds to the foot-pound — and in newton-metres in metric data, and confusing inch-pounds with foot-pounds multiplies a torque by twelve, an error with structural consequences on a bolted joint. The method that protects against conversion error is discipline, not talent: write the unit beside every number, convert once, at the start, into the units of the tool and the data you are using, and never carry a bare number across a page. And underpinning all of it, the humble skills of fractions and decimals — reading a scale graduated in fractions of an inch, converting a fractional dimension to the decimal the drawing's tolerance is written in — are used so constantly that fluency in them is a trade qualification in itself.
 
 The examination tests this mathematics directly, because the hangar does. Work the operations until they are reflexes, and hold the habit that makes them safe: every calculation is checked by asking whether the answer is the right *size* for the physical thing it describes.
@@ -53,14 +63,6 @@ The examination tests this mathematics directly, because the hangar does. Work t
 **On the ramp:** before your next repair layout, do the arithmetic twice by two routes — the ratio from the data, the dimension from the ratio, then back again — and let the two answers meet before the drill does. In structures, the cheapest inspection ever devised is a second calculation.
 
 **Key terms:** *Ratio* — a comparison of two quantities of the same kind, used in repair data to express dimensions such as pitch in terms of rivet diameters. *Cross-sectional area* — the area of the section through a member, which determines the load it can carry; for a circle, π r². *Pitch* — the spacing between fasteners in a row, commonly specified as a multiple of the fastener's diameter. *Conversion* — restating a quantity in different units without changing its value, such as inches to millimetres at 25.4 mm per inch.
-
-
-<img src="/figures/originals/landing-gear-fig8-20-str1-2-3.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
-
-*Figure — The landing gear area should be cleaned and inspected more frequently than other areas — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-20 (U.S. Government work, public domain).*
-<img src="/figures/originals/blade-airfoil-fig7-2-str1-2-3.jpg" alt="Cross-sectional area of a propeller blade airfoil" width="720" loading="lazy" decoding="async">
-
-*Figure — Cross-sectional area of a propeller blade airfoil — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 7-2 (U.S. Government work, public domain).*
 
 
 ---

@@ -26,7 +26,22 @@ Working from the SRM is a method, not a browse. Identify the component and its f
 
 Every repair changes the aircraft. Most change it by grams; some change it by enough to matter; and the system does not let the technician guess which kind a given repair is. **Weight and balance** is the accounting that keeps an aircraft inside the weight and centre-of-gravity envelope its certification assumes. A structural repair adds doublers, fasteners, sealant and paint; it may remove damaged material; it may substitute heavier or lighter structure. The structures technician who makes that change owns its entry in the aircraft's weight and balance records.
 
+<img src="/figures/originals/balance-point-fig2-2-str1-4-2.jpg" alt="Balance point locations" width="720" loading="lazy" decoding="async">
+
+*Figure — Balance point locations — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-2 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/large-aircraft-fig3-17-str1-4-2.jpg" alt="Large aircraft weight and balance calculation diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Large aircraft weight and balance calculation diagram — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-17 (U.S. Government work, public domain).*
+
+
 The vocabulary is small and exact. **Weight** is mass under gravity, recorded for aircraft purposes in pounds or kilograms as the fleet standard requires. The **datum** is the fixed reference plane from which all horizontal distances are measured — often at or ahead of the nose. The **arm** is the distance of an item from the datum, and the **moment** is weight multiplied by arm: the measure of how much an item's position, as well as its size, affects balance. The **centre of gravity** is total moment divided by total weight — the single point at which the aircraft balances — and it must fall inside the certified **CG range** for the aircraft to be operated as its documents assume. An item far from the datum moves the CG far more than the same weight near it, which is why a small repair in a tail cone can matter more than a larger one near the wing box.
+
+<img src="/figures/originals/sample-cg-fig6-4-str1-4-2.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
+
+*Figure — Sample CG range chart — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (U.S. Government work, public domain).*
+
 
 Repairs sort themselves by consequence. The aircraft's own documentation defines what counts as a **negligible weight change** — a threshold below which the existing weight and balance figures may stand — and repairs below that threshold are still recorded as work performed, even though the numbers are not revised. Above the threshold, the change must be calculated: the weight added or removed, at its arm, produces a moment change, and the aircraft's empty weight, empty-weight CG and associated records are amended by a person authorized to do so, using the aircraft's **weight and balance report** and equipment list as the living documents. Removed items, substituted items and added ballast all enter the same arithmetic; there is no informal category of "about the same."
 
@@ -37,19 +52,6 @@ It is worth stating why this lesson sits in a structures course at all. Weight a
 **On the ramp:** for every repair, answer in writing, not in your head: what weight went on, what came off, at what arm, and is the change negligible under this aircraft's own definition? If it is not negligible, the weight and balance record changes before the aircraft flies — not at the next weighing, not when someone asks.
 
 **Key terms:** *Datum* — the fixed reference plane from which all arms and stations for balance purposes are measured. *Moment* — weight multiplied by arm; the measure of an item's effect on balance, combining its size and its position. *Centre of gravity (CG)* — total moment divided by total weight; the balance point that must remain within the certified range. *Negligible weight change* — a change below the threshold defined in the aircraft's documentation, which does not require revision of the weight and balance figures.
-
-
-<img src="/figures/originals/balance-point-fig2-2-str1-4-2.jpg" alt="Balance point locations" width="720" loading="lazy" decoding="async">
-
-*Figure — Balance point locations — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 2-2 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/large-aircraft-fig3-17-str1-4-2.jpg" alt="Large aircraft weight and balance calculation diagram" width="720" loading="lazy" decoding="async">
-
-*Figure — Large aircraft weight and balance calculation diagram — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 3-17 (U.S. Government work, public domain).*
-<img src="/figures/originals/sample-cg-fig6-4-str1-4-2.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
-
-*Figure — Sample CG range chart — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (U.S. Government work, public domain).*
 
 
 ---
@@ -76,11 +78,26 @@ Structural documentation outlives everyone who made it, and that is its purpose.
 
 Before structure can be repaired it must be supported, and an aircraft on jacks is an aircraft in an unnatural state: tons of structure resting on a few small pads, with its gear — its designed support — hanging free. **Jacking** and **shoring** are therefore procedures, not improvisations, taken from the aircraft maintenance manual for that type, with its stated jack points, capacities, sequence and safety conditions. The general practices in this lesson are the common shape of those procedures; the manual for the aircraft in front of you governs every number in them.
 
+<img src="/figures/originals/airplane-on-fig5-4-str1-4-4.jpg" alt="Airplane on jacks" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on jacks — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-4 (U.S. Government work, public domain).*
+
+
 Preparation decides most of the outcome. The aircraft is positioned on a level, sound floor — hangar floor, not ramp slope — with enough clearance around it, chocked and grounded as required, and made as light and stable as the procedure requires: fuel state, removable equipment and control positions all as the manual states. **Jacks** are inspected before use: capacity plate legible and sufficient for the load at that point, hydraulic fluid correct, safety locks and collars serviceable, pad and adapter correct for the jack point. The **jack points** themselves are designed fittings or reinforced locations identified in the manual; a jack placed under convenient-looking skin or an unreinforced frame will go through the structure rather than lift it, and that failure happens suddenly, under load.
+
+<img src="/figures/originals/airplane-on-fig6-20-str1-4-4.jpg" alt="Airplane on jacks with load cells in use" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on jacks with load cells in use — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 6-20 (U.S. Government work, public domain).*
+
 
 The lift itself is a crewed, commanded operation. One person directs; jacks are raised evenly, in the sequence and increments the manual gives, keeping the aircraft level as it rises, because a wing lifted well ahead of the fuselage twists structure that was never designed to carry its weight that way. As soon as the aircraft is at working height, the safety devices go on: jack safety collars or locks set, and **shoring** — stands, trestles and cribbing placed under the designated support points — installed so that the structure is supported by more than hydraulic pressure alone. No one works under a load carried only by a jack's hydraulics; seals weep, valves are knocked, and gravity is patient. Shores are snug, not jacking: they support and steady without lifting or distorting the structure, and their positions are chosen from the manual, clear of the repair area and of anything that must move. Lowering reverses the discipline: area clear, shores removed in order, aircraft lowered evenly, gear locks and ground equipment restored, and the whole evolution recorded where the organization's procedures require it.
 
 **Alignment** is the other half of servicing structure, because repairs and incidents both raise the question: is the airframe still true? Alignment checks compare the aircraft's geometry against the manufacturer's datum points — fuselage stations, waterlines and reference marks built into the structure for this purpose. The classic methods are simple instruments honestly used: **levelling** the aircraft laterally and longitudinally by the manual's levelling points, then checking symmetry — comparing corresponding measurements left and right, diagonals between fixed points, and the positions of wings, tail and engine mounts against their stated limits. A **plumb line**, a transit or a laser level serves according to the procedure; the instrument matters less than the discipline of measuring from the defined points, in the defined aircraft condition, and comparing with limits rather than impressions. After a heavy landing, a ground collision or a major structural repair, these checks are how "it looks straight" is replaced by "it measures straight" — and a finding outside limits goes back to the manual and, where the manual ends, to the manufacturer, not to a hangar opinion.
+
+<img src="/figures/originals/symmetry-check-fig2-87-str1-4-4.jpg" alt="Typical measurements used to check aircraft symmetry" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical measurements used to check aircraft symmetry — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-87 (U.S. Government work, public domain).*
+
 
 **Fire protection** belongs to servicing because structural work manufactures fire risk: grinding throws sparks, welding and heat guns are open ignition, solvents and sealants give off flammable vapours, and fuel tanks and lines are opened, drained and purged in the same bays. The servicing discipline is layered. First, know the fire classes and the extinguishers provided for them — the wrong agent on an electrical or fuel fire can spread it or kill the operator — and know where the nearest extinguisher, alarm and exit are before the work starts, not during it. Second, control the ignition: hot work is done under the organization's permit discipline where it applies, with combustibles removed or shielded, fuel systems in the state the manual requires, and a **fire watch** posted during the work and for the period after it that procedures state, because smouldering insulation and hidden vapour ignite late, not early. Third, control the fuel side: ventilation where vapours gather, bonding and grounding against static during fuel handling (the bonding of Lesson 13.3 doing double duty), no unapproved electrical equipment in vapour areas, and spilled fuel treated as a fire scene until it is cleaned and the area declared clear. A structures technician who can weld is only half qualified; the other half is never giving the weld a fire to start.
 
@@ -113,12 +130,4 @@ Ground handling closes the lesson: towing by the approved points and bars, moori
 | Jack point | A designed, reinforced location at which a jack may lift the aircraft |
 | Shoring | Independent stands or cribbing supporting the aircraft so no load rests on hydraulics alone |
 
-<img src="/figures/originals/airplane-on-fig5-4-str1-4-4.jpg" alt="Airplane on jacks" width="720" loading="lazy" decoding="async">
 
-*Figure — Airplane on jacks — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-4 (U.S. Government work, public domain).*
-<img src="/figures/originals/airplane-on-fig6-20-str1-4-4.jpg" alt="Airplane on jacks with load cells in use" width="720" loading="lazy" decoding="async">
-
-*Figure — Airplane on jacks with load cells in use — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 6-20 (U.S. Government work, public domain).*
-<img src="/figures/originals/symmetry-check-fig2-87-str1-4-4.jpg" alt="Typical measurements used to check aircraft symmetry" width="720" loading="lazy" decoding="async">
-
-*Figure — Typical measurements used to check aircraft symmetry — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-87 (U.S. Government work, public domain).*

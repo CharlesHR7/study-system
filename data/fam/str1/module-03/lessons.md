@@ -24,11 +24,6 @@ Bolts and screws are not the same family wearing different heads. A **structural
 
 Finally, a fastener that can loosen will loosen. **Locking** is chosen by the data, not by habit: a castellated nut with a **cotter pin** where the joint is critical and the bolt is drilled, an all-metal self-locking nut where temperature would destroy a fibre insert, a fibre-insert nut only within its temperature and reuse limits, and safety wire where the manual calls for it. Shear nuts and tension nuts are different parts — the thin AN320 shear nut is designed for shear-loaded, cotter-locked joints and must never be used where the joint is in tension. Torque, likewise, comes from the table or the manual for that fastener and condition, dry or lubricated as specified — never from the feel in a technician's wrist.
 
-**On the ramp:** read every bolt head before it goes in, the way you would read a part tag. If you cannot name the material and the specification from the marking and the code, the bolt stays in your hand, not in the aircraft — and a joint finished with threads bearing in the hole is a joint you will be opening again.
-
-**Key terms:** *Grip length* — the unthreaded portion of a bolt shank, which should fill the joined material so the smooth shank bears in the hole. *Head marking* — the forged or stamped symbols on a bolt head identifying its material and specification. *Structural screw* — a screw made to bolt-like strength standards, permitted where its strength is counted in the joint. *Castellated nut* — a nut with slots across its top, locked by a cotter pin passed through the slots and a drilled bolt shank.
-
-
 <img src="/figures/originals/safetying-turnbuckles-fig7-75-str1-3-1.jpg" alt="Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method" width="720" loading="lazy" decoding="async">
 
 *Figure — Safetying turnbuckles: (A) clip-locking method and (B) wire-wrapping method — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-75 (U.S. Government work, public domain).*
@@ -37,9 +32,16 @@ Finally, a fastener that can loosen will loosen. **Locking** is chosen by the da
 <img src="/figures/originals/self-locking-fig7-26-str1-3-1.jpg" alt="Self-locking nuts" width="720" loading="lazy" decoding="async">
 
 *Figure — Self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-26 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/non-self-fig7-25-str1-3-1.jpg" alt="Non-self-locking nuts" width="720" loading="lazy" decoding="async">
 
 *Figure — Non-self-locking nuts — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-25 (U.S. Government work, public domain).*
+
+
+**On the ramp:** read every bolt head before it goes in, the way you would read a part tag. If you cannot name the material and the specification from the marking and the code, the bolt stays in your hand, not in the aircraft — and a joint finished with threads bearing in the hole is a joint you will be opening again.
+
+**Key terms:** *Grip length* — the unthreaded portion of a bolt shank, which should fill the joined material so the smooth shank bears in the hole. *Head marking* — the forged or stamped symbols on a bolt head identifying its material and specification. *Structural screw* — a screw made to bolt-like strength standards, permitted where its strength is counted in the joint. *Castellated nut* — a nut with slots across its top, locked by a cotter pin passed through the slots and a drilled bolt shank.
 
 
 ---
@@ -52,6 +54,11 @@ Alloy is identified by the **rivet code** and by small marks on the manufactured
 
 Sizing follows two shop rules that the manuals refine. Rivet **diameter** is commonly about three times the thickness of the thickest sheet being joined. Rivet **length** is the total thickness of the stack plus one and a half times the diameter, the extra material forming the driven head. That driven head has its own standard: when correctly formed, its diameter is about one and a half times the shank diameter and its height about half the shank diameter. A head too flat has been overdriven and the sheet around it is probably damaged; a head too tall or leaning is underdriven or badly bucked, and the joint is not clamped as designed. Spacing is equally disciplined: **edge distance** — centre of hole to edge of sheet — is normally not less than two diameters, and **pitch**, the spacing between rivets in a row, normally not less than three diameters, with the structural repair manual governing the exact pattern for any real repair.
 
+<img src="/figures/originals/single-lap-fig4-5-str1-3-2.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
+
+*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
+
+
 Driving is a controlled partnership between the **rivet gun** and set on the manufactured head and the **bucking bar** held against the tail, or a squeezer that forms the head by steady pressure where access allows. The bar's weight and shape, the gun's setting, and short, controlled bursts decide the result; a smiling cut in the skin from a slipped set, a cracked head, or a rivet driven at an angle are rejectable defects, not cosmetic blemishes. Where one side of a joint cannot be reached, approved **blind rivets** — mechanically locked-stem types such as those covered by the repair data — replace the solid rivet only where the data permits, never merely because access is awkward.
 
 Above the solid rivet in strength and precision sit the **special pin fasteners**. A **lockbolt** is a pin pulled or swaged into a collar: the collar is forced into the pin's locking grooves, producing a joint with high, repeatable clamp-up, installed with a dedicated pull tool and judged by the condition of the swaged collar. The **Hi-Lok** system pairs a threaded pin with a frangible collar whose hex portion shears off at a designed torque, so correct installation is built into the part itself and inspection is visual: the collar has broken away cleanly and the pin protrusion is within limits. These fasteners serve in highly loaded joints where ordinary rivets are too weak and bolts too slow or too heavy — and they are installed, inspected and removed strictly by their own procedures, with no improvisation of collars, pins or tools between systems.
@@ -59,10 +66,6 @@ Above the solid rivet in strength and precision sit the **special pin fasteners*
 **On the ramp:** judge a driven rivet with a gauge and your eyes, not with optimism: one and a half diameters wide, half a diameter high, sitting flat, skin undamaged. And when a rivet's alloy matters to the repair, prove it from the head marking — "it came from the AD bin" is not an identification.
 
 **Key terms:** *Icebox rivet* — a rivet in a temper that age-hardens at room temperature, kept refrigerated and driven within a limited time after removal. *Edge distance* — the distance from the centre of a rivet hole to the edge of the sheet, normally not less than two rivet diameters. *Lockbolt* — a two-piece pin fastener whose collar is swaged into grooves on the pin for high, repeatable clamp-up. *Driven head* — the head formed on the tail of a solid rivet during installation, standard at about 1.5 diameters wide and 0.5 diameter high.
-
-<img src="/figures/originals/single-lap-fig4-5-str1-3-2.jpg" alt="Rivet hole spacing and edge distance for single-lap sheet splices" width="720" loading="lazy" decoding="async">
-
-*Figure — Rivet hole spacing and edge distance for single-lap sheet splices — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 4-5 (U.S. Government work, public domain).*
 
 
 ---
@@ -90,6 +93,11 @@ Two disciplines wrap around the whole kit. The first is **tool control**: tools 
 Structures work is judged in thousandths of an inch, and the technician who cannot measure cannot know whether a part is within limits or merely looks it. **Measurement** in this trade is a chain: the limit comes from the manual, the instrument must be fine enough to read against that limit, the instrument must be in calibration, and the reading must be taken correctly. A break anywhere in that chain makes the number worthless, however confident it sounds.
 
 The foundation tools are simple and honest. The **steel rule** reads to the graduation etched on it and no finer; it is for layout and general dimensions, not for judging fits. **Calipers** — vernier, dial and digital — measure outside, inside and depth dimensions, typically to a thousandth of an inch in their digital and dial forms, but their jaws flex and their readings depend on feel, so they are not the instrument for the tightest tolerances. For those, the **micrometer** is the standard hand instrument: its spindle advances a fixed amount per turn of the thimble — on a common inch micrometer, one full turn moves the spindle twenty-five thousandths — and the sleeve and thimble scales combine to read directly to a thousandth, and to a ten-thousandth with a vernier scale. A micrometer is read with a consistent touch, ideally by its ratchet stop, checked against a standard, and never forced over a part.
+
+<img src="/figures/originals/calipers-fig11-34-str1-3-4.jpg" alt="Calipers" width="720" loading="lazy" decoding="async">
+
+*Figure — Calipers — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 11-34 (U.S. Government work, public domain).*
+
 
 Holes and depths have their own instruments. Small-hole and telescoping gauges transfer an inside dimension to a micrometer; **dial bore gauges** show variation from a set size; depth gauges and depth micrometers measure shoulders and recesses. The **feeler gauge** measures gaps — between a straightedge and a skin, in a joint, at a door seal land — one blade or a careful stack at a time. The **dial indicator**, mounted rigidly, measures movement and runout: play in a hinge, deflection under load, trueness of a shaft. Each instrument answers one kind of question, and choosing the instrument is itself part of the measurement.
 
@@ -124,6 +132,4 @@ Two rules govern all of it. The first is **calibration**: precision instruments 
 | Micrometer | A precision instrument reading to 0.001 in (0.0001 in with vernier) by sleeve and thimble scales |
 | FOD | Foreign object debris — any object, including a tool, left where it does not belong |
 
-<img src="/figures/originals/calipers-fig11-34-str1-3-4.jpg" alt="Calipers" width="720" loading="lazy" decoding="async">
 
-*Figure — Calipers — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 11-34 (U.S. Government work, public domain).*

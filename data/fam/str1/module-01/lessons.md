@@ -8,6 +8,11 @@
 
 Every trade has a layer of knowledge that belongs to no single job because it belongs to all of them. In structures work, that layer is called **standard practices**: the established methods, materials knowledge and workmanship rules that apply across aircraft types unless the type-specific data says otherwise. How a fastener is installed, how a hole is prepared, how a part is protected against corrosion, how a repair is laid out and documented — these are not invented fresh for each aircraft. They are the common grammar of the trade, and this examination subject exists because Transport Canada expects the structures specialist to command that grammar before anything type-specific is built on it.
 
+<img src="/figures/originals/standard-material-fig4-27-str1-1-1.jpg" alt="Standard material symbols" width="720" loading="lazy" decoding="async">
+
+*Figure — Standard material symbols — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-27 (U.S. Government work, public domain).*
+
+
 Standard practices live in identifiable places. Manufacturers publish them in the standard practices material of their manuals — the general chapters that precede the type-specific procedures — and the **Structural Repair Manual** carries its own standard material on materials, fasteners, finishes and repair processes that the specific repair figures then invoke. On the industry side, **AC 43.13-1B** is the great repository of standard practice for inspection and repair: methods the regulator accepts as sound across types when the conditions for their use are met. A technician who knows where standard practices live can find the governing method for an unfamiliar task instead of improvising one — and improvisation, in structures, is where unairworthy repairs are born.
 
 The word *standard* carries a discipline with it. A standard practice is not a suggestion or a shop preference; it is the method that has been established, tested and accepted, and departing from it requires a reason grounded in data, not a preference grounded in habit. This cuts both ways. Where the manufacturer's approved data gives a specific instruction for a specific aircraft, that instruction governs and the general practice yields — Lesson 0.2 set out that hierarchy and it holds throughout this course. But where the specific data is silent, the technician does not fall back on personal invention: he falls back on standard practice, applied within its stated limits.
@@ -19,10 +24,6 @@ There is a final, quieter function. Standard practices are what make a structure
 **On the ramp:** when you meet a task you have never done on a type you barely know, resist the urge to reason from what "should work." Ask first where the standard practice for it lives — manual chapter, SRM or AC 43.13 — and work from there. The data exists so that your first time doing a job is not the aircraft's first time surviving it.
 
 **Key terms:** *Standard practices* — the established methods, materials knowledge and workmanship rules that apply across aircraft types unless type-specific data governs otherwise. *Workmanship* — the quality standard of execution below which work is rejectable regardless of the result's apparent strength. *Structural Repair Manual (SRM)* — the manufacturer's approved data for damage assessment and structural repair of a specific type, including its standard material on processes and fasteners. *AC 43.13-1B* — the FAA advisory circular collecting acceptable methods, techniques and practices for aircraft inspection and repair.
-
-<img src="/figures/originals/standard-material-fig4-27-str1-1-1.jpg" alt="Standard material symbols" width="720" loading="lazy" decoding="async">
-
-*Figure — Standard material symbols — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-27 (U.S. Government work, public domain).*
 
 
 ---
@@ -49,9 +50,29 @@ Classify before you touch. That is the working rule this lesson leaves with you:
 
 Every load an aircraft meets resolves, inside its members, into a small set of fundamental actions. There are five, and a structures technician must be able to look at any member in any condition of flight or ground handling and say which of them it is living under. They are **tension**, **compression**, **shear**, **bending** and **torsion** — and almost everything in structural design, damage and repair is a consequence of how these five act, alone and in combination.
 
+<img src="/figures/originals/wing-tension-fig5-22-str1-1-3.jpg" alt="Airplane on the ground, wing under tension and compression" width="720" loading="lazy" decoding="async">
+
+*Figure — Airplane on the ground, wing under tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-22 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/torsion-rotating-fig5-20-str1-1-3.jpg" alt="Torsion on a rotating shaft, made up of tension and compression" width="720" loading="lazy" decoding="async">
+
+*Figure — Torsion on a rotating shaft, made up of tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (U.S. Government work, public domain).*
+
+
 **Tension** is the pulling-apart stress: the member is stretched by forces acting away from each other along its length. A tow bar in use, a cable in flight, the lower skin of a wing in positive flight — all are in tension. Materials are generally at their strongest and most predictable in tension, and a tension member fails by being pulled beyond its ultimate strength, typically after visible stretching — yielding — has given warning. **Compression** is tension's opposite: the member is pushed together, shortened by forces acting toward each other. The upper wing skin in positive flight and a landing-gear strut on touchdown live in compression. Compression has a treachery tension lacks: a slender member under compression may fail not by crushing but by **buckling** — suddenly bowing out sideways at a load well below the material's compressive strength. Much of airframe design, and the whole existence of stringers stiffening skins, is a war against buckling.
 
 **Shear** is the sliding stress: forces acting parallel to a surface, trying to make one layer of material slide over the next. A rivet joining two loaded sheets is in shear — the sheets pull in opposite directions and the rivet's cross-section is where the sliding would occur. Shear is why fasteners have the sizes and numbers they do, and why a repair's fastener pattern is a calculation, not a decoration. **Bending** is what a beam does: loaded across its length, it curves, and the bending resolves inside it into tension on one face, compression on the other, and shear between them, with a **neutral axis** along the middle where the material is, in the ideal case, unstressed. A wing in flight is a bending beam — top skin compressed, bottom skin stretched — which is why wing skins and spar caps are where they are. **Torsion** is twisting: the member is wrung about its own axis, as a fuselage is wrung by an engine's torque reaction or a wing by a deflected aileron. Torsion is resisted best by closed sections — tubes and boxes — which is one reason the semi-monocoque fuselage, a closed tube, handles it so well.
+
+<img src="/figures/originals/tube-bending-fig9-5-str1-1-3.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
+
+*Figure — tube bending — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/neutral-axis-fig4-126-str1-1-3.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
 
 Real members rarely enjoy the luxury of a single pure stress. The working condition is **combined stress**: a spar cap in bending tension also carries shear from the web it is riveted to; a fuselage frame takes pressurization tension and bending from the loads it redistributes. Damage assessment is applied stress analysis — a dent, a crack or corrosion in a member means different things depending on which stresses that member carries, and a crack across a tension path is a different emergency from the same crack in a lightly loaded panel. Learn also where stress gathers: at holes, at abrupt changes of section, at the ends of stiff members, stress **concentrates** — the local stress at a fastener hole can be a multiple of the stress in the sheet around it — and fatigue cracks are born at those concentrations with a reliability that fills inspection programmes.
 
@@ -62,29 +83,16 @@ Hold the five stresses as a diagnostic instrument. Every lesson that follows in 
 **Key terms:** *Tension* — stress that pulls a member apart along its length, stretching it. *Compression* — stress that pushes a member together; slender members under it may fail by buckling rather than crushing. *Shear* — stress acting parallel to a surface, tending to make layers of material slide over one another; the stress a loaded rivet resists. *Bending* — the action of a beam under transverse load, resolving into tension on one face, compression on the other and shear between, about a neutral axis. *Torsion* — twisting stress about a member's own axis, best resisted by closed sections.
 
 
-<img src="/figures/originals/tube-bending-fig9-5-str1-1-3.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
-
-*Figure — tube bending — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-5 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/wing-tension-fig5-22-str1-1-3.jpg" alt="Airplane on the ground, wing under tension and compression" width="720" loading="lazy" decoding="async">
-
-*Figure — Airplane on the ground, wing under tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-22 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/neutral-axis-fig4-126-str1-1-3.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
-
-*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
-<img src="/figures/originals/torsion-rotating-fig5-20-str1-1-3.jpg" alt="Torsion on a rotating shaft, made up of tension and compression" width="720" loading="lazy" decoding="async">
-
-*Figure — Torsion on a rotating shaft, made up of tension and compression — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 1.4 — Fail-Safe, Safe Life and Damage Tolerance
 
 A structure is not designed merely to be strong on the day it is delivered. It is designed around an answer to a harder question: how will it behave as it ages, fatigues and suffers damage in service? Three philosophies have answered that question across aviation history, and a structures technician must know all three, because the inspection and repair rules for any aircraft he touches descend directly from which philosophy — or which blend — its structure was designed under. They are **safe life**, **fail-safe** and **damage tolerance**.
+
+<img src="/figures/originals/fail-safe-fig1-30-str1-1-4.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
+
+*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*
+
 
 The **safe-life** philosophy is the oldest and the simplest to state: the structure is given a finite life, calculated and tested to be safely beyond the fatigue failure point, and at the end of that life the part is **retired** — removed regardless of its apparent condition. A safe-life component is not inspected into extra years; its life limit is absolute, because the philosophy assumes cracks may exist that inspection cannot reliably find, and buys safety by discarding the part before the risk matures. Landing-gear components and certain rotating and highly stressed parts are classic safe-life items. The technician's duty under safe life is administrative as much as technical: lives are tracked, limits are honoured, and no signature extends them.
 
@@ -121,6 +129,4 @@ For the working technician, the three philosophies converge on one habit: **the 
 | Fail-safe | Philosophy providing multiple load paths so one element's failure is carried by the rest until found |
 | Damage tolerance | Philosophy assuming cracks will exist, requiring slow growth, residual strength and inspections timed to find them in time |
 
-<img src="/figures/originals/fail-safe-fig1-30-str1-1-4.jpg" alt="A fail-safe spar with a riveted spar web" width="720" loading="lazy" decoding="async">
 
-*Figure — A fail-safe spar with a riveted spar web — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-30 (U.S. Government work, public domain).*

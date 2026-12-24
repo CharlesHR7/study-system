@@ -6,11 +6,6 @@
 ## Lesson 5.1 — Metallurgy and the Forms of Corrosion
 Aircraft metals earn their place by strength-to-weight, and lose it by corrosion: surface corrosion, pitting, intergranular attack, galvanic couples between dissimilar metals, and the stress-corrosion and fatigue partnerships that crack as well as rot. Knowing the metal — its alloy, temper and heat treatment — is knowing what it can survive and what will quietly destroy it.
 The first idea to fix is **Galvanic corrosion**: the accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **Intergranular corrosion**: attack that follows the grain boundaries inside the metal, weakening it with little surface evidence — exfoliation is its visible form in rolled products. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Temper designation**: the code that records the heat treatment and working a metal has received, and therefore the properties it actually has. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** corrosion is cheapest on the day it is found and most expensive on the day it is noticed — inspection exists to move that day earlier.
-**Key terms:** *Galvanic corrosion* — the accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Intergranular corrosion* — attack that follows the grain boundaries inside the metal, weakening it with little surface evidence — exfoliation is its visible form in rolled products. *Temper designation* — the code that records the heat treatment and working a metal has received, and therefore the properties it actually has. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
-
 
 <img src="/figures/originals/corrosion-attack-fig6-3-tcm1-5-1.jpg" alt="Corrosion attack" width="720" loading="lazy" decoding="async">
 
@@ -22,17 +17,24 @@ Finally, **Temper designation**: the code that records the heat treatment and wo
 *Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
 
 
+<img src="/figures/originals/galvanic-corrosion-fig6-11-tcm1-5-1.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/galvanic-corrosion-fig8-18-tcm1-5-1.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
+
+*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+
+Next, **Intergranular corrosion**: attack that follows the grain boundaries inside the metal, weakening it with little surface evidence — exfoliation is its visible form in rolled products. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+
 <img src="/figures/originals/intergranular-corrosion-fig8-14-tcm1-5-1.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
 
-
-<img src="/figures/originals/galvanic-corrosion-fig6-11-tcm1-5-1.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
-
-*Figure — Galvanic corrosion of magnesium adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-11 (U.S. Government work, public domain).*
-<img src="/figures/originals/galvanic-corrosion-fig8-18-tcm1-5-1.jpg" alt="Galvanic corrosion" width="720" loading="lazy" decoding="async">
-
-*Figure — Galvanic corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-18 (U.S. Government work, public domain).*
+Finally, **Temper designation**: the code that records the heat treatment and working a metal has received, and therefore the properties it actually has. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** corrosion is cheapest on the day it is found and most expensive on the day it is noticed — inspection exists to move that day earlier.
+**Key terms:** *Galvanic corrosion* — the accelerated attack of the less noble of two dissimilar metals in contact in the presence of an electrolyte. *Intergranular corrosion* — attack that follows the grain boundaries inside the metal, weakening it with little surface evidence — exfoliation is its visible form in rolled products. *Temper designation* — the code that records the heat treatment and working a metal has received, and therefore the properties it actually has. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---
@@ -40,14 +42,15 @@ Finally, **Temper designation**: the code that records the heat treatment and wo
 ## Lesson 5.2 — Corrosion Inspection, Removal and Treatment
 Corrosion work follows a discipline: find the full extent, remove the attack completely to sound metal, measure what remains against the allowable limits in the data, treat and protect the surface, and record what was done. Half-removed corrosion under fresh paint is not a repair; it is a concealment with a signature under it.
 The first idea to fix is **Blend-out**: the controlled removal of corrosion or damage by blending the affected area into surrounding sound material within the limits the data allows. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **Protective treatment**: the conversion coatings, primers and finishes that re-establish the metal's defence after repair. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Allowable limit**: the maximum damage or material loss the approved data permits to remain in service at that location. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** the question is never whether the corrosion is gone from sight, but whether it is gone from the metal — probe the edges, not the middle.
-**Key terms:** *Blend-out* — the controlled removal of corrosion or damage by blending the affected area into surrounding sound material within the limits the data allows. *Protective treatment* — the conversion coatings, primers and finishes that re-establish the metal's defence after repair. *Allowable limit* — the maximum damage or material loss the approved data permits to remain in service at that location. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 <img src="/figures/originals/blend-multiple-fig8-25-tcm1-5-2.jpg" alt="Blend out of multiple pits in a corroded area" width="720" loading="lazy" decoding="async">
 
 *Figure — Blend out of multiple pits in a corroded area — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-25 (U.S. Government work, public domain).*
+
+Next, **Protective treatment**: the conversion coatings, primers and finishes that re-establish the metal's defence after repair. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Allowable limit**: the maximum damage or material loss the approved data permits to remain in service at that location. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** the question is never whether the corrosion is gone from sight, but whether it is gone from the metal — probe the edges, not the middle.
+**Key terms:** *Blend-out* — the controlled removal of corrosion or damage by blending the affected area into surrounding sound material within the limits the data allows. *Protective treatment* — the conversion coatings, primers and finishes that re-establish the metal's defence after repair. *Allowable limit* — the maximum damage or material loss the approved data permits to remain in service at that location. *Standard Practices V in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---

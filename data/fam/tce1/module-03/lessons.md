@@ -27,17 +27,19 @@ Finally, **Filter**: a circuit that passes some frequencies and attenuates other
 Digital avionics counts in binary, groups bits into words, and decides with logic gates. Octal and hexadecimal are shorthand for binary — nothing more mystical than that — and the technician who converts fluently reads data buses without fear.
 The first idea to fix is **Binary**: the base-2 number system of digital systems, in which each digit (bit) is 0 or 1. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Logic gate**: a circuit that performs a basic logical operation — AND, OR, NOT and their combinations — on one or more binary inputs. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Data word**: a group of bits treated as a unit of information, whose length and format the system's data standard defines. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** write the binary out in full when a conversion looks wrong: nine times in ten the error is a dropped bit, visible the moment the word is whole.
-**Key terms:** *Binary* — the base-2 number system of digital systems, in which each digit (bit) is 0 or 1. *Logic gate* — a circuit that performs a basic logical operation — AND, OR, NOT and their combinations — on one or more binary inputs. *Data word* — a group of bits treated as a unit of information, whose length and format the system's data standard defines. *Standard Practices III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 <img src="/figures/originals/and-gate-fig12-255-tce1-3-3.jpg" alt="AND gate logic symbol" width="720" loading="lazy" decoding="async">
 
 *Figure — AND gate logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-255 (U.S. Government work, public domain).*
 
+
 <img src="/figures/originals/standard-logic-fig12-253-tce1-3-3.jpg" alt="Standard logic symbol" width="720" loading="lazy" decoding="async">
 
 *Figure — Standard logic symbol — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-253 (U.S. Government work, public domain).*
+
+Finally, **Data word**: a group of bits treated as a unit of information, whose length and format the system's data standard defines. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** write the binary out in full when a conversion looks wrong: nine times in ten the error is a dropped bit, visible the moment the word is whole.
+**Key terms:** *Binary* — the base-2 number system of digital systems, in which each digit (bit) is 0 or 1. *Logic gate* — a circuit that performs a basic logical operation — AND, OR, NOT and their combinations — on one or more binary inputs. *Data word* — a group of bits treated as a unit of information, whose length and format the system's data standard defines. *Standard Practices III in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---

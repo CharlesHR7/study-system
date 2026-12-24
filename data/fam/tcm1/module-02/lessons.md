@@ -27,22 +27,24 @@ Finally, **Frequency and phase**: frequency is the rate of alternation of AC; ph
 The battery starts engines and backs up the buses when generation fails; the distribution system — buses, circuit breakers, switches and bonding — carries power where it is needed and protects the wiring when something downstream fails. Wiring practice is the craft layer: correct wire, correct terminals, chafe protection, bend radii and bonding that keeps lightning and static from becoming structure damage.
 The first idea to fix is **Bus**: a distribution point from which several circuits are fed and protected. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Circuit protection**: devices — breakers and fuses — sized to protect the wiring, opening the circuit before the wire is harmed. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Bonding**: the deliberate low-resistance connection of structure and components, giving current a designed path and equalizing potential. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** a breaker that trips is the system reporting, not misbehaving: find what it protected the wire from before you reset it a second time.
-**Key terms:** *Bus* — a distribution point from which several circuits are fed and protected. *Circuit protection* — devices — breakers and fuses — sized to protect the wiring, opening the circuit before the wire is harmed. *Bonding* — the deliberate low-resistance connection of structure and components, giving current a designed path and equalizing potential. *Standard Practices II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 <img src="/figures/originals/wired-and-fig9-171-tcm1-2-3.jpg" alt="Wired and circuit protection chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Wired and circuit protection chart — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-171 (U.S. Government work, public domain).*
 
-<img s
+Finally, **Bonding**: the deliberate low-resistance connection of structure and components, giving current a designed path and equalizing potential. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+
+<img src="/figures/originals/bonding-jumpers-fig9-145-tcm1-2-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
+
+*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/bolt-nut-fig9-146-tcm1-2-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
-rc="/figures/originals/bonding-jumpers-fig9-145-tcm1-2-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
-*Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+**On the ramp:** a breaker that trips is the system reporting, not misbehaving: find what it protected the wire from before you reset it a second time.
+**Key terms:** *Bus* — a distribution point from which several circuits are fed and protected. *Circuit protection* — devices — breakers and fuses — sized to protect the wiring, opening the circuit before the wire is harmed. *Bonding* — the deliberate low-resistance connection of structure and components, giving current a designed path and equalizing potential. *Standard Practices II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---

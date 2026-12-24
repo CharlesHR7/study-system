@@ -10,7 +10,22 @@ Human factors begins with a refusal: the refusal to accept "the technician was c
 
 The **PEAR model** organizes everything that shapes a maintenance task into four elements. **People** are the ones doing and managing the work — their training, knowledge, physical condition, attitude and teamwork. **Environment** is the workplace around them, physical and organizational: lighting, noise, temperature, tools layout, but also the culture and the pressures of the company they work in. **Actions** are the job itself as performed — the tasks, their sequence, the inspections, the documentation completed along the way. **Resources** are what the job consumes: procedures and technical data, tools and equipment, parts, time, and the people available to help. PEAR's teaching is balance: an error rarely lives in one element alone. A good technician (People) on a night shift in a cold, loud bay (Environment), rushing a repair (Actions) without the correct bucking bar (Resources) is not four separate problems — he is one accident being assembled from four directions, and fixing any one element strengthens the whole.
 
+<img src="/figures/originals/pear-actions-fig14-14-str1-7-1.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
+
+*Figure — Actions they perform — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-14 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/pear-resources-fig14-15-str1-7-1.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
+
+*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
+
+
 The **SHEL model** looks instead at fit — at how the human at the centre matches, or fails to match, the components around him. **Software** is the non-physical part of the system: procedures, manuals, checklists, rules and computer programmes. **Hardware** is the physical equipment: tools, test sets, the aircraft and its structure. **Environment** is the conditions of the workplace. And **Liveware** — the human — sits at the centre, with a second Liveware at the edge for the other humans: colleagues, supervisors, inspectors, the crew on the next shift. The model's image is of blocks with irregular edges: the centre block, the human, must fit each surrounding block, and a mismatch — a procedure written in language the technician cannot follow (Liveware–Software), a tool that does not suit the task or the hand (Liveware–Hardware), a handover between two technicians who never actually meet (Liveware–Liveware) — is exactly where errors breed. SHEL's lesson for the structures shop is diagnostic: when work goes wrong, look for the interface that did not fit, not only for the hand that slipped.
+
+<img src="/figures/originals/shel-model-fig14-16-str1-7-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
+
+*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
+
 
 The **Swiss cheese model**, associated with James Reason, lifts the view to the organization. Defences against failure — procedures, inspections, design, training, supervision — are pictured as slices of cheese, each with **holes**: weaknesses that open, close and move. An escaped defect happens when the holes in every slice align and a hazard passes straight through. Crucially, the model divides failures in two. **Active failures** are the unsafe acts of the people at the sharp end — the skipped inspection, the misread drawing. **Latent failures** are the dormant conditions built into the system long before, by decisions far from the hangar floor: the understaffed shift, the unusable procedure, the training never given, the production pressure quietly normalized. Latent failures are the more dangerous half of the model, because they lie waiting, sometimes for years, and they load the dice against whoever is on shift when the holes align. Blaming the last pair of hands leaves every latent condition in place, ready to produce the next event with a different name in the report.
 
@@ -23,19 +38,6 @@ Together the four models form one argument: errors are produced by systems of pe
 **Key terms:** *PEAR model* — a human factors model organizing a task into People, Environment, Actions and Resources. *SHEL model* — a model of the fit between the human (Liveware) at the centre and Software, Hardware, Environment and other Liveware around. *Swiss cheese model* — Reason's model in which an event occurs when holes in successive defensive layers align. *MEDA* — the Maintenance Error Decision Aid, an investigation process that identifies contributing factors to a maintenance error rather than assigning blame.
 
 
-<img src="/figures/originals/pear-actions-fig14-14-str1-7-1.jpg" alt="Actions they perform" width="720" loading="lazy" decoding="async">
-
-*Figure — Actions they perform — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-14 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/pear-resources-fig14-15-str1-7-1.jpg" alt="Resources necessary to complete the job" width="720" loading="lazy" decoding="async">
-
-*Figure — Resources necessary to complete the job — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-15 (U.S. Government work, public domain).*
-<img src="/figures/originals/shel-model-fig14-16-str1-7-1.jpg" alt="SHEL model" width="720" loading="lazy" decoding="async">
-
-*Figure — SHEL model — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-16 (U.S. Government work, public domain).*
-
-
 ---
 
 ## Lesson 7.2 — The Dirty Dozen in Structural Work
@@ -43,6 +45,11 @@ Together the four models form one argument: errors are produced by systems of pe
 If the models of Lesson 7.1 explain how errors work, the **Dirty Dozen** names where they most often start. The list was developed by Gordon Dupont for Transport Canada as the twelve most common human preconditions of maintenance error — not character flaws, but conditions any good technician can fall into, usually several at once. They are taught across Canadian maintenance as a shared vocabulary: a shop that can name them can talk about risk before it becomes a defect. Learn them as a structures technician meets them.
 
 **Lack of communication** heads the list, and in structural work it sounds like a repair handed over mid-task with the drilled-out rivets mentioned and the cracked stop-drilling forgotten. Its counterweight is complete, written, confirmed handover — Lesson 7.3 gives it a full treatment. **Complacency** is the quiet confidence of repetition: the five-hundredth rivet line inspected like the first fifty taught you nothing new could appear — until the crack that was not there last time is waved through by eyes that have stopped expecting it. It grows with experience, which is why veterans are not exempt but exposed. **Lack of knowledge** is not stupidity; it is the gap between the task and the technician's training or experience — a composite repair attempted on sheet-metal habits, a new sealant's cure requirements guessed. The honest countermeasure is the oldest one: if you do not know, ask, and use the data.
+
+<img src="/figures/originals/dirty-dozen-fig14-18-str1-7-2.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
+
+*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
+
 
 **Distraction** is the interrupted task resumed one step too late: the phone call taken after the third row of rivets is drilled, the return to the panel that skips the row that was mid-count. Structural work is sequential and unforgiving of lost place; the defence is discipline — mark where you stopped, and back up three steps on return. **Lack of teamwork** shows when the person driving the rivet gun and the person bucking never agree on the signal, or when a junior sees a problem and the crew's habits leave no room to raise it. **Fatigue** — physical and mental tiredness degrading performance — is treated fully in Lesson 7.3; in the Dozen it stands as the precondition that amplifies most of the others.
 
@@ -53,10 +60,6 @@ Read the list again and notice its shape: not one of the twelve is a lack of wre
 **On the ramp:** pick the three members of the Dirty Dozen your own shop is most prone to — every shop has its favourites — and learn to spot them by name, out loud, early. A named precondition can be managed; an unnamed one just gets worked through until it produces its defect.
 
 **Key terms:** *Dirty Dozen* — Gordon Dupont's twelve common human preconditions of maintenance error, developed for Transport Canada. *Complacency* — the loss of vigilance that grows from repetition and experience, causing defects to be overlooked. *Norms* — the unwritten workplace practices, "the way we do it here," which may diverge from approved procedures. *Assertiveness* — the willingness to state a concern or a finding clearly and hold it until it is addressed.
-
-<img src="/figures/originals/dirty-dozen-fig14-18-str1-7-2.jpg" alt="Lack of communication" width="720" loading="lazy" decoding="async">
-
-*Figure — Lack of communication — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 14-18 (U.S. Government work, public domain).*
 
 
 ---
@@ -119,6 +122,4 @@ The structures technician's licence will certify that he knows how structure car
 | Just culture | A culture investigating honest error for its factors while holding recklessness accountable |
 | Assertiveness | Stating a concern clearly and holding it until it is addressed |
 
-<img src="/figures/originals/stresses-aircraft-fig4-1-str1-7-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
 
-*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*

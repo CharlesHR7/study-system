@@ -24,16 +24,26 @@ Identification is a discipline, not a guess. Material is identified by its speci
 
 An alloy's name is only half its identity. The other half is its **temper** — the condition produced by heat treatment and cold work — and the same 2024 sheet in one temper bends around a former while in another it carries the wing's bending loads and cracks if you try to bend it. **Heat treatment** is the controlled heating and cooling that sets a metal's internal structure, and with it the balance of hardness, strength, toughness and ductility the part will have. The structures technician must read temper designations fluently and must understand what shop operations — welding, heating, forming — do to temper, because temper destroyed unknowingly is strength destroyed unknowingly.
 
+<img src="/figures/originals/heat-treatment-fig7-8-str1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+
+*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/soaking-times-fig7-7-str1-5-2.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
+
+*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
+
+
 The basic operations are few. **Annealing** heats the metal and cools it slowly, producing the softest, most ductile condition: internal stresses relieved, the material ready to be formed. **Hardening** of steel heats it and quenches it rapidly, producing a hard but brittle structure, which **tempering** — reheating to a lower, controlled temperature — then adjusts, trading some hardness for the toughness the part needs to survive service. **Normalizing** heats steel and cools it in air, refining the grain and relieving stress, a middle condition common for welded tube structure. Aluminium alloys are strengthened differently: **solution heat treatment** heats the alloy until its alloying elements dissolve into a uniform solution, followed by a quench that traps them there; **precipitation hardening**, or age hardening, then lets fine particles precipitate over time — at room temperature for some tempers, accelerated by controlled heating for others — raising the alloy to its full strength. This is the same ageing that makes icebox rivets harden on the shelf, seen from the material's side.
+
+<img src="/figures/originals/heat-treatment-fig7-6-str1-5-2.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
+
+*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+
 
 The designation system writes this history after the alloy number. For aluminium, **-O** is the annealed, softest temper; **-T** tempers are thermally treated, with the following number naming the route — **-T4** is solution heat-treated and naturally aged, **-T6** is solution heat-treated and artificially aged to higher strength; **-W** is the unstable condition just after solution treatment; **-H** tempers are strain-hardened by cold work, used for non-heat-treatable alloys. Steel records its condition through its specification and hardness rather than a suffix code of this kind. Reading a callout such as 2024-T3 or 7075-T6, the technician hears both sentences at once: what it is, and what has been done to it — and knows that a repair specifying one temper is not satisfied by the other.
 
 **Hardness** is the measurable face of temper: resistance to indentation, tested on scales such as **Rockwell** and **Brinell**, in which a standardized indenter under a standardized load makes an impression whose size or depth gives the number. Hardness testing verifies heat treatment, detects parts softened by fire or overheated in service, and — together with **electrical conductivity testing**, which changes predictably with temper in aluminium alloys — lets an inspector assess a part's condition without cutting it. The rough file test has a place in sorting stock, but it is a sorting aid, not a verification. Two cautions close the lesson. Welding and uncontrolled heating locally destroy temper in heat-treated alloys — the heat-affected zone beside a weld in 2024 or 7075 is no longer the material the drawing assumed — which is why welding on such structure happens only where approved data provides for it and for the treatment that follows. And re-heat-treatment is a controlled industrial process with specified temperatures, times and quenches: it is done by equipped facilities to the specification, never approximated with a torch in a hangar corner.
-
-**On the ramp:** never let heat near heat-treated structure casually — no straightening with a torch, no welding "just a bracket," no grinding until a fitting smokes — without data that covers it. You cannot see temper, which is exactly why the manual guards it so carefully.
-
-**Key terms:** *Temper* — the condition of an alloy produced by heat treatment and cold work, designated by the suffix to the alloy number, such as -T4 or -T6. *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve uniformly, followed by quenching to trap them in solution. *Precipitation (age) hardening* — the strengthening that follows solution treatment as fine particles precipitate, naturally or by controlled heating. *Hardness test* — a standardized indentation test (Rockwell, Brinell) whose reading verifies temper and detects softening.
-
 
 <img src="/figures/originals/brinell-hardness-fig7-9-str1-5-2.jpg" alt="Brinell hardness tester" width="720" loading="lazy" decoding="async">
 
@@ -45,17 +55,9 @@ The designation system writes this history after the alloy number. For aluminium
 *Figure — Rockwell hardness tester — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-10 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/heat-treatment-fig7-8-str1-5-2.jpg" alt="Conditions for heat-treatment of aluminum alloys" width="720" loading="lazy" decoding="async">
+**On the ramp:** never let heat near heat-treated structure casually — no straightening with a torch, no welding "just a bracket," no grinding until a fitting smokes — without data that covers it. You cannot see temper, which is exactly why the manual guards it so carefully.
 
-*Figure — Conditions for heat-treatment of aluminum alloys — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-8 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/soaking-times-fig7-7-str1-5-2.jpg" alt="Typical soaking times for heat-treatment" width="720" loading="lazy" decoding="async">
-
-*Figure — Typical soaking times for heat-treatment — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-7 (U.S. Government work, public domain).*
-<img src="/figures/originals/heat-treatment-fig7-6-str1-5-2.jpg" alt="Heat-treatment procedures for steels" width="720" loading="lazy" decoding="async">
-
-*Figure — Heat-treatment procedures for steels — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-6 (U.S. Government work, public domain).*
+**Key terms:** *Temper* — the condition of an alloy produced by heat treatment and cold work, designated by the suffix to the alloy number, such as -T4 or -T6. *Solution heat treatment* — heating an aluminium alloy so its alloying elements dissolve uniformly, followed by quenching to trap them in solution. *Precipitation (age) hardening* — the strengthening that follows solution treatment as fine particles precipitate, naturally or by controlled heating. *Hardness test* — a standardized indentation test (Rockwell, Brinell) whose reading verifies temper and detects softening.
 
 
 ---
@@ -68,11 +70,9 @@ The mechanism needs four elements at once: an **anode**, where metal is consumed
 
 The forms must be recognized on sight. **Uniform surface corrosion** is the general dulling, roughening and powdering of an exposed surface — the visible, honest form. **Pitting** digs small, deep cavities, often under a deceptively small surface opening, and is dangerous out of proportion to its appearance on thin, highly loaded material. **Galvanic corrosion** attacks at the junction of dissimilar metals in the presence of moisture — around steel fasteners in aluminium skin, for example — consuming the more anodic metal. **Crevice corrosion** works inside lap joints, under sealant edges, washers and debris, where trapped moisture stagnates; its surface sign may be only a lifted paint edge or pillowing between fasteners as corrosion product, many times the volume of the metal consumed, forces the joint apart. **Intergranular corrosion** follows the grain boundaries inside the metal, invisible at the surface until advanced; its aggressive form, **exfoliation**, lifts the grains in layers like the pages of a wet book, a classic failure of susceptible tempers in thick sections. **Filiform corrosion** creeps in worm-like filaments under paint films. **Stress corrosion cracking** is the treacherous partnership of sustained tensile stress and a corrosive environment, producing cracks in susceptible alloys and tempers with little visible warning. **Fretting corrosion** grinds at faying surfaces that move microscopically against each other, and microbial growth in fuel tanks adds a living form that attacks coatings and structure alike.
 
-Where it hides follows from the mechanism: anywhere water collects and stays, and anywhere dissimilar materials meet. The classic addresses are the **bilge** and lower fuselage, lap joints and faying surfaces everywhere, around fasteners, inside wheel wells and gear bays, under floor panels in galley and **lavatory areas** where fluids spill and seep, around battery compartments, along exhaust paths, inside unsealed tube structure, under soundproofing and insulation that hold damp against skin, and on control cables and pulleys in the lower fuselage. Inspection for corrosion is therefore a directed search, not a general look: access panels opened, fairings removed where the programme requires, light and mirror into the dark corners, and hands as well as eyes — corrosion is often felt as roughness or lifted paint before it is seen.
+<img src="/figures/originals/intergranular-corrosion-fig8-14-str1-5-3.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
-**On the ramp:** when you find corrosion, assume the visible area is the smaller part of it. Clean and inspect around it, look on the other side of the joint, and check the same bay on the other side of the aircraft — corrosion keeps appointments in matching places.
-
-**Key terms:** *Galvanic corrosion* — accelerated attack on the more anodic of two dissimilar metals in contact, in the presence of an electrolyte. *Pitting* — localized corrosion forming small, deep cavities, dangerous beyond its surface appearance. *Exfoliation* — intergranular corrosion that lifts metal in layers, splitting thick sections apart. *Stress corrosion cracking* — cracking produced by sustained tensile stress combined with a corrosive environment in a susceptible alloy and temper.
+*Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
 
 
 <img src="/figures/originals/galvanic-corrosion-fig6-11-str1-5-3.jpg" alt="Galvanic corrosion of magnesium adjacent to steel fastener" width="720" loading="lazy" decoding="async">
@@ -93,11 +93,12 @@ Where it hides follows from the mechanism: anywhere water collects and stays, an
 <img src="/figures/originals/stress-corrosion-fig6-12-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-12 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/stress-corrosion-fig8-16-str1-5-3.jpg" alt="Stress corrosion cracking" width="720" loading="lazy" decoding="async">
 
 *Figure — Stress corrosion cracking — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-16 (U.S. Government work, public domain).*
 
-<img s
 
 <img src="/figures/originals/pitting-corrosion-fig6-5-str1-5-3.jpg" alt="pitting corrosion" width="720" loading="lazy" decoding="async">
 
@@ -117,9 +118,13 @@ Where it hides follows from the mechanism: anywhere water collects and stays, an
 <img src="/figures/originals/intergranular-corrosion-fig6-9-str1-5-3.jpg" alt="Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
 *Figure — Inter-granular Corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices, Figure 6-9 (U.S. Government work, public domain).*
-rc="/figures/originals/intergranular-corrosion-fig8-14-str1-5-3.jpg" alt="Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener" width="720" loading="lazy" decoding="async">
 
-*Figure — Intergranular corrosion of 7075-T6 aluminum adjacent to steel fastener — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-14 (U.S. Government work, public domain).*
+
+Where it hides follows from the mechanism: anywhere water collects and stays, and anywhere dissimilar materials meet. The classic addresses are the **bilge** and lower fuselage, lap joints and faying surfaces everywhere, around fasteners, inside wheel wells and gear bays, under floor panels in galley and **lavatory areas** where fluids spill and seep, around battery compartments, along exhaust paths, inside unsealed tube structure, under soundproofing and insulation that hold damp against skin, and on control cables and pulleys in the lower fuselage. Inspection for corrosion is therefore a directed search, not a general look: access panels opened, fairings removed where the programme requires, light and mirror into the dark corners, and hands as well as eyes — corrosion is often felt as roughness or lifted paint before it is seen.
+
+**On the ramp:** when you find corrosion, assume the visible area is the smaller part of it. Clean and inspect around it, look on the other side of the joint, and check the same bay on the other side of the aircraft — corrosion keeps appointments in matching places.
+
+**Key terms:** *Galvanic corrosion* — accelerated attack on the more anodic of two dissimilar metals in contact, in the presence of an electrolyte. *Pitting* — localized corrosion forming small, deep cavities, dangerous beyond its surface appearance. *Exfoliation* — intergranular corrosion that lifts metal in layers, splitting thick sections apart. *Stress corrosion cracking* — cracking produced by sustained tensile stress combined with a corrosive environment in a susceptible alloy and temper.
 
 
 ---
@@ -127,6 +132,11 @@ rc="/figures/originals/intergranular-corrosion-fig8-14-str1-5-3.jpg" alt="Interg
 ## Lesson 5.4 — Removal, Treatment and Prevention: The CPC Discipline
 
 Corrosion is managed, not cured. The manufacturer's **corrosion prevention and control programme** — the CPCP — together with the SRM and the aircraft's maintenance programme, sets the discipline: inspect at defined intervals, remove corrosion completely when found, treat the surface so it does not return immediately, protect it with the specified system, and record what was found and done so the next inspection can judge the trend. The technician's part of that discipline is a sequence that does not tolerate skipped steps, because corrosion left under fresh paint is not a repair; it is a secret.
+
+<img src="/figures/originals/blending-corrosion-fig8-23-str1-5-4.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
+
+*Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*
+
 
 **Removal** begins with cleaning and honest assessment. The area is cleaned so the full extent can be seen, paint and corrosion products are stripped back to sound metal — to the point where inspection, by eye and magnification and, where the data requires, by non-destructive testing, shows the attack has ended — and the depth of metal lost is measured. That measurement decides the case: damage within the SRM's **allowable limits** may be blended out and treated; damage beyond them is a repair or a replacement, decided by the data, not by optimism. Mechanical removal uses the abrasives and tools the manual permits for that material — fine abrasives, non-metallic brushes and wheels on aluminium, never a carbon-steel wire brush that embeds iron particles in aluminium and plants tomorrow's galvanic cells; chemical removers are used as their instructions and safety data direct. Blending is done smoothly and generously, feathering the depression so no sharp edge or step remains to concentrate stress, in the proportions the manual specifies, and the blended area is re-measured after blending, because removal itself consumes thickness.
 
@@ -161,6 +171,4 @@ Corrosion is managed, not cured. The manufacturer's **corrosion prevention and c
 | Conversion coating | A chemical film, classically chromate on aluminium, resisting corrosion and keying primer |
 | CPCP | Corrosion prevention and control programme: scheduled inspection, removal, treatment and protection |
 
-<img src="/figures/originals/blending-corrosion-fig8-23-str1-5-4.jpg" alt="Blending or blending corrosion damage" width="720" loading="lazy" decoding="async">
 
-*Figure — Blending or blending corrosion damage — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-23 (U.S. Government work, public domain).*

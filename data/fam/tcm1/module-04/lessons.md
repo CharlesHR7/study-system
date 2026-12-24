@@ -16,23 +16,25 @@ Finally, **Revision status**: the change level of the drawing — work done to a
 ## Lesson 4.2 — Diagrams, Charts and Station Diagrams
 Schematic and wiring diagrams show function rather than shape; charts carry performance and limits; station diagrams give every point of the airframe an address in three axes — fuselage stations, buttock lines and waterlines — so damage, equipment and repairs can be located exactly and recorded unambiguously.
 The first idea to fix is **Schematic diagram**: a diagram that shows how a system works — components and connections by symbol — rather than how it is built. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **Station diagram**: the reference grid of the airframe: stations along the fuselage, buttock lines across it and waterlines up it. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Wiring diagram**: the diagram that follows conductors and terminations, the working document of electrical troubleshooting. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** a defect recorded without its station is a rumour; with its station, it is a finding the next engineer can walk straight to.
-**Key terms:** *Schematic diagram* — a diagram that shows how a system works — components and connections by symbol — rather than how it is built. *Station diagram* — the reference grid of the airframe: stations along the fuselage, buttock lines across it and waterlines up it. *Wiring diagram* — the diagram that follows conductors and terminations, the working document of electrical troubleshooting. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
-
 
 <img src="/figures/originals/schematic-diagram-fig9-109-tcm1-4-2.jpg" alt="Schematic diagram" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic diagram — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-109 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/wiring-diagram-fig4-21-tcm1-4-2.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
-
-*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
 <img src="/figures/originals/schematic-diagram-fig4-19-tcm1-4-2.jpg" alt="Schematic diagram of an air conditioning system for a B737 NG" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic diagram of an air conditioning system for a B737 NG — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-19 (U.S. Government work, public domain).*
+
+Next, **Station diagram**: the reference grid of the airframe: stations along the fuselage, buttock lines across it and waterlines up it. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Wiring diagram**: the diagram that follows conductors and terminations, the working document of electrical troubleshooting. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+
+<img src="/figures/originals/wiring-diagram-fig4-21-tcm1-4-2.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
+
+**On the ramp:** a defect recorded without its station is a rumour; with its station, it is a finding the next engineer can walk straight to.
+**Key terms:** *Schematic diagram* — a diagram that shows how a system works — components and connections by symbol — rather than how it is built. *Station diagram* — the reference grid of the airframe: stations along the fuselage, buttock lines across it and waterlines up it. *Wiring diagram* — the diagram that follows conductors and terminations, the working document of electrical troubleshooting. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---
@@ -42,12 +44,13 @@ Weight acts through the centre of gravity, and the aircraft is certified to fly 
 The first idea to fix is **Datum**: the fixed reference plane from which all arms and stations for weight and balance are measured. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Moment**: weight multiplied by arm — the quantity that is summed to find the loaded centre of gravity. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
 Finally, **CG range**: the approved forward and aft limits within which the loaded centre of gravity must lie for flight. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** an aircraft can be under its maximum weight and still be unflyable: weight is a number, balance is a position, and both must be inside their limits.
-**Key terms:** *Datum* — the fixed reference plane from which all arms and stations for weight and balance are measured. *Moment* — weight multiplied by arm — the quantity that is summed to find the loaded centre of gravity. *CG range* — the approved forward and aft limits within which the loaded centre of gravity must lie for flight. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 <img src="/figures/originals/sample-cg-fig6-4-tcm1-4-3.jpg" alt="Sample CG range chart" width="720" loading="lazy" decoding="async">
 
 *Figure — Sample CG range chart — the original figure from FAA-H-8083-1B, Aircraft Weight and Balance Handbook, Figure 6-4 (U.S. Government work, public domain).*
+
+**On the ramp:** an aircraft can be under its maximum weight and still be unflyable: weight is a number, balance is a position, and both must be inside their limits.
+**Key terms:** *Datum* — the fixed reference plane from which all arms and stations for weight and balance are measured. *Moment* — weight multiplied by arm — the quantity that is summed to find the loaded centre of gravity. *CG range* — the approved forward and aft limits within which the loaded centre of gravity must lie for flight. *Standard Practices IV in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---

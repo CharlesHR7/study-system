@@ -45,19 +45,20 @@ Finally, **Powered actuation**: hydraulic or electric drive that moves surfaces 
 
 Rigging sets the geometry the design assumes: surface travels measured in degrees or distance, cable tension set against temperature, control symmetry and neutral positions verified, and the whole system checked for full, free and correct movement before flight. A rigging error is an aerodynamic change made without paperwork — the aircraft will fly the geometry you gave it, not the one on the drawing.
 The first idea to fix is **Cable tension**: the rigging load in a control cable, set from the data against ambient temperature and verified with a tensiometer. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **Control travel**: the total movement of a surface between its stops, measured and compared with the limits in the data. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Symmetry check**: the verification that paired surfaces and systems move equally and opposite as designed. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** rigging is the one maintenance act the pilot can feel in the first minute of flight — measure it like someone will bet their hands on it, because they will.
-**Key terms:** *Cable tension* — the rigging load in a control cable, set from the data against ambient temperature and verified with a tensiometer. *Control travel* — the total movement of a surface between its stops, measured and compared with the limits in the data. *Symmetry check* — the verification that paired surfaces and systems move equally and opposite as designed. *Airframe II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
-
 
 <img src="/figures/originals/tensiometro-fig2-75-tcm1-8-2.jpg" alt="The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading" width="720" loading="lazy" decoding="async">
 
 *Figure — The cable tensiometer: the cable sits between the anvils over the riser, and the pointer lock holds the reading — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-75 (U.S. Government work, public domain).*
 
+Next, **Control travel**: the total movement of a surface between its stops, measured and compared with the limits in the data. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Symmetry check**: the verification that paired surfaces and systems move equally and opposite as designed. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+
 <img src="/figures/originals/symmetry-check-fig2-87-tcm1-8-2.jpg" alt="Typical measurements used to check aircraft symmetry" width="720" loading="lazy" decoding="async">
 
 *Figure — Typical measurements used to check aircraft symmetry — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 2-87 (U.S. Government work, public domain).*
+
+**On the ramp:** rigging is the one maintenance act the pilot can feel in the first minute of flight — measure it like someone will bet their hands on it, because they will.
+**Key terms:** *Cable tension* — the rigging load in a control cable, set from the data against ambient temperature and verified with a tensiometer. *Control travel* — the total movement of a surface between its stops, measured and compared with the limits in the data. *Symmetry check* — the verification that paired surfaces and systems move equally and opposite as designed. *Airframe II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
 
 ---
@@ -115,7 +116,6 @@ Finally, **Vibration analysis**: the measurement of vibration level and frequenc
 **On the ramp:** in a helicopter, a new vibration is never a personality trait — it is a report, and it is addressed to you.
 **Key terms:** *Tracking* — the adjustment that brings all blade tips into the same plane of rotation. *Main gearbox* — the transmission that reduces engine speed to rotor speed and carries the rotor's loads into the airframe. *Vibration analysis* — the measurement of vibration level and frequency to locate its source in the rotating system. *Airframe II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 **Licence bridge:** this module belongs to the **Airframe (AF)** examination of the Transport Canada AME **Licence M**, under **TP 14038** and the licensing framework of **Standard 566**, each written examination to a pass mark of **70 percent**. The course covers the subject as an M engineer should know it; the examination tests the syllabus TP 14038 fixes, and nothing in these lessons is the examination or replaces its references. On the hangar floor, neither governs the work: **approved data governs** — the manufacturer's manuals and approved engineering data for the aircraft in front of you.
-
 
 
 ---

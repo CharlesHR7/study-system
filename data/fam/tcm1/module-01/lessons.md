@@ -21,10 +21,6 @@ Finally, **Unit discipline**: the habit of carrying the unit with every number, 
 **On the ramp:** when a number looks wrong after conversion, it usually is: convert it back and see whether you return to where you started.
 **Key terms:** *Conversion factor* — the fixed multiplier that carries a value from one unit system to another without changing the quantity itself. *Decimal equivalent* — the decimal form of a fractional size — the language measuring instruments and drill charts actually speak. *Unit discipline* — the habit of carrying the unit with every number, so a value is never separated from what it measures. *Standard Practices I in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
-<img src="/figures/originals/conversion-factors-fig3-23-tcm1-1-2.jpg" alt="Applied mathematics formula sheet" width="720" loading="lazy" decoding="async">
-
-*Figure — Applied mathematics formula sheet — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-23 (U.S. Government work, public domain).*
-
 
 ---
 

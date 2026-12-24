@@ -8,18 +8,14 @@
 
 A **welded steel tube structure** is a skeleton of thin-walled tubes joined at clusters so that each member carries load mainly in tension or compression along its own axis. The classic form is the **truss fuselage**: longerons run the length of the body, uprights and diagonals brace them into rigid bays, and the whole frame is covered with fabric, plywood or sheet metal that — in a pure truss — carries little or none of the primary load. Understand that division and you understand the type: the covering keeps the weather and the airflow out; the tubes keep the aircraft together. Damage to the covering is a covering problem. Damage to a tube is a structural problem, and it is judged far more strictly.
 
+<img src="/figures/originals/truss-type-fig1-15-str1-9-1.jpg" alt="A truss-type fuselage. A Warren truss uses mostly diagonal bracing" width="720" loading="lazy" decoding="async">
+
+*Figure — A truss-type fuselage. A Warren truss uses mostly diagonal bracing — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-15 (U.S. Government work, public domain).*
+
+
 The material of choice for generations has been **chromium-molybdenum steel**, commonly called chromoly, alloy 4130. It offers high strength at light weight, it welds well by the methods described in the next lesson, and it can be bought in the thin walls and small diameters a truss needs. Mild steel tube served in earlier designs and still appears in some fittings and secondary structure, but where a modern drawing calls for aircraft tube in a primary truss, it is almost always 4130, supplied in the normalized condition unless the design states otherwise. Substitution is never a shop decision: a different alloy, a different wall thickness or a different diameter changes the strength and the stiffness of the member, and only approved data may authorize it.
 
 Tube structure is not only fuselages. **Engine mounts** are welded tube structures in their own right — compact, highly loaded trusses that carry thrust, torque, gyroscopic and landing loads from the engine to the airframe, and that live in heat and vibration. A crack in a mount tube is not a small defect; the mount is a single-point path for the engine's weight and pull. **Landing gear** on many light aircraft is built the same way: gear legs, drag and side braces, and axle assemblies of welded tube, absorbing landing energy through bungee cords, rubber discs or spring gear. Tail surfaces, wing struts and their fittings, seat frames and control-system supports add to the list. Wherever you see a cluster of tubes meeting at a welded joint, you are looking at this lesson's subject.
-
-How does a truss carry its loads? Each bay works as a triangle, and a triangle cannot change shape without a member changing length — that geometric fact is the whole secret of the structure's rigidity. Loads applied at a joint resolve into pulls and pushes along the tubes meeting there. A bent tube, a cracked cluster or a corroded member breaks the bargain: the member that should carry load straight down its axis now carries it with bending added, at a fraction of its intended strength. That is why inspection of tube structure concentrates on straightness, on the condition of clusters and welds, and on **corrosion** — including the hidden kind inside the tube, where moisture collects at the low points and thins the wall from within. Probing suspect areas, inspecting drain holes, and treating internal corrosion protection as part of the structure's life are standard practice described in the references.
-
-Identification matters before any repair. The technician establishes what the member is — primary or secondary, its material and size from the drawings or the parts catalogue — and what loads it carries, because the permissible damage and the approved repair both depend on that answer. A dent that is tolerable in a secondary brace may ground the aircraft in a longeron. This module teaches the general accepted methods of AC 43.13-1B for aircraft without manufacturer repair data; where a structural repair manual exists, its limits and its repairs govern, and the general methods step aside.
-
-**On the ramp:** walk around a tube-frame aircraft and name, out loud, every welded truss you can find — fuselage, mount, gear, struts. Then pick one cluster and trace where the loads go. If you cannot trace the load path, you are not yet ready to judge damage on that member.
-
-**Key terms:** *Welded steel tube structure* — a primary structure of thin-walled steel tubes joined by welding at clusters, carrying load axially through the members. *Truss fuselage* — a fuselage built as a braced framework of longerons, uprights and diagonals, covered by a non-structural covering. *Chromium-molybdenum steel (4130)* — the alloy steel most used for welded aircraft tube structure, valued for strength and weldability. *Engine mount* — the welded truss that attaches the engine to the airframe and carries thrust, torque and weight loads.
-
 
 <img src="/figures/originals/landing-gear-fig8-20-str1-9-1.jpg" alt="The landing gear area should be cleaned and inspected more frequently than other areas" width="720" loading="lazy" decoding="async">
 
@@ -39,13 +35,20 @@ Identification matters before any repair. The technician establishes what the me
 <img src="/figures/originals/streamline-landing-fig5-52-str1-9-1.jpg" alt="Streamline landing gear repair using round tube" width="720" loading="lazy" decoding="async">
 
 *Figure — Streamline landing gear repair using round tube — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-52 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/servicing-shock-fig13-25-str1-9-1.jpg" alt="Steps in servicing a landing gear shock strut…" width="720" loading="lazy" decoding="async">
 
 *Figure — Steps in servicing a landing gear shock strut… — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 13-25 (U.S. Government work, public domain).*
 
-<img src="/figures/originals/truss-type-fig1-15-str1-9-1.jpg" alt="A truss-type fuselage. A Warren truss uses mostly diagonal bracing" width="720" loading="lazy" decoding="async">
 
-*Figure — A truss-type fuselage. A Warren truss uses mostly diagonal bracing — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-15 (U.S. Government work, public domain).*
+How does a truss carry its loads? Each bay works as a triangle, and a triangle cannot change shape without a member changing length — that geometric fact is the whole secret of the structure's rigidity. Loads applied at a joint resolve into pulls and pushes along the tubes meeting there. A bent tube, a cracked cluster or a corroded member breaks the bargain: the member that should carry load straight down its axis now carries it with bending added, at a fraction of its intended strength. That is why inspection of tube structure concentrates on straightness, on the condition of clusters and welds, and on **corrosion** — including the hidden kind inside the tube, where moisture collects at the low points and thins the wall from within. Probing suspect areas, inspecting drain holes, and treating internal corrosion protection as part of the structure's life are standard practice described in the references.
+
+Identification matters before any repair. The technician establishes what the member is — primary or secondary, its material and size from the drawings or the parts catalogue — and what loads it carries, because the permissible damage and the approved repair both depend on that answer. A dent that is tolerable in a secondary brace may ground the aircraft in a longeron. This module teaches the general accepted methods of AC 43.13-1B for aircraft without manufacturer repair data; where a structural repair manual exists, its limits and its repairs govern, and the general methods step aside.
+
+**On the ramp:** walk around a tube-frame aircraft and name, out loud, every welded truss you can find — fuselage, mount, gear, struts. Then pick one cluster and trace where the loads go. If you cannot trace the load path, you are not yet ready to judge damage on that member.
+
+**Key terms:** *Welded steel tube structure* — a primary structure of thin-walled steel tubes joined by welding at clusters, carrying load axially through the members. *Truss fuselage* — a fuselage built as a braced framework of longerons, uprights and diagonals, covered by a non-structural covering. *Chromium-molybdenum steel (4130)* — the alloy steel most used for welded aircraft tube structure, valued for strength and weldability. *Engine mount* — the welded truss that attaches the engine to the airframe and carries thrust, torque and weight loads.
 
 
 ---
@@ -53,17 +56,6 @@ Identification matters before any repair. The technician establishes what the me
 ## Lesson 9.2 — Welding Steel Tube: Methods, Skill and Inspection
 
 Welding is the joining process that makes a tube structure one piece, and it is also the process that can quietly ruin it. Two methods dominate the history and the present of aircraft tube work. **Gas welding**, with the oxy-acetylene torch, built the classic tube fleets: it heats a broad area, cools slowly, and is forgiving to learn, which is why the older literature is written around it. **TIG welding** — gas tungsten arc welding — is the modern preference for new work and much repair: a concentrated arc, an inert gas shield and a filler rod give a narrow heat-affected zone, precise control on thin walls, and clean beads on 4130. AC 43.13-1B treats welding of steel tube in detail, and the manufacturer's data governs where it exists; the method specified is the method used.
-
-What makes a good aircraft weld? The references judge the same features every time. The bead should be smooth and uniform, of consistent width, with complete **fusion** into the parent metal at both sides and complete **penetration** through the joint as the joint design requires — without burning through the thin wall. The weld should build a slight, smooth reinforcement rather than a sharp notch, and the toe of the bead should blend into the tube without **undercut**, the groove melted into the parent metal beside the bead that acts as a stress raiser and a crack starter. Defects have names because they have consequences: porosity from contamination or poor shielding, cracks from restraint or rapid cooling, cold laps where the bead lies on the surface without fusing, and inclusions trapped in the metal. On a cluster, where several tubes meet, the welder works in sequence to control distortion and reaches every side of every joint — a beautiful bead on the visible side proves nothing about the side against the firewall.
-
-Preparation decides the weld before the arc is struck. Tubes are cut and fish-mouthed to fit the cluster closely, cleaned to bright metal, aligned in a jig or fixture that holds the geometry the drawing requires, and tacked before final welding. Oil, paint, rust and plating in the weld zone contaminate the joint; gaps that the bead must bridge weaken it. For 4130 in the thin walls typical of airframe tube, the references describe welding in the normalized condition without the elaborate preheat and post-weld heat treatment that thick sections demand — but the joint must still cool naturally, never quenched, and the practices of the approved data for the specific job govern throughout.
-
-Two professional points close the lesson. First, welding on an aircraft structure is **specialized work**: it calls for a welder with demonstrated skill in the method and material, and in the Canadian system welding performed as specialized maintenance must meet the applicable requirements of the CARs and Standard 571 — this course teaches the structures knowledge, not a welding qualification. Second, every structural weld is **inspected** before it is covered: visually, for bead profile, fusion, undercut, cracks and distortion, with magnification and, where the data calls for it, non-destructive inspection. A weld that will be hidden by the next tube, a gusset or the covering is inspected while it can still be seen — because afterwards, nobody can.
-
-**On the ramp:** when you inspect a cluster, get light and eyes on the back side of every joint, and run a fingertip over the bead toes. Undercut and cracks hide where the welder's own view was worst — which is exactly where yours must be best.
-
-**Key terms:** *TIG welding* — gas tungsten arc welding; an inert-gas-shielded arc process giving precise, narrow welds well suited to thin-wall 4130 tube. *Gas welding* — joining with an oxy-acetylene flame, the traditional method for steel tube airframes. *Undercut* — a groove melted into the parent metal at the toe of a weld, weakening the joint and raising stress. *Fusion* — the actual melting together of filler and parent metal; its absence leaves a joint that looks welded but is not.
-
 
 <img src="/figures/originals/good-bad-fig5-31-str1-9-2.jpg" alt="Examples of good and bad stick welds" width="720" loading="lazy" decoding="async">
 
@@ -88,9 +80,22 @@ Two professional points close the lesson. First, welding on an aircraft structur
 <img src="/figures/originals/mig-welding-fig5-4-str1-9-2.jpg" alt="Metal inert gas (MIG) welding process" width="720" loading="lazy" decoding="async">
 
 *Figure — Metal inert gas (MIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-4 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/tig-welding-fig5-7-str1-9-2.jpg" alt="Tungsten inert gas (TIG) welding process" width="720" loading="lazy" decoding="async">
 
 *Figure — Tungsten inert gas (TIG) welding process — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 5-7 (U.S. Government work, public domain).*
+
+
+What makes a good aircraft weld? The references judge the same features every time. The bead should be smooth and uniform, of consistent width, with complete **fusion** into the parent metal at both sides and complete **penetration** through the joint as the joint design requires — without burning through the thin wall. The weld should build a slight, smooth reinforcement rather than a sharp notch, and the toe of the bead should blend into the tube without **undercut**, the groove melted into the parent metal beside the bead that acts as a stress raiser and a crack starter. Defects have names because they have consequences: porosity from contamination or poor shielding, cracks from restraint or rapid cooling, cold laps where the bead lies on the surface without fusing, and inclusions trapped in the metal. On a cluster, where several tubes meet, the welder works in sequence to control distortion and reaches every side of every joint — a beautiful bead on the visible side proves nothing about the side against the firewall.
+
+Preparation decides the weld before the arc is struck. Tubes are cut and fish-mouthed to fit the cluster closely, cleaned to bright metal, aligned in a jig or fixture that holds the geometry the drawing requires, and tacked before final welding. Oil, paint, rust and plating in the weld zone contaminate the joint; gaps that the bead must bridge weaken it. For 4130 in the thin walls typical of airframe tube, the references describe welding in the normalized condition without the elaborate preheat and post-weld heat treatment that thick sections demand — but the joint must still cool naturally, never quenched, and the practices of the approved data for the specific job govern throughout.
+
+Two professional points close the lesson. First, welding on an aircraft structure is **specialized work**: it calls for a welder with demonstrated skill in the method and material, and in the Canadian system welding performed as specialized maintenance must meet the applicable requirements of the CARs and Standard 571 — this course teaches the structures knowledge, not a welding qualification. Second, every structural weld is **inspected** before it is covered: visually, for bead profile, fusion, undercut, cracks and distortion, with magnification and, where the data calls for it, non-destructive inspection. A weld that will be hidden by the next tube, a gusset or the covering is inspected while it can still be seen — because afterwards, nobody can.
+
+**On the ramp:** when you inspect a cluster, get light and eyes on the back side of every joint, and run a fingertip over the bead toes. Undercut and cracks hide where the welder's own view was worst — which is exactly where yours must be best.
+
+**Key terms:** *TIG welding* — gas tungsten arc welding; an inert-gas-shielded arc process giving precise, narrow welds well suited to thin-wall 4130 tube. *Gas welding* — joining with an oxy-acetylene flame, the traditional method for steel tube airframes. *Undercut* — a groove melted into the parent metal at the toe of a weld, weakening the joint and raising stress. *Fusion* — the actual melting together of filler and parent metal; its absence leaves a joint that looks welded but is not.
 
 
 ---
@@ -116,6 +121,11 @@ Every repair in this lesson ends the same way: the joint is inspected, the membe
 ## Lesson 9.4 — Alignment and Stress Relief After Repair
 
 A repaired truss can be strong and still be wrong. The last lesson of this module covers the two finishing disciplines that decide whether the repair returns the aircraft or merely returns a part: **alignment** and **stress relief** — and the inspection and documentation that close the work.
+
+<img src="/figures/originals/stresses-aircraft-fig4-1-str1-9-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
+
+*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*
+
 
 **Alignment** is geometry, and geometry is flight. A fuselage truss that leaves the jig twisted, a mount that sits a few millimetres off, a gear leg spliced slightly long — each shifts the datums the aircraft was rigged to: thrust line, incidence, gear geometry, control runs. The references therefore treat alignment as part of the repair, not as an afterthought. Members are held in fixtures or jigs that reproduce the original geometry while they are welded; where no jig exists, the technician establishes reference points and measurements from the undamaged structure — symmetric stations, diagonal measurements between defined points, plumb and level references — before cutting anything out, because after the cut the evidence of where things were is gone. After welding, the same measurements are taken again and compared. Diagonal checks across a bay expose twist that a straightedge along one longeron will never show. If the structure will not come back to its recorded geometry, the repair is not finished, however good the beads look.
 
@@ -150,6 +160,4 @@ Finishing follows. Weld areas are cleaned, inspected once more after stress reli
 | Stress relief | Controlled reheating of a weld area to relax residual stress, with slow cooling |
 | Alignment | Restoration and verification of a structure's original geometry by measurement |
 
-<img src="/figures/originals/stresses-aircraft-fig4-1-str1-9-4.jpg" alt="Stresses in aircraft structures" width="720" loading="lazy" decoding="async">
 
-*Figure — Stresses in aircraft structures — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-1 (U.S. Government work, public domain).*

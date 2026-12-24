@@ -8,6 +8,10 @@
 
 A **rigid fluid line** is metal tubing, cut, bent, flared and joined to carry fuel, oil, hydraulic fluid, air or vacuum between the aircraft's components. It looks like the simplest structure in this course and fails in instructive ways: it work-hardens, it cracks at flares, it chafes through at clamps, and it bursts or leaks when it was made from the wrong material or bent past its limits. The technician who makes and installs lines is doing structural work on a pressure vessel that happens to be long and thin.
 
+<img src="/figures/originals/fluid-line-fig9-17-str1-12-1.jpg" alt="Fluid line identification using: tape and decals (A) and metal tags (B)" width="720" loading="lazy" decoding="async">
+
+*Figure — Fluid line identification using: tape and decals (A) and metal tags (B) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-17 (U.S. Government work, public domain).*
+
 
 <img src="/figures/originals/flange-fig9-10-str1-12-1.jpg" alt="Flared tube ends in cutaway: single flare and double flare" width="720" loading="lazy" decoding="async">
 
@@ -20,35 +24,33 @@ A **rigid fluid line** is metal tubing, cut, bent, flared and joined to carry fu
 
 **Materials** are chosen by pressure, fluid and temperature, and the drawing or manual specifies them. **Aluminium alloy tubing** serves low and medium pressure lines — fuel, oil, vent and instrument lines — in the alloys and tempers the references list, light and easy to form but limited in pressure and fatigue life. **Stainless steel tubing** serves high-pressure hydraulic and pneumatic service, strong and corrosion-resistant at the cost of weight and harder forming. **Copper** survives mainly in older primer and instrument applications, and its known weakness is part of the lesson: copper work-hardens with vibration and age, becomes brittle, and cracks — which is why the references direct annealing or replacement on a schedule of suspicion and why copper has largely yielded to aluminium. Identification is by specification and marking, never by eye alone, and substitution of material, diameter or wall thickness is approved-data business only: a line is a designed part.
 
+<img src="/figures/originals/coefficient-of-fig5-32-str1-12-1.jpg" alt="Coefficient of expansion for various materials" width="720" loading="lazy" decoding="async">
+
+*Figure — Coefficient of expansion for various materials — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-32 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/sine-wave-fig1-29-str1-12-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
+
+*Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
+
+
 **Bending** is done to the line's limits. Every tube has a **minimum bend radius** — set by its diameter, wall and material in the tables of the references and manuals — below which the tube flattens, wrinkles on the inside of the bend and thins on the outside, building tomorrow's crack into today's installation. Bends are made with proper benders that support the tube wall, or by the hand methods the references describe for small tube, keeping the bend smooth, the cross-section round and the flattened portion within the allowable percentage the data sets. A kinked tube is scrap: no straightening restores its section or its fatigue life. Routing is planned before bending — the line must arrive at its fittings without springing, because a line forced into place carries assembly stress forever, and its fittings and flares pay for it in leaks and cracks.
+
+<img src="/figures/originals/tube-bending-fig9-5-str1-12-1.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
+
+*Figure — tube bending — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-5 (U.S. Government work, public domain).*
+
+
+<img src="/figures/originals/neutral-axis-fig4-126-str1-12-1.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
+
+*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
+
 
 **Flaring** joins the tube to its fitting. The two classic forms are the **single flare** and the **double flare**, the double flare folding the wall back on itself for the strength and sealing that softer, thinner tube needs, as the data specifies by material and size. A correct flare is concentric, smooth, of the correct diameter and angle for its fitting standard, free of cracks, seams and tool marks; the classic defects — cracked flare from work-hardened tube, eccentric flare from a tube cut off-square, undersize or oversize flare from poor forming — each leak or fail in their own way, and each is rejected on sight at inspection. Tube is cut square, deburred inside and out without thinning the wall, cleaned, formed, and inspected before assembly. The flare is a machined surface made by hand tools, and it is judged like one.
 
 **On the ramp:** inspect every flare you make against light before it goes near a fitting — cracks at the flare's edge announce themselves there and nowhere else so cheaply. And if a finished line has to be pulled into place, stop: remake the line, not the force.
 
 **Key terms:** *Rigid fluid line* — a metal tube line carrying fluid or air between aircraft components. *Minimum bend radius* — the smallest radius a tube may be bent to without flattening, wrinkling or thinning beyond limits. *Double flare* — a flare folded back on itself, giving a double wall thickness at the sealing face. *Work hardening* — the hardening and embrittlement of metal, notably copper tube, by repeated flexing and vibration.
-
-
-<img src="/figures/originals/fluid-line-fig9-17-str1-12-1.jpg" alt="Fluid line identification using: tape and decals (A) and metal tags (B)" width="720" loading="lazy" decoding="async">
-
-*Figure — Fluid line identification using: tape and decals (A) and metal tags (B) — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-17 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/coefficient-of-fig5-32-str1-12-1.jpg" alt="Coefficient of expansion for various materials" width="720" loading="lazy" decoding="async">
-
-*Figure — Coefficient of expansion for various materials — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-32 (U.S. Government work, public domain).*
-
-
-<img src="/figures/originals/tube-bending-fig9-5-str1-12-1.jpg" alt="tube bending" width="720" loading="lazy" decoding="async">
-
-*Figure — tube bending — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 9-5 (U.S. Government work, public domain).*
-<img src="/figures/originals/sine-wave-fig1-29-str1-12-1.jpg" alt="A sine wave wing spar can be made from aluminum or composite materials" width="720" loading="lazy" decoding="async">
-
-*Figure — A sine wave wing spar can be made from aluminum or composite materials — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-29 (U.S. Government work, public domain).*
-
-<img src="/figures/originals/neutral-axis-fig4-126-str1-12-1.jpg" alt="Neutral axis and stresses resulting from bending" width="720" loading="lazy" decoding="async">
-
-*Figure — Neutral axis and stresses resulting from bending — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 4-126 (U.S. Government work, public domain).*
 
 
 ---
@@ -87,17 +89,19 @@ More fluid lines fail from their installation than from their manufacture. This 
 
 **Bonding** closes the lesson. Metal lines and components are electrically bonded where the data requires, so that static charges and fault currents have a deliberate path and no spark is invited at a fitting in a fuel vapour's neighbourhood; bonding jumpers and connections are kept clean, tight and corrosion-free, and a line replacement that disturbs bonding restores it and verifies it. After installation, the whole run is inspected as one system — support, separation, chafe protection, bonding, fitting torque and safetying — and pressure- or leak-tested as the system requires, before panels close over it. The signature at the end covers the routing as much as the line.
 
-**On the ramp:** run your hand along every line you install, the full length, feeling for contact, tension and sharp edges your eyes skip. Then move the controls through full travel and look again. Installation defects are found by hands and travel checks, or they are found later by the line failing.
-
-**Key terms:** *Cushioned clamp* — a line support clamp with an insulating cushion that prevents metal-to-metal contact and chafe. *Separation* — the required clearances between fluid lines and controls, wiring, heat and other systems. *Chafing* — wear by rubbing contact between a line and structure, another line or a clamp; a leading cause of line failure. *Bonding* — deliberate electrical connection of components to give static and fault currents a safe path.
-
-
 <img src="/figures/originals/bolt-nut-fig9-146-str1-12-3.jpg" alt="Bolt and nut bonding or grounding to flat surface" width="720" loading="lazy" decoding="async">
 
 *Figure — Bolt and nut bonding or grounding to flat surface — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-146 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/bonding-jumpers-fig9-145-str1-12-3.jpg" alt="Bonding jumpers" width="720" loading="lazy" decoding="async">
 
 *Figure — Bonding jumpers — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-145 (U.S. Government work, public domain).*
+
+
+**On the ramp:** run your hand along every line you install, the full length, feeling for contact, tension and sharp edges your eyes skip. Then move the controls through full travel and look again. Installation defects are found by hands and travel checks, or they are found later by the line failing.
+
+**Key terms:** *Cushioned clamp* — a line support clamp with an insulating cushion that prevents metal-to-metal contact and chafe. *Separation* — the required clearances between fluid lines and controls, wiring, heat and other systems. *Chafing* — wear by rubbing contact between a line and structure, another line or a clamp; a leading cause of line failure. *Bonding* — deliberate electrical connection of components to give static and fault currents a safe path.
 
 
 ---
