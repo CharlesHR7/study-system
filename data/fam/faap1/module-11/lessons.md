@@ -7,13 +7,14 @@
 The auxiliary power unit is a small turbine engine that makes the aircraft self-sufficient on the ground: it supplies electrical power and bleed air for starting and air conditioning when no ground equipment is connected.
 The first idea to fix is **Auxiliary power unit (APU)**: a self-contained turbine power unit installed in the aircraft that provides electrical power and pneumatic air on the ground and, on some types, in flight. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Bleed air**: compressed air taken from a compressor for starting, air conditioning and other pneumatic services. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **APU generator**: the generator driven by the APU that supplies aircraft electrical power when the main engine generators are offline. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** the APU is a complete turbine engine in miniature: every discipline of the main engines — fuel, ignition, lubrication, limits — applies in its bay, at its scale.
-**Key terms:** *Auxiliary power unit (APU)* — a self-contained turbine power unit installed in the aircraft that provides electrical power and pneumatic air on the ground and, on some types, in flight. *Bleed air* — compressed air taken from a compressor for starting, air conditioning and other pneumatic services. *APU generator* — the generator driven by the APU that supplies aircraft electrical power when the main engine generators are offline. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 <img src="/figures/originals/air-bleed-fig2-13-faap1-11-1.jpg" alt="Air bleed principle" width="720" loading="lazy" decoding="async">
 
 *Figure — Air bleed principle — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-13 (U.S. Government work, public domain).*
+
+Finally, **APU generator**: the generator driven by the APU that supplies aircraft electrical power when the main engine generators are offline. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** the APU is a complete turbine engine in miniature: every discipline of the main engines — fuel, ignition, lubrication, limits — applies in its bay, at its scale.
+**Key terms:** *Auxiliary power unit (APU)* — a self-contained turbine power unit installed in the aircraft that provides electrical power and pneumatic air on the ground and, on some types, in flight. *Bleed air* — compressed air taken from a compressor for starting, air conditioning and other pneumatic services. *APU generator* — the generator driven by the APU that supplies aircraft electrical power when the main engine generators are offline. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---
@@ -31,11 +32,6 @@ Finally, **APU exhaust gas temperature**: the temperature indication used to jud
 ## Lesson 11.3 — APU Fuel, Oil and Ignition
 The APU draws from the aircraft's systems but keeps its own: its fuel comes from the aircraft tanks through its own pump and control, its oil is its own sump and cooler, and its ignition fires only for the start it is making.
 The first idea to fix is **APU fuel pump**: the pump that delivers aircraft fuel at the pressure the APU fuel control requires for starting and running. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **APU oil system**: the self-contained lubrication system of the APU, with its own reservoir, pump, filter and cooling arrangement. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **APU igniter**: the ignition device that lights the APU combustor during its automatic starting sequence. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** service the APU like an engine, not an accessory: its oil level, its filter and its fuel nozzle decide whether the aircraft is self-sufficient or waiting for a ground cart.
-**Key terms:** *APU fuel pump* — the pump that delivers aircraft fuel at the pressure the APU fuel control requires for starting and running. *APU oil system* — the self-contained lubrication system of the APU, with its own reservoir, pump, filter and cooling arrangement. *APU igniter* — the ignition device that lights the APU combustor during its automatic starting sequence. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
-
 
 <img src="/figures/originals/fuel-pump-fig2-40-faap1-11-3.jpg" alt="Fuel pump" width="720" loading="lazy" decoding="async">
 
@@ -55,9 +51,16 @@ Finally, **APU igniter**: the ignition device that lights the APU combustor duri
 <img src="/figures/originals/vane-pump-fig14-54-faap1-11-3.jpg" alt="The pressure relief valve in a vane-type fuel pump" width="720" loading="lazy" decoding="async">
 
 *Figure — The pressure relief valve in a vane-type fuel pump — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-54 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/pulsating-electric-fig14-52-faap1-11-3.jpg" alt="A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft" width="720" loading="lazy" decoding="async">
 
 *Figure — A pulsating electric auxiliary fuel pump is used on many light reciprocating engine aircraft — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-52 (U.S. Government work, public domain).*
+
+Next, **APU oil system**: the self-contained lubrication system of the APU, with its own reservoir, pump, filter and cooling arrangement. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **APU igniter**: the ignition device that lights the APU combustor during its automatic starting sequence. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** service the APU like an engine, not an accessory: its oil level, its filter and its fuel nozzle decide whether the aircraft is self-sufficient or waiting for a ground cart.
+**Key terms:** *APU fuel pump* — the pump that delivers aircraft fuel at the pressure the APU fuel control requires for starting and running. *APU oil system* — the self-contained lubrication system of the APU, with its own reservoir, pump, filter and cooling arrangement. *APU igniter* — the ignition device that lights the APU combustor during its automatic starting sequence. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---

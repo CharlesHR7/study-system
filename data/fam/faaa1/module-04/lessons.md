@@ -17,13 +17,14 @@ Finally, **Inspection Authorization (IA)**: the authorization that qualifies a m
 The eye is the first instrument: most structural findings are visual, made systematic by access, light and cleaning, and deepened by instruments only where the finding or the program calls for them.
 The first idea to fix is **Visual inspection**: examination by eye, aided as needed by light, mirrors and magnification, the foundation of all structural inspection. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Dye penetrant inspection**: a nondestructive method in which a penetrating dye enters surface-breaking defects and a developer draws it out to make the defect visible. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Eddy current inspection**: a nondestructive method using induced electrical currents to detect cracks and corrosion in conductive material, including defects below the surface. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** clean before you inspect: dirt hides cracks better than paint does, and an inspection of a dirty aircraft inspects the dirt.
-**Key terms:** *Visual inspection* — examination by eye, aided as needed by light, mirrors and magnification, the foundation of all structural inspection. *Dye penetrant inspection* — a nondestructive method in which a penetrating dye enters surface-breaking defects and a developer draws it out to make the defect visible. *Eddy current inspection* — a nondestructive method using induced electrical currents to detect cracks and corrosion in conductive material, including defects below the surface. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 <img src="/figures/originals/dye-penetrant-fig10-9-faaa1-4-2.jpg" alt="Dye penetrant inspection" width="720" loading="lazy" decoding="async">
 
 *Figure — Dye penetrant inspection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 10-9 (U.S. Government work, public domain).*
+
+Finally, **Eddy current inspection**: a nondestructive method using induced electrical currents to detect cracks and corrosion in conductive material, including defects below the surface. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** clean before you inspect: dirt hides cracks better than paint does, and an inspection of a dirty aircraft inspects the dirt.
+**Key terms:** *Visual inspection* — examination by eye, aided as needed by light, mirrors and magnification, the foundation of all structural inspection. *Dye penetrant inspection* — a nondestructive method in which a penetrating dye enters surface-breaking defects and a developer draws it out to make the defect visible. *Eddy current inspection* — a nondestructive method using induced electrical currents to detect cracks and corrosion in conductive material, including defects below the surface. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---
@@ -32,10 +33,6 @@ Finally, **Eddy current inspection**: a nondestructive method using induced elec
 Corrosion is the airframe's slow failure: inspection looks where water sits, where dissimilar metals meet, and where protective finishes break, because corrosion found early is a cleaning task and found late is a repair.
 The first idea to fix is **Corrosion**: the electrochemical deterioration of a metal by reaction with its environment. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Exfoliation**: an advanced form of intergranular corrosion that lifts the surface layers of the metal like the leaves of a book. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Fretting corrosion**: surface damage where two parts rub under load, producing fine dark debris — smoking rivets are its classic signature on structure. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** open the low places and the lap joints: corrosion keeps the aircraft's water map, and the inspector reads the same map.
-**Key terms:** *Corrosion* — the electrochemical deterioration of a metal by reaction with its environment. *Exfoliation* — an advanced form of intergranular corrosion that lifts the surface layers of the metal like the leaves of a book. *Fretting corrosion* — surface damage where two parts rub under load, producing fine dark debris — smoking rivets are its classic signature on structure. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
-
 
 <img src="/figures/originals/exfoliation-corrosion-fig6-10-faaa1-4-3.jpg" alt="Exfoliation corrosion" width="720" loading="lazy" decoding="async">
 
@@ -45,9 +42,15 @@ Finally, **Fretting corrosion**: surface damage where two parts rub under load, 
 <img src="/figures/originals/exfoliation-corrosion-fig8-15-faaa1-4-3.jpg" alt="Exfoliation corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Exfoliation corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-15 (U.S. Government work, public domain).*
+
+Finally, **Fretting corrosion**: surface damage where two parts rub under load, producing fine dark debris — smoking rivets are its classic signature on structure. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+
 <img src="/figures/originals/fretting-corrosion-fig8-17-faaa1-4-3.jpg" alt="Fretting corrosion" width="720" loading="lazy" decoding="async">
 
 *Figure — Fretting corrosion — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 8-17 (U.S. Government work, public domain).*
+
+**On the ramp:** open the low places and the lap joints: corrosion keeps the aircraft's water map, and the inspector reads the same map.
+**Key terms:** *Corrosion* — the electrochemical deterioration of a metal by reaction with its environment. *Exfoliation* — an advanced form of intergranular corrosion that lifts the surface layers of the metal like the leaves of a book. *Fretting corrosion* — surface damage where two parts rub under load, producing fine dark debris — smoking rivets are its classic signature on structure. *Airframe in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---

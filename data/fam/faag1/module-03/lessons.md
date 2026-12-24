@@ -6,11 +6,6 @@
 ## Lesson 3.1 — Drawing Types and Views
 Detail, assembly and installation drawings, orthographic views and pictorial drawings each answer a different question; reading the right view for the question is the first drafting skill.
 The first idea to fix is **Detail drawing**: a drawing of a single part, giving all information needed to fabricate it. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **Assembly drawing**: a drawing showing how parts fit together, with the detail left to the detail drawings it references. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Orthographic projection**: the representation of an object by views projected at right angles — top, front and side — without perspective distortion. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** before measuring anything on a drawing, name its type: the type tells you what the drawing is allowed to promise.
-**Key terms:** *Detail drawing* — a drawing of a single part, giving all information needed to fabricate it. *Assembly drawing* — a drawing showing how parts fit together, with the detail left to the detail drawings it references. *Orthographic projection* — the representation of an object by views projected at right angles — top, front and side — without perspective distortion. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
-
 
 <img src="/figures/originals/pictorial-drawing-fig4-15-faag1-3-1.jpg" alt="Pictorial drawing" width="720" loading="lazy" decoding="async">
 
@@ -27,12 +22,19 @@ Finally, **Orthographic projection**: the representation of an object by views p
 *Figure — Installation drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-5 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/orthographic-projection-fig4-11-faag1-3-1.jpg" alt="Orthographic projection" width="720" loading="lazy" decoding="async">
-
-*Figure — Orthographic projection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-11 (U.S. Government work, public domain).*
 <img src="/figures/originals/detail-drawing-fig4-3-faag1-3-1.jpg" alt="Detail drawing" width="720" loading="lazy" decoding="async">
 
 *Figure — Detail drawing — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-3 (U.S. Government work, public domain).*
+
+Next, **Assembly drawing**: a drawing showing how parts fit together, with the detail left to the detail drawings it references. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+Finally, **Orthographic projection**: the representation of an object by views projected at right angles — top, front and side — without perspective distortion. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+
+<img src="/figures/originals/orthographic-projection-fig4-11-faag1-3-1.jpg" alt="Orthographic projection" width="720" loading="lazy" decoding="async">
+
+*Figure — Orthographic projection — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-11 (U.S. Government work, public domain).*
+
+**On the ramp:** before measuring anything on a drawing, name its type: the type tells you what the drawing is allowed to promise.
+**Key terms:** *Detail drawing* — a drawing of a single part, giving all information needed to fabricate it. *Assembly drawing* — a drawing showing how parts fit together, with the detail left to the detail drawings it references. *Orthographic projection* — the representation of an object by views projected at right angles — top, front and side — without perspective distortion. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---
@@ -50,23 +52,25 @@ Finally, **Revision**: a controlled change to a drawing, recorded in its revisio
 ## Lesson 3.3 — Diagrams: Schematic, Wiring and Charts
 Schematic and wiring diagrams show systems by function and connection rather than by shape, and charts and graphs present data — performance, tolerances and limits — in readable form.
 The first idea to fix is **Schematic diagram**: a diagram showing a system by symbols and function, arranged to explain operation rather than physical location. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
-Next, **Wiring diagram**: a diagram showing the electrical connections and routing of a circuit or system. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Chart and graph reading**: extracting values from plotted or tabulated data — the skill behind performance charts and tolerance tables. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** trace a schematic with a finger, out loud, from source to load: systems surrender their logic to whoever walks them slowly.
-**Key terms:** *Schematic diagram* — a diagram showing a system by symbols and function, arranged to explain operation rather than physical location. *Wiring diagram* — a diagram showing the electrical connections and routing of a circuit or system. *Chart and graph reading* — extracting values from plotted or tabulated data — the skill behind performance charts and tolerance tables. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
-
 
 <img src="/figures/originals/schematic-diagram-fig9-109-faag1-3-3.jpg" alt="Schematic diagram" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic diagram — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-109 (U.S. Government work, public domain).*
 
 
-<img src="/figures/originals/wiring-diagram-fig4-21-faag1-3-3.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
-
-*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
 <img src="/figures/originals/schematic-diagram-fig4-19-faag1-3-3.jpg" alt="Schematic diagram of an air conditioning system for a B737 NG" width="720" loading="lazy" decoding="async">
 
 *Figure — Schematic diagram of an air conditioning system for a B737 NG — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-19 (U.S. Government work, public domain).*
+
+Next, **Wiring diagram**: a diagram showing the electrical connections and routing of a circuit or system. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
+
+<img src="/figures/originals/wiring-diagram-fig4-21-faag1-3-3.jpg" alt="Wiring diagram" width="720" loading="lazy" decoding="async">
+
+*Figure — Wiring diagram — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 4-21 (U.S. Government work, public domain).*
+
+Finally, **Chart and graph reading**: extracting values from plotted or tabulated data — the skill behind performance charts and tolerance tables. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** trace a schematic with a finger, out loud, from source to load: systems surrender their logic to whoever walks them slowly.
+**Key terms:** *Schematic diagram* — a diagram showing a system by symbols and function, arranged to explain operation rather than physical location. *Wiring diagram* — a diagram showing the electrical connections and routing of a circuit or system. *Chart and graph reading* — extracting values from plotted or tabulated data — the skill behind performance charts and tolerance tables. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---

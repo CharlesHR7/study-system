@@ -27,10 +27,6 @@ Finally, **Right triangle relations**: the relations among the sides and angles 
 Matter, energy and the behavior of fluids carry the physics of flight and systems: pressure, Pascal's principle, Bernoulli's principle and the gas laws explain hydraulics, pneumatics and lift alike.
 The first idea to fix is **Pascal's principle**: pressure applied to a confined fluid is transmitted equally in all directions — the working principle of hydraulic systems. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Bernoulli's principle**: in a moving fluid, an increase in speed is accompanied by a decrease in pressure — central to lift and to venturi devices. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Gas laws**: the relations among pressure, volume and temperature of a gas that govern charging, tires, accumulators and cabin systems. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** every hydraulic jack and every wing on the ramp is this lesson at work; name the principle before you name the part.
-**Key terms:** *Pascal's principle* — pressure applied to a confined fluid is transmitted equally in all directions — the working principle of hydraulic systems. *Bernoulli's principle* — in a moving fluid, an increase in speed is accompanied by a decrease in pressure — central to lift and to venturi devices. *Gas laws* — the relations among pressure, volume and temperature of a gas that govern charging, tires, accumulators and cabin systems. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
-
 
 <img src="/figures/originals/bernoullis-principle-fig2-2-faag1-2-3.jpg" alt="Bernoulli's Principle" width="720" loading="lazy" decoding="async">
 
@@ -45,9 +41,15 @@ Finally, **Gas laws**: the relations among pressure, volume and temperature of a
 <img src="/figures/originals/bernoulli-converging-fig5-54-faag1-2-3.jpg" alt="Bernoulli's principle and a converging duct" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's principle and a converging duct — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-54 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/bernoulli-venturi-fig5-46-faag1-2-3.jpg" alt="Bernoulli's principle and a venturi" width="720" loading="lazy" decoding="async">
 
 *Figure — Bernoulli's principle and a venturi — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-46 (U.S. Government work, public domain).*
+
+Finally, **Gas laws**: the relations among pressure, volume and temperature of a gas that govern charging, tires, accumulators and cabin systems. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** every hydraulic jack and every wing on the ramp is this lesson at work; name the principle before you name the part.
+**Key terms:** *Pascal's principle* — pressure applied to a confined fluid is transmitted equally in all directions — the working principle of hydraulic systems. *Bernoulli's principle* — in a moving fluid, an increase in speed is accompanied by a decrease in pressure — central to lift and to venturi devices. *Gas laws* — the relations among pressure, volume and temperature of a gas that govern charging, tires, accumulators and cabin systems. *General in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---

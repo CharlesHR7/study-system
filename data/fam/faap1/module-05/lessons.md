@@ -18,16 +18,18 @@ At altitude the air thins and the engine starves: compressors driven by the cran
 The first idea to fix is **Supercharger**: an engine-driven compressor that raises the pressure of the air or mixture delivered to the cylinders. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Turbocharger**: an exhaust-driven compressor that uses exhaust gas energy through a turbine to compress the induction air. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
 Finally, **Manifold pressure**: the absolute pressure of the air or mixture in the induction manifold, the primary indication of reciprocating-engine power. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** boost is borrowed air: every inch of manifold pressure is paid for in heat and stress — the gauges, not the throttle quadrant, say how much the engine can afford.
-**Key terms:** *Supercharger* — an engine-driven compressor that raises the pressure of the air or mixture delivered to the cylinders. *Turbocharger* — an exhaust-driven compressor that uses exhaust gas energy through a turbine to compress the induction air. *Manifold pressure* — the absolute pressure of the air or mixture in the induction manifold, the primary indication of reciprocating-engine power. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
-
 
 <img src="/figures/originals/manifold-pressure-fig10-37-faap1-5-2.jpg" alt="Manifold pressure gauge" width="720" loading="lazy" decoding="async">
 
 *Figure — Manifold pressure gauge — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-37 (U.S. Government work, public domain).*
+
+
 <img src="/figures/originals/manifold-pressure-fig5-35-faap1-5-2.jpg" alt="Manifold pressure gauge indicating absolute pressure" width="720" loading="lazy" decoding="async">
 
 *Figure — Manifold pressure gauge indicating absolute pressure — the original figure from FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-35 (U.S. Government work, public domain).*
+
+**On the ramp:** boost is borrowed air: every inch of manifold pressure is paid for in heat and stress — the gauges, not the throttle quadrant, say how much the engine can afford.
+**Key terms:** *Supercharger* — an engine-driven compressor that raises the pressure of the air or mixture delivered to the cylinders. *Turbocharger* — an exhaust-driven compressor that uses exhaust gas energy through a turbine to compress the induction air. *Manifold pressure* — the absolute pressure of the air or mixture in the induction manifold, the primary indication of reciprocating-engine power. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---
@@ -36,13 +38,14 @@ Finally, **Manifold pressure**: the absolute pressure of the air or mixture in t
 Ice can form in the induction system in clear air on a warm day: the pressure drop in the venturi and the evaporation of fuel chill the air below freezing, and moisture deposits where the engine can least afford it.
 The first idea to fix is **Carburetor ice**: ice formed inside the carburetor from the cooling of the air by pressure drop and fuel evaporation, restricting airflow and fuel flow. Hold it precisely, because the examination — and the hangar — will use the term in exactly this sense, and loose language about it produces loose work.
 Next, **Carburetor heat**: heated air directed into the induction system to melt and prevent carburetor ice, accepted at the cost of some power. The two ideas work together in practice: the technician who understands both can reason about a case the manual pictures only approximately, which is most real cases.
-Finally, **Impact ice**: ice formed on intake screens, filters and scoops where supercooled water strikes the surface directly. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
-**On the ramp:** the first sign of carburetor ice is a quiet loss — rpm or manifold pressure slipping with no other cause: apply heat fully and early, partial heat can make it worse.
-**Key terms:** *Carburetor ice* — ice formed inside the carburetor from the cooling of the air by pressure drop and fuel evaporation, restricting airflow and fuel flow. *Carburetor heat* — heated air directed into the induction system to melt and prevent carburetor ice, accepted at the cost of some power. *Impact ice* — ice formed on intake screens, filters and scoops where supercooled water strikes the surface directly. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 <img src="/figures/originals/carburetor-heat-fig3-5-faap1-5-3.jpg" alt="Location of a carburetor heat air valve" width="720" loading="lazy" decoding="async">
 
 *Figure — Location of a carburetor heat air valve — the original figure from FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 3-5 (U.S. Government work, public domain).*
+
+Finally, **Impact ice**: ice formed on intake screens, filters and scoops where supercooled water strikes the surface directly. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+**On the ramp:** the first sign of carburetor ice is a quiet loss — rpm or manifold pressure slipping with no other cause: apply heat fully and early, partial heat can make it worse.
+**Key terms:** *Carburetor ice* — ice formed inside the carburetor from the cooling of the air by pressure drop and fuel evaporation, restricting airflow and fuel flow. *Carburetor heat* — heated air directed into the induction system to melt and prevent carburetor ice, accepted at the cost of some power. *Impact ice* — ice formed on intake screens, filters and scoops where supercooled water strikes the surface directly. *Powerplant in practice* — the application of this module's subject on the aircraft, under approved data, by a certificated mechanic.
 
 
 ---
