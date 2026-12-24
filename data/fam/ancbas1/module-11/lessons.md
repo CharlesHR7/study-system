@@ -5,14 +5,15 @@
 
 ## Lesson 11.1 — Geradores CC: princípio e componentes
 O primeiro conceito a fixar é **Gerador CC**: a máquina que converte energia mecânica em energia elétrica contínua por indução eletromagnética. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
-Em seguida, **Induzido**: a parte girante do gerador onde a tensão é induzida nas bobinas. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
-Por fim, **Comutador**: o conjunto de segmentos que, com as escovas, retifica a corrente alternada induzida no induzido, entregando corrente contínua. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** O gerador transforma rotação em energia: cada escova e cada bobina tem um papel nessa conversão.
-**Key terms:** *Gerador CC* — a máquina que converte energia mecânica em energia elétrica contínua por indução eletromagnética. *Induzido* — a parte girante do gerador onde a tensão é induzida nas bobinas. *Comutador* — o conjunto de segmentos que, com as escovas, retifica a corrente alternada induzida no induzido, entregando corrente contínua. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 <img src="/figures/originals/typical-24-fig12-277-ancbas1-11-1.jpg" alt="Vista explodida e corte legendados de um gerador de avião de 24 V" width="720" loading="lazy" decoding="async">
 
 *Figure — Vista explodida e corte legendados de um gerador de avião de 24 V — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-277 (obra do Governo dos EUA, domínio público).*
+
+Em seguida, **Induzido**: a parte girante do gerador onde a tensão é induzida nas bobinas. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
+Por fim, **Comutador**: o conjunto de segmentos que, com as escovas, retifica a corrente alternada induzida no induzido, entregando corrente contínua. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
+**On the ramp:** O gerador transforma rotação em energia: cada escova e cada bobina tem um papel nessa conversão.
+**Key terms:** *Gerador CC* — a máquina que converte energia mecânica em energia elétrica contínua por indução eletromagnética. *Induzido* — a parte girante do gerador onde a tensão é induzida nas bobinas. *Comutador* — o conjunto de segmentos que, com as escovas, retifica a corrente alternada induzida no induzido, entregando corrente contínua. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---

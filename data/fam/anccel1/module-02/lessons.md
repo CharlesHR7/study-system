@@ -24,10 +24,8 @@ Por fim, **Longarina de fuselagem (longeron)**: o membro longitudinal principal 
 ## Lesson 2.3 — Esforços e cargas: tração, compressão, flexão, torção e cisalhamento
 O primeiro conceito a fixar é **Tração e compressão**: os esforços axiais opostos: a tração afasta as extremidades do membro; a compressão aproxima-as e pode provocar flambagem. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
 Em seguida, **Flexão**: o esforço combinado que traciona um lado do membro e comprime o outro quando ele se curva sob carga. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
-Por fim, **Torção e cisalhamento**: a torção roda o membro em torno do seu eixo; o cisalhamento faz deslizar planos adjacentes um sobre o outro, como nas juntas rebitadas. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** Pegue numa régua metálica e dobre-a, torça-a, puxe-a: os cinco esforços básicos acabam de passar pelas suas mãos.
-**Key terms:** *Tração e compressão* — os esforços axiais opostos: a tração afasta as extremidades do membro; a compressão aproxima-as e pode provocar flambagem. *Flexão* — o esforço combinado que traciona um lado do membro e comprime o outro quando ele se curva sob carga. *Torção e cisalhamento* — a torção roda o membro em torno do seu eixo; o cisalhamento faz deslizar planos adjacentes um sobre o outro, como nas juntas rebitadas. *Estruturas na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
+A flexão mora aqui: a secção de asa em caixa é a estrutura fechada que recebe a flexão e a torção da asa e as distribui pelas longarinas e pelo revestimento.
 
 <img src="/figures/originals/box-beam-fig1-24-anccel1-2-3.jpg" alt="Secção de asa em caixa" width="720" loading="lazy" decoding="async">
 
@@ -37,9 +35,17 @@ Por fim, **Torção e cisalhamento**: a torção roda o membro em torno do seu e
 <img src="/figures/originals/five-stresses-fig1-14-anccel1-2-3.jpg" alt="Tensão, compressão, torção, corte e flexão aplicados a membros e painéis — a gramática dos caminhos de carga" width="720" loading="lazy" decoding="async">
 
 *Figure — Tensão, compressão, torção, corte e flexão aplicados a membros e painéis — a gramática dos caminhos de carga — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-14 (obra do Governo dos EUA, domínio público).*
+
+Por fim, **Torção e cisalhamento**: a torção roda o membro em torno do seu eixo; o cisalhamento faz deslizar planos adjacentes um sobre o outro, como nas juntas rebitadas. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
+
+A torção, isolada para se ver: o veio, fixo à parede numa ponta, roda pela manivela na ponta livre — e o ângulo de torção cresce ao longo do comprimento.
+
 <img src="/figures/originals/torsion-rotating-fig5-20-anccel1-2-3.jpg" alt="Veio fixo a uma parede, rodado por uma manivela" width="720" loading="lazy" decoding="async">
 
 *Figure — Veio fixo a uma parede, rodado por uma manivela — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-20 (obra do Governo dos EUA, domínio público).*
+
+**On the ramp:** Pegue numa régua metálica e dobre-a, torça-a, puxe-a: os cinco esforços básicos acabam de passar pelas suas mãos.
+**Key terms:** *Tração e compressão* — os esforços axiais opostos: a tração afasta as extremidades do membro; a compressão aproxima-as e pode provocar flambagem. *Flexão* — o esforço combinado que traciona um lado do membro e comprime o outro quando ele se curva sob carga. *Torção e cisalhamento* — a torção roda o membro em torno do seu eixo; o cisalhamento faz deslizar planos adjacentes um sobre o outro, como nas juntas rebitadas. *Estruturas na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---

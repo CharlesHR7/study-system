@@ -23,15 +23,15 @@ Por fim, **Ferramenta pneumática**: a ferramenta acionada por ar comprimido, co
 
 ## Lesson 13.3 — Torque: aplicação e controle
 O primeiro conceito a fixar é **Torque**: o momento de força aplicado no aperto de um elemento roscado, produto da força pelo comprimento da chave. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
-Em seguida, **Sequência de aperto**: a ordem prescrita de aperto dos parafusos de um conjunto, para assentar as superfícies por igual sem empenar. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
-Por fim, **Calibração**: a comparação periódica de um instrumento ou ferramenta com um padrão rastreável, com registro do resultado. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** Torque é carga controlada: a menos, afrouxa; a mais, alonga o parafuso até a falha.
-**Key terms:** *Torque* — o momento de força aplicado no aperto de um elemento roscado, produto da força pelo comprimento da chave. *Sequência de aperto* — a ordem prescrita de aperto dos parafusos de um conjunto, para assentar as superfícies por igual sem empenar. *Calibração* — a comparação periódica de um instrumento ou ferramenta com um padrão rastreável, com registro do resultado. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
-
 
 <img src="/figures/originals/torque-fig7-33-ancbas1-13-3.jpg" alt="Chaves de torque e a fórmula da extensão: com extensão na ponta, a chave marca Tw = Te × A/B" width="720" loading="lazy" decoding="async">
 
 *Figure — Chaves de torque e a fórmula da extensão: com extensão na ponta, a chave marca Tw = Te × A/B — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 7-33 (obra do Governo dos EUA, domínio público).*
+
+Em seguida, **Sequência de aperto**: a ordem prescrita de aperto dos parafusos de um conjunto, para assentar as superfícies por igual sem empenar. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
+Por fim, **Calibração**: a comparação periódica de um instrumento ou ferramenta com um padrão rastreável, com registro do resultado. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
+**On the ramp:** Torque é carga controlada: a menos, afrouxa; a mais, alonga o parafuso até a falha.
+**Key terms:** *Torque* — o momento de força aplicado no aperto de um elemento roscado, produto da força pelo comprimento da chave. *Sequência de aperto* — a ordem prescrita de aperto dos parafusos de um conjunto, para assentar as superfícies por igual sem empenar. *Calibração* — a comparação periódica de um instrumento ou ferramenta com um padrão rastreável, com registro do resultado. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---

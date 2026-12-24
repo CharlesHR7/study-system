@@ -14,10 +14,12 @@ Por fim, **Contaminação de combustível**: a presença de água, partículas o
 
 ## Lesson 9.2 — O sistema de combustível da aeronave
 O primeiro conceito a fixar é **Tanque de combustível**: o reservatório — integral, flexível ou rígido — que armazena o combustível da aeronave. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
-Em seguida, **Bomba de combustível**: o componente que entrega combustível sob pressão ao motor — acionada pelo motor ou elétrica, como bomba de reforço. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
-Por fim, **Válvula seletora**: a válvula que permite selecionar o tanque que alimenta o motor e cortar o fornecimento em emergência. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** Do tanque à câmara, cada componente tem uma função: conhecer o caminho é metade da pesquisa de pane.
-**Key terms:** *Tanque de combustível* — o reservatório — integral, flexível ou rígido — que armazena o combustível da aeronave. *Bomba de combustível* — o componente que entrega combustível sob pressão ao motor — acionada pelo motor ou elétrica, como bomba de reforço. *Válvula seletora* — a válvula que permite selecionar o tanque que alimenta o motor e cortar o fornecimento em emergência. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
+
+O caminho completo, na sua forma mais simples: no sistema por gravidade, o tanque fica acima do motor e o combustível desce pelo seu próprio peso, sem bomba a empurrar.
+
+<img src="/figures/originals/gravity-feed-fig14-24-ancbas1-9-2.jpg" alt="Sistema por gravidade completo" width="720" loading="lazy" decoding="async">
+
+*Figure — Sistema por gravidade completo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-24 (obra do Governo dos EUA, domínio público).*
 
 
 <img src="/figures/originals/apu-fuel-fig2-52-ancbas1-9-2.jpg" alt="Esquema do sistema de combustível da APU" width="720" loading="lazy" decoding="async">
@@ -25,22 +27,24 @@ Por fim, **Válvula seletora**: a válvula que permite selecionar o tanque que a
 *Figure — Esquema do sistema de combustível da APU — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 2-52 (obra do Governo dos EUA, domínio público).*
 
 
+<img src="/figures/originals/air-fuel-fig10-46-ancbas1-9-2.jpg" alt="Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem 'seca') com a mistura" width="720" loading="lazy" decoding="async">
+
+*Figure — Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem "seca") com a mistura — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (obra do Governo dos EUA, domínio público).*
+
+Em seguida, **Bomba de combustível**: o componente que entrega combustível sob pressão ao motor — acionada pelo motor ou elétrica, como bomba de reforço. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
+
 <img src="/figures/originals/pressure-regulator-fig12-45-ancbas1-9-2.jpg" alt="Esquema do sistema básico com o regulador de pressão no circuito" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do sistema básico com o regulador de pressão no circuito — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-45 (obra do Governo dos EUA, domínio público).*
 
 
-<img src="/figures/originals/air-fuel-fig10-46-ancbas1-9-2.jpg" alt="Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem 'seca') com a mistura" width="720" loading="lazy" decoding="async">
-
-*Figure — Curva ar-combustível × fluxo de ar comparando a mistura normal (auto-rich, potência de descolagem "seca") com a mistura — a figura original de FAA-H-8083-32B, Aviation Maintenance Technician Handbook — Powerplant, Figure 10-46 (obra do Governo dos EUA, domínio público).*
-
-
 <img src="/figures/originals/centrifugal-boost-fig14-49-ancbas1-9-2.jpg" alt="Corte completo da bomba" width="720" loading="lazy" decoding="async">
 
 *Figure — Corte completo da bomba — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-49 (obra do Governo dos EUA, domínio público).*
-<img src="/figures/originals/gravity-feed-fig14-24-ancbas1-9-2.jpg" alt="Sistema por gravidade completo" width="720" loading="lazy" decoding="async">
 
-*Figure — Sistema por gravidade completo — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-24 (obra do Governo dos EUA, domínio público).*
+Por fim, **Válvula seletora**: a válvula que permite selecionar o tanque que alimenta o motor e cortar o fornecimento em emergência. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
+**On the ramp:** Do tanque à câmara, cada componente tem uma função: conhecer o caminho é metade da pesquisa de pane.
+**Key terms:** *Tanque de combustível* — o reservatório — integral, flexível ou rígido — que armazena o combustível da aeronave. *Bomba de combustível* — o componente que entrega combustível sob pressão ao motor — acionada pelo motor ou elétrica, como bomba de reforço. *Válvula seletora* — a válvula que permite selecionar o tanque que alimenta o motor e cortar o fornecimento em emergência. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---

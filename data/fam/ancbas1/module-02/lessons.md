@@ -16,12 +16,13 @@ Por fim, **Peso**: a força com que a gravidade atrai um corpo, produto da sua m
 O primeiro conceito a fixar é **Velocidade**: a rapidez com que um corpo muda de posição, razão entre o deslocamento e o tempo gasto. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
 Em seguida, **Força**: a ação capaz de alterar o movimento ou deformar um corpo, medida em newtons. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
 Por fim, **Vantagem mecânica**: a relação entre a força obtida e a força aplicada numa máquina simples, como alavancas, polias e planos inclinados. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** A alavanca do macaco e a polia do guincho são a mesma física da sala de aula, só que com graxa nas mãos.
-**Key terms:** *Velocidade* — a rapidez com que um corpo muda de posição, razão entre o deslocamento e o tempo gasto. *Força* — a ação capaz de alterar o movimento ou deformar um corpo, medida em newtons. *Vantagem mecânica* — a relação entre a força obtida e a força aplicada numa máquina simples, como alavancas, polias e planos inclinados. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 <img src="/figures/originals/single-fixed-fig5-10-ancbas1-2-2.jpg" alt="Polia fixa simples como alavanca de 1ª classe (R–F–E sobre o diâmetro)" width="720" loading="lazy" decoding="async">
 
 *Figure — Polia fixa simples como alavanca de 1ª classe (R–F–E sobre o diâmetro) — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-10 (obra do Governo dos EUA, domínio público).*
+
+**On the ramp:** A alavanca do macaco e a polia do guincho são a mesma física da sala de aula, só que com graxa nas mãos.
+**Key terms:** *Velocidade* — a rapidez com que um corpo muda de posição, razão entre o deslocamento e o tempo gasto. *Força* — a ação capaz de alterar o movimento ou deformar um corpo, medida em newtons. *Vantagem mecânica* — a relação entre a força obtida e a força aplicada numa máquina simples, como alavancas, polias e planos inclinados. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---
@@ -30,21 +31,22 @@ Por fim, **Vantagem mecânica**: a relação entre a força obtida e a força ap
 O primeiro conceito a fixar é **Pressão**: a força exercida por unidade de área, medida em pascal, presente em sistemas hidráulicos, pneumáticos e na atmosfera. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
 Em seguida, **Princípio de Pascal**: a pressão aplicada a um fluido confinado transmite-se integralmente a todos os pontos do fluido — o fundamento dos sistemas hidráulicos. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
 Por fim, **Pressão atmosférica**: a pressão exercida pela coluna de ar sobre a superfície, que diminui com a altitude e serve de referência aos instrumentos de voo. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** O manômetro não mente: quem entende pressão lê o sistema hidráulico antes de abrir qualquer válvula.
-**Key terms:** *Pressão* — a força exercida por unidade de área, medida em pascal, presente em sistemas hidráulicos, pneumáticos e na atmosfera. *Princípio de Pascal* — a pressão aplicada a um fluido confinado transmite-se integralmente a todos os pontos do fluido — o fundamento dos sistemas hidráulicos. *Pressão atmosférica* — a pressão exercida pela coluna de ar sobre a superfície, que diminui com a altitude e serve de referência aos instrumentos de voo. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
-
-<img src="/figures/originals/vapor-cycle-fig16-80-ancbas1-2-3.jpg" alt="O sistema de ciclo de vapor completo de um avião ligeiro" width="720" loading="lazy" decoding="async">
-
-*Figure — O sistema de ciclo de vapor completo de um avião ligeiro — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 16-80 (obra do Governo dos EUA, domínio público).*
-
+O instrumento que mede essa pressão desde a origem: no barómetro de mercúrio, a coluna de ar empurra o mercúrio até a altura em que a coluna equilibra a pressão — a altura lida é a pressão atmosférica.
 
 <img src="/figures/originals/atmospheric-pressure-fig5-50-ancbas1-2-3.jpg" alt="A versão da secção da atmosfera do mesmo barómetro de mercúrio" width="720" loading="lazy" decoding="async">
 
 *Figure — A versão da secção da atmosfera do mesmo barómetro de mercúrio — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-50 (obra do Governo dos EUA, domínio público).*
+
+
+O instrumento que mede essa pressão desde a origem: no barómetro de mercúrio, a coluna de ar empurra o mercúrio até a altura em que a coluna equilibra a pressão — a altura lida é a pressão atmosférica.
+
 <img src="/figures/originals/atmospheric-pressure-fig5-33-ancbas1-2-3.jpg" alt="Barómetro de mercúrio" width="720" loading="lazy" decoding="async">
 
 *Figure — Barómetro de mercúrio — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 5-33 (obra do Governo dos EUA, domínio público).*
+
+**On the ramp:** O manômetro não mente: quem entende pressão lê o sistema hidráulico antes de abrir qualquer válvula.
+**Key terms:** *Pressão* — a força exercida por unidade de área, medida em pascal, presente em sistemas hidráulicos, pneumáticos e na atmosfera. *Princípio de Pascal* — a pressão aplicada a um fluido confinado transmite-se integralmente a todos os pontos do fluido — o fundamento dos sistemas hidráulicos. *Pressão atmosférica* — a pressão exercida pela coluna de ar sobre a superfície, que diminui com a altitude e serve de referência aos instrumentos de voo. *Básico na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---

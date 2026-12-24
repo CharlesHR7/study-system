@@ -6,60 +6,49 @@
 ## Lesson 2.1 — Corrente, tensão e resistência: a lei de Ohm
 O primeiro conceito a fixar é **Lei de Ohm**: a relação entre tensão, corrente e resistência num circuito: a corrente é diretamente proporcional à tensão e inversamente proporcional à resistência. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
 Em seguida, **Tensão, corrente e resistência**: a tensão é a diferença de potencial que empurra as cargas, a corrente é o fluxo dessas cargas e a resistência é a oposição a esse fluxo, medida em ohms. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
-Por fim, **Potência elétrica**: o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** Antes do multímetro, a lei de Ohm: com dois valores, o terceiro não é mistério — é conta.
-**Key terms:** *Lei de Ohm* — a relação entre tensão, corrente e resistência num circuito: a corrente é diretamente proporcional à tensão e inversamente proporcional à resistência. *Tensão, corrente e resistência* — a tensão é a diferença de potencial que empurra as cargas, a corrente é o fluxo dessas cargas e a resistência é a oposição a esse fluxo, medida em ohms. *Potência elétrica* — o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
-
 
 <img src="/figures/originals/basic-ohmmeter-fig12-154-ancavi1-2-1.jpg" alt="Ohmímetro básico em dois painéis" width="720" loading="lazy" decoding="async">
 
 *Figure — Ohmímetro básico em dois painéis — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-154 (obra do Governo dos EUA, domínio público).*
 
 
+<img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-1.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
+
+*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
+
+Por fim, **Potência elétrica**: o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
+
 <img src="/figures/originals/phase-of-fig12-124-ancavi1-2-1.jpg" alt="Três painéis — A" width="720" loading="lazy" decoding="async">
 
 *Figure — Três painéis — A — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-124 (obra do Governo dos EUA, domínio público).*
 
 
-<img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-1.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
-
-*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
-
-
 <img src="/figures/originals/dc-electric-fig14-69-ancavi1-2-1.jpg" alt="Esquema do indicador elétrico DC tipo raciómetro" width="720" loading="lazy" decoding="async">
 
 *Figure — Esquema do indicador elétrico DC tipo raciómetro — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-69 (obra do Governo dos EUA, domínio público).*
-<img src="/figures/originals/radio-waves-fig11-76-ancavi1-2-1.jpg" alt="Painel de seis passos" width="720" loading="lazy" decoding="async">
 
-*Figure — Painel de seis passos — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 11-76 (obra do Governo dos EUA, domínio público).*
+**On the ramp:** Antes do multímetro, a lei de Ohm: com dois valores, o terceiro não é mistério — é conta.
+**Key terms:** *Lei de Ohm* — a relação entre tensão, corrente e resistência num circuito: a corrente é diretamente proporcional à tensão e inversamente proporcional à resistência. *Tensão, corrente e resistência* — a tensão é a diferença de potencial que empurra as cargas, a corrente é o fluxo dessas cargas e a resistência é a oposição a esse fluxo, medida em ohms. *Potência elétrica* — o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---
 
 ## Lesson 2.2 — Circuitos série, paralelo e mistos
 O primeiro conceito a fixar é **Circuito série**: o circuito em que os componentes partilham o mesmo caminho e a mesma corrente, somando-se as resistências e dividindo-se a tensão. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
-Em seguida, **Circuito paralelo**: o circuito em que os componentes partilham a mesma tensão entre dois nós, dividindo-se a corrente pelos ramos e diminuindo a resistência equivalente. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
-Por fim, **Resistência equivalente**: a resistência única que substitui uma associação série, paralelo ou mista produzindo o mesmo efeito aos terminais do circuito. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
-**On the ramp:** Série divide tensão, paralelo divide corrente: desenhe o circuito antes de medir, e a medição confirma o desenho.
-**Key terms:** *Circuito série* — o circuito em que os componentes partilham o mesmo caminho e a mesma corrente, somando-se as resistências e dividindo-se a tensão. *Circuito paralelo* — o circuito em que os componentes partilham a mesma tensão entre dois nós, dividindo-se a corrente pelos ramos e diminuindo a resistência equivalente. *Resistência equivalente* — a resistência única que substitui uma associação série, paralelo ou mista produzindo o mesmo efeito aos terminais do circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
-
-
-<img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-2.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
-
-*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
-
 
 <img src="/figures/originals/circuit-diagram-fig3-5-ancavi1-2-2.jpg" alt="Circuito em série completo" width="720" loading="lazy" decoding="async">
 
 *Figure — Circuito em série completo — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 3-5 (obra do Governo dos EUA, domínio público).*
 
+Em seguida, **Circuito paralelo**: o circuito em que os componentes partilham a mesma tensão entre dois nós, dividindo-se a corrente pelos ramos e diminuindo a resistência equivalente. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
 
-<img src="/figures/originals/current-voltage-fig12-170-ancavi1-2-2.jpg" alt="Símbolos dos medidores (A / V / Ω) e o uso simplificado de cada um" width="720" loading="lazy" decoding="async">
+<img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-2.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
 
-*Figure — Símbolos dos medidores (A / V / Ω) e o uso simplificado de cada um — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-170 (obra do Governo dos EUA, domínio público).*
-<img src="/figures/originals/starter-generator-fig9-55-ancavi1-2-2.jpg" alt="Esquema do gerador-arranque" width="720" loading="lazy" decoding="async">
+*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
 
-*Figure — Esquema do gerador-arranque — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 9-55 (obra do Governo dos EUA, domínio público).*
+Por fim, **Resistência equivalente**: a resistência única que substitui uma associação série, paralelo ou mista produzindo o mesmo efeito aos terminais do circuito. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
+**On the ramp:** Série divide tensão, paralelo divide corrente: desenhe o circuito antes de medir, e a medição confirma o desenho.
+**Key terms:** *Circuito série* — o circuito em que os componentes partilham o mesmo caminho e a mesma corrente, somando-se as resistências e dividindo-se a tensão. *Circuito paralelo* — o circuito em que os componentes partilham a mesma tensão entre dois nós, dividindo-se a corrente pelos ramos e diminuindo a resistência equivalente. *Resistência equivalente* — a resistência única que substitui uma associação série, paralelo ou mista produzindo o mesmo efeito aos terminais do circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
 
 
 ---
