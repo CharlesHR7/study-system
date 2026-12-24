@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 
 import { getHistoryTimeline } from '@/lib/editorial';
-import { findHistoryBySlug, historyExcerpt, historyPath, relatedHistory } from '@/lib/history-public';
+import { findHistoryBySlug, historyExcerpt, historyPath, historySlug, relatedHistory } from '@/lib/history-public';
 import { HISTORY_CATEGORY_LABEL, HISTORY_LINE_LABEL, HISTORY_ROLE_LABEL, roleForEntry } from '@/lib/history';
 import { SiteHeader, SiteFooter } from '@/components/layout/site-chrome';
 import { EditorialCta } from '@/components/editorial/EditorialCta';
@@ -17,6 +17,14 @@ const BASE = 'https://hangar101.app';
 
 function paragraphs(body: string): string[] {
   return body.split(/\n\s*\n/).filter((p) => p.trim().length > 0);
+}
+
+// ISR: sem generateStaticParams a rota [slug] ficava dinâmica mesmo
+// com revalidate — os slugs actuais pré-renderizam no build e slugs
+// novos geram a pedido e ficam em cache (dynamicParams por omissão).
+export async function generateStaticParams() {
+  const entries = await getHistoryTimeline();
+  return entries.map((e) => ({ slug: historySlug(e) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

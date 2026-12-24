@@ -9,6 +9,7 @@ import {
   newsCategory,
   newsExcerpt,
   newsPath,
+  newsSlug,
   newsSources,
   relatedNews,
 } from '@/lib/news-public';
@@ -21,6 +22,14 @@ import { NewsArticleBody } from '@/components/news/NewsArticleBody';
 export const revalidate = 300;
 
 const BASE = 'https://hangar101.app';
+
+// ISR: sem generateStaticParams a rota [slug] ficava dinâmica mesmo
+// com revalidate — os slugs actuais pré-renderizam no build e slugs
+// novos geram a pedido e ficam em cache (dynamicParams por omissão).
+export async function generateStaticParams() {
+  const posts = await getPublishedNews();
+  return posts.map((p) => ({ slug: newsSlug(p) }));
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;

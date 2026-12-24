@@ -13,6 +13,13 @@ export const revalidate = 3600;
 
 const BASE = 'https://hangar101.app';
 
+// ISR: sem generateStaticParams a rota [slug] ficava dinâmica mesmo
+// com revalidate — os casos do registo pré-renderizam no build e
+// slugs novos geram a pedido e ficam em cache.
+export function generateStaticParams() {
+  return CASES.map((c) => ({ slug: c.slug }));
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const c = getCase(slug);
