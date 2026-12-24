@@ -35,7 +35,15 @@ Trim is the smallest of the secondary surfaces: the trim tab, hinged at the trai
 *Figure — Example of a trim tab — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 1-70 (U.S. Government work, public domain).*
 
 
-Finally, **Powered actuation**: hydraulic or electric drive that moves surfaces too large or too loaded for direct mechanical control. A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
+Finally, **Powered actuation**: hydraulic or electric drive that moves surfaces too large or too loaded for direct mechanical control.
+
+And here is the muscle itself, in section. In A, the single-action actuator: fluid admitted at the inlet drives the piston — and with it the piston rod — out against the spring housed in the spring chamber; take the pressure away and the spring brings the rod home, the air vent letting the spring chamber breathe as it works. In B, the double-action actuator: pressure is worked on both faces of the piston in turn, to one side to extend and to the other to retract, with the far side's fluid returning to reservoir each way. One piston, one rod, straight-line push and pull — that is the linear actuator that moves the big surfaces.
+
+<img src="/figures/originals/linear-actuator-fig12-52-tcm1-8-1.jpg" alt="Linear actuator" width="720" loading="lazy" decoding="async">
+
+*Figure — Linear actuator — the original figure from FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 12-52 (U.S. Government work, public domain).*
+
+A discipline runs through all three: exact, type-specific values — dimensions, limits, tensions, pressures, temperatures — are never printed in this course from memory and never applied from memory on the aircraft. They live in the approved data for the type in front of you, and the professional habit this course is building is to teach the principle here and look the value up there, every time.
 **On the ramp:** follow a control run from cockpit to surface with your hand and your eyes: every pulley, fairlead and bellcrank on the way is a place failure likes to start.
 **Key terms:** *Primary controls* — ailerons, elevator and rudder: the surfaces that control roll, pitch and yaw. *Secondary controls* — flaps, slats, spoilers and trim systems that modify lift, drag and control forces. *Powered actuation* — hydraulic or electric drive that moves surfaces too large or too loaded for direct mechanical control. *Airframe II in practice* — the application of this module's subject on the aircraft, under approved data, by a licensed engineer.
 
