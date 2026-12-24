@@ -6,6 +6,13 @@
 ## Lesson 5.1 — Geração e distribuição: baterias, geradores e barramentos
 O primeiro conceito a fixar é **Bateria de bordo**: a fonte de energia de arranque e de emergência, que alimenta os barramentos essenciais por tempo limitado quando a geração falha. Fixe-o com precisão, porque o exame — e o hangar — usarão o termo exatamente neste sentido, e linguagem frouxa sobre ele produz trabalho frouxo.
 Em seguida, **Gerador e alternador de bordo**: a máquina acionada pelo motor que produz a energia elétrica em voo, com regulação de tensão para manter o barramento dentro dos limites. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
+
+É o gerador que repõe o que a bateria gastou no arranque: os circuitos de carga mostram os caminhos por que a energia volta à bateria em voo, com a regulação a decidir quanto entra.
+
+<img src="/figures/originals/battery-charging-fig12-196-ancavi1-5-1.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
+
+*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
+
 Por fim, **Barramentos e distribuição**: a organização da energia em barramentos — principal, essencial e de bateria — para que uma falha não apague os sistemas vitais. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 
 É essa organização que a figura mostra: na arquitectura split-parallel, cada gerador alimenta o seu barramento e os barramentos só se ligam quando é preciso partilhar a carga.

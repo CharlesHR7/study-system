@@ -12,20 +12,8 @@ Em seguida, **Tensão, corrente e resistência**: a tensão é a diferença de p
 *Figure — Ohmímetro básico em dois painéis — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-154 (obra do Governo dos EUA, domínio público).*
 
 
-<img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-1.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
-
-*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
-
 Por fim, **Potência elétrica**: o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 
-<img src="/figures/originals/phase-of-fig12-124-ancavi1-2-1.jpg" alt="Três painéis — A" width="720" loading="lazy" decoding="async">
-
-*Figure — Três painéis — A — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-124 (obra do Governo dos EUA, domínio público).*
-
-
-<img src="/figures/originals/dc-electric-fig14-69-ancavi1-2-1.jpg" alt="Esquema do indicador elétrico DC tipo raciómetro" width="720" loading="lazy" decoding="async">
-
-*Figure — Esquema do indicador elétrico DC tipo raciómetro — a figura original de FAA-H-8083-31B, Aviation Maintenance Technician Handbook — Airframe, Figure 14-69 (obra do Governo dos EUA, domínio público).*
 
 **On the ramp:** Antes do multímetro, a lei de Ohm: com dois valores, o terceiro não é mistério — é conta.
 **Key terms:** *Lei de Ohm* — a relação entre tensão, corrente e resistência num circuito: a corrente é diretamente proporcional à tensão e inversamente proporcional à resistência. *Tensão, corrente e resistência* — a tensão é a diferença de potencial que empurra as cargas, a corrente é o fluxo dessas cargas e a resistência é a oposição a esse fluxo, medida em ohms. *Potência elétrica* — o produto da tensão pela corrente, medido em watts, que indica a energia convertida por unidade de tempo num componente ou circuito. *AVI na prática* — a aplicação do conteúdo deste módulo na aeronave, sob dados aprovados, por um mecânico licenciado.
@@ -42,9 +30,6 @@ O primeiro conceito a fixar é **Circuito série**: o circuito em que os compone
 
 Em seguida, **Circuito paralelo**: o circuito em que os componentes partilham a mesma tensão entre dois nós, dividindo-se a corrente pelos ramos e diminuindo a resistência equivalente. Os dois conceitos trabalham juntos na prática: o técnico que entende ambos consegue raciocinar sobre um caso que o manual só retrata de forma aproximada — que é a maioria dos casos reais.
 
-<img src="/figures/originals/battery-charging-fig12-196-ancavi1-2-2.jpg" alt="Os dois circuitos de carga" width="720" loading="lazy" decoding="async">
-
-*Figure — Os dois circuitos de carga — a figura original de FAA-H-8083-30B, Aviation Maintenance Technician Handbook — General, Figure 12-196 (obra do Governo dos EUA, domínio público).*
 
 Por fim, **Resistência equivalente**: a resistência única que substitui uma associação série, paralelo ou mista produzindo o mesmo efeito aos terminais do circuito. Uma disciplina atravessa os três: valores exatos e específicos de tipo — dimensões, limites, tensões, pressões e temperaturas — nunca são impressos neste curso de memória e nunca são aplicados de memória na aeronave. Eles vivem nos dados aprovados do tipo diante de você, e o hábito profissional que este curso constrói é ensinar o princípio aqui e consultar o valor lá, sempre.
 **On the ramp:** Série divide tensão, paralelo divide corrente: desenhe o circuito antes de medir, e a medição confirma o desenho.
