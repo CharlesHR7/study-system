@@ -44,6 +44,20 @@ export default function MetrologyBrief({ brief }: { brief: ToolBrief }) {
           </tbody>
         </table>
       </div>
+      {b.figure ? (
+        <figure className="mt-4">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={b.figure.src}
+            alt={b.figure.alt}
+            loading="lazy"
+            className="h-auto w-full rounded-xl border border-[#d7dee8]"
+          />
+          <figcaption className="mt-2 text-sm leading-relaxed text-slate-600">
+            {b.figure.caption}
+          </figcaption>
+        </figure>
+      ) : null}
       <h3 className="mt-4 font-extrabold text-[#0b1e3a]">
         Como ler, passo a passo · How to read it
       </h3>

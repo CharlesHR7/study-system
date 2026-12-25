@@ -128,6 +128,9 @@ general:{name:'Medir bem — o instrumento',en:'Measuring well — the instrumen
  care:['Sujeira, rebarba e peça quente mentem na medida.','Forçar o instrumento abre folga e inventa número.','Uma leitura só é opinião; repetição mostra a verdade.']},
 
 caliper:{name:'Paquímetro',en:'Caliper (vernier caliper)',svg:caliperSvgBrief,
+ figure:{src:'/figures/originals/vernier-caliper-commons-metrology-brief.jpg',
+ alt:'Paquímetro vernier — as oito partes numeradas, as escalas principais em centímetros e polegadas e os dois nônos',
+ caption:'O instrumento real, numerado: mandíbulas externas (1) medem por fora, mandíbulas internas (2) por dentro, e a haste de profundidade (3) sai pela ponta da régua. A régua traz duas escalas principais — centímetros embaixo (4), polegadas em cima (5) — e o cursor traz o nônio de cada uma: 0,05 mm junto à escala em centímetros (6), 1/128 in junto à de polegada (7); a trava (8) fixa o cursor para a leitura não fugir. Na posição desenhada, o zero do nônio em centímetros passou de 2,4 cm na escala principal, e a linha do nônio que coincide com uma linha da régua soma 0,075 cm — o paquímetro lê 2,475 cm. Inteiro na escala principal, fração na única linha coincidente: é esse o gesto inteiro (diagrama: J. Alves Gaspar / ed g2s, Wikimedia Commons, CC BY 2.5).'},
  what:'Mede fora, dentro, profundidade e degrau com um instrumento só. A régua dá a parte inteira; o nônio, a fração — a linha que coincide entrega o resto.',
  parts:[['Régua / escala principal','main scale / beam','Escala fixa: dá os milímetros (ou décimos de polegada) inteiros.'],
  ['Mandíbulas externas','outside jaws','Medem diâmetro externo e espessura.'],

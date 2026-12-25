@@ -8,6 +8,7 @@ export interface ToolBrief {
   name: string;
   en: string;
   svg: string;
+  figure?: { src: string; alt: string; caption: string };
   what: string;
   parts: [string, string, string][];
   read: string[];
